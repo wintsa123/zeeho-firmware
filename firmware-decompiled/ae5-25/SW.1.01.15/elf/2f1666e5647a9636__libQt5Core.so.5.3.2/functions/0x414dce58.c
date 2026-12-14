@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 insertResultItemIfValid 的调用。
+// 功能：实现 syncPendingResults：执行同步、等待或加解锁操作；调用 QtPrivate::ResultStoreBase::syncPendingResults、FUN_414dd1c0、FUN_414dd082、insertResultItemIfValid、FUN_414dd13c，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：syncPendingResults
 // 地址：0x414dce58
 // 组件：libQt5Core.so.5.3.2

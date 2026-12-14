@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Internal::GetEC2MetadataClient、std::__shared_ptr::operator_cast_to_bool 的调用。
+// 功能：记录 EC2 元数据客户端状态，清理旧 HTTP 工厂后替换为传入工厂，必要时重建元数据客户端
 // 名称：SetHttpClientFactory
 // 地址：0x31eb1a
 // 组件：libaws-cpp-sdk-core.so

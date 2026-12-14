@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Alloc_node::_Alloc_node、end 的调用。
+// 功能：执行红黑树节点插入/就地构造（键类型 int_const），维护平衡与父子链接
 // 名称：_M_insert_range_unique<std::pair<int_const,std::__cxx11::string>const*>
 // 地址：0x3390ee
 // 组件：libaws-cpp-sdk-core.so

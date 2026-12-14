@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_ch_sel_policy：查询、读取或获取所需数据；调用 printk、seq_printf，使用字符串 "%s%sRTW: %-16s "，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_ch_sel_policy
 // 地址：0x869f2
 // 组件：8821cs.ko

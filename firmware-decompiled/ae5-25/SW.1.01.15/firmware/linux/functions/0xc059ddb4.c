@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（scsi_sysfs_add_sdev），调用 device_add、dev_err、transport_add_device。
+// 功能：把 SCSI 设备加入 sysfs：device_add 注册设备、transport 层添加/配置设备、启用运行时 PM、注册 bsg 队列并创建属性文件，任一步失败按已执行步骤回滚。
 // 名称：scsi_sysfs_add_sdev
 // 地址：0xc059ddb4
 // 组件：Linux

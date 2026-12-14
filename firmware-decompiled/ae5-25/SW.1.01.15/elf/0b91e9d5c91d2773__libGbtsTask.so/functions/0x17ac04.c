@@ -1,4 +1,4 @@
-// 功能：功能未能确认；原分析范围与已核实的 Thumb 入口 0x17ac0c 重叠，疑似从前一函数尾部数据误起，相关逻辑请查 0x17ac0c.c。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __stack_chk_fail、CsrBtHfSendHfGeneralCfmMsg、CsrPmemAlloc、CsrSchedMessagePut、CsrStrDup，使用字符串 "AT+BINP=?\r"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0017ac04
 // 地址：0x17ac04
 // 组件：libGbtsTask.so

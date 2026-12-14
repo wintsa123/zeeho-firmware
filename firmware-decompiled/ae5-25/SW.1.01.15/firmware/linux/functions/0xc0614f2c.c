@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的初始化路径（usb_delay_init_uphy），调用 uphy_init、platform_device_register、device_create_file。
+// 功能：USB PHY 延迟初始化：调用 uphy_init 并释放信号量，按板级配置位依次注册最多四个 USB 主控 platform 设备及创建 sysfs 文件，失败时回滚已注册设备。
 // 名称：usb_delay_init_uphy
 // 地址：0xc0614f2c
 // 组件：Linux

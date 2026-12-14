@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_endio、bio_put 的调用。
+// 功能：mpage 读写 bio 结束回调：若 bio 携带页（bi_vcnt 非 0），遍历 bio_vec 对每页调用 page_endio（按 bi_flags 写方向与 bi_error 标记页错误/结束写回），最后 bio_put 释放 bio
 // 名称：mpage_end_io
 // 地址：0xc04b7c68
 // 组件：Linux

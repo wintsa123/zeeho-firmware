@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：实现 _Construct<Aws::S3::Model::Transition,Aws::S3::Model::Transition>：处理相关业务逻辑；调用 std::_Construct<Aws::S3::Model::Transition, Aws::S3::Model::Transition>、std::_Construct<Aws::S3::Model::Transition,Aws::S3::Model::Transition>、operator_new。
 // 名称：_Construct<Aws::S3::Model::Transition,Aws::S3::Model::Transition>
 // 地址：0x301bba
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、QMessageLogger::debug 的调用。
+// 功能：ECIntegration::playCarTTS：把文本字符串转为 std::string 并连同 uint 参数传给 *(this+0xc) 虚表 +0x2c 的接口播放车载 TTS，记录成功/失败日志。
 // 名称：playCarTTS
 // 地址：0x29aec
 // 组件：libeasyconnectmodule.so

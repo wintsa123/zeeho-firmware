@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_aes_192_cbc、EVP_aes_256_cbc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000252ba、EVP_aes_192_cbc、EVP_aes_256_cbc、EVP_aes_128_cbc、EVP_des_ede3_cbc，按多分支选择处理路径，返回处理结果。
 // 名称：FUN_000b0d70
 // 地址：0xb0d70
 // 组件：wpa_supplicant

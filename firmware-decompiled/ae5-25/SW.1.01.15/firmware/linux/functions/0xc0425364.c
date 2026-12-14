@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sigqueue_free_part_0 的调用。
+// 功能：清空整个 sigqueue 链：重置 pending 位图，遍历并摘除所有信号节点，释放非保留的 sigqueue。
 // 名称：flush_sigqueue
 // 地址：0xc0425364
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：周期性校验所有 IPv6 地址：推进 DAD 失败/取消、检查 preferred/valid 生命周期、创建临时地址、删除过期地址并按最近到期时间重排定时器。
 // 名称：addrconf_verify_rtnl
 // 地址：0xc06a030c
 // 组件：Linux

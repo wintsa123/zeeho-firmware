@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar4 + 8 处的函数指针间接调用。
+// 功能：实现 bindValue：初始化、分配或创建对象并建立所需关联；调用 QSqlResult::bindValue、FUN_00024228、FUN_0001f4a6、FUN_0002437c、FUN_000247a8，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：bindValue
 // 地址：0x23d4c
 // 组件：libQt5Sql.so.5.3.2

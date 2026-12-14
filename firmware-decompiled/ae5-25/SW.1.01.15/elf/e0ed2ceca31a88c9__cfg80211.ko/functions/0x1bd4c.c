@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、genlmsg_put 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __alloc_skb、genlmsg_put、nla_put、netlink_broadcast、warn_slowpath_null，使用字符串 "include/net/genetlink.h"，并访问全局量 DAT_0003540c，根据条件分支处理。
 // 名称：FUN_0001bd4c
 // 地址：0x1bd4c
 // 组件：cfg80211.ko

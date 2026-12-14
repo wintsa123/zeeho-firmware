@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrMblkGetLength 的调用。
+// 功能：实现 CH_DataTxBasic：处理相关业务逻辑；调用 CsrPmemAlloc、memset、CsrMblkGetLength、CH_DataAddHeader、CH_DataSendQueued，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CH_DataTxBasic
 // 地址：0x26d654
 // 组件：libGbtsTask.so

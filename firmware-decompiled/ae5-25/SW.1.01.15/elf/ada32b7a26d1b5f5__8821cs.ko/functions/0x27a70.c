@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 rtw_join_timeout_handler：执行同步、等待或加解锁操作；调用 printk、ATOMIC_READ、rtw_indicate_disconnect、rtw_list_insert_tail、__local_bh_enable_ip，使用字符串 "%s%sRTW: %s, fw_state=%x "，并访问全局量 LAB_00027ae8，根据条件分支处理。
 // 名称：rtw_join_timeout_handler
 // 地址：0x27a70
 // 组件：8821cs.ko

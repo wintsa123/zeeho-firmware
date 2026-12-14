@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：将 NAPI 实例加入全局 napi_hash 哈希表：分配 32 位 napi_id、按哈希插入链表并维护 napi_hash_lock，供 busy poll 等路径按 id 查找。
 // 名称：napi_hash_add
 // 地址：0xc0626c5c
 // 组件：Linux

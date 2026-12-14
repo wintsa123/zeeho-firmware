@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_lookup_table_to_lower_get、aws_byte_cursor_compare_lookup 的调用。
+// 功能：规范化请求头比较器：先按小写键名比较，键相同则按 original_index 大小排序。
 // 名称：s_canonical_header_comparator
 // 地址：0x40d838
 // 组件：libaws-cpp-sdk-core.so

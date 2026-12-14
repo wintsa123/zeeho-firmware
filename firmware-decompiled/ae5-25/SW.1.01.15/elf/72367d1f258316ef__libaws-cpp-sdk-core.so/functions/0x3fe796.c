@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：批量销毁 aws_host_address 向量区间：逐个调用 StlAllocator<aws_host_address>::destroy 析构主机地址记录。
 // 名称：_Destroy<aws_host_address*,Aws::Crt::StlAllocator<aws_host_address>>
 // 地址：0x3fe796
 // 组件：libaws-cpp-sdk-core.so

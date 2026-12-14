@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList 节点释放器：倒序释放每个 0x28 字节元素后 QListData::dispose 共享数组（配套蓝牙查找列表的深拷贝释放路径）。
 // 名称：FUN_00166944
 // 地址：0x166944
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::indexOf 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::String8::String8、pthread_mutex_lock、android::SortedVectorImpl::indexOf、FUN_0001a188、FUN_0001a16c，使用字符串 "DeviceObserver"，并访问全局量 LAB_0001a35e，根据条件分支处理。
 // 名称：FUN_0001a318
 // 地址：0x1a318
 // 组件：device_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Int32FromEnvOrDie、allocator 的调用。
+// 功能：按 --gtest_filter、禁用测试开关及分片配置标记每个 TestInfo 的 should_run 状态并统计数量。
 // 名称：FilterTests
 // 地址：0xb58fe
 // 组件：libtesting-resources.so

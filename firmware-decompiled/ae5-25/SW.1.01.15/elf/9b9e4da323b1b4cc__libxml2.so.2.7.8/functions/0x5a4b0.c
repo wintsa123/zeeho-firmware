@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 xmlXPathErr：处理相关业务逻辑；调用 xmlResetError、xmlStrdup、__xmlRaiseError，使用字符串 "%s"，并访问全局量 DAT_000d5d98，根据条件分支处理。
 // 名称：xmlXPathErr
 // 地址：0x5a4b0
 // 组件：libxml2.so.2.7.8

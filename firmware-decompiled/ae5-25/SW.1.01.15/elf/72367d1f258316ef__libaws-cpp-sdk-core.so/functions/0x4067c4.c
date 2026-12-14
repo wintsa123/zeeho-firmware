@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_system_environment_load 的调用。
+// 功能：创建 S3 平台信息加载器：分配对象、加载系统环境、初始化互斥量/引用计数与 32 槽哈希表，并注册各实例类型的平台信息。
 // 名称：aws_s3_platform_info_loader_new
 // 地址：0x4067c4
 // 组件：libaws-cpp-sdk-core.so

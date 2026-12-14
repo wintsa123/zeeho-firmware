@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_bb_hw_dbg_info_ac、phydm_reset_bb_hw_cnt 的调用。
+// 功能：实现 phydm_bb_hw_dbg_info：处理相关业务逻辑；调用 phydm_bb_hw_dbg_info_ac、phydm_reset_bb_hw_cnt，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_bb_hw_dbg_info
 // 地址：0xcb2e2
 // 组件：8821cs.ko

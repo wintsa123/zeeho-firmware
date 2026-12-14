@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::catch_exceptions 的调用。
+// 功能：在 catch_exceptions 控制下调用 UnitTestImpl 的布尔成员函数并返回其结果，异常路径转交 SEH 版本。
 // 名称：HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl,bool>
 // 地址：0xc29b8
 // 组件：libtesting-resources.so

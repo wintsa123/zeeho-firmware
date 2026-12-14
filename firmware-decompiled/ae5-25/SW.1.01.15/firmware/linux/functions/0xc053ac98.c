@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、csum_partial 的调用。
+// 功能：把内核缓冲区数据写入 iov_iter 目标并同步计算校验和：用户缓冲区用 arm_copy_to_user，内核/pipe 段用 csum_partial_copy_nocheck，返回写入字节数并输出校验和。
 // 名称：csum_and_copy_to_iter
 // 地址：0xc053ac98
 // 组件：Linux

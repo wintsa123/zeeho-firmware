@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、vmalloc 的调用。
+// 功能：LZO 压缩初始化：优先从 kmem_cache 分配 0x4000 字节工作区，失败改用 vmalloc，均失败返回 -ENOMEM，成功保存到上下文 +0x40。
 // 名称：lzo_init
 // 地址：0xc0510b7c
 // 组件：Linux

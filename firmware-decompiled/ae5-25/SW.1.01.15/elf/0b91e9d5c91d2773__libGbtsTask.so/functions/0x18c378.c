@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdUtilUuid32Check、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtSdRegisterAvailableServiceReqAllState：初始化、分配或创建对象并建立所需关联；调用 CsrBtSdUtilUuid32Check、CsrPmemAlloc、CsrPmemFree、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtSdRegisterAvailableServiceReqAllState
 // 地址：0x18c378
 // 组件：libGbtsTask.so

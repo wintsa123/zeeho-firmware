@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetUint8、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtAvrcpCtImagingClientConnectCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrCmnListSearchOffsetUint8、CsrPmemAlloc、CsrSchedMessagePut、ap_is_log_enable、get_log_level，操作全局量 UNK_00330000、DAT_002fd634，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvrcpCtImagingClientConnectCfmHandler
 // 地址：0x17262c
 // 组件：libGbtsTask.so

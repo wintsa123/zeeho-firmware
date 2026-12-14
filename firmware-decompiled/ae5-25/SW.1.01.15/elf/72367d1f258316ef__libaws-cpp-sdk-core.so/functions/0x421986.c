@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_new_from_string 的调用。
+// 功能：从 profile 构造 AWS 凭据：读取 access_key_id、secret_access_key 与可选 session_token 属性，传给 aws_credentials_new_from_string（token 缺失时长度参数 0xff），必填项缺失返回空。
 // 名称：aws_credentials_new_from_profile
 // 地址：0x421986
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __unix_remove_socket_part_0、__local_bh_enable_ip 的调用。
+// 功能：释放 unix 套接字：摘表、通知对端并清空队列，关闭中处理 peer 引用计数与唤醒。
 // 名称：unix_release_sock
 // 地址：0xc0695f9c
 // 组件：Linux

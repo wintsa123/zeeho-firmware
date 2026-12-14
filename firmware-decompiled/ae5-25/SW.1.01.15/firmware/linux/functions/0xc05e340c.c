@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 serio_device_id 匹配端口：逐项比较 id_table 中的 type/proto/id/extra，值 0xff 视为通配，首项全通配表示无匹配。
 // 名称：serio_match_port
 // 地址：0xc05e340c
 // 组件：Linux

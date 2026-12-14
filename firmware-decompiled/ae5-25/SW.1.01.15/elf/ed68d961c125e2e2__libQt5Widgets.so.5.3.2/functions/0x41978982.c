@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractScrollArea::maximumViewportSize、QGraphicsView::sceneRect 的调用。
+// 功能：实现 recalculateContentSize：检查条件或比较数据并返回判断结果；调用 QGraphicsViewPrivate::recalculateContentSize、QAbstractScrollArea::maximumViewportSize、QGraphicsView::sceneRect、QTransform::mapRect、QWidget::style，操作全局量 LAB_41978a7e、LAB_41978ab0，根据条件分支处理，读写参数对象字段。
 // 名称：recalculateContentSize
 // 地址：0x41978982
 // 组件：libQt5Widgets.so.5.3.2

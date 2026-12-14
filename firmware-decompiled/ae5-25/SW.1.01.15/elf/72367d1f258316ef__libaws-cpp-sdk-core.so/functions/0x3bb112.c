@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_unique_pos 的调用。
+// 功能：事件头映射的唯一插入模板：查找键位置，不存在则分配节点并转发 pair 构造，存在则丢弃新节点并返回旧位置与 false。
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>
 // 地址：0x3bb112
 // 组件：libaws-cpp-sdk-core.so

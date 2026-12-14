@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ksize、kfree 的调用。
+// 功能：Jitterentropy 安全释放：指针为空或小于 0x11 则直接返回，否则取分配块大小用 __memzero 清零后 kfree。
 // 名称：jent_zfree
 // 地址：0xc05123bc
 // 组件：Linux

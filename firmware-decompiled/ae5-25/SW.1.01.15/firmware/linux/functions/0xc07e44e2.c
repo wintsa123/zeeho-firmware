@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、idr_init 的调用。
+// 功能：初始化单个 cgroup 子系统：持锁初始化其 idr，调用 init_and_link_css 建立并链接根 css、分配 cgroup id 并通过 online_css 上线，随后解锁。
 // 名称：cgroup_init_subsys
 // 地址：0xc07e44e2
 // 组件：Linux

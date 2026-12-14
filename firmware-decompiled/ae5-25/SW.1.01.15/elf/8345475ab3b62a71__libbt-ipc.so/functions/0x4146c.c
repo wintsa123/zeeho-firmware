@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_disconnect_all_profiles、bw_debug 的调用。
+// 功能：蓝牙应用层用户消息分发回调：按消息号执行开关机、重启、看门狗、重连、连接器/链路控制以及 HFP/A2DP/AVRCP/PBAP/HID 等协议操作和状态查询。
 // 名称：app_user_message_cb
 // 地址：0x4146c
 // 组件：libbt-ipc.so

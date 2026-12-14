@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_sigaltstack_constprop_0 的调用。
+// 功能：恢复用户态备用栈：把保存在 sigframe 中的 altstack 信息传回 do_sigaltstack_constprop_0，校验并切换到原先的备用栈。
 // 名称：restore_altstack
 // 地址：0xc0427844
 // 组件：Linux

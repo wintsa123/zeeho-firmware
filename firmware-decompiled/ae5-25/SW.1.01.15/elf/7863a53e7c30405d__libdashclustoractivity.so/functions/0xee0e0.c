@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：FUN_000ee0e0(int*)：Qt 引用计数对象析构辅助（与 FUN_000e6f86 同型）；递减 param_1+4 计数归零调用 param_1[2] 回调，再递减 param_1 计数归零 operator_delete。
 // 名称：FUN_000ee0e0
 // 地址：0xee0e0
 // 组件：libdashclustoractivity.so

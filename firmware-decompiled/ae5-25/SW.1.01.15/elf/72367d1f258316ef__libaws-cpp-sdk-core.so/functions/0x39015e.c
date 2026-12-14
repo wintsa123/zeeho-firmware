@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、std::condition_variable::notify_one 的调用。
+// 功能：刷新日志流（调用 ostream::flush）以确保缓冲内容落盘。
 // 名称：Flush
 // 地址：0x39015e
 // 组件：libaws-cpp-sdk-core.so

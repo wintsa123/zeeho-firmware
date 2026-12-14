@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、nl_object_get 的调用。
+// 功能：实现 nl_cache_move：复制、移动或整理数据；调用 __errno_location、fprintf、nl_object_get、nl_cache_remove、FUN_00017e4c，使用字符串 "DBG<3>%20s:%-4u %s: Moving object %p from cac…"，根据条件分支处理，读写参数对象字段。
 // 名称：nl_cache_move
 // 地址：0x1871c
 // 组件：libnl-3.so.200.26.0

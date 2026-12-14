@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestPartResult::fatally_failed 的调用。
+// 功能：HasNewFatalFailureHelper::ReportTestPartResult：若收到致命失败则置位内部标志。
 // 名称：ReportTestPartResult
 // 地址：0xa5a32
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、Api_BtPhone::getBtPhoneState 的调用。
+// 功能：DashTheme01::keyDoubleClickUp：读取 ConfigWord 的配置字节，满足位条件时把 (byte&3)>>1 存入 this+0x7a0；若蓝牙电话状态为 7 或 8，则调用 Api_BtPhone::playPrevSig 触发上一曲。
 // 名称：keyDoubleClickUp
 // 地址：0xbd466
 // 组件：libdashclustoractivity.so

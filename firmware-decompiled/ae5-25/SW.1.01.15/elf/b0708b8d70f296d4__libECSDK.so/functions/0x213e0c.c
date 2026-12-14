@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new、ASN1_STRING_TABLE_get 的调用。
+// 功能：实现 ASN1_STRING_TABLE_add：设置、写入或发送数据；调用 sk_new、ASN1_STRING_TABLE_get、CRYPTO_malloc、ERR_put_error、sk_push，使用字符串 "a_strnid.c"，并访问全局量 DAT_00372db4，根据条件分支处理。
 // 名称：ASN1_STRING_TABLE_add
 // 地址：0x213e0c
 // 组件：libECSDK.so

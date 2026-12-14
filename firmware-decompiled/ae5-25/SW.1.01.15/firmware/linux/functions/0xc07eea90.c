@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__netlink_kernel_create 的调用。
+// 功能：为网络命名空间创建 NETLINK_NETFILTER 内核 socket。
 // 名称：nfnetlink_net_init
 // 地址：0xc07eea90
 // 组件：Linux

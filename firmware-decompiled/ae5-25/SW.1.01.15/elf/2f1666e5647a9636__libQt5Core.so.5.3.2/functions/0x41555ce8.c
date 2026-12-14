@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::tr、unsetError 的调用。
+// 功能：实现 unmap：处理相关业务逻辑；调用 QFileDevice::unmap、QMetaObject::tr、FUN_414d7bdc、unsetError、QAbstractFileEngine::unmap，根据条件分支处理，返回处理结果。
 // 名称：unmap
 // 地址：0x41555ce8
 // 组件：libQt5Core.so.5.3.2

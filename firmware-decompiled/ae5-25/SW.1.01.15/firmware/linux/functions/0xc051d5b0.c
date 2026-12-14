@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_completed_request、blk_flush_complete_seq 的调用。
+// 功能：flush 前的数据请求完成回调：从调度器活动链表摘下请求，清除 PREFLUSH 标志，调用 blk_flush_complete_seq 推进序列，并按需异步运行队列。
 // 名称：flush_data_end_io
 // 地址：0xc051d5b0
 // 组件：Linux

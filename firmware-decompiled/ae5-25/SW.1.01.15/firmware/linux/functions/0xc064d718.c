@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strcmp 的调用。
+// 功能：按协议族与名称查找 xt 表并增加模块引用：持协议族锁遍历表链表 strcmp 匹配名称并 try_module_get；非 init_net 时调用表模板的 netns 初始化回调建立命名空间私有表，失败释放模块引用并返回 NULL。
 // 名称：xt_find_table_lock
 // 地址：0xc064d718
 // 组件：Linux

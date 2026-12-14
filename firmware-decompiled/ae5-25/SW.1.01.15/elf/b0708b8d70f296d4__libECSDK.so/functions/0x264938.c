@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettext、invalid_argument::invalid_argument 的调用。
+// 功能：实现 __throw_invalid_argument：构造异常对象并抛出异常；调用 std::__throw_invalid_argument、__cxa_allocate_exception、gettext、invalid_argument::invalid_argument、__cxa_throw，返回处理结果。
 // 名称：__throw_invalid_argument
 // 地址：0x264938
 // 组件：libECSDK.so

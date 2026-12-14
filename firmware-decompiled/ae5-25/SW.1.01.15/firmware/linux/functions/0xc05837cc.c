@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_printk_emit 的调用。
+// 功能：格式化并输出带设备身份前缀的 printk 消息，设备为空时打印 NULL device 提示。
 // 名称：__dev_printk
 // 地址：0xc05837cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：读取 vector<int> 指定下标的元素，越界时返回调用方提供的默认值。
 // 名称：GetElementOr<int>
 // 地址：0xbeb08
 // 组件：libtesting-resources.so

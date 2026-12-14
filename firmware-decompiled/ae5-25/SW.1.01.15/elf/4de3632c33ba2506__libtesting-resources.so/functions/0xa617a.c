@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::TestSuite::should_run、testing::TestSuite::Passed 的调用。
+// 功能：判断测试套件是否已运行且通过。
 // 名称：FUN_000a617a
 // 地址：0xa617a
 // 组件：libtesting-resources.so

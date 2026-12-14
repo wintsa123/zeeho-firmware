@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __task_pid_nr_ns、get_futex_value_locked 的调用。
+// 功能：尝试原子获取 PI futex：用户态值为空时 CAS 写入当前 tid；已有 owner 时附加到已有 pi_state 或挂接新 owner，并返回继续等待或失败状态。
 // 名称：futex_lock_pi_atomic
 // 地址：0xc04505a0
 // 组件：Linux

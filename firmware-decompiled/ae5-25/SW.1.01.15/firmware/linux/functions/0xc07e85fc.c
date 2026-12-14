@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mkdir、sysctl_init 的调用。
+// 功能：初始化 /proc/sys：创建 sys 目录并调用 sysctl_init 注册文件系统/内核控制表，将 sysctl 项挂接到 proc。
 // 名称：proc_sys_init
 // 地址：0xc07e85fc
 // 组件：Linux

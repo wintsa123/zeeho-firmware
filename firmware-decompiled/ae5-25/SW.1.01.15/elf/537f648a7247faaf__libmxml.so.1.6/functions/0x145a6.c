@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mxmlGetType：查询、读取或获取所需数据；根据条件分支处理，使用常量 0xffffffff，返回处理结果。
 // 名称：mxmlGetType
 // 地址：0x145a6
 // 组件：libmxml.so.1.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHeaderView::logicalIndexAt 的调用。
+// 功能：实现 columnAt：处理相关业务逻辑；调用 QTreeView::columnAt、QHeaderView::logicalIndexAt，读写参数对象字段，返回处理结果。
 // 名称：columnAt
 // 地址：0x4193c982
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的生成输出路径（yaffs_proc_show），调用 builtin_strncpy、seq_puts。
+// 功能：YAFFS proc 文件 show 回调：向 seq_file 输出 "Multi-version YAFFS\n" 说明字符串并返回 0。
 // 名称：yaffs_proc_show
 // 地址：0xc04ee500
 // 组件：Linux

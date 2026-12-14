@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 rangeContains：处理相关业务逻辑；调用 QXmlUtils::rangeContains，操作全局量 LAB_415d8e54，根据条件分支处理，包含循环遍历。
 // 名称：rangeContains
 // 地址：0x415d8e48
 // 组件：libQt5Core.so.5.3.2

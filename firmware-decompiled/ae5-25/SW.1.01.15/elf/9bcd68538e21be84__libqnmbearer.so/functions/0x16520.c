@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType::hasRegisteredConverterFunction、DataMemoryBarrier 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 FUN_00016094、QMetaType::hasRegisteredConverterFunction、DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release，操作全局量 DAT_0002a2d8、DAT_0002a2dc，根据条件分支处理。
 // 名称：FUN_00016520
 // 地址：0x16520
 // 组件：libqnmbearer.so

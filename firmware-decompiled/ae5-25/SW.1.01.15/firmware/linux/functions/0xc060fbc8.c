@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kfree 的调用。
+// 功能：释放 binder work 链表中的待办项：普通事务直接释放或发送失败回复，节点/引用/死亡通知类工作按类型清理并计数。
 // 名称：binder_release_work
 // 地址：0xc060fbc8
 // 组件：Linux

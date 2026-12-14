@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、__do_div64 的调用。
+// 功能：发送调频过渡通知：填充 cpufreq_freqs（CPU、新旧频率），按 transition 状态遍历 SRCU 通知链调用回调。
 // 名称：__cpufreq_notify_transition
 // 地址：0xc05f15dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __register_chrdev、panic 的调用。
+// 功能：初始化虚拟控制台屏幕内存设备：注册主设备号 7 的 vcs 字符设备区并创建 vcs 类，创建 vcs/vcsu 设备节点并建立 sysfs 属性，注册失败 panic。
 // 名称：vcs_init
 // 地址：0xc07ea8d0
 // 组件：Linux

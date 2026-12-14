@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Print 的调用。
+// 功能：将 std::wstring 交由 UniversalPrinter<std::wstring>::Print 输出到给定 ostream。
 // 名称：UniversalPrint<std::__cxx11::wstring>
 // 地址：0xbe5c4
 // 组件：libtesting-resources.so

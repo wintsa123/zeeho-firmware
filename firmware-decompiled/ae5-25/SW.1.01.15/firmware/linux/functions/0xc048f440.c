@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：从 dmem 池释放条目：把节点从红黑树/哈希桶摘除（rb_erase），释放其物理页记录并 kmem_cache_free 归还条目结构
 // 名称：dmem_put
 // 地址：0xc048f440
 // 组件：Linux

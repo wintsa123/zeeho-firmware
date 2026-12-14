@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_unpack_tags2_tags_only 的调用。
+// 功能：从块 summary 取回 chunk 标签：序号非法或超出每块条目数时返回 0，否则取出 12 字节条目并调用 yaffs_unpack_tags2_tags_only 解包到输出结构后返回 1。
 // 名称：yaffs_summary_fetch
 // 地址：0xc04fa1e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMessage::member、QDBusMessage::interface 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusMessage::member、QDBusMessage::interface、FUN_0002a9b4、FUN_00022f08、FUN_0002a90c。
 // 名称：FUN_00028868
 // 地址：0x28868
 // 组件：libQt5DBus.so.5.3.2

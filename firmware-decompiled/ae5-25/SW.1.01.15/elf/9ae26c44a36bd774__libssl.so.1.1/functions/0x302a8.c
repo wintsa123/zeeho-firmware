@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、OPENSSL_sk_find 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_THREAD_run_once、OPENSSL_sk_find、OPENSSL_sk_value、EVP_enc_null、EVP_CIPHER_flags，使用字符串 "RC4-HMAC-MD5"，并访问全局量 DAT_00075490，根据条件分支处理。
 // 名称：FUN_000302a8
 // 地址：0x302a8
 // 组件：libssl.so.1.1

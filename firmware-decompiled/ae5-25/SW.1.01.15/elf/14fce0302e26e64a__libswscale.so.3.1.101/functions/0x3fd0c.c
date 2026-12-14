@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 swscale_license：处理相关业务逻辑；使用字符串 "LGPL version 2.1 or later"，返回处理结果。
 // 名称：swscale_license
 // 地址：0x3fd0c
 // 组件：libswscale.so.3.1.101

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toCmyk、getCmyk 的调用。
+// 功能：实现 getCmyk：查询、读取或获取所需数据；调用 QColor::getCmyk、toCmyk，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：getCmyk
 // 地址：0x41b616c4
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find、snprintf 的调用。
+// 功能：实现 av_get_string：查询、读取或获取所需数据；调用 av_opt_find、snprintf，使用字符串 "%d"，并访问全局量 LAB_00026d64，按多分支选择处理路径。
 // 名称：av_get_string
 // 地址：0x26d34
 // 组件：libavutil.so.54.15.100

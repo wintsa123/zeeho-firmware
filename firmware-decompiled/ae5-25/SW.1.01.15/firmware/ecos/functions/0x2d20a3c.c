@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d29aba、FUN_ram_02e6869e，使用字符串 "[drv_vin][%s:%d] ERROR unknow display source.…"，并访问全局量 LAB_ram_02d20a5a，根据条件分支处理。
 // 名称：FUN_ram_02d20a3c
 // 地址：0x2d20a3c
 // 组件：eCos

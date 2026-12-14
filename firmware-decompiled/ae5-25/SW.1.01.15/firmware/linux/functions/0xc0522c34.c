@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：标记 hctx 进入 tag 空闲状态：关中断减少 active_queues，并在计数归零时调用 sbitmap_queue_wake_all 唤醒等待者。
 // 名称：__blk_mq_tag_idle
 // 地址：0xc0522c34
 // 组件：Linux

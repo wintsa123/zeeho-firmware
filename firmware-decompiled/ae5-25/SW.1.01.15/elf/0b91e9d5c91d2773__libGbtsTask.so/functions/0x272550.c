@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_cancel、SIGH_SignalQueueEmptyWithCid 的调用。
+// 功能：实现 CID_DisconnectCleanup：清理、释放相关资源或注销对象；调用 timer_cancel、FUN_002723f8、SIGH_SignalQueueEmptyWithCid、FLOW_Free、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CID_DisconnectCleanup
 // 地址：0x272550
 // 组件：libGbtsTask.so

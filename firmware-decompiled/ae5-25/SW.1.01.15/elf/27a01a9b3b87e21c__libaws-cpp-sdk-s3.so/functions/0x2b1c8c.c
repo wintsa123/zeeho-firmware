@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map 的调用。
+// 功能：实现 GetRequestSpecificHeaders[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::S3Request::GetRequestSpecificHeaders_abi_cxx11_、map，读写参数对象字段，返回处理结果。
 // 名称：GetRequestSpecificHeaders[abi:cxx11]
 // 地址：0x2b1c8c
 // 组件：libaws-cpp-sdk-s3.so

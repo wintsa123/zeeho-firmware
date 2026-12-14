@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以服务名、区域、端口等参数构造 DefaultMonitoring 的 unique_ptr
 // 名称：MakeUnique<Aws::Monitoring::DefaultMonitoring,std::__cxx11::string&,std::__cxx11::string&,unsigned_short&>
 // 地址：0x3372b2
 // 组件：libaws-cpp-sdk-core.so

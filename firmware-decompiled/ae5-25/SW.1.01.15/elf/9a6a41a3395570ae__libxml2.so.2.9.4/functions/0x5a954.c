@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005a980。
+// 功能：实现 xmlValidGetPotentialChildren：查询、读取或获取所需数据；调用 FUN_0005a980，根据条件分支处理，返回处理结果。
 // 名称：xmlValidGetPotentialChildren
 // 地址：0x5a954
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion、cleanUp 的调用。
+// 功能：实现 copy：复制、移动或整理数据；调用 QRegion::copy、QRegion、operator_new、FUN_41b9ff94、FUN_41ba020c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：copy
 // 地址：0x41b9d23e
 // 组件：libQt5Gui.so.5.3.2

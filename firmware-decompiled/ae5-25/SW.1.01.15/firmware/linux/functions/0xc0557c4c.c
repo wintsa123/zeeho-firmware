@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的解锁路径（tty_ldisc_unlock），调用 ldsem_up_write。
+// 功能：解锁线路规程：清除 TTY_LDISC_CHANGING 与 HALTED 标志，并 ldsem_up_write 释放写锁
 // 名称：tty_ldisc_unlock
 // 地址：0xc0557c4c
 // 组件：Linux

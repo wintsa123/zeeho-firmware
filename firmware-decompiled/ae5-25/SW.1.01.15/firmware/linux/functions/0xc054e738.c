@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、clk_core_get_rate 的调用。
+// 功能：递归以 seq_printf 输出指定时钟节点及其子树：打印名称、enable_count、prepare_count、rate、accuracy、phase，并沿 child_node 链递归子时钟
 // 名称：clk_dump_subtree
 // 地址：0xc054e738
 // 组件：Linux

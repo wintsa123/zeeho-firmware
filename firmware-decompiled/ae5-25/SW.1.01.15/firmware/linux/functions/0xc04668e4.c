@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、mmioset 的调用。
+// 功能：释放保留内存区域：按页对齐处理起始/结束地址，可选 memzero 清除内容，逐页 __free_pages 归还并打印释放页数。
 // 名称：free_reserved_area
 // 地址：0xc04668e4
 // 组件：Linux

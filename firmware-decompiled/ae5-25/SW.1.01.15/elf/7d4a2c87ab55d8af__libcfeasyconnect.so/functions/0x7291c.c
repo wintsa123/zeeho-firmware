@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BSD 盲区监测状态灯：参数0或配置字允许时只调用 +0x400，否则先 +0x3fc 再把状态传给 +0x404。
 // 名称：slots_lamp_bsd_state
 // 地址：0x7291c
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_data 的调用。
+// 功能：实现 rtnl_qdisc_dsmark_get_default_index：查询、读取或获取所需数据；调用 rtnl_tc_data，根据条件分支处理，返回处理结果。
 // 名称：rtnl_qdisc_dsmark_get_default_index
 // 地址：0x444c4
 // 组件：libnl-route-3.so.200.26.0

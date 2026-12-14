@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_resume_lock_suspend 的调用。
+// 功能：实现 rtw_sdio_resume：处理相关业务逻辑；调用 printk、s、rtw_resume_lock_suspend、rtw_resume_process、rtw_resume_unlock_suspend，使用字符串 "%s%sRTW: ==> %s (%s:%d) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sdio_resume
 // 地址：0x6c2a0
 // 组件：8733bs.ko

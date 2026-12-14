@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_quality_scaling、jpeg_add_quant_table 的调用。
+// 功能：实现 jpeg_set_quality：设置、写入或发送数据；调用 jpeg_quality_scaling、jpeg_add_quant_table，操作全局量 DAT_00044c08、DAT_00044d08。
 // 名称：jpeg_set_quality
 // 地址：0x20458
 // 组件：libjpeg.so.62.2.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：遍历 clocksource 链表并调用 resume 回调，恢复硬件计数器，同时维护已恢复状态和列表锁。
 // 名称：clocksource_resume
 // 地址：0xc044c0d4
 // 组件：Linux

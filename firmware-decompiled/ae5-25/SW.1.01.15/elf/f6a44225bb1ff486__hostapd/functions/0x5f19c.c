@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见查找字符串中的字符的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strchr、dot、FUN_0007862c、FUN_000337a0、FUN_00078802，使用字符串 "DPP: Own connector is missing the first dot (…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0005f19c
 // 地址：0x5f19c
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；GPIO 引脚的申请路径（gpio_request_one），调用 gpio_to_desc、gpiod_request、gpiod_direction_input。
+// 功能：申请单个 GPIO 并按 flags 配置：gpio_to_desc 转换编号，desc 为空且编号 <0x200 时返回 -EPROBE_DEFER(-517)；gpiod_request(desc,label) 成功后按 flags 置位描述符标志：bit3(0x8) 开漏→0x80、bit4(0x10) 开源→0x100、bit2(0x4) active-low→0x40；bit0 置位则 gpiod_direction_input，否则按 bit1 初值调用 gpiod_direction_output_raw；配置失败或成功但 flags bit5(0x20) 置位时 gpiod_free 并返回错误（bit5 时返回 -ENOSYS/-38），否则返回 0。
 // 名称：gpio_request_one
 // 地址：0xc0548438
 // 组件：Linux

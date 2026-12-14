@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_000559d4 的操作。
+// 功能：实现 aiot_sysdep_get_adapter_portfile：查询、读取或获取所需数据；操作全局量 DAT_000559e0、DAT_000559e4，根据条件分支处理，返回处理结果。
 // 名称：aiot_sysdep_get_adapter_portfile
 // 地址：0x382c4
 // 组件：libaiot.so

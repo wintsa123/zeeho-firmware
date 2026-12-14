@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：binder proc 的 seq_file 展示：查找当前文件对应的 proc 并输出其完整状态。
 // 名称：binder_proc_show
 // 地址：0xc061113c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、EC_EX_DATA_get_data 的调用。
+// 功能：实现 EC_KEY_get_key_method_data：查询、读取或获取所需数据；调用 CRYPTO_lock、EC_EX_DATA_get_data，使用字符串 "ec_key.c"。
 // 名称：EC_KEY_get_key_method_data
 // 地址：0x1c8d54
 // 组件：libECSDK.so

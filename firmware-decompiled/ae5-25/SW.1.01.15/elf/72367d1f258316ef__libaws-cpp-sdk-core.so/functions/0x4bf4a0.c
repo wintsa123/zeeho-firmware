@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：ALPN 协议偏好管理：判断协议偏好列表是否包含指定协议；先检查 param_3、param_1、param_2 是否为空；把结果写入输出参数 *param_3；主要调用 FUN_00481d3c、FUN_004836e0、FUN_004bf194、FUN_004fbab4；通过循环遍历或分批处理数据；失败返回 -1，成功返回 0。
 // 名称：FUN_004bf4a0
 // 地址：0x4bf4a0
 // 组件：libaws-cpp-sdk-core.so

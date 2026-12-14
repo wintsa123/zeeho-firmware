@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SecondInitWidget 的调用。
+// 功能：Menu::RegistrationDevice：空包装槽函数，直接转调 Menu::SecondInitWidget。
 // 名称：RegistrationDevice
 // 地址：0x119298
 // 组件：libdashclustoractivity.so

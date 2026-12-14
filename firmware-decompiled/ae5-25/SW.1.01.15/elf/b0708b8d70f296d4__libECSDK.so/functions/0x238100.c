@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 _Rb_tree_rebalance_for_erase：清理、释放相关资源或注销对象；调用 std::_Rb_tree_rebalance_for_erase，操作全局量 LAB_002382b0、LAB_00238114，根据条件分支处理，包含循环遍历。
 // 名称：_Rb_tree_rebalance_for_erase
 // 地址：0x238100
 // 组件：libECSDK.so

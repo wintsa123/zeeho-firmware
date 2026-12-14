@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：单位设置模式减操作：操作码置 -1 调用虚函数后恢复 0。
 // 名称：ModesubOperator
 // 地址：0x141ed2
 // 组件：libdashclustoractivity.so

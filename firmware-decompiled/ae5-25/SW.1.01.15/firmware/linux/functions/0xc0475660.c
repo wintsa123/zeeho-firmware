@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdi_init、HintPreloadData 的调用。
+// 功能：初始化并注册 bdi：初始化后以 “%.28s-%ld” 名称注册，失败时回滚。
 // 名称：bdi_setup_and_register
 // 地址：0xc0475660
 // 组件：Linux

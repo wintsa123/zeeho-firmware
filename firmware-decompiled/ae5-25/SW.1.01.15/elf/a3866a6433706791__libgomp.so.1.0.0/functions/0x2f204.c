@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acc_copyout_finalize 的调用。
+// 功能：实现 acc_copyout_finalize_array_h_：清理、释放相关资源或注销对象；调用 acc_copyout_finalize，包含循环遍历，读写参数对象字段。
 // 名称：acc_copyout_finalize_array_h_
 // 地址：0x2f204
 // 组件：libgomp.so.1.0.0

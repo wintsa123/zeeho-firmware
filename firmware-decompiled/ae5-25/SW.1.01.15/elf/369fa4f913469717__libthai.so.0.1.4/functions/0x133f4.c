@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 th_tis2uni 的调用。
+// 功能：实现 th_tis2uni_line：处理相关业务逻辑；调用 th_tis2uni，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：th_tis2uni_line
 // 地址：0x133f4
 // 组件：libthai.so.0.1.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _clear_bit、HintPreloadData 的调用。
+// 功能：frontswap 页失效：确认该页在位图内后遍历 ops 调 invalidate_page 回调并清除对应位
 // 名称：__frontswap_invalidate_page
 // 地址：0xc0489d78
 // 组件：Linux

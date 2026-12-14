@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_read_and_config_mp_8733b_txpowertrack 的调用。
+// 功能：实现 odm_config_rf_with_tx_pwr_track_header_file：处理相关业务逻辑；调用 printk、s、odm_read_and_config_mp_8733b_txpowertrack、odm_read_and_config_mp_8733b_txpowertracktssi、odm_read_and_config_mp_8733b_txxtaltrack，使用字符串 "MPChip"，根据条件分支处理，读写参数对象字段。
 // 名称：odm_config_rf_with_tx_pwr_track_header_file
 // 地址：0xcfbec
 // 组件：8733bs.ko

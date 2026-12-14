@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SEED_decrypt、SEED_encrypt 的调用。
+// 功能：实现 SEED_ecb_encrypt：转换、编码或序列化数据；调用 SEED_decrypt、SEED_encrypt，根据条件分支处理。
 // 名称：SEED_ecb_encrypt
 // 地址：0x140614
 // 组件：libcrypto.so.1.1

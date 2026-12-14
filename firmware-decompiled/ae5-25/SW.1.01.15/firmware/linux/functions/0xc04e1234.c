@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_to_jiffies_part_0 的调用。
+// 功能：计算目录项属性缓存过期时间：超时 timespec 全零时返回 0，否则换算成绝对 jiffies 返回。
 // 名称：entry_attr_timeout
 // 地址：0xc04e1234
 // 组件：Linux

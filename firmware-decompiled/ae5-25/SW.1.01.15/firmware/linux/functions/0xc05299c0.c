@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：bsg 写操作：从用户复制 sg_io_v4 头，分配 bsg_command 并通过 bsg_map_hdr 构造请求，随后 blk_execute_rq_nowait 异步执行。
 // 名称：bsg_write
 // 地址：0xc05299c0
 // 组件：Linux

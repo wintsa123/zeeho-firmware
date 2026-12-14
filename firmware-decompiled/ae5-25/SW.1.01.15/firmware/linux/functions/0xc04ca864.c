@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xlate_dir、strlen 的调用。
+// 功能：注销时清理 ctl_table 的目录链接：对表项链中每个有名表项，用 xlate_dir(根,父目录) 找到所在 ctl_dir，再 find_entry 按 procname 查找已注册条目；找不到、类型不匹配（目录应仍为目录、符号链接的 +4 应等于表项 +0x18）时 printk 告警并打印目录路径；找到则 drop_sysctl_table 释放其引用。
 // 名称：put_links
 // 地址：0xc04ca864
 // 组件：Linux

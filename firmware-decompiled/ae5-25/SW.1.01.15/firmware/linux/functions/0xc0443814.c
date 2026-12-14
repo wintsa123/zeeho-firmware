@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_to_timespec_part_0 的调用。
+// 功能：将纳秒转换为 timeval 结构（秒+微秒）
 // 名称：ns_to_timeval
 // 地址：0xc0443814
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_config_file_path、aws_logger_get 的调用。
+// 功能：从配置文件加载 profile 集合：解析配置文件路径，调用 aws_profile_collection_new_from_file 以配置类型读取，记录成功/失败日志并销毁路径字符串。
 // 名称：aws_load_profile_collection_from_config_file
 // 地址：0x41e440
 // 组件：libaws-cpp-sdk-core.so

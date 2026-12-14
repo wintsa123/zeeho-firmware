@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmCommonScoConnectPrepare、CsrBtCmCommonScoConnectBuild 的调用。
+// 功能：实现 CsrBtHfSendCmScoConnectReq：初始化、分配或创建对象并建立所需关联；调用 CsrBtCmCommonScoConnectPrepare、CsrBtCmCommonScoConnectBuild、ap_get_module、CsrBtCmScoConnectReq_struct、CsrBtCmPutMessageDownstream，操作全局量 LAB_0017c988、LAB_0017c9ba，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtHfSendCmScoConnectReq
 // 地址：0x17c93c
 // 组件：libGbtsTask.so

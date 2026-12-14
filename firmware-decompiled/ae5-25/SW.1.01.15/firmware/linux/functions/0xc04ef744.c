@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的归还路径（yaffs_put_super），调用 kthread_stop、yaffs_gross_lock、yaffs_flush_super。
+// 功能：卸载文件系统：停止后台 GC 线程，持全局锁刷写超级块并 yaffs_deinitialise，把 dev 从全局链表摘除，释放缓存与 dev 结构并 yaffs_put_mtd_device 归还 MTD 设备。
 // 名称：yaffs_put_super
 // 地址：0xc04ef744
 // 组件：Linux

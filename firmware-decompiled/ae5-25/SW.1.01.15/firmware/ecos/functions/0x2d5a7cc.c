@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d575c8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d575c8、FUN_ram_02d594a6、s、FUN_ram_02d5555e，使用字符串 "On JUMP SS Domain [%x] MenuID:[%x] "，并访问全局量 LAB_ram_02d5a996，根据条件分支处理。
 // 名称：FUN_ram_02d5a7cc
 // 地址：0x2d5a7cc
 // 组件：eCos

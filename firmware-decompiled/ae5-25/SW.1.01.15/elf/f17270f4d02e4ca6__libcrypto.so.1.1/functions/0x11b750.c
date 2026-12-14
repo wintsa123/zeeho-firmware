@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0xc。
+// 功能：实现 CRYPTO_gcm128_setiv：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x1000000、0xfffffff0、0x1fffffff。
 // 名称：CRYPTO_gcm128_setiv
 // 地址：0x11b750
 // 组件：libcrypto.so.1.1

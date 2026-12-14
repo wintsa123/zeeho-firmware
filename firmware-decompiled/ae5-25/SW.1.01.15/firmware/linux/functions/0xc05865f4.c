@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、kfree 的调用。
+// 功能：替换平台设备的资源数组：用 kmemdup 复制 param_3 个 0x20 字节资源，释放旧数组并更新数量。
 // 名称：platform_device_add_resources
 // 地址：0xc05865f4
 // 组件：Linux

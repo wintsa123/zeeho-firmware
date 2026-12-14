@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QByteArray::reserve 的调用。
+// 功能：实现 normalizedSignature：处理相关业务逻辑；调用 QMetaObject::normalizedSignature、strlen、FUN_41501df0、FUN_4159c750、QByteArray::reserve，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：normalizedSignature
 // 地址：0x4159e6b4
 // 组件：libQt5Core.so.5.3.2

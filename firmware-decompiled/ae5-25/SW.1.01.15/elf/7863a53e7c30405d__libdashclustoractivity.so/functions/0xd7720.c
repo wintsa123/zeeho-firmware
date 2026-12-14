@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：platformtheme::slot_endAnimation_finish：退场动画结束回调；日志输出 this+0x580 值后，按旧场景 this+0x574（2=P挡、3=ACC、1=DASH）调用对应 showInit(false) 隐藏；再按下一场景 this+0x578 启动 Animation_Mstart_init/Animation_Astart_init 或继续 Animation_Pstart_init，当 this+0x57c==1 时清场景字段并 updateSence、置 4。
 // 名称：slot_endAnimation_finish
 // 地址：0xd7720
 // 组件：libdashclustoractivity.so

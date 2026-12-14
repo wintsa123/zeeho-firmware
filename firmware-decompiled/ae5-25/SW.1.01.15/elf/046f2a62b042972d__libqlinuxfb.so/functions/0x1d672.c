@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Get_Char_Index、FT_Set_Charmap 的调用。
+// 功能：实现 stringToCMap：处理相关业务逻辑；调用 QFontEngineFT::stringToCMap、FUN_00020c60、FT_Get_Char_Index、FT_Set_Charmap，操作全局量 LAB_0001d72e，根据条件分支处理，包含循环遍历。
 // 名称：stringToCMap
 // 地址：0x1d672
 // 组件：libqlinuxfb.so

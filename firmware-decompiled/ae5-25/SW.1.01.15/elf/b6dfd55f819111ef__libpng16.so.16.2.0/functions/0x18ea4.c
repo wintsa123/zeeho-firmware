@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_warning 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 data、png_error、png_warning、inflate、FUN_00018bce，使用字符串 "No IDAT data (internal error)"，并访问全局量 LAB_00018eb0，根据条件分支处理。
 // 名称：FUN_00018ea4
 // 地址：0x18ea4
 // 组件：libpng16.so.16.2.0

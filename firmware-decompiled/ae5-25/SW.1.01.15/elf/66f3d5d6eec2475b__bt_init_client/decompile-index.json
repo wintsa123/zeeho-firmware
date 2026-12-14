@@ -9,7 +9,7 @@
     "external": 23,
     "entries": 82,
     "functions": 59,
-    "unconfirmed": 22,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -286,9 +286,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e14.c",
-      "sha256": "d6726f013a2db4251655c5c564a549127b09da10d6a85a34ee7a8df39202976b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7affa4ca5cf1b264b9b8e43deb0fc6f352ac63572f251bf43731ce1c4aa77ffa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、spbt::SPBlueTooth::GetInstance、FUN_000111e8、FUN_00011a38、FUN_000117b8；使用字符串 \"[BT-INIT-CLIENT] [%s] %s in \"；并访问全局量 DAT_000230f4"
     },
     {
       "address": "0x110c4",
@@ -296,9 +297,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110c4.c",
-      "sha256": "647a59fb9c557b5004d2ddc55eb33b1bb31b88f67fc9375e5947a7c367a282af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6019ed83fda819e4815478d467e4fbda085d04202838495e6f47804bc08937ad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::ios_base::Init::Init、__aeabi_atexit；操作全局量 DAT_000230e0、DAT_00023068；根据条件分支处理"
     },
     {
       "address": "0x1110e",
@@ -315,9 +317,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11120.c",
-      "sha256": "e0de2962fb1aa2c8246932facedc77f45f48e08d70af5080f0128f83970673cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf14ee0e5a0f2289aa14b5a45def53dd7c12db32954cbb17fe1cea1d2cde623f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 PTR_FUN_00011120_1_000123a0；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x11140",
@@ -334,9 +337,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11160.c",
-      "sha256": "0da02d66321b1ff340e9f03229696e99d32adc4a4d29ab88c69755acdc3045e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7550068174f9c2f205666cdb4aafc27a63913960d6401320be95a5b3ce357991",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011120；操作全局量 PTR_FUN_00011160_1_00012390；读写参数对象字段"
     },
     {
       "address": "0x11184",
@@ -353,9 +357,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111a4.c",
-      "sha256": "751c06002c4b637c49e3d669a087ed5da8f9d623e7098f21582c0e366d337543",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c64647d9eb2f8e265b2bb6d3fa4acb337942a06df544714037421bb30b62af3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011160；操作全局量 DAT_0001237c；读写参数对象字段"
     },
     {
       "address": "0x111c8",
@@ -372,9 +377,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111e8.c",
-      "sha256": "5c659827c61968743d6ce0fb621624124892b88ef3dd295b1fe87c01017ce624",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d69008cceae22cfb0cae36f43f9cdd57f7d744640ca743120edf9b8f4e27aea6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BTSrvCBK_Service::BTSrvCBK_Service；操作全局量 PTR_FUN_0001120c_1_00012340；返回处理结果"
     },
     {
       "address": "0x1120c",
@@ -382,9 +388,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1120c.c",
-      "sha256": "eb769d6a09dab6dd47fb622f017d60839699104f0529599628772e66409b14e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9aedcad77430b76553bfcbbed40d60f374c8170e3721688fdcac94925c944b02",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000111a4；操作全局量 PTR_FUN_0001120c_1_00012340；读写参数对象字段"
     },
     {
       "address": "0x11230",
@@ -401,9 +408,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11250.c",
-      "sha256": "a8eba4dce5be18450fdfb9906becdf399f374702d2e5b8075b044cc395667b29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f56412a49915d370b2a2737852ce02680ec54bfad6c22b92b48e1193079b27ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000113e4、printf、abort、puts、sem_post；使用字符串 \"[BT-INIT-CLIENT] %s,%s \"；并访问全局量 DAT_000230fc"
     },
     {
       "address": "0x113e4",
@@ -411,9 +419,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x113e4.c",
-      "sha256": "acc9598356f13149c5b485660c687d9e8bf47a64ba93ee1ccae99724a255966d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "874399173ff43e1f098915bee93b5f1ae7b16b5e301a0ee86bd964628dce96ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用字符串 \"EVENT_SRV_BT_ON\"；按多分支选择处理路径；返回处理结果"
     },
     {
       "address": "0x11520",
@@ -421,9 +430,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11520.c",
-      "sha256": "58d533a8e6343e8951e9728ba096e370782f0b57b10894dbed1acc77b1168ea4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53129541d6645f6c10b318504a14b8bc23cb5c6b971cf92c21fac5a66620f2cb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort；使用字符串 \"[BT-INIT-CLIENT] Error: [%s][line is %d] Asse…\"；并访问全局量 DAT_000230f4"
     },
     {
       "address": "0x1169a",
@@ -431,9 +441,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1169a.c",
-      "sha256": "d45497c8f365e4a8b6140e9796979feb327c8604c752a5054c726936fbcde34d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c5876bad56de57e5c7cd913ea44a86cb393d0b4949f272bd1a23f58503902be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort；使用字符串 \"[BT-INIT-CLIENT] Error: [%s][line is %d] CHEC…\"；并访问全局量 DAT_000230f4"
     },
     {
       "address": "0x11774",
@@ -441,9 +452,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11774.c",
-      "sha256": "7066ad310f1dd39c2d01b244a25489fd1d1f31600257459c56b6edba8d3e99bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26ae403d768fed15db12e62c981c9b774c465defb700c259ac503ce7447a76e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011160；操作全局量 DAT_00012368；读写参数对象字段"
     },
     {
       "address": "0x11798",
@@ -460,9 +472,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x117b8.c",
-      "sha256": "12e34986c257070947280fca14aa1e52dc3d3b471953f7cca4b4c516460315ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44020392320c1c90652b9fd702a897ee9f2b81af1152d5578b7843986ba23e29",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BTSrvCBK_Connection::BTSrvCBK_Connection；操作全局量 PTR_FUN_000117dc_1_0001232c；返回处理结果"
     },
     {
       "address": "0x117dc",
@@ -470,9 +483,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x117dc.c",
-      "sha256": "099b2e6ccf37b45c7c81337c255a3167810397366397397b69d5554de524fc37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3adfe9cafb1505f57fd324e5017951186491550c9005bb47f06e325335e63994",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011774；操作全局量 PTR_FUN_000117dc_1_0001232c；读写参数对象字段"
     },
     {
       "address": "0x11800",
@@ -489,9 +503,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11820.c",
-      "sha256": "3abf6c54d533a8787b370cda11c447ae44d6fd1cc4648f4a8e4e8a7e15bf87db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6eae86a8bd1e669bd9f7b0629a23805dd1d9a74b98749e23de5c3e9076d91b01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011888、FUN_0001191c、printf、checkTimestamp、sem_post；使用字符串 \"[BT-INIT-CLIENT] %s:%s . status is [%s].  \"；并访问全局量 DAT_000230e4"
     },
     {
       "address": "0x11888",
@@ -499,9 +514,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11888.c",
-      "sha256": "0ba6dafa6276a2ad24b013530a67825b135aa0fc90f4fa9d429d30a2f33d0815",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c8cfa30cb206f916014a333fc52efc5dcec679d82abf51fca34b830c61838d7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用字符串 \"HFPHF\"；按多分支选择处理路径；返回处理结果"
     },
     {
       "address": "0x1191c",
@@ -509,9 +525,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1191c.c",
-      "sha256": "8820014a5bfd918a7c91c4a87e3d6e9709c1eb7b3afb9e77659775ab8a728fb4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4bb429a366a595ebecad58df867d2ef5653f2a153fc73ebbe1bc1ff190312b43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用字符串 \"DISCONNECTED\"；按多分支选择处理路径；返回处理结果"
     },
     {
       "address": "0x11980",
@@ -519,9 +536,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11980.c",
-      "sha256": "1f973def1ac2f44a15a2c665066920a3f86303102e5848849f560a51e20cd6a2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e0aaa906bcbc1aac8d48770029d78017272c530d8416d0a8b30f59f82064aa0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用字符串 \"EVENT_RFCOMM_REGISTER_UUID\"；按多分支选择处理路径；返回处理结果"
     },
     {
       "address": "0x119f4",
@@ -529,9 +547,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119f4.c",
-      "sha256": "9134b6a23d6ac33a8d21259ccfd07cefc6c8c47fecf3609074a09c3c1650bb93",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1803f2f2804ca73fb46463f0c0aa4aa0f2f0995062dc8d6f9d73f5fa7e9a5c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011160；操作全局量 DAT_00012354；读写参数对象字段"
     },
     {
       "address": "0x11a18",
@@ -548,9 +567,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a38.c",
-      "sha256": "dc73f7bf03e2e7432ea7ed2d4e37919a35b8ee6f8630fb3d9decb94f9f3fbb98",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f00e824fea295e8210b8fb291557a97cb6708975c92af4d542b8285da239686",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::BTCBK_Rfcomm::BTCBK_Rfcomm；操作全局量 PTR_FUN_00011a5c_1_00012318；返回处理结果"
     },
     {
       "address": "0x11a5c",
@@ -558,9 +578,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a5c.c",
-      "sha256": "d3687228bc9172f5de069542395438a0159bc0ebf1b4060edc3ea00016d45f6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91a3ab2e327792fa60f1adf8ef574cd021da8ad96f8bd957cb950baf87152fb7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000119f4；操作全局量 PTR_FUN_00011a5c_1_00012318；读写参数对象字段"
     },
     {
       "address": "0x11a80",
@@ -577,9 +598,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11aa0.c",
-      "sha256": "4dcfd4316c1a660d19568b5d9d372bce830c9a2514648512d1fc09453977960d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b8974a39fa37d1dfc589d1807e1522c870015dea16b939a2be33b52ea9a545d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011980、printf、checkTimestamp、sem_post、puts；使用字符串 \"[BT-INIT-CLIENT] %s:%d:%s \"；并访问全局量 DAT_000230e4"
     },
     {
       "address": "0x11b6c",

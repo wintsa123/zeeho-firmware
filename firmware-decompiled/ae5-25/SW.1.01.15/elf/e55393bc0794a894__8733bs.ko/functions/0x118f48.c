@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_indicate_disconnect、rtw_get_stainfo 的调用。
+// 功能：实现 mp_stop_test：清理、释放相关资源或注销对象；调用 rtw_indicate_disconnect、rtw_get_stainfo、rtw_free_stainfo、rtw_mi_update_iface_status、_rtw_memset，根据条件分支处理，读写参数对象字段。
 // 名称：mp_stop_test
 // 地址：0x118f48
 // 组件：8733bs.ko

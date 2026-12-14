@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_pop_front_aux 的调用。
+// 功能：从保存 std::function<void()>* 的 deque 任务队列头部弹出元素：单节点时走 _M_pop_front_aux 释放节点，否则推进起始迭代器并减少元素数。
 // 名称：pop_front
 // 地址：0x3c11b0
 // 组件：libaws-cpp-sdk-core.so

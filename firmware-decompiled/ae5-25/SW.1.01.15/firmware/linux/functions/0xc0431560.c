@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kill_pid、queue_work_on 的调用。
+// 功能：处理 Ctrl+Alt+Del：若系统配置为重启则 kill 进程并排队 reboot 工作，否则向 init 进程发送 SIGINT。
 // 名称：ctrl_alt_del
 // 地址：0xc0431560
 // 组件：Linux

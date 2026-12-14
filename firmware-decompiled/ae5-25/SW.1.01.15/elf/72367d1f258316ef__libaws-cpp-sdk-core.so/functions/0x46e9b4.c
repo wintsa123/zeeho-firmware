@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_string_new_from_c_str 的调用。
+// 功能：设置 TLS 选项的 ALPN 协议列表字符串
 // 名称：aws_tls_ctx_options_set_alpn_list
 // 地址：0x46e9b4
 // 组件：libaws-cpp-sdk-core.so

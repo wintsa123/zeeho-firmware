@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar1 | 0x104。
+// 功能：cryptodev 设备 poll 实现：检查等待队列（读/写/异常事件掩码）是否已有完成的请求，返回 POLLIN/POLLOUT 等事件标志。
 // 名称：cryptodev_poll
 // 地址：0xc05123f8
 // 组件：Linux

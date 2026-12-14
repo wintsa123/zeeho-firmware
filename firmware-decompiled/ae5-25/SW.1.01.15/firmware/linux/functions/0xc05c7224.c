@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_2 与掩码 0xffffff70 按位与的结果是否为零。
+// 功能：在设备配置中按端点地址查找所属接口号：校验端点地址位，遍历接口/altsetting 的端点描述符匹配 bEndpointAddress。
 // 名称：findintfep
 // 地址：0xc05c7224
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、External::tinyxml2::XMLElement::Attribute 的调用。
+// 功能：转为 XMLElement 查找属性，属性存在时返回属性值字符串，否则返回空串。
 // 名称：GetAttributeValue
 // 地址：0x393840
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取 header 的 int64 值：断言 header 非空，调用 aws_event_stream_header_value_as_int64（经 FUN_00402c9e 大端解码）。
 // 名称：aws_event_stream_header_value_as_int64
 // 地址：0x404f18
 // 组件：libaws-cpp-sdk-core.so

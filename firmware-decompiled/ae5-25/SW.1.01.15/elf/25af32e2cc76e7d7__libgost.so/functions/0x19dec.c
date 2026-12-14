@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS8_pkey_get0、d2i_ASN1_OCTET_STRING 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 PKCS8_pkey_get0、FUN_00019480、d2i_ASN1_OCTET_STRING、ERR_GOST_error、ASN1_STRING_free，使用字符串 "gost_ameth.c"，并访问全局量 LAB_00019ef0，根据条件分支处理。
 // 名称：FUN_00019dec
 // 地址：0x19dec
 // 组件：libgost.so

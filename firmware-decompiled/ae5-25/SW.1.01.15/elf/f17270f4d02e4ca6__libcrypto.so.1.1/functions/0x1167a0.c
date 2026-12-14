@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 CRYPTO_free：清理、释放相关资源或注销对象；调用 free，操作全局量 DAT_001dc0b8，根据条件分支处理。
 // 名称：CRYPTO_free
 // 地址：0x1167a0
 // 组件：libcrypto.so.1.1

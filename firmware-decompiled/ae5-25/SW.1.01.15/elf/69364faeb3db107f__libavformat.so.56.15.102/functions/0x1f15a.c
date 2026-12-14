@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_strstart、strtol 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_strstart、strtol、FUN_000866f8、av_freep、av_malloc，使用字符串 "framesize:"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f15a
 // 地址：0x1f15a
 // 组件：libavformat.so.56.15.102

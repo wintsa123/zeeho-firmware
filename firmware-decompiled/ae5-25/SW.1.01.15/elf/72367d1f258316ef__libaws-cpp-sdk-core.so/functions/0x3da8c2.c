@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：返回std::function 包装器第 0 个元素（std::function<void()>）的引用，供 std::get<0> 从存储元组中取值。
 // 名称：__get_helper<0u,std::function<void()>>
 // 地址：0x3da8c2
 // 组件：libaws-cpp-sdk-core.so

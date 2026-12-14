@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QString::simplified 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QCoreApplication::translate、FUN_41ad6ade、FUN_41b115b2、QString::simplified，使用字符串 "Bold"，并访问全局量 LAB_41b14cb2，根据条件分支处理。
 // 名称：FUN_41b14c8c
 // 地址：0x41b14c8c
 // 组件：libQt5Gui.so.5.3.2

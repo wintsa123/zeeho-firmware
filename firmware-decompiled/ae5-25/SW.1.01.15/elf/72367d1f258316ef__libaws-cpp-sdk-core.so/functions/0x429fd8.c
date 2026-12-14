@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：获取 H1 连接下游读窗口：校验线程与连接状态后，若通道槽存在则读取 aws_channel_slot_downstream_read_window，否则返回 0
 // 名称：FUN_00429fd8
 // 地址：0x429fd8
 // 组件：libaws-cpp-sdk-core.so

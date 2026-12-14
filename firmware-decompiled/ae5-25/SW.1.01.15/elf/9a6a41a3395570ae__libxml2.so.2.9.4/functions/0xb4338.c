@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *piVar3 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ac318、FUN_000abf44、FUN_000b05e8、FUN_000b31e8，使用字符串 "xmlRelaxNGParseElement: element has no childr…"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000b4338
 // 地址：0xb4338
 // 组件：libxml2.so.2.9.4

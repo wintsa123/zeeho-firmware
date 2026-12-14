@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_path_real、ovl_want_write 的调用。
+// 功能：设置或删除 overlay 扩展属性：want_write 后删除路径仅在底层已有该属性时 copy_up，否则直接 copy_up；在覆盖凭证下对 upper 调用 vfs_removexattr 或 vfs_setxattr，最后释放写权限。
 // 名称：ovl_xattr_set
 // 地址：0xc04ea408
 // 组件：Linux

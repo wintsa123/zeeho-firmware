@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::writeInt32、android::String16::String16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::Parcel::writeInt32、android::String16::String16、android::Parcel::writeString16、android::String16::~String16，根据条件分支处理。
 // 名称：FUN_00011e94
 // 地址：0x11e94
 // 组件：service

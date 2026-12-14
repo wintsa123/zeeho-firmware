@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputc、fwrite 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 fputc、fwrite、step、capability、mode，使用字符串 "NAME "。
 // 名称：FUN_00011870
 // 地址：0x11870
 // 组件：as_spaudiosetting

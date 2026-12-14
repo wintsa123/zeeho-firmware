@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、idr_find_slowpath 的调用。
+// 功能：打开 bsg 设备：按 minor 查找 bsg_device，引用所属队列，分配 bsg_command 并初始化等待队列和引用计数。
 // 名称：bsg_open
 // 地址：0xc0528fe8
 // 组件：Linux

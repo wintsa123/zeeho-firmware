@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configure_txpower_track、printk 的调用。
+// 功能：实现 odm_txpowertracking_callback_thermal_meter：处理相关业务逻辑；调用 memset、configure_txpower_track、printk、odm_get_rf_reg、phydm_get_thermal_offset，使用字符串 "%s%sRTW: [RF] ===>%s bbsw_idx_cck_base=%d "，并访问全局量 LAB_000ef090，根据条件分支处理。
 // 名称：odm_txpowertracking_callback_thermal_meter
 // 地址：0xeec48
 // 组件：8821cs.ko

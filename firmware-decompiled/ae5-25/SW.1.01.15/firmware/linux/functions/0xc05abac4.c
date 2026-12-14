@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mtd_kmalloc_up_to 的调用。
+// 功能：MTD 字符设备读：根据偏移和 OTP 模式选择普通数据读、OOB 读或工厂/用户保护区读，分配内核缓冲读取后拷贝到用户态并释放。
 // 名称：mtdchar_read
 // 地址：0xc05abac4
 // 组件：Linux

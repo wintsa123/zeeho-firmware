@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_00189886。
+// 功能：实现 SetBucketLifecycle：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::SetBucketLifecycle、FUN_0017cf3a、FUN_00189886，返回处理结果。
 // 名称：SetBucketLifecycle
 // 地址：0x16f794
 // 组件：libalibabacloud-oss-cpp-sdk.so

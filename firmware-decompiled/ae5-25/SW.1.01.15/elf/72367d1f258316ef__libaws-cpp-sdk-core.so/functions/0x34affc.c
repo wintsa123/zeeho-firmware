@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr、_M_get_Node_allocator 的调用。
+// 功能：list<Array<uchar>>::_M_clear：遍历销毁并归还所有链表节点，重置哨兵指针与大小。
 // 名称：_M_clear
 // 地址：0x34affc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor 的调用。
+// 功能：实现 nvm_Init_Section_DMem：初始化、分配或创建对象并建立所需关联；调用 BpPlatformControl::nvm_Init_Section_DMem、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nvm_Init_Section_DMem
 // 地址：0x1e130
 // 组件：libpfc_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、open64 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getenv、open64、close、operator_new、FUN_000194a0，使用字符串 "PEER_DEV_STORE_FILE"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00019f6c
 // 地址：0x19f6c
 // 组件：networkmanager

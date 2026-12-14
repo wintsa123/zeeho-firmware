@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、property_Stack_read 的调用。
+// 功能：播放节日彩蛋：读取配置与 MCU 天气节日信息、检查解锁状态，连接 check_FestivalEggs 信号，按条件停止开机动画并播放彩蛋。
 // 名称：FestivalEggPlay
 // 地址：0x1485ec
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PhySetTxPowerLevel、hal_mpt_SetSingleCarrierTx 的调用。
+// 功能：实现 SetSingleCarrierTx：设置、写入或发送数据；调用 PhySetTxPowerLevel、hal_mpt_SetSingleCarrierTx。
 // 名称：SetSingleCarrierTx
 // 地址：0x119074
 // 组件：8733bs.ko

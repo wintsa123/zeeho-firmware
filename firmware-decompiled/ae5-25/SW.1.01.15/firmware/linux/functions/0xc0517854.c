@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、warn_slowpath_fmt 的调用。
+// 功能：推进 bio 的读写位置：按字节增加扇区计数、减少剩余长度并移动 bvec 迭代器，丢弃型 bio 直接扣减长度；越过 bvec 末尾时发出告警。
 // 名称：bio_advance
 // 地址：0xc0517854
 // 组件：Linux

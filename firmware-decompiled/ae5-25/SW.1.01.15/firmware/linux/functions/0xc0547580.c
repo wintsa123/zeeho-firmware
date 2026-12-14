@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gpiod_free、module_put 的调用。
+// 功能：释放 gpiod_get 获得的 GPIO 描述符：调用 __gpiod_free 归还申请状态，成功后 module_put 并 put_device 递减芯片引用。
 // 名称：gpiod_free
 // 地址：0xc0547580
 // 组件：Linux

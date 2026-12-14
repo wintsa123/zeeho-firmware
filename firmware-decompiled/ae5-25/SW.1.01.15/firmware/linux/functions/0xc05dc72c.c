@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、config_ep_by_speed 的调用。
+// 功能：ADB 接口 alternate setting 设置：为 IN/OUT 端点按速度配置描述符并使能，成功置打开标志并唤醒等待队列，第二个端点失败时回滚禁用第一个。
 // 名称：adb_function_set_alt
 // 地址：0xc05dc72c
 // 组件：Linux

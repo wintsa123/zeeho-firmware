@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的加锁路径（vfs_test_lock），调用 posix_test_lock，控制流仍需复核。
+// 功能：VFS 层测试文件锁的入口：若 file->f_op->lock(+0x44) 为空，或 inode 未设置 0x08000000 强制锁标志位（*(inode+0x34)<<4<0 判），则调用本地 posix_test_lock(file, fl) 处理并返回 0；否则调用 f_op->lock(file, F_GETLK(5), fl) 交由文件系统实现并返回其结果
 // 名称：vfs_test_lock
 // 地址：0xc04beed8
 // 组件：Linux

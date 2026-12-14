@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00296358、pthread_mutex_lock、write、pthread_mutex_unlock，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_002963b8
 // 地址：0x2963b8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的获取属性路径（fuse_getattr），调用 fuse_allow_current_process_part_0、fuse_update_attributes。
+// 功能：FUSE getattr 回调：连接允许任意进程或当前进程满足凭据限制时调用 fuse_update_attributes 刷新并填充属性，否则返回 -EACCES。
 // 名称：fuse_getattr
 // 地址：0xc04e2814
 // 组件：Linux

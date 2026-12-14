@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、binder_dec_node 的调用。
+// 功能：递减 binder_ref 的强/弱引用计数，校验下溢；计数归零后释放其节点引用并在强弱计数均为零时删除 ref 项。
 // 名称：binder_dec_ref
 // 地址：0xc060ffc8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_end_of_DRAM、printk 的调用。
+// 功能：调整可映射低端内存边界：遍历 memblock 区域找出低于上限且非 NOMAP 的 DRAM 范围，按 2MB 对齐起点并修正末尾，必要时摘除、标记 NOMAP 或 panic，最后设置 memblock 当前上限并打印 lowmem 信息。
 // 名称：adjust_lowmem_bounds
 // 地址：0xc07e103e
 // 组件：Linux

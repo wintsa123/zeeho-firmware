@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_size、HMAC_CTX_init 的调用。
+// 功能：实现 PKCS5_PBKDF2_HMAC：处理相关业务逻辑；调用 EVP_MD_size、HMAC_CTX_init、strlen、HMAC_Init_ex、HMAC_CTX_cleanup，操作全局量 LAB_001d4e48、LAB_001d4e58，根据条件分支处理，包含循环遍历。
 // 名称：PKCS5_PBKDF2_HMAC
 // 地址：0x1d4bb4
 // 组件：libECSDK.so

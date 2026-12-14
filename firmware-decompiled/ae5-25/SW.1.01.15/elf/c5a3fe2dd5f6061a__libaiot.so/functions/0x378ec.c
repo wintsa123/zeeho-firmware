@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：实现 adapter_network_setopt：处理相关业务逻辑；调用 strlen、memset、memcpy、core_log、core_log1，使用字符串 "TLS"，并访问全局量 DAT_000559d4，按多分支选择处理路径。
 // 名称：adapter_network_setopt
 // 地址：0x378ec
 // 组件：libaiot.so

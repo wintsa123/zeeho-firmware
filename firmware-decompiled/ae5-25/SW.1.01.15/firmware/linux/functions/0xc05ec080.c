@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、dev_err 的调用。
+// 功能：输出 I2C 适配器 quirk 违规日志：经 ___ratelimit 限流后，根据消息标志选择 tty_read 或 tty_write，打印从机地址、长度与方向并返回 -EOPNOTSUPP。
 // 名称：i2c_quirk_error
 // 地址：0xc05ec080
 // 组件：Linux

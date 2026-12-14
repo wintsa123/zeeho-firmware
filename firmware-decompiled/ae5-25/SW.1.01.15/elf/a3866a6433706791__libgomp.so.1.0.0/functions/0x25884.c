@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 omp_test_nest_lock：检查条件或比较数据并返回判断结果；调用 coprocessor_movefromRt、FUN_00025344、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 LAB_000258a4、LAB_000258b8，根据条件分支处理，包含循环遍历。
 // 名称：omp_test_nest_lock
 // 地址：0x25884
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined2 *)(*(int *)(param_1 + 0x4c) + 2) 分派处理分支。
+// 功能：实现 CsrSppAmConnectCfm：初始化、分配或创建对象并建立所需关联；调用 __stack_chk_fail，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrSppAmConnectCfm
 // 地址：0x17f5f4
 // 组件：libGbtsTask.so

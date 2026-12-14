@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：遍历监听哈希：从指定桶开始逐个检查 listening_hash 链表，按协议族匹配 LISTEN 套接字，跨桶推进并维护计数，命中则返回该 sock。
 // 名称：listening_get_next
 // 地址：0xc066b3a4
 // 组件：Linux

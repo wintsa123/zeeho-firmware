@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rebind_marked_interfaces 的调用。
+// 功能：USB 设备探测完成回调：对标记为重新绑定的接口重新执行绑定。
 // 名称：usb_dev_complete
 // 地址：0xc05b8d60
 // 组件：Linux

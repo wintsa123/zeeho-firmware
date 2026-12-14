@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__local_bh_enable_ip 的调用。
+// 功能：IPv4 接收主入口：校验首部长度、版本、校验和与报文长度，去除填充并解析选项，完成入口统计后经 NF_HOOK 进入 ip_rcv_finish。
 // 名称：ip_rcv
 // 地址：0xc0653430
 // 组件：Linux

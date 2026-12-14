@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_timer_key、mod_timer 的调用。
+// 功能：把请求套接字加入 ehash 并启动 SYN-ACK 重传定时器，设置超时后退值并挂接 request_sock 的 timer。
 // 名称：inet_csk_reqsk_queue_hash_add
 // 地址：0xc065b004
 // 组件：Linux

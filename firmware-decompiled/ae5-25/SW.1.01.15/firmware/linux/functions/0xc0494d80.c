@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sget、deactivate_locked_super 的调用。
+// 功能：挂载单实例文件系统：sget 复用单个超级块，首次 fill_super，已存在则 do_remount_sb 处理只读请求，返回根 dentry 并加引用
 // 名称：mount_single
 // 地址：0xc0494d80
 // 组件：Linux

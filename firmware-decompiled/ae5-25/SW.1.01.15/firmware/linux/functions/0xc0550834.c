@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的设置路径（clk_fd_set_rate），调用 rational_best_approximation。
+// 功能：设置 fractional divider 速率：用 rational_best_approximation 将目标/父速率近似为分子分母，读改写寄存器对应位域返回 0
 // 名称：clk_fd_set_rate
 // 地址：0xc0550834
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的设置路径（scsi_set_medium_removal.part.0），调用 ioctl_internal_command_constprop_0。
+// 功能：发送 START STOP UNIT 命令设置或清除 PREVENT MEDIA REMOVAL 位，并处理返回 sense。
 // 名称：scsi_set_medium_removal.part.0
 // 地址：0xc0596638
 // 组件：Linux

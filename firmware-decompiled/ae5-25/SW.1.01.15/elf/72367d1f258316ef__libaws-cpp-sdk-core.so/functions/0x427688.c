@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mutex_lock 的调用。
+// 功能：HTTP/2 连接初始 SETTINGS 完成回调：持锁断言 pending_settings_count>0 并减一，随后调用新连接结果处理逻辑，解锁并执行工作循环。
 // 名称：FUN_00427688
 // 地址：0x427688
 // 组件：libaws-cpp-sdk-core.so

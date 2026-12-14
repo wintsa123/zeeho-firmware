@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockname、ntohs 的调用。
+// 功能：将 socket 本地与对端地址解析为 AWS 地址格式
 // 名称：FUN_004638f0
 // 地址：0x4638f0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 up、disableIRQinterrupts 的调用。
+// 功能：控制台解锁与 printk 刷写：若控制台未被锁定则直接 up 释放 console_sem；否则在关中断保护下循环把 printk 环形缓冲区的待输出文本复制并调用 call_console_drivers 输出，处理 ** N printk messages dropped ** 丢消息提示、按 extended 模式用 msg_print_ext_header/body 组装格式，推进日志序列计数，随后 console_trylock 重试直到缓冲区清空，最后 wake_up_klogd 唤醒 klogd 并返回。
 // 名称：c_stop
 // 地址：0xc04c90e8
 // 组件：Linux

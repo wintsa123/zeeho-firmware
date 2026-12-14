@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::returnToFailed：记录日志后调用 refreshEasyConnectView(this,1) 返回失败提示页面。
 // 名称：returnToFailed
 // 地址：0x519dc
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、CARRY4 的调用。
+// 功能：向 eventfd 累加计数：计算当前计数到 UINT64_MAX 的余量，按 min(输入值, 余量) 关中断更新 64 位计数（饱和不回绕），若等待队列非空则 __wake_up_locked_key 唤醒等待者，返回实际增加的值（64 位）
 // 名称：eventfd_signal
 // 地址：0xc04bc4ec
 // 组件：Linux

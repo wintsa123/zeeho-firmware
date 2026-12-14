@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：拉低 tty_port 的 DTR/RTS 控制线：调用 port->ops->dtr_rts(port,0)
 // 名称：tty_port_lower_dtr_rts
 // 地址：0xc0558568
 // 组件：Linux

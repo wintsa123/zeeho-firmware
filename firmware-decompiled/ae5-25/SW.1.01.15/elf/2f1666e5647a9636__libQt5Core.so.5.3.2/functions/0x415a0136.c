@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isRegistered、QMapNodeBase::previousNode 的调用。
+// 功能：实现 save：设置、写入或发送数据；调用 QMetaType::save、isRegistered、FUN_4159f700、FUN_4159fa20、FUN_4159f6ae，操作全局量 LAB_415a0354、LAB_415a0562，按多分支选择处理路径，包含循环遍历。
 // 名称：save
 // 地址：0x415a0136
 // 组件：libQt5Core.so.5.3.2

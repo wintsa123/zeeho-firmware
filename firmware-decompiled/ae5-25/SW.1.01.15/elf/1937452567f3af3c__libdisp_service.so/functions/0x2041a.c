@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_Set_VppBlackScreenAfterClose 的调用。
+// 功能：实现 Set_Vpp_BlackScreen_AfterClose：清理、释放相关资源或注销对象；调用 dispctrl::DispControl::Set_Vpp_BlackScreen_AfterClose、MID_DISP_Set_VppBlackScreenAfterClose，返回处理结果。
 // 名称：Set_Vpp_BlackScreen_AfterClose
 // 地址：0x2041a
 // 组件：libdisp_service.so

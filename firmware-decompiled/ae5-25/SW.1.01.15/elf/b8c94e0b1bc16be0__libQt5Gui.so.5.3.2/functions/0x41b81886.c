@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion::rectCount、QRegion::rects 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 QRegion::rectCount、QRegion::rects、FUN_41b80024、FUN_41b7e038、QRegion::boundingRect，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b81886
 // 地址：0x41b81886
 // 组件：libQt5Gui.so.5.3.2

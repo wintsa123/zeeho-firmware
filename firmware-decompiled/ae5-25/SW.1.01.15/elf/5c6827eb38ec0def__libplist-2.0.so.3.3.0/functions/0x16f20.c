@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配清零的内存、复制字符串并分配存储空间的操作。
+// 功能：实现 plist_new_string：初始化、分配或创建对象并建立所需关联；调用 calloc、strdup、strlen、FUN_00018254。
 // 名称：plist_new_string
 // 地址：0x16f20
 // 组件：libplist-2.0.so.3.3.0

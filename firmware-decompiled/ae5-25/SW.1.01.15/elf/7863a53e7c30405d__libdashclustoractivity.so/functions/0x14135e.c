@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：语言设置上操作：选中行上移，首行时循环到末行。
 // 名称：UpOperator
 // 地址：0x14135e
 // 组件：libdashclustoractivity.so

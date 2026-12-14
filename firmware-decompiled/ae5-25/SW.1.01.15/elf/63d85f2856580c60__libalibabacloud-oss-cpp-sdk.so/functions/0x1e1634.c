@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 __uninit_copy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Tag_const*,std::vector<AlibabaCloud…：清理、释放相关资源或注销对象；调用 std::allocator<AlibabaCloud::OSS::Tag> > >, AlibabaCloud::OSS::Tag*>、std::allocator<AlibabaCloud::OSS::Tag>>>,AlibabaCloud::OSS::Tag*>、__…
 // 名称：__uninit_copy<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::Tag_const*,std::vector<AlibabaCloud::OSS::Tag,std::allocator<AlibabaCloud::OSS::Tag>>>,AlibabaCloud::OSS::Tag*>
 // 地址：0x1e1634
 // 组件：libalibabacloud-oss-cpp-sdk.so

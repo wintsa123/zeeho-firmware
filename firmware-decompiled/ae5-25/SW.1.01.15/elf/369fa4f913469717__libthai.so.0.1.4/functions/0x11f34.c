@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、th_isaccept 的调用。
+// 功能：实现 th_validate：检查条件或比较数据并返回判断结果；调用 strcpy、th_isaccept，操作全局量 LAB_00011f5e、UNK_000140c8，根据条件分支处理，包含循环遍历。
 // 名称：th_validate
 // 地址：0x11f34
 // 组件：libthai.so.0.1.4

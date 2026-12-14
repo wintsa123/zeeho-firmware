@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的启动路径（blk_account_io_start），调用 disk_map_sector_rcu、part_round_stats。
+// 功能：开始记录请求统计：增加队列 in_flight 计数，按扇区查找对应磁盘和分区，增加 bdev/disk 引用，并初始化请求的 start_time 与 ios 统计。
 // 名称：blk_account_io_start
 // 地址：0xc051bbf4
 // 组件：Linux

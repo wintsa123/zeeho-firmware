@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、_Vector_base 的调用。
+// 功能：实现 BTRfcommCbkRecordRfcommStatus：中止执行流程或报告断言失败；调用 spbt::ProfileConnectManager::BTRfcommCbkRecordRfcommStatus、std::allocator<unsigned_char>>::insert<unsigned_char*,void>、vector、std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>、_Vector_b…
 // 名称：BTRfcommCbkRecordRfcommStatus
 // 地址：0x454f4
 // 组件：libbluetooth_service.so

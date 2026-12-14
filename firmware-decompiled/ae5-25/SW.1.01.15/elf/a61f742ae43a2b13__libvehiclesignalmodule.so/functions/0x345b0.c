@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：判断给定文件大小是否支持分片上传：小于 this+0xe60 的 64 位阈值返回 0，否则在客户端存在时转发到其虚表 +0x1ac 槽的 MultipartUploadSupported 检查。
 // 名称：MultipartUploadSupported
 // 地址：0x345b0
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __next_zones_zonelist、wakeup_kswapd 的调用。
+// 功能：唤醒 zonelist 中各 zone 的 kswapd：按分配 GFP 与 order 计算 zone 索引，必要时调用 __next_zones_zonelist 并逐个 wakeup_kswapd。
 // 名称：wake_all_kswapds
 // 地址：0xc0465d50
 // 组件：Linux

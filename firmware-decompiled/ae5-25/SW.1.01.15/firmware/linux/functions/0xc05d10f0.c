@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 gadget_config_name configfs 对象：kfree 配置名称字符串，摘除链表节点并释放结构体。
 // 名称：gadget_config_name_attr_release
 // 地址：0xc05d10f0
 // 组件：Linux

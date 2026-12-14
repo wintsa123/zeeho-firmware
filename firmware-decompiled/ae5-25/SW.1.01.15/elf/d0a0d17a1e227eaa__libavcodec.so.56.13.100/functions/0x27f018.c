@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_malloc、av_log、av_frame_new_side_data、memcpy、av_freep，使用字符串 "Adding %d MVs info to frame %d "，并访问全局量 DAT_004a8250，根据条件分支处理。
 // 名称：FUN_0027f018
 // 地址：0x27f018
 // 组件：libavcodec.so.56.13.100

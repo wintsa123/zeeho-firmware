@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2c7c、FUN_003a2c94。
+// 功能：从 MakeRequest（39837c）回调捕获区取出上下文指针，组合 3a2c7c 与 3a2c94 访问。
 // 名称：FUN_003a20c0
 // 地址：0x3a20c0
 // 组件：libaws-cpp-sdk-core.so

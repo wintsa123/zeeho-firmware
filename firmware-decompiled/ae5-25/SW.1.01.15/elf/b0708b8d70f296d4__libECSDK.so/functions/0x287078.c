@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 std::wostream::TEMPNAMEPLACEHOLDERVALUE、_M_insert<long>，根据条件分支处理。
 // 名称：operator<<
 // 地址：0x287078
 // 组件：libECSDK.so

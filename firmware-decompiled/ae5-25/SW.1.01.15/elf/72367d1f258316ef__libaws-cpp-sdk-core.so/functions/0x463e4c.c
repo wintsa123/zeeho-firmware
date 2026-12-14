@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：触发 socket 连接失败回调并调用错误处理分支
 // 名称：FUN_00463e4c
 // 地址：0x463e4c
 // 组件：libaws-cpp-sdk-core.so

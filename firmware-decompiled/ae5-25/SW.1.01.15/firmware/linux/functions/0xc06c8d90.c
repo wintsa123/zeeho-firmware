@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的映射路径（dma_noop_map_sg），调用 software_udf、sg_next。
+// 功能：no-op 直接映射 DMA 的 scatter-gather 映射：遍历 sg 表各条目，检查 page 非空(否则触发 udf)，按 ((page-PAGE_OFFSET)>>5)*4096 + offset 计算 dma_address 并写回，计数后返回条目数。
 // 名称：dma_noop_map_sg
 // 地址：0xc06c8d90
 // 组件：Linux

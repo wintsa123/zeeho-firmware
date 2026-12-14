@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_term、_M_insert_dummy 的调用。
+// 功能：实现 _M_alternative：处理相关业务逻辑；调用 _M_term、_M_insert_dummy、_StateSeq、push、_M_pop，根据条件分支处理，返回处理结果。
 // 名称：_M_alternative
 // 地址：0x232316
 // 组件：libalibabacloud-oss-cpp-sdk.so

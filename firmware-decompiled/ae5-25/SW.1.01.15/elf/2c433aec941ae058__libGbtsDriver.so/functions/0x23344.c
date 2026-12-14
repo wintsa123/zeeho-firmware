@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_goc_random、write 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、get_goc_random、write、driver_get_log_level、close，使用字符串 "[GOC-E] toaddr file write : %d,written:%d %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00023344
 // 地址：0x23344
 // 组件：libGbtsDriver.so

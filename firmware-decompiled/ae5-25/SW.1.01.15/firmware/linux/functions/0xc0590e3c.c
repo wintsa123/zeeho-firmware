@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_fsync、blk_mq_freeze_queue 的调用。
+// 功能：根据 backing 文件的对齐/块大小、队列限制与当前配置决定是否启用直接 IO，冻结队列后更新 lo_flags 的 DIRECT_IO 位。
 // 名称：__loop_update_dio
 // 地址：0xc0590e3c
 // 组件：Linux

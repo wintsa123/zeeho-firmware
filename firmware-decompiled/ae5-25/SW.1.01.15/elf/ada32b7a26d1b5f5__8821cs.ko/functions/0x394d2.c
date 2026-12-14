@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、mutex_unlock 的调用。
+// 功能：实现 sitesurvey_set_offch_state：设置、写入或发送数据；调用 mutex_lock_interruptible、mutex_unlock，按多分支选择处理路径，读写参数对象字段。
 // 名称：sitesurvey_set_offch_state
 // 地址：0x394d2
 // 组件：8821cs.ko

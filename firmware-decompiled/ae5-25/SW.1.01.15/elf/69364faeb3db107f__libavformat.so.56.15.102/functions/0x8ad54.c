@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_new_packet 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 av_log、av_new_packet、memcpy、settings、av_freep，使用字符串 "Not enough data to return "，并访问全局量 LAB_0008af62，根据条件分支处理。
 // 名称：FUN_0008ad54
 // 地址：0x8ad54
 // 组件：libavformat.so.56.15.102

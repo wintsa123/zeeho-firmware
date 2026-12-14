@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_close 的调用。
+// 功能：实现 avio_closep：处理相关业务逻辑；调用 avio_close，读写参数对象字段。
 // 名称：avio_closep
 // 地址：0x2f494
 // 组件：libavformat.so.56.15.102

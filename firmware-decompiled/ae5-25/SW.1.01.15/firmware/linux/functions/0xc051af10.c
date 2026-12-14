@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的归还路径（__blk_put_request），调用 blk_mq_free_request、elv_completed_request、warn_slowpath_null。
+// 功能：归还请求到分配器：处理运行时电源引用，MQ 请求释放标签和请求，legacy 请求清 tag、归还 mempool 元素，并更新队列空闲计数与 cgroup 引用。
 // 名称：__blk_put_request
 // 地址：0xc051af10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Iter_equals_val 的调用。
+// 功能：构造按单个字符值比较的查找谓词，保存待匹配字符供 std::find_if 系列算法使用。
 // 名称：__iter_equals_val<char_const>
 // 地址：0x3bdd4e
 // 组件：libaws-cpp-sdk-core.so

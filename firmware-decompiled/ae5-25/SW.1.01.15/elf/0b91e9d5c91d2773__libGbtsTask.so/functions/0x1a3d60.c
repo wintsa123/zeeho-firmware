@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、returnAclConnectionElement 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrBtBdAddrEq、dm_hci_sniff_sub_rate、__stack_chk_fail，操作全局量 LAB_001a3f0a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001a3d60
 // 地址：0x1a3d60
 // 组件：libGbtsTask.so

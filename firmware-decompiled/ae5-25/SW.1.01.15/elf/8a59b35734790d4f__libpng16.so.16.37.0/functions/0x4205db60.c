@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_malloc、png_calloc 的调用。
+// 功能：实现 png_set_quantize：设置、写入或发送数据；调用 FUN_4205d740、png_malloc、png_calloc、png_malloc_warn、png_free，操作全局量 LAB_4205e15c、LAB_4205dfdc，根据条件分支处理，包含循环遍历。
 // 名称：png_set_quantize
 // 地址：0x4205db60
 // 组件：libpng16.so.16.37.0

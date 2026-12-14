@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、lookup_mountpoint 的调用。
+// 功能：分离 dentry 下的所有挂载：持 namespace_sem 写锁查找对应 mountpoint，循环处理其挂载链——可直接卸载的调用 umount_tree(mnt,4)，否则摘链移入延迟清理列表并 unhash，最后 put_mountpoint 释放并解锁
 // 名称：__detach_mounts
 // 地址：0xc04a63c0
 // 组件：Linux

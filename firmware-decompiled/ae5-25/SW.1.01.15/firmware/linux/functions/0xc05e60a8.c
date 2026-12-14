@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的设置路径（input_set_capability），调用 input_alloc_absinfo、dump_stack。
+// 功能：设置设备事件能力位：按 EV_KEY/EV_ABS 等类型设置相应能力位图，非法类型打印并 dump_stack。
 // 名称：input_set_capability
 // 地址：0xc05e60a8
 // 组件：Linux

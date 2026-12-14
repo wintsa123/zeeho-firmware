@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：kernfs_node 引用计数递减与释放：计数归零时检查 active_ref 是否残留并 warn_slowpath_fmt；释放符号链接目标、名字、iattrs 及其 xattr 链，ida_simple_remove 回收 ino，归还 slab；若父节点引用计数也归零则级联释放，根节点归零时销毁 ida。
 // 名称：kernfs_put
 // 地址：0xc04cc8c0
 // 组件：Linux

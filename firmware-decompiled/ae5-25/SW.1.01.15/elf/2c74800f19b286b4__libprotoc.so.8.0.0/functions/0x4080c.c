@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClassName_abi_cxx11_、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateGetEnumDescriptorSpecializations：查询、读取或获取所需数据；调用 google::protobuf::compiler::cpp::EnumGenerator::GenerateGetEnumDescriptorSpecializations、ClassName_abi_cxx11_、google::protobuf::io::Printer::Print、GetEnumDescriptor< $classname$>、$classname$_descri…
 // 名称：GenerateGetEnumDescriptorSpecializations
 // 地址：0x4080c
 // 组件：libprotoc.so.8.0.0

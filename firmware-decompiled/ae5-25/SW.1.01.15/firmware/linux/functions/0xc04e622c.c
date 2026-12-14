@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：更新 inode 写入后大小：递增 FUSE 属性版本，若新的结束偏移超过当前 i_size 则更新 +0x30/+0x34，返回是否扩展。
 // 名称：fuse_write_update_size
 // 地址：0xc04e622c
 // 组件：Linux

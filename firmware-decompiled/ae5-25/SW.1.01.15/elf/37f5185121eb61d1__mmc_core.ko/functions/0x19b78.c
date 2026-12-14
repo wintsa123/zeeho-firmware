@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devm_gpiod_get_index、gpiod_set_debounce 的调用。
+// 功能：实现 mmc_gpiod_request_ro：处理相关业务逻辑；调用 devm_gpiod_get_index、gpiod_set_debounce、gpiod_is_active_low，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_gpiod_request_ro
 // 地址：0x19b78
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__kmalloc 的调用。
+// 功能：设置 RSS 重定向表：校验 indir_size 与驱动能力，拷贝用户数组并通过 ethtool_copy_validate_indir 校验索引后调用驱动 set_rxfh_indir。
 // 名称：ethtool_set_rxfh_indir
 // 地址：0xc062b6d4
 // 组件：Linux

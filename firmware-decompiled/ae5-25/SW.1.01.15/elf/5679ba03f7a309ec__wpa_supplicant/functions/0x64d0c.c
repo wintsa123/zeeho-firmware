@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020a34、FUN_00064c90。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_00064c90，使用字符串 "Interworking: Search for match with home SP F…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00064d0c
 // 地址：0x64d0c
 // 组件：wpa_supplicant

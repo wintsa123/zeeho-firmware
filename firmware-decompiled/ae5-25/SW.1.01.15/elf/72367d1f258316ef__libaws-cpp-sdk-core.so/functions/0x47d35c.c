@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：初始化 RSA-PSS 公私钥操作函数表
 // 名称：FUN_0047d35c
 // 地址：0x47d35c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的初始化路径（fb_init_device），调用 device_create_file、device_remove_file。
+// 功能：初始化帧缓冲 sysfs 设备属性：把 fb_info 写入 device 私有数据（device+0x4c），置位 fb_info 标志（+0x22c bit0）；循环对从 DAT_c081d508 开始的 12 组属性调用 device_create_file 创建文件，任一失败时倒序 device_remove_file 撤销已创建的属性、清除标志位并返回 0；全部成功返回 0。
 // 名称：fb_init_device
 // 地址：0xc054be14
 // 组件：Linux

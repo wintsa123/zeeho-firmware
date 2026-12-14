@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x50 处的操作。
+// 功能：实现 GL_QueueFlush：复制、移动或整理数据；调用 pthread_mutex_lock、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：GL_QueueFlush
 // 地址：0x12ff8
 // 组件：libbt_gsl.so

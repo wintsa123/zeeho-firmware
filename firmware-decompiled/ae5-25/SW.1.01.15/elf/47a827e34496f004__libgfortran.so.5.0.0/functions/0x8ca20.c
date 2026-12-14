@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_fgetc 的调用。
+// 功能：实现 _gfortran_fget_i2_sub：处理相关业务逻辑；调用 _gfortran_fgetc，操作全局量 DAT_000afbec，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_fget_i2_sub
 // 地址：0x8ca20
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x1054 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001c8f8、FUN_000204c8、FUN_0001e05c、FUN_0001c94a、FUN_00039438，使用字符串 "DPP: Remove reconfigured network profile"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00039a98
 // 地址：0x39a98
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418b9870、FUN_418a9454、FUN_4187390c、FUN_418a7724、FUN_41873c7a，使用字符串 "QMacStyle"，并访问全局量 LAB_418b845a，根据条件分支处理。
 // 名称：FUN_418b83d4
 // 地址：0x418b83d4
 // 组件：libQt5Widgets.so.5.3.2

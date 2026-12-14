@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、SSL_is_init_finished 的调用。
+// 功能：实现 SSL_verify_client_post_handshake：检查条件或比较数据并返回判断结果；调用 ERR_put_error、SSL_is_init_finished、FUN_0004c048、FUN_000428e0，使用字符串 "ssl/ssl_lib.c"，按多分支选择处理路径，读写参数对象字段。
 // 名称：SSL_verify_client_post_handshake
 // 地址：0x37bc0
 // 组件：libssl.so.1.1

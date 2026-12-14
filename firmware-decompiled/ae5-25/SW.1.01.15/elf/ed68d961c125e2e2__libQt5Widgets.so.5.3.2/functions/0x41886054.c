@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 create、QWidgetPrivate::lower_sys 的调用。
+// 功能：实现 lower：处理相关业务逻辑；调用 QWidget::lower、FUN_4188ac06、FUN_4188ac50、FUN_4188ad38、FUN_418739be，根据条件分支处理，返回处理结果。
 // 名称：lower
 // 地址：0x41886054
 // 组件：libQt5Widgets.so.5.3.2

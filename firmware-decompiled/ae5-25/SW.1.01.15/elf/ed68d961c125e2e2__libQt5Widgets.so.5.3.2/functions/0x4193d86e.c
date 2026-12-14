@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 viewIndex、QHeaderView::count 的调用。
+// 功能：实现 adjustViewOptionsForIndex：处理相关业务逻辑；调用 QTreeViewPrivate::adjustViewOptionsForIndex、viewIndex、QHeaderView::count、QHeaderView::visualIndex、calcLogicalIndices，操作全局量 LAB_4193d958，根据条件分支处理，包含循环遍历。
 // 名称：adjustViewOptionsForIndex
 // 地址：0x4193d86e
 // 组件：libQt5Widgets.so.5.3.2

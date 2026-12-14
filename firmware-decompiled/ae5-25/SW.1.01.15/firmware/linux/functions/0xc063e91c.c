@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__get_free_pages 的调用。
+// 功能：分配 qdisc 类散列表桶数组：元素数不超过 1024 时用 kmalloc 分配，否则按所需页数用 get_free_pages 分配，并清零全部桶指针。
 // 名称：qdisc_class_hash_alloc
 // 地址：0xc063e91c
 // 组件：Linux

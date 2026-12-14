@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、strcmp 的调用。
+// 功能：注销调速器：加锁在全局调速器链表中查找并摘除指定调速器，引用计数归零后释放。
 // 名称：cpufreq_unregister_governor
 // 地址：0xc05f1484
 // 组件：Linux

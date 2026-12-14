@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x18c 处的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、free、FUN_00025314、FUN_00020888，使用字符串 "TDLS: No HE capabilities received"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003dca4
 // 地址：0x3dca4
 // 组件：wpa_supplicant

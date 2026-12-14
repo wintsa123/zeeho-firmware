@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销 UDC：持全局锁查找对应 udc 节点并从链表摘除，若已绑定驱动则解绑，再发送 KOBJ_REMOVE uevent 并注销设备。
 // 名称：usb_del_gadget_udc
 // 地址：0xc05d33f8
 // 组件：Linux

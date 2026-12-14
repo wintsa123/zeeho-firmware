@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004c884、SBORROW4、CARRY4、FUN_0008f5cc、FUN_0009d060，使用字符串 "arithmetic syntax error"，并访问全局量 LAB_0004c8fc，根据条件分支处理。
 // 名称：FUN_0004c8e8
 // 地址：0x4c8e8
 // 组件：busybox

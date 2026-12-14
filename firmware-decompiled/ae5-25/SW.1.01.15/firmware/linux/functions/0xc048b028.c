@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_block_constprop_0、mmiocpy 的调用。
+// 功能：SLUB 快速释放路径：把对象放入 per-CPU freelist，数组已满时批量 flush 到 node partial 链表并销毁空 slab
 // 名称：___cache_free
 // 地址：0xc048b028
 // 组件：Linux

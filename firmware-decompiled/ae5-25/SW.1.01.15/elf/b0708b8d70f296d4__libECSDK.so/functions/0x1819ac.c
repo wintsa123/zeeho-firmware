@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedFixedToFloat、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00181924、VectorSignedFixedToFloat、VectorSignedToFloat，根据条件分支处理，返回处理结果。
 // 名称：FUN_001819ac
 // 地址：0x1819ac
 // 组件：libECSDK.so

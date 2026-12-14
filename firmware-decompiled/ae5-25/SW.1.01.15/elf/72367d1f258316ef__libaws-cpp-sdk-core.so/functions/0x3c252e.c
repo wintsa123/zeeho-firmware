@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：销毁并回收 NoopMonotonicCounter 对象，非空时析构后 Free。
 // 名称：Delete<smithy::components::tracing::NoopMonotonicCounter>
 // 地址：0x3c252e
 // 组件：libaws-cpp-sdk-core.so

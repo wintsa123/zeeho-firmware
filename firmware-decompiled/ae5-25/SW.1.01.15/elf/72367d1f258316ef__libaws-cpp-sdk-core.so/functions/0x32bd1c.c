@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：以 content-type 为键调用响应头读取虚方法并返回其值字符串
 // 名称：GetContentType[abi:cxx11]
 // 地址：0x32bd1c
 // 组件：libaws-cpp-sdk-core.so

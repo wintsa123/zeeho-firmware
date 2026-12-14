@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4155cc6c、FUN_4155ce50。
+// 功能：实现 insert：设置、写入或发送数据；调用 QProcessEnvironment::insert、FUN_4155cc6c、FUN_4155ce50、FUN_414d5462、FUN_4155d042，返回处理结果。
 // 名称：insert
 // 地址：0x4155b886
 // 组件：libQt5Core.so.5.3.2

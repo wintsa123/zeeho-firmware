@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的添加路径（i2c_mux_add_adapter），调用 dev_err、kmem_cache_alloc、i2c_add_adapter。
+// 功能：为 mux 通道注册子适配器：检查通道数上限，分配 i2c_adapter 并设置 mux 回调，命名 i2c-%d-mux 并加入 I2C 核心，创建 sysfs 链接。
 // 名称：i2c_mux_add_adapter
 // 地址：0xc05edf18
 // 组件：Linux

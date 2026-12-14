@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 final 的调用。
+// 功能：实现 digest：处理相关业务逻辑；调用 MD5::digest、final，根据条件分支处理，返回处理结果。
 // 名称：digest
 // 地址：0x1948a8
 // 组件：libECSDK.so

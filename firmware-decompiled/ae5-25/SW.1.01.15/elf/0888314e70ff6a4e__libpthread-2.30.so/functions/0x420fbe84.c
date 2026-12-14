@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 pthread_barrier_destroy：清理、释放相关资源或注销对象；调用 FUN_420ffefc、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_420ffc30，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 LAB_420fbebe，根据条件分支处理。
 // 名称：pthread_barrier_destroy
 // 地址：0x420fbe84
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init_node、klist_next 的调用。
+// 功能：在总线上按匹配回调查找设备：找到后增加设备引用计数并返回，未找到返回 NULL。
 // 名称：bus_find_device
 // 地址：0xc0584938
 // 组件：Linux

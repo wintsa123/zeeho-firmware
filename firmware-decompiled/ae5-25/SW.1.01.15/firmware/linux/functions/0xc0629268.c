@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：调整设备混合模式计数：按 inc 正负增减 dev->promiscuity，在计数跨 0 时置位/清除 IFF_PROMISC，通知驱动 rx_mode，并可选择触发 flags 通知。
 // 名称：__dev_set_promiscuity
 // 地址：0xc0629268
 // 组件：Linux

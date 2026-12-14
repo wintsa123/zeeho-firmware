@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：获取各类字符串集名称：按类型统计数量并分配 32 字节/项缓冲，调用驱动 get_strings；测试与哈希类型在驱动无名称时使用内置名称（tx-scatter-gather、toeplitz、Unspec），最后拷回用户。
 // 名称：ethtool_get_strings
 // 地址：0xc062bcec
 // 组件：Linux

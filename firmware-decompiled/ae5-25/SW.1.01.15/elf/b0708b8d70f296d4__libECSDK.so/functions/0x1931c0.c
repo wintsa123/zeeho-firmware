@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：实现 listen：初始化、分配或创建对象并建立所需关联；调用 CarbitECSDK::SockUtil::listen、socket、__errno_location、strerror、ecLog，使用字符串 "ERROR"，根据条件分支处理，返回处理结果。
 // 名称：listen
 // 地址：0x1931c0
 // 组件：libECSDK.so

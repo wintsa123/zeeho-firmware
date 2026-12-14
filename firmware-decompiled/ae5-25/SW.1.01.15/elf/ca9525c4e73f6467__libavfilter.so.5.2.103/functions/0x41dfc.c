@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strspn、avfilter_free 的调用。
+// 功能：实现 avfilter_graph_parse2：解析输入并执行相应处理流程；调用 strspn、FUN_00041778、avfilter_free、av_freep、avfilter_inout_free，使用字符串 " \t"，并访问全局量 LAB_00041ee8，根据条件分支处理。
 // 名称：avfilter_graph_parse2
 // 地址：0x41dfc
 // 组件：libavfilter.so.5.2.103

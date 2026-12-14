@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ffurl_read_complete、strerror 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ffurl_read_complete、strerror、av_log、d、large，使用字符串 "Error reading packet header: %d (%s) "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000564bc
 // 地址：0x564bc
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_match_token、_M_disjunction 的调用。
+// 功能：实现 _M_assertion：处理相关业务逻辑；调用 _M_match_token、_M_disjunction、__throw_regex_error、_M_pop、_M_insert_accept，根据条件分支处理，返回处理结果。
 // 名称：_M_assertion
 // 地址：0x234910
 // 组件：libalibabacloud-oss-cpp-sdk.so

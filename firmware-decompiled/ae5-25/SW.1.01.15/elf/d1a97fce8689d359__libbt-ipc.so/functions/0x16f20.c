@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 功能：实现 black_list_clear_by_addr：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、pthread_mutex_unlock、is_log_enable、get_log_level、__android_log_print，使用字符串 "goc-ipc"，并访问全局量 DAT_0003e488，根据条件分支处理。
 // 名称：black_list_clear_by_addr
 // 地址：0x16f20
 // 组件：libbt-ipc.so

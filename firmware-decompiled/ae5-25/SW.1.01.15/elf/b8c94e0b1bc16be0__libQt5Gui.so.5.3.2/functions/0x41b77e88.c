@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。
+// 功能：实现 key：处理相关业务逻辑；调用 QPageSize::key、strlen、QString::fromUtf8_helper，操作全局量 DAT_41bef388，根据条件分支处理，返回处理结果。
 // 名称：key
 // 地址：0x41b77e88
 // 组件：libQt5Gui.so.5.3.2

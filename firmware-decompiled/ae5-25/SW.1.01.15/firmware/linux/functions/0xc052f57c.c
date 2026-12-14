@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：IDR 非内联慢路径查找：根据 ID 沿 radix 树层逐级读取指针
 // 名称：idr_find_slowpath
 // 地址：0xc052f57c
 // 组件：Linux

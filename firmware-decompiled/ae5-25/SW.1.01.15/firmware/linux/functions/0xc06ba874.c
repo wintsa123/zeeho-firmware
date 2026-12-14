@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_csk_route_socket、ip6_xmit 的调用。
+// 功能：IPv6 TCP发送：查或刷新路由后调用ip6_xmit发出skb，失败kfree_skb返回错误。
 // 名称：inet6_csk_xmit
 // 地址：0xc06ba874
 // 组件：Linux

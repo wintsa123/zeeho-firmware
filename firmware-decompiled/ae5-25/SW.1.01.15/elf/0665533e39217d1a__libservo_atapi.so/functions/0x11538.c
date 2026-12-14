@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atapiInitRequest、ioctl 的调用。
+// 功能：实现 atapiTestUnitReady：检查条件或比较数据并返回判断结果；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。
 // 名称：atapiTestUnitReady
 // 地址：0x11538
 // 组件：libservo_atapi.so

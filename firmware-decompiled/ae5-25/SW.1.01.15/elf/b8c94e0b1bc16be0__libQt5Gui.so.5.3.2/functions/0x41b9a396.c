@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 translate 的调用。
+// 功能：实现 translated：处理相关业务逻辑；调用 QPolygonF::translated、FUN_41ad9c76、translate，返回处理结果。
 // 名称：translated
 // 地址：0x41b9a396
 // 组件：libQt5Gui.so.5.3.2

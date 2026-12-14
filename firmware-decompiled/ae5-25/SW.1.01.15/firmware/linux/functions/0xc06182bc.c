@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：回收 socket 内存记账：从协议内存计数中减去页数，并减少 sk_forward_alloc，满足阈值时清除内存压力标志。
 // 名称：__sk_mem_reclaim
 // 地址：0xc06182bc
 // 组件：Linux

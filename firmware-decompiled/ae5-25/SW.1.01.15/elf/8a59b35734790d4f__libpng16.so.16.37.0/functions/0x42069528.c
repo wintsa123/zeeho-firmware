@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_write_chunk_data 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42065d3c、png_error、png_write_chunk_data、png_write_chunk_end、strlen，使用字符串 "tEXt: invalid keyword"，并访问全局量 LAB_4206957a，根据条件分支处理。
 // 名称：FUN_42069528
 // 地址：0x42069528
 // 组件：libpng16.so.16.37.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_next_socket_constprop_0 的调用。
+// 功能：seq_file 起始回调：按位置定位 unix socket 表项并返回起始 socket。
 // 名称：unix_seq_start
 // 地址：0xc0696680
 // 组件：Linux

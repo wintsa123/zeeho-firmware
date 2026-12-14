@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat、QTextBlock::position 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b2ff10、FUN_41b31004、FUN_41b2e5f8、FUN_41b1da8e、FUN_41b1d890，操作全局量 LAB_41b2fa64、LAB_41b2fac2，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_41b2fa40
 // 地址：0x41b2fa40
 // 组件：libQt5Gui.so.5.3.2

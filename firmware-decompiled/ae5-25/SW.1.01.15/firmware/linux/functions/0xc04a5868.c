@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：尝试为 mount 克隆获取写权限：若 mount 非只读且 sb 非只读则递增 mnt_writers 返回 0，否则返回 -EROFS；是 mnt_want_write 的快速路径之一。
 // 名称：mnt_clone_write
 // 地址：0xc04a5868
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：查询对端是否支持 AVRCP 1.4 Browsing 通道，返回结果字节。
 // 名称：BTAudioIMPL_isAvrcp14BrowsingChanelSupported
 // 地址：0x36b88
 // 组件：libbluetoothmodule.so

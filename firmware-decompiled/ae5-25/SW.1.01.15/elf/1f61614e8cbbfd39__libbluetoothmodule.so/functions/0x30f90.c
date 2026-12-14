@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取 EE 电话地址：打印日志后从 this+200 与 this+0xcc 取 4+2 字节，通过 sret 返回 BtAddr。
 // 名称：getEcPhoneAddress
 // 地址：0x30f90
 // 组件：libbluetoothmodule.so

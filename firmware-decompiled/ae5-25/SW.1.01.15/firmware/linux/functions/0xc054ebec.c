@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar2 != 0。
+// 功能：查询 clk_hw 是否处于 prepared 状态：若 ops 提供 is_prepared 回调则调用，否则回退判断 prepare_count 是否为 0
 // 名称：clk_hw_is_prepared
 // 地址：0xc054ebec
 // 组件：Linux

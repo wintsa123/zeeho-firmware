@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error 的调用。
+// 功能：实现 _gfortran_unpack1：处理相关业务逻辑；调用 FUN_000a23d8、_gfortran_runtime_error、FUN_000229a8、FUN_000a2130，使用字符串 "Funny sized logical array"，并访问全局量 DAT_000c49cc，按多分支选择处理路径。
 // 名称：_gfortran_unpack1
 // 地址：0xa2444
 // 组件：libgfortran.so.5.0.0

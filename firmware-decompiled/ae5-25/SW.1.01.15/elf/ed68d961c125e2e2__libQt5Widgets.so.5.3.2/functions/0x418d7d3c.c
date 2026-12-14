@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::raise、QWidget::setGeometry 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418dc26c、FUN_418dc276、FUN_418d7166、FUN_418d73c8、FUN_418d7088，操作全局量 LAB_418d7e7e、LAB_418d7de8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418d7d3c
 // 地址：0x418d7d3c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrGeneralExceptionWithInfo 的调用。
+// 功能：实现 CsrBtPacAppHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrGeneralExceptionWithInfo、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "CSR_BT_PAC_APP"，并访问全局量 LAB_001379da，按多分支选择处理路径。
 // 名称：CsrBtPacAppHandler
 // 地址：0x137974
 // 组件：libGbtsTask.so

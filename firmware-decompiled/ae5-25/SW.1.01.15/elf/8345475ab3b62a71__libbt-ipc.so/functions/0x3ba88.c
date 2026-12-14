@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iap_send_data_packet、cmdGetParameterLen 的调用。
+// 功能：iAP 发送数据命令：校验 iAP 使能位，解析十进制长度（1..0xfec）与数据指针后调用 iap_send_data_packet；无参数时发送空包。
 // 名称：FUN_0003ba88
 // 地址：0x3ba88
 // 组件：libbt-ipc.so

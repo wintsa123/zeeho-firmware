@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、mode_string 的调用。
+// 功能：sysfs 属性 mode 的 store 回调：清零临时 var 后遍历 fb_info->modelist，对每个模式用 mode_string 格式化并与用户输入比较（按输入长度截断匹配）；匹配到后复制当前 var 并用 fb_videomode_to_var 填入该模式，再调用 activate 强制应用，成功则把当前模式指针记入 fb_info+0x21c 并返回写入字节数 count；未找到返回 -EINVAL。
 // 名称：store_mode
 // 地址：0xc054bd24
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、coprocessor_movefromRt 的调用。
+// 功能：实现 _IO_wfile_seekoff：处理相关业务逻辑；调用 FUN_41dbf290、FUN_41dbd1a0、malloc、FUN_41dbd098、free，操作全局量 LAB_41dbc7a4、LAB_41dbc562，根据条件分支处理，读写参数对象字段。
 // 名称：_IO_wfile_seekoff
 // 地址：0x41dbc380
 // 组件：libc-2.30.so

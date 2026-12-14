@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::split 的调用。
+// 功能：实现 windowsIdToIanaIds：处理相关业务逻辑；调用 QTimeZonePrivate::windowsIdToIanaIds、FUN_415161c2、FUN_415160fc、QByteArray::split、FUN_414d7bbc，操作全局量 DAT_4164b6f4、DAT_4164b6f8，根据条件分支处理，包含循环遍历。
 // 名称：windowsIdToIanaIds
 // 地址：0x415168dc
 // 组件：libQt5Core.so.5.3.2

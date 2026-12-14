@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：DefaultBearerTokenProviderChain 的 GetAWSBearerToken 实现：获取当前 bearer token；缓存为空或临近过期时刷新并返回包含令牌与过期时间的对象。
 // 名称：GetAWSBearerToken
 // 地址：0x370c66
 // 组件：libaws-cpp-sdk-core.so

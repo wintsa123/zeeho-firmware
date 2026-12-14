@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：根据 dev_t 格式化块设备名：能查到 gendisk 时使用 disk_name，否则输出 "unknown-block(%u,%u)"。
 // 名称：__bdevname
 // 地址：0xc05260d8
 // 组件：Linux

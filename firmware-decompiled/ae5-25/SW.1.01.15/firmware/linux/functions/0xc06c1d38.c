@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 packet_do_bind 的调用。
+// 功能：处理 AF_PACKET 套接字的 sockaddr_pkt（设备名式）绑定：地址长度必须为16字节，否则返回-EINVAL；把请求中的14字节设备名拷入本地 sockaddr_pkt 结构后调用 packet_do_bind(sk, name, ifindex=0, sk->num) 完成绑定。
 // 名称：packet_bind_spkt
 // 地址：0xc06c1d38
 // 组件：Linux

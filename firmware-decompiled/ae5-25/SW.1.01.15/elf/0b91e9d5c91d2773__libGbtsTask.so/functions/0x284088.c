@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_free_upstream_primitive、sdp_free_downstream_primitive 的调用。
+// 功能：实现 sdp_free_primitive：清理、释放相关资源或注销对象；调用 block、sdp_free_upstream_primitive、sdp_free_downstream_primitive、CsrPmemFree，根据条件分支处理。
 // 名称：sdp_free_primitive
 // 地址：0x284088
 // 组件：libGbtsTask.so

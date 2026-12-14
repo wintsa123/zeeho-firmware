@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_3 + 0x10 处的函数指针间接调用。
+// 功能：实现 spacing：处理相关业务逻辑；调用 QGridLayoutEngine::spacing，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：spacing
 // 地址：0x41bb2a80
 // 组件：libQt5Gui.so.5.3.2

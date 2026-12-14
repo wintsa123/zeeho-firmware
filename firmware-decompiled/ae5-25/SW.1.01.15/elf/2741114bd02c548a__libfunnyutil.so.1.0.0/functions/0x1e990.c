@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、spplfctrl::SPPlatformControl::GetInstance 的调用。
+// 功能：实现 fromCharToQstring：处理相关业务逻辑；调用 QFunnyMetaDataSession::fromCharToQstring、strlen、spplfctrl::SPPlatformControl::GetInstance、QString::QString、spplfctrl::SPPlatformControl::ReleaseInstance，使用字符串 "qfunnymetadatasession.cpp"，并访问全局量 LAB_0001ea24，根据条件分支处理。
 // 名称：fromCharToQstring
 // 地址：0x1e990
 // 组件：libfunnyutil.so.1.0.0

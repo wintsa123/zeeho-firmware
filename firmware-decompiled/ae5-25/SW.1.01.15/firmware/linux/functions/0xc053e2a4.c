@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：从用户空间读取字符串并解析为 unsigned long：先 arm_copy_from_user 复制最多 count 字节，再调用 _kstrtoul，返回解析错误码或 -EFAULT。
 // 名称：kstrtoul_from_user
 // 地址：0xc053e2a4
 // 组件：Linux

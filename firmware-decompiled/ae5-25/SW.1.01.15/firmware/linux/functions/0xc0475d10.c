@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：创建 percpu chunk：分配 chunk 结构与数据页，初始化位图并加入全局链表。
 // 名称：pcpu_create_chunk
 // 地址：0xc0475d10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dequeue_top_rt_rq、warn_slowpath_null 的调用。
+// 功能：从 RT 队列栈逐级出队：对每层调用 dequeue_top_rt_rq/__delist_rt_entity，更新位图与 rt_nr_running，并校验任务组深度与队列状态（含 kernel/sched/rt.c 告警）。
 // 名称：dequeue_rt_stack
 // 地址：0xc04389b0
 // 组件：Linux

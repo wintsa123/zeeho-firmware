@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：显示工作队列关联的 worker_pool 编号：遍历其 pwq 池列表，将池 id 拼接到输出缓冲并追加换行。
 // 名称：wq_pool_ids_show
 // 地址：0xc042b6e8
 // 组件：Linux

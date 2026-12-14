@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__kfifo_free 的调用。
+// 功能：关闭 HID debug events 文件：在关中断下释放 kfifo 与 hid_debug_list 结构。
 // 名称：hid_debug_events_release
 // 地址：0xc060c0e8
 // 组件：Linux

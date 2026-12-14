@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、QMessageLogger::debug 的调用。
+// 功能：DashTheme01::keyClickBack：返回键处理；读取 ConfigWord 配置，若配置位 0x2 为 0 且充电控件激活（this+0x6e0 链上 +0x28==0、+0x20==1）则仅输出 clickBack powerDown and chargeWidget 日志；否则在音乐页(状态6)且蓝牙状态为3时调用 Api_BtPhone::getAndSetBtPhoneFlag 并刷新工具栏，最后输出 keyClickBack end 日志。
 // 名称：keyClickBack
 // 地址：0xca4e0
 // 组件：libdashclustoractivity.so

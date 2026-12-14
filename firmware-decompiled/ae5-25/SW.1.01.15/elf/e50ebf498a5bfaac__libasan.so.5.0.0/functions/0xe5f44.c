@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigaltstack、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sigaltstack、VectorShiftRight、FUN_000ed6e4、FUN_000e538c，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，根据条件分支处理。
 // 名称：FUN_000e5f44
 // 地址：0xe5f44
 // 组件：libasan.so.5.0.0

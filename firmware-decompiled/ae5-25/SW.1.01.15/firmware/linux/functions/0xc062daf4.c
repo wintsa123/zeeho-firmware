@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched 的调用。
+// 功能：清空硬件地址列表：遍历链表删除所有 netdev_hw_addr 项并以 RCU 延迟释放，最后把计数归零。
 // 名称：__hw_addr_flush
 // 地址：0xc062daf4
 // 组件：Linux

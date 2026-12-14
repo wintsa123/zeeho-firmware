@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00372704 是否为空。
+// 功能：实现 CRYPTO_lock：执行同步、等待或加解锁操作；调用 CRYPTO_get_dynlock_value、OpenSSLDie、sk_num、sk_value、sk_set，使用字符串 "cryptlib.c"，并访问全局量 DAT_00372704，根据条件分支处理。
 // 名称：CRYPTO_lock
 // 地址：0x1bde3c
 // 组件：libECSDK.so

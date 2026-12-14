@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：按算法类型和密钥/IV 参数从工厂注册表构造相应 SymmetricCipher 的 shared_ptr。
 // 名称：CreateImplementation
 // 地址：0x355512
 // 组件：libaws-cpp-sdk-core.so

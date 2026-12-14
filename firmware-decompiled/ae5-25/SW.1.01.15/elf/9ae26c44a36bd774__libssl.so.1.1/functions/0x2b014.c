@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_clear_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_clear_free，使用字符串 "ssl/s3_enc.c"，读写参数对象字段。
 // 名称：FUN_0002b014
 // 地址：0x2b014
 // 组件：libssl.so.1.1

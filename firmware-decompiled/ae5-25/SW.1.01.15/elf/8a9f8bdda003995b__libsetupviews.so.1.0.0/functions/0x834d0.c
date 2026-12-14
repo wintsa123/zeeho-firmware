@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_SetupDisplayForm::setupUi：构建显示设置界面：400x600 窗口、SpMaskBackground 面板、返回按钮 (05_prev 图标)、上一项/下一项按钮 (05_next)、减少/增加按钮 (06_less/06_add)、亮度标签与进度条及渐变样式，最后设属性并连接信号。
 // 名称：setupUi
 // 地址：0x834d0
 // 组件：libsetupviews.so.1.0.0

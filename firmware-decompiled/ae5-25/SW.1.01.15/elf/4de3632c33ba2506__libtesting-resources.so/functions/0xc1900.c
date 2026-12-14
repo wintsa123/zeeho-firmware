@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AssertionSuccess、FloatingPoint 的调用。
+// 功能：实现 EXPECT_DOUBLE_LE 断言：若 a<=b 直接成功，否则用 FloatingPoint<double>::AlmostEquals 做容差比较，失败时构造含 Expected/Actual 的 AssertionResult。
 // 名称：FloatingPointLE<double>
 // 地址：0xc1900
 // 组件：libtesting-resources.so

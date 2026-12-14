@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_mem_acquire 的调用。
+// 功能：初始化标准管道日志记录器：分配实现结构，按配置创建文件写入器、默认格式化器和后台通道，填写级别、分配器及内部对象指针，并绑定 owned vtable；任一分配或初始化失败则逆序清理已建组件并返回 -1。
 // 名称：aws_logger_init_standard
 // 地址：0x56968e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、snprintf 的调用。
+// 功能：按 cftype 的命名标志生成控制文件名：原样使用名称或按子系统前缀拼成 subsystem.name，并写入缓冲区。
 // 名称：cgroup_file_name
 // 地址：0xc045641c
 // 组件：Linux

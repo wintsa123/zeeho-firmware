@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_info、fopen 的调用。
+// 功能：实现 gal_config_read：查询、读取或获取所需数据；调用 direct_messages_info、fopen、direct_messages_error、fgets、strchr，使用字符串 "GAL/Config: the config file name is invalid. "，根据条件分支处理，包含循环遍历。
 // 名称：gal_config_read
 // 地址：0x177d4
 // 组件：libdirectfb_gal.so

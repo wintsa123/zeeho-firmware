@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：平台驱动 shutdown 包装：取平台设备所绑定驱动的 shutdown 回调，以 platform_device 起始指针调用。
 // 名称：platform_drv_shutdown
 // 地址：0xc058646c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：TypeParameterizedTestSuiteRegistry::RegisterTestSuite：在套件表中查找或插入对应 TypeParameterizedTestSuiteInfo。
 // 名称：RegisterTestSuite
 // 地址：0xa674e
 // 组件：libtesting-resources.so

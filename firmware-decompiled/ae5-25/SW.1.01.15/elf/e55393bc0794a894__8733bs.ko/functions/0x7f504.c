@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、printk 的调用。
+// 功能：实现 rtw_cfg80211_inform_bss：处理相关业务逻辑；调用 _rtw_zmalloc、printk、rtw_get_wapi_ie、rtw_ch2freq、__ieee80211_get_channel，使用字符串 "%s%sRTW: %s pbuf allocate failed !! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_inform_bss
 // 地址：0x7f504
 // 组件：8733bs.ko

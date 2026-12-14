@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_route_output_key_hash、dst_release 的调用。
+// 功能：IPv4 TCP 主动连接：校验地址与端口并自动绑定源地址，查输出路由；初始化目的地址、序号、接收窗口、时间戳和路由缓存，置 SYN_SENT 并调用 tcp_connect，失败时清理路由与状态。
 // 名称：tcp_v4_connect
 // 地址：0xc066b6d0
 // 组件：Linux

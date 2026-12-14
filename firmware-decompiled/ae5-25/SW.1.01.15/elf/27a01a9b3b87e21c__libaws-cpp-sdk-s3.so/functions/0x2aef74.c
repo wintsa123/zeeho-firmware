@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::_Sp_counted_base::_M_add_ref_copy。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001c7a98、FUN_002aef52、FUN_002aef22，根据条件分支处理。
 // 名称：FUN_002aef74
 // 地址：0x2aef74
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_last_error 的调用。
+// 功能：向 array_list 尾部追加元素；先取当前长度作为索引插入，失败时在列表为空时抛出错误码 0x1b。
 // 名称：FUN_00406276
 // 地址：0x406276
 // 组件：libaws-cpp-sdk-core.so

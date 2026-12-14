@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、std::__cxx11::string::_M_create 的调用。
+// 功能：上报环境状态事件（type 8），携带两个浮点值与一个整型值。
 // 名称：uploadEnvironmentStatus
 // 地址：0x578f0
 // 组件：libECSDKFramework.so

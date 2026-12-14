@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,OALVideoSink*>：初始化、分配或创建对象并建立所需关联；调用 std::allocator<VideoSinkCallbacks>, OALVideoSink*>、std::allocator<VideoSinkCallbacks>,OALVideoSink*>、shared_ptr<std::allocator<VideoSinkCallbacks>,…
 // 名称：allocate_shared<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,OALVideoSink*>
 // 地址：0x55926
 // 组件：libECSink.so

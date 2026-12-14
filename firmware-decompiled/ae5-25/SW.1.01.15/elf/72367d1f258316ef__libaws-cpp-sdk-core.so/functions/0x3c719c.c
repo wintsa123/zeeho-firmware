@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_h1 的调用。
+// 功能：计算 SsoSession 引用哈希表中字符串键的哈希值：通过 _M_hash 调用 std::hash<string>（含 _M_h1 分派常量）。
 // 名称：_M_hash_code
 // 地址：0x3c719c
 // 组件：libaws-cpp-sdk-core.so

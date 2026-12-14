@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,326 · 未确认 595 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
+正文 1,326 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
-建议从 0x371ac → 0x371b0 → 0x371cc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x37ac4 → 0x37e7c → 0x37eb4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -371,10 +371,10 @@
 | [0x36fb8](0x36fb8.c) | `spbt::BlueToothServerToApplicationEventHandler::findCallbackBpKey` | 通过过程链接表转发对 spbt::BlueToothServerToApplicationEventHandler::findCallbackBpKey 的调用。 | 已注释 | — |
 | [0x36fc4](0x36fc4.c) | `spbt::BlueToothCallBackHandle::getMicMuteStatus` | 通过过程链接表转发对 spbt::BlueToothCallBackHandle::getMicMuteStatus 的调用。 | 已注释 | — |
 | [0x36fd0](0x36fd0.c) | `spbt::ProfileConnectManager::getHandleByAddressAndIndex` | 通过过程链接表转发对 spbt::ProfileConnectManager::getHandleByAddressAndIndex 的调用。 | 已注释 | — |
-| [0x36ff0](0x36ff0.c) | `entry` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x37030](0x37030.c) | `_INIT_2` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x37070](0x37070.c) | `_INIT_3` | 功能未能确认；可见对 \_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x370a4](0x370a4.c) | `_INIT_4` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x36ff0](0x36ff0.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "com.sunplus.IBlueToothDataReceiver"，并访问全局量 DAT\_0006b7c0。 | 已确认（静态）、重点复核 | — |
+| [0x37030](0x37030.c) | `_INIT_2` | 实现 \_INIT\_2：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "com.sunplus.IBlueToothCallback"，并访问全局量 DAT\_0006b7c0。 | 已确认（静态）、重点复核 | — |
+| [0x37070](0x37070.c) | `_INIT_3` | 实现 \_INIT\_3：初始化全局对象并登记析构回调；调用 \_\_aeabi\_atexit，操作全局量 DAT\_0006ba88、DAT\_0006ba8c。 | 已确认（静态）、重点复核 | — |
+| [0x370a4](0x370a4.c) | `_INIT_4` | 实现 \_INIT\_4：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "com.sunplus.IBlueTooth"，并访问全局量 DAT\_0006b7c0。 | 已确认（静态）、重点复核 | — |
 | [0x370e4](0x370e4.c) | `FUN_000370e4` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x37108](0x37108.c) | `FUN_00037108` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x37134](0x37134.c) | `FUN_00037134` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -388,7 +388,7 @@
 | [0x371d8](0x371d8.c) | `android::BnInterface<spbt::IBlueToothDataReceiver>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x371e0](0x371e0.c) | `spbt::BnBlueToothDataReceiver::onTransact` | BnBlueToothDataReceiver：处理 Transact 事件。 | 已注释 | — |
 | [0x373b8](0x373b8.c) | `spbt::BnBlueToothDataReceiver::onTransact` | BnBlueToothDataReceiver：处理 Transact 事件。 | 已注释 | — |
-| [0x373c0](0x373c0.c) | `FUN_000373c0` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x373c0](0x373c0.c) | `FUN_000373c0` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x373f0](0x373f0.c) | `android::BnInterface<spbt::IBlueToothDataReceiver>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x37448](0x37448.c) | `android::BnInterface<spbt::IBlueToothDataReceiver>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x37450](0x37450.c) | `spbt::BpBlueToothDataReceiver::sendRfcommConnect` | BpBlueToothDataReceiver：发送 RfcommConnect。 | 已注释 | — |
@@ -423,7 +423,7 @@
 | [0x37a34](0x37a34.c) | `spbt::BpBlueToothDataReceiver::BpBlueToothDataReceiver` | 构造 BpBlueToothDataReceiver 对象。 | 已注释 | — |
 | [0x37a54](0x37a54.c) | `android::BpInterface<spbt::IBlueToothDataReceiver>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
 | [0x37aa8](0x37aa8.c) | `android::sp<android::IInterface>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x37ac4](0x37ac4.c) | `spbt::IBlueToothDataReceiver::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x37ac4](0x37ac4.c) | `spbt::IBlueToothDataReceiver::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 spbt::IBlueToothDataReceiver::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x37b8c](0x37b8c.c) | `android::sp<spbt::BlueToothDataReceiverItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x37ba8](0x37ba8.c) | `spbt::BnBlueToothDataReceiver::BnBlueToothDataReceiver` | 构造 BnBlueToothDataReceiver 对象。 | 已注释 | — |
 | [0x37cb0](0x37cb0.c) | `spbt::BnBlueToothDataReceiver::~BnBlueToothDataReceiver` | 析构 BnBlueToothDataReceiver 对象。 | 已注释 | — |
@@ -444,177 +444,177 @@
 | [0x37e08](0x37e08.c) | `android::BnInterface<spbt::IBlueTooth>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x37e0c](0x37e0c.c) | `spbt::BlueTooth::registerBTCallback` | BlueTooth：注册 BTCallback。 | 已注释 | — |
 | [0x37e44](0x37e44.c) | `spbt::BlueTooth::unregisterBTCallback` | BlueTooth：注销 BTCallback。 | 已注释 | — |
-| [0x37e7c](0x37e7c.c) | `spbt::BlueTooth::btSrv_startAutoConnectionAddr` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x37eb4](0x37eb4.c) | `spbt::BlueTooth::btSrv_setBondedDevice` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x37eec](0x37eec.c) | `spbt::BlueTooth::btSrv_enable_ex` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x37f24](0x37f24.c) | `spbt::BlueTooth::btSrv_isScoAudioOn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x37f5c](0x37f5c.c) | `spbt::BlueTooth::btSrv_isA2dpInOn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x37f94](0x37f94.c) | `spbt::BlueTooth::btSrv_isA2dpOutOn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x37fcc](0x37fcc.c) | `spbt::BlueTooth::btSrv_setPinReply` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38004](0x38004.c) | `spbt::BlueTooth::btSrv_setLocalPin` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3803c](0x3803c.c) | `spbt::BlueTooth::btSrv_getLocalPin` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38074](0x38074.c) | `spbt::BlueTooth::btSrv_setPairingConfirmation` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x380ac](0x380ac.c) | `spbt::BlueTooth::btSrv_setPairMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x380e4](0x380e4.c) | `spbt::BlueTooth::btSrv_userReset` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3811c](0x3811c.c) | `spbt::BlueTooth::btSrv_factoryReset` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38154](0x38154.c) | `spbt::BlueTooth::btSrv_setDutMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3818c](0x3818c.c) | `spbt::BlueTooth::btSrv_setLocalUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x381c4](0x381c4.c) | `spbt::BlueTooth::btSrv_getDeviceUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x381fc](0x381fc.c) | `spbt::BlueTooth::btSrv_getVersion` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38234](0x38234.c) | `spbt::BlueTooth::btSrv_regSdpRfcommUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3826c](0x3826c.c) | `spbt::BlueTooth::btSrv_unregSdpRfcommUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x382a4](0x382a4.c) | `spbt::BlueTooth::btSrv_getLocalOobData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x382dc](0x382dc.c) | `spbt::BlueTooth::btSrv_getPhoneCurrentTime` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38314](0x38314.c) | `spbt::BlueTooth::btSrv_GattregGattUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3834c](0x3834c.c) | `spbt::BlueTooth::btSrv_GattunregGattUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38384](0x38384.c) | `spbt::BlueTooth::btSrv_GattaddPrimaryService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x383bc](0x383bc.c) | `spbt::BlueTooth::btSrv_GattaddCharacService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x383f4](0x383f4.c) | `spbt::BlueTooth::btSrv_GattaddDescripService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3842c](0x3842c.c) | `spbt::BlueTooth::btSrv_GattaddAllService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38464](0x38464.c) | `spbt::BlueTooth::btSrv_GattWriteData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3849c](0x3849c.c) | `spbt::BlueTooth::btSrv_GattDisconnect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x384d4](0x384d4.c) | `spbt::BlueTooth::btSrv_GattSetEventMask` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3850c](0x3850c.c) | `spbt::BlueTooth::btSrvTest_txInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38544](0x38544.c) | `spbt::BlueTooth::btSrvTest_rxInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3857c](0x3857c.c) | `spbt::BlueTooth::btSrvTest_vcoInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x385b4](0x385b4.c) | `spbt::BlueTooth::btSrvTest_setHop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x385ec](0x385ec.c) | `spbt::BlueTooth::btSrvTest_setEdrType` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38624](0x38624.c) | `spbt::BlueTooth::btSrvTest_setTransMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3865c](0x3865c.c) | `spbt::BlueTooth::btSrvTest_setPattern` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38694](0x38694.c) | `spbt::BlueTooth::btSrvTest_sendPackagedCmd` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x386cc](0x386cc.c) | `spbt::BlueTooth::btSrvTest_setTxPackageType` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38704](0x38704.c) | `spbt::BlueTooth::btSrvTest_vcoSwitchHop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3873c](0x3873c.c) | `spbt::BlueTooth::btSrvTest_reset` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38774](0x38774.c) | `spbt::BlueTooth::btSrvTest_setTxPowerLeavel` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x387ac](0x387ac.c) | `spbt::BlueTooth::btSrvTest_pcInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x387e4](0x387e4.c) | `spbt::BlueTooth::btSrvTest_setPower` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3881c](0x3881c.c) | `spbt::BlueTooth::btSrvTest_micLoopback` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38854](0x38854.c) | `spbt::BlueTooth::btSrvTest_pcDeinit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3888c](0x3888c.c) | `spbt::BlueTooth::btPhoneMgr_isCallProgressing` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x388c4](0x388c4.c) | `spbt::BlueTooth::btPhoneMgr_isPhonebookDownloading` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x388fc](0x388fc.c) | `spbt::BlueTooth::btPhoneMgr_isHistoryDownloading` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38934](0x38934.c) | `spbt::BlueTooth::btPhoneMgr_getIncomingCallPhone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3896c](0x3896c.c) | `spbt::BlueTooth::btPhoneMgr_getOutgoingCallPhone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x389a4](0x389a4.c) | `spbt::BlueTooth::btPhoneMgr_getProgressCallPhone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x389dc](0x389dc.c) | `spbt::BlueTooth::btPhoneMgr_getIncomingCallNum` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38a14](0x38a14.c) | `spbt::BlueTooth::btPhoneMgr_getOutgoingCallNum` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38a4c](0x38a4c.c) | `spbt::BlueTooth::btPhoneMgr_allowHfpAudio` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38a84](0x38a84.c) | `spbt::BlueTooth::btPhoneMgr_disallowHfpAudio` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38abc](0x38abc.c) | `spbt::BlueTooth::btPhoneMgr_setRingtone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38af4](0x38af4.c) | `spbt::BlueTooth::btPhoneMgr_clearRingtone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38b2c](0x38b2c.c) | `spbt::BlueTooth::btPhoneMgr_setPlayRingtoneMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38b64](0x38b64.c) | `spbt::BlueTooth::btPhoneMgr_setSpkVol` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38b9c](0x38b9c.c) | `spbt::BlueTooth::btPhoneMgr_SendATCmd_ClCC` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38bd4](0x38bd4.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38c0c](0x38c0c.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getVRStatus` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38c44](0x38c44.c) | `spbt::BlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38c7c](0x38c7c.c) | `spbt::BlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38cb4](0x38cb4.c) | `spbt::BlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38cec](0x38cec.c) | `spbt::BlueTooth::btPhoneMgr_BTPhonebook_pullVcardList` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38d24](0x38d24.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_init` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38d5c](0x38d5c.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_deinit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38d94](0x38d94.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_connect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38dcc](0x38dcc.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_disconnect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38e04](0x38e04.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_getPhoneBook` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38e3c](0x38e3c.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_setFeature` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38e74](0x38e74.c) | `spbt::BlueTooth::btAudioMgr_allowAudioIn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38eac](0x38eac.c) | `spbt::BlueTooth::btAudioMgr_disallowAudioIn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38ee4](0x38ee4.c) | `spbt::BlueTooth::btAudioMgr_getAudioStatus` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38f1c](0x38f1c.c) | `spbt::BlueTooth::btAudioMgr_isDeviceAudioOccupied` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38f54](0x38f54.c) | `spbt::BlueTooth::btAudioMgr_getA2dpSampleRate` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38f8c](0x38f8c.c) | `spbt::BlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38fc4](0x38fc4.c) | `spbt::BlueTooth::btAudioMgr_getAvrcpVersion` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x38ffc](0x38ffc.c) | `spbt::BlueTooth::btAudioMgr_listPlayerSettingValidValues` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39034](0x39034.c) | `spbt::BlueTooth::btAudioMgr_setAVRCPCoverPath` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3906c](0x3906c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x390a4](0x390a4.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x390dc](0x390dc.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39114](0x39114.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3914c](0x3914c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39184](0x39184.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doNextGroup` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x391bc](0x391bc.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doPreviousGroup` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x391f4](0x391f4.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getPlayerInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3922c](0x3922c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_setCurrentPlayer` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39264](0x39264.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doFolderUp` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3929c](0x3929c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doFolderDown` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x392d4](0x392d4.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getFolderInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3930c](0x3930c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doPlayMedia` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39344](0x39344.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3937c](0x3937c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doSearchSong` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x393b4](0x393b4.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x393ec](0x393ec.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39424](0x39424.c) | `spbt::BlueTooth::btSppMgr_sendData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3945c](0x3945c.c) | `spbt::BlueTooth::btHidMgr_regDesc` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39494](0x39494.c) | `spbt::BlueTooth::btHidMgr_regDesc_ex` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x394cc](0x394cc.c) | `spbt::BlueTooth::btHidMgr_unregDesc` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39504](0x39504.c) | `spbt::BlueTooth::btHidMgr_sendHidData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3953c](0x3953c.c) | `spbt::BlueTooth::btRfcommMgr_regService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39574](0x39574.c) | `spbt::BlueTooth::btRfcommMgr_unregService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x395ac](0x395ac.c) | `spbt::BlueTooth::btRfcommMgr_connectReceiver` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x395e4](0x395e4.c) | `spbt::BlueTooth::btRfcommMgr_disconnectReceiver` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3961c](0x3961c.c) | `spbt::BlueTooth::btRfcommMgr_getLocalProtocolVersion` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39654](0x39654.c) | `spbt::BlueTooth::btRfcommMgr_connect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3968c](0x3968c.c) | `spbt::BlueTooth::btRfcommMgr_disconnect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x396c4](0x396c4.c) | `spbt::BlueTooth::btRfcommMgr_sendData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x396fc](0x396fc.c) | `spbt::BlueTooth::bleGattMgr_regGattUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39734](0x39734.c) | `spbt::BlueTooth::bleGattMgr_unregGattUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3976c](0x3976c.c) | `spbt::BlueTooth::bleGattMgr_StartDiscovery` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x397a4](0x397a4.c) | `spbt::BlueTooth::bleGattMgr_CancelDiscovery` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x397dc](0x397dc.c) | `spbt::BlueTooth::bleGattMgr_Connect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39814](0x39814.c) | `spbt::BlueTooth::bleGattMgr_Disconnect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3984c](0x3984c.c) | `spbt::BlueTooth::bleGattMgr_getConnectionState` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39884](0x39884.c) | `spbt::BlueTooth::bleGattMgr_WriteData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x398bc](0x398bc.c) | `spbt::BlueTooth::bleGattMgr_addPrimaryService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x398f4](0x398f4.c) | `spbt::BlueTooth::bleGattMgr_addCharacService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3992c](0x3992c.c) | `spbt::BlueTooth::bleGattMgr_addDescripService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39964](0x39964.c) | `spbt::BlueTooth::bleGattMgr_addAllService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3999c](0x3999c.c) | `spbt::BlueTooth::bleGattMgr_SetEventMask` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x399d4](0x399d4.c) | `spbt::BlueTooth::bleGattMgr_SetAdvertiseData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39a0c](0x39a0c.c) | `spbt::BlueTooth::bleGattMgr_SetAdvertiseParam` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39a44](0x39a44.c) | `spbt::BlueTooth::bleGattMgr_SetAdvertiseStart` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39a7c](0x39a7c.c) | `spbt::BlueTooth::bleGattMgr_SetAdvertiseStop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39ab4](0x39ab4.c) | `spbt::BlueTooth::bleGattMgr_server_send_response` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39aec](0x39aec.c) | `spbt::BlueTooth::bleInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39b24](0x39b24.c) | `spbt::BlueTooth::bleDeinit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39b5c](0x39b5c.c) | `spbt::BlueTooth::bleSetParam` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39b94](0x39b94.c) | `spbt::BlueTooth::bleGetAdvPower` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39bcc](0x39bcc.c) | `spbt::BlueTooth::bleStartAdv` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39c04](0x39c04.c) | `spbt::BlueTooth::bleStartAdvEx` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39c3c](0x39c3c.c) | `spbt::BlueTooth::bleStartAdvScanResponse` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39c74](0x39c74.c) | `spbt::BlueTooth::bleStopAdv` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x37e7c](0x37e7c.c) | `spbt::BlueTooth::btSrv_startAutoConnectionAddr` | 实现 btSrv\_startAutoConnectionAddr：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrv\_startAutoConnectionAddr、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x37eb4](0x37eb4.c) | `spbt::BlueTooth::btSrv_setBondedDevice` | 实现 btSrv\_setBondedDevice：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setBondedDevice、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x37eec](0x37eec.c) | `spbt::BlueTooth::btSrv_enable_ex` | 实现 btSrv\_enable\_ex：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrv\_enable\_ex、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x37f24](0x37f24.c) | `spbt::BlueTooth::btSrv_isScoAudioOn` | 实现 btSrv\_isScoAudioOn：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrv\_isScoAudioOn、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x37f5c](0x37f5c.c) | `spbt::BlueTooth::btSrv_isA2dpInOn` | 实现 btSrv\_isA2dpInOn：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrv\_isA2dpInOn、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x37f94](0x37f94.c) | `spbt::BlueTooth::btSrv_isA2dpOutOn` | 实现 btSrv\_isA2dpOutOn：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrv\_isA2dpOutOn、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x37fcc](0x37fcc.c) | `spbt::BlueTooth::btSrv_setPinReply` | 实现 btSrv\_setPinReply：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setPinReply、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38004](0x38004.c) | `spbt::BlueTooth::btSrv_setLocalPin` | 实现 btSrv\_setLocalPin：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setLocalPin、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3803c](0x3803c.c) | `spbt::BlueTooth::btSrv_getLocalPin` | 实现 btSrv\_getLocalPin：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getLocalPin、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38074](0x38074.c) | `spbt::BlueTooth::btSrv_setPairingConfirmation` | 实现 btSrv\_setPairingConfirmation：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setPairingConfirmation、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x380ac](0x380ac.c) | `spbt::BlueTooth::btSrv_setPairMode` | 实现 btSrv\_setPairMode：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setPairMode、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x380e4](0x380e4.c) | `spbt::BlueTooth::btSrv_userReset` | 实现 btSrv\_userReset：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_userReset、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3811c](0x3811c.c) | `spbt::BlueTooth::btSrv_factoryReset` | 实现 btSrv\_factoryReset：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_factoryReset、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38154](0x38154.c) | `spbt::BlueTooth::btSrv_setDutMode` | 实现 btSrv\_setDutMode：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setDutMode、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3818c](0x3818c.c) | `spbt::BlueTooth::btSrv_setLocalUuid` | 实现 btSrv\_setLocalUuid：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setLocalUuid、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x381c4](0x381c4.c) | `spbt::BlueTooth::btSrv_getDeviceUuid` | 实现 btSrv\_getDeviceUuid：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getDeviceUuid、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x381fc](0x381fc.c) | `spbt::BlueTooth::btSrv_getVersion` | 实现 btSrv\_getVersion：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getVersion、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38234](0x38234.c) | `spbt::BlueTooth::btSrv_regSdpRfcommUuid` | 实现 btSrv\_regSdpRfcommUuid：处理相关业务逻辑；调用 spbt::BlueTooth::btSrv\_regSdpRfcommUuid、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3826c](0x3826c.c) | `spbt::BlueTooth::btSrv_unregSdpRfcommUuid` | 实现 btSrv\_unregSdpRfcommUuid：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_unregSdpRfcommUuid、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x382a4](0x382a4.c) | `spbt::BlueTooth::btSrv_getLocalOobData` | 实现 btSrv\_getLocalOobData：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getLocalOobData、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x382dc](0x382dc.c) | `spbt::BlueTooth::btSrv_getPhoneCurrentTime` | 实现 btSrv\_getPhoneCurrentTime：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getPhoneCurrentTime、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38314](0x38314.c) | `spbt::BlueTooth::btSrv_GattregGattUuid` | 实现 btSrv\_GattregGattUuid：处理相关业务逻辑；调用 spbt::BlueTooth::btSrv\_GattregGattUuid、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3834c](0x3834c.c) | `spbt::BlueTooth::btSrv_GattunregGattUuid` | 实现 btSrv\_GattunregGattUuid：处理相关业务逻辑；调用 spbt::BlueTooth::btSrv\_GattunregGattUuid、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38384](0x38384.c) | `spbt::BlueTooth::btSrv_GattaddPrimaryService` | 实现 btSrv\_GattaddPrimaryService：处理相关业务逻辑；调用 spbt::BlueTooth::btSrv\_GattaddPrimaryService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x383bc](0x383bc.c) | `spbt::BlueTooth::btSrv_GattaddCharacService` | 实现 btSrv\_GattaddCharacService：处理相关业务逻辑；调用 spbt::BlueTooth::btSrv\_GattaddCharacService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x383f4](0x383f4.c) | `spbt::BlueTooth::btSrv_GattaddDescripService` | 实现 btSrv\_GattaddDescripService：处理相关业务逻辑；调用 spbt::BlueTooth::btSrv\_GattaddDescripService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3842c](0x3842c.c) | `spbt::BlueTooth::btSrv_GattaddAllService` | 实现 btSrv\_GattaddAllService：处理相关业务逻辑；调用 spbt::BlueTooth::btSrv\_GattaddAllService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38464](0x38464.c) | `spbt::BlueTooth::btSrv_GattWriteData` | 实现 btSrv\_GattWriteData：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_GattWriteData、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3849c](0x3849c.c) | `spbt::BlueTooth::btSrv_GattDisconnect` | 实现 btSrv\_GattDisconnect：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_GattDisconnect、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x384d4](0x384d4.c) | `spbt::BlueTooth::btSrv_GattSetEventMask` | 实现 btSrv\_GattSetEventMask：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_GattSetEventMask、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3850c](0x3850c.c) | `spbt::BlueTooth::btSrvTest_txInit` | 实现 btSrvTest\_txInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrvTest\_txInit、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38544](0x38544.c) | `spbt::BlueTooth::btSrvTest_rxInit` | 实现 btSrvTest\_rxInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrvTest\_rxInit、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3857c](0x3857c.c) | `spbt::BlueTooth::btSrvTest_vcoInit` | 实现 btSrvTest\_vcoInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrvTest\_vcoInit、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x385b4](0x385b4.c) | `spbt::BlueTooth::btSrvTest_setHop` | 实现 btSrvTest\_setHop：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest\_setHop、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x385ec](0x385ec.c) | `spbt::BlueTooth::btSrvTest_setEdrType` | 实现 btSrvTest\_setEdrType：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest\_setEdrType、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38624](0x38624.c) | `spbt::BlueTooth::btSrvTest_setTransMode` | 实现 btSrvTest\_setTransMode：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest\_setTransMode、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3865c](0x3865c.c) | `spbt::BlueTooth::btSrvTest_setPattern` | 实现 btSrvTest\_setPattern：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest\_setPattern、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38694](0x38694.c) | `spbt::BlueTooth::btSrvTest_sendPackagedCmd` | 实现 btSrvTest\_sendPackagedCmd：设置、写入或发送数据；调用 spbt::BlueTooth::btSrvTest\_sendPackagedCmd、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x386cc](0x386cc.c) | `spbt::BlueTooth::btSrvTest_setTxPackageType` | 实现 btSrvTest\_setTxPackageType：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest\_setTxPackageType、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38704](0x38704.c) | `spbt::BlueTooth::btSrvTest_vcoSwitchHop` | 实现 btSrvTest\_vcoSwitchHop：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest\_vcoSwitchHop、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3873c](0x3873c.c) | `spbt::BlueTooth::btSrvTest_reset` | 实现 btSrvTest\_reset：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrvTest\_reset、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38774](0x38774.c) | `spbt::BlueTooth::btSrvTest_setTxPowerLeavel` | 实现 btSrvTest\_setTxPowerLeavel：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest\_setTxPowerLeavel、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x387ac](0x387ac.c) | `spbt::BlueTooth::btSrvTest_pcInit` | 实现 btSrvTest\_pcInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrvTest\_pcInit、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x387e4](0x387e4.c) | `spbt::BlueTooth::btSrvTest_setPower` | 实现 btSrvTest\_setPower：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest\_setPower、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3881c](0x3881c.c) | `spbt::BlueTooth::btSrvTest_micLoopback` | 实现 btSrvTest\_micLoopback：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrvTest\_micLoopback、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38854](0x38854.c) | `spbt::BlueTooth::btSrvTest_pcDeinit` | 实现 btSrvTest\_pcDeinit：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrvTest\_pcDeinit、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3888c](0x3888c.c) | `spbt::BlueTooth::btPhoneMgr_isCallProgressing` | 实现 btPhoneMgr\_isCallProgressing：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btPhoneMgr\_isCallProgressing、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x388c4](0x388c4.c) | `spbt::BlueTooth::btPhoneMgr_isPhonebookDownloading` | 实现 btPhoneMgr\_isPhonebookDownloading：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btPhoneMgr\_isPhonebookDownloading、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x388fc](0x388fc.c) | `spbt::BlueTooth::btPhoneMgr_isHistoryDownloading` | 实现 btPhoneMgr\_isHistoryDownloading：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btPhoneMgr\_isHistoryDownloading、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38934](0x38934.c) | `spbt::BlueTooth::btPhoneMgr_getIncomingCallPhone` | 实现 btPhoneMgr\_getIncomingCallPhone：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_getIncomingCallPhone、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3896c](0x3896c.c) | `spbt::BlueTooth::btPhoneMgr_getOutgoingCallPhone` | 实现 btPhoneMgr\_getOutgoingCallPhone：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_getOutgoingCallPhone、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x389a4](0x389a4.c) | `spbt::BlueTooth::btPhoneMgr_getProgressCallPhone` | 实现 btPhoneMgr\_getProgressCallPhone：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_getProgressCallPhone、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x389dc](0x389dc.c) | `spbt::BlueTooth::btPhoneMgr_getIncomingCallNum` | 实现 btPhoneMgr\_getIncomingCallNum：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_getIncomingCallNum、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38a14](0x38a14.c) | `spbt::BlueTooth::btPhoneMgr_getOutgoingCallNum` | 实现 btPhoneMgr\_getOutgoingCallNum：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_getOutgoingCallNum、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38a4c](0x38a4c.c) | `spbt::BlueTooth::btPhoneMgr_allowHfpAudio` | 实现 btPhoneMgr\_allowHfpAudio：处理相关业务逻辑；调用 spbt::BlueTooth::btPhoneMgr\_allowHfpAudio、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38a84](0x38a84.c) | `spbt::BlueTooth::btPhoneMgr_disallowHfpAudio` | 实现 btPhoneMgr\_disallowHfpAudio：处理相关业务逻辑；调用 spbt::BlueTooth::btPhoneMgr\_disallowHfpAudio、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38abc](0x38abc.c) | `spbt::BlueTooth::btPhoneMgr_setRingtone` | 实现 btPhoneMgr\_setRingtone：设置、写入或发送数据；调用 spbt::BlueTooth::btPhoneMgr\_setRingtone、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38af4](0x38af4.c) | `spbt::BlueTooth::btPhoneMgr_clearRingtone` | 实现 btPhoneMgr\_clearRingtone：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btPhoneMgr\_clearRingtone、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38b2c](0x38b2c.c) | `spbt::BlueTooth::btPhoneMgr_setPlayRingtoneMode` | 实现 btPhoneMgr\_setPlayRingtoneMode：设置、写入或发送数据；调用 spbt::BlueTooth::btPhoneMgr\_setPlayRingtoneMode、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38b64](0x38b64.c) | `spbt::BlueTooth::btPhoneMgr_setSpkVol` | 实现 btPhoneMgr\_setSpkVol：设置、写入或发送数据；调用 spbt::BlueTooth::btPhoneMgr\_setSpkVol、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38b9c](0x38b9c.c) | `spbt::BlueTooth::btPhoneMgr_SendATCmd_ClCC` | 实现 btPhoneMgr\_SendATCmd\_ClCC：设置、写入或发送数据；调用 spbt::BlueTooth::btPhoneMgr\_SendATCmd\_ClCC、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38bd4](0x38bd4.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate` | 实现 btPhoneMgr\_BTPhone\_getScoSamplingRate：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_getScoSamplingRate、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38c0c](0x38c0c.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getVRStatus` | 实现 btPhoneMgr\_BTPhone\_getVRStatus：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_getVRStatus、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38c44](0x38c44.c) | `spbt::BlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData` | 实现 btPhoneMgr\_BTPhonebook\_loadHistoryLogData：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_BTPhonebook\_loadHistoryLogData、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38c7c](0x38c7c.c) | `spbt::BlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly` | 实现 btPhoneMgr\_BTPhonebook\_reloadPhonebookDataDirectly：处理相关业务逻辑；调用 spbt::BlueTooth::btPhoneMgr\_BTPhonebook\_reloadPhonebookDataDirectly、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38cb4](0x38cb4.c) | `spbt::BlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook` | 实现 btPhoneMgr\_BTPhonebook\_cancelReloadPhonebook：处理相关业务逻辑；调用 spbt::BlueTooth::btPhoneMgr\_BTPhonebook\_cancelReloadPhonebook、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38cec](0x38cec.c) | `spbt::BlueTooth::btPhoneMgr_BTPhonebook_pullVcardList` | 实现 btPhoneMgr\_BTPhonebook\_pullVcardList：处理相关业务逻辑；调用 spbt::BlueTooth::btPhoneMgr\_BTPhonebook\_pullVcardList、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38d24](0x38d24.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_init` | 实现 btPhoneMgr\_pbap\_test\_init：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btPhoneMgr\_pbap\_test\_init、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38d5c](0x38d5c.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_deinit` | 实现 btPhoneMgr\_pbap\_test\_deinit：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btPhoneMgr\_pbap\_test\_deinit、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38d94](0x38d94.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_connect` | 实现 btPhoneMgr\_pbap\_test\_connect：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btPhoneMgr\_pbap\_test\_connect、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38dcc](0x38dcc.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_disconnect` | 实现 btPhoneMgr\_pbap\_test\_disconnect：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btPhoneMgr\_pbap\_test\_disconnect、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38e04](0x38e04.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_getPhoneBook` | 实现 btPhoneMgr\_pbap\_test\_getPhoneBook：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btPhoneMgr\_pbap\_test\_getPhoneBook、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38e3c](0x38e3c.c) | `spbt::BlueTooth::btPhoneMgr_pbap_test_setFeature` | 实现 btPhoneMgr\_pbap\_test\_setFeature：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btPhoneMgr\_pbap\_test\_setFeature、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38e74](0x38e74.c) | `spbt::BlueTooth::btAudioMgr_allowAudioIn` | 实现 btAudioMgr\_allowAudioIn：处理相关业务逻辑；调用 spbt::BlueTooth::btAudioMgr\_allowAudioIn、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38eac](0x38eac.c) | `spbt::BlueTooth::btAudioMgr_disallowAudioIn` | 实现 btAudioMgr\_disallowAudioIn：处理相关业务逻辑；调用 spbt::BlueTooth::btAudioMgr\_disallowAudioIn、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38ee4](0x38ee4.c) | `spbt::BlueTooth::btAudioMgr_getAudioStatus` | 实现 btAudioMgr\_getAudioStatus：查询、读取或获取所需数据；调用 spbt::BlueTooth::btAudioMgr\_getAudioStatus、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38f1c](0x38f1c.c) | `spbt::BlueTooth::btAudioMgr_isDeviceAudioOccupied` | 实现 btAudioMgr\_isDeviceAudioOccupied：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btAudioMgr\_isDeviceAudioOccupied、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38f54](0x38f54.c) | `spbt::BlueTooth::btAudioMgr_getA2dpSampleRate` | 实现 btAudioMgr\_getA2dpSampleRate：查询、读取或获取所需数据；调用 spbt::BlueTooth::btAudioMgr\_getA2dpSampleRate、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38f8c](0x38f8c.c) | `spbt::BlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported` | 实现 btAudioMgr\_isAvrcp14BrowsingChanelSupported：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btAudioMgr\_isAvrcp14BrowsingChanelSupported、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38fc4](0x38fc4.c) | `spbt::BlueTooth::btAudioMgr_getAvrcpVersion` | 实现 btAudioMgr\_getAvrcpVersion：查询、读取或获取所需数据；调用 spbt::BlueTooth::btAudioMgr\_getAvrcpVersion、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x38ffc](0x38ffc.c) | `spbt::BlueTooth::btAudioMgr_listPlayerSettingValidValues` | 实现 btAudioMgr\_listPlayerSettingValidValues：处理相关业务逻辑；调用 spbt::BlueTooth::btAudioMgr\_listPlayerSettingValidValues、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39034](0x39034.c) | `spbt::BlueTooth::btAudioMgr_setAVRCPCoverPath` | 实现 btAudioMgr\_setAVRCPCoverPath：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_setAVRCPCoverPath、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3906c](0x3906c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand` | 实现 btAudioMgr\_SendCmd\_sendAvrcpPassThroughCommand：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_sendAvrcpPassThroughCommand、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x390a4](0x390a4.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus` | 实现 btAudioMgr\_SendCmd\_getAvrcpPlayStatus：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_getAvrcpPlayStatus、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x390dc](0x390dc.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue` | 实现 btAudioMgr\_SendCmd\_getAvrcpPlayerAppSettingValue：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_getAvrcpPlayerAppSettingValue、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39114](0x39114.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue` | 实现 btAudioMgr\_SendCmd\_setAvrcpPlayerAppSettingValue：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_setAvrcpPlayerAppSettingValue、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3914c](0x3914c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo` | 实现 btAudioMgr\_SendCmd\_getAvrcpMusicInfo：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_getAvrcpMusicInfo、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39184](0x39184.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doNextGroup` | 实现 btAudioMgr\_SendCmd\_doNextGroup：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_doNextGroup、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x391bc](0x391bc.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doPreviousGroup` | 实现 btAudioMgr\_SendCmd\_doPreviousGroup：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_doPreviousGroup、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x391f4](0x391f4.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getPlayerInfo` | 实现 btAudioMgr\_SendCmd\_getPlayerInfo：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_getPlayerInfo、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3922c](0x3922c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_setCurrentPlayer` | 实现 btAudioMgr\_SendCmd\_setCurrentPlayer：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_setCurrentPlayer、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39264](0x39264.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doFolderUp` | 实现 btAudioMgr\_SendCmd\_doFolderUp：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_doFolderUp、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3929c](0x3929c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doFolderDown` | 实现 btAudioMgr\_SendCmd\_doFolderDown：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_doFolderDown、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x392d4](0x392d4.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getFolderInfo` | 实现 btAudioMgr\_SendCmd\_getFolderInfo：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_getFolderInfo、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3930c](0x3930c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doPlayMedia` | 实现 btAudioMgr\_SendCmd\_doPlayMedia：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_doPlayMedia、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39344](0x39344.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList` | 实现 btAudioMgr\_SendCmd\_doAddMediaToNowPlayingList：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_doAddMediaToNowPlayingList、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3937c](0x3937c.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_doSearchSong` | 实现 btAudioMgr\_SendCmd\_doSearchSong：查询、读取或获取所需数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_doSearchSong、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x393b4](0x393b4.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo` | 实现 btAudioMgr\_SendCmd\_getNowPlayingInfo：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_getNowPlayingInfo、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x393ec](0x393ec.c) | `spbt::BlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume` | 实现 btAudioMgr\_SendCmd\_setAbsoluteVolume：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr\_SendCmd\_setAbsoluteVolume、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39424](0x39424.c) | `spbt::BlueTooth::btSppMgr_sendData` | 实现 btSppMgr\_sendData：设置、写入或发送数据；调用 spbt::BlueTooth::btSppMgr\_sendData、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3945c](0x3945c.c) | `spbt::BlueTooth::btHidMgr_regDesc` | 实现 btHidMgr\_regDesc：处理相关业务逻辑；调用 spbt::BlueTooth::btHidMgr\_regDesc、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39494](0x39494.c) | `spbt::BlueTooth::btHidMgr_regDesc_ex` | 实现 btHidMgr\_regDesc\_ex：处理相关业务逻辑；调用 spbt::BlueTooth::btHidMgr\_regDesc\_ex、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x394cc](0x394cc.c) | `spbt::BlueTooth::btHidMgr_unregDesc` | 实现 btHidMgr\_unregDesc：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btHidMgr\_unregDesc、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39504](0x39504.c) | `spbt::BlueTooth::btHidMgr_sendHidData` | 实现 btHidMgr\_sendHidData：设置、写入或发送数据；调用 spbt::BlueTooth::btHidMgr\_sendHidData、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3953c](0x3953c.c) | `spbt::BlueTooth::btRfcommMgr_regService` | 实现 btRfcommMgr\_regService：处理相关业务逻辑；调用 spbt::BlueTooth::btRfcommMgr\_regService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39574](0x39574.c) | `spbt::BlueTooth::btRfcommMgr_unregService` | 实现 btRfcommMgr\_unregService：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btRfcommMgr\_unregService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x395ac](0x395ac.c) | `spbt::BlueTooth::btRfcommMgr_connectReceiver` | 实现 btRfcommMgr\_connectReceiver：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btRfcommMgr\_connectReceiver、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x395e4](0x395e4.c) | `spbt::BlueTooth::btRfcommMgr_disconnectReceiver` | 实现 btRfcommMgr\_disconnectReceiver：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btRfcommMgr\_disconnectReceiver、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3961c](0x3961c.c) | `spbt::BlueTooth::btRfcommMgr_getLocalProtocolVersion` | 实现 btRfcommMgr\_getLocalProtocolVersion：查询、读取或获取所需数据；调用 spbt::BlueTooth::btRfcommMgr\_getLocalProtocolVersion、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39654](0x39654.c) | `spbt::BlueTooth::btRfcommMgr_connect` | 实现 btRfcommMgr\_connect：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btRfcommMgr\_connect、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3968c](0x3968c.c) | `spbt::BlueTooth::btRfcommMgr_disconnect` | 实现 btRfcommMgr\_disconnect：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btRfcommMgr\_disconnect、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x396c4](0x396c4.c) | `spbt::BlueTooth::btRfcommMgr_sendData` | 实现 btRfcommMgr\_sendData：设置、写入或发送数据；调用 spbt::BlueTooth::btRfcommMgr\_sendData、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x396fc](0x396fc.c) | `spbt::BlueTooth::bleGattMgr_regGattUuid` | 实现 bleGattMgr\_regGattUuid：处理相关业务逻辑；调用 spbt::BlueTooth::bleGattMgr\_regGattUuid、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39734](0x39734.c) | `spbt::BlueTooth::bleGattMgr_unregGattUuid` | 实现 bleGattMgr\_unregGattUuid：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::bleGattMgr\_unregGattUuid、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3976c](0x3976c.c) | `spbt::BlueTooth::bleGattMgr_StartDiscovery` | 实现 bleGattMgr\_StartDiscovery：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::bleGattMgr\_StartDiscovery、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x397a4](0x397a4.c) | `spbt::BlueTooth::bleGattMgr_CancelDiscovery` | 实现 bleGattMgr\_CancelDiscovery：处理相关业务逻辑；调用 spbt::BlueTooth::bleGattMgr\_CancelDiscovery、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x397dc](0x397dc.c) | `spbt::BlueTooth::bleGattMgr_Connect` | 实现 bleGattMgr\_Connect：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::bleGattMgr\_Connect、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39814](0x39814.c) | `spbt::BlueTooth::bleGattMgr_Disconnect` | 实现 bleGattMgr\_Disconnect：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::bleGattMgr\_Disconnect、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3984c](0x3984c.c) | `spbt::BlueTooth::bleGattMgr_getConnectionState` | 实现 bleGattMgr\_getConnectionState：查询、读取或获取所需数据；调用 spbt::BlueTooth::bleGattMgr\_getConnectionState、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39884](0x39884.c) | `spbt::BlueTooth::bleGattMgr_WriteData` | 实现 bleGattMgr\_WriteData：设置、写入或发送数据；调用 spbt::BlueTooth::bleGattMgr\_WriteData、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x398bc](0x398bc.c) | `spbt::BlueTooth::bleGattMgr_addPrimaryService` | 实现 bleGattMgr\_addPrimaryService：设置、写入或发送数据；调用 spbt::BlueTooth::bleGattMgr\_addPrimaryService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x398f4](0x398f4.c) | `spbt::BlueTooth::bleGattMgr_addCharacService` | 实现 bleGattMgr\_addCharacService：设置、写入或发送数据；调用 spbt::BlueTooth::bleGattMgr\_addCharacService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3992c](0x3992c.c) | `spbt::BlueTooth::bleGattMgr_addDescripService` | 实现 bleGattMgr\_addDescripService：设置、写入或发送数据；调用 spbt::BlueTooth::bleGattMgr\_addDescripService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39964](0x39964.c) | `spbt::BlueTooth::bleGattMgr_addAllService` | 实现 bleGattMgr\_addAllService：设置、写入或发送数据；调用 spbt::BlueTooth::bleGattMgr\_addAllService、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3999c](0x3999c.c) | `spbt::BlueTooth::bleGattMgr_SetEventMask` | 实现 bleGattMgr\_SetEventMask：设置、写入或发送数据；调用 spbt::BlueTooth::bleGattMgr\_SetEventMask、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x399d4](0x399d4.c) | `spbt::BlueTooth::bleGattMgr_SetAdvertiseData` | 实现 bleGattMgr\_SetAdvertiseData：设置、写入或发送数据；调用 spbt::BlueTooth::bleGattMgr\_SetAdvertiseData、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39a0c](0x39a0c.c) | `spbt::BlueTooth::bleGattMgr_SetAdvertiseParam` | 实现 bleGattMgr\_SetAdvertiseParam：设置、写入或发送数据；调用 spbt::BlueTooth::bleGattMgr\_SetAdvertiseParam、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39a44](0x39a44.c) | `spbt::BlueTooth::bleGattMgr_SetAdvertiseStart` | 实现 bleGattMgr\_SetAdvertiseStart：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::bleGattMgr\_SetAdvertiseStart、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39a7c](0x39a7c.c) | `spbt::BlueTooth::bleGattMgr_SetAdvertiseStop` | 实现 bleGattMgr\_SetAdvertiseStop：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::bleGattMgr\_SetAdvertiseStop、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39ab4](0x39ab4.c) | `spbt::BlueTooth::bleGattMgr_server_send_response` | 实现 bleGattMgr\_server\_send\_response：设置、写入或发送数据；调用 spbt::BlueTooth::bleGattMgr\_server\_send\_response、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39aec](0x39aec.c) | `spbt::BlueTooth::bleInit` | 实现 bleInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::bleInit、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39b24](0x39b24.c) | `spbt::BlueTooth::bleDeinit` | 实现 bleDeinit：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::bleDeinit、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39b5c](0x39b5c.c) | `spbt::BlueTooth::bleSetParam` | 实现 bleSetParam：设置、写入或发送数据；调用 spbt::BlueTooth::bleSetParam、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39b94](0x39b94.c) | `spbt::BlueTooth::bleGetAdvPower` | 实现 bleGetAdvPower：查询、读取或获取所需数据；调用 spbt::BlueTooth::bleGetAdvPower、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39bcc](0x39bcc.c) | `spbt::BlueTooth::bleStartAdv` | 实现 bleStartAdv：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::bleStartAdv、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39c04](0x39c04.c) | `spbt::BlueTooth::bleStartAdvEx` | 实现 bleStartAdvEx：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::bleStartAdvEx、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39c3c](0x39c3c.c) | `spbt::BlueTooth::bleStartAdvScanResponse` | 实现 bleStartAdvScanResponse：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::bleStartAdvScanResponse、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39c74](0x39c74.c) | `spbt::BlueTooth::bleStopAdv` | 实现 bleStopAdv：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::bleStopAdv、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x39cac](0x39cac.c) | `android::BnInterface<spbt::IBlueTooth>::getInterfaceDescriptor` | 将调用转交给 spbt::IBlueTooth::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x39cb0](0x39cb0.c) | `android::BnInterface<spbt::IBlueTooth>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
-| [0x39cb8](0x39cb8.c) | `spbt::BlueTooth::btSrv_deinitBTService` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_deinitBTService 的调用。 | 待确认 | — |
-| [0x39ce8](0x39ce8.c) | `spbt::BlueTooth::btSrv_setScanMode` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_setScanMode 的调用。 | 待确认 | — |
-| [0x39d20](0x39d20.c) | `spbt::BlueTooth::btSrv_cancelDiscovery` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_cancelDiscovery 的调用。 | 待确认 | — |
-| [0x39d50](0x39d50.c) | `spbt::BlueTooth::btSrv_startDiscovery` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_startDiscovery 的调用。 | 待确认 | — |
-| [0x39d80](0x39d80.c) | `spbt::BlueTooth::btSrv_getRemoteDevicesNum` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_getRemoteDevicesNum 的调用。 | 待确认 | — |
-| [0x39db4](0x39db4.c) | `spbt::BlueTooth::btSrv_getRemoteDeviceByIndex` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_getRemoteDeviceByIndex 的调用。 | 待确认 | — |
-| [0x39dec](0x39dec.c) | `spbt::BlueTooth::btSrv_getLocalBtName` | 功能未能确认；可见对 BTSrv\_getLocalBtName、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39e34](0x39e34.c) | `spbt::BlueTooth::btSrv_setLocalBtName` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_setLocalBtName 的调用。 | 待确认 | — |
-| [0x39e78](0x39e78.c) | `spbt::BlueTooth::btSrv_getLocalBtAddr` | 功能未能确认；可见对 BTSrv\_getLocalBtAddr、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x39ed0](0x39ed0.c) | `spbt::BlueTooth::btSrv_setLocalBtAddr` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x39ed8](0x39ed8.c) | `spbt::BlueTooth::btSrv_disable` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_disable 的调用。 | 待确认 | — |
-| [0x39f08](0x39f08.c) | `spbt::BlueTooth::btSrv_removeBond_lib` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_removeBond 的调用。 | 待确认 | — |
-| [0x39f58](0x39f58.c) | `spbt::BlueTooth::btSrv_connect` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_connect 的调用。 | 待确认 | — |
-| [0x3a0c8](0x3a0c8.c) | `spbt::BlueTooth::btSrv_clearDenyConnection_lib` | 功能未能确认；可见对 \_\_android\_log\_print、BTSrv\_clearDenyConnection 的调用。 | 待确认 | — |
-| [0x3a118](0x3a118.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_dial` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhoneMgr\_BTPhone\_dial 的调用。 | 待确认 | — |
-| [0x3a250](0x3a250.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_PressDtmf` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3a32c](0x3a32c.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_acceptCall` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3a434](0x3a434.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_holdCall` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3a53c](0x3a53c.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_toggleHandsfree` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3a644](0x3a644.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getProgressingCall` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3a698](0x3a698.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getHoldCall` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3a6ec](0x3a6ec.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getIncomingCall` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3a740](0x3a740.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getOutgoingCall` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3a794](0x3a794.c) | `spbt::BlueTooth::btSrv_getBtModuleName` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3a884](0x3a884.c) | `spbt::BlueTooth::btSrv_getRemoteDevice` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3a90c](0x3a90c.c) | `spbt::BlueTooth::btSrv_createBond` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3a990](0x3a990.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_rejectCall` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3aa68](0x3aa68.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_hangupCall` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3ab40](0x3ab40.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3abc4](0x3abc4.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3ac48](0x3ac48.c) | `FUN_0003ac48` | 功能未能确认；可见调用方 spbt::AutoConnectDevice::\~AutoConnectDevice。 | 待确认 | — |
+| [0x39cb8](0x39cb8.c) | `spbt::BlueTooth::btSrv_deinitBTService` | 实现 btSrv\_deinitBTService：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_deinitBTService、\_\_android\_log\_print、BTSrv\_deinitBTService，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39ce8](0x39ce8.c) | `spbt::BlueTooth::btSrv_setScanMode` | 实现 btSrv\_setScanMode：解析输入并执行相应处理流程；调用 spbt::BlueTooth::btSrv\_setScanMode、\_\_android\_log\_print、BTSrv\_setScanMode，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39d20](0x39d20.c) | `spbt::BlueTooth::btSrv_cancelDiscovery` | 实现 btSrv\_cancelDiscovery：处理相关业务逻辑；调用 spbt::BlueTooth::btSrv\_cancelDiscovery、\_\_android\_log\_print、BTSrv\_cancelDiscovery，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39d50](0x39d50.c) | `spbt::BlueTooth::btSrv_startDiscovery` | 实现 btSrv\_startDiscovery：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrv\_startDiscovery、\_\_android\_log\_print、BTSrv\_startDiscovery，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39d80](0x39d80.c) | `spbt::BlueTooth::btSrv_getRemoteDevicesNum` | 实现 btSrv\_getRemoteDevicesNum：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getRemoteDevicesNum、\_\_android\_log\_print、BTSrv\_getRemoteDevicesNum，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39db4](0x39db4.c) | `spbt::BlueTooth::btSrv_getRemoteDeviceByIndex` | 实现 btSrv\_getRemoteDeviceByIndex：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getRemoteDeviceByIndex、\_\_android\_log\_print、BTSrv\_getRemoteDeviceByIndex，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39dec](0x39dec.c) | `spbt::BlueTooth::btSrv_getLocalBtName` | 实现 btSrv\_getLocalBtName：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getLocalBtName、BTSrv\_getLocalBtName、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，并访问全局量 DAT\_0004feed，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x39e34](0x39e34.c) | `spbt::BlueTooth::btSrv_setLocalBtName` | 实现 btSrv\_setLocalBtName：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setLocalBtName、\_\_android\_log\_print、BTSrv\_setLocalBtName，使用字符串 "NULL"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39e78](0x39e78.c) | `spbt::BlueTooth::btSrv_getLocalBtAddr` | 实现 btSrv\_getLocalBtAddr：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getLocalBtAddr、BTSrv\_getLocalBtAddr、\_\_android\_log\_print、pstBtAddr，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39ed0](0x39ed0.c) | `spbt::BlueTooth::btSrv_setLocalBtAddr` | 实现 btSrv\_setLocalBtAddr：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setLocalBtAddr，操作全局量 LAB\_00036760，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39ed8](0x39ed8.c) | `spbt::BlueTooth::btSrv_disable` | 实现 btSrv\_disable：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_disable、\_\_android\_log\_print、BTSrv\_disable，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39f08](0x39f08.c) | `spbt::BlueTooth::btSrv_removeBond_lib` | 实现 btSrv\_removeBond\_lib：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_removeBond\_lib、\_\_android\_log\_print、pstBtAddr、BTSrv\_removeBond，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x39f58](0x39f58.c) | `spbt::BlueTooth::btSrv_connect` | 实现 btSrv\_connect：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_connect、\_\_android\_log\_print、pstBtAddr、BTSrv\_connect、abort，使用字符串 "BlueToothImpl"，并访问全局量 DAT\_0006b7c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3a0c8](0x3a0c8.c) | `spbt::BlueTooth::btSrv_clearDenyConnection_lib` | 实现 btSrv\_clearDenyConnection\_lib：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_clearDenyConnection\_lib、\_\_android\_log\_print、pstBtAddr、BTSrv\_clearDenyConnection，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a118](0x3a118.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_dial` | 实现 btPhoneMgr\_BTPhone\_dial：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_dial、\_\_android\_log\_print、pstBtAddr、BTPhoneMgr\_BTPhone\_dial、abort，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a250](0x3a250.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_PressDtmf` | 实现 btPhoneMgr\_BTPhone\_PressDtmf：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_PressDtmf、\_\_android\_log\_print、abort、pstBtAddr、BTPhoneMgr\_BTPhone\_PressDtmf，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a32c](0x3a32c.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_acceptCall` | 实现 btPhoneMgr\_BTPhone\_acceptCall：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_acceptCall、\_\_android\_log\_print、abort、pstBtAddr、BTPhoneMgr\_BTPhone\_acceptCall，使用字符串 "\[%s\]\[%s\]\[line is %d\] AssertEqual is not succe…"，并访问全局量 LAB\_0003a35c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3a434](0x3a434.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_holdCall` | 实现 btPhoneMgr\_BTPhone\_holdCall：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_holdCall、\_\_android\_log\_print、abort、pstBtAddr、BTPhoneMgr\_BTPhone\_holdCall，使用字符串 "\[%s\]\[%s\]\[line is %d\] AssertEqual is not succe…"，并访问全局量 LAB\_0003a464，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3a53c](0x3a53c.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_toggleHandsfree` | 实现 btPhoneMgr\_BTPhone\_toggleHandsfree：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_toggleHandsfree、\_\_android\_log\_print、abort、pstBtAddr、BTPhoneMgr\_BTPhone\_toggleHandsfree，使用字符串 "\[%s\]\[%s\]\[line is %d\] AssertEqual is not succe…"，并访问全局量 LAB\_0003a56c，根据条件… | 已确认（静态）、重点复核 | — |
+| [0x3a644](0x3a644.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getProgressingCall` | 实现 btPhoneMgr\_BTPhone\_getProgressingCall：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_getProgressingCall、\_\_android\_log\_print、pstBtAddr、FUN\_0003eb14、BT\_GL\_MutexLock，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a698](0x3a698.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getHoldCall` | 实现 btPhoneMgr\_BTPhone\_getHoldCall：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_getHoldCall、\_\_android\_log\_print、pstBtAddr、FUN\_0003eb14、BT\_GL\_MutexLock，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a6ec](0x3a6ec.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getIncomingCall` | 实现 btPhoneMgr\_BTPhone\_getIncomingCall：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_getIncomingCall、\_\_android\_log\_print、pstBtAddr、FUN\_0003eb14、BT\_GL\_MutexLock，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a740](0x3a740.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_getOutgoingCall` | 实现 btPhoneMgr\_BTPhone\_getOutgoingCall：查询、读取或获取所需数据；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_getOutgoingCall、\_\_android\_log\_print、pstBtAddr、FUN\_0003eb14、BT\_GL\_MutexLock，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a794](0x3a794.c) | `spbt::BlueTooth::btSrv_getBtModuleName` | 实现 btSrv\_getBtModuleName：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_getBtModuleName、\_\_android\_log\_print、abort，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a884](0x3a884.c) | `spbt::BlueTooth::btSrv_getRemoteDevice` | 实现 btSrv\_getRemoteDevice：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_getRemoteDevice、\_\_android\_log\_print、abort、pstBtAddr、BTSrv\_getRemoteDevice，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a90c](0x3a90c.c) | `spbt::BlueTooth::btSrv_createBond` | 实现 btSrv\_createBond：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_createBond、\_\_android\_log\_print、abort、pstBtAddr、BTSrv\_createBond，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3a990](0x3a990.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_rejectCall` | 实现 btPhoneMgr\_BTPhone\_rejectCall：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_rejectCall、\_\_android\_log\_print、abort、pstBtAddr、BTPhoneMgr\_BTPhone\_rejectCall，使用字符串 "\[%s\]\[%s\]\[line is %d\] AssertEqual is not succe…"，并访问全局量 LAB\_0003a9c2，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3aa68](0x3aa68.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_hangupCall` | 实现 btPhoneMgr\_BTPhone\_hangupCall：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_hangupCall、\_\_android\_log\_print、abort、pstBtAddr、BTPhoneMgr\_BTPhone\_hangupCall，使用字符串 "\[%s\]\[%s\]\[line is %d\] AssertEqual is not succe…"，并访问全局量 LAB\_0003aa9a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3ab40](0x3ab40.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition` | 实现 btPhoneMgr\_BTPhone\_activateVoiceRecognition：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_activateVoiceRecognition、\_\_android\_log\_print、abort、pstBtAddr、BTPhoneMgr\_BTPhone\_activateVoiceRecognition，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3abc4](0x3abc4.c) | `spbt::BlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition` | 实现 btPhoneMgr\_BTPhone\_deactivateVoiceRecognition：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btPhoneMgr\_BTPhone\_deactivateVoiceRecognition、\_\_android\_log\_print、abort、pstBtAddr、BTPhoneMgr\_BTPhone\_deactivateVoiceRecognition，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3ac48](0x3ac48.c) | `FUN_0003ac48` | 内部函数：作为内部辅助例程执行数据处理；调用 operator\_delete，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x3ac50](0x3ac50.c) | `spbt::AutoConnectDroppedDevice::~AutoConnectDroppedDevice` | 析构 AutoConnectDroppedDevice 对象。 | 已注释 | — |
 | [0x3ac74](0x3ac74.c) | `spbt::AutoConnectDevice::~AutoConnectDevice` | 析构 AutoConnectDevice 对象。 | 已注释 | — |
 | [0x3ac98](0x3ac98.c) | `android::BnInterface<spbt::IBlueTooth>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
@@ -632,41 +632,41 @@
 | [0x3af30](0x3af30.c) | `spbt::BTCBKQueueMsgHandler::BTCBKQueueMsgHandler` | 构造 BTCBKQueueMsgHandler 对象。 | 已注释 | — |
 | [0x3af4c](0x3af4c.c) | `spbt::BTCBKQueueMsgHandler::BTCBKQueueMsgHandler` | 构造 BTCBKQueueMsgHandler 对象。 | 已注释 | — |
 | [0x3af8c](0x3af8c.c) | `spbt::BlueToothCallBackHandle::getInstance` | BlueToothCallBackHandle：读取 Instance。 | 已注释 | — |
-| [0x3aff0](0x3aff0.c) | `spbt::BlueTooth::btSrv_getScanMode` | 功能未能确认；可见对 BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv\_getScanMode 的调用。 | 待确认 | — |
-| [0x3b02c](0x3b02c.c) | `spbt::BlueTooth::btSrv_isEnabled` | 功能未能确认；可见对 BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv\_getState 的调用。 | 待确认 | — |
-| [0x3b0a8](0x3b0a8.c) | `spbt::BlueTooth::btSrv_isBtOffToTurnON` | 功能未能确认；可见对 \_\_android\_log\_print、BlueToothCallBackHandle::getInstance 的调用。 | 待确认 | — |
-| [0x3b0e0](0x3b0e0.c) | `spbt::BlueTooth::btSrv_isRemoteDeviceAclConnected` | 功能未能确认；可见对 \_\_android\_log\_print、BlueToothCallBackHandle::getInstance 的调用。 | 待确认 | — |
-| [0x3b11c](0x3b11c.c) | `spbt::BlueTooth::btSrv_isDiscovering` | 功能未能确认；可见对 BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv\_isDiscovering 的调用。 | 待确认 | — |
-| [0x3b158](0x3b158.c) | `spbt::BlueTooth::btSrv_getState` | 功能未能确认；可见对 BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv\_getState 的调用。 | 待确认 | — |
-| [0x3b194](0x3b194.c) | `spbt::BlueTooth::btSrv_enable` | 功能未能确认；可见对 \_\_android\_log\_print、BlueToothCallBackHandle::getInstance 的调用。 | 待确认 | — |
-| [0x3b1d4](0x3b1d4.c) | `spbt::BlueTooth::btPhoneMgr_muteMic` | 功能未能确认；可见对 \_\_android\_log\_print、BlueToothCallBackHandle::getInstance 的调用。 | 待确认 | — |
-| [0x3b210](0x3b210.c) | `spbt::BlueTooth::btPhoneMgr_isMicMute` | 功能未能确认；可见对 BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::getMicMuteStatus 的调用。 | 待确认 | — |
+| [0x3aff0](0x3aff0.c) | `spbt::BlueTooth::btSrv_getScanMode` | 实现 btSrv\_getScanMode：解析输入并执行相应处理流程；调用 spbt::BlueTooth::btSrv\_getScanMode、BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv\_getScanMode、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b02c](0x3b02c.c) | `spbt::BlueTooth::btSrv_isEnabled` | 实现 btSrv\_isEnabled：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_isEnabled、BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv\_getState、\_\_android\_log\_print、abort，使用字符串 "BlueToothImpl"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3b0a8](0x3b0a8.c) | `spbt::BlueTooth::btSrv_isBtOffToTurnON` | 实现 btSrv\_isBtOffToTurnON：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrv\_isBtOffToTurnON、\_\_android\_log\_print、BlueToothCallBackHandle::getInstance、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BlueToothI… | 已确认（静态）、重点复核 | — |
+| [0x3b0e0](0x3b0e0.c) | `spbt::BlueTooth::btSrv_isRemoteDeviceAclConnected` | 实现 btSrv\_isRemoteDeviceAclConnected：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrv\_isRemoteDeviceAclConnected、\_\_android\_log\_print、BlueToothCallBackHandle::getInstance、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothCallBackHandle::btAddrIsExistInVec，使… | 已确认（静态）、重点复核 | — |
+| [0x3b11c](0x3b11c.c) | `spbt::BlueTooth::btSrv_isDiscovering` | 实现 btSrv\_isDiscovering：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btSrv\_isDiscovering、BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv\_isDiscovering、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b158](0x3b158.c) | `spbt::BlueTooth::btSrv_getState` | 实现 btSrv\_getState：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getState、BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv\_getState、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b194](0x3b194.c) | `spbt::BlueTooth::btSrv_enable` | 实现 btSrv\_enable：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrv\_enable、\_\_android\_log\_print、BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::setIsBtOffToTurnON、BTSrv\_enable，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b1d4](0x3b1d4.c) | `spbt::BlueTooth::btPhoneMgr_muteMic` | 实现 btPhoneMgr\_muteMic：处理相关业务逻辑；调用 spbt::BlueTooth::btPhoneMgr\_muteMic、\_\_android\_log\_print、BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::setMicMuteStatus，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b210](0x3b210.c) | `spbt::BlueTooth::btPhoneMgr_isMicMute` | 实现 btPhoneMgr\_isMicMute：检查条件或比较数据并返回判断结果；调用 spbt::BlueTooth::btPhoneMgr\_isMicMute、BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::getMicMuteStatus、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3b24c](0x3b24c.c) | `spbt::AutoConnectDevice::getInstance` | AutoConnectDevice：读取 Instance。 | 已注释 | — |
-| [0x3b2d0](0x3b2d0.c) | `spbt::BlueTooth::btSrv_startAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print、AutoConnectDevice::getInstance 的调用。 | 待确认 | — |
-| [0x3b304](0x3b304.c) | `spbt::BlueTooth::btSrv_stopAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print、AutoConnectDevice::getInstance 的调用。 | 待确认 | — |
-| [0x3b338](0x3b338.c) | `spbt::BlueTooth::btSrv_setAutoConnConfig` | 功能未能确认；可见对 \_\_android\_log\_print、AutoConnectDevice::getInstance 的调用。 | 待确认 | — |
-| [0x3b394](0x3b394.c) | `spbt::BlueTooth::btSrv_getAutoConnConfig` | 功能未能确认；可见对 \_\_android\_log\_print、AutoConnectDevice::getInstance 的调用。 | 待确认 | — |
+| [0x3b2d0](0x3b2d0.c) | `spbt::BlueTooth::btSrv_startAutoConnection` | 实现 btSrv\_startAutoConnection：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrv\_startAutoConnection、\_\_android\_log\_print、AutoConnectDevice::getInstance、AutoConnectDevice::btSrv\_startAutoConnection，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b304](0x3b304.c) | `spbt::BlueTooth::btSrv_stopAutoConnection` | 实现 btSrv\_stopAutoConnection：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_stopAutoConnection、\_\_android\_log\_print、AutoConnectDevice::getInstance、AutoConnectDevice::btSrv\_stopAutoConnection，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b338](0x3b338.c) | `spbt::BlueTooth::btSrv_setAutoConnConfig` | 实现 btSrv\_setAutoConnConfig：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setAutoConnConfig、\_\_android\_log\_print、AutoConnectDevice::getInstance、AutoConnectDevice::btSrv\_setAutoConnConfig，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b394](0x3b394.c) | `spbt::BlueTooth::btSrv_getAutoConnConfig` | 实现 btSrv\_getAutoConnConfig：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getAutoConnConfig、\_\_android\_log\_print、AutoConnectDevice::getInstance、AutoConnectDevice::btSrv\_getAutoConnConfig，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3b3cc](0x3b3cc.c) | `spbt::AutoConnectDroppedDevice::getInstance` | AutoConnectDroppedDevice：读取 Instance。 | 已注释 | — |
-| [0x3b43c](0x3b43c.c) | `spbt::BlueTooth::btSrv_setDropAutoConnectionSwitch` | 功能未能确认；可见对 \_\_android\_log\_print、AutoConnectDroppedDevice::getInstance 的调用。 | 待确认 | — |
-| [0x3b470](0x3b470.c) | `spbt::BlueTooth::btSrv_setDroppedDeviceStopProfileFlag` | 功能未能确认；可见对 \_\_android\_log\_print、AutoConnectDroppedDevice::getInstance 的调用。 | 待确认 | — |
-| [0x3b4a4](0x3b4a4.c) | `spbt::BlueTooth::btSrv_stopDroppedAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print、AutoConnectDroppedDevice::getInstance 的调用。 | 待确认 | — |
+| [0x3b43c](0x3b43c.c) | `spbt::BlueTooth::btSrv_setDropAutoConnectionSwitch` | 实现 btSrv\_setDropAutoConnectionSwitch：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setDropAutoConnectionSwitch、\_\_android\_log\_print、AutoConnectDroppedDevice::getInstance，使用字符串 "BlueToothImpl"，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b470](0x3b470.c) | `spbt::BlueTooth::btSrv_setDroppedDeviceStopProfileFlag` | 实现 btSrv\_setDroppedDeviceStopProfileFlag：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_setDroppedDeviceStopProfileFlag、\_\_android\_log\_print、AutoConnectDroppedDevice::getInstance，使用字符串 "BlueToothImpl"，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b4a4](0x3b4a4.c) | `spbt::BlueTooth::btSrv_stopDroppedAutoConnection` | 实现 btSrv\_stopDroppedAutoConnection：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_stopDroppedAutoConnection、\_\_android\_log\_print、AutoConnectDroppedDevice::getInstance、AutoConnectDroppedDevice::stopAutoConnectDroppedDevice，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3b4d8](0x3b4d8.c) | `spbt::BtRemoveBond::getInstance` | BtRemoveBond：读取 Instance。 | 已注释 | — |
-| [0x3b520](0x3b520.c) | `spbt::BlueTooth::btSrv_getBondedDevicesNum` | 功能未能确认；可见对 BtRemoveBond::getInstance、BtRemoveBond::isBtBondedRemoving 的调用。 | 待确认 | — |
-| [0x3b58c](0x3b58c.c) | `spbt::BlueTooth::btSrv_getBondedDeviceByIndex` | 功能未能确认；可见对 BtRemoveBond::getInstance、BtRemoveBond::isBtBondedRemoving 的调用。 | 待确认 | — |
+| [0x3b520](0x3b520.c) | `spbt::BlueTooth::btSrv_getBondedDevicesNum` | 实现 btSrv\_getBondedDevicesNum：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getBondedDevicesNum、BtRemoveBond::getInstance、BtRemoveBond::isBtBondedRemoving、\_\_android\_log\_print、BTSrv\_getBondedDevicesNum，使用字符串 "BlueToothImpl"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3b58c](0x3b58c.c) | `spbt::BlueTooth::btSrv_getBondedDeviceByIndex` | 实现 btSrv\_getBondedDeviceByIndex：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_getBondedDeviceByIndex、BtRemoveBond::getInstance、BtRemoveBond::isBtBondedRemoving、\_\_android\_log\_print、BTSrv\_getBondedDeviceByIndex，使用字符串 "BlueToothImpl"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x3b638](0x3b638.c) | `spbt::BtScanTimeout::getInstance` | BtScanTimeout：读取 Instance。 | 已注释 | — |
-| [0x3b680](0x3b680.c) | `spbt::BlueTooth::btSrv_getDiscoverableTimeout` | 功能未能确认；可见对 BtScanTimeout::getInstance、BtScanTimeout::btSrv\_getDiscoverableTimeout 的调用。 | 待确认 | — |
-| [0x3b6d8](0x3b6d8.c) | `spbt::BlueTooth::btSrv_setDiscoverableTimeout` | 功能未能确认；可见对 \_\_android\_log\_print、BtScanTimeout::getInstance 的调用。 | 待确认 | — |
+| [0x3b680](0x3b680.c) | `spbt::BlueTooth::btSrv_getDiscoverableTimeout` | 实现 btSrv\_getDiscoverableTimeout：执行同步、等待或加解锁操作；调用 spbt::BlueTooth::btSrv\_getDiscoverableTimeout、BtScanTimeout::getInstance、BtScanTimeout::btSrv\_getDiscoverableTimeout、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，并访问全局量 PTR\_BTServiceCbk\_00068558，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b6d8](0x3b6d8.c) | `spbt::BlueTooth::btSrv_setDiscoverableTimeout` | 实现 btSrv\_setDiscoverableTimeout：执行同步、等待或加解锁操作；调用 spbt::BlueTooth::btSrv\_setDiscoverableTimeout、\_\_android\_log\_print、BtScanTimeout::getInstance、BtScanTimeout::btSrv\_setDiscoverableTimeout，使用字符串 "BlueToothImpl"，并访问全局量 PTR\_BTServiceCbk\_00068558，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3b72c](0x3b72c.c) | `spbt::BtPhoneCallStatus::getInstance` | BtPhoneCallStatus：读取 Instance。 | 已注释 | — |
-| [0x3b774](0x3b774.c) | `spbt::BlueTooth::BTPhoneDataCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BtPhoneCallStatus::getInstance 的调用。 | 待确认 | — |
-| [0x3b7d0](0x3b7d0.c) | `spbt::BlueTooth::DeleteTimer` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3b82c](0x3b82c.c) | `spbt::BlueTooth::AddTimer` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3b8d0](0x3b8d0.c) | `spbt::BlueTooth::btRfcommMgr_getReceiverProcesser` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3b90c](0x3b90c.c) | `spbt::BlueToothIBinderOperationFactory::getServiceName[abi:cxx11]` | 功能未能确认；可见对 std::\_\_cxx11::string::\_S\_copy\_chars 的调用。 | 待确认 | — |
+| [0x3b774](0x3b774.c) | `spbt::BlueTooth::BTPhoneDataCbk` | 实现 BTPhoneDataCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTPhoneDataCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BtPhoneCallStatus::getInstance、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT\_0006ba34，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b7d0](0x3b7d0.c) | `spbt::BlueTooth::DeleteTimer` | 实现 DeleteTimer：中止执行流程或报告断言失败；调用 spbt::BlueTooth::DeleteTimer、\_\_android\_log\_print、abort，使用字符串 "BlueToothImpl"，并访问全局量 DAT\_0006b9e4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3b82c](0x3b82c.c) | `spbt::BlueTooth::AddTimer` | 实现 AddTimer：中止执行流程或报告断言失败；调用 spbt::BlueTooth::AddTimer、\_\_android\_log\_print、abort、interval、DeleteTimer，使用字符串 "BlueToothImpl"，并访问全局量 DAT\_0006b9e4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3b8d0](0x3b8d0.c) | `spbt::BlueTooth::btRfcommMgr_getReceiverProcesser` | 实现 btRfcommMgr\_getReceiverProcesser：查询、读取或获取所需数据；调用 spbt::BlueTooth::btRfcommMgr\_getReceiverProcesser、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3b90c](0x3b90c.c) | `spbt::BlueToothIBinderOperationFactory::getServiceName[abi:cxx11]` | 实现 getServiceName\[abi:cxx11\]：查询、读取或获取所需数据；调用 spbt::BlueToothIBinderOperationFactory::getServiceName\_abi\_cxx11\_、std::\_\_cxx11::string::\_S\_copy\_chars，使用字符串 "spbluetooth"，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3b934](0x3b934.c) | `android::sp<spbt::BluetoothDataReceiverClient>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x3b94e](0x3b94e.c) | `android::sp<android::MessageHandler>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x3b968](0x3b968.c) | `android::sp<service_utils::MessageQueue>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x3b982](0x3b982.c) | `android::sp<android::MessageHandler>::sp<spbt::BTCBKQueueMsgHandler>` | 构造 sp 对象。 | 已注释 | — |
-| [0x3b9b4](0x3b9b4.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x3b9b4](0x3b9b4.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 android::RefBase::decStrong、operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x3ba54](0x3ba54.c) | `spbt::BnBlueTooth::~BnBlueTooth` | 析构 BnBlueTooth 对象。 | 已注释 | — |
 | [0x3bb40](0x3bb40.c) | `spbt::BlueTooth::BlueTooth` | 构造 BlueTooth 对象。 | 已注释 | — |
 | [0x3bb48](0x3bb48.c) | `spbt::BlueTooth::BlueTooth` | 构造 BlueTooth 对象。 | 已注释 | — |
@@ -684,104 +684,104 @@
 | [0x3bc5a](0x3bc5a.c) | `spbt::BnBlueTooth::~BnBlueTooth` | 析构 BnBlueTooth 对象。 | 已注释 | — |
 | [0x3bc6e](0x3bc6e.c) | `spbt::BnBlueTooth::~BnBlueTooth` | 析构 BnBlueTooth 对象。 | 已注释 | — |
 | [0x3bc7e](0x3bc7e.c) | `spbt::BnBlueTooth::~BnBlueTooth` | 析构 BnBlueTooth 对象。 | 已注释 | — |
-| [0x3bc84](0x3bc84.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,char*>,std::_Select1st<std::pair<unsigned_int_const,char*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,char*>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x3bc84](0x3bc84.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,char*>,std::_Select1st<std::pair<unsigned_int_const,char*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,char*>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x3bca4](0x3bca4.c) | `spbt::BlueToothCallbackQueue::BlueToothCallbackQueue` | 构造 BlueToothCallbackQueue 对象。 | 已注释 | — |
-| [0x3bdf0](0x3bdf0.c) | `spbt::BlueTooth::postEventBTServiceCbk` | 功能未能确认；可见对 DataMemoryBarrier、BlueToothCallbackQueue::getInstance 的调用。 | 待确认 | — |
+| [0x3bdf0](0x3bdf0.c) | `spbt::BlueTooth::postEventBTServiceCbk` | 实现 postEventBTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BlueTooth::postEventBTServiceCbk、DataMemoryBarrier、BlueToothCallbackQueue::getInstance、\_\_cxa\_guard\_acquire、BlueToothCallbackQueue::BlueToothCallbackQueue，使用字符串 "BluetoothCallBackEventHandler/BluetoothCallba…"，… | 已确认（静态）、重点复核 | — |
 | [0x3be70](0x3be70.c) | `spbt::BlueToothCallbackQueue::~BlueToothCallbackQueue` | 析构 BlueToothCallbackQueue 对象。 | 已注释 | — |
-| [0x3be9e](0x3be9e.c) | `std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x3bed0](0x3bed0.c) | `std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x3be9e](0x3be9e.c) | `std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 android::RefBase::decStrong、operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3bed0](0x3bed0.c) | `std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x3bef0](0x3bef0.c) | `spbt::BlueToothServerToApplicationEventHandler::~BlueToothServerToApplicationEventHandler` | 析构 BlueToothServerToApplicationEventHandler 对象。 | 已注释 | — |
 | [0x3bf20](0x3bf20.c) | `spbt::BlueToothServerToApplicationEventHandler::getInstance` | BlueToothServerToApplicationEventHandler：读取 Instance。 | 已注释 | — |
-| [0x3bfcc](0x3bfcc.c) | `spbt::BlueTooth::BTPhoneCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance 的调用。 | 待确认 | — |
-| [0x3c028](0x3c028.c) | `spbt::BlueTooth::BTPhoneBookCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance 的调用。 | 待确认 | — |
-| [0x3c084](0x3c084.c) | `spbt::BlueTooth::BTAudioCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance 的调用。 | 待确认 | — |
-| [0x3c12c](0x3c12c.c) | `spbt::BlueTooth::BTSppCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance 的调用。 | 待确认 | — |
-| [0x3c188](0x3c188.c) | `spbt::BlueTooth::BTHidCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance 的调用。 | 待确认 | — |
-| [0x3c1e4](0x3c1e4.c) | `spbt::BlueTooth::BTGattCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance 的调用。 | 待确认 | — |
-| [0x3c240](0x3c240.c) | `spbt::BlueTooth::establishCallback` | 功能未能确认；可见对 BlueToothServerToApplicationEventHandler::getInstance 的调用。 | 待确认 | — |
+| [0x3bfcc](0x3bfcc.c) | `spbt::BlueTooth::BTPhoneCbk` | 实现 BTPhoneCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTPhoneCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT\_0006ba34，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3c028](0x3c028.c) | `spbt::BlueTooth::BTPhoneBookCbk` | 实现 BTPhoneBookCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTPhoneBookCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT\_0006ba34，… | 已确认（静态）、重点复核 | — |
+| [0x3c084](0x3c084.c) | `spbt::BlueTooth::BTAudioCbk` | 实现 BTAudioCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTAudioCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance、BTUTF8CharCheck::getInstance、DataMemoryBarrier，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT\_0006ba34，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3c12c](0x3c12c.c) | `spbt::BlueTooth::BTSppCbk` | 实现 BTSppCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTSppCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT\_0006ba34，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3c188](0x3c188.c) | `spbt::BlueTooth::BTHidCbk` | 实现 BTHidCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTHidCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT\_0006ba34，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3c1e4](0x3c1e4.c) | `spbt::BlueTooth::BTGattCbk` | 实现 BTGattCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTGattCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothServerToApplicationEventHandler::getInstance、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT\_0006ba34，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3c240](0x3c240.c) | `spbt::BlueTooth::establishCallback` | 实现 establishCallback：处理相关业务逻辑；调用 spbt::BlueTooth::establishCallback、BlueToothServerToApplicationEventHandler::getInstance、BlueToothServerToApplicationEventHandler::establishCallback，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3c256](0x3c256.c) | `spbt::BlueTooth::getCallbackBpByKey` | BlueTooth：读取 CallbackBpByKey。 | 已注释 | — |
-| [0x3c26e](0x3c26e.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x3c26e](0x3c26e.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x3c294](0x3c294.c) | `spbt::RfcommFilterEventHandler::~RfcommFilterEventHandler` | 析构 RfcommFilterEventHandler 对象。 | 已注释 | — |
 | [0x3c2b8](0x3c2b8.c) | `spbt::RfcommFilterEventHandler::getInstance` | RfcommFilterEventHandler：读取 Instance。 | 已注释 | — |
-| [0x3c340](0x3c340.c) | `spbt::BlueTooth::releaseCallback` | 功能未能确认；可见对 BlueToothServerToApplicationEventHandler::getInstance、BlueToothServerToApplicationEventHandler::releaseCallback 的调用。 | 待确认 | — |
-| [0x3c360](0x3c360.c) | `spbt::BlueTooth::btRfcommMgr_bondCallBack` | 功能未能确认；可见对 \_\_android\_log\_print、RfcommFilterEventHandler::getInstance 的调用。 | 待确认 | — |
-| [0x3c3a0](0x3c3a0.c) | `spbt::BlueTooth::btRfcommMgr_unbondCallBack` | 功能未能确认；可见对 \_\_android\_log\_print、RfcommFilterEventHandler::getInstance 的调用。 | 待确认 | — |
-| [0x3c3e0](0x3c3e0.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x3c340](0x3c340.c) | `spbt::BlueTooth::releaseCallback` | 实现 releaseCallback：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::releaseCallback、BlueToothServerToApplicationEventHandler::getInstance、BlueToothServerToApplicationEventHandler::releaseCallback、RfcommFilterEventHandler::getInstance、RfcommFilterEventHandler::btRfcommMgr… | 已确认（静态）、重点复核 | — |
+| [0x3c360](0x3c360.c) | `spbt::BlueTooth::btRfcommMgr_bondCallBack` | 实现 btRfcommMgr\_bondCallBack：处理相关业务逻辑；调用 spbt::BlueTooth::btRfcommMgr\_bondCallBack、\_\_android\_log\_print、RfcommFilterEventHandler::getInstance、RfcommFilterEventHandler::btRfcommMgr\_bondCallBack，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3c3a0](0x3c3a0.c) | `spbt::BlueTooth::btRfcommMgr_unbondCallBack` | 实现 btRfcommMgr\_unbondCallBack：处理相关业务逻辑；调用 spbt::BlueTooth::btRfcommMgr\_unbondCallBack、\_\_android\_log\_print、RfcommFilterEventHandler::getInstance、RfcommFilterEventHandler::btRfcommMgr\_unbondCallBack，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3c3e0](0x3c3e0.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x3c406](0x3c406.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::~_Rb_tree` | 析构 \_Rb\_tree 对象。 | 已注释 | — |
 | [0x3c414](0x3c414.c) | `spbt::ProfileConnectManager::~ProfileConnectManager` | 析构 ProfileConnectManager 对象。 | 已注释 | — |
 | [0x3c440](0x3c440.c) | `spbt::BtDenyListEventHadnlder::~BtDenyListEventHadnlder` | 析构 BtDenyListEventHadnlder 对象。 | 已注释 | — |
 | [0x3c464](0x3c464.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::clear` | \_Rb\_tree：清除内容。 | 已注释 | — |
 | [0x3c47c](0x3c47c.c) | `spbt::ProfileConnectManager::ProfileConnectManager` | 构造 ProfileConnectManager 对象。 | 已注释 | — |
 | [0x3c514](0x3c514.c) | `spbt::ProfileConnectManager::getInstance` | ProfileConnectManager：读取 Instance。 | 已注释 | — |
-| [0x3c578](0x3c578.c) | `spbt::BlueTooth::BTServiceCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothCallBackHandle::getInstance 的调用。 | 待确认 | — |
-| [0x3c61c](0x3c61c.c) | `spbt::BlueTooth::btSrv_initBTService` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3c6e4](0x3c6e4.c) | `spbt::BlueTooth::btSrv_getDeviceState` | 功能未能确认；可见对 \_\_android\_log\_print、memcmp 的调用。 | 待确认 | — |
-| [0x3c8ec](0x3c8ec.c) | `spbt::BlueTooth::btSrv_removeBond` | 功能未能确认；可见对 \_\_android\_log\_print、memcmp 的调用。 | 待确认 | — |
-| [0x3c9f8](0x3c9f8.c) | `spbt::BlueTooth::btSrv_getConnectionState` | 功能未能确认；可见对 ProfileConnectManager::getInstance、ProfileConnectManager::btSrv\_getConnectionState 的调用。 | 待确认 | — |
-| [0x3cab8](0x3cab8.c) | `spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected` | 功能未能确认；可见对 \_\_android\_log\_print、ProfileConnectManager::getInstance 的调用。 | 待确认 | — |
-| [0x3caf4](0x3caf4.c) | `spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected` | 功能未能确认；可见对 \_\_android\_log\_print、ProfileConnectManager::getInstance 的调用。 | 待确认 | — |
-| [0x3cb34](0x3cb34.c) | `spbt::BlueTooth::btRfcommMgr_getUUidByHandle` | 功能未能确认；可见对 \_\_android\_log\_print、ProfileConnectManager::getInstance 的调用。 | 待确认 | — |
+| [0x3c578](0x3c578.c) | `spbt::BlueTooth::BTServiceCbk` | 实现 BTServiceCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTServiceCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothCallBackHandle::getInstance、BtPhoneCallStatus::getInstance、BlueToothServerToApplicationEventHandler::getInstance，使用字符串 "BlueTooth.cpp"，并访问全局量… | 已确认（静态）、重点复核 | — |
+| [0x3c61c](0x3c61c.c) | `spbt::BlueTooth::btSrv_initBTService` | 实现 btSrv\_initBTService：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_initBTService、\_\_android\_log\_print、abort、AutoConnectDevice::getInstance、AutoConnectDevice::btSrv\_setAutoConnConfig，使用字符串 "BlueToothImpl"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3c6e4](0x3c6e4.c) | `spbt::BlueTooth::btSrv_getDeviceState` | 实现 btSrv\_getDeviceState：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_getDeviceState、\_\_android\_log\_print、pstBtAddr、memcmp、ProfileConnectManager::getInstance，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，并访问全局量 LAB\_0003c70a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3c8ec](0x3c8ec.c) | `spbt::BlueTooth::btSrv_removeBond` | 实现 btSrv\_removeBond：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_removeBond、\_\_android\_log\_print、pstBtAddr、AnyBtAddr、memcmp，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3c9f8](0x3c9f8.c) | `spbt::BlueTooth::btSrv_getConnectionState` | 实现 btSrv\_getConnectionState：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_getConnectionState、ProfileConnectManager::getInstance、ProfileConnectManager::btSrv\_getConnectionState、\_\_android\_log\_print、pstBtAddr，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3cab8](0x3cab8.c) | `spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected` | 实现 btRfcommMgr\_isRfcommDeviceHandleConnected：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btRfcommMgr\_isRfcommDeviceHandleConnected、\_\_android\_log\_print、ProfileConnectManager::getInstance、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、abort，使用字符串 "BlueToothImpl"，并访问全… | 已确认（静态）、重点复核 | — |
+| [0x3caf4](0x3caf4.c) | `spbt::BlueTooth::btRfcommMgr_isRfcommDeviceHandleConnected` | 实现 btRfcommMgr\_isRfcommDeviceHandleConnected：解析输入并执行相应处理流程；调用 spbt::BlueTooth::btRfcommMgr\_isRfcommDeviceHandleConnected、\_\_android\_log\_print、ProfileConnectManager::getInstance、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、ProfileConnectManager::getHandle… | 已确认（静态）、重点复核 | — |
+| [0x3cb34](0x3cb34.c) | `spbt::BlueTooth::btRfcommMgr_getUUidByHandle` | 实现 btRfcommMgr\_getUUidByHandle：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btRfcommMgr\_getUUidByHandle、\_\_android\_log\_print、ProfileConnectManager::getInstance、abort、\_Rb\_tree，使用字符串 "BlueToothImpl"，并访问全局量 LAB\_00044c28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x3cb70](0x3cb70.c) | `spbt::BtDenyListEventHadnlder::getInstance` | BtDenyListEventHadnlder：读取 Instance。 | 已注释 | — |
-| [0x3cbe4](0x3cbe4.c) | `spbt::BlueTooth::BTConnectionCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、ProfileConnectManager::getInstance 的调用。 | 待确认 | — |
-| [0x3cc70](0x3cc70.c) | `spbt::BlueTooth::btSrv_setDenyConnection` | 功能未能确认；可见对 \_\_android\_log\_print、BtDenyListEventHadnlder::getInstance 的调用。 | 待确认 | — |
-| [0x3ccd8](0x3ccd8.c) | `spbt::BlueTooth::btSrv_clearDenyConnection` | 功能未能确认；可见对 \_\_android\_log\_print、BtDenyListEventHadnlder::getInstance 的调用。 | 待确认 | — |
-| [0x3cd30](0x3cd30.c) | `spbt::BlueTooth::btSrv_getDenyConnection` | 功能未能确认；可见对 BtDenyListEventHadnlder::getInstance、BtDenyListEventHadnlder::getDenyConnection 的调用。 | 待确认 | — |
-| [0x3cd8c](0x3cd8c.c) | `spbt::BlueTooth::BTRfcommCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、PreTreatmentEvent::getInstance 的调用。 | 待确认 | — |
+| [0x3cbe4](0x3cbe4.c) | `spbt::BlueTooth::BTConnectionCbk` | 实现 BTConnectionCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTConnectionCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、ProfileConnectManager::getInstance、BlueToothServerToApplicationEventHandler::getInstance、BtDenyListEventHadnlder::getInstance，使用字符串 "BlueTooth.c… | 已确认（静态）、重点复核 | — |
+| [0x3cc70](0x3cc70.c) | `spbt::BlueTooth::btSrv_setDenyConnection` | 实现 btSrv\_setDenyConnection：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setDenyConnection、\_\_android\_log\_print、pstBtAddr、BtDenyListEventHadnlder::getInstance、BtDenyListEventHadnlder::setDenyConnection，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3ccd8](0x3ccd8.c) | `spbt::BlueTooth::btSrv_clearDenyConnection` | 实现 btSrv\_clearDenyConnection：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv\_clearDenyConnection、\_\_android\_log\_print、pstBtAddr、BtDenyListEventHadnlder::getInstance、BtDenyListEventHadnlder::cleanDenyConnection，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3cd30](0x3cd30.c) | `spbt::BlueTooth::btSrv_getDenyConnection` | 实现 btSrv\_getDenyConnection：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv\_getDenyConnection、BtDenyListEventHadnlder::getInstance、BtDenyListEventHadnlder::getDenyConnection、\_\_android\_log\_print、pstBtAddr，使用字符串 "BlueToothImpl"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3cd8c](0x3cd8c.c) | `spbt::BlueTooth::BTRfcommCbk` | 实现 BTRfcommCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTRfcommCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、PreTreatmentEvent::getInstance、DataMemoryBarrier、\_\_cxa\_guard\_acquire，使用字符串 "BlueTooth.cpp"，并访问全局量 DAT\_0006ba34，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x3ce50](0x3ce50.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::_M_realloc_insert<unsigned_int_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
-| [0x3ceec](0x3ceec.c) | `spbt::BlueTooth::btSrv_disconnect` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x3d0c4](0x3d0c4.c) | `FUN_0003d0c4` | 功能未能确认；可见调用方 BTPhonebookParser\_vCardParser。 | 待确认 | — |
-| [0x3d0fc](0x3d0fc.c) | `FUN_0003d0fc` | 功能未能确认；可见调用方 BTPhonebookParser\_vCardParser。 | 待确认 | — |
-| [0x3d128](0x3d128.c) | `FUN_0003d128` | 功能未能确认；可见调用方 BTPhonebookParser\_vCardParser。 | 待确认 | — |
-| [0x3d160](0x3d160.c) | `FUN_0003d160` | 功能未能确认；可见对 \_\_android\_log\_print、strlen 的调用。 | 待确认 | — |
-| [0x3d1c0](0x3d1c0.c) | `BTPhonebookParser_vCardParser` | 功能未能确认；可见对 \_\_android\_log\_print、memcpy 的调用。 | 待确认 | — |
-| [0x3dd10](0x3dd10.c) | `BTPhonebookParser_atDataParser` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3df7c](0x3df7c.c) | `BTPhonebookParser_init` | 功能未能确认；可见将 param\_1 写入 \_DAT\_0006ba50 的操作。 | 待确认 | — |
-| [0x3e000](0x3e000.c) | `BTPhonebookParser_getParserBuf` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x3e3b0](0x3e3b0.c) | `FUN_0003e3b0` | 功能未能确认；可见对 \_\_android\_log\_print、bt\_phone\_send\_mgr\_msg 的调用。 | 待确认 | — |
-| [0x3e730](0x3e730.c) | `BTPhone_sm_init` | 功能未能确认；可见对 \_\_android\_log\_print、BTCall\_init 的调用。 | 待确认 | — |
-| [0x3e74c](0x3e74c.c) | `BTPhone_sm_deinit` | 功能未能确认；可见对 \_\_android\_log\_print、BTCall\_deinit 的调用。 | 待确认 | — |
-| [0x3e768](0x3e768.c) | `BTPhone_sm_getState` | 功能未能确认；可见对 BT\_GL\_MutexLock、BT\_GL\_MutexUnlock 的调用。 | 待确认 | — |
-| [0x3e784](0x3e784.c) | `BTPhone_sm_do_sm` | 功能未能确认；可见对 BT\_GL\_MutexLock、BT\_GL\_MutexUnlock 的调用。 | 待确认 | — |
-| [0x3e7dc](0x3e7dc.c) | `bt_phone_send_mgr_msg` | 功能未能确认；可见对 DataMemoryBarrier、\_M\_erase 的调用。 | 待确认 | — |
-| [0x3e8b4](0x3e8b4.c) | `BTCall_init` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3e8cc](0x3e8cc.c) | `BTCall_deinit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3e8e4](0x3e8e4.c) | `BTCall_clearInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3e918](0x3e918.c) | `BTCall_resetCall` | 功能未能确认；可见对 \_\_android\_log\_print、BTCall\_clearInfo 的调用。 | 待确认 | — |
-| [0x3e944](0x3e944.c) | `BTCall_updateByCiev` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3e96c](0x3e96c.c) | `BTCall_addCallNumber` | 功能未能确认；可见对 strlen、memcpy 的调用。 | 待确认 | — |
-| [0x3e9bc](0x3e9bc.c) | `BTCall_setDirection` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3e9dc](0x3e9dc.c) | `BTCall_setStatus` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3e9fc](0x3e9fc.c) | `BTCall_setConferenceCall` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3ea24](0x3ea24.c) | `BTCall_clone` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
+| [0x3ceec](0x3ceec.c) | `spbt::BlueTooth::btSrv_disconnect` | 实现 btSrv\_disconnect：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv\_disconnect、\_\_android\_log\_print、pstBtAddr、abort、ProfileConnectManager::getInstance，使用字符串 "BlueToothImpl"，并访问全局量 DAT\_00050c37，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3d0c4](0x3d0c4.c) | `FUN_0003d0c4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xffff、0xffffffff。 | 已确认（静态）、重点复核 | — |
+| [0x3d0fc](0x3d0fc.c) | `FUN_0003d0fc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3d128](0x3d128.c) | `FUN_0003d128` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3d160](0x3d160.c) | `FUN_0003d160` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_android\_log\_print、strlen、strncmp，使用字符串 "parameter error!!! "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x3d1c0](0x3d1c0.c) | `BTPhonebookParser_vCardParser` | 实现 BTPhonebookParser\_vCardParser：处理相关业务逻辑；调用 \_\_android\_log\_print、FUN\_0003d128、memset、FUN\_0003d0c4、FUN\_0003d160，使用字符串 "vCardParser "，并访问全局量 DAT\_0006ba54，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3dd10](0x3dd10.c) | `BTPhonebookParser_atDataParser` | 实现 BTPhonebookParser\_atDataParser：处理相关业务逻辑；调用 \_\_android\_log\_print、FUN\_0003d128、memset，使用字符串 "%s "，并访问全局量 DAT\_0006ba54，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x3df7c](0x3df7c.c) | `BTPhonebookParser_init` | 实现 BTPhonebookParser\_init：初始化、分配或创建对象并建立所需关联；调用 malloc，操作全局量 DAT\_0006ba48、DAT\_0006ba54，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3e000](0x3e000.c) | `BTPhonebookParser_getParserBuf` | 实现 BTPhonebookParser\_getParserBuf：查询、读取或获取所需数据；操作全局量 DAT\_0006ba48、DAT\_0006ba4c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3e3b0](0x3e3b0.c) | `FUN_0003e3b0` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 \_\_android\_log\_print、bt\_phone\_send\_mgr\_msg，使用字符串 "pPhoneCtrl NULL "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3e730](0x3e730.c) | `BTPhone_sm_init` | 实现 BTPhone\_sm\_init：初始化、分配或创建对象并建立所需关联；调用 \_\_android\_log\_print、BTCall\_init，使用字符串 "init "，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3e74c](0x3e74c.c) | `BTPhone_sm_deinit` | 实现 BTPhone\_sm\_deinit：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、BTCall\_deinit，使用字符串 "deinit "，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3e768](0x3e768.c) | `BTPhone_sm_getState` | 实现 BTPhone\_sm\_getState：查询、读取或获取所需数据；调用 BT\_GL\_MutexLock、BT\_GL\_MutexUnlock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3e784](0x3e784.c) | `BTPhone_sm_do_sm` | 实现 BTPhone\_sm\_do\_sm：处理相关业务逻辑；调用 BT\_GL\_MutexLock、BT\_GL\_MutexUnlock，操作全局量 DAT\_0006582c、PTR\_LAB\_0003e020\_1\_00065830，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3e7dc](0x3e7dc.c) | `bt_phone_send_mgr_msg` | 实现 bt\_phone\_send\_mgr\_msg：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、spbt::BlueToothServerToApplicationEventHandler::getInstance、\_\_cxa\_guard\_acquire、\_M\_erase、\_\_cxa\_guard\_release，使用字符串 "bt\_phone\_send\_mgr\_msg %d "，并访问全局量 PTR\_BTServiceCbk\_00068754，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3e8b4](0x3e8b4.c) | `BTCall_init` | 实现 BTCall\_init：初始化、分配或创建对象并建立所需关联；调用 \_\_android\_log\_print，使用字符串 "init "，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3e8cc](0x3e8cc.c) | `BTCall_deinit` | 实现 BTCall\_deinit：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print，使用字符串 "deinit "，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3e8e4](0x3e8e4.c) | `BTCall_clearInfo` | 实现 BTCall\_clearInfo：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、memset，使用字符串 "pCall NULL "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3e918](0x3e918.c) | `BTCall_resetCall` | 实现 BTCall\_resetCall：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、BTCall\_clearInfo，使用字符串 "pCall NULL "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3e944](0x3e944.c) | `BTCall_updateByCiev` | 实现 BTCall\_updateByCiev：设置、写入或发送数据；调用 \_\_android\_log\_print，使用字符串 "pCall NULL "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3e96c](0x3e96c.c) | `BTCall_addCallNumber` | 实现 BTCall\_addCallNumber：设置、写入或发送数据；调用 strlen、memset、memcpy、\_\_android\_log\_print，使用字符串 "pCall NULL "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3e9bc](0x3e9bc.c) | `BTCall_setDirection` | 实现 BTCall\_setDirection：设置、写入或发送数据；调用 \_\_android\_log\_print，使用字符串 "pCall NULL "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3e9dc](0x3e9dc.c) | `BTCall_setStatus` | 实现 BTCall\_setStatus：设置、写入或发送数据；调用 \_\_android\_log\_print，使用字符串 "pCall NULL "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3e9fc](0x3e9fc.c) | `BTCall_setConferenceCall` | 实现 BTCall\_setConferenceCall：设置、写入或发送数据；调用 \_\_android\_log\_print，使用字符串 "pCall NULL "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3ea24](0x3ea24.c) | `BTCall_clone` | 实现 BTCall\_clone：复制、移动或整理数据；调用 memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3ea6c](0x3ea6c.c) | `BTCall_dump` | 将调用转交给 \_\_android\_log\_print。 | 已注释 | — |
-| [0x3ea98](0x3ea98.c) | `FUN_0003ea98` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x3ead8](0x3ead8.c) | `FUN_0003ead8` | 功能未能确认；检查条件 param\_1 == 1。 | 待确认 | — |
-| [0x3eb14](0x3eb14.c) | `FUN_0003eb14` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3eb44](0x3eb44.c) | `BTPhone_deinit` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_Free 的调用。 | 待确认 | — |
-| [0x3ebfc](0x3ebfc.c) | `BTPhone_create` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3ecb4](0x3ecb4.c) | `BTPhone_destroy` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_deinit 的调用。 | 待确认 | — |
-| [0x3ed34](0x3ed34.c) | `spbt::BtPhoneCallStatus::BTConnectionCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003ed88） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x3eda8](0x3eda8.c) | `BTPhone_updateCallState` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_do\_sm 的调用。 | 待确认 | — |
-| [0x3edfc](0x3edfc.c) | `BTPhone_updateCievCallStatusChange` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_do\_sm 的调用。 | 待确认 | — |
-| [0x3ef08](0x3ef08.c) | `BTPhone_updateCievCallSetupStatusChange` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_do\_sm 的调用。 | 待确认 | — |
-| [0x3f030](0x3f030.c) | `BTPhone_updateCievCallHeldStatusChange` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_sm\_do\_sm 的调用。 | 待确认 | — |
-| [0x3f160](0x3f160.c) | `BTPhone_updateClcc` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3f22c](0x3f22c.c) | `BTPhone_updateClccFinished` | 功能未能确认；可见对 \_\_android\_log\_print、bt\_phone\_send\_mgr\_msg 的调用。 | 待确认 | — |
-| [0x3f278](0x3f278.c) | `spbt::BtPhoneCallStatus::BTPhoneDataCbk` | 功能未能确认；可见对 \_\_android\_log\_print、BTPhone\_updateCievCallStatusChange 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003f2ec） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x3f398](0x3f398.c) | `BTPhone_dump` | 功能未能确认；可见对 BT\_GL\_MutexLock、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x3f45c](0x3f45c.c) | `BTPhone_isProgressing` | 功能未能确认；可见对 BTPhone\_sm\_getState 的调用。 | 待确认 | — |
-| [0x3f474](0x3f474.c) | `BTPhone_isProcessing` | 功能未能确认；可见对 BTPhone\_sm\_getState 的调用。 | 待确认 | — |
-| [0x3f484](0x3f484.c) | `BTPhone_isIncoming` | 功能未能确认；可见对 BTPhone\_sm\_getState 的调用。 | 待确认 | — |
-| [0x3f4a8](0x3f4a8.c) | `BTPhone_isOutgoing` | 功能未能确认；可见对 BTPhone\_sm\_getState 的调用。 | 待确认 | — |
-| [0x3f4cc](0x3f4cc.c) | `BTPhone_getCallNumber` | 功能未能确认；可见返回表达式 piVar1 + 6。 | 待确认 | — |
-| [0x3f4e8](0x3f4e8.c) | `BTPhone_getProgressingCall` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3f56c](0x3f56c.c) | `BTPhone_getHoldCall` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3f5f4](0x3f5f4.c) | `BTPhone_getIncomingCall` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3f680](0x3f680.c) | `BTPhone_getOutgoingCall` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_MutexLock 的调用。 | 待确认 | — |
-| [0x3f70c](0x3f70c.c) | `BTPhone_getDeviceCallInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x3ea98](0x3ea98.c) | `FUN_0003ea98` | 内部函数：作为内部辅助例程执行数据处理；调用 memcmp，操作全局量 DAT\_0006ba64、DAT\_0006ba60，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x3ead8](0x3ead8.c) | `FUN_0003ead8` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3eb14](0x3eb14.c) | `FUN_0003eb14` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0003ea98、\_\_android\_log\_print，使用字符串 "BTPhone not exists "，并访问全局量 DAT\_0006ba64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3eb44](0x3eb44.c) | `BTPhone_deinit` | 实现 BTPhone\_deinit：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、BT\_GL\_Free、BT\_GL\_MutexDelete，使用字符串 "%s "，并访问全局量 DAT\_0006ba64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3ebfc](0x3ebfc.c) | `BTPhone_create` | 实现 BTPhone\_create：初始化、分配或创建对象并建立所需关联；调用 \_\_android\_log\_print、FUN\_0003ea98、BT\_GL\_MutexLock、BT\_GL\_Malloc、BTCall\_resetCall，使用字符串 "%s "，并访问全局量 DAT\_0006ba64，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3ecb4](0x3ecb4.c) | `BTPhone_destroy` | 实现 BTPhone\_destroy：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、FUN\_0003eb14、BTPhone\_sm\_deinit、BT\_GL\_MutexLock、BT\_GL\_Free，使用字符串 "%s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3ed34](0x3ed34.c) | `spbt::BtPhoneCallStatus::BTConnectionCbk` | 实现 BTConnectionCbk：中止执行流程或报告断言失败；调用 spbt::BtPhoneCallStatus::BTConnectionCbk、\_\_android\_log\_print、abort、BTPhone\_destroy、BTPhone\_create，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003ed88） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x3eda8](0x3eda8.c) | `BTPhone_updateCallState` | 实现 BTPhone\_updateCallState：设置、写入或发送数据；调用 \_\_android\_log\_print、FUN\_0003eb14、BTPhone\_sm\_do\_sm，使用字符串 "%s "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3edfc](0x3edfc.c) | `BTPhone_updateCievCallStatusChange` | 实现 BTPhone\_updateCievCallStatusChange：设置、写入或发送数据；调用 \_\_android\_log\_print、FUN\_0003eb14、BTPhone\_sm\_do\_sm，使用字符串 "%s "，并访问全局量 LAB\_0003eebe，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3ef08](0x3ef08.c) | `BTPhone_updateCievCallSetupStatusChange` | 实现 BTPhone\_updateCievCallSetupStatusChange：设置、写入或发送数据；调用 \_\_android\_log\_print、FUN\_0003eb14、BTPhone\_sm\_do\_sm，使用字符串 "%s "，并访问全局量 LAB\_0003efda，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3f030](0x3f030.c) | `BTPhone_updateCievCallHeldStatusChange` | 实现 BTPhone\_updateCievCallHeldStatusChange：设置、写入或发送数据；调用 \_\_android\_log\_print、FUN\_0003eb14、BTPhone\_sm\_do\_sm，使用字符串 "%s "，并访问全局量 LAB\_0003f116，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3f160](0x3f160.c) | `BTPhone_updateClcc` | 实现 BTPhone\_updateClcc：设置、写入或发送数据；调用 \_\_android\_log\_print、FUN\_0003eb14、BT\_GL\_MutexLock、BTCall\_clearInfo、FUN\_0003ead8，使用字符串 "%s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3f22c](0x3f22c.c) | `BTPhone_updateClccFinished` | 实现 BTPhone\_updateClccFinished：设置、写入或发送数据；调用 \_\_android\_log\_print、FUN\_0003eb14、bt\_phone\_send\_mgr\_msg，使用字符串 "%s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3f278](0x3f278.c) | `spbt::BtPhoneCallStatus::BTPhoneDataCbk` | 实现 BTPhoneDataCbk：处理相关业务逻辑；调用 spbt::BtPhoneCallStatus::BTPhoneDataCbk、\_\_android\_log\_print、BTPhone\_updateCievCallStatusChange、BTPhone\_updateCievCallSetupStatusChange、BTPhone\_updateCievCallHeldStatusChange，使用字符串 "error %s event:%d addr is null "，并访问全局量 LAB\_00… | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003f2ec） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x3f398](0x3f398.c) | `BTPhone_dump` | 实现 BTPhone\_dump：输出日志或调试信息；调用 BT\_GL\_MutexLock、\_\_android\_log\_print、BTPhone\_sm\_getState、BTCall\_dump、BT\_GL\_MutexUnlock，使用字符串 "pCtrl NULL "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x3f45c](0x3f45c.c) | `BTPhone_isProgressing` | 实现 BTPhone\_isProgressing：检查条件或比较数据并返回判断结果；调用 BTPhone\_sm\_getState，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3f474](0x3f474.c) | `BTPhone_isProcessing` | 实现 BTPhone\_isProcessing：检查条件或比较数据并返回判断结果；调用 BTPhone\_sm\_getState，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3f484](0x3f484.c) | `BTPhone_isIncoming` | 实现 BTPhone\_isIncoming：检查条件或比较数据并返回判断结果；调用 BTPhone\_sm\_getState，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3f4a8](0x3f4a8.c) | `BTPhone_isOutgoing` | 实现 BTPhone\_isOutgoing：检查条件或比较数据并返回判断结果；调用 BTPhone\_sm\_getState，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3f4cc](0x3f4cc.c) | `BTPhone_getCallNumber` | 实现 BTPhone\_getCallNumber：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3f4e8](0x3f4e8.c) | `BTPhone_getProgressingCall` | 实现 BTPhone\_getProgressingCall：查询、读取或获取所需数据；调用 \_\_android\_log\_print、FUN\_0003eb14、BT\_GL\_MutexLock、BTCall\_dump、BTCall\_clone，使用字符串 "%s "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3f56c](0x3f56c.c) | `BTPhone_getHoldCall` | 实现 BTPhone\_getHoldCall：查询、读取或获取所需数据；调用 \_\_android\_log\_print、FUN\_0003eb14、BT\_GL\_MutexLock、BTCall\_dump、BTCall\_clone，使用字符串 "%s "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3f5f4](0x3f5f4.c) | `BTPhone_getIncomingCall` | 实现 BTPhone\_getIncomingCall：查询、读取或获取所需数据；调用 \_\_android\_log\_print、FUN\_0003eb14、BT\_GL\_MutexLock、BTCall\_dump、BTCall\_clone，使用字符串 "%s "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3f680](0x3f680.c) | `BTPhone_getOutgoingCall` | 实现 BTPhone\_getOutgoingCall：查询、读取或获取所需数据；调用 \_\_android\_log\_print、FUN\_0003eb14、BT\_GL\_MutexLock、BTCall\_dump、BTCall\_clone，使用字符串 "%s "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3f70c](0x3f70c.c) | `BTPhone_getDeviceCallInfo` | 实现 BTPhone\_getDeviceCallInfo：查询、读取或获取所需数据；调用 FUN\_0003eb14、\_\_android\_log\_print，使用字符串 "pCtrl NULL "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3f72c](0x3f72c.c) | `std::__cxx11::string::_M_construct<char_const*>` | string：构造内部数据。 | 已注释 | — |
-| [0x3f774](0x3f774.c) | `BTPhone_init` | 功能未能确认；可见对 \_\_android\_log\_print、BT\_GL\_Malloc 的调用。 | 待确认 | — |
-| [0x3f8f0](0x3f8f0.c) | `spbt::BtPhoneCallStatus::BTServiceCbk` | 功能未能确认；可见对 BTPhone\_init、BTPhone\_deinit 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0003f926） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x3f774](0x3f774.c) | `BTPhone_init` | 实现 BTPhone\_init：初始化、分配或创建对象并建立所需关联；调用 \_\_android\_log\_print、BT\_GL\_Malloc、memset、std::\_\_cxx11::string::\_M\_construct&lt;char\_const\*&gt;、BT\_GL\_MutexCreate，使用字符串 "%s "，并访问全局量 DAT\_0006ba60，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3f8f0](0x3f8f0.c) | `spbt::BtPhoneCallStatus::BTServiceCbk` | 实现 BTServiceCbk：处理相关业务逻辑；调用 spbt::BtPhoneCallStatus::BTServiceCbk、BTPhone\_init、BTPhone\_deinit，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0003f926） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x3f938](0x3f938.c) | `spbt::IBlueToothCallback::getInterfaceDescriptor` | IBlueToothCallback：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x3f954](0x3f954.c) | `android::BpInterface<spbt::IBlueToothCallback>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x3f958](0x3f958.c) | `spbt::BpBlueToothCallback::BTGattCbk` | 将调用转交给 \_\_android\_log\_print。 | 已注释 | — |
@@ -793,15 +793,15 @@
 | [0x3fa90](0x3fa90.c) | `spbt::BpBlueToothCallback::BTPhoneCbk` | 将调用转交给 \_\_android\_log\_print。 | 已注释 | — |
 | [0x3fac4](0x3fac4.c) | `spbt::BpBlueToothCallback::BTConnectionCbk` | 将调用转交给 \_\_android\_log\_print。 | 已注释 | — |
 | [0x3faf8](0x3faf8.c) | `spbt::BpBlueToothCallback::BTServiceCbk` | 将调用转交给 \_\_android\_log\_print。 | 已注释 | — |
-| [0x3fb2c](0x3fb2c.c) | `spbt::BpBlueToothCallbackImpl::BTServiceCbk` | 功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x3fccc](0x3fccc.c) | `spbt::BpBlueToothCallbackImpl::BTPhoneCbk` | 功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x3fd50](0x3fd50.c) | `spbt::BpBlueToothCallbackImpl::BTAudioCbk` | 功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x3ff98](0x3ff98.c) | `spbt::BpBlueToothCallbackImpl::BTSppCbk` | 功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x400c4](0x400c4.c) | `spbt::BpBlueToothCallbackImpl::BTHidCbk` | 功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x40170](0x40170.c) | `spbt::BpBlueToothCallbackImpl::BTRfcommCbk` | 功能未能确认；可见对 \_\_android\_log\_print、android::Parcel::Parcel 的调用。 | 待确认 | — |
-| [0x40448](0x40448.c) | `spbt::BpBlueToothCallbackImpl::BTGattCbk` | 功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x40658](0x40658.c) | `spbt::BpBlueToothCallbackImpl::BTConnectionCbk` | 功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x406f4](0x406f4.c) | `spbt::BpBlueToothCallbackImpl::BTPhoneBookCbk` | 功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x3fb2c](0x3fb2c.c) | `spbt::BpBlueToothCallbackImpl::BTServiceCbk` | 实现 BTServiceCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTServiceCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "\[%s:%d\] EVENT\_SRV\_AT\_GET\_PHONE\_TIME phoneTime…… | 已确认（静态）、重点复核 | — |
+| [0x3fccc](0x3fccc.c) | `spbt::BpBlueToothCallbackImpl::BTPhoneCbk` | 实现 BTPhoneCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTPhoneCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x3fd50](0x3fd50.c) | `spbt::BpBlueToothCallbackImpl::BTAudioCbk` | 实现 BTAudioCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTAudioCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "\[%s:%d\] write payload error "，并访问全局量 LAB\_0003fe2c，… | 已确认（静态）、重点复核 | — |
+| [0x3ff98](0x3ff98.c) | `spbt::BpBlueToothCallbackImpl::BTSppCbk` | 实现 BTSppCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTSppCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "\[%s:%d\] write payload error "，并访问全局量 LAB\_0003fffe，根据条件… | 已确认（静态）、重点复核 | — |
+| [0x400c4](0x400c4.c) | `spbt::BpBlueToothCallbackImpl::BTHidCbk` | 实现 BTHidCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTHidCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "\[%s:%d\] Unknown event type: %d "，并访问全局量 DAT\_000516ba，根… | 已确认（静态）、重点复核 | — |
+| [0x40170](0x40170.c) | `spbt::BpBlueToothCallbackImpl::BTRfcommCbk` | 实现 BTRfcommCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTRfcommCbk、\_\_android\_log\_print、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "\[%s:%d\] BTRfcommEventType:%d "，并访问全局量 DAT\_000516ba，按多分支选… | 已确认（静态）、重点复核 | — |
+| [0x40448](0x40448.c) | `spbt::BpBlueToothCallbackImpl::BTGattCbk` | 实现 BTGattCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTGattCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "\[%s:%d\] write payload error "，并访问全局量 LAB\_000404ba，按多… | 已确认（静态）、重点复核 | — |
+| [0x40658](0x40658.c) | `spbt::BpBlueToothCallbackImpl::BTConnectionCbk` | 实现 BTConnectionCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTConnectionCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x406f4](0x406f4.c) | `spbt::BpBlueToothCallbackImpl::BTPhoneBookCbk` | 实现 BTPhoneBookCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTPhoneBookCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "\[%s:%d\] Given pValue is NULL but event typ… | 已确认（静态）、重点复核 | — |
 | [0x40c90](0x40c90.c) | `spbt::IBlueToothCallback::IBlueToothCallback` | 构造 IBlueToothCallback 对象。 | 已注释 | — |
 | [0x40cac](0x40cac.c) | `spbt::IBlueToothCallback::IBlueToothCallback` | 构造 IBlueToothCallback 对象。 | 已注释 | — |
 | [0x40d28](0x40d28.c) | `spbt::IBlueToothCallback::~IBlueToothCallback` | 析构 IBlueToothCallback 对象。 | 已注释 | — |
@@ -827,7 +827,7 @@
 | [0x40f2c](0x40f2c.c) | `spbt::BpBlueToothCallback::BpBlueToothCallback` | 构造 BpBlueToothCallback 对象。 | 已注释 | — |
 | [0x40f80](0x40f80.c) | `spbt::BpBlueToothCallback::BpBlueToothCallback` | 构造 BpBlueToothCallback 对象。 | 已注释 | — |
 | [0x40fa0](0x40fa0.c) | `android::BpInterface<spbt::IBlueToothCallback>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
-| [0x40ff4](0x40ff4.c) | `spbt::IBlueToothCallback::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x40ff4](0x40ff4.c) | `spbt::IBlueToothCallback::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 spbt::IBlueToothCallback::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x41124](0x41124.c) | `spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl` | 析构 BpBlueToothCallbackImpl 对象。 | 已注释 | — |
 | [0x4112c](0x4112c.c) | `spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl` | 析构 BpBlueToothCallbackImpl 对象。 | 已注释 | — |
 | [0x41132](0x41132.c) | `spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl` | 析构 BpBlueToothCallbackImpl 对象。 | 已注释 | — |
@@ -835,92 +835,92 @@
 | [0x41156](0x41156.c) | `spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl` | 析构 BpBlueToothCallbackImpl 对象。 | 已注释 | — |
 | [0x4115c](0x4115c.c) | `spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl` | 析构 BpBlueToothCallbackImpl 对象。 | 已注释 | — |
 | [0x4116c](0x4116c.c) | `spbt::BpBlueToothCallbackImpl::~BpBlueToothCallbackImpl` | 析构 BpBlueToothCallbackImpl 对象。 | 已注释 | — |
-| [0x41174](0x41174.c) | `FUN_00041174` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
+| [0x41174](0x41174.c) | `FUN_00041174` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memmove，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4118e](0x4118e.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::vector` | 构造 vector 对象。 | 已注释 | — |
 | [0x411da](0x411da.c) | `FUN_000411da` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
 | [0x4121a](0x4121a.c) | `std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
 | [0x4122a](0x4122a.c) | `android::sp<spbt::IBlueToothCallback>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x41244](0x41244.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::erase[abi:cxx11]` | 功能未能确认；可见对 std::\_Rb\_tree\_increment、std::\_Rb\_tree\_rebalance\_for\_erase 的调用。 | 待确认 | — |
-| [0x41272](0x41272.c) | `spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBackByKey` | 功能未能确认；可见对 std::\_Rb\_tree\_increment、erase\_abi\_cxx11\_ 的调用。 | 待确认 | — |
-| [0x412a4](0x412a4.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_check_len` | 功能未能确认；可见对 std::\_\_throw\_length\_error、CARRY4 的调用。 | 待确认 | — |
+| [0x41244](0x41244.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::erase[abi:cxx11]` | 实现 erase\[abi:cxx11\]：清理、释放相关资源或注销对象；调用 erase\_abi\_cxx11\_、std::\_Rb\_tree\_increment、std::\_Rb\_tree\_rebalance\_for\_erase、\_Vector\_base、operator\_delete，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x41272](0x41272.c) | `spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBackByKey` | 实现 btRfcommMgr\_unbondCallBackByKey：处理相关业务逻辑；调用 spbt::RfcommFilterEventHandler::btRfcommMgr\_unbondCallBackByKey、std::\_Rb\_tree\_increment、erase\_abi\_cxx11\_，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x412a4](0x412a4.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_check_len` | 实现 \_M\_check\_len：检查条件或比较数据并返回判断结果；调用 std::\_\_throw\_length\_error、CARRY4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x412d8](0x412d8.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
 | [0x41354](0x41354.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::emplace_back<unsigned_char>` | vector：在末尾就地构造元素。 | 已注释 | — |
 | [0x413d0](0x413d0.c) | `spbt::RfcommFilterEventHandler::getUUidFromEvent` | RfcommFilterEventHandler：读取 UUidFromEvent。 | 已注释 | — |
-| [0x414dc](0x414dc.c) | `std::__equal<true>::equal<unsigned_char>` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
+| [0x414dc](0x414dc.c) | `std::__equal<true>::equal<unsigned_char>` | 实现 equal&lt;unsigned\_char&gt;：检查条件或比较数据并返回判断结果；调用 std::\_\_equal&lt;true&gt;::equal&lt;unsigned char&gt;、std::\_\_equal&lt;true&gt;::equal&lt;unsigned\_char&gt;、memcmp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x414f6](0x414f6.c) | `spbt::RfcommFilterEventHandler::findUUidBondCallBACK` | RfcommFilterEventHandler：查找 UUidBondCallBACK。 | 已注释 | — |
-| [0x4154c](0x4154c.c) | `spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBack` | 功能未能确认；可见对 push\_back、\_Vector\_base 的调用。 | 待确认 | — |
-| [0x415d2](0x415d2.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_Alloc_node>` | 功能未能确认；可见将 param\_2 写入 p\_Var1 偏移 4 处的操作。 | 待确认 | — |
-| [0x41644](0x41644.c) | `spbt::RfcommFilterEventHandler::BTRfcommCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
+| [0x4154c](0x4154c.c) | `spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBack` | 实现 btRfcommMgr\_unbondCallBack：处理相关业务逻辑；调用 spbt::RfcommFilterEventHandler::btRfcommMgr\_unbondCallBack、push\_back、\_Vector\_base、vector、std::\_\_equal&lt;true&gt;::equal&lt;unsigned\_char&gt;，操作全局量 LAB\_000415ac，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x415d2](0x415d2.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_Alloc_node>` | 实现 \_M\_copy&lt;std::\_Rb\_tree&lt;std::vector&lt;unsigned\_char,std::allocator&lt;unsigned\_char&gt;&gt;,std::pair&lt;std::vec…：查询、读取或获取所需数据；调用 std::allocator&lt;unsigned char&gt; &gt; const, int&gt; &gt; &gt;::\_Alloc\_node&gt;、std::allocator&lt;unsigned\_char&gt;&gt;const,int&gt;&gt;&gt;::\_Alloc\_node&gt;、FUN\_000411da，根据条件分支处… | 已确认（静态）、重点复核 | — |
+| [0x41644](0x41644.c) | `spbt::RfcommFilterEventHandler::BTRfcommCbk` | 实现 BTRfcommCbk：中止执行流程或报告断言失败；调用 spbt::RfcommFilterEventHandler::BTRfcommCbk、\_\_android\_log\_print、abort、getUUidFromEvent、std::allocator&lt;unsigned\_char&gt;&gt;const,int&gt;&gt;&gt;::\_Alloc\_node&gt;，使用字符串 "BlueToothImpl"，并访问全局量 DAT\_000517a8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x417e4](0x417e4.c) | `std::operator<` | std：比较两个值的先后次序。 | 已注释 | — |
-| [0x41814](0x41814.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,int>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、\_Vector\_base 的调用。 | 待确认 | — |
-| [0x418d6](0x418d6.c) | `spbt::RfcommFilterEventHandler::btRfcommMgr_bondCallBack` | 功能未能确认；可见对 push\_back、vector 的调用。 | 待确认 | — |
-| [0x41960](0x41960.c) | `FUN_00041960` | 功能未能确认；可见对 memcmp、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x41a10](0x41a10.c) | `spbt::BtRemoveBond::BTServiceCbk` | 功能未能确认；可见对 memcmp、\_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041ab4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x41b30](0x41b30.c) | `spbt::BtRemoveBond::btSrv_removeBond` | 功能未能确认；可见对 memcmp、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x41814](0x41814.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,int>>>::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,int>>` | 实现 \_M\_emplace\_unique&lt;std::pair&lt;std::vector&lt;unsigned\_char,std::allocator&lt;unsigned\_char&gt;&gt;,int&gt;&gt;：处理相关业务逻辑；调用 std::vector&lt;unsigned char, std::allocator&lt;unsigned char&gt; &gt;, int&gt; &gt;、std::vector&lt;unsigned\_char,std::allocator&lt;unsigned\_char&gt;&gt;,int&gt;&gt;、operator\_new、std::\_Rb… | 已确认（静态）、重点复核 | — |
+| [0x418d6](0x418d6.c) | `spbt::RfcommFilterEventHandler::btRfcommMgr_bondCallBack` | 实现 btRfcommMgr\_bondCallBack：处理相关业务逻辑；调用 spbt::RfcommFilterEventHandler::btRfcommMgr\_bondCallBack、push\_back、vector、findUUidBondCallBACK、\_Vector\_base，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x41960](0x41960.c) | `FUN_00041960` | 内部函数：中止执行流程或报告断言失败；调用 memcmp、\_\_android\_log\_print、abort，使用字符串 "BtRemoveBond"，并访问全局量 DAT\_0006ba70，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x41a10](0x41a10.c) | `spbt::BtRemoveBond::BTServiceCbk` | 实现 BTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BtRemoveBond::BTServiceCbk、FUN\_00041960、memcmp、\_\_android\_log\_print、abort，使用字符串 "delDeviceAddress"，并访问全局量 DAT\_0006ba70，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00041ab4） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41b30](0x41b30.c) | `spbt::BtRemoveBond::btSrv_removeBond` | 实现 btSrv\_removeBond：中止执行流程或报告断言失败；调用 spbt::BtRemoveBond::btSrv\_removeBond、FUN\_00041960、memcmp、\_\_android\_log\_print、abort，使用字符串 "btSrv\_removeBond"，并访问全局量 DAT\_0006ba70，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x41c8c](0x41c8c.c) | `spbt::BtRemoveBond::setMaxPairedDevice` | BtRemoveBond：设置 MaxPairedDevice。 | 已注释 | — |
 | [0x41d00](0x41d00.c) | `spbt::BtRemoveBond::isBtBondedRemoving` | BtRemoveBond：判断是否为 BtBondedRemoving。 | 已注释 | — |
 | [0x41d04](0x41d04.c) | `spbt::BtRemoveBond::setBtBondedRemovingStatus` | BtRemoveBond：设置 BtBondedRemovingStatus。 | 已注释 | — |
-| [0x41d08](0x41d08.c) | `spbt::BtRemoveBond::BTConnectionCbk` | 功能未能确认；可见对 ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041da2） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
-| [0x41dd4](0x41dd4.c) | `spbt::BtRemoveBond::BTRfcommCbk` | 功能未能确认；可见对 ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00041e6a） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
-| [0x41e9c](0x41e9c.c) | `spbt::PreTreatmentEvent::BTRfcommCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x41fbc](0x41fbc.c) | `FUN_00041fbc` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
-| [0x42020](0x42020.c) | `FUN_00042020` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
-| [0x42080](0x42080.c) | `spbt::BtDenyListEventHadnlder::BTConnectionCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x421e8](0x421e8.c) | `spbt::BtDenyListEventHadnlder::BTRfcommCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x42368](0x42368.c) | `spbt::BtDenyListEventHadnlder::BTServiceCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000423e4） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41d08](0x41d08.c) | `spbt::BtRemoveBond::BTConnectionCbk` | 实现 BTConnectionCbk：中止执行流程或报告断言失败；调用 spbt::BtRemoveBond::BTConnectionCbk、FUN\_00041960、ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected、\_\_android\_log\_print，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，并访问全局量 LAB\_00041… | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00041da2） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41dd4](0x41dd4.c) | `spbt::BtRemoveBond::BTRfcommCbk` | 实现 BTRfcommCbk：中止执行流程或报告断言失败；调用 spbt::BtRemoveBond::BTRfcommCbk、FUN\_00041960、ProfileConnectManager::getInstance、ProfileConnectManager::isNoneProfileConnected、\_\_android\_log\_print，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，并访问全局量 LAB\_00041e50，根据条件… | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00041e6a） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
+| [0x41e9c](0x41e9c.c) | `spbt::PreTreatmentEvent::BTRfcommCbk` | 实现 BTRfcommCbk：中止执行流程或报告断言失败；调用 spbt::PreTreatmentEvent::BTRfcommCbk、\_\_android\_log\_print、abort、operator\_new、operator\_new\_\_，使用字符串 "PreTreatmentEvent"，并访问全局量 LAB\_00041ed4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x41fbc](0x41fbc.c) | `FUN_00041fbc` | 内部函数：作为内部辅助例程执行数据处理；使用字符串 "HFPHF"，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x42020](0x42020.c) | `FUN_00042020` | 内部函数：作为内部辅助例程执行数据处理；调用 memcmp，操作全局量 DAT\_0006ba74，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x42080](0x42080.c) | `spbt::BtDenyListEventHadnlder::BTConnectionCbk` | 实现 BTConnectionCbk：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::BTConnectionCbk、\_\_android\_log\_print、FUN\_00041fbc、FUN\_00042020、abort，使用字符串 "BtDenyListEventHadnlder"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x421e8](0x421e8.c) | `spbt::BtDenyListEventHadnlder::BTRfcommCbk` | 实现 BTRfcommCbk：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::BTRfcommCbk、\_\_android\_log\_print、FUN\_00042020、abort，使用字符串 "BtDenyListEventHadnlder"，并访问全局量 LAB\_000422fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42368](0x42368.c) | `spbt::BtDenyListEventHadnlder::BTServiceCbk` | 实现 BTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::BTServiceCbk、FUN\_00042020、\_\_android\_log\_print、abort、BlueTooth::AddTimer，使用字符串 "BtDenyListEventHadnlder"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000423e4） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, lr}。核对间接跳转目标及返回寄存器 |
 | [0x42408](0x42408.c) | `spbt::BtDenyListEventHadnlder::setAllProfileDisconnectDevice` | BtDenyListEventHadnlder：设置 AllProfileDisconnectDevice。 | 已注释 | — |
 | [0x4250c](0x4250c.c) | `spbt::BtDenyListEventHadnlder::isAllProfileDisconnectDevice` | 将调用转交给 FUN\_00042020。 | 已注释 | — |
 | [0x42520](0x42520.c) | `spbt::BtDenyListEventHadnlder::setMaxPairDevice` | BtDenyListEventHadnlder：设置 MaxPairDevice。 | 已注释 | — |
-| [0x42598](0x42598.c) | `spbt::BtDenyListEventHadnlder::btConnectClearAllProfileDenyList` | 功能未能确认；可见对 memcmp、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x426f8](0x426f8.c) | `spbt::BtDenyListEventHadnlder::timerProcess` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x427b4](0x427b4.c) | `FUN_000427b4` | 功能未能确认；可见对 DataMemoryBarrier、spbt::BtDenyListEventHadnlder::getInstance 的调用。 | 待确认 | — |
-| [0x42844](0x42844.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::erase[abi:cxx11]` | 功能未能确认；可见对 std::\_Rb\_tree\_increment、std::\_Rb\_tree\_rebalance\_for\_erase 的调用。 | 待确认 | — |
+| [0x42598](0x42598.c) | `spbt::BtDenyListEventHadnlder::btConnectClearAllProfileDenyList` | 实现 btConnectClearAllProfileDenyList：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::btConnectClearAllProfileDenyList、FUN\_00042020、memcmp、\_\_android\_log\_print、abort，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，并访问全局量 DAT\_0006ba74，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x426f8](0x426f8.c) | `spbt::BtDenyListEventHadnlder::timerProcess` | 实现 timerProcess：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::timerProcess、\_\_android\_log\_print、abort、memcmp、btConnectClearAllProfileDenyList，使用字符串 "BtDenyListEventHadnlder"，并访问全局量 DAT\_0006ba74，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x427b4](0x427b4.c) | `FUN_000427b4` | 内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、spbt::BtDenyListEventHadnlder::getInstance、\_\_cxa\_guard\_acquire、\_M\_erase、\_\_cxa\_guard\_release，操作全局量 PTR\_BTServiceCbk\_0006851c、DAT\_0006b7c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42844](0x42844.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::erase[abi:cxx11]` | 实现 erase\[abi:cxx11\]：清理、释放相关资源或注销对象；调用 erase\_abi\_cxx11\_、std::\_Rb\_tree\_increment、std::\_Rb\_tree\_rebalance\_for\_erase、\_Vector\_base、operator\_delete，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x42872](0x42872.c) | `std::_Vector_base<unsigned_char,std::allocator<unsigned_char>>::_M_create_storage` | \_Vector\_base：创建内部存储。 | 已注释 | — |
-| [0x42894](0x42894.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、\_Vector\_base 的调用。 | 待确认 | — |
+| [0x42894](0x42894.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_emplace_unique<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>` | 实现 \_M\_emplace\_unique&lt;std::pair&lt;std::vector&lt;unsigned\_char,std::allocator&lt;unsigned\_char&gt;&gt;,unsigned\_int&gt;&gt;：处理相关业务逻辑；调用 std::allocator&lt;unsigned char&gt; &gt;, unsigned int&gt; &gt;、std::vector&lt;unsigned\_char,std::allocator&lt;unsigned\_char&gt;&gt;,unsigned\_int&gt;&gt;、operator\_new、std::\_Rb… | 已确认（静态）、重点复核 | — |
 | [0x42956](0x42956.c) | `std::__copy_move<false,true,std::random_access_iterator_tag>::__copy_m<unsigned_char>` | 在源区间和目标区间之间复制或移动元素。 | 已注释 | — |
 | [0x4296e](0x4296e.c) | `FUN_0004296e` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x429ae](0x429ae.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_Alloc_node>` | 功能未能确认；可见将 param\_2 写入 p\_Var1 偏移 4 处的操作。 | 待确认 | — |
+| [0x429ae](0x429ae.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_Alloc_node>` | 实现 \_M\_copy&lt;std::\_Rb\_tree&lt;std::vector&lt;unsigned\_char,std::allocator&lt;unsigned\_char&gt;&gt;,std::pair&lt;std::vec…：查询、读取或获取所需数据；调用 std::allocator&lt;unsigned char&gt; &gt; const, unsigned int&gt; &gt; &gt;::\_Alloc\_node&gt;、std::allocator&lt;unsigned\_char&gt;&gt;const,unsigned\_int&gt;&gt;&gt;::\_Alloc\_node&gt;、FU… | 已确认（静态）、重点复核 | — |
 | [0x42a1e](0x42a1e.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_Rb_tree` | 构造 \_Rb\_tree 对象。 | 已注释 | — |
-| [0x42a64](0x42a64.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_range_insert<unsigned_char*>` | 功能未能确认；可见对 memmove、std::\_\_throw\_length\_error 的调用。 | 待确认 | — |
-| [0x42b64](0x42b64.c) | `spbt::BtDenyListEventHadnlder::getDenyConnection` | 功能未能确认；可见对 \_Rb\_tree、\_Vector\_base 的调用。 | 待确认 | — |
-| [0x42c5c](0x42c5c.c) | `spbt::BtDenyListEventHadnlder::cleanDenyConnection` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
+| [0x42a64](0x42a64.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::_M_range_insert<unsigned_char*>` | 实现 \_M\_range\_insert&lt;unsigned\_char\*&gt;：设置、写入或发送数据；调用 std::allocator&lt;unsigned char&gt; &gt;::\_M\_range\_insert&lt;unsigned char\*&gt;、std::allocator&lt;unsigned\_char&gt;&gt;::\_M\_range\_insert&lt;unsigned\_char\*&gt;、\_\_copy\_m&lt;unsigned\_char&gt;、memmove、std::\_\_throw\_length\_error，使用字符串 "vector::\_M\_ran… | 已确认（静态）、重点复核 | — |
+| [0x42b64](0x42b64.c) | `spbt::BtDenyListEventHadnlder::getDenyConnection` | 实现 getDenyConnection：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::getDenyConnection、\_Rb\_tree、std::allocator&lt;unsigned\_char&gt;&gt;::\_M\_range\_insert&lt;unsigned\_char\*&gt;、\_Vector\_base、vector，使用字符串 "BtDenyListEventHadnlder"，并访问全局量 LAB\_00042c06，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x42c5c](0x42c5c.c) | `spbt::BtDenyListEventHadnlder::cleanDenyConnection` | 实现 cleanDenyConnection：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::cleanDenyConnection、\_\_android\_log\_print、abort、std::allocator&lt;unsigned\_char&gt;&gt;::\_M\_range\_insert&lt;unsigned\_char\*&gt;、\_M\_create\_storage，使用字符串 "BtDenyListEventHadnlder"，并访问全局量 DAT\_00051bcb，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x42df0](0x42df0.c) | `spbt::BtDenyListEventHadnlder::setDenyConnection` | BtDenyListEventHadnlder：设置 DenyConnection。 | 已注释 | — |
-| [0x42f10](0x42f10.c) | `spbt::BtScanTimeout::BTServiceCbk` | 功能未能确认；可见对 BlueTooth::DeleteTimer、BlueTooth::AddTimer 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00042fd2） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x430c0](0x430c0.c) | `spbt::BtScanTimeout::btSrv_setDiscoverableTimeout` | 功能未能确认；可见对 BlueTooth::DeleteTimer、BlueTooth::AddTimer 的调用。 | 待确认 | — |
-| [0x431c4](0x431c4.c) | `spbt::BtScanTimeout::btSrv_getDiscoverableTimeout` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x4320c](0x4320c.c) | `FUN_0004320c` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x43288](0x43288.c) | `spbt::AutoConnectDevice::btSrv_stopAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x43354](0x43354.c) | `spbt::AutoConnectDevice::btSrv_setAutoConnConfig` | 功能未能确认；可见将 param\_2 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
-| [0x4337c](0x4337c.c) | `spbt::AutoConnectDevice::btSrv_getAutoConnConfig` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x433cc](0x433cc.c) | `spbt::AutoConnectDevice::btSrv_setMaxPairDeviceNumber` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
+| [0x42f10](0x42f10.c) | `spbt::BtScanTimeout::BTServiceCbk` | 实现 BTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BtScanTimeout::BTServiceCbk、BlueTooth::DeleteTimer、BlueTooth::AddTimer、\_\_android\_log\_print、abort，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，并访问全局量 DAT\_0006ba7c，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00042fd2） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x430c0](0x430c0.c) | `spbt::BtScanTimeout::btSrv_setDiscoverableTimeout` | 实现 btSrv\_setDiscoverableTimeout：中止执行流程或报告断言失败；调用 spbt::BtScanTimeout::btSrv\_setDiscoverableTimeout、BlueTooth::DeleteTimer、BlueTooth::AddTimer、\_\_android\_log\_print、abort，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，并访问全局量 DAT\_0006ba7c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x431c4](0x431c4.c) | `spbt::BtScanTimeout::btSrv_getDiscoverableTimeout` | 实现 btSrv\_getDiscoverableTimeout：中止执行流程或报告断言失败；调用 spbt::BtScanTimeout::btSrv\_getDiscoverableTimeout、\_\_android\_log\_print、abort，使用字符串 "BtScanTimeout"，并访问全局量 DAT\_0006ba7c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x4320c](0x4320c.c) | `FUN_0004320c` | 内部函数：中止执行流程或报告断言失败；调用 \_\_android\_log\_print、abort、memcmp，使用字符串 "AutoConnectDevice"，并访问全局量 DAT\_0006ba84，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x43288](0x43288.c) | `spbt::AutoConnectDevice::btSrv_stopAutoConnection` | 实现 btSrv\_stopAutoConnection：中止执行流程或报告断言失败；调用 spbt::AutoConnectDevice::btSrv\_stopAutoConnection、\_\_android\_log\_print、abort、memset，使用字符串 "AutoConnectDevice"，并访问全局量 DAT\_0006ba84，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x43354](0x43354.c) | `spbt::AutoConnectDevice::btSrv_setAutoConnConfig` | 实现 btSrv\_setAutoConnConfig：设置、写入或发送数据；调用 spbt::AutoConnectDevice::btSrv\_setAutoConnConfig，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4337c](0x4337c.c) | `spbt::AutoConnectDevice::btSrv_getAutoConnConfig` | 实现 btSrv\_getAutoConnConfig：中止执行流程或报告断言失败；调用 spbt::AutoConnectDevice::btSrv\_getAutoConnConfig、\_\_android\_log\_print、abort，使用字符串 "AutoConnectDevice"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x433cc](0x433cc.c) | `spbt::AutoConnectDevice::btSrv_setMaxPairDeviceNumber` | 实现 btSrv\_setMaxPairDeviceNumber：中止执行流程或报告断言失败；调用 spbt::AutoConnectDevice::btSrv\_setMaxPairDeviceNumber、free、malloc、\_\_android\_log\_print、abort，使用字符串 "AutoConnectDevice"，并访问全局量 DAT\_0006ba84，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x43470](0x43470.c) | `spbt::AutoConnectDevice::isDeviceConnectConfigProfile` | AutoConnectDevice：判断是否为 DeviceConnectConfigProfile。 | 已注释 | — |
 | [0x43524](0x43524.c) | `spbt::AutoConnectDevice::isDeviceConnectNumberFull` | AutoConnectDevice：判断是否为 DeviceConnectNumberFull。 | 已注释 | — |
 | [0x43614](0x43614.c) | `spbt::AutoConnectDevice::setAutoConnectAllBonded` | AutoConnectDevice：设置 AutoConnectAllBonded。 | 已注释 | — |
 | [0x4381c](0x4381c.c) | `spbt::AutoConnectDevice::setAutoConnectSpecific` | AutoConnectDevice：设置 AutoConnectSpecific。 | 已注释 | — |
 | [0x439d4](0x439d4.c) | `spbt::AutoConnectDevice::setAutoConnectFirstBonded` | AutoConnectDevice：设置 AutoConnectFirstBonded。 | 已注释 | — |
 | [0x43bc4](0x43bc4.c) | `spbt::AutoConnectDevice::isDeviceInRecordConnectedDeviceList` | AutoConnectDevice：判断是否为 DeviceInRecordConnectedDeviceList。 | 已注释 | — |
-| [0x43c28](0x43c28.c) | `spbt::AutoConnectDevice::connectFisrtDevice` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x43e0c](0x43e0c.c) | `spbt::AutoConnectDevice::btSrv_startAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print、isDeviceConnectNumberFull 的调用。 | 待确认 | — |
-| [0x43f38](0x43f38.c) | `spbt::AutoConnectDevice::BTServiceCbk` | 功能未能确认；可见对 btSrv\_startAutoConnection、memcmp 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00043f7c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x43fe0](0x43fe0.c) | `spbt::AutoConnectDevice::debugList` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
+| [0x43c28](0x43c28.c) | `spbt::AutoConnectDevice::connectFisrtDevice` | 实现 connectFisrtDevice：中止执行流程或报告断言失败；调用 spbt::AutoConnectDevice::connectFisrtDevice、FUN\_0004320c、\_\_android\_log\_print、abort、memcmp，使用字符串 "AutoConnectDevice"，并访问全局量 DAT\_0006ba84，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x43e0c](0x43e0c.c) | `spbt::AutoConnectDevice::btSrv_startAutoConnection` | 实现 btSrv\_startAutoConnection：中止执行流程或报告断言失败；调用 spbt::AutoConnectDevice::btSrv\_startAutoConnection、\_\_android\_log\_print、FUN\_0004320c、isDeviceConnectNumberFull、setAutoConnectSpecific，使用字符串 "AutoConnectDevice"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x43f38](0x43f38.c) | `spbt::AutoConnectDevice::BTServiceCbk` | 实现 BTServiceCbk：处理相关业务逻辑；调用 spbt::AutoConnectDevice::BTServiceCbk、btSrv\_startAutoConnection、memcmp，操作全局量 DAT\_0006ba80、DAT\_0006ba84，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00043f7c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x43fe0](0x43fe0.c) | `spbt::AutoConnectDevice::debugList` | 实现 debugList：中止执行流程或报告断言失败；调用 spbt::AutoConnectDevice::debugList、\_\_android\_log\_print、abort、mMaxRecord、memcmp，使用字符串 "AutoConnectDevice"，并访问全局量 DAT\_0006ba84，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x440d8](0x440d8.c) | `std::vector<spbt::_BTAddr,std::allocator<spbt::_BTAddr>>::_M_realloc_insert<spbt::_BTAddr_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
-| [0x44188](0x44188.c) | `spbt::AutoConnectDevice::BTConnectionCbk` | 功能未能确认；可见对 memcmp、isDeviceConnectNumberFull 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00044248） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
-| [0x442a4](0x442a4.c) | `FUN_000442a4` | 功能未能确认；可见调用方 spbt::ProfileConnectManager::isNoneProfileConnected。 | 待确认 | — |
-| [0x442cc](0x442cc.c) | `FUN_000442cc` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0x442fc](0x442fc.c) | `FUN_000442fc` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x44390](0x44390.c) | `FUN_00044390` | 功能未能确认；可见对 std::\_Rb\_tree\_increment 的调用。 | 待确认 | — |
+| [0x44188](0x44188.c) | `spbt::AutoConnectDevice::BTConnectionCbk` | 实现 BTConnectionCbk：处理相关业务逻辑；调用 spbt::AutoConnectDevice::BTConnectionCbk、memcmp、\_M\_realloc\_insert&lt;spbt::\_BTAddr\_const&amp;&gt;、isDeviceConnectNumberFull、connectFisrtDevice，使用字符串 "No next device profile to auto connect.So sto…"，并访问全局量 LAB\_00044206，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00044248） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x442a4](0x442a4.c) | `FUN_000442a4` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_0006ba88，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x442cc](0x442cc.c) | `FUN_000442cc` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memmove，操作全局量 DAT\_0006ba88、DAT\_0006ba8c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x442fc](0x442fc.c) | `FUN_000442fc` | 内部函数：中止执行流程或报告断言失败；调用 \_\_android\_log\_print、abort、memcmp，使用字符串 "ProfileConnectManager"，并访问全局量 DAT\_0006ba8c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x44390](0x44390.c) | `FUN_00044390` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_Rb\_tree\_increment，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x443a2](0x443a2.c) | `std::vector<_DeviceProfileConnectInform,std::allocator<_DeviceProfileConnectInform>>::~vector` | 析构 vector 对象。 | 已注释 | — |
-| [0x443b4](0x443b4.c) | `spbt::ProfileConnectManager::BTServiceCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。 | 待确认 | — |
-| [0x44440](0x44440.c) | `spbt::ProfileConnectManager::init` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。 | 待确认 | — |
+| [0x443b4](0x443b4.c) | `spbt::ProfileConnectManager::BTServiceCbk` | 实现 BTServiceCbk：处理相关业务逻辑；调用 spbt::ProfileConnectManager::BTServiceCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEventHandler/ProfileConnectM…"，并访问全局量 DAT\_0006ba88，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x44440](0x44440.c) | `spbt::ProfileConnectManager::init` | 实现 init：初始化、分配或创建对象并建立所需关联；调用 spbt::ProfileConnectManager::init、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEventHandler/ProfileConnectM…"，并访问全局量 DAT\_0006ba88，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x44480](0x44480.c) | `spbt::ProfileConnectManager::isNoneProfileConnected` | ProfileConnectManager：判断是否为 NoneProfileConnected。 | 已注释 | — |
-| [0x444d4](0x444d4.c) | `spbt::ProfileConnectManager::btSrv_getConnectionState` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。 | 待确认 | — |
+| [0x444d4](0x444d4.c) | `spbt::ProfileConnectManager::btSrv_getConnectionState` | 实现 btSrv\_getConnectionState：中止执行流程或报告断言失败；调用 spbt::ProfileConnectManager::btSrv\_getConnectionState、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、FUN\_000442fc、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost、\_\_android\_log\_print，使用字符串 "BluetoothCallBackEv… | 已确认（静态）、重点复核 | — |
 | [0x44644](0x44644.c) | `std::_Vector_base<unsigned_int,std::allocator<unsigned_int>>::~_Vector_base` | 析构 \_Vector\_base 对象。 | 已注释 | — |
 | [0x44654](0x44654.c) | `std::vector<_DeviceProfileConnectInform,std::allocator<_DeviceProfileConnectInform>>::_M_realloc_insert<_DeviceProfileConnectInform_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
-| [0x44704](0x44704.c) | `FUN_00044704` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x44788](0x44788.c) | `spbt::ProfileConnectManager::BTConnectionCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
+| [0x44704](0x44704.c) | `FUN_00044704` | 内部函数：中止执行流程或报告断言失败；调用 \_\_android\_log\_print、abort、\_M\_realloc\_insert&lt;\_DeviceProfileConnectInform\_const&amp;&gt;，使用字符串 "ProfileConnectManager"，并访问全局量 DAT\_0006ba8c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x44788](0x44788.c) | `spbt::ProfileConnectManager::BTConnectionCbk` | 实现 BTConnectionCbk：中止执行流程或报告断言失败；调用 spbt::ProfileConnectManager::BTConnectionCbk、\_\_android\_log\_print、abort、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、FUN\_000442fc，使用字符串 "ProfileConnectManager"，并访问全局量 LAB\_000447b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x448b0](0x448b0.c) | `std::vector<unsigned_int,std::allocator<unsigned_int>>::push_back` | vector：在末尾添加元素。 | 已注释 | — |
 | [0x448d2](0x448d2.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::swap` | \_Rb\_tree：交换对象内容。 | 已注释 | — |
-| [0x44948](0x44948.c) | `spbt::ProfileConnectManager::debugRfcommList` | 功能未能确认；可见对 \_\_android\_log\_print、\_Rb\_tree 的调用。 | 待确认 | — |
+| [0x44948](0x44948.c) | `spbt::ProfileConnectManager::debugRfcommList` | 实现 debugRfcommList：输出日志或调试信息；调用 spbt::ProfileConnectManager::debugRfcommList、\_\_android\_log\_print、\_Rb\_tree、vector、pstBtAddr，使用字符串 "ProfileConnectManager"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x44b18](0x44b18.c) | `spbt::ProfileConnectManager::getUUidByHandle` | ProfileConnectManager：读取 UUidByHandle。 | 已注释 | — |
 | [0x44c58](0x44c58.c) | `std::vector<unsigned_char,std::allocator<unsigned_char>>::insert<unsigned_char*,void>` | vector：插入元素。 | 已注释 | — |
 | [0x44c74](0x44c74.c) | `spbt::ProfileConnectManager::getHandleByUUidAndAddress` | ProfileConnectManager：读取 HandleByUUidAndAddress。 | 已注释 | — |
@@ -928,11 +928,11 @@
 | [0x45008](0x45008.c) | `spbt::ProfileConnectManager::isRfcommDeviceHandleConnected` | ProfileConnectManager：判断是否为 RfcommDeviceHandleConnected。 | 已注释 | — |
 | [0x45100](0x45100.c) | `spbt::ProfileConnectManager::isRfcommDeviceHandleConnected` | ProfileConnectManager：判断是否为 RfcommDeviceHandleConnected。 | 已注释 | — |
 | [0x451ec](0x451ec.c) | `spbt::ProfileConnectManager::isRfcommDeviceHandleConnected` | ProfileConnectManager：判断是否为 RfcommDeviceHandleConnected。 | 已注释 | — |
-| [0x452dc](0x452dc.c) | `spbt::ProfileConnectManager::BTRfcommCbkRecordProfileStatus` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x4544c](0x4544c.c) | `std::__lexicographical_compare<true>::__lc<unsigned_char,unsigned_char>` | 功能未能确认；可见对 memcmp、SUB41 的调用。 | 待确认 | — |
-| [0x45474](0x45474.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_emplace_equal<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>` | 功能未能确认；可见对 std::\_Rb\_tree\_insert\_and\_rebalance 的调用。 | 待确认 | — |
-| [0x454f4](0x454f4.c) | `spbt::ProfileConnectManager::BTRfcommCbkRecordRfcommStatus` | 功能未能确认；可见对 vector、\_Vector\_base 的调用。 | 待确认 | — |
-| [0x45728](0x45728.c) | `spbt::ProfileConnectManager::BTRfcommCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BTRfcommCbkRecordRfcommStatus 的调用。 | 待确认 | — |
+| [0x452dc](0x452dc.c) | `spbt::ProfileConnectManager::BTRfcommCbkRecordProfileStatus` | 实现 BTRfcommCbkRecordProfileStatus：中止执行流程或报告断言失败；调用 spbt::ProfileConnectManager::BTRfcommCbkRecordProfileStatus、FUN\_000442fc、FUN\_00044704、\_\_android\_log\_print、abort，使用字符串 "\[%s\]\[%s\]\[line is %d\] AssertEqual is not succe…"，并访问全局量 LAB\_0004532c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x4544c](0x4544c.c) | `std::__lexicographical_compare<true>::__lc<unsigned_char,unsigned_char>` | 实现 \_\_lc&lt;unsigned\_char,unsigned\_char&gt;：处理相关业务逻辑；调用 std::\_\_lexicographical\_compare&lt;true&gt;::\_\_lc&lt;unsigned char, unsigned char&gt;、std::\_\_lexicographical\_compare&lt;true&gt;::\_\_lc&lt;unsigned\_char,unsigned\_char&gt;、memcmp，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x45474](0x45474.c) | `std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_M_emplace_equal<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>,unsigned_int>>` | 实现 \_M\_emplace\_equal&lt;std::pair&lt;std::vector&lt;unsigned\_char,std::allocator&lt;unsigned\_char&gt;&gt;,unsigned\_int&gt;&gt;：检查条件或比较数据并返回判断结果；调用 std::allocator&lt;unsigned char&gt; &gt;, unsigned int&gt; &gt;、std::vector&lt;unsigned\_char,std::allocator&lt;unsigned\_char&gt;&gt;,unsigned\_int&gt;&gt;、operator\_new、\_… | 已确认（静态）、重点复核 | — |
+| [0x454f4](0x454f4.c) | `spbt::ProfileConnectManager::BTRfcommCbkRecordRfcommStatus` | 实现 BTRfcommCbkRecordRfcommStatus：中止执行流程或报告断言失败；调用 spbt::ProfileConnectManager::BTRfcommCbkRecordRfcommStatus、std::allocator&lt;unsigned\_char&gt;&gt;::insert&lt;unsigned\_char\*,void&gt;、vector、std::vector&lt;unsigned\_char,std::allocator&lt;unsigned\_char&gt;&gt;,unsigned\_int&gt;&gt;、\_Vector\_b… | 已确认（静态）、重点复核 | — |
+| [0x45728](0x45728.c) | `spbt::ProfileConnectManager::BTRfcommCbk` | 实现 BTRfcommCbk：处理相关业务逻辑；调用 spbt::ProfileConnectManager::BTRfcommCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BTRfcommCbkRecordRfcommStatus、BTRfcommCbkRecordProfileStatus、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEvent… | 已确认（静态）、重点复核 | — |
 | [0x4579c](0x4579c.c) | `spbt::EventHandler::BTServiceCbk` | 将调用转交给 \_\_android\_log\_print。 | 已注释 | — |
 | [0x457d0](0x457d0.c) | `spbt::EventHandler::BTConnectionCbk` | 将调用转交给 \_\_android\_log\_print。 | 已注释 | — |
 | [0x45804](0x45804.c) | `spbt::EventHandler::BTPhoneCbk` | 将调用转交给 \_\_android\_log\_print。 | 已注释 | — |
@@ -950,263 +950,263 @@
 | [0x45a4c](0x45a4c.c) | `spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler` | 析构 BTCBKQueueMsgHandler 对象。 | 已注释 | — |
 | [0x45a5c](0x45a5c.c) | `spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler` | 析构 BTCBKQueueMsgHandler 对象。 | 已注释 | — |
 | [0x45a6c](0x45a6c.c) | `spbt::BTCBKQueueMsgHandler::~BTCBKQueueMsgHandler` | 析构 BTCBKQueueMsgHandler 对象。 | 已注释 | — |
-| [0x45a74](0x45a74.c) | `spbt::BlueToothCallbackQueue::pendEventBTServiceCbk` | 功能未能确认；可见对 memmove、operator\_new\_\_ 的调用。 | 待确认 | — |
-| [0x45b64](0x45b64.c) | `spbt::BlueToothCallbackQueue::pendCallbackEvent` | 功能未能确认；可见对 pendEventBTServiceCbk 的调用。 | 待确认 | — |
+| [0x45a74](0x45a74.c) | `spbt::BlueToothCallbackQueue::pendEventBTServiceCbk` | 实现 pendEventBTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BlueToothCallbackQueue::pendEventBTServiceCbk、memmove、operator\_new\_\_、memcpy、operator\_delete\_\_，使用字符串 "BluetoothCallbackQueue"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x45b64](0x45b64.c) | `spbt::BlueToothCallbackQueue::pendCallbackEvent` | 实现 pendCallbackEvent：处理相关业务逻辑；调用 spbt::BlueToothCallbackQueue::pendCallbackEvent、pendEventBTServiceCbk，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x45b84](0x45b84.c) | `spbt::BTCBKQueueMsgHandler::handleMessage` | BTCBKQueueMsgHandler：处理 Message。 | 已注释 | — |
 | [0x45bc8](0x45bc8.c) | `spbt::BTCBKQueueMsgHandler::handleMessage` | BTCBKQueueMsgHandler：处理 Message。 | 已注释 | — |
 | [0x45bdc](0x45bdc.c) | `std::vector<int,std::allocator<int>>::_M_realloc_insert<int_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
 | [0x45c78](0x45c78.c) | `std::vector<spbt::BTServiceEvent,std::allocator<spbt::BTServiceEvent>>::_M_realloc_insert<spbt::BTServiceEvent_const&>` | vector：重新分配存储空间并插入元素。 | 已注释 | — |
-| [0x45d18](0x45d18.c) | `spbt::BlueToothCallbackQueue::postEventBTServiceCbk` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、memmove 的调用。 | 待确认 | — |
-| [0x45eb8](0x45eb8.c) | `spbt::AutoConnectDroppedDevice::connectDroppedDeviceProcess` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x45fc0](0x45fc0.c) | `FUN_00045fc0` | 功能未能确认；可见对 \_\_android\_log\_print、DataMemoryBarrier 的调用。 | 待确认 | — |
+| [0x45d18](0x45d18.c) | `spbt::BlueToothCallbackQueue::postEventBTServiceCbk` | 实现 postEventBTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BlueToothCallbackQueue::postEventBTServiceCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、std::vector&lt;int,std::allocator&lt;int&gt;&gt;::\_M\_realloc\_insert&lt;int\_const&amp;&gt;、memmove、\_M\_realloc\_insert&lt;spbt::\_BTAddr\_const&amp;… | 已确认（静态）、重点复核 | — |
+| [0x45eb8](0x45eb8.c) | `spbt::AutoConnectDroppedDevice::connectDroppedDeviceProcess` | 实现 connectDroppedDeviceProcess：中止执行流程或报告断言失败；调用 spbt::AutoConnectDroppedDevice::connectDroppedDeviceProcess、\_\_android\_log\_print、abort，使用字符串 "AutoConnectDroppedDevice"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x45fc0](0x45fc0.c) | `FUN_00045fc0` | 内部函数：初始化全局对象并登记析构回调；调用 \_\_android\_log\_print、DataMemoryBarrier、spbt::AutoConnectDroppedDevice::getInstance、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release，使用字符串 "AutoConnectDroppedDevice"，并访问全局量 PTR\_BTServiceCbk\_00068718，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x46058](0x46058.c) | `spbt::AutoConnectDroppedDevice::stopAutoConnectDroppedDevice` | AutoConnectDroppedDevice：停止 AutoConnectDroppedDevice。 | 已注释 | unresolved 跳转目标未完全恢复（0x000460be） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x460f0](0x460f0.c) | `spbt::AutoConnectDroppedDevice::btSrv_stopDroppedAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print、stopAutoConnectDroppedDevice 的调用。 | 待确认 | — |
-| [0x4612c](0x4612c.c) | `spbt::AutoConnectDroppedDevice::BTServiceCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | — |
-| [0x463c4](0x463c4.c) | `FUN_000463c4` | 功能未能确认；可见对 std::\_Rb\_tree\_increment 的调用。 | 待确认 | — |
+| [0x460f0](0x460f0.c) | `spbt::AutoConnectDroppedDevice::btSrv_stopDroppedAutoConnection` | 实现 btSrv\_stopDroppedAutoConnection：清理、释放相关资源或注销对象；调用 spbt::AutoConnectDroppedDevice::btSrv\_stopDroppedAutoConnection、\_\_android\_log\_print、stopAutoConnectDroppedDevice，使用字符串 "AutoConnectDroppedDevice"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4612c](0x4612c.c) | `spbt::AutoConnectDroppedDevice::BTServiceCbk` | 实现 BTServiceCbk：中止执行流程或报告断言失败；调用 spbt::AutoConnectDroppedDevice::BTServiceCbk、\_\_android\_log\_print、abort、BlueTooth::AddTimer、\_M\_realloc\_insert&lt;spbt::\_BTAddr\_const&amp;&gt;，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，并访问全局量 LAB\_00046168，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x463c4](0x463c4.c) | `FUN_000463c4` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_Rb\_tree\_increment，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x463d6](0x463d6.c) | `android::sp<spbt::IBlueToothCallback>::sp` | 构造 sp 对象。 | 已注释 | — |
 | [0x463f2](0x463f2.c) | `spbt::BlueToothServerToApplicationEventHandler::getCallbackBp` | BlueToothServerToApplicationEventHandler：读取 CallbackBp。 | 已注释 | — |
 | [0x4642e](0x4642e.c) | `std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::~_Rb_tree` | 析构 \_Rb\_tree 对象。 | 已注释 | — |
 | [0x4643c](0x4643c.c) | `std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::clear` | \_Rb\_tree：清除内容。 | 已注释 | — |
-| [0x46454](0x46454.c) | `std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::_M_emplace_unique<std::pair<int,android::sp<spbt::IBlueToothCallback>>>` | 功能未能确认；可见对 sp、std::\_Rb\_tree\_decrement 的调用。 | 待确认 | — |
-| [0x46514](0x46514.c) | `spbt::BlueToothServerToApplicationEventHandler::BTServiceCbk` | 功能未能确认；可见对 std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear 的调用。 | 待确认 | — |
-| [0x46640](0x46640.c) | `spbt::BlueToothServerToApplicationEventHandler::BTConnectionCbk` | 功能未能确认；可见对 std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear 的调用。 | 待确认 | — |
-| [0x4676c](0x4676c.c) | `spbt::BlueToothServerToApplicationEventHandler::BTPhoneCbk` | 功能未能确认；可见对 std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear 的调用。 | 待确认 | — |
-| [0x46898](0x46898.c) | `spbt::BlueToothServerToApplicationEventHandler::BTPhoneBookCbk` | 功能未能确认；可见对 \_\_android\_log\_print、std::\_Rb\_tree\_header::\_Rb\_tree\_header 的调用。 | 待确认 | — |
-| [0x46a90](0x46a90.c) | `spbt::BlueToothServerToApplicationEventHandler::BTAudioCbk` | 功能未能确认；可见对 std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear 的调用。 | 待确认 | — |
-| [0x46bc0](0x46bc0.c) | `spbt::BlueToothServerToApplicationEventHandler::BTSppCbk` | 功能未能确认；可见对 std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear 的调用。 | 待确认 | — |
-| [0x46cf0](0x46cf0.c) | `spbt::BlueToothServerToApplicationEventHandler::BTHidCbk` | 功能未能确认；可见对 std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear 的调用。 | 待确认 | — |
-| [0x46e20](0x46e20.c) | `spbt::BlueToothServerToApplicationEventHandler::BTRfcommCbk` | 功能未能确认；可见对 std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear 的调用。 | 待确认 | — |
-| [0x46f50](0x46f50.c) | `spbt::BlueToothServerToApplicationEventHandler::BTGattCbk` | 功能未能确认；可见对 std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear 的调用。 | 待确认 | — |
+| [0x46454](0x46454.c) | `std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::_M_emplace_unique<std::pair<int,android::sp<spbt::IBlueToothCallback>>>` | 实现 \_M\_emplace\_unique&lt;std::pair&lt;int,android::sp&lt;spbt::IBlueToothCallback&gt;&gt;&gt;：处理相关业务逻辑；调用 \_M\_emplace\_unique&lt;std::pair&lt;int, android::sp&lt;spbt::IBlueToothCallback&gt; &gt; &gt;、operator\_new、sp、std::\_Rb\_tree\_decrement、operator\_delete，操作全局量 LAB\_000464c0、LAB\_000464dc，根据条件分支处… | 已确认（静态）、重点复核 | — |
+| [0x46514](0x46514.c) | `spbt::BlueToothServerToApplicationEventHandler::BTServiceCbk` | 实现 BTServiceCbk：处理相关业务逻辑；调用 spbt::BlueToothServerToApplicationEventHandler::BTServiceCbk、std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear、getCallbackBp、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x46640](0x46640.c) | `spbt::BlueToothServerToApplicationEventHandler::BTConnectionCbk` | 实现 BTConnectionCbk：处理相关业务逻辑；调用 spbt::BlueToothServerToApplicationEventHandler::BTConnectionCbk、std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear、getCallbackBp、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x4676c](0x4676c.c) | `spbt::BlueToothServerToApplicationEventHandler::BTPhoneCbk` | 实现 BTPhoneCbk：处理相关业务逻辑；调用 spbt::BlueToothServerToApplicationEventHandler::BTPhoneCbk、std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear、getCallbackBp、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x46898](0x46898.c) | `spbt::BlueToothServerToApplicationEventHandler::BTPhoneBookCbk` | 实现 BTPhoneBookCbk：中止执行流程或报告断言失败；调用 spbt::BlueToothServerToApplicationEventHandler::BTPhoneBookCbk、\_\_android\_log\_print、pstBtAddr、std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x46a90](0x46a90.c) | `spbt::BlueToothServerToApplicationEventHandler::BTAudioCbk` | 实现 BTAudioCbk：处理相关业务逻辑；调用 spbt::BlueToothServerToApplicationEventHandler::BTAudioCbk、std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear、getCallbackBp、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x46bc0](0x46bc0.c) | `spbt::BlueToothServerToApplicationEventHandler::BTSppCbk` | 实现 BTSppCbk：处理相关业务逻辑；调用 spbt::BlueToothServerToApplicationEventHandler::BTSppCbk、std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear、getCallbackBp、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x46cf0](0x46cf0.c) | `spbt::BlueToothServerToApplicationEventHandler::BTHidCbk` | 实现 BTHidCbk：处理相关业务逻辑；调用 spbt::BlueToothServerToApplicationEventHandler::BTHidCbk、std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear、getCallbackBp、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x46e20](0x46e20.c) | `spbt::BlueToothServerToApplicationEventHandler::BTRfcommCbk` | 实现 BTRfcommCbk：处理相关业务逻辑；调用 spbt::BlueToothServerToApplicationEventHandler::BTRfcommCbk、std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear、getCallbackBp、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x46f50](0x46f50.c) | `spbt::BlueToothServerToApplicationEventHandler::BTGattCbk` | 实现 BTGattCbk：处理相关业务逻辑；调用 spbt::BlueToothServerToApplicationEventHandler::BTGattCbk、std::\_Rb\_tree\_header::\_Rb\_tree\_header、clear、getCallbackBp、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x47080](0x47080.c) | `std::_Rb_tree<int,std::pair<int_const,android::sp<spbt::IBlueToothCallback>>,std::_Select1st<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<spbt::IBlueToothCallback>>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
-| [0x470ac](0x470ac.c) | `spbt::BlueToothServerToApplicationEventHandler::releaseCallback` | 功能未能确认；可见对 find、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x470ac](0x470ac.c) | `spbt::BlueToothServerToApplicationEventHandler::releaseCallback` | 实现 releaseCallback：清理、释放相关资源或注销对象；调用 spbt::BlueToothServerToApplicationEventHandler::releaseCallback、find、\_\_android\_log\_print、FUN\_000463c4、std::\_Rb\_tree\_rebalance\_for\_erase，使用字符串 "BlueToothImpl"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x47108](0x47108.c) | `spbt::BlueToothServerToApplicationEventHandler::findCallbackBpKey` | BlueToothServerToApplicationEventHandler：查找 CallbackBpKey。 | 已注释 | — |
-| [0x47124](0x47124.c) | `spbt::BlueToothServerToApplicationEventHandler::establishCallback` | 功能未能确认；可见对 findCallbackBpKey、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x47124](0x47124.c) | `spbt::BlueToothServerToApplicationEventHandler::establishCallback` | 实现 establishCallback：处理相关业务逻辑；调用 spbt::BlueToothServerToApplicationEventHandler::establishCallback、findCallbackBpKey、\_\_android\_log\_print、sp、\_M\_emplace\_unique&lt;std::pair&lt;int,android::sp&lt;spbt::IBlueToothCallback&gt;&gt;&gt;，使用字符串 "BlueToothImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x47178](0x47178.c) | `spbt::BlueToothServerToApplicationEventHandler::getCallbackBpByKey` | BlueToothServerToApplicationEventHandler：读取 CallbackBpByKey。 | 已注释 | — |
 | [0x471a8](0x471a8.c) | `std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
-| [0x471d2](0x471d2.c) | `std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_emplace_unique<std::pair<int,int>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、std::\_Rb\_tree\_insert\_and\_rebalance 的调用。 | 待确认 | — |
+| [0x471d2](0x471d2.c) | `std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_emplace_unique<std::pair<int,int>>` | 实现 \_M\_emplace\_unique&lt;std::pair&lt;int,int&gt;&gt;：处理相关业务逻辑；调用 \_M\_emplace\_unique&lt;std::pair&lt;int, int&gt; &gt;、std::pair&lt;int\_const,int&gt;&gt;&gt; ::\_M\_emplace\_unique&lt;std::pair&lt;int,int&gt;&gt;、operator\_new、std::\_Rb\_tree\_decrement、operator\_delete，操作全局量 LAB\_00047220、LAB\_00047234，根据条件分支处理，包含循… | 已确认（静态）、重点复核 | — |
 | [0x47268](0x47268.c) | `std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::erase[abi:cxx11]` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
 | [0x4728c](0x4728c.c) | `spbt::BlueToothServerToApplicationEventHandler::registerBTCallback` | BlueToothServerToApplicationEventHandler：注册 BTCallback。 | 已注释 | — |
 | [0x472d6](0x472d6.c) | `spbt::BlueToothServerToApplicationEventHandler::unregisterBTCallback` | BlueToothServerToApplicationEventHandler：注销 BTCallback。 | 已注释 | — |
 | [0x4731c](0x4731c.c) | `spbt::BlueToothCallBackHandle::BlueToothCallBackHandle` | 构造 BlueToothCallBackHandle 对象。 | 已注释 | — |
 | [0x47390](0x47390.c) | `spbt::BlueToothCallBackHandle::~BlueToothCallBackHandle` | 析构 BlueToothCallBackHandle 对象。 | 已注释 | — |
-| [0x473b4](0x473b4.c) | `spbt::BlueToothCallBackHandle::btAddrIsExistInVec` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
+| [0x473b4](0x473b4.c) | `spbt::BlueToothCallBackHandle::btAddrIsExistInVec` | 实现 btAddrIsExistInVec：检查条件或比较数据并返回判断结果；调用 spbt::BlueToothCallBackHandle::btAddrIsExistInVec、memcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x473d8](0x473d8.c) | `spbt::BlueToothCallBackHandle::deleteVecElementByBTAddr` | BlueToothCallBackHandle：删除 VecElementByBTAddr。 | 已注释 | — |
 | [0x4740c](0x4740c.c) | `spbt::BlueToothCallBackHandle::setIsBtOffToTurnON` | BlueToothCallBackHandle：设置 IsBtOffToTurnON。 | 已注释 | — |
-| [0x47440](0x47440.c) | `spbt::BlueToothCallBackHandle::btSrv_isRemoteDeviceAclConnected` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、btAddrIsExistInVec 的调用。 | 待确认 | — |
-| [0x47490](0x47490.c) | `spbt::BlueToothCallBackHandle::btSrv_getState` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。 | 待确认 | — |
-| [0x474c8](0x474c8.c) | `spbt::BlueToothCallBackHandle::btSrv_getScanMode` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。 | 待确认 | — |
-| [0x47500](0x47500.c) | `spbt::BlueToothCallBackHandle::btSrv_isDiscovering` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。 | 待确认 | — |
-| [0x47538](0x47538.c) | `spbt::BlueToothCallBackHandle::btSrv_isBtOffToTurnON` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost 的调用。 | 待确认 | — |
+| [0x47440](0x47440.c) | `spbt::BlueToothCallBackHandle::btSrv_isRemoteDeviceAclConnected` | 实现 btSrv\_isRemoteDeviceAclConnected：检查条件或比较数据并返回判断结果；调用 spbt::BlueToothCallBackHandle::btSrv\_isRemoteDeviceAclConnected、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、btAddrIsExistInVec、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BluetoothCal… | 已确认（静态）、重点复核 | — |
+| [0x47490](0x47490.c) | `spbt::BlueToothCallBackHandle::btSrv_getState` | 实现 btSrv\_getState：查询、读取或获取所需数据；调用 spbt::BlueToothCallBackHandle::btSrv\_getState、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEventHandler/BlueToothCallba…"，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x474c8](0x474c8.c) | `spbt::BlueToothCallBackHandle::btSrv_getScanMode` | 实现 btSrv\_getScanMode：解析输入并执行相应处理流程；调用 spbt::BlueToothCallBackHandle::btSrv\_getScanMode、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEventHandler/BlueToothCallba…"，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47500](0x47500.c) | `spbt::BlueToothCallBackHandle::btSrv_isDiscovering` | 实现 btSrv\_isDiscovering：检查条件或比较数据并返回判断结果；调用 spbt::BlueToothCallBackHandle::btSrv\_isDiscovering、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEventHandler/BlueToothCallba…"，读写参数对象字段，… | 已确认（静态）、重点复核 | — |
+| [0x47538](0x47538.c) | `spbt::BlueToothCallBackHandle::btSrv_isBtOffToTurnON` | 实现 btSrv\_isBtOffToTurnON：检查条件或比较数据并返回判断结果；调用 spbt::BlueToothCallBackHandle::btSrv\_isBtOffToTurnON、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、BlueToothSemWaitAndPost::\~BlueToothSemWaitAndPost，使用字符串 "BluetoothCallBackEventHandler/BlueToothCallba…"，读写参数对… | 已确认（静态）、重点复核 | — |
 | [0x47570](0x47570.c) | `spbt::BlueToothCallBackHandle::setMicMuteStatus` | BlueToothCallBackHandle：设置 MicMuteStatus。 | 已注释 | — |
 | [0x475a4](0x475a4.c) | `spbt::BlueToothCallBackHandle::getMicMuteStatus` | BlueToothCallBackHandle：读取 MicMuteStatus。 | 已注释 | — |
-| [0x475dc](0x475dc.c) | `spbt::BlueToothCallBackHandle::BTServiceCbkHandle` | 功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、btAddrIsExistInVec 的调用。 | 待确认 | — |
-| [0x476b0](0x476b0.c) | `spbt::BlueToothCallBackHandle::BTServiceCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047710） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x475dc](0x475dc.c) | `spbt::BlueToothCallBackHandle::BTServiceCbkHandle` | 实现 BTServiceCbkHandle：解析输入并执行相应处理流程；调用 spbt::BlueToothCallBackHandle::BTServiceCbkHandle、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、btAddrIsExistInVec、\_M\_realloc\_insert&lt;spbt::\_BTAddr\_const&amp;&gt;、deleteVecElementByBTAddr，使用字符串 "BluetoothCallBackEventHandle… | 已确认（静态）、重点复核 | — |
+| [0x476b0](0x476b0.c) | `spbt::BlueToothCallBackHandle::BTServiceCbk` | 实现 BTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BlueToothCallBackHandle::BTServiceCbk、\_\_android\_log\_print、abort、BTServiceCbkHandle，使用字符串 "BlueToothCallBackHandle"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00047710） .text Thumb，入口 push.w {r0, r1, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x47730](0x47730.c) | `spbt::BTUTF8CharCheck::isUTF8_2_HEAD` | BTUTF8CharCheck：判断是否为 UTF8\_2\_HEAD。 | 已注释 | — |
 | [0x47740](0x47740.c) | `spbt::BTUTF8CharCheck::isUTF8_3_HEAD` | BTUTF8CharCheck：判断是否为 UTF8\_3\_HEAD。 | 已注释 | — |
 | [0x47750](0x47750.c) | `spbt::BTUTF8CharCheck::isUTF8_4_HEAD` | BTUTF8CharCheck：判断是否为 UTF8\_4\_HEAD。 | 已注释 | — |
 | [0x47760](0x47760.c) | `spbt::BTUTF8CharCheck::checkLastUTF8HeadInChar` | BTUTF8CharCheck：检查 LastUTF8HeadInChar。 | 已注释 | — |
-| [0x477f8](0x477f8.c) | `spbt::BTUTF8CharCheck::changeUTF8CharEndToValid` | 功能未能确认；可见对 checkLastUTF8HeadInChar、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47890](0x47890.c) | `spbt::BTUTF8CharCheck::BTAudioCbk` | 功能未能确认；可见对 \_\_android\_log\_print、abort 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00047924） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
+| [0x477f8](0x477f8.c) | `spbt::BTUTF8CharCheck::changeUTF8CharEndToValid` | 实现 changeUTF8CharEndToValid：中止执行流程或报告断言失败；调用 spbt::BTUTF8CharCheck::changeUTF8CharEndToValid、checkLastUTF8HeadInChar、memset、\_\_android\_log\_print、abort，使用字符串 "\[%s %s:%d\] AssertNotNull is not successfully.…"，并访问全局量 LAB\_00047832，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x47890](0x47890.c) | `spbt::BTUTF8CharCheck::BTAudioCbk` | 实现 BTAudioCbk：中止执行流程或报告断言失败；调用 spbt::BTUTF8CharCheck::BTAudioCbk、\_\_android\_log\_print、abort、changeUTF8CharEndToValid，使用字符串 "BtUtf8CharCheck"，并访问全局量 LAB\_000478c8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00047924） .text Thumb，入口 push.w {r0, r1, r2, r4, r5, r6, r7, r8, sb, sl, fp, lr}。核对间接跳转目标及返回寄存器 |
 | [0x47b68](0x47b68.c) | `spbt::IBlueTooth::getInterfaceDescriptor` | IBlueTooth：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x47b84](0x47b84.c) | `android::BpInterface<spbt::IBlueTooth>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
-| [0x47b88](0x47b88.c) | `spbt::BpBlueTooth::bleStopAdv` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47bc0](0x47bc0.c) | `spbt::BpBlueTooth::bleStartAdvScanResponse` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47bf8](0x47bf8.c) | `spbt::BpBlueTooth::bleStartAdvEx` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47c30](0x47c30.c) | `spbt::BpBlueTooth::bleStartAdv` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47c68](0x47c68.c) | `spbt::BpBlueTooth::bleGetAdvPower` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47ca0](0x47ca0.c) | `spbt::BpBlueTooth::bleSetParam` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47cd8](0x47cd8.c) | `spbt::BpBlueTooth::bleDeinit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x47b88](0x47b88.c) | `spbt::BpBlueTooth::bleStopAdv` | 实现 bleStopAdv：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::bleStopAdv、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47bc0](0x47bc0.c) | `spbt::BpBlueTooth::bleStartAdvScanResponse` | 实现 bleStartAdvScanResponse：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::bleStartAdvScanResponse、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47bf8](0x47bf8.c) | `spbt::BpBlueTooth::bleStartAdvEx` | 实现 bleStartAdvEx：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::bleStartAdvEx、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47c30](0x47c30.c) | `spbt::BpBlueTooth::bleStartAdv` | 实现 bleStartAdv：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::bleStartAdv、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47c68](0x47c68.c) | `spbt::BpBlueTooth::bleGetAdvPower` | 实现 bleGetAdvPower：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::bleGetAdvPower、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47ca0](0x47ca0.c) | `spbt::BpBlueTooth::bleSetParam` | 实现 bleSetParam：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleSetParam、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47cd8](0x47cd8.c) | `spbt::BpBlueTooth::bleDeinit` | 实现 bleDeinit：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::bleDeinit、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 
 <a id="range-1000"></a>
 
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
-| [0x47d10](0x47d10.c) | `spbt::BpBlueTooth::bleInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47d48](0x47d48.c) | `spbt::BpBlueTooth::bleGattMgr_server_send_response` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47d80](0x47d80.c) | `spbt::BpBlueTooth::bleGattMgr_SetAdvertiseStop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47db8](0x47db8.c) | `spbt::BpBlueTooth::bleGattMgr_SetAdvertiseStart` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47df0](0x47df0.c) | `spbt::BpBlueTooth::bleGattMgr_SetAdvertiseParam` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47e28](0x47e28.c) | `spbt::BpBlueTooth::bleGattMgr_SetAdvertiseData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47e60](0x47e60.c) | `spbt::BpBlueTooth::bleGattMgr_SetEventMask` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47e98](0x47e98.c) | `spbt::BpBlueTooth::bleGattMgr_addAllService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47ed0](0x47ed0.c) | `spbt::BpBlueTooth::bleGattMgr_addDescripService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47f08](0x47f08.c) | `spbt::BpBlueTooth::bleGattMgr_addCharacService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47f40](0x47f40.c) | `spbt::BpBlueTooth::bleGattMgr_addPrimaryService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47f78](0x47f78.c) | `spbt::BpBlueTooth::bleGattMgr_WriteData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47fb0](0x47fb0.c) | `spbt::BpBlueTooth::bleGattMgr_getConnectionState` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x47fe8](0x47fe8.c) | `spbt::BpBlueTooth::bleGattMgr_Disconnect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48020](0x48020.c) | `spbt::BpBlueTooth::bleGattMgr_Connect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48058](0x48058.c) | `spbt::BpBlueTooth::bleGattMgr_CancelDiscovery` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48090](0x48090.c) | `spbt::BpBlueTooth::bleGattMgr_StartDiscovery` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x480c8](0x480c8.c) | `spbt::BpBlueTooth::bleGattMgr_unregGattUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48100](0x48100.c) | `spbt::BpBlueTooth::bleGattMgr_regGattUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48138](0x48138.c) | `spbt::BpBlueTooth::btRfcommMgr_sendData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48170](0x48170.c) | `spbt::BpBlueTooth::btRfcommMgr_disconnect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x481a8](0x481a8.c) | `spbt::BpBlueTooth::btRfcommMgr_connect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x481e0](0x481e0.c) | `spbt::BpBlueTooth::btRfcommMgr_getLocalProtocolVersion` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48218](0x48218.c) | `spbt::BpBlueTooth::btRfcommMgr_disconnectReceiver` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48250](0x48250.c) | `spbt::BpBlueTooth::btRfcommMgr_connectReceiver` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48288](0x48288.c) | `spbt::BpBlueTooth::btRfcommMgr_unregService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x482c0](0x482c0.c) | `spbt::BpBlueTooth::btRfcommMgr_regService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x482f8](0x482f8.c) | `spbt::BpBlueTooth::btRfcommMgr_unbondCallBack` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48330](0x48330.c) | `spbt::BpBlueTooth::btRfcommMgr_bondCallBack` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48368](0x48368.c) | `spbt::BpBlueTooth::btHidMgr_sendHidData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x483a0](0x483a0.c) | `spbt::BpBlueTooth::btHidMgr_unregDesc` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x483d8](0x483d8.c) | `spbt::BpBlueTooth::btHidMgr_regDesc_ex` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48410](0x48410.c) | `spbt::BpBlueTooth::btHidMgr_regDesc` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48448](0x48448.c) | `spbt::BpBlueTooth::btSppMgr_sendData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48480](0x48480.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x484b8](0x484b8.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x484f0](0x484f0.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doSearchSong` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48528](0x48528.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48560](0x48560.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doPlayMedia` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48598](0x48598.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getFolderInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x485d0](0x485d0.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doFolderDown` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48608](0x48608.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doFolderUp` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48640](0x48640.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_setCurrentPlayer` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48678](0x48678.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getPlayerInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x486b0](0x486b0.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doPreviousGroup` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x486e8](0x486e8.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doNextGroup` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48720](0x48720.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48758](0x48758.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48790](0x48790.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x487c8](0x487c8.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48800](0x48800.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48838](0x48838.c) | `spbt::BpBlueTooth::btAudioMgr_setAVRCPCoverPath` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48870](0x48870.c) | `spbt::BpBlueTooth::btAudioMgr_listPlayerSettingValidValues` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x488a8](0x488a8.c) | `spbt::BpBlueTooth::btAudioMgr_getAvrcpVersion` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x488e0](0x488e0.c) | `spbt::BpBlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48918](0x48918.c) | `spbt::BpBlueTooth::btAudioMgr_getA2dpSampleRate` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48950](0x48950.c) | `spbt::BpBlueTooth::btAudioMgr_isDeviceAudioOccupied` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48988](0x48988.c) | `spbt::BpBlueTooth::btAudioMgr_getAudioStatus` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x489c0](0x489c0.c) | `spbt::BpBlueTooth::btAudioMgr_disallowAudioIn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x489f8](0x489f8.c) | `spbt::BpBlueTooth::btAudioMgr_allowAudioIn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48a30](0x48a30.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_setFeature` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48a68](0x48a68.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_getPhoneBook` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48aa0](0x48aa0.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_disconnect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48ad8](0x48ad8.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_connect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48b10](0x48b10.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_deinit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48b48](0x48b48.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_init` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48b80](0x48b80.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_pullVcardList` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48bb8](0x48bb8.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48bf0](0x48bf0.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48c28](0x48c28.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48c60](0x48c60.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getOutgoingCall` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48c98](0x48c98.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getIncomingCall` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48cd0](0x48cd0.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getHoldCall` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48d08](0x48d08.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getProgressingCall` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48d40](0x48d40.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_toggleHandsfree` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48d78](0x48d78.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48db0](0x48db0.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48de8](0x48de8.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_holdCall` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48e20](0x48e20.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_hangupCall` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48e58](0x48e58.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_rejectCall` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48e90](0x48e90.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_acceptCall` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48ec8](0x48ec8.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_PressDtmf` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48f00](0x48f00.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_dial` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48f38](0x48f38.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getVRStatus` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48f70](0x48f70.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48fa8](0x48fa8.c) | `spbt::BpBlueTooth::btPhoneMgr_setSpkVol` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x48fe0](0x48fe0.c) | `spbt::BpBlueTooth::btPhoneMgr_setPlayRingtoneMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49018](0x49018.c) | `spbt::BpBlueTooth::btPhoneMgr_clearRingtone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49050](0x49050.c) | `spbt::BpBlueTooth::btPhoneMgr_setRingtone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49088](0x49088.c) | `spbt::BpBlueTooth::btPhoneMgr_isMicMute` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x490c0](0x490c0.c) | `spbt::BpBlueTooth::btPhoneMgr_muteMic` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x490f8](0x490f8.c) | `spbt::BpBlueTooth::btPhoneMgr_disallowHfpAudio` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49130](0x49130.c) | `spbt::BpBlueTooth::btPhoneMgr_allowHfpAudio` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49168](0x49168.c) | `spbt::BpBlueTooth::btPhoneMgr_getOutgoingCallNum` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x491a0](0x491a0.c) | `spbt::BpBlueTooth::btPhoneMgr_getIncomingCallNum` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x491d8](0x491d8.c) | `spbt::BpBlueTooth::btPhoneMgr_getProgressCallPhone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49210](0x49210.c) | `spbt::BpBlueTooth::btPhoneMgr_getOutgoingCallPhone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49248](0x49248.c) | `spbt::BpBlueTooth::btPhoneMgr_getIncomingCallPhone` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49280](0x49280.c) | `spbt::BpBlueTooth::btPhoneMgr_isHistoryDownloading` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x492b8](0x492b8.c) | `spbt::BpBlueTooth::btPhoneMgr_isPhonebookDownloading` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x492f0](0x492f0.c) | `spbt::BpBlueTooth::btPhoneMgr_isCallProgressing` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49328](0x49328.c) | `spbt::BpBlueTooth::btSrvTest_pcDeinit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49360](0x49360.c) | `spbt::BpBlueTooth::btSrvTest_micLoopback` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49398](0x49398.c) | `spbt::BpBlueTooth::btSrvTest_setPower` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x493d0](0x493d0.c) | `spbt::BpBlueTooth::btSrvTest_pcInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49408](0x49408.c) | `spbt::BpBlueTooth::btSrvTest_setTxPowerLeavel` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49440](0x49440.c) | `spbt::BpBlueTooth::btSrvTest_reset` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49478](0x49478.c) | `spbt::BpBlueTooth::btSrvTest_vcoSwitchHop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x494b0](0x494b0.c) | `spbt::BpBlueTooth::btSrvTest_setTxPackageType` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x494e8](0x494e8.c) | `spbt::BpBlueTooth::btSrvTest_sendPackagedCmd` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49520](0x49520.c) | `spbt::BpBlueTooth::btSrvTest_setPattern` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49558](0x49558.c) | `spbt::BpBlueTooth::btSrvTest_setTransMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49590](0x49590.c) | `spbt::BpBlueTooth::btSrvTest_setEdrType` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x495c8](0x495c8.c) | `spbt::BpBlueTooth::btSrvTest_setHop` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49600](0x49600.c) | `spbt::BpBlueTooth::btSrvTest_vcoInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49638](0x49638.c) | `spbt::BpBlueTooth::btSrvTest_rxInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49670](0x49670.c) | `spbt::BpBlueTooth::btSrvTest_txInit` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x496a8](0x496a8.c) | `spbt::BpBlueTooth::btSrv_GattSetEventMask` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x496e0](0x496e0.c) | `spbt::BpBlueTooth::btSrv_GattDisconnect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49718](0x49718.c) | `spbt::BpBlueTooth::btSrv_GattWriteData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49750](0x49750.c) | `spbt::BpBlueTooth::btSrv_GattaddAllService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49788](0x49788.c) | `spbt::BpBlueTooth::btSrv_GattaddDescripService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x497c0](0x497c0.c) | `spbt::BpBlueTooth::btSrv_GattaddCharacService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x497f8](0x497f8.c) | `spbt::BpBlueTooth::btSrv_GattaddPrimaryService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49830](0x49830.c) | `spbt::BpBlueTooth::btSrv_GattunregGattUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49868](0x49868.c) | `spbt::BpBlueTooth::btSrv_GattregGattUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x498a0](0x498a0.c) | `spbt::BpBlueTooth::btSrv_getPhoneCurrentTime` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x498d8](0x498d8.c) | `spbt::BpBlueTooth::btSrv_getLocalOobData` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49910](0x49910.c) | `spbt::BpBlueTooth::btSrv_unregSdpRfcommUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49948](0x49948.c) | `spbt::BpBlueTooth::btSrv_regSdpRfcommUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49980](0x49980.c) | `spbt::BpBlueTooth::btSrv_getVersion` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x499b8](0x499b8.c) | `spbt::BpBlueTooth::btSrv_getDeviceUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x499f0](0x499f0.c) | `spbt::BpBlueTooth::btSrv_setLocalUuid` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49a28](0x49a28.c) | `spbt::BpBlueTooth::btSrv_setDutMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49a60](0x49a60.c) | `spbt::BpBlueTooth::btSrv_factoryReset` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49a98](0x49a98.c) | `spbt::BpBlueTooth::btSrv_userReset` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49ad0](0x49ad0.c) | `spbt::BpBlueTooth::btSrv_getDenyConnection` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49b08](0x49b08.c) | `spbt::BpBlueTooth::btSrv_clearDenyConnection` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49b40](0x49b40.c) | `spbt::BpBlueTooth::btSrv_setDenyConnection` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49b78](0x49b78.c) | `spbt::BpBlueTooth::btSrv_getConnectionState` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49bb0](0x49bb0.c) | `spbt::BpBlueTooth::btSrv_disconnect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49be8](0x49be8.c) | `spbt::BpBlueTooth::btSrv_connect` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49c20](0x49c20.c) | `spbt::BpBlueTooth::btSrv_setPairMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49c58](0x49c58.c) | `spbt::BpBlueTooth::btSrv_setPairingConfirmation` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49c90](0x49c90.c) | `spbt::BpBlueTooth::btSrv_getLocalPin` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49cc8](0x49cc8.c) | `spbt::BpBlueTooth::btSrv_setLocalPin` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49d00](0x49d00.c) | `spbt::BpBlueTooth::btSrv_setPinReply` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49d38](0x49d38.c) | `spbt::BpBlueTooth::btSrv_removeBond` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49d70](0x49d70.c) | `spbt::BpBlueTooth::btSrv_isA2dpOutOn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49da8](0x49da8.c) | `spbt::BpBlueTooth::btSrv_isA2dpInOn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49de0](0x49de0.c) | `spbt::BpBlueTooth::btSrv_isScoAudioOn` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49e18](0x49e18.c) | `spbt::BpBlueTooth::btSrv_setDiscoverableTimeout` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49e50](0x49e50.c) | `spbt::BpBlueTooth::btSrv_getDiscoverableTimeout` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49e88](0x49e88.c) | `spbt::BpBlueTooth::btSrv_disable` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49ec0](0x49ec0.c) | `spbt::BpBlueTooth::btSrv_enable_ex` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49ef8](0x49ef8.c) | `spbt::BpBlueTooth::btSrv_isBtOffToTurnON` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49f30](0x49f30.c) | `spbt::BpBlueTooth::btSrv_enable` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49f68](0x49f68.c) | `spbt::BpBlueTooth::btSrv_setLocalBtAddr` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49fa0](0x49fa0.c) | `spbt::BpBlueTooth::btSrv_getLocalBtAddr` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x49fd8](0x49fd8.c) | `spbt::BpBlueTooth::btSrv_setLocalBtName` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a010](0x4a010.c) | `spbt::BpBlueTooth::btSrv_getLocalBtName` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a048](0x4a048.c) | `spbt::BpBlueTooth::btSrv_getDeviceState` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a080](0x4a080.c) | `spbt::BpBlueTooth::btSrv_setBondedDevice` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a0b8](0x4a0b8.c) | `spbt::BpBlueTooth::btSrv_getBondedDeviceByIndex` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a0f0](0x4a0f0.c) | `spbt::BpBlueTooth::btSrv_getBondedDevicesNum` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a128](0x4a128.c) | `spbt::BpBlueTooth::btSrv_createBond` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a160](0x4a160.c) | `spbt::BpBlueTooth::btSrv_getRemoteDeviceByIndex` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a198](0x4a198.c) | `spbt::BpBlueTooth::btSrv_getRemoteDevice` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a1d0](0x4a1d0.c) | `spbt::BpBlueTooth::btSrv_getRemoteDevicesNum` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a208](0x4a208.c) | `spbt::BpBlueTooth::btSrv_getState` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a240](0x4a240.c) | `spbt::BpBlueTooth::btSrv_startDiscovery` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a278](0x4a278.c) | `spbt::BpBlueTooth::btSrv_cancelDiscovery` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a2b0](0x4a2b0.c) | `spbt::BpBlueTooth::btSrv_isDiscovering` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a2e8](0x4a2e8.c) | `spbt::BpBlueTooth::btSrv_isRemoteDeviceAclConnected` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a320](0x4a320.c) | `spbt::BpBlueTooth::btSrv_isEnabled` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a358](0x4a358.c) | `spbt::BpBlueTooth::btSrv_getScanMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a390](0x4a390.c) | `spbt::BpBlueTooth::btSrv_setScanMode` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a3c8](0x4a3c8.c) | `spbt::BpBlueTooth::btSrv_stopDroppedAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a400](0x4a400.c) | `spbt::BpBlueTooth::btSrv_setDropAutoConnectionSwitch` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a438](0x4a438.c) | `spbt::BpBlueTooth::btSrv_startAutoConnectionAddr` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a470](0x4a470.c) | `spbt::BpBlueTooth::btSrv_stopAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a4a8](0x4a4a8.c) | `spbt::BpBlueTooth::btSrv_startAutoConnection` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a4e0](0x4a4e0.c) | `spbt::BpBlueTooth::btSrv_deinitBTService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a518](0x4a518.c) | `spbt::BpBlueTooth::btSrv_initBTService` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a550](0x4a550.c) | `spbt::BpBlueTooth::releaseCallback` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4a588](0x4a588.c) | `spbt::BpBlueTooth::establishCallback` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x47d10](0x47d10.c) | `spbt::BpBlueTooth::bleInit` | 实现 bleInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::bleInit、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47d48](0x47d48.c) | `spbt::BpBlueTooth::bleGattMgr_server_send_response` | 实现 bleGattMgr\_server\_send\_response：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr\_server\_send\_response、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47d80](0x47d80.c) | `spbt::BpBlueTooth::bleGattMgr_SetAdvertiseStop` | 实现 bleGattMgr\_SetAdvertiseStop：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::bleGattMgr\_SetAdvertiseStop、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47db8](0x47db8.c) | `spbt::BpBlueTooth::bleGattMgr_SetAdvertiseStart` | 实现 bleGattMgr\_SetAdvertiseStart：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::bleGattMgr\_SetAdvertiseStart、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47df0](0x47df0.c) | `spbt::BpBlueTooth::bleGattMgr_SetAdvertiseParam` | 实现 bleGattMgr\_SetAdvertiseParam：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr\_SetAdvertiseParam、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47e28](0x47e28.c) | `spbt::BpBlueTooth::bleGattMgr_SetAdvertiseData` | 实现 bleGattMgr\_SetAdvertiseData：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr\_SetAdvertiseData、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47e60](0x47e60.c) | `spbt::BpBlueTooth::bleGattMgr_SetEventMask` | 实现 bleGattMgr\_SetEventMask：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr\_SetEventMask、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47e98](0x47e98.c) | `spbt::BpBlueTooth::bleGattMgr_addAllService` | 实现 bleGattMgr\_addAllService：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr\_addAllService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47ed0](0x47ed0.c) | `spbt::BpBlueTooth::bleGattMgr_addDescripService` | 实现 bleGattMgr\_addDescripService：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr\_addDescripService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47f08](0x47f08.c) | `spbt::BpBlueTooth::bleGattMgr_addCharacService` | 实现 bleGattMgr\_addCharacService：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr\_addCharacService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47f40](0x47f40.c) | `spbt::BpBlueTooth::bleGattMgr_addPrimaryService` | 实现 bleGattMgr\_addPrimaryService：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr\_addPrimaryService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47f78](0x47f78.c) | `spbt::BpBlueTooth::bleGattMgr_WriteData` | 实现 bleGattMgr\_WriteData：设置、写入或发送数据；调用 spbt::BpBlueTooth::bleGattMgr\_WriteData、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47fb0](0x47fb0.c) | `spbt::BpBlueTooth::bleGattMgr_getConnectionState` | 实现 bleGattMgr\_getConnectionState：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::bleGattMgr\_getConnectionState、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x47fe8](0x47fe8.c) | `spbt::BpBlueTooth::bleGattMgr_Disconnect` | 实现 bleGattMgr\_Disconnect：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::bleGattMgr\_Disconnect、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48020](0x48020.c) | `spbt::BpBlueTooth::bleGattMgr_Connect` | 实现 bleGattMgr\_Connect：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::bleGattMgr\_Connect、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48058](0x48058.c) | `spbt::BpBlueTooth::bleGattMgr_CancelDiscovery` | 实现 bleGattMgr\_CancelDiscovery：处理相关业务逻辑；调用 spbt::BpBlueTooth::bleGattMgr\_CancelDiscovery、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48090](0x48090.c) | `spbt::BpBlueTooth::bleGattMgr_StartDiscovery` | 实现 bleGattMgr\_StartDiscovery：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::bleGattMgr\_StartDiscovery、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x480c8](0x480c8.c) | `spbt::BpBlueTooth::bleGattMgr_unregGattUuid` | 实现 bleGattMgr\_unregGattUuid：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::bleGattMgr\_unregGattUuid、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48100](0x48100.c) | `spbt::BpBlueTooth::bleGattMgr_regGattUuid` | 实现 bleGattMgr\_regGattUuid：处理相关业务逻辑；调用 spbt::BpBlueTooth::bleGattMgr\_regGattUuid、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48138](0x48138.c) | `spbt::BpBlueTooth::btRfcommMgr_sendData` | 实现 btRfcommMgr\_sendData：设置、写入或发送数据；调用 spbt::BpBlueTooth::btRfcommMgr\_sendData、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48170](0x48170.c) | `spbt::BpBlueTooth::btRfcommMgr_disconnect` | 实现 btRfcommMgr\_disconnect：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btRfcommMgr\_disconnect、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x481a8](0x481a8.c) | `spbt::BpBlueTooth::btRfcommMgr_connect` | 实现 btRfcommMgr\_connect：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btRfcommMgr\_connect、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x481e0](0x481e0.c) | `spbt::BpBlueTooth::btRfcommMgr_getLocalProtocolVersion` | 实现 btRfcommMgr\_getLocalProtocolVersion：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btRfcommMgr\_getLocalProtocolVersion、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48218](0x48218.c) | `spbt::BpBlueTooth::btRfcommMgr_disconnectReceiver` | 实现 btRfcommMgr\_disconnectReceiver：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btRfcommMgr\_disconnectReceiver、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48250](0x48250.c) | `spbt::BpBlueTooth::btRfcommMgr_connectReceiver` | 实现 btRfcommMgr\_connectReceiver：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btRfcommMgr\_connectReceiver、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48288](0x48288.c) | `spbt::BpBlueTooth::btRfcommMgr_unregService` | 实现 btRfcommMgr\_unregService：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btRfcommMgr\_unregService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x482c0](0x482c0.c) | `spbt::BpBlueTooth::btRfcommMgr_regService` | 实现 btRfcommMgr\_regService：处理相关业务逻辑；调用 spbt::BpBlueTooth::btRfcommMgr\_regService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x482f8](0x482f8.c) | `spbt::BpBlueTooth::btRfcommMgr_unbondCallBack` | 实现 btRfcommMgr\_unbondCallBack：处理相关业务逻辑；调用 spbt::BpBlueTooth::btRfcommMgr\_unbondCallBack、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48330](0x48330.c) | `spbt::BpBlueTooth::btRfcommMgr_bondCallBack` | 实现 btRfcommMgr\_bondCallBack：处理相关业务逻辑；调用 spbt::BpBlueTooth::btRfcommMgr\_bondCallBack、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48368](0x48368.c) | `spbt::BpBlueTooth::btHidMgr_sendHidData` | 实现 btHidMgr\_sendHidData：设置、写入或发送数据；调用 spbt::BpBlueTooth::btHidMgr\_sendHidData、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x483a0](0x483a0.c) | `spbt::BpBlueTooth::btHidMgr_unregDesc` | 实现 btHidMgr\_unregDesc：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btHidMgr\_unregDesc、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x483d8](0x483d8.c) | `spbt::BpBlueTooth::btHidMgr_regDesc_ex` | 实现 btHidMgr\_regDesc\_ex：处理相关业务逻辑；调用 spbt::BpBlueTooth::btHidMgr\_regDesc\_ex、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48410](0x48410.c) | `spbt::BpBlueTooth::btHidMgr_regDesc` | 实现 btHidMgr\_regDesc：处理相关业务逻辑；调用 spbt::BpBlueTooth::btHidMgr\_regDesc、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48448](0x48448.c) | `spbt::BpBlueTooth::btSppMgr_sendData` | 实现 btSppMgr\_sendData：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSppMgr\_sendData、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48480](0x48480.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume` | 实现 btAudioMgr\_SendCmd\_setAbsoluteVolume：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_setAbsoluteVolume、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x484b8](0x484b8.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo` | 实现 btAudioMgr\_SendCmd\_getNowPlayingInfo：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_getNowPlayingInfo、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x484f0](0x484f0.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doSearchSong` | 实现 btAudioMgr\_SendCmd\_doSearchSong：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_doSearchSong、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48528](0x48528.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList` | 实现 btAudioMgr\_SendCmd\_doAddMediaToNowPlayingList：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_doAddMediaToNowPlayingList、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48560](0x48560.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doPlayMedia` | 实现 btAudioMgr\_SendCmd\_doPlayMedia：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_doPlayMedia、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48598](0x48598.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getFolderInfo` | 实现 btAudioMgr\_SendCmd\_getFolderInfo：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_getFolderInfo、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x485d0](0x485d0.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doFolderDown` | 实现 btAudioMgr\_SendCmd\_doFolderDown：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_doFolderDown、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48608](0x48608.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doFolderUp` | 实现 btAudioMgr\_SendCmd\_doFolderUp：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_doFolderUp、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48640](0x48640.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_setCurrentPlayer` | 实现 btAudioMgr\_SendCmd\_setCurrentPlayer：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_setCurrentPlayer、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48678](0x48678.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getPlayerInfo` | 实现 btAudioMgr\_SendCmd\_getPlayerInfo：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_getPlayerInfo、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x486b0](0x486b0.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doPreviousGroup` | 实现 btAudioMgr\_SendCmd\_doPreviousGroup：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_doPreviousGroup、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x486e8](0x486e8.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_doNextGroup` | 实现 btAudioMgr\_SendCmd\_doNextGroup：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_doNextGroup、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48720](0x48720.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo` | 实现 btAudioMgr\_SendCmd\_getAvrcpMusicInfo：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_getAvrcpMusicInfo、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48758](0x48758.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue` | 实现 btAudioMgr\_SendCmd\_setAvrcpPlayerAppSettingValue：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_setAvrcpPlayerAppSettingValue、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48790](0x48790.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue` | 实现 btAudioMgr\_SendCmd\_getAvrcpPlayerAppSettingValue：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_getAvrcpPlayerAppSettingValue、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x487c8](0x487c8.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus` | 实现 btAudioMgr\_SendCmd\_getAvrcpPlayStatus：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_getAvrcpPlayStatus、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48800](0x48800.c) | `spbt::BpBlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand` | 实现 btAudioMgr\_SendCmd\_sendAvrcpPassThroughCommand：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_SendCmd\_sendAvrcpPassThroughCommand、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48838](0x48838.c) | `spbt::BpBlueTooth::btAudioMgr_setAVRCPCoverPath` | 实现 btAudioMgr\_setAVRCPCoverPath：设置、写入或发送数据；调用 spbt::BpBlueTooth::btAudioMgr\_setAVRCPCoverPath、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48870](0x48870.c) | `spbt::BpBlueTooth::btAudioMgr_listPlayerSettingValidValues` | 实现 btAudioMgr\_listPlayerSettingValidValues：处理相关业务逻辑；调用 spbt::BpBlueTooth::btAudioMgr\_listPlayerSettingValidValues、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x488a8](0x488a8.c) | `spbt::BpBlueTooth::btAudioMgr_getAvrcpVersion` | 实现 btAudioMgr\_getAvrcpVersion：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btAudioMgr\_getAvrcpVersion、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x488e0](0x488e0.c) | `spbt::BpBlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported` | 实现 btAudioMgr\_isAvrcp14BrowsingChanelSupported：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btAudioMgr\_isAvrcp14BrowsingChanelSupported、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48918](0x48918.c) | `spbt::BpBlueTooth::btAudioMgr_getA2dpSampleRate` | 实现 btAudioMgr\_getA2dpSampleRate：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btAudioMgr\_getA2dpSampleRate、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48950](0x48950.c) | `spbt::BpBlueTooth::btAudioMgr_isDeviceAudioOccupied` | 实现 btAudioMgr\_isDeviceAudioOccupied：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btAudioMgr\_isDeviceAudioOccupied、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48988](0x48988.c) | `spbt::BpBlueTooth::btAudioMgr_getAudioStatus` | 实现 btAudioMgr\_getAudioStatus：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btAudioMgr\_getAudioStatus、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x489c0](0x489c0.c) | `spbt::BpBlueTooth::btAudioMgr_disallowAudioIn` | 实现 btAudioMgr\_disallowAudioIn：处理相关业务逻辑；调用 spbt::BpBlueTooth::btAudioMgr\_disallowAudioIn、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x489f8](0x489f8.c) | `spbt::BpBlueTooth::btAudioMgr_allowAudioIn` | 实现 btAudioMgr\_allowAudioIn：处理相关业务逻辑；调用 spbt::BpBlueTooth::btAudioMgr\_allowAudioIn、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48a30](0x48a30.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_setFeature` | 实现 btPhoneMgr\_pbap\_test\_setFeature：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btPhoneMgr\_pbap\_test\_setFeature、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48a68](0x48a68.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_getPhoneBook` | 实现 btPhoneMgr\_pbap\_test\_getPhoneBook：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btPhoneMgr\_pbap\_test\_getPhoneBook、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48aa0](0x48aa0.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_disconnect` | 实现 btPhoneMgr\_pbap\_test\_disconnect：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btPhoneMgr\_pbap\_test\_disconnect、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48ad8](0x48ad8.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_connect` | 实现 btPhoneMgr\_pbap\_test\_connect：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btPhoneMgr\_pbap\_test\_connect、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48b10](0x48b10.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_deinit` | 实现 btPhoneMgr\_pbap\_test\_deinit：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btPhoneMgr\_pbap\_test\_deinit、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48b48](0x48b48.c) | `spbt::BpBlueTooth::btPhoneMgr_pbap_test_init` | 实现 btPhoneMgr\_pbap\_test\_init：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btPhoneMgr\_pbap\_test\_init、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48b80](0x48b80.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_pullVcardList` | 实现 btPhoneMgr\_BTPhonebook\_pullVcardList：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhonebook\_pullVcardList、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48bb8](0x48bb8.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook` | 实现 btPhoneMgr\_BTPhonebook\_cancelReloadPhonebook：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhonebook\_cancelReloadPhonebook、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48bf0](0x48bf0.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly` | 实现 btPhoneMgr\_BTPhonebook\_reloadPhonebookDataDirectly：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhonebook\_reloadPhonebookDataDirectly、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48c28](0x48c28.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData` | 实现 btPhoneMgr\_BTPhonebook\_loadHistoryLogData：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhonebook\_loadHistoryLogData、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48c60](0x48c60.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getOutgoingCall` | 实现 btPhoneMgr\_BTPhone\_getOutgoingCall：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_getOutgoingCall、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48c98](0x48c98.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getIncomingCall` | 实现 btPhoneMgr\_BTPhone\_getIncomingCall：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_getIncomingCall、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48cd0](0x48cd0.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getHoldCall` | 实现 btPhoneMgr\_BTPhone\_getHoldCall：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_getHoldCall、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48d08](0x48d08.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getProgressingCall` | 实现 btPhoneMgr\_BTPhone\_getProgressingCall：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_getProgressingCall、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48d40](0x48d40.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_toggleHandsfree` | 实现 btPhoneMgr\_BTPhone\_toggleHandsfree：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_toggleHandsfree、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48d78](0x48d78.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition` | 实现 btPhoneMgr\_BTPhone\_deactivateVoiceRecognition：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_deactivateVoiceRecognition、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48db0](0x48db0.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition` | 实现 btPhoneMgr\_BTPhone\_activateVoiceRecognition：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_activateVoiceRecognition、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48de8](0x48de8.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_holdCall` | 实现 btPhoneMgr\_BTPhone\_holdCall：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_holdCall、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48e20](0x48e20.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_hangupCall` | 实现 btPhoneMgr\_BTPhone\_hangupCall：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_hangupCall、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48e58](0x48e58.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_rejectCall` | 实现 btPhoneMgr\_BTPhone\_rejectCall：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_rejectCall、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48e90](0x48e90.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_acceptCall` | 实现 btPhoneMgr\_BTPhone\_acceptCall：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_acceptCall、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48ec8](0x48ec8.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_PressDtmf` | 实现 btPhoneMgr\_BTPhone\_PressDtmf：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_PressDtmf、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48f00](0x48f00.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_dial` | 实现 btPhoneMgr\_BTPhone\_dial：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_dial、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48f38](0x48f38.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getVRStatus` | 实现 btPhoneMgr\_BTPhone\_getVRStatus：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_getVRStatus、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48f70](0x48f70.c) | `spbt::BpBlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate` | 实现 btPhoneMgr\_BTPhone\_getScoSamplingRate：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_BTPhone\_getScoSamplingRate、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48fa8](0x48fa8.c) | `spbt::BpBlueTooth::btPhoneMgr_setSpkVol` | 实现 btPhoneMgr\_setSpkVol：设置、写入或发送数据；调用 spbt::BpBlueTooth::btPhoneMgr\_setSpkVol、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x48fe0](0x48fe0.c) | `spbt::BpBlueTooth::btPhoneMgr_setPlayRingtoneMode` | 实现 btPhoneMgr\_setPlayRingtoneMode：设置、写入或发送数据；调用 spbt::BpBlueTooth::btPhoneMgr\_setPlayRingtoneMode、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49018](0x49018.c) | `spbt::BpBlueTooth::btPhoneMgr_clearRingtone` | 实现 btPhoneMgr\_clearRingtone：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btPhoneMgr\_clearRingtone、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49050](0x49050.c) | `spbt::BpBlueTooth::btPhoneMgr_setRingtone` | 实现 btPhoneMgr\_setRingtone：设置、写入或发送数据；调用 spbt::BpBlueTooth::btPhoneMgr\_setRingtone、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49088](0x49088.c) | `spbt::BpBlueTooth::btPhoneMgr_isMicMute` | 实现 btPhoneMgr\_isMicMute：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btPhoneMgr\_isMicMute、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x490c0](0x490c0.c) | `spbt::BpBlueTooth::btPhoneMgr_muteMic` | 实现 btPhoneMgr\_muteMic：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_muteMic、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x490f8](0x490f8.c) | `spbt::BpBlueTooth::btPhoneMgr_disallowHfpAudio` | 实现 btPhoneMgr\_disallowHfpAudio：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_disallowHfpAudio、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49130](0x49130.c) | `spbt::BpBlueTooth::btPhoneMgr_allowHfpAudio` | 实现 btPhoneMgr\_allowHfpAudio：处理相关业务逻辑；调用 spbt::BpBlueTooth::btPhoneMgr\_allowHfpAudio、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49168](0x49168.c) | `spbt::BpBlueTooth::btPhoneMgr_getOutgoingCallNum` | 实现 btPhoneMgr\_getOutgoingCallNum：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_getOutgoingCallNum、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x491a0](0x491a0.c) | `spbt::BpBlueTooth::btPhoneMgr_getIncomingCallNum` | 实现 btPhoneMgr\_getIncomingCallNum：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_getIncomingCallNum、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x491d8](0x491d8.c) | `spbt::BpBlueTooth::btPhoneMgr_getProgressCallPhone` | 实现 btPhoneMgr\_getProgressCallPhone：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_getProgressCallPhone、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49210](0x49210.c) | `spbt::BpBlueTooth::btPhoneMgr_getOutgoingCallPhone` | 实现 btPhoneMgr\_getOutgoingCallPhone：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_getOutgoingCallPhone、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49248](0x49248.c) | `spbt::BpBlueTooth::btPhoneMgr_getIncomingCallPhone` | 实现 btPhoneMgr\_getIncomingCallPhone：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btPhoneMgr\_getIncomingCallPhone、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49280](0x49280.c) | `spbt::BpBlueTooth::btPhoneMgr_isHistoryDownloading` | 实现 btPhoneMgr\_isHistoryDownloading：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btPhoneMgr\_isHistoryDownloading、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x492b8](0x492b8.c) | `spbt::BpBlueTooth::btPhoneMgr_isPhonebookDownloading` | 实现 btPhoneMgr\_isPhonebookDownloading：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btPhoneMgr\_isPhonebookDownloading、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x492f0](0x492f0.c) | `spbt::BpBlueTooth::btPhoneMgr_isCallProgressing` | 实现 btPhoneMgr\_isCallProgressing：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btPhoneMgr\_isCallProgressing、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49328](0x49328.c) | `spbt::BpBlueTooth::btSrvTest_pcDeinit` | 实现 btSrvTest\_pcDeinit：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrvTest\_pcDeinit、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49360](0x49360.c) | `spbt::BpBlueTooth::btSrvTest_micLoopback` | 实现 btSrvTest\_micLoopback：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrvTest\_micLoopback、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49398](0x49398.c) | `spbt::BpBlueTooth::btSrvTest_setPower` | 实现 btSrvTest\_setPower：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrvTest\_setPower、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x493d0](0x493d0.c) | `spbt::BpBlueTooth::btSrvTest_pcInit` | 实现 btSrvTest\_pcInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrvTest\_pcInit、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49408](0x49408.c) | `spbt::BpBlueTooth::btSrvTest_setTxPowerLeavel` | 实现 btSrvTest\_setTxPowerLeavel：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrvTest\_setTxPowerLeavel、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49440](0x49440.c) | `spbt::BpBlueTooth::btSrvTest_reset` | 实现 btSrvTest\_reset：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrvTest\_reset、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49478](0x49478.c) | `spbt::BpBlueTooth::btSrvTest_vcoSwitchHop` | 实现 btSrvTest\_vcoSwitchHop：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrvTest\_vcoSwitchHop、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x494b0](0x494b0.c) | `spbt::BpBlueTooth::btSrvTest_setTxPackageType` | 实现 btSrvTest\_setTxPackageType：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrvTest\_setTxPackageType、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x494e8](0x494e8.c) | `spbt::BpBlueTooth::btSrvTest_sendPackagedCmd` | 实现 btSrvTest\_sendPackagedCmd：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrvTest\_sendPackagedCmd、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49520](0x49520.c) | `spbt::BpBlueTooth::btSrvTest_setPattern` | 实现 btSrvTest\_setPattern：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrvTest\_setPattern、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49558](0x49558.c) | `spbt::BpBlueTooth::btSrvTest_setTransMode` | 实现 btSrvTest\_setTransMode：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrvTest\_setTransMode、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49590](0x49590.c) | `spbt::BpBlueTooth::btSrvTest_setEdrType` | 实现 btSrvTest\_setEdrType：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrvTest\_setEdrType、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x495c8](0x495c8.c) | `spbt::BpBlueTooth::btSrvTest_setHop` | 实现 btSrvTest\_setHop：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrvTest\_setHop、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49600](0x49600.c) | `spbt::BpBlueTooth::btSrvTest_vcoInit` | 实现 btSrvTest\_vcoInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrvTest\_vcoInit、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49638](0x49638.c) | `spbt::BpBlueTooth::btSrvTest_rxInit` | 实现 btSrvTest\_rxInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrvTest\_rxInit、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49670](0x49670.c) | `spbt::BpBlueTooth::btSrvTest_txInit` | 实现 btSrvTest\_txInit：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrvTest\_txInit、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x496a8](0x496a8.c) | `spbt::BpBlueTooth::btSrv_GattSetEventMask` | 实现 btSrv\_GattSetEventMask：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_GattSetEventMask、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x496e0](0x496e0.c) | `spbt::BpBlueTooth::btSrv_GattDisconnect` | 实现 btSrv\_GattDisconnect：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_GattDisconnect、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49718](0x49718.c) | `spbt::BpBlueTooth::btSrv_GattWriteData` | 实现 btSrv\_GattWriteData：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_GattWriteData、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49750](0x49750.c) | `spbt::BpBlueTooth::btSrv_GattaddAllService` | 实现 btSrv\_GattaddAllService：处理相关业务逻辑；调用 spbt::BpBlueTooth::btSrv\_GattaddAllService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49788](0x49788.c) | `spbt::BpBlueTooth::btSrv_GattaddDescripService` | 实现 btSrv\_GattaddDescripService：处理相关业务逻辑；调用 spbt::BpBlueTooth::btSrv\_GattaddDescripService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x497c0](0x497c0.c) | `spbt::BpBlueTooth::btSrv_GattaddCharacService` | 实现 btSrv\_GattaddCharacService：处理相关业务逻辑；调用 spbt::BpBlueTooth::btSrv\_GattaddCharacService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x497f8](0x497f8.c) | `spbt::BpBlueTooth::btSrv_GattaddPrimaryService` | 实现 btSrv\_GattaddPrimaryService：处理相关业务逻辑；调用 spbt::BpBlueTooth::btSrv\_GattaddPrimaryService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49830](0x49830.c) | `spbt::BpBlueTooth::btSrv_GattunregGattUuid` | 实现 btSrv\_GattunregGattUuid：处理相关业务逻辑；调用 spbt::BpBlueTooth::btSrv\_GattunregGattUuid、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49868](0x49868.c) | `spbt::BpBlueTooth::btSrv_GattregGattUuid` | 实现 btSrv\_GattregGattUuid：处理相关业务逻辑；调用 spbt::BpBlueTooth::btSrv\_GattregGattUuid、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x498a0](0x498a0.c) | `spbt::BpBlueTooth::btSrv_getPhoneCurrentTime` | 实现 btSrv\_getPhoneCurrentTime：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getPhoneCurrentTime、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x498d8](0x498d8.c) | `spbt::BpBlueTooth::btSrv_getLocalOobData` | 实现 btSrv\_getLocalOobData：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getLocalOobData、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49910](0x49910.c) | `spbt::BpBlueTooth::btSrv_unregSdpRfcommUuid` | 实现 btSrv\_unregSdpRfcommUuid：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_unregSdpRfcommUuid、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49948](0x49948.c) | `spbt::BpBlueTooth::btSrv_regSdpRfcommUuid` | 实现 btSrv\_regSdpRfcommUuid：处理相关业务逻辑；调用 spbt::BpBlueTooth::btSrv\_regSdpRfcommUuid、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49980](0x49980.c) | `spbt::BpBlueTooth::btSrv_getVersion` | 实现 btSrv\_getVersion：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getVersion、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x499b8](0x499b8.c) | `spbt::BpBlueTooth::btSrv_getDeviceUuid` | 实现 btSrv\_getDeviceUuid：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getDeviceUuid、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x499f0](0x499f0.c) | `spbt::BpBlueTooth::btSrv_setLocalUuid` | 实现 btSrv\_setLocalUuid：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setLocalUuid、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49a28](0x49a28.c) | `spbt::BpBlueTooth::btSrv_setDutMode` | 实现 btSrv\_setDutMode：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setDutMode、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49a60](0x49a60.c) | `spbt::BpBlueTooth::btSrv_factoryReset` | 实现 btSrv\_factoryReset：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_factoryReset、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49a98](0x49a98.c) | `spbt::BpBlueTooth::btSrv_userReset` | 实现 btSrv\_userReset：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_userReset、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49ad0](0x49ad0.c) | `spbt::BpBlueTooth::btSrv_getDenyConnection` | 实现 btSrv\_getDenyConnection：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getDenyConnection、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49b08](0x49b08.c) | `spbt::BpBlueTooth::btSrv_clearDenyConnection` | 实现 btSrv\_clearDenyConnection：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_clearDenyConnection、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49b40](0x49b40.c) | `spbt::BpBlueTooth::btSrv_setDenyConnection` | 实现 btSrv\_setDenyConnection：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setDenyConnection、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49b78](0x49b78.c) | `spbt::BpBlueTooth::btSrv_getConnectionState` | 实现 btSrv\_getConnectionState：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getConnectionState、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49bb0](0x49bb0.c) | `spbt::BpBlueTooth::btSrv_disconnect` | 实现 btSrv\_disconnect：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_disconnect、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49be8](0x49be8.c) | `spbt::BpBlueTooth::btSrv_connect` | 实现 btSrv\_connect：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrv\_connect、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49c20](0x49c20.c) | `spbt::BpBlueTooth::btSrv_setPairMode` | 实现 btSrv\_setPairMode：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setPairMode、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49c58](0x49c58.c) | `spbt::BpBlueTooth::btSrv_setPairingConfirmation` | 实现 btSrv\_setPairingConfirmation：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setPairingConfirmation、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49c90](0x49c90.c) | `spbt::BpBlueTooth::btSrv_getLocalPin` | 实现 btSrv\_getLocalPin：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getLocalPin、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49cc8](0x49cc8.c) | `spbt::BpBlueTooth::btSrv_setLocalPin` | 实现 btSrv\_setLocalPin：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setLocalPin、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49d00](0x49d00.c) | `spbt::BpBlueTooth::btSrv_setPinReply` | 实现 btSrv\_setPinReply：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setPinReply、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49d38](0x49d38.c) | `spbt::BpBlueTooth::btSrv_removeBond` | 实现 btSrv\_removeBond：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_removeBond、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49d70](0x49d70.c) | `spbt::BpBlueTooth::btSrv_isA2dpOutOn` | 实现 btSrv\_isA2dpOutOn：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrv\_isA2dpOutOn、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49da8](0x49da8.c) | `spbt::BpBlueTooth::btSrv_isA2dpInOn` | 实现 btSrv\_isA2dpInOn：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrv\_isA2dpInOn、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49de0](0x49de0.c) | `spbt::BpBlueTooth::btSrv_isScoAudioOn` | 实现 btSrv\_isScoAudioOn：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrv\_isScoAudioOn、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49e18](0x49e18.c) | `spbt::BpBlueTooth::btSrv_setDiscoverableTimeout` | 实现 btSrv\_setDiscoverableTimeout：执行同步、等待或加解锁操作；调用 spbt::BpBlueTooth::btSrv\_setDiscoverableTimeout、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49e50](0x49e50.c) | `spbt::BpBlueTooth::btSrv_getDiscoverableTimeout` | 实现 btSrv\_getDiscoverableTimeout：执行同步、等待或加解锁操作；调用 spbt::BpBlueTooth::btSrv\_getDiscoverableTimeout、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49e88](0x49e88.c) | `spbt::BpBlueTooth::btSrv_disable` | 实现 btSrv\_disable：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_disable、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49ec0](0x49ec0.c) | `spbt::BpBlueTooth::btSrv_enable_ex` | 实现 btSrv\_enable\_ex：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrv\_enable\_ex、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49ef8](0x49ef8.c) | `spbt::BpBlueTooth::btSrv_isBtOffToTurnON` | 实现 btSrv\_isBtOffToTurnON：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrv\_isBtOffToTurnON、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49f30](0x49f30.c) | `spbt::BpBlueTooth::btSrv_enable` | 实现 btSrv\_enable：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrv\_enable、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49f68](0x49f68.c) | `spbt::BpBlueTooth::btSrv_setLocalBtAddr` | 实现 btSrv\_setLocalBtAddr：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setLocalBtAddr、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49fa0](0x49fa0.c) | `spbt::BpBlueTooth::btSrv_getLocalBtAddr` | 实现 btSrv\_getLocalBtAddr：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getLocalBtAddr、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x49fd8](0x49fd8.c) | `spbt::BpBlueTooth::btSrv_setLocalBtName` | 实现 btSrv\_setLocalBtName：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setLocalBtName、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a010](0x4a010.c) | `spbt::BpBlueTooth::btSrv_getLocalBtName` | 实现 btSrv\_getLocalBtName：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getLocalBtName、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a048](0x4a048.c) | `spbt::BpBlueTooth::btSrv_getDeviceState` | 实现 btSrv\_getDeviceState：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getDeviceState、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a080](0x4a080.c) | `spbt::BpBlueTooth::btSrv_setBondedDevice` | 实现 btSrv\_setBondedDevice：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setBondedDevice、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a0b8](0x4a0b8.c) | `spbt::BpBlueTooth::btSrv_getBondedDeviceByIndex` | 实现 btSrv\_getBondedDeviceByIndex：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getBondedDeviceByIndex、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a0f0](0x4a0f0.c) | `spbt::BpBlueTooth::btSrv_getBondedDevicesNum` | 实现 btSrv\_getBondedDevicesNum：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getBondedDevicesNum、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a128](0x4a128.c) | `spbt::BpBlueTooth::btSrv_createBond` | 实现 btSrv\_createBond：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrv\_createBond、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a160](0x4a160.c) | `spbt::BpBlueTooth::btSrv_getRemoteDeviceByIndex` | 实现 btSrv\_getRemoteDeviceByIndex：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getRemoteDeviceByIndex、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a198](0x4a198.c) | `spbt::BpBlueTooth::btSrv_getRemoteDevice` | 实现 btSrv\_getRemoteDevice：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getRemoteDevice、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a1d0](0x4a1d0.c) | `spbt::BpBlueTooth::btSrv_getRemoteDevicesNum` | 实现 btSrv\_getRemoteDevicesNum：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getRemoteDevicesNum、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a208](0x4a208.c) | `spbt::BpBlueTooth::btSrv_getState` | 实现 btSrv\_getState：查询、读取或获取所需数据；调用 spbt::BpBlueTooth::btSrv\_getState、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a240](0x4a240.c) | `spbt::BpBlueTooth::btSrv_startDiscovery` | 实现 btSrv\_startDiscovery：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrv\_startDiscovery、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a278](0x4a278.c) | `spbt::BpBlueTooth::btSrv_cancelDiscovery` | 实现 btSrv\_cancelDiscovery：处理相关业务逻辑；调用 spbt::BpBlueTooth::btSrv\_cancelDiscovery、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a2b0](0x4a2b0.c) | `spbt::BpBlueTooth::btSrv_isDiscovering` | 实现 btSrv\_isDiscovering：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrv\_isDiscovering、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a2e8](0x4a2e8.c) | `spbt::BpBlueTooth::btSrv_isRemoteDeviceAclConnected` | 实现 btSrv\_isRemoteDeviceAclConnected：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrv\_isRemoteDeviceAclConnected、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a320](0x4a320.c) | `spbt::BpBlueTooth::btSrv_isEnabled` | 实现 btSrv\_isEnabled：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueTooth::btSrv\_isEnabled、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a358](0x4a358.c) | `spbt::BpBlueTooth::btSrv_getScanMode` | 实现 btSrv\_getScanMode：解析输入并执行相应处理流程；调用 spbt::BpBlueTooth::btSrv\_getScanMode、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a390](0x4a390.c) | `spbt::BpBlueTooth::btSrv_setScanMode` | 实现 btSrv\_setScanMode：解析输入并执行相应处理流程；调用 spbt::BpBlueTooth::btSrv\_setScanMode、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a3c8](0x4a3c8.c) | `spbt::BpBlueTooth::btSrv_stopDroppedAutoConnection` | 实现 btSrv\_stopDroppedAutoConnection：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_stopDroppedAutoConnection、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a400](0x4a400.c) | `spbt::BpBlueTooth::btSrv_setDropAutoConnectionSwitch` | 实现 btSrv\_setDropAutoConnectionSwitch：设置、写入或发送数据；调用 spbt::BpBlueTooth::btSrv\_setDropAutoConnectionSwitch、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a438](0x4a438.c) | `spbt::BpBlueTooth::btSrv_startAutoConnectionAddr` | 实现 btSrv\_startAutoConnectionAddr：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrv\_startAutoConnectionAddr、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a470](0x4a470.c) | `spbt::BpBlueTooth::btSrv_stopAutoConnection` | 实现 btSrv\_stopAutoConnection：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_stopAutoConnection、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a4a8](0x4a4a8.c) | `spbt::BpBlueTooth::btSrv_startAutoConnection` | 实现 btSrv\_startAutoConnection：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrv\_startAutoConnection、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a4e0](0x4a4e0.c) | `spbt::BpBlueTooth::btSrv_deinitBTService` | 实现 btSrv\_deinitBTService：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::btSrv\_deinitBTService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a518](0x4a518.c) | `spbt::BpBlueTooth::btSrv_initBTService` | 实现 btSrv\_initBTService：初始化、分配或创建对象并建立所需关联；调用 spbt::BpBlueTooth::btSrv\_initBTService、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a550](0x4a550.c) | `spbt::BpBlueTooth::releaseCallback` | 实现 releaseCallback：清理、释放相关资源或注销对象；调用 spbt::BpBlueTooth::releaseCallback、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4a588](0x4a588.c) | `spbt::BpBlueTooth::establishCallback` | 实现 establishCallback：处理相关业务逻辑；调用 spbt::BpBlueTooth::establishCallback、\_\_android\_log\_print，使用字符串 "IBlueTooth"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4a5c0](0x4a5c0.c) | `spbt::BpBlueTooth::unregisterBTCallback` | BpBlueTooth：注销 BTCallback。 | 已注释 | — |
 | [0x4a5f8](0x4a5f8.c) | `spbt::BpBlueTooth::registerBTCallback` | BpBlueTooth：注册 BTCallback。 | 已注释 | — |
 | [0x4a630](0x4a630.c) | `spbt::BTApplicationDeathRecipient::BTApplicationDeathRecipient` | 构造 BTApplicationDeathRecipient 对象。 | 已注释 | — |
@@ -1225,7 +1225,7 @@
 | [0x4a88c](0x4a88c.c) | `spbt::IBlueTooth::~IBlueTooth` | 析构 IBlueTooth 对象。 | 已注释 | — |
 | [0x4a89e](0x4a89e.c) | `spbt::IBlueTooth::~IBlueTooth` | 析构 IBlueTooth 对象。 | 已注释 | — |
 | [0x4a8b2](0x4a8b2.c) | `spbt::IBlueTooth::~IBlueTooth` | 析构 IBlueTooth 对象。 | 已注释 | — |
-| [0x4a8c4](0x4a8c4.c) | `spbt::BnBlueTooth::releaseBTPhoneHistoryRecordBuffer` | 功能未能确认；可见对 operator\_delete\_\_ 的调用。 | 待确认 | — |
+| [0x4a8c4](0x4a8c4.c) | `spbt::BnBlueTooth::releaseBTPhoneHistoryRecordBuffer` | 实现 releaseBTPhoneHistoryRecordBuffer：清理、释放相关资源或注销对象；调用 spbt::BnBlueTooth::releaseBTPhoneHistoryRecordBuffer、operator\_delete\_\_，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4a8f0](0x4a8f0.c) | `spbt::BnBlueTooth::addBTPhoneHistoryRecordIndex` | BnBlueTooth：添加 BTPhoneHistoryRecordIndex。 | 已注释 | — |
 | [0x4a908](0x4a908.c) | `spbt::BnBlueTooth::getBTPhoneHistoryRecordIndex` | BnBlueTooth：读取 BTPhoneHistoryRecordIndex。 | 已注释 | — |
 | [0x4a91c](0x4a91c.c) | `android::BnInterface<spbt::IBlueTooth>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |
@@ -1243,7 +1243,7 @@
 | [0x4ab98](0x4ab98.c) | `spbt::BpBlueTooth::BpBlueTooth` | 构造 BpBlueTooth 对象。 | 已注释 | — |
 | [0x4abec](0x4abec.c) | `spbt::BpBlueTooth::BpBlueTooth` | 构造 BpBlueTooth 对象。 | 已注释 | — |
 | [0x4ac0c](0x4ac0c.c) | `android::BpInterface<spbt::IBlueTooth>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
-| [0x4ac60](0x4ac60.c) | `spbt::IBlueTooth::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x4ac60](0x4ac60.c) | `spbt::IBlueTooth::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 spbt::IBlueTooth::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4ad28](0x4ad28.c) | `android::sp<android::IBinder>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x4ad42](0x4ad42.c) | `android::sp<spbt::BpBlueToothCallbackImpl>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x4ad5c](0x4ad5c.c) | `android::sp<spbt::BTApplicationDeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
@@ -1252,11 +1252,11 @@
 | [0x4adac](0x4adac.c) | `android::sp<spbt::IBlueToothDataReceiver>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x4aea4](0x4aea4.c) | `spbt::BnBlueTooth::BnBlueTooth` | 构造 BnBlueTooth 对象。 | 已注释 | — |
 | [0x4aeac](0x4aeac.c) | `spbt::BnBlueTooth::BnBlueTooth` | 构造 BnBlueTooth 对象。 | 已注释 | — |
-| [0x4aeb4](0x4aeb4.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_insert_unique<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、sp 的调用。 | 待确认 | — |
+| [0x4aeb4](0x4aeb4.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_insert_unique<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>` | 实现 \_M\_insert\_unique&lt;std::pair&lt;unsigned\_int\_const,android::sp&lt;spbt::BTApplicationDeathRecipient&gt;&gt;&gt;：设置、写入或发送数据；调用 android::sp&lt;spbt::BTApplicationDeathRecipient&gt; &gt; &gt;、android::sp&lt;spbt::BTApplicationDeathRecipient&gt;&gt;&gt;、std::\_Rb\_tree\_decrement、operator\_new、sp，操作全局量… | 已确认（静态）、重点复核 | — |
 | [0x4af66](0x4af66.c) | `std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::erase` | \_Rb\_tree：移除指定元素。 | 已注释 | — |
 | [0x4b014](0x4b014.c) | `spbt::BnBlueTooth::onTransact` | BnBlueTooth：处理 Transact 事件。 | 已注释 | — |
 | [0x4d87c](0x4d87c.c) | `spbt::BnBlueTooth::onTransact` | BnBlueTooth：处理 Transact 事件。 | 已注释 | — |
-| [0x4d884](0x4d884.c) | `spbt::BTApplicationDeathRecipient::binderDied` | 功能未能确认；可见对 \_\_android\_log\_print、sp 的调用。 | 待确认 | — |
+| [0x4d884](0x4d884.c) | `spbt::BTApplicationDeathRecipient::binderDied` | 实现 binderDied：处理相关业务逻辑；调用 spbt::BTApplicationDeathRecipient::binderDied、\_\_android\_log\_print、sp、erase、wp&lt;spbt::BTApplicationDeathRecipient&gt;，使用字符串 "IBlueTooth"，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4d974](0x4d974.c) | `spbt::BpBlueTooth::~BpBlueTooth` | 析构 BpBlueTooth 对象。 | 已注释 | — |
 | [0x4d97c](0x4d97c.c) | `spbt::BpBlueTooth::~BpBlueTooth` | 析构 BpBlueTooth 对象。 | 已注释 | — |
 | [0x4d982](0x4d982.c) | `spbt::BpBlueTooth::~BpBlueTooth` | 析构 BpBlueTooth 对象。 | 已注释 | — |
@@ -1271,9 +1271,9 @@
 | [0x4d9f4](0x4d9f4.c) | `spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf` | 析构 BlueToothDataReceiverItf 对象。 | 已注释 | — |
 | [0x4da04](0x4da04.c) | `spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf` | 析构 BlueToothDataReceiverItf 对象。 | 已注释 | — |
 | [0x4da18](0x4da18.c) | `spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf` | 析构 BlueToothDataReceiverItf 对象。 | 已注释 | — |
-| [0x4da28](0x4da28.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommData` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x4da94](0x4da94.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommConnect` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004db00） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x4db28](0x4db28.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommDisconnect` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0004db94） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x4da28](0x4da28.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommData` | 实现 processRfcommData：解析输入并执行相应处理流程；调用 spbt::BlueToothRfcommDataReceiver::processRfcommData、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "BluetoothDataReceiverServer"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x4da94](0x4da94.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommConnect` | 实现 processRfcommConnect：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueToothRfcommDataReceiver::processRfcommConnect、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "\[%s,%d\] param err,data process fail "，并访问全局量 LAB\_0004daca，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0004db00） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x4db28](0x4db28.c) | `spbt::BlueToothRfcommDataReceiver::processRfcommDisconnect` | 实现 processRfcommDisconnect：清理、释放相关资源或注销对象；调用 spbt::BlueToothRfcommDataReceiver::processRfcommDisconnect、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "\[%s,%d\] param err,data process fail "，并访问全局量 LAB\_0004db5e，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0004db94） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x4dc00](0x4dc00.c) | `spbt::BlueToothDataReceiverItf::~BlueToothDataReceiverItf` | 析构 BlueToothDataReceiverItf 对象。 | 已注释 | — |
 | [0x4dc08](0x4dc08.c) | `spbt::BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver` | 构造 BlueToothRfcommDataReceiver 对象。 | 已注释 | — |
 | [0x4dc2c](0x4dc2c.c) | `spbt::BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver` | 构造 BlueToothRfcommDataReceiver 对象。 | 已注释 | — |
@@ -1290,16 +1290,16 @@
 | [0x4dd8e](0x4dd8e.c) | `spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer` | 析构 BlueToothDataReceiverServer 对象。 | 已注释 | — |
 | [0x4dda2](0x4dda2.c) | `spbt::BlueToothDataReceiverServer::~BlueToothDataReceiverServer` | 析构 BlueToothDataReceiverServer 对象。 | 已注释 | — |
 | [0x4ddb4](0x4ddb4.c) | `android::sp<android::IServiceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x4ddd0](0x4ddd0.c) | `spbt::BlueToothDataReceiverServer::connectBlueToothService` | 功能未能确认；可见对 android::defaultServiceManager、android::String16::String16 的调用。 | 待确认 | — |
+| [0x4ddd0](0x4ddd0.c) | `spbt::BlueToothDataReceiverServer::connectBlueToothService` | 实现 connectBlueToothService：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueToothDataReceiverServer::connectBlueToothService、android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong，使用字符串 "spbluetooth"，并访问全局量 DAT\_000… | 已确认（静态）、重点复核 | — |
 | [0x4df28](0x4df28.c) | `spbt::BlueToothDataReceiverServer::BlueToothDataReceiverServer` | 构造 BlueToothDataReceiverServer 对象。 | 已注释 | — |
 | [0x4df70](0x4df70.c) | `spbt::BlueToothDataReceiverServer::BlueToothDataReceiverServer` | 构造 BlueToothDataReceiverServer 对象。 | 已注释 | — |
 | [0x4df98](0x4df98.c) | `android::sp<spbt::BlueToothRfcommDataReceiver>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x4dfb2](0x4dfb2.c) | `android::sp<spbt::BnBlueToothDataReceiver>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x4dfcc](0x4dfcc.c) | `spbt::BlueToothDataReceiverServer::connectRfcommReceiver` | 功能未能确认；可见对 BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver、android::RefBase::incStrong 的调用。 | 待确认 | — |
-| [0x4e0b8](0x4e0b8.c) | `FUN_0004e0b8` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x4e0e6](0x4e0e6.c) | `FUN_0004e0e6` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x4e114](0x4e114.c) | `FUN_0004e114` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x4e142](0x4e142.c) | `FUN_0004e142` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x4dfcc](0x4dfcc.c) | `spbt::BlueToothDataReceiverServer::connectRfcommReceiver` | 实现 connectRfcommReceiver：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueToothDataReceiverServer::connectRfcommReceiver、operator\_new、BlueToothRfcommDataReceiver::BlueToothRfcommDataReceiver、android::RefBase::incStrong、BnBlueToothDataReceiver::BnBlueToothDataReceiver，根据条件分支… | 已确认（静态）、重点复核 | — |
+| [0x4e0b8](0x4e0b8.c) | `FUN_0004e0b8` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4e0e6](0x4e0e6.c) | `FUN_0004e0e6` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4e114](0x4e114.c) | `FUN_0004e114` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x4e142](0x4e142.c) | `FUN_0004e142` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4e170](0x4e170.c) | `spbt::ChannelUnit::setPort` | ChannelUnit：设置 Port。 | 已注释 | — |
 | [0x4e174](0x4e174.c) | `spbt::ChannelUnit::clearPort` | ChannelUnit：清除 Port。 | 已注释 | — |
 | [0x4e17a](0x4e17a.c) | `spbt::ChannelUnit::operator==` | ChannelUnit：比较两个值是否相等。 | 已注释 | — |
@@ -1314,31 +1314,31 @@
 | [0x4e33a](0x4e33a.c) | `spbt::ChannelUnit::~ChannelUnit` | 析构 ChannelUnit 对象。 | 已注释 | — |
 | [0x4e34c](0x4e34c.c) | `spbt::ChannelUnit::ChannelUnit` | 构造 ChannelUnit 对象。 | 已注释 | — |
 | [0x4e3b4](0x4e3b4.c) | `android::sp<spbt::IBlueToothDataReceiver>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x4e3d0](0x4e3d0.c) | `spbt::ChannelUnit::getDataReceiver` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x4e3d0](0x4e3d0.c) | `spbt::ChannelUnit::getDataReceiver` | 实现 getDataReceiver：查询、读取或获取所需数据；调用 spbt::ChannelUnit::getDataReceiver、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4e3de](0x4e3de.c) | `spbt::ChannelUnit::operator==` | ChannelUnit：比较两个值是否相等。 | 已注释 | — |
 | [0x4e41e](0x4e41e.c) | `android::sp<spbt::ChannelUnit>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x4e438](0x4e438.c) | `spbt::BlueToothDataReceiverDeath::BlueToothDataReceiverDeath` | 构造 BlueToothDataReceiverDeath 对象。 | 已注释 | — |
 | [0x4e4b8](0x4e4b8.c) | `spbt::BlueToothDataReceiverDeath::BlueToothDataReceiverDeath` | 构造 BlueToothDataReceiverDeath 对象。 | 已注释 | — |
 | [0x4e51a](0x4e51a.c) | `android::sp<spbt::ChannelUnit>::sp` | 构造 sp 对象。 | 已注释 | — |
 | [0x4e536](0x4e536.c) | `spbt::BluetoothDataReceiverClient::findChannel` | BluetoothDataReceiverClient：查找 Channel。 | 已注释 | — |
-| [0x4e568](0x4e568.c) | `spbt::BluetoothDataReceiverClient::bondPortToChannel` | 功能未能确认；可见对 findChannel、sp 的调用。 | 待确认 | — |
+| [0x4e568](0x4e568.c) | `spbt::BluetoothDataReceiverClient::bondPortToChannel` | 实现 bondPortToChannel：处理相关业务逻辑；调用 spbt::BluetoothDataReceiverClient::bondPortToChannel、findChannel、FUN\_0004e114、sp、ChannelUnit::setPort，使用字符串 "unbond port fail "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4e5e0](0x4e5e0.c) | `spbt::BluetoothDataReceiverClient::getDataReceiver` | BluetoothDataReceiverClient：读取 DataReceiver。 | 已注释 | — |
 | [0x4e62c](0x4e62c.c) | `spbt::BluetoothDataReceiverClient::findChannel` | BluetoothDataReceiverClient：查找 Channel。 | 已注释 | — |
-| [0x4e660](0x4e660.c) | `spbt::BluetoothDataReceiverClient::unBondPortToChannel` | 功能未能确认；可见对 findChannel、sp 的调用。 | 待确认 | — |
+| [0x4e660](0x4e660.c) | `spbt::BluetoothDataReceiverClient::unBondPortToChannel` | 实现 unBondPortToChannel：处理相关业务逻辑；调用 spbt::BluetoothDataReceiverClient::unBondPortToChannel、findChannel、FUN\_0004e114、sp、ChannelUnit::clearPort，使用字符串 "unbond port fail "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x4e6d0](0x4e6d0.c) | `spbt::BluetoothDataReceiverClient::getDataReceiver` | BluetoothDataReceiverClient：读取 DataReceiver。 | 已注释 | — |
 | [0x4e71c](0x4e71c.c) | `spbt::BluetoothDataReceiverClient::findChannel` | BluetoothDataReceiverClient：查找 Channel。 | 已注释 | — |
-| [0x4e778](0x4e778.c) | `spbt::BluetoothDataReceiverClient::allocateChannel` | 功能未能确认；可见对 android::RefBase::incStrong、isAllocateChannel 的调用。 | 待确认 | — |
+| [0x4e778](0x4e778.c) | `spbt::BluetoothDataReceiverClient::allocateChannel` | 实现 allocateChannel：初始化、分配或创建对象并建立所需关联；调用 spbt::BluetoothDataReceiverClient::allocateChannel、android::RefBase::incStrong、isAllocateChannel、operator\_new、BlueToothDataReceiverDeath::BlueToothDataReceiverDeath，使用字符串 "BlueToothDataReceiverClient"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4e910](0x4e910.c) | `std::__cxx11::list<android::sp<spbt::ChannelUnit>,std::allocator<android::sp<spbt::ChannelUnit>>>::erase` | list：移除指定元素。 | 已注释 | — |
-| [0x4e934](0x4e934.c) | `spbt::BluetoothDataReceiverClient::freeChannel` | 功能未能确认；可见对 android::RefBase::decStrong、erase 的调用。 | 待确认 | — |
-| [0x4e998](0x4e998.c) | `spbt::BluetoothDataReceiverClient::freeChannel` | 功能未能确认；可见对 sp、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x4ea24](0x4ea24.c) | `spbt::BlueToothDataReceiverDeath::binderDied` | 功能未能确认；可见对 \_\_android\_log\_print、android::RefBase::weakref\_type::attemptIncStrong 的调用。 | 待确认 | — |
+| [0x4e934](0x4e934.c) | `spbt::BluetoothDataReceiverClient::freeChannel` | 实现 freeChannel：清理、释放相关资源或注销对象；调用 spbt::BluetoothDataReceiverClient::freeChannel、android::RefBase::decStrong、erase、\_\_android\_log\_print，使用字符串 "BlueToothDataReceiverClient"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x4e998](0x4e998.c) | `spbt::BluetoothDataReceiverClient::freeChannel` | 实现 freeChannel：清理、释放相关资源或注销对象；调用 spbt::BluetoothDataReceiverClient::freeChannel、sp、android::RefBase::decStrong、erase、\_\_android\_log\_print，使用字符串 "BlueToothDataReceiverClient"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x4ea24](0x4ea24.c) | `spbt::BlueToothDataReceiverDeath::binderDied` | 实现 binderDied：处理相关业务逻辑；调用 spbt::BlueToothDataReceiverDeath::binderDied、\_\_android\_log\_print、android::RefBase::weakref\_type::attemptIncStrong、android::RefBase::incStrong、android::RefBase::decStrong，使用字符串 "BlueToothDataReceiverClient"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x4eb3c](0x4eb3c.c) | `android::wp<android::IBinder::DeathRecipient>::wp<spbt::BlueToothDataReceiverDeath>` | 构造 wp 对象。 | 已注释 | — |
 | [0x4ec74](0x4ec74.c) | `spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath` | 析构 BlueToothDataReceiverDeath 对象。 | 已注释 | — |
 | [0x4ec7c](0x4ec7c.c) | `spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath` | 析构 BlueToothDataReceiverDeath 对象。 | 已注释 | — |
 | [0x4ec84](0x4ec84.c) | `spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath` | 析构 BlueToothDataReceiverDeath 对象。 | 已注释 | — |
 | [0x4ec96](0x4ec96.c) | `spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath` | 析构 BlueToothDataReceiverDeath 对象。 | 已注释 | — |
 | [0x4ecaa](0x4ecaa.c) | `spbt::BlueToothDataReceiverDeath::~BlueToothDataReceiverDeath` | 析构 BlueToothDataReceiverDeath 对象。 | 已注释 | — |
-| [0x4ecbc](0x4ecbc.c) | `std::__cxx11::_List_base<android::sp<spbt::ChannelUnit>,std::allocator<android::sp<spbt::ChannelUnit>>>::_M_clear` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x4ecbc](0x4ecbc.c) | `std::__cxx11::_List_base<android::sp<spbt::ChannelUnit>,std::allocator<android::sp<spbt::ChannelUnit>>>::_M_clear` | 实现 \_M\_clear：清理、释放相关资源或注销对象；调用 sp、operator\_delete，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x4ecdc](0x4ecdc.c) | `spbt::BluetoothDataReceiverClient::BluetoothDataReceiverClient` | 构造 BluetoothDataReceiverClient 对象。 | 已注释 | — |
 | [0x4edb8](0x4edb8.c) | `spbt::BluetoothDataReceiverClient::~BluetoothDataReceiverClient` | 析构 BluetoothDataReceiverClient 对象。 | 已注释 | — |
 | [0x4edc0](0x4edc0.c) | `spbt::BluetoothDataReceiverClient::~BluetoothDataReceiverClient` | 析构 BluetoothDataReceiverClient 对象。 | 已注释 | — |

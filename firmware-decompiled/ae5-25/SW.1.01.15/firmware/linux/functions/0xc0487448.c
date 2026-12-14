@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap_count_continued、printk 的调用。
+// 功能：复制 swap entry 引用：校验 swap_info/offset，读取 swap_map 计数并处理 EMPTY/MAX/SHMEM 标志，递增计数或设置续计数，处理错误返回 -EEXIST/-ENOMEM 等。
 // 名称：__swap_duplicate
 // 地址：0xc0487448
 // 组件：Linux

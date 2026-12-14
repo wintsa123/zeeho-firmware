@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_map_allocator、deallocate 的调用。
+// 功能：释放 deque<function<void()>*> 的 map 指针数组（_M_map_allocator deallocate），不处理元素节点。
 // 名称：_M_deallocate_map
 // 地址：0x3c940c
 // 组件：libaws-cpp-sdk-core.so

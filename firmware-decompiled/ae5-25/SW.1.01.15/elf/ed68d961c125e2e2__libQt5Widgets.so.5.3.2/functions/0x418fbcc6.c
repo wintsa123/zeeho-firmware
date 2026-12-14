@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、removeTab 的调用。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QTabWidget::clear、count、removeTab，包含循环遍历，返回处理结果。
 // 名称：clear
 // 地址：0x418fbcc6
 // 组件：libQt5Widgets.so.5.3.2

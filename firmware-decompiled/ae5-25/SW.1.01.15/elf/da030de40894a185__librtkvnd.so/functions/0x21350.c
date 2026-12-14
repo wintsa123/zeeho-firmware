@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btcoex_chr_send、udpsocket_send 的调用。
+// 功能：实现 rtk_notify_extension_version_to_wifi：处理相关业务逻辑；调用 FUN_0001f620、btcoex_chr_send、udpsocket_send、bw_debug，使用字符串 "extension version is 0x%x"，并访问全局量 LAB_000213b6，根据条件分支处理。
 // 名称：rtk_notify_extension_version_to_wifi
 // 地址：0x21350
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gs_alloc_req 的调用。
+// 功能：为串口 USB 端点批量预分配请求：最多 16 个或按剩余配额调用 gs_alloc_req，初始化每个 request 的回调与链表节点并挂到队列，计数参数递增。
 // 名称：gs_alloc_requests
 // 地址：0xc0615110
 // 组件：Linux

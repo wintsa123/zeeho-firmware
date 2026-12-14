@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::GetString 的调用。
+// 功能：实现 GetStringReference：查询、读取或获取所需数据；调用 google::protobuf::internal::GeneratedMessageReflection::GetStringReference、FUN_00083f14、FUN_00084040、ExtensionSet::GetString，使用字符串 "GetStringReference"，根据条件分支处理，读写参数对象字段。
 // 名称：GetStringReference
 // 地址：0x84a28
 // 组件：libprotobuf.so.8.0.0

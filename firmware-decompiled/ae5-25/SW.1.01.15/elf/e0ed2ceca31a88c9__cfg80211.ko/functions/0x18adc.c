@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、nla_put 的调用。
+// 功能：实现 cfg80211_cqm_rssi_notify：处理相关业务逻辑；调用 warn_slowpath_null、FUN_0001885c、nla_put、kfree_skb、FUN_00018a60，使用字符串 "net/wireless/nl80211.c"，根据条件分支处理。
 // 名称：cfg80211_cqm_rssi_notify
 // 地址：0x18adc
 // 组件：cfg80211.ko

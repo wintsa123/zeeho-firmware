@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivW32W16ResW16 的调用。
+// 功能：实现 WebRtcAgc_UpdateAgcThresholds：设置、写入或发送数据；调用 WebRtcSpl_DivW32W16ResW16，根据条件分支处理，读写参数对象字段。
 // 名称：WebRtcAgc_UpdateAgcThresholds
 // 地址：0x31038
 // 组件：libwapm.so

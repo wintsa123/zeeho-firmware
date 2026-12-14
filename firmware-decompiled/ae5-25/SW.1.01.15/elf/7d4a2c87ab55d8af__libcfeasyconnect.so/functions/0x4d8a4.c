@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardBottomBar::NewMealigeTxt：输出 "NewMealigeTxt" 调试日志后直接返回（里程文本控件的空实现占位）。
 // 名称：NewMealigeTxt
 // 地址：0x4d8a4
 // 组件：libcfeasyconnect.so

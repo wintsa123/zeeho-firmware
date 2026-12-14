@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、mac_hidden_wl_func_to_hal_wl_func 的调用。
+// 功能：实现 c2h_mac_hidden_rpt_hdl：处理相关业务逻辑；调用 printk、len、mac_hidden_wl_func_to_hal_wl_func、rtw_chip_rftype_to_hal_rftype、rtw_restrict_trx_path_bmp_by_trx_num_lmt，使用字符串 "%s%sRTW: WARN %s len(%u) < %d "，根据条件分支处理，读写参数对象字段。
 // 名称：c2h_mac_hidden_rpt_hdl
 // 地址：0x93710
 // 组件：8733bs.ko

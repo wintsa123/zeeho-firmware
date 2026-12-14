@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListFront、xmlLinkGetData 的调用。
+// 功能：实现 xmlTextWriterStartAttribute：初始化、分配或创建对象并建立所需关联；调用 xmlListFront、xmlLinkGetData、xmlTextWriterEndAttribute、xmlOutputBufferWriteString、xmlOutputBufferWrite，操作全局量 DAT_000cfb60，根据条件分支处理，读写参数对象字段。
 // 名称：xmlTextWriterStartAttribute
 // 地址：0xb9d38
 // 组件：libxml2.so.2.9.4

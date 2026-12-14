@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OBJ_obj2nid 的调用。
+// 功能：实现 PKCS7_dataDecode：解析输入并执行相应处理流程；调用 ERR_put_error、OBJ_obj2nid、OBJ_nid2sn、EVP_get_cipherbyname、BIO_f_cipher，使用字符串 "crypto/pkcs7/pk7_doit.c"，并访问全局量 LAB_0012ce54，根据条件分支处理。
 // 名称：PKCS7_dataDecode
 // 地址：0x12cdf8
 // 组件：libcrypto.so.1.1

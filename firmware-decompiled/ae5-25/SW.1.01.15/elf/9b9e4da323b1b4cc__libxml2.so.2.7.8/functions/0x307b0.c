@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrlen、xmlParserPrintFileInfo 的调用。
+// 功能：实现 xmlParserValidityWarning：输出日志或调试信息；调用 xmlStrlen、xmlParserPrintFileInfo、__xmlGenericError、__xmlGenericErrorContext、xmlParserPrintFileContext，使用字符串 "validity warning:"，并访问全局量 LAB_000307f8，根据条件分支处理。
 // 名称：xmlParserValidityWarning
 // 地址：0x307b0
 // 组件：libxml2.so.2.7.8

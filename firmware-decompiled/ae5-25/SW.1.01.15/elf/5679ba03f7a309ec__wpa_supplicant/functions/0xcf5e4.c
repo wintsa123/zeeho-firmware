@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_00020888、FUN_0003fc8c、FUN_000c3126、FUN_000cf55a，使用字符串 "Association info event"，并访问全局量 LAB_000cf7ac，根据条件分支处理。
 // 名称：FUN_000cf5e4
 // 地址：0xcf5e4
 // 组件：wpa_supplicant

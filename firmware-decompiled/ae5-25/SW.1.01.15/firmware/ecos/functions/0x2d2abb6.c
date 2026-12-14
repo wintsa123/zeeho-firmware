@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e3c8dc、FUN_ram_02e36480。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e3c8dc、FUN_ram_02e36480、FUN_ram_02e6ac52、FUN_ram_02d2ab74、FUN_ram_02d2c066，使用字符串 "==pTVD_update_MV_status %d %d %d %d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d2abb6
 // 地址：0x2d2abb6
 // 组件：eCos

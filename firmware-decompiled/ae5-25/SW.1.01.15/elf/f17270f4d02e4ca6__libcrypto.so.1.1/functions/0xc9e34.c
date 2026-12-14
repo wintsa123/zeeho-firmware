@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：实现 EC_POINT_dbl：处理相关业务逻辑；调用 ERR_put_error，使用字符串 "crypto/ec/ec_lib.c"，并访问全局量 LAB_000c9e7c，根据条件分支处理。
 // 名称：EC_POINT_dbl
 // 地址：0xc9e34
 // 组件：libcrypto.so.1.1

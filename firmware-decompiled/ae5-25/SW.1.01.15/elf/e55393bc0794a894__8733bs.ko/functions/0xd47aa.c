@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_is_ofdm_rate、phydm_is_ht_rate 的调用。
+// 功能：实现 phydm_set_crc32_cnt2_rate：设置、写入或发送数据；调用 phydm_is_ofdm_rate、phydm_is_ht_rate、phydm_is_vht_rate、printk、phydm_rate_2_rate_digit，使用字符串 "%s%sRTW: [PHYDM] [FA CNT] rate_idx = (0x%x) i…"，并访问全局量 LAB_000d489a，根据条件分支处理。
 // 名称：phydm_set_crc32_cnt2_rate
 // 地址：0xd47aa
 // 组件：8733bs.ko

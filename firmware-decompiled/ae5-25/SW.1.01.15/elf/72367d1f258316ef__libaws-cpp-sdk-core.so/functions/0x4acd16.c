@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：释放握手哈希容器及其持有的哈希上下文
 // 名称：FUN_004acd16
 // 地址：0x4acd16
 // 组件：libaws-cpp-sdk-core.so

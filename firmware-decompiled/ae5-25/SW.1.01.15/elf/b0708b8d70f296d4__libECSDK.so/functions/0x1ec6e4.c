@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_type_new、ASN1_INTEGER_set 的调用。
+// 功能：实现 SXNET_add_id_ulong：设置、写入或发送数据；调用 ASN1_STRING_type_new、ASN1_INTEGER_set、ERR_put_error、ASN1_STRING_free、strlen，使用字符串 "v3_sxnet.c"，并访问全局量 LAB_001ec5f4，根据条件分支处理。
 // 名称：SXNET_add_id_ulong
 // 地址：0x1ec6e4
 // 组件：libECSDK.so

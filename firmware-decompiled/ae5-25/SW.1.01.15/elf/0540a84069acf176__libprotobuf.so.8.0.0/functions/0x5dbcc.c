@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、snprintf 的调用。
+// 功能：实现 DoubleToBuffer：处理相关业务逻辑；调用 block、google::protobuf::DoubleToBuffer、builtin_strncpy、snprintf、strtod，使用字符串 "inf"，根据条件分支处理，返回处理结果。
 // 名称：DoubleToBuffer
 // 地址：0x5dbcc
 // 组件：libprotobuf.so.8.0.0

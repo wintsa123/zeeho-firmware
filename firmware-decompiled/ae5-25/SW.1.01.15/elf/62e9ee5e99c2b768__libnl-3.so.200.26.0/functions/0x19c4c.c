@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_dump_line、nl_nlfamily2str 的调用。
+// 功能：实现 nl_cache_mngr_info：处理相关业务逻辑；调用 nl_dump_line、nl_nlfamily2str、nl_cache_nitems、nl_cache_dump，使用字符串 "cache-manager <%p> "，并访问全局量 DAT_0002124c，根据条件分支处理。
 // 名称：nl_cache_mngr_info
 // 地址：0x19c4c
 // 组件：libnl-3.so.200.26.0

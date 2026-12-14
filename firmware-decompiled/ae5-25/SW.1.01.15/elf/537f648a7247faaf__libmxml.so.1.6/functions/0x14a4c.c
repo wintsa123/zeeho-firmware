@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _mxml_strdupf 的调用。
+// 功能：实现 mxmlNewCDATA：初始化、分配或创建对象并建立所需关联；调用 FUN_00014a24、_mxml_strdupf，使用字符串 "![CDATA[%s"，根据条件分支处理，读写参数对象字段。
 // 名称：mxmlNewCDATA
 // 地址：0x14a4c
 // 组件：libmxml.so.1.6

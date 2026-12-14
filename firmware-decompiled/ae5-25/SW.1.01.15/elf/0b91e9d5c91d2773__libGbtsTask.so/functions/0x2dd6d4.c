@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrCmnListSearch 的调用。
+// 功能：实现 CsrBtGattRegisterReqHandler：初始化、分配或创建对象并建立所需关联；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrCmnListSearch、CsrBtGattRegisterCfmSend，使用字符串 "CsrBtGattRegisterReqHandler"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtGattRegisterReqHandler
 // 地址：0x2dd6d4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString::fromUtf8 的调用。
+// 功能：构造 QString：以共享数据 param_2 初始化并增加 RefCount 引用，然后把 UTF-8 常量 "\n" 追加到字符串末尾（析构临时串）。
 // 名称：FUN_000656a0
 // 地址：0x656a0
 // 组件：libcfeasyconnect.so

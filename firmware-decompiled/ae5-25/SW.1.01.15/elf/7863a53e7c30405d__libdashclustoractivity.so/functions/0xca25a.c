@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keyClickDown 的调用。
+// 功能：DashTheme01::slots_clickDown：转发槽，直接调用 keyClickDown(this) 处理向下/下翻按键。
 // 名称：slots_clickDown
 // 地址：0xca25a
 // 组件：libdashclustoractivity.so

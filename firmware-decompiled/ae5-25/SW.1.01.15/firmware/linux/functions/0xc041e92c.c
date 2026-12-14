@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy_process_part_0、init_idle 的调用。
+// 功能：创建 idle 任务：以 0x100 标志调用 copy_process，设置父子关系与调度参数为 idle 并调用 init_idle。
 // 名称：fork_idle
 // 地址：0xc041e92c
 // 组件：Linux

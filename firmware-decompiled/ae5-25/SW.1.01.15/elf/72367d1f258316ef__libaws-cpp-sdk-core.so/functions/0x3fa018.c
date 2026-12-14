@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_set_request_path 的调用。
+// 功能：设置请求路径：把 aws_byte_cursor 传给 aws_http_message_set_request_path，返回错误码。
 // 名称：SetPath
 // 地址：0x3fa018
 // 组件：libaws-cpp-sdk-core.so

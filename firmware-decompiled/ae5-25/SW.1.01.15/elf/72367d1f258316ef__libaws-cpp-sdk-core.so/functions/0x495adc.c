@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：打开仅用于测试的不安全配置开关
 // 名称：FUN_00495adc
 // 地址：0x495adc
 // 组件：libaws-cpp-sdk-core.so

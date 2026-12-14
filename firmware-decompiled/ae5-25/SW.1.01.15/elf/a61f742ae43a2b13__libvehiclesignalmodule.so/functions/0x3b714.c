@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_manager 的调用。
+// 功能：UploadPart 异步操作 lambda 的 std::_Function_base::_Base_manager<_M_manager>：管理 0x260 字节状态对象的取址、克隆与销毁。
 // 名称：_M_manager
 // 地址：0x3b714
 // 组件：libvehiclesignalmodule.so

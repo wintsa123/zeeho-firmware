@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、_rtw_spinlock_free 的调用。
+// 功能：实现 rtw_free_drv_sw：清理、释放相关资源或注销对象；调用 del_timer、_rtw_spinlock_free、free_mlme_ext_priv、rtw_free_cmd_priv、rtw_free_evt_priv，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_free_drv_sw
 // 地址：0x6a184
 // 组件：8733bs.ko

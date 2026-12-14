@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sys_sync、kernel_restart 的调用。
+// 功能：执行 SysRq 复位：置复位标志，sys_sync 同步文件系统后调用 kernel_restart 重启内核
 // 名称：sysrq_do_reset
 // 地址：0xc0559b08
 // 组件：Linux

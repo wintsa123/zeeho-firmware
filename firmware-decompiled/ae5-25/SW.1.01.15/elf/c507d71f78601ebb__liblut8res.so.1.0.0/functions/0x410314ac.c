@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：QTypedArrayData<unsigned int>::allocate：以元素大小 4、对齐 4 和给定元素个数/分配选项调用 0x410312c0 的数组数据分配函数，为 QVector<uint> 分配头与连续存储。
 // 名称：allocate
 // 地址：0x410314ac
 // 组件：liblut8res.so.1.0.0

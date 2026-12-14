@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002cb74、FUN_0002f4dc、dbus_type_is_valid，使用字符串 "dbus_type_is_fixed"，并访问全局量 DAT_00059358，按多分支选择处理路径。
 // 名称：FUN_0002ccf8
 // 地址：0x2ccf8
 // 组件：dbus-daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wait_rcu_gp、kmem_cache_destroy 的调用。
+// 功能：销毁分片管理结构：等待RCU宽限期后销毁分片缓存。
 // 名称：inet_frags_fini
 // 地址：0xc0681068
 // 组件：Linux

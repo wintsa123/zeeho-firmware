@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmCancelAcceptConnectReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtSppActivateStateSppDeactivateReqHandler：处理相关业务逻辑；调用 CsrBtCmCancelAcceptConnectReq_struct、CsrBtCmPutMessageDownstream、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSppActivateStateSppDeactivateReqHandler
 // 地址：0x181e5c
 // 组件：libGbtsTask.so

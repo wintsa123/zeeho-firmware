@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 3,366 · 未确认 2,966 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 58 · 已解释 0 · 剩余疑点 58
+正文 3,366 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 58 · 已解释 0 · 剩余疑点 58
 
 原件路径 `filesystems/spsdk/lib/libavcodec.so.56.13.100`
 
@@ -16,13 +16,13 @@
 
 音视频处理。以下功能依据静态注释推断。
 
-- [0x98e38](functions/0x98e38.c) 将调用转交给 av\_free，不传入参数。
-- [0x998dc](functions/0x998dc.c) 返回表达式 &amp;DAT\_005ae650 的值。
-- [0x999c0](functions/0x999c0.c) 通过表中偏移 0x20 处的函数指针转发调用。
+- [0x2f072](functions/0x2f072.c) 实现 av\_fft\_end：处理相关业务逻辑；调用 FUN\_00033300、av\_free，根据条件分支处理。
+- [0x2f088](functions/0x2f088.c) 实现 av\_mdct\_end：处理相关业务逻辑；调用 FUN\_0003dc08、av\_free，根据条件分支处理。
+- [0x2f09e](functions/0x2f09e.c) 实现 av\_rdft\_end：处理相关业务逻辑；调用 FUN\_00047880、av\_free，根据条件分支处理。
 
 ## 调用线索
 
-[0x295e0](functions/0x295e0.c) → [0x524e0](functions/0x524e0.c) · [0x2bb84](functions/0x2bb84.c) → [0x3e7d00](functions/0x3e7d00.c) · [0x2bb84](functions/0x2bb84.c) → [0x2ba62](functions/0x2ba62.c) · [0x2bb84](functions/0x2bb84.c) → [0x2bab0](functions/0x2bab0.c) · [0x2e94c](functions/0x2e94c.c) → [0x9f8a8](functions/0x9f8a8.c)
+[0x2f072](functions/0x2f072.c) → [0x33300](functions/0x33300.c) · [0x2f088](functions/0x2f088.c) → [0x3dc08](functions/0x3dc08.c) · [0x2f09e](functions/0x2f09e.c) → [0x47880](functions/0x47880.c) · [0x295e0](functions/0x295e0.c) → [0x524e0](functions/0x524e0.c) · [0x2bb84](functions/0x2bb84.c) → [0x3e7d00](functions/0x3e7d00.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、memchr 的调用。
+// 功能：校验单个 netlink 属性：按策略类型检查最小/最大长度、NUL 终止字符串（memchr）、数值范围等，失败返回 -ERANGE/-EINVAL，策略非法用 software_udf 标记。
 // 名称：validate_nla
 // 地址：0xc05442f4
 // 组件：Linux

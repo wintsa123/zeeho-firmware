@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_register_ldisc、printk 的调用。
+// 功能：注册 tty 线路规程 2（鼠标 serport 使用的 N_MOUSE），失败时打印错误。
 // 名称：serport_init
 // 地址：0xc07ecc74
 // 组件：Linux

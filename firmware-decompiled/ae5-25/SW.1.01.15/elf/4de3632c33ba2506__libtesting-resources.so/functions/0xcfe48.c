@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SharedPayload 的调用。
+// 功能：销毁并释放 SharedPayload<EqMatcher<string>> 对象：非空时调用其析构函数再 operator delete。
 // 名称：Destroy
 // 地址：0xcfe48
 // 组件：libtesting-resources.so

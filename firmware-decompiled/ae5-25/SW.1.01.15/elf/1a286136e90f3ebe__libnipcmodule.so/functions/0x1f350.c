@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0xff。
+// 功能：Api_VeData::api_logic_tacho：仅当输入为0xFF 时按阈值 this+0x34 增减转速计数 this+0x38，并切换方向标志 this+8、同步 this+0x40。
 // 名称：api_logic_tacho
 // 地址：0x1f350
 // 组件：libnipcmodule.so

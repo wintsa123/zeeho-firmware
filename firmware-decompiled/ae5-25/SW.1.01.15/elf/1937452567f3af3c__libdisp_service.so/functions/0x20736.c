@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_PQ_Disable 的调用。
+// 功能：实现 PQ_Disable：清理、释放相关资源或注销对象；调用 dispctrl::DispControl::PQ_Disable、MID_DISP_PQ_Disable，返回处理结果。
 // 名称：PQ_Disable
 // 地址：0x20736
 // 组件：libdisp_service.so

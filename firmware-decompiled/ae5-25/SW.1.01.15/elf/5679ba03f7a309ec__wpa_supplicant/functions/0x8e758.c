@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c5784、FUN_0008e5b8、Packet、FUN_000c5792、FUN_000204c8，使用字符串 "TxReq called, but there is no EAP request fro…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0008e758
 // 地址：0x8e758
 // 组件：wpa_supplicant

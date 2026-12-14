@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、rtnl_unlock 的调用。
+// 功能：实现 crda_timeout_work：执行同步、等待或加解锁操作；调用 rtnl_lock、FUN_00013d84、rtnl_unlock，操作全局量 DAT_00038910。
 // 名称：crda_timeout_work
 // 地址：0x14060
 // 组件：cfg80211.ko

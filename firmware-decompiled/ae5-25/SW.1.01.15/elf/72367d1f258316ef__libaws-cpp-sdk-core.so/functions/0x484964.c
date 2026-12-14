@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：在 stuffer 中预留指定长度的待回填字节（先填 0x77），初始化 reservation 并校验预留状态
 // 名称：FUN_00484964
 // 地址：0x484964
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b0f95c。
+// 功能：实现 canRender：检查条件或比较数据并返回判断结果；调用 QFontEngine::canRender、FUN_41b0f95c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：canRender
 // 地址：0x41b0d7de
 // 组件：libQt5Gui.so.5.3.2

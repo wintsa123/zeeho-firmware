@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：serio 驱动 probe 包装：持端口 drv_mutex 调用驱动 probe 回调并将 serio 与 driver 作为参数传入。
 // 名称：serio_driver_probe
 // 地址：0xc05e4088
 // 组件：Linux

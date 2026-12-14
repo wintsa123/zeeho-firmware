@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_file_ns 的调用。
+// 功能：批量移除 sysfs 文件：遍历以 NULL 结尾的 attribute 指针数组，对每个非空指针调用 sysfs_remove_file_ns(kobj, attr, NULL)，直到遇 NULL 结束。
 // 名称：sysfs_remove_files
 // 地址：0xc04ce880
 // 组件：Linux

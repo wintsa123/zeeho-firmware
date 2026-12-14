@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pipe_wait 的调用。
+// 功能：FIFO 打开时等待配对端：循环调用 pipe_wait 睡眠，若收到信号且管道端计数未变化则返回 -ERESTARTSYS(0xfffffe00)，配对端出现后返回 0。
 // 名称：wait_for_partner
 // 地址：0xc04977e8
 // 组件：Linux

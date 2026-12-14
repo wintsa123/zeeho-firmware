@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00032f98、FUN_000337a0、FUN_0004d4ac、strerror、d，使用字符串 "nl80211: Add PMKSA for cache id %02x%02x SSID…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0004d5f4
 // 地址：0x4d5f4
 // 组件：hostapd

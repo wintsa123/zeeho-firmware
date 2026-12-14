@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_pages_nodemask、get_filesystem_list 的调用。
+// 功能：挂载块设备根文件系统(mount_block_root)：分配临时页缓冲，若未指定 rootfstype 则遍历根文件系统类型名列表，从 get_filesystem_list 取可用文件系统列表逐一尝试 sys_mount；每次尝试先挂载，(若失败)再尝试只读挂载；打印尝试的文件系统与错误；找不到有效文件系统时 printk 并打印所有分区信息(printk_all_partitions)，最终 panic("VFS: Unable to mount root fs on %s")；成功后 sys_chdir("/root") 切换根目录。
 // 名称：mount_block_root
 // 地址：0xc07dec2c
 // 组件：Linux

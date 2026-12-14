@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 attribute_container_register 的调用。
+// 功能：注册匿名 transport class：把其内嵌 attribute container 注册到全局容器链表。
 // 名称：anon_transport_class_register
 // 地址：0xc0587e90
 // 组件：Linux

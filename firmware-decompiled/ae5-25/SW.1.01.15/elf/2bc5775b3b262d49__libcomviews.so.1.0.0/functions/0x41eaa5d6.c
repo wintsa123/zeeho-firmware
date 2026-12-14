@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QrInfo::initEcModule。
+// 功能：Qt 共享引用计数销毁助手：原子计数归零时调用回调并释放对象。
 // 名称：FUN_41eaa5d6
 // 地址：0x41eaa5d6
 // 组件：libcomviews.so.1.0.0

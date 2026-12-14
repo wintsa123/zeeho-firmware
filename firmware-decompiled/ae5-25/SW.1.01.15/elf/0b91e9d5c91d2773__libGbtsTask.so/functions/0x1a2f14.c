@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、dm_sm_bonding_cancel_req 的调用。
+// 功能：实现 CsrBtCmSmBondingCancelReqHandler：处理相关业务逻辑；调用 CsrBtBdAddrEq、dm_sm_bonding_cancel_req、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSmBondingCancelReqHandler
 // 地址：0x1a2f14
 // 组件：libGbtsTask.so

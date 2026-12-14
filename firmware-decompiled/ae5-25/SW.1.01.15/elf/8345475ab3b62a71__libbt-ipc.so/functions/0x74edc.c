@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：发起 ATT Execute Write(0x18) 请求：设置回调并置状态 0x1d，由 GATT 状态机提交或取消挂起的长写队列。
 // 名称：gatt_client_execute_write
 // 地址：0x74edc
 // 组件：libbt-ipc.so

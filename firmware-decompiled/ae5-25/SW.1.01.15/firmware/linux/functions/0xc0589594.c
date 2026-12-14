@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_unmerge_group、dev_pm_qos_constraints_destroy 的调用。
+// 功能：移除设备 PM sysfs：卸载属性组并销毁设备 PM QoS 约束。
 // 名称：dpm_sysfs_remove
 // 地址：0xc0589594
 // 组件：Linux

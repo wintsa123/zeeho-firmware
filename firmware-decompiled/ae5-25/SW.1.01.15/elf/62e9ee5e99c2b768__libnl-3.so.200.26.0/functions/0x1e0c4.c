@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、nl_cb_put 的调用。
+// 功能：实现 nl_socket_free：清理、释放相关资源或注销对象；调用 close、FUN_0001deb8、nl_cb_put、free，根据条件分支处理，读写参数对象字段。
 // 名称：nl_socket_free
 // 地址：0x1e0c4
 // 组件：libnl-3.so.200.26.0

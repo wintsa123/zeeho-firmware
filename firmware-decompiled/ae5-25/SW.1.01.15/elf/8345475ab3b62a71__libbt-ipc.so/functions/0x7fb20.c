@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_GetDelayMetricsCore 的调用。
+// 功能：获取 AEC 延迟指标：校验输出指针和实例状态后调用核心计算延迟中位数与标准差。
 // 名称：WebRtcAec_GetDelayMetrics
 // 地址：0x7fb20
 // 组件：libbt-ipc.so

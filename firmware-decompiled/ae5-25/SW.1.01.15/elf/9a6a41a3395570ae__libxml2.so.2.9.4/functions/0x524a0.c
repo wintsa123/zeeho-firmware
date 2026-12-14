@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNoNetExternalEntityLoader、xmlNewInputFromFile 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlNoNetExternalEntityLoader、FUN_00050588、xmlNewInputFromFile、__xmlLoaderErr，使用字符串 "NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000524a0
 // 地址：0x524a0
 // 组件：libxml2.so.2.9.4

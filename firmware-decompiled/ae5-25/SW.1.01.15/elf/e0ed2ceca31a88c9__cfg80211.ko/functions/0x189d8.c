@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、netlink_broadcast 的调用。
+// 功能：实现 __cfg80211_send_event_skb：设置、写入或发送数据；调用 __memzero、netlink_broadcast、warn_slowpath_null，使用字符串 "include/net/genetlink.h"，并访问全局量 DAT_0003540c，根据条件分支处理。
 // 名称：__cfg80211_send_event_skb
 // 地址：0x189d8
 // 组件：cfg80211.ko

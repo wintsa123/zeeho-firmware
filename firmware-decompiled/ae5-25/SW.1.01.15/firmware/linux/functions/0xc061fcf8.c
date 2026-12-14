@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、rb_next 的调用。
+// 功能：清空 skb 红黑树：循环取 rb_first/rb_next 遍历节点，逐个 rb_erase 后 kfree_skb，并累加各 skb 的 truesize 作为返回值。
 // 名称：skb_rbtree_purge
 // 地址：0xc061fcf8
 // 组件：Linux

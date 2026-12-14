@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：遍历参数化测试套件信息并调用其 RegisterTests 虚函数完成注册。
 // 名称：RegisterTests
 // 地址：0xbab9e
 // 组件：libtesting-resources.so

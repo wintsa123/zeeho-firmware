@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strlcpy 的调用。
+// 功能：解析 clocksource= 启动参数：持全局时钟源锁，将指定名称拷贝到启动覆盖缓冲以便后续按名称优先选择时钟源。
 // 名称：boot_override_clocksource
 // 地址：0xc07e3e0c
 // 组件：Linux

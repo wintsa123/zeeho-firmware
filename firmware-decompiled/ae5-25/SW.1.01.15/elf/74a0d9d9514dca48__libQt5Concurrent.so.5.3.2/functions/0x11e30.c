@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysconf、clock_gettime 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sysconf、clock_gettime，操作全局量 DAT_000230e4，根据条件分支处理。
 // 名称：FUN_00011e30
 // 地址：0x11e30
 // 组件：libQt5Concurrent.so.5.3.2

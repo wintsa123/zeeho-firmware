@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iounmap、release_resource 的调用。
+// 功能：遍历 chunkmem 全局表（步长 0x10），对已映射的物理内存块调用 iounmap 并释放对应 resource，直到遇到空项。
 // 名称：chunkmem_unmap
 // 地址：0xc041cf90
 // 组件：Linux

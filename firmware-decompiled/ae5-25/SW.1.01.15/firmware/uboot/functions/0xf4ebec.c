@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar6 偏移 0xd5c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f19ce4、s、FUN_00f58db0、FUN_00f57ef8、FUN_00f4c45c，使用字符串 "BUG: failure at %s:%d/%s()! "，并访问全局量 LAB_00f4ec50，根据条件分支处理。
 // 名称：FUN_00f4ebec
 // 地址：0xf4ebec
 // 组件：U-Boot

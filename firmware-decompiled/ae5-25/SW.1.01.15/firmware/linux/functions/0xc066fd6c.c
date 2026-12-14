@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、disableIRQinterrupts 的调用。
+// 功能：监听套接字在 SYN 中携带 Fast Open 数据时尝试提前建链：校验 cookie 与请求队列状态，克隆并初始化子 sock，设置地址、窗口与 TCP 选项，将数据入队并挂接 queued 数据，失败回退常规处理。
 // 名称：tcp_try_fastopen
 // 地址：0xc066fd6c
 // 组件：Linux

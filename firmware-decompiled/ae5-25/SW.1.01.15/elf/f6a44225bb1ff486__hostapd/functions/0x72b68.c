@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_CTX_get_ex_data、X509_STORE_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_CTX_get_ex_data、FUN_00033fae、FUN_000337a0、X509_STORE_new、X509_STORE_load_locations，使用字符串 "OpenSSL: Flushing X509 store with ca_cert fil…"，并访问全局量 LAB_00072bda，根据条件分支处理。
 // 名称：FUN_00072b68
 // 地址：0x72b68
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sig_CustomDialog_ctrl 的调用。
+// 功能：BaseDialog::slots_sigCustomDialog：自定义对话框信号槽；若 this[0xdc] 为 0 则调用 sig_CustomDialog_ctrl(this)，否则直接返回。
 // 名称：slots_sigCustomDialog
 // 地址：0xe6970
 // 组件：libdashclustoractivity.so

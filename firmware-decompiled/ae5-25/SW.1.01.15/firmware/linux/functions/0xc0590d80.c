@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、bd_set_size 的调用。
+// 功能：依据 backing 文件容量、offset 与 sizelimit 计算 loop 可用字节数，更新 lo_offset/lo_sizelimit 与磁盘容量并发送 uevent。
 // 名称：figure_loop_size
 // 地址：0xc0590d80
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_feof、avio_r8 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 avio_feof、avio_r8、avio_seek、avio_size、FUN_000adb1c，使用字符串 "could not find header partition pack key "，并访问全局量 LAB_0006d5e6，按多分支选择处理路径。
 // 名称：FUN_0006d5ac
 // 地址：0x6d5ac
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_stor_Bulk_max_lun 的调用。
+// 功能：USB 存储延迟扫描工作：读取 Bulk max LUN 并应用到设备，调用 scsi_scan_host 扫描 SCSI 总线，释放 autopm 引用并清状态位。
 // 名称：usb_stor_scan_dwork
 // 地址：0xc05cda3c
 // 组件：Linux

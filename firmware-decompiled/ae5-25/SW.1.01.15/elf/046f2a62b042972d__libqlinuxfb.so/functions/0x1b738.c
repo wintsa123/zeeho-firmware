@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter、QListData::dispose 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPainter::~QPainter、operator_delete、FUN_0001acb6、QListData::dispose、FUN_0001bad6，操作全局量 DAT_00033cd0、PTR_LAB_0001b7b0_1_00033d3c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001b738
 // 地址：0x1b738
 // 组件：libqlinuxfb.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_disable 的调用。
+// 功能：禁用指定 IRQ 的轻量底层入口，直接调用 irq_disable 屏蔽中断
 // 名称：__disable_irq
 // 地址：0xc043f8e4
 // 组件：Linux

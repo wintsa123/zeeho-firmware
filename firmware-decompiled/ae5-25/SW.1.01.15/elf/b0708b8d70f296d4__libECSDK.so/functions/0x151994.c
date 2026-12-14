@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SameDomainName 的调用。
+// 功能：实现 IsLocalDomain：检查条件或比较数据并返回判断结果；调用 SameDomainName，操作全局量 DAT_002bc90c、DAT_002bcd58，根据条件分支处理，包含循环遍历。
 // 名称：IsLocalDomain
 // 地址：0x151994
 // 组件：libECSDK.so

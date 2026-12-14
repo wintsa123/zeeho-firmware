@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ATOMIC_READ 的调用。
+// 功能：实现 rtw_ht_operation_update：设置、写入或发送数据；调用 printk、ATOMIC_READ，使用字符串 "%s%sRTW: %s current operation mode=0x%X "，并访问全局量 LAB_000519d8，根据条件分支处理。
 // 名称：rtw_ht_operation_update
 // 地址：0x518e0
 // 组件：8821cs.ko

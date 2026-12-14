@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_right_trim_pred、aws_logger_get 的调用。
+// 功能：解析 profile 属性续行：识别缩进续行、空值续行与赋值符，追加到当前属性值；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054b324
 // 地址：0x54b324
 // 组件：libaws-cpp-sdk-core.so

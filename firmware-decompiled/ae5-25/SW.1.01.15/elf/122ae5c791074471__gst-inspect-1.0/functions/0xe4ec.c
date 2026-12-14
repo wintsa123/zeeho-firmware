@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_plugin_get_release_date_string、gst_plugin_get_filename 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst_plugin_get_release_date_string、gst_plugin_get_filename、FUN_0000b0e0、gst_plugin_get_name、gst_plugin_get_description，使用字符串 "Plugin Details: "，并访问全局量 DAT_00010760，根据条件分支处理。
 // 名称：FUN_0000e4ec
 // 地址：0xe4ec
 // 组件：gst-inspect-1.0

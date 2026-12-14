@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobj_ns_ops 的调用。
+// 功能：uevent 广播过滤器：比较消息所属 namespace 与监听者是否一致
 // 名称：kobj_bcast_filter
 // 地址：0xc0530294
 // 组件：Linux

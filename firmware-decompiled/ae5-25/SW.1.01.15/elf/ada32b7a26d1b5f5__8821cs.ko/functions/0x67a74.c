@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usleep_range、msleep 的调用。
+// 功能：实现 rtw_msleep_os：处理相关业务逻辑；调用 usleep_range、msleep，根据条件分支处理。
 // 名称：rtw_msleep_os
 // 地址：0x67a74
 // 组件：8821cs.ko

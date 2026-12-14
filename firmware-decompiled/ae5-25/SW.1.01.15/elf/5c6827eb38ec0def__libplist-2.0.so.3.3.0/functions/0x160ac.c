@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、CARRY4 的调用。
+// 功能：实现 plist_to_bin：中止执行流程或报告断言失败；调用 FUN_000120a8、FUN_00011ef0、FUN_0001537c、VectorShiftRight、FUN_00011e2c，使用字符串 "bplist"，并访问全局量 LAB_00017c3c_1，按多分支选择处理路径。
 // 名称：plist_to_bin
 // 地址：0x160ac
 // 组件：libplist-2.0.so.3.3.0

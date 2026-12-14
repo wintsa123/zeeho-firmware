@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_normalized_uuid、uuid_has_bluetooth_prefix 的调用。
+// 功能：读取 SDP 数据元素中的 32 位/短 UUID，并在带蓝牙前缀时提取为 16 位 UUID。
 // 名称：de_get_uuid32
 // 地址：0x615e4
 // 组件：libbt-ipc.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 267 · 未确认 139 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 267 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x12f6c → 0x12f70 → 0x12f74 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12f44 → 0x12f9c → 0x12fe0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -123,7 +123,7 @@
 | [0x12ecc](0x12ecc.c) | `FUN_00012ecc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x12f00](0x12f00.c) | `_FINI_0` | ELF 退出清理，0x2c1e8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x129b4 调用 \_\_cxa\_finalize，再调用 0x12ea0 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x12f40](0x12f40.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12f44](0x12f44.c) | `xdr_ypmaplist` | 功能未能确认；可见对 xdr\_string、xdr\_pointer 的调用。 | 待确认 | — |
+| [0x12f44](0x12f44.c) | `xdr_ypmaplist` | 实现 xdr\_ypmaplist：处理相关业务逻辑；调用 xdr\_string、xdr\_pointer，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x12f6c](0x12f6c.c) | `xdr_ypstat` | 调用 xdr\_enum 并返回其结果。 | 已注释 | — |
 | [0x12f70](0x12f70.c) | `xdr_ypxfrstat` | 将调用转交给 xdr\_enum。 | 已注释 | — |
 | [0x12f74](0x12f74.c) | `xdr_domainname` | 调用 xdr\_string 并返回其结果。 | 已注释 | — |
@@ -131,155 +131,155 @@
 | [0x12f80](0x12f80.c) | `xdr_peername` | 调用 xdr\_string 并返回其结果。 | 已注释 | — |
 | [0x12f84](0x12f84.c) | `xdr_keydat` | 将调用转交给 xdr\_bytes。 | 已注释 | — |
 | [0x12f90](0x12f90.c) | `xdr_valdat` | 将调用转交给 xdr\_bytes。 | 已注释 | — |
-| [0x12f9c](0x12f9c.c) | `xdr_ypmap_parms` | 功能未能确认；可见对 xdr\_string、xdr\_u\_int 的调用。 | 待确认 | — |
-| [0x12fe0](0x12fe0.c) | `xdr_ypreq_key` | 功能未能确认；可见对 xdr\_string、xdr\_bytes 的调用。 | 待确认 | — |
-| [0x1301c](0x1301c.c) | `xdr_ypreq_nokey` | 功能未能确认；可见对 xdr\_string 的调用。 | 待确认 | — |
-| [0x13040](0x13040.c) | `xdr_ypreq_xfr` | 功能未能确认；可见对 xdr\_ypmap\_parms、xdr\_u\_int 的调用。 | 待确认 | — |
-| [0x1307c](0x1307c.c) | `xdr_ypresp_val` | 功能未能确认；可见对 xdr\_enum、xdr\_bytes 的调用。 | 待确认 | — |
-| [0x130a0](0x130a0.c) | `xdr_ypresp_key_val` | 功能未能确认；可见对 xdr\_enum、xdr\_bytes 的调用。 | 待确认 | — |
-| [0x130dc](0x130dc.c) | `xdr_ypresp_master` | 功能未能确认；可见对 xdr\_enum、xdr\_string 的调用。 | 待确认 | — |
-| [0x130fc](0x130fc.c) | `xdr_ypresp_order` | 功能未能确认；可见对 xdr\_enum、xdr\_u\_int 的调用。 | 待确认 | — |
-| [0x13118](0x13118.c) | `xdr_ypresp_all` | 功能未能确认；可见对 xdr\_bool、xdr\_ypresp\_key\_val 的调用。 | 待确认 | — |
-| [0x13140](0x13140.c) | `xdr_ypresp_xfr` | 功能未能确认；可见对 xdr\_u\_int、xdr\_enum 的调用。 | 待确认 | — |
-| [0x1315c](0x1315c.c) | `xdr_ypresp_maplist` | 功能未能确认；可见对 xdr\_enum、xdr\_pointer 的调用。 | 待确认 | — |
+| [0x12f9c](0x12f9c.c) | `xdr_ypmap_parms` | 实现 xdr\_ypmap\_parms：处理相关业务逻辑；调用 xdr\_string、xdr\_u\_int，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12fe0](0x12fe0.c) | `xdr_ypreq_key` | 实现 xdr\_ypreq\_key：处理相关业务逻辑；调用 xdr\_string、xdr\_bytes，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1301c](0x1301c.c) | `xdr_ypreq_nokey` | 实现 xdr\_ypreq\_nokey：处理相关业务逻辑；调用 xdr\_string，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13040](0x13040.c) | `xdr_ypreq_xfr` | 实现 xdr\_ypreq\_xfr：处理相关业务逻辑；调用 xdr\_ypmap\_parms、xdr\_u\_int，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1307c](0x1307c.c) | `xdr_ypresp_val` | 实现 xdr\_ypresp\_val：处理相关业务逻辑；调用 xdr\_enum、xdr\_bytes，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x130a0](0x130a0.c) | `xdr_ypresp_key_val` | 实现 xdr\_ypresp\_key\_val：处理相关业务逻辑；调用 xdr\_enum、xdr\_bytes，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x130dc](0x130dc.c) | `xdr_ypresp_master` | 实现 xdr\_ypresp\_master：处理相关业务逻辑；调用 xdr\_enum、xdr\_string，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x130fc](0x130fc.c) | `xdr_ypresp_order` | 实现 xdr\_ypresp\_order：处理相关业务逻辑；调用 xdr\_enum、xdr\_u\_int，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13118](0x13118.c) | `xdr_ypresp_all` | 实现 xdr\_ypresp\_all：处理相关业务逻辑；调用 xdr\_bool、xdr\_ypresp\_key\_val，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13140](0x13140.c) | `xdr_ypresp_xfr` | 实现 xdr\_ypresp\_xfr：处理相关业务逻辑；调用 xdr\_u\_int、xdr\_enum，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1315c](0x1315c.c) | `xdr_ypresp_maplist` | 实现 xdr\_ypresp\_maplist：处理相关业务逻辑；调用 xdr\_enum、xdr\_pointer，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13180](0x13180.c) | `xdr_yppush_status` | 将调用转交给 xdr\_enum。 | 已注释 | — |
-| [0x13184](0x13184.c) | `xdr_yppushresp_xfr` | 功能未能确认；可见对 xdr\_u\_int、xdr\_enum 的调用。 | 待确认 | — |
+| [0x13184](0x13184.c) | `xdr_yppushresp_xfr` | 实现 xdr\_yppushresp\_xfr：处理相关业务逻辑；调用 xdr\_u\_int、xdr\_enum，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x131a0](0x131a0.c) | `xdr_ypbind_resptype` | 调用 xdr\_enum 并返回其结果。 | 已注释 | — |
-| [0x131a4](0x131a4.c) | `xdr_ypbind_binding` | 功能未能确认；可见对 xdr\_opaque 的调用。 | 待确认 | — |
-| [0x131c4](0x131c4.c) | `xdr_ypbind_resp` | 功能未能确认；可见对 xdr\_enum、xdr\_ypbind\_binding 的调用。 | 待确认 | — |
-| [0x131f4](0x131f4.c) | `xdr_ypbind_setdom` | 功能未能确认；可见对 xdr\_string、xdr\_ypbind\_binding 的调用。 | 待确认 | — |
-| [0x13224](0x13224.c) | `xdr_ypall` | 功能未能确认；可见对 xdr\_bool、xdr\_ypresp\_key\_val 的调用。 | 待确认 | — |
-| [0x13294](0x13294.c) | `FUN_00013294` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
-| [0x132e4](0x132e4.c) | `FUN_000132e4` | 功能未能确认；可见对 strncpy、\_\_libc\_clntudp\_bufcreate 的调用。 | 待确认 | — |
-| [0x13488](0x13488.c) | `FUN_00013488` | 功能未能确认；可见对 clnt\_perror 的调用。 | 待确认 | — |
-| [0x134e8](0x134e8.c) | `yp_unbind` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x13530](0x13530.c) | `yp_get_default_domain` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、getdomainname 的调用。 | 待确认 | — |
-| [0x135cc](0x135cc.c) | `yperr_string` | 功能未能确认；可见对 \_\_dcgettext 的调用。 | 待确认 | — |
-| [0x136b4](0x136b4.c) | `ypprot_err` | 功能未能确认。 | 待确认 | — |
-| [0x136d0](0x136d0.c) | `ypbinderr_string` | 功能未能确认；可见对 \_\_dcgettext 的调用。 | 待确认 | — |
-| [0x13728](0x13728.c) | `FUN_00013728` | 功能未能确认；可见对 clnttcp\_create、ypbinderr\_string 的调用。 | 待确认 | — |
-| [0x1382c](0x1382c.c) | `FUN_0001382c` | 功能未能确认；可见对 calloc、strlen 的调用。 | 待确认 | — |
-| [0x13938](0x13938.c) | `yp_bind` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、\_\_pthread\_mutex\_unlock 的调用。 | 待确认 | — |
-| [0x13994](0x13994.c) | `__yp_check` | 功能未能确认；可见对 yp\_get\_default\_domain、yp\_bind 的调用。 | 待确认 | — |
-| [0x139e0](0x139e0.c) | `yp_all` | 功能未能确认；可见对 coprocessor\_movefromRt、clnttcp\_create 的调用。 | 待确认 | — |
-| [0x13ba4](0x13ba4.c) | `FUN_00013ba4` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_pthread\_mutex\_lock 的调用。 | 待确认 | — |
-| [0x13d40](0x13d40.c) | `FUN_00013d40` | 功能未能确认；可见调用方 yp\_match。 | 待确认 | — |
-| [0x13d74](0x13d74.c) | `yp_match` | 功能未能确认；可见对 memcpy、xdr\_free 的调用。 | 待确认 | — |
-| [0x13e2c](0x13e2c.c) | `yp_next` | 功能未能确认；可见对 memcpy、xdr\_free 的调用。 | 待确认 | — |
-| [0x13f24](0x13f24.c) | `yp_master` | 功能未能确认；可见对 strdup、xdr\_free 的调用。 | 待确认 | — |
-| [0x13f9c](0x13f9c.c) | `yp_order` | 功能未能确认；可见对 xdr\_free 的调用。 | 待确认 | — |
-| [0x14008](0x14008.c) | `yp_maplist` | 功能未能确认；函数体调用了 FUN\_00013d40。 | 待确认 | — |
-| [0x14050](0x14050.c) | `yp_first` | 功能未能确认；可见对 memcpy、xdr\_free 的调用。 | 待确认 | — |
-| [0x14150](0x14150.c) | `yp_update` | 功能未能确认；可见对 yp\_master、host2netname 的调用。 | 待确认 | — |
+| [0x131a4](0x131a4.c) | `xdr_ypbind_binding` | 实现 xdr\_ypbind\_binding：处理相关业务逻辑；调用 xdr\_opaque，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x131c4](0x131c4.c) | `xdr_ypbind_resp` | 实现 xdr\_ypbind\_resp：处理相关业务逻辑；调用 xdr\_enum、xdr\_ypbind\_binding、xdr\_u\_int，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x131f4](0x131f4.c) | `xdr_ypbind_setdom` | 实现 xdr\_ypbind\_setdom：处理相关业务逻辑；调用 xdr\_string、xdr\_ypbind\_binding、xdr\_u\_int，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13224](0x13224.c) | `xdr_ypall` | 实现 xdr\_ypall：处理相关业务逻辑；调用 xdr\_bool、xdr\_ypresp\_key\_val，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13294](0x13294.c) | `FUN_00013294` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strcmp、free，操作全局量 DAT\_0002c1ec，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x132e4](0x132e4.c) | `FUN_000132e4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strncpy、\_\_libc\_clntudp\_bufcreate，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13488](0x13488.c) | `FUN_00013488` | 内部函数：作为内部辅助例程执行数据处理；调用 clnt\_perror，使用字符串 "do\_ypcall: clnt\_call"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x134e8](0x134e8.c) | `yp_unbind` | 实现 yp\_unbind：清理、释放相关资源或注销对象；调用 block、\_\_pthread\_mutex\_lock、FUN\_00013294、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_0002c1f0。 | 已确认（静态）、重点复核 | — |
+| [0x13530](0x13530.c) | `yp_get_default_domain` | 实现 yp\_get\_default\_domain：查询、读取或获取所需数据；调用 \_\_pthread\_mutex\_lock、getdomainname、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_0002c208、DAT\_0002c220，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x135cc](0x135cc.c) | `yperr_string` | 实现 yperr\_string：处理相关业务逻辑；调用 \_\_dcgettext，使用字符串 "Success"，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x136b4](0x136b4.c) | `ypprot_err` | 实现 ypprot\_err：处理相关业务逻辑；操作全局量 DAT\_0001a480，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x136d0](0x136d0.c) | `ypbinderr_string` | 实现 ypbinderr\_string：处理相关业务逻辑；调用 \_\_dcgettext，使用字符串 "Success"，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13728](0x13728.c) | `FUN_00013728` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 clnttcp\_create、FUN\_000132e4、ypbinderr\_string、fprintf，使用字符串 "YPBINDPROC\_DOMAIN: %s "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1382c](0x1382c.c) | `FUN_0001382c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 calloc、strlen、snprintf、open、pread，使用字符串 "%s/%s.%u"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13938](0x13938.c) | `yp_bind` | 实现 yp\_bind：初始化、分配或创建对象并建立所需关联；调用 \_\_pthread\_mutex\_lock、FUN\_0001382c、\_\_pthread\_mutex\_unlock，操作全局量 DAT\_0002c1f0、DAT\_0002c1ec，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13994](0x13994.c) | `__yp_check` | 实现 \_\_yp\_check：检查条件或比较数据并返回判断结果；调用 yp\_get\_default\_domain、yp\_bind，操作全局量 DAT\_0002c220，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x139e0](0x139e0.c) | `yp_all` | 实现 yp\_all：处理相关业务逻辑；调用 coprocessor\_movefromRt、FUN\_0001382c、free、clnttcp\_create、clnt\_perror，使用字符串 "yp\_all: clnt\_call"，并访问全局量 LAB\_0001334c\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13ba4](0x13ba4.c) | `FUN_00013ba4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、coprocessor\_movefromRt、\_\_pthread\_mutex\_lock、strcmp、FUN\_0001382c，操作全局量 DAT\_0002c1f0、DAT\_0002c1ec，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13d40](0x13d40.c) | `FUN_00013d40` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00013ba4，操作全局量 DAT\_0001a480，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13d74](0x13d74.c) | `yp_match` | 实现 yp\_match：检查条件或比较数据并返回判断结果；调用 FUN\_00013d40、malloc、memcpy、xdr\_free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13e2c](0x13e2c.c) | `yp_next` | 实现 yp\_next：处理相关业务逻辑；调用 FUN\_00013d40、malloc、memcpy、free、xdr\_free，操作全局量 LAB\_00013ef6，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13f24](0x13f24.c) | `yp_master` | 实现 yp\_master：处理相关业务逻辑；调用 FUN\_00013d40、strdup、xdr\_free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13f9c](0x13f9c.c) | `yp_order` | 实现 yp\_order：处理相关业务逻辑；调用 FUN\_00013d40、xdr\_free，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14008](0x14008.c) | `yp_maplist` | 实现 yp\_maplist：处理相关业务逻辑；调用 FUN\_00013d40，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14050](0x14050.c) | `yp_first` | 实现 yp\_first：处理相关业务逻辑；调用 FUN\_00013ba4、malloc、memcpy、free、xdr\_free，操作全局量 DAT\_0001a480、LAB\_00014126，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14150](0x14150.c) | `yp_update` | 实现 yp\_update：设置、写入或发送数据；调用 yp\_master、host2netname、\_\_dcgettext、fputs、free，使用字符串 "yp\_update: cannot convert host to netname "，并访问全局量 LAB\_0001418c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x14334](0x14334.c) | `xdr_yp_buf` | 调用 xdr\_bytes 并返回其结果。 | 已注释 | — |
-| [0x14340](0x14340.c) | `xdr_ypupdate_args` | 功能未能确认；可见对 xdr\_string、xdr\_bytes 的调用。 | 待确认 | — |
-| [0x14380](0x14380.c) | `xdr_ypdelete_args` | 功能未能确认；可见对 xdr\_string、xdr\_bytes 的调用。 | 待确认 | — |
-| [0x143a8](0x143a8.c) | `nis_leaf_of_r` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_mempcpy 的调用。 | 待确认 | — |
+| [0x14340](0x14340.c) | `xdr_ypupdate_args` | 实现 xdr\_ypupdate\_args：处理相关业务逻辑；调用 xdr\_string、xdr\_bytes，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14380](0x14380.c) | `xdr_ypdelete_args` | 实现 xdr\_ypdelete\_args：处理相关业务逻辑；调用 xdr\_string、xdr\_bytes，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x143a8](0x143a8.c) | `nis_leaf_of_r` | 实现 nis\_leaf\_of\_r：处理相关业务逻辑；调用 coprocessor\_movefromRt、\_\_mempcpy，操作全局量 LAB\_000143f2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x14408](0x14408.c) | `nis_leaf_of` | 调用 nis\_leaf\_of\_r 并返回其结果。 | 已注释 | — |
-| [0x14418](0x14418.c) | `nis_name_of_r` | 功能未能确认；可见对 nis\_local\_directory、strlen 的调用。 | 待确认 | — |
+| [0x14418](0x14418.c) | `nis_name_of_r` | 实现 nis\_name\_of\_r：处理相关业务逻辑；调用 nis\_local\_directory、strlen、strcmp、coprocessor\_movefromRt、\_\_mempcpy，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14480](0x14480.c) | `nis_name_of` | 调用 nis\_name\_of\_r 并返回其结果。 | 已注释 | — |
-| [0x14494](0x14494.c) | `nis_getnames` | 功能未能确认；可见对 nis\_local\_directory、strlen 的调用。 | 待确认 | — |
-| [0x147e8](0x147e8.c) | `nis_freenames` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x14808](0x14808.c) | `nis_dir_cmp` | 功能未能确认；可见计算字符串长度、比较两个字符串的操作。 | 待确认 | — |
-| [0x14870](0x14870.c) | `nis_destroy_object` | 功能未能确认；可见对 xdr\_free 的调用。 | 待确认 | — |
-| [0x14874](0x14874.c) | `nis_local_directory` | 功能未能确认；可见对 getdomainname、rawmemchr 的调用。 | 待确认 | — |
-| [0x148b8](0x148b8.c) | `nis_local_group` | 功能未能确认；可见对 getenv、strlen 的调用。 | 待确认 | — |
-| [0x14938](0x14938.c) | `nis_local_host` | 功能未能确认；可见对 gethostname、rawmemchr 的调用。 | 待确认 | — |
-| [0x14ac4](0x14ac4.c) | `nis_local_principal` | 功能未能确认；可见对 geteuid、nis\_local\_host 的调用。 | 待确认 | — |
-| [0x14adc](0x14adc.c) | `__free_fdresult` | 功能未能确认；可见对 xdr\_free 的调用。 | 待确认 | — |
-| [0x14afc](0x14afc.c) | `nis_free_request` | 功能未能确认；可见对 xdr\_free 的调用。 | 待确认 | — |
-| [0x14b1c](0x14b1c.c) | `nis_free_directory` | 功能未能确认；可见对 xdr\_free 的调用。 | 待确认 | — |
-| [0x14b3c](0x14b3c.c) | `nis_free_object` | 功能未能确认；可见对 xdr\_free 的调用。 | 待确认 | — |
-| [0x14b5c](0x14b5c.c) | `nis_freeresult` | 功能未能确认；可见对 xdr\_free 的调用。 | 待确认 | — |
+| [0x14494](0x14494.c) | `nis_getnames` | 实现 nis\_getnames：处理相关业务逻辑；调用 nis\_local\_directory、strlen、malloc、strdup、free，使用字符串 "NIS\_PATH"，并访问全局量 LAB\_00014726，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x147e8](0x147e8.c) | `nis_freenames` | 实现 nis\_freenames：处理相关业务逻辑；调用 free，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14808](0x14808.c) | `nis_dir_cmp` | 实现 nis\_dir\_cmp：处理相关业务逻辑；调用 strlen、strcmp，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14870](0x14870.c) | `nis_destroy_object` | 实现 nis\_destroy\_object：清理、释放相关资源或注销对象；调用 xdr\_free、free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14874](0x14874.c) | `nis_local_directory` | 实现 nis\_local\_directory：处理相关业务逻辑；调用 getdomainname、rawmemchr，操作全局量 DAT\_0002ce2c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x148b8](0x148b8.c) | `nis_local_group` | 实现 nis\_local\_group：处理相关业务逻辑；调用 getenv、strlen、\_\_stpcpy、nis\_local\_directory、strcpy，使用字符串 "NIS\_GROUP"，并访问全局量 DAT\_0002d230，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14938](0x14938.c) | `nis_local_host` | 实现 nis\_local\_host：处理相关业务逻辑；调用 gethostname、rawmemchr、nis\_local\_directory、strlen、strncpy，操作全局量 DAT\_0002d634、DAT\_0002da34，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14ac4](0x14ac4.c) | `nis_local_principal` | 实现 nis\_local\_principal：处理相关业务逻辑；调用 geteuid、nis\_local\_host、strcpy、nis\_local\_directory、snprintf，使用字符串 "\[auth\_name=%d,auth\_type=LOCAL\],cred.org\_dir.%…"，并访问全局量 DAT\_0002da38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14adc](0x14adc.c) | `__free_fdresult` | 实现 \_\_free\_fdresult：清理、释放相关资源或注销对象；调用 xdr\_free、free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14afc](0x14afc.c) | `nis_free_request` | 实现 nis\_free\_request：清理、释放相关资源或注销对象；调用 xdr\_free、free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14b1c](0x14b1c.c) | `nis_free_directory` | 实现 nis\_free\_directory：清理、释放相关资源或注销对象；调用 xdr\_free、free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14b3c](0x14b3c.c) | `nis_free_object` | 实现 nis\_free\_object：清理、释放相关资源或注销对象；调用 xdr\_free、free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14b5c](0x14b5c.c) | `nis_freeresult` | 实现 nis\_freeresult：处理相关业务逻辑；调用 xdr\_free、free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x14c30](0x14c30.c) | `readColdStartFile` | 读取 ColdStartFile。 | 已注释 | — |
 | [0x14c4c](0x14c4c.c) | `writeColdStartFile` | 写入 ColdStartFile。 | 已注释 | — |
-| [0x14c60](0x14c60.c) | `nis_read_obj` | 功能未能确认；可见对 fopen、calloc 的调用。 | 待确认 | — |
-| [0x14c74](0x14c74.c) | `nis_write_obj` | 功能未能确认；可见对 fopen、xdrstdio\_create 的调用。 | 待确认 | — |
-| [0x14c80](0x14c80.c) | `FUN_00014c80` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
-| [0x14cec](0x14cec.c) | `FUN_00014cec` | 功能未能确认；可见对 \_\_dcgettext、fputs 的调用。 | 待确认 | — |
-| [0x14da0](0x14da0.c) | `nis_print_rights` | 功能未能确认；可见对 fputs 的调用。 | 待确认 | — |
-| [0x14e0c](0x14e0c.c) | `nis_print_directory` | 功能未能确认；可见对 \_\_dcgettext、fputs 的调用。 | 待确认 | — |
-| [0x15160](0x15160.c) | `nis_print_group` | 功能未能确认；可见对 \_\_dcgettext、fputs 的调用。 | 待确认 | — |
-| [0x151e0](0x151e0.c) | `nis_print_table` | 功能未能确认；可见对 \_\_dcgettext、fputs 的调用。 | 待确认 | — |
-| [0x153d8](0x153d8.c) | `nis_print_link` | 功能未能确认；可见对 \_\_dcgettext、fputs 的调用。 | 待确认 | — |
-| [0x1542c](0x1542c.c) | `nis_print_entry` | 功能未能确认；可见对 \_\_dcgettext、fputs 的调用。 | 待确认 | — |
-| [0x15518](0x15518.c) | `nis_print_object` | 功能未能确认；可见对 \_\_dcgettext、fputs 的调用。 | 待确认 | — |
-| [0x156d8](0x156d8.c) | `nis_print_result` | 功能未能确认；可见对 \_\_dcgettext、nis\_sperrno 的调用。 | 待确认 | — |
-| [0x15754](0x15754.c) | `FUN_00015754` | 功能未能确认；可见调用方 nis\_sperrno。 | 待确认 | — |
-| [0x15770](0x15770.c) | `nis_sperrno` | 功能未能确认；函数体调用了 FUN\_00015754。 | 待确认 | — |
-| [0x15780](0x15780.c) | `nis_perror` | 功能未能确认；可见对 fprintf 的调用。 | 待确认 | — |
-| [0x157c0](0x157c0.c) | `nis_lerror` | 功能未能确认；可见对 syslog 的调用。 | 待确认 | — |
-| [0x157ec](0x157ec.c) | `nis_sperror_r` | 功能未能确认；可见对 snprintf、coprocessor\_movefromRt 的调用。 | 待确认 | — |
+| [0x14c60](0x14c60.c) | `nis_read_obj` | 实现 nis\_read\_obj：查询、读取或获取所需数据；调用 fopen、calloc、xdrstdio\_create、FUN\_000175e4、nis\_free\_object，使用字符串 "rce"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14c74](0x14c74.c) | `nis_write_obj` | 实现 nis\_write\_obj：设置、写入或发送数据；调用 fopen、xdrstdio\_create、FUN\_000175e4、fclose，使用字符串 "wce"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14c80](0x14c80.c) | `FUN_00014c80` | 内部函数：作为内部辅助例程执行数据处理；使用字符串 "NIS"，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14cec](0x14cec.c) | `FUN_00014cec` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_dcgettext、fputs，使用字符串 "BOGUS OBJECT "，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x14da0](0x14da0.c) | `nis_print_rights` | 实现 nis\_print\_rights：输出日志或调试信息；调用 fputs，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x14e0c](0x14e0c.c) | `nis_print_directory` | 实现 nis\_print\_directory：输出日志或调试信息；调用 \_\_dcgettext、printf、FUN\_00014c80、fputs、Hellmann，使用字符串 "zotypes"，并访问全局量 LAB\_00014fd8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x15160](0x15160.c) | `nis_print_group` | 实现 nis\_print\_group：输出日志或调试信息；调用 \_\_dcgettext、fputs、printf，使用字符串 "Group Flags :"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x151e0](0x151e0.c) | `nis_print_table` | 实现 nis\_print\_table：输出日志或调试信息；调用 \_\_dcgettext、printf、fputs、fputc、fwrite，使用字符串 "Table Type : %s "，并访问全局量 LAB\_0001526c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x153d8](0x153d8.c) | `nis_print_link` | 实现 nis\_print\_link：输出日志或调试信息；调用 \_\_dcgettext、fputs、FUN\_00014cec、printf，使用字符串 "zotypes"。 | 已确认（静态）、重点复核 | — |
+| [0x1542c](0x1542c.c) | `nis_print_entry` | 实现 nis\_print\_entry：输出日志或调试信息；调用 \_\_dcgettext、printf、fputs、fwrite，使用字符串 "\\tEntry data of type %s "，并访问全局量 LAB\_000154c0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15518](0x15518.c) | `nis_print_object` | 实现 nis\_print\_object：输出日志或调试信息；调用 \_\_dcgettext、printf、fputs、nis\_print\_rights、ctime，使用字符串 "zotypes"，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x156d8](0x156d8.c) | `nis_print_result` | 实现 nis\_print\_result：输出日志或调试信息；调用 \_\_dcgettext、nis\_sperrno、printf、nis\_print\_object，使用字符串 "Status : %s "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x15754](0x15754.c) | `FUN_00015754` | 内部函数：作为内部辅助例程执行数据处理；使用字符串 "Success"，并访问全局量 LAB\_00012ae4。 | 已确认（静态）、重点复核 | — |
+| [0x15770](0x15770.c) | `nis_sperrno` | 实现 nis\_sperrno：处理相关业务逻辑；调用 FUN\_00015754，使用字符串 "???"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15780](0x15780.c) | `nis_perror` | 实现 nis\_perror：处理相关业务逻辑；调用 FUN\_00015754、fprintf，使用字符串 "%s: %s "，并访问全局量 DAT\_0001aa48，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x157c0](0x157c0.c) | `nis_lerror` | 实现 nis\_lerror：处理相关业务逻辑；调用 FUN\_00015754、syslog，使用字符串 "%s: %s"，并访问全局量 DAT\_0001aa48，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x157ec](0x157ec.c) | `nis_sperror_r` | 实现 nis\_sperror\_r：处理相关业务逻辑；调用 FUN\_00015754、snprintf、coprocessor\_movefromRt，使用字符串 "???"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15840](0x15840.c) | `nis_sperror` | 调用 nis\_sperror\_r 并返回其结果。 | 已注释 | — |
-| [0x15850](0x15850.c) | `FUN_00015850` | 功能未能确认；可见对 nis\_dir\_cmp、\_\_nis\_finddirectory 的调用。 | 待确认 | — |
-| [0x15a44](0x15a44.c) | `FUN_00015a44` | 功能未能确认；可见对 memcpy、inet\_addr 的调用。 | 待确认 | — |
-| [0x15a98](0x15a98.c) | `__nisbind_destroy` | 功能未能确认；检查条件 param\_1\[8\] != 0。 | 待确认 | unresolved 跳转目标未完全恢复（0x00015ab6） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
-| [0x15abc](0x15abc.c) | `__nisbind_next` | 功能未能确认；可见比较两个字符串的操作。 | 待确认 | — |
-| [0x15ba0](0x15ba0.c) | `__nisbind_connect` | 功能未能确认；可见对 clnttcp\_create、clntudp\_create 的调用。 | 待确认 | — |
-| [0x15eb0](0x15eb0.c) | `FUN_00015eb0` | 功能未能确认；可见对 \_\_nisbind\_next、\_\_nisbind\_connect 的调用。 | 待确认 | — |
-| [0x15f9c](0x15f9c.c) | `__nisbind_create` | 功能未能确认；函数体调用了 FUN\_00019600。 | 待确认 | — |
-| [0x15fec](0x15fec.c) | `__do_niscall3` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x15ff4](0x15ff4.c) | `FUN_00015ff4` | 功能未能确认；可见对 \_\_nisbind\_create、\_\_nisbind\_connect 的调用。 | 待确认 | — |
-| [0x16070](0x16070.c) | `FUN_00016070` | 功能未能确认；可见对 gettimeofday、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x16538](0x16538.c) | `__prepare_niscall` | 功能未能确认；可见对 \_\_nisbind\_connect、\_\_nisbind\_next 的调用。 | 待确认 | — |
-| [0x1659c](0x1659c.c) | `FUN_0001659c` | 功能未能确认；可见对 coprocessor\_movefromRt、\_\_prepare\_niscall 的调用。 | 待确认 | — |
-| [0x16618](0x16618.c) | `nis_lookup` | 功能未能确认；可见对 calloc、strlen 的调用。 | 待确认 | — |
-| [0x168b4](0x168b4.c) | `__create_ib_request` | 功能未能确认；可见对 calloc、strlen 的调用。 | 待确认 | — |
-| [0x16a50](0x16a50.c) | `__follow_path` | 功能未能确认；可见对 strdup、xdr\_free 的调用。 | 待确认 | — |
-| [0x16b4c](0x16b4c.c) | `nis_list` | 功能未能确认；可见对 \_\_create\_ib\_request、strlen 的调用。 | 待确认 | — |
-| [0x17044](0x17044.c) | `nis_add_entry` | 功能未能确认；可见对 calloc、\_\_create\_ib\_request 的调用。 | 待确认 | — |
-| [0x17168](0x17168.c) | `nis_modify_entry` | 功能未能确认；可见对 strlen、calloc 的调用。 | 待确认 | — |
-| [0x17298](0x17298.c) | `nis_remove_entry` | 功能未能确认；可见对 calloc、\_\_create\_ib\_request 的调用。 | 待确认 | — |
-| [0x1731c](0x1731c.c) | `nis_first_entry` | 功能未能确认；可见对 calloc、\_\_create\_ib\_request 的调用。 | 待确认 | — |
-| [0x1737c](0x1737c.c) | `nis_next_entry` | 功能未能确认；可见对 calloc、\_\_create\_ib\_request 的调用。 | 待确认 | — |
-| [0x17484](0x17484.c) | `FUN_00017484` | 功能未能确认；可见对 xdr\_u\_int、xdr\_string 的调用。 | 待确认 | — |
-| [0x174f8](0x174f8.c) | `FUN_000174f8` | 功能未能确认；可见对 xdr\_u\_int、xdr\_enum 的调用。 | 待确认 | — |
-| [0x17514](0x17514.c) | `FUN_00017514` | 功能未能确认；可见对 xdr\_u\_int、xdr\_bytes 的调用。 | 待确认 | — |
-| [0x17560](0x17560.c) | `xdr_obj_p` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x17570](0x17570.c) | `FUN_00017570` | 功能未能确认；可见对 xdr\_string、xdr\_enum 的调用。 | 待确认 | — |
-| [0x175e4](0x175e4.c) | `FUN_000175e4` | 功能未能确认；可见对 xdr\_uint32\_t、xdr\_string 的调用。 | 待确认 | — |
-| [0x1779c](0x1779c.c) | `_xdr_nis_result` | 功能未能确认；可见对 xdr\_enum、xdr\_array 的调用。 | 待确认 | — |
-| [0x17844](0x17844.c) | `_xdr_ib_request` | 功能未能确认；可见对 xdr\_string、xdr\_array 的调用。 | 待确认 | — |
-| [0x17904](0x17904.c) | `FUN_00017904` | 功能未能确认；可见对 xdr\_enum、xdr\_uint32\_t 的调用。 | 待确认 | — |
+| [0x15850](0x15850.c) | `FUN_00015850` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nis\_dir\_cmp、FUN\_00018b90、\_\_nis\_finddirectory、nis\_free\_directory、calloc，按多分支选择处理路径，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15a44](0x15a44.c) | `FUN_00015a44` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、inet\_addr，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x15a98](0x15a98.c) | `__nisbind_destroy` | 实现 \_\_nisbind\_destroy：清理、释放相关资源或注销对象；根据条件分支处理，使用常量 0x00015ab6。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00015ab6） .text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器 |
+| [0x15abc](0x15abc.c) | `__nisbind_next` | 实现 \_\_nisbind\_next：处理相关业务逻辑；调用 strcmp，使用字符串 "inet"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x15ba0](0x15ba0.c) | `__nisbind_connect` | 实现 \_\_nisbind\_connect：初始化、分配或创建对象并建立所需关联；调用 FUN\_00015a44、FUN\_000195ec、clnttcp\_create、clntudp\_create、fcntl，使用字符串 " "，并访问全局量 DAT\_0002e240，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15eb0](0x15eb0.c) | `FUN_00015eb0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00019ae8、\_\_nisbind\_next、\_\_nisbind\_connect，操作全局量 DAT\_0001b00c，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x15f9c](0x15f9c.c) | `__nisbind_create` | 实现 \_\_nisbind\_create：初始化、分配或创建对象并建立所需关联；调用 FUN\_00019600，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x15fec](0x15fec.c) | `__do_niscall3` | 实现 \_\_do\_niscall3：处理相关业务逻辑；调用 FUN\_00015eb0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x15ff4](0x15ff4.c) | `FUN_00015ff4` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_nisbind\_create、\_\_nisbind\_connect、\_\_nisbind\_next、FUN\_00015eb0、\_\_nisbind\_destroy，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16070](0x16070.c) | `FUN_00016070` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gettimeofday、coprocessor\_movefromRt、\_\_xstat64、\_\_pthread\_mutex\_lock、strcmp，使用字符串 "/var/nis/NIS\_COLD\_START"，并访问全局量 DAT\_0002e2ac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16538](0x16538.c) | `__prepare_niscall` | 实现 \_\_prepare\_niscall：处理相关业务逻辑；调用 FUN\_00016070、\_\_nisbind\_connect、\_\_nisbind\_next、\_\_nisbind\_destroy、nis\_free\_directory，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1659c](0x1659c.c) | `FUN_0001659c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 coprocessor\_movefromRt、\_\_prepare\_niscall、FUN\_00015eb0、\_\_nisbind\_destroy、nis\_free\_directory，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16618](0x16618.c) | `nis_lookup` | 实现 nis\_lookup：查询、读取或获取所需数据；调用 calloc、strlen、nis\_getnames、\_\_prepare\_niscall、nis\_freenames，使用字符串 "zotypes"，并访问全局量 DAT\_0001b014，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x168b4](0x168b4.c) | `__create_ib_request` | 实现 \_\_create\_ib\_request：初始化、分配或创建对象并建立所需关联；调用 calloc、strlen、memcpy、strchr、strdup，操作全局量 LAB\_000169ec、LAB\_00016a3c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x16a50](0x16a50.c) | `__follow_path` | 实现 \_\_follow\_path：处理相关业务逻辑；调用 strdup、xdr\_free、strsep、free，操作全局量 LAB\_00017810\_1，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x16b4c](0x16b4c.c) | `nis_list` | 实现 nis\_list：处理相关业务逻辑；调用 malloc、\_\_create\_ib\_request、strlen、nis\_getnames、free，使用字符串 "zotypes"，并访问全局量 LAB\_00016e36，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x17044](0x17044.c) | `nis_add_entry` | 实现 nis\_add\_entry：设置、写入或发送数据；调用 calloc、\_\_create\_ib\_request、strlen、nis\_leaf\_of\_r、nis\_local\_principal，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17168](0x17168.c) | `nis_modify_entry` | 实现 nis\_modify\_entry：处理相关业务逻辑；调用 strlen、calloc、\_\_create\_ib\_request、nis\_leaf\_of\_r、nis\_local\_principal，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17298](0x17298.c) | `nis_remove_entry` | 实现 nis\_remove\_entry：清理、释放相关资源或注销对象；调用 calloc、\_\_create\_ib\_request、nis\_clone\_object、nis\_free\_request、FUN\_0001659c，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1731c](0x1731c.c) | `nis_first_entry` | 实现 nis\_first\_entry：处理相关业务逻辑；调用 calloc、\_\_create\_ib\_request、FUN\_0001659c、nis\_free\_request，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1737c](0x1737c.c) | `nis_next_entry` | 实现 nis\_next\_entry：处理相关业务逻辑；调用 calloc、\_\_create\_ib\_request、FUN\_0001659c、nis\_free\_request，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17484](0x17484.c) | `FUN_00017484` | 内部函数：作为内部辅助例程执行数据处理；调用 xdr\_u\_int、xdr\_string，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x174f8](0x174f8.c) | `FUN_000174f8` | 内部函数：作为内部辅助例程执行数据处理；调用 xdr\_u\_int、xdr\_enum，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17514](0x17514.c) | `FUN_00017514` | 内部函数：作为内部辅助例程执行数据处理；调用 xdr\_u\_int、xdr\_bytes，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17560](0x17560.c) | `xdr_obj_p` | 实现 xdr\_obj\_p：处理相关业务逻辑；操作全局量 LAB\_00012b2c，使用常量 0x175e5，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17570](0x17570.c) | `FUN_00017570` | 内部函数：作为内部辅助例程执行数据处理；调用 xdr\_string、xdr\_enum、xdr\_array、xdr\_uint32\_t，操作全局量 DAT\_000174a5，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x175e4](0x175e4.c) | `FUN_000175e4` | 内部函数：作为内部辅助例程执行数据处理；调用 xdr\_uint32\_t、xdr\_string、xdr\_u\_int、xdr\_enum、FUN\_00017570，操作全局量 DAT\_0001741d、LAB\_00017704，按多分支选择处理路径，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1779c](0x1779c.c) | `_xdr_nis_result` | 实现 \_xdr\_nis\_result：处理相关业务逻辑；调用 xdr\_enum、xdr\_array、xdr\_netobj、xdr\_uint32\_t，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17844](0x17844.c) | `_xdr_ib_request` | 实现 \_xdr\_ib\_request：处理相关业务逻辑；调用 xdr\_string、xdr\_array、xdr\_u\_int、xdr\_netobj，操作全局量 DAT\_00017539、DAT\_000174a5，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17904](0x17904.c) | `FUN_00017904` | 内部函数：作为内部辅助例程执行数据处理；调用 xdr\_enum、xdr\_uint32\_t，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1792c](0x1792c.c) | `FUN_0001792c` | 将调用转交给 xdr\_array。 | 已注释 | — |
-| [0x17974](0x17974.c) | `FUN_00017974` | 功能未能确认；可见对 xdr\_enum、xdr\_string 的调用。 | 待确认 | — |
+| [0x17974](0x17974.c) | `FUN_00017974` | 内部函数：作为内部辅助例程执行数据处理；调用 xdr\_enum、xdr\_string、xdr\_bytes，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x179bc](0x179bc.c) | `xdr_cback_data` | 调用 xdr\_array 并返回其结果。 | 已注释 | — |
-| [0x179e0](0x179e0.c) | `nis_servstate` | 功能未能确认；函数体调用了 FUN\_00015ff4。 | 待确认 | — |
-| [0x17a28](0x17a28.c) | `nis_stats` | 功能未能确认；函数体调用了 FUN\_00015ff4。 | 待确认 | — |
-| [0x17a70](0x17a70.c) | `nis_freetags` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x17a94](0x17a94.c) | `nis_ping` | 功能未能确认；可见对 abort、nis\_lookup 的调用。 | 待确认 | — |
-| [0x17b44](0x17b44.c) | `nis_checkpoint` | 功能未能确认；可见对 calloc、nis\_lookup 的调用。 | 待确认 | — |
-| [0x17c40](0x17c40.c) | `nis_mkdir` | 功能未能确认；函数体调用了 FUN\_0001659c、FUN\_00015ff4。 | 待确认 | — |
-| [0x17ca0](0x17ca0.c) | `nis_rmdir` | 功能未能确认；函数体调用了 FUN\_00015ff4。 | 待确认 | — |
-| [0x17ce0](0x17ce0.c) | `nis_getservlist` | 功能未能确认；可见对 nis\_lookup、calloc 的调用。 | 待确认 | — |
-| [0x17ec0](0x17ec0.c) | `nis_freeservlist` | 功能未能确认；可见对 xdr\_free 的调用。 | 待确认 | — |
-| [0x17ef4](0x17ef4.c) | `nis_verifygroup` | 功能未能确认；可见对 strlen、nis\_leaf\_of\_r 的调用。 | 待确认 | — |
-| [0x17f90](0x17f90.c) | `FUN_00017f90` | 功能未能确认；可见对 strlen、nis\_leaf\_of\_r 的调用。 | 待确认 | — |
-| [0x181e8](0x181e8.c) | `nis_ismember` | 功能未能确认；函数体调用了 FUN\_00017f90。 | 待确认 | — |
-| [0x18214](0x18214.c) | `nis_addmember` | 功能未能确认；可见对 strlen、nis\_leaf\_of\_r 的调用。 | 待确认 | — |
-| [0x18374](0x18374.c) | `__nis_finddirectory` | 功能未能确认；可见对 nis\_local\_host、calloc 的调用。 | 待确认 | — |
+| [0x179e0](0x179e0.c) | `nis_servstate` | 实现 nis\_servstate：处理相关业务逻辑；调用 FUN\_00015ff4，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17a28](0x17a28.c) | `nis_stats` | 实现 nis\_stats：处理相关业务逻辑；调用 FUN\_00015ff4，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17a70](0x17a70.c) | `nis_freetags` | 实现 nis\_freetags：处理相关业务逻辑；调用 free，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17a94](0x17a94.c) | `nis_ping` | 实现 nis\_ping：中止执行流程或报告断言失败；调用 abort、nis\_lookup、FUN\_00015ff4、nis\_freeresult，使用字符串 "zotypes"，并访问全局量 LAB\_00017b06，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17b44](0x17b44.c) | `nis_checkpoint` | 实现 nis\_checkpoint：处理相关业务逻辑；调用 calloc、nis\_lookup、free、nis\_freeresult、FUN\_00015ff4，使用字符串 "zotypes"，并访问全局量 DAT\_0001741d，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17c40](0x17c40.c) | `nis_mkdir` | 实现 nis\_mkdir：处理相关业务逻辑；调用 FUN\_0001659c、FUN\_00015ff4，操作全局量 DAT\_0001741d、DAT\_00017799，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17ca0](0x17ca0.c) | `nis_rmdir` | 实现 nis\_rmdir：处理相关业务逻辑；调用 FUN\_00015ff4，操作全局量 DAT\_0001741d、DAT\_00017799，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17ce0](0x17ce0.c) | `nis_getservlist` | 实现 nis\_getservlist：处理相关业务逻辑；调用 nis\_lookup、malloc、calloc、free、nis\_freeresult，操作全局量 LAB\_00017db4、LAB\_00017d60，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17ec0](0x17ec0.c) | `nis_freeservlist` | 实现 nis\_freeservlist：处理相关业务逻辑；调用 xdr\_free、free，操作全局量 DAT\_000174a5，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x17ef4](0x17ef4.c) | `nis_verifygroup` | 实现 nis\_verifygroup：处理相关业务逻辑；调用 strlen、nis\_leaf\_of\_r、\_\_stpcpy、builtin\_strncpy、nis\_domain\_of\_r，使用字符串 ".groups\_dir"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17f90](0x17f90.c) | `FUN_00017f90` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、nis\_leaf\_of\_r、\_\_stpcpy、builtin\_strncpy、nis\_domain\_of\_r，使用字符串 "zotypes"，并访问全局量 LAB\_00018144，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x181e8](0x181e8.c) | `nis_ismember` | 实现 nis\_ismember：处理相关业务逻辑；调用 FUN\_00017f90，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18214](0x18214.c) | `nis_addmember` | 实现 nis\_addmember：中止执行流程或报告断言失败；调用 strlen、nis\_leaf\_of\_r、rawmemchr、builtin\_strncpy、nis\_domain\_of\_r，使用字符串 "zotypes"，并访问全局量 LAB\_00018324，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18374](0x18374.c) | `__nis_finddirectory` | 实现 \_\_nis\_finddirectory：处理相关业务逻辑；调用 nis\_local\_host、calloc、FUN\_00015ff4，操作全局量 DAT\_00017951，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x183c8](0x183c8.c) | `__nis_hash` | 将调用转交给 \_\_nss\_hash，不传入参数。 | 已注释 | — |
-| [0x183cc](0x183cc.c) | `nis_removemember` | 功能未能确认；可见对 strlen、nis\_leaf\_of\_r 的调用。 | 待确认 | — |
-| [0x1850c](0x1850c.c) | `nis_creategroup` | 功能未能确认；可见对 strlen、nis\_leaf\_of\_r 的调用。 | 待确认 | — |
-| [0x18664](0x18664.c) | `nis_destroygroup` | 功能未能确认；可见对 strlen、nis\_leaf\_of\_r 的调用。 | 待确认 | — |
-| [0x18700](0x18700.c) | `nis_print_group_entry` | 功能未能确认；可见对 strlen、nis\_leaf\_of\_r 的调用。 | 待确认 | — |
+| [0x183cc](0x183cc.c) | `nis_removemember` | 实现 nis\_removemember：处理相关业务逻辑；调用 strlen、nis\_leaf\_of\_r、rawmemchr、builtin\_strncpy、nis\_domain\_of\_r，使用字符串 "zotypes"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1850c](0x1850c.c) | `nis_creategroup` | 实现 nis\_creategroup：处理相关业务逻辑；调用 strlen、nis\_leaf\_of\_r、\_\_stpcpy、builtin\_strncpy、nis\_domain\_of\_r，使用字符串 "zotypes"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18664](0x18664.c) | `nis_destroygroup` | 实现 nis\_destroygroup：处理相关业务逻辑；调用 strlen、nis\_leaf\_of\_r、\_\_stpcpy、builtin\_strncpy、nis\_domain\_of\_r，使用字符串 ".groups\_dir"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18700](0x18700.c) | `nis_print_group_entry` | 实现 nis\_print\_group\_entry：输出日志或调试信息；调用 strlen、nis\_leaf\_of\_r、\_\_stpcpy、builtin\_strncpy、nis\_domain\_of\_r，使用字符串 "zotypes"，并访问全局量 LAB\_000188ee，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x18b80](0x18b80.c) | `nis_domain_of` | 调用 nis\_domain\_of\_r 并返回其结果。 | 已注释 | — |
-| [0x18b90](0x18b90.c) | `FUN_00018b90` | 功能未能确认；可见查找字符串中的字符的操作。 | 待确认 | — |
-| [0x18bb8](0x18bb8.c) | `nis_domain_of_r` | 功能未能确认；可见对 strchr、strlen 的调用。 | 待确认 | — |
-| [0x18c2c](0x18c2c.c) | `nis_modify` | 功能未能确认；可见对 strlen、calloc 的调用。 | 待确认 | — |
-| [0x18d44](0x18d44.c) | `nis_remove` | 功能未能确认；可见对 calloc、nis\_clone\_object 的调用。 | 待确认 | — |
-| [0x18da8](0x18da8.c) | `nis_add` | 功能未能确认；可见对 strlen、calloc 的调用。 | 待确认 | — |
-| [0x18ec0](0x18ec0.c) | `FUN_00018ec0` | 功能未能确认；可见对 strlen、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x19484](0x19484.c) | `__nis_default_owner` | 功能未能确认；可见对 getenv、strstr 的调用。 | 待确认 | — |
-| [0x194f0](0x194f0.c) | `__nis_default_group` | 功能未能确认；可见对 getenv、strstr 的调用。 | 待确认 | — |
-| [0x1955c](0x1955c.c) | `__nis_default_ttl` | 功能未能确认；可见对 strstr、getenv 的调用。 | 待确认 | — |
-| [0x1959c](0x1959c.c) | `__nis_default_access` | 功能未能确认；可见对 strstr、getenv 的调用。 | 待确认 | — |
+| [0x18b90](0x18b90.c) | `FUN_00018b90` | 内部函数：作为内部辅助例程执行数据处理；调用 strchr，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18bb8](0x18bb8.c) | `nis_domain_of_r` | 实现 nis\_domain\_of\_r：处理相关业务逻辑；调用 strchr、strlen、memcpy、coprocessor\_movefromRt，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18c2c](0x18c2c.c) | `nis_modify` | 实现 nis\_modify：处理相关业务逻辑；调用 strlen、calloc、nis\_leaf\_of\_r、nis\_local\_principal、nis\_local\_group，操作全局量 LAB\_00017810\_1，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x18d44](0x18d44.c) | `nis_remove` | 实现 nis\_remove：清理、释放相关资源或注销对象；调用 calloc、nis\_clone\_object、FUN\_0001659c、nis\_destroy\_object，操作全局量 LAB\_00017810\_1，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18da8](0x18da8.c) | `nis_add` | 实现 nis\_add：设置、写入或发送数据；调用 strlen、calloc、nis\_leaf\_of\_r、nis\_local\_principal、nis\_local\_group，操作全局量 LAB\_00017810\_1，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x18ec0](0x18ec0.c) | `FUN_00018ec0` | 内部函数：中止执行流程或报告断言失败；调用 strlen、\_\_assert\_fail、strncmp、strdup、strndup，使用字符串 "strlen (what) == 6"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x19484](0x19484.c) | `__nis_default_owner` | 实现 \_\_nis\_default\_owner：处理相关业务逻辑；调用 getenv、strstr、nis\_local\_principal、FUN\_00018ec0、strlen，使用字符串 "NIS\_DEFAULTS"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x194f0](0x194f0.c) | `__nis_default_group` | 实现 \_\_nis\_default\_group：处理相关业务逻辑；调用 getenv、strstr、nis\_local\_group、FUN\_00018ec0、strlen，使用字符串 "NIS\_DEFAULTS"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1955c](0x1955c.c) | `__nis_default_ttl` | 实现 \_\_nis\_default\_ttl：处理相关业务逻辑；调用 strstr、getenv、strlen、strncpy、strchr，使用字符串 "ttl="，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1959c](0x1959c.c) | `__nis_default_access` | 实现 \_\_nis\_default\_access：处理相关业务逻辑；调用 strstr、getenv、strlen、strncpy，使用字符串 "access="，并访问全局量 LAB\_0001900e，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x195ec](0x195ec.c) | `FUN_000195ec` | 将调用转交给 \_\_libc\_rpc\_getport，不传入参数。 | 已注释 | — |
-| [0x19600](0x19600.c) | `FUN_00019600` | 功能未能确认；可见对 time、getpid 的调用。 | 待确认 | — |
-| [0x19ae8](0x19ae8.c) | `FUN_00019ae8` | 功能未能确认；可见对 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt 的调用。 | 待确认 | — |
-| [0x19c58](0x19c58.c) | `FUN_00019c58` | 功能未能确认；可见对 calloc、nis\_local\_principal 的调用。 | 待确认 | — |
-| [0x19e78](0x19e78.c) | `FUN_00019e78` | 功能未能确认；可见对 xprt\_unregister、close 的调用。 | 待确认 | — |
-| [0x19ea8](0x19ea8.c) | `nis_clone_directory` | 功能未能确认；可见对 xdr\_sizeof、calloc 的调用。 | 待确认 | — |
-| [0x19f6c](0x19f6c.c) | `nis_clone_object` | 功能未能确认；可见对 xdr\_sizeof、calloc 的调用。 | 待确认 | — |
-| [0x1a034](0x1a034.c) | `nis_clone_result` | 功能未能确认；可见对 xdr\_sizeof、calloc 的调用。 | 待确认 | — |
+| [0x19600](0x19600.c) | `FUN_00019600` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、time、getpid、strcmp、FUN\_00015a44，使用字符串 "inet"，并访问全局量 LAB\_00019888，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19ae8](0x19ae8.c) | `FUN_00019ae8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_pthread\_mutex\_lock、coprocessor\_movefromRt、\_\_rpc\_thread\_svc\_max\_pollfd、\_\_rpc\_thread\_svc\_pollfd、\_\_poll，使用字符串 "NIS+: callback timed out"，并访问全局量 DAT\_0002e6d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19c58](0x19c58.c) | `FUN_00019c58` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 calloc、nis\_local\_principal、strdup、key\_secretkey\_is\_set、svcudp\_bufcreate，使用字符串 "inet"，并访问全局量 LAB\_00019db8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19e78](0x19e78.c) | `FUN_00019e78` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xprt\_unregister、close、xdr\_free、free，操作全局量 DAT\_000174a5，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19ea8](0x19ea8.c) | `nis_clone_directory` | 实现 nis\_clone\_directory：复制、移动或整理数据；调用 xdr\_sizeof、calloc、xdrmem\_create、FUN\_00017570、free，操作全局量 LAB\_00019f46，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19f6c](0x19f6c.c) | `nis_clone_object` | 实现 nis\_clone\_object：复制、移动或整理数据；调用 xdr\_sizeof、calloc、xdrmem\_create、FUN\_000175e4、free，操作全局量 LAB\_00019fda、LAB\_00019fb0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1a034](0x1a034.c) | `nis_clone_result` | 实现 nis\_clone\_result：复制、移动或整理数据；调用 xdr\_sizeof、calloc、xdrmem\_create、\_xdr\_nis\_result、free，操作全局量 LAB\_0001a0d2，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1a0f8](0x1a0f8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

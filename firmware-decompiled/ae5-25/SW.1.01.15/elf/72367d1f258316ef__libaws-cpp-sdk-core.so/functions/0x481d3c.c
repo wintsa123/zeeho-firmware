@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：用给定 blob 的缓冲区与容量初始化 stuffer，清零读写及高水位游标并清除状态标志
 // 名称：FUN_00481d3c
 // 地址：0x481d3c
 // 组件：libaws-cpp-sdk-core.so

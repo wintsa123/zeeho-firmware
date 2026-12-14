@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real 的调用。
+// 功能：实现 afc_file_lock：执行同步、等待或加解锁操作；调用 FUN_0001aee0、debug_info_real、FUN_0001af10、FUN_0001b044、FUN_0001b3ec，使用字符串 "afc_file_lock"，根据条件分支处理，返回处理结果。
 // 名称：afc_file_lock
 // 地址：0x1bcb0
 // 组件：libimobiledevice.so

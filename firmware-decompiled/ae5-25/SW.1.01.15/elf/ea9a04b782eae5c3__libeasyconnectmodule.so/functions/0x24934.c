@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：以级别 3 和 [EasyConnectModule] 标签调用底层日志函数输出 EasyConnect 模块的格式化日志。
 // 名称：logprint
 // 地址：0x24934
 // 组件：libeasyconnectmodule.so

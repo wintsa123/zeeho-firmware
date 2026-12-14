@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netif_tx_wake_queue 的调用。
+// 功能：实现 _rtw_mi_netif_wake_queue：处理相关业务逻辑；调用 netif_tx_wake_queue，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_rtw_mi_netif_wake_queue
 // 地址：0x3c1ba
 // 组件：8733bs.ko

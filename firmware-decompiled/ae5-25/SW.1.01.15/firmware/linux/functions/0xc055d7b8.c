@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__tasklet_schedule 的调用。
+// 功能：设置键盘 LED 状态：在中断保护下更新当前 VC 的 LED 位并调度键盘 LED 后台 tasklet。
 // 名称：setledstate
 // 地址：0xc055d7b8
 // 组件：Linux

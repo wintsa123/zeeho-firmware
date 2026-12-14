@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：调用 s2n_pkey_decrypt 用连接私钥解密输入缓冲，并把调用结果布尔值记入标志位
 // 名称：FUN_00492b8c
 // 地址：0x492b8c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 BTCall_init：初始化、分配或创建对象并建立所需关联；调用 __android_log_print，使用字符串 "init "，返回处理结果。
 // 名称：BTCall_init
 // 地址：0x3e8b4
 // 组件：libbluetooth_service.so

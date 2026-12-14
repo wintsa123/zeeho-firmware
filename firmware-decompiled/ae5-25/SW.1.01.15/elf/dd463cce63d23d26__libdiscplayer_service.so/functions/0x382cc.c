@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetDiStructure、__android_log_print 的调用。
+// 功能：实现 VCD_PowerOffResume：处理相关业务逻辑；调用 spdiscplayer::DiscPlayer::VCD_PowerOffResume、GetDiStructure、__android_log_print、VCD_IF_PowerOffResume，使用字符串 "DiscPlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：VCD_PowerOffResume
 // 地址：0x382cc
 // 组件：libdiscplayer_service.so

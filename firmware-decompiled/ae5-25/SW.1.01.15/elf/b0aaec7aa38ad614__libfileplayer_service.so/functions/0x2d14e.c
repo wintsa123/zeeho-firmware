@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 Set_SecondarySTCPE：设置、写入或发送数据；调用 spfileplayer::FilePlayer::Set_SecondarySTCPE，操作全局量 LAB_000234f4，返回处理结果。
 // 名称：Set_SecondarySTCPE
 // 地址：0x2d14e
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理 ATE 任意蓝牙设备测试结果：状态字为 3 时清零、发出测试结果信号，随后打印连接信息、延时断开蓝牙连接、退出 ATE 模式并解除绑定。
 // 名称：ate_resTestBtDeviceAny
 // 地址：0x2d2bc
 // 组件：libdashclustormodule.so

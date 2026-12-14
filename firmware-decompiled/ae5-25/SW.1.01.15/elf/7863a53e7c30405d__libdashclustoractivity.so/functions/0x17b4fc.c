@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：QRinput_Struct_appendInput：把非拆分的 QRinput 追加到结构化输入链表中，分配 8 字节节点并返回新 size；若该输入已拆分为多段(errno=22)返回 -1。
 // 名称：QRinput_Struct_appendInput
 // 地址：0x17b4fc
 // 组件：libdashclustoractivity.so

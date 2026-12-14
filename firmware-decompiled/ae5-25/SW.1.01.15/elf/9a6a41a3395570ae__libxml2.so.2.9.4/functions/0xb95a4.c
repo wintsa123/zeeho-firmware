@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vsnprintf、FUN_000b951c，使用字符串 "xmlTextWriterVSprintf : out of memory! "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000b95a4
 // 地址：0xb95a4
 // 组件：libxml2.so.2.9.4

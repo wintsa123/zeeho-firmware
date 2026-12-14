@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_loop_thread_is_callers_thread 的调用。
+// 功能：销毁事件循环对象并释放其本地资源
 // 名称：aws_event_loop_destroy
 // 地址：0x458cb0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 功能：实现 hidd_unregister：清理、释放相关资源或注销对象；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc、CsrSchedMessagePut，使用字符串 "%s"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：hidd_unregister
 // 地址：0x104410
 // 组件：libGbtsTask.so

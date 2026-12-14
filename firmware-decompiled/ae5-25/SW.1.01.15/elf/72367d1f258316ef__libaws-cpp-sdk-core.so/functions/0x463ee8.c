@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_socket_get_error 的调用。
+// 功能：连接活动回调：处理可读写事件并检测连接超时或错误
 // 名称：FUN_00463ee8
 // 地址：0x463ee8
 // 组件：libaws-cpp-sdk-core.so

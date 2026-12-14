@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat、NAN 的调用。
+// 功能：实现 av_bmg_get：查询、读取或获取所需数据；调用 VectorUnsignedToFloat、NAN、log、SQRT，包含循环遍历，读写参数对象字段。
 // 名称：av_bmg_get
 // 地址：0x22508
 // 组件：libavutil.so.54.15.100

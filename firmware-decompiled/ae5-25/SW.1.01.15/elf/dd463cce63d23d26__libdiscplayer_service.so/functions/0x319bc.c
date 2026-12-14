@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 DVD_Set_MenuDescriptionLanguageCode：设置、写入或发送数据；调用 BpDiscPlayer::DVD_Set_MenuDescriptionLanguageCode、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlay…
 // 名称：DVD_Set_MenuDescriptionLanguageCode
 // 地址：0x319bc
 // 组件：libdiscplayer_service.so

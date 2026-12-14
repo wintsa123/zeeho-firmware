@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_disk_get、scsi_block_when_processing_errors 的调用。
+// 功能：打开 sd 块设备：获取磁盘引用，检查设备状态与介质是否存在，处理可移动介质变化、写保护与独占打开限制，并更新打开计数。
 // 名称：sd_open
 // 地址：0xc05a08a0
 // 组件：Linux

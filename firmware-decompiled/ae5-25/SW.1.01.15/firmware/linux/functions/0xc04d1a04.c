@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_destroy、kfree 的调用。
+// 功能：释放 devpts 超级块：取出 devpts_sb_info，销毁索引 ida、释放选项字符串和私有数据，再调用 kill_litter_super。
 // 名称：devpts_kill_sb
 // 地址：0xc04d1a04
 // 组件：Linux

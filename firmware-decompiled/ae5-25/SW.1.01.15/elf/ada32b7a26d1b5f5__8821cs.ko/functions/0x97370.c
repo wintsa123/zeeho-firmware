@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_hal_fill_h2c_cmd 的调用。
+// 功能：实现 rtw_hal_set_FwRsvdPage_cmd：设置、写入或发送数据；调用 printk、rtw_hal_fill_h2c_cmd，使用字符串 "%s%sRTW: RsvdPageLoc: ProbeRsp=%d PsPoll=%d N…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_set_FwRsvdPage_cmd
 // 地址：0x97370
 // 组件：8821cs.ko

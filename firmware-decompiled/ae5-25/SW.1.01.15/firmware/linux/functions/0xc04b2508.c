@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bio_alloc_bioset 的调用。
+// 功能：将 buffer_head 提交为 bio 的底层函数：校验缓冲区已 uptodate/映射且未锁定，填充 bio 的扇区、设备、页面与结束回调 0xc04af8cd，处理同步/异步标志后 submit_bio
 // 名称：_submit_bh
 // 地址：0xc04b2508
 // 组件：Linux

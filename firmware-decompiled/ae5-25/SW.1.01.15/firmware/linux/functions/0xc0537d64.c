@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_1 + 4。
+// 功能：返回 scatterlist 链中的下一个表项（经 sg_chain 链接时跳转）
 // 名称：sg_next
 // 地址：0xc0537d64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 MutableRepeatedField<int>：处理相关业务逻辑；调用 google::protobuf::Reflection::MutableRepeatedField<int>，读写参数对象字段。
 // 名称：MutableRepeatedField<int>
 // 地址：0x88a84
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 direct_fastlz_compress：转换、编码或序列化数据；操作全局量 LAB_000153cc。
 // 名称：direct_fastlz_compress
 // 地址：0x173fc
 // 组件：libdirect-1.6.so.0.3.0

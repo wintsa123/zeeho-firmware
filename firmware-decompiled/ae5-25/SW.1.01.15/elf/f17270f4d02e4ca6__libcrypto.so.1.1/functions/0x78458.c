@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BF_encrypt 的调用。
+// 功能：实现 BF_ofb64_encrypt：转换、编码或序列化数据；调用 BF_encrypt，操作全局量 LAB_000784ee，根据条件分支处理，包含循环遍历。
 // 名称：BF_ofb64_encrypt
 // 地址：0x78458
 // 组件：libcrypto.so.1.1

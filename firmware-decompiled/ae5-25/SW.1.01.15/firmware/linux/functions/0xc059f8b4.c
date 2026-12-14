@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_sdev_device、__pm_runtime_suspend 的调用。
+// 功能：SCSI 设备运行时空闲回调：设置自动挂起延迟并请求 __pm_runtime_suspend，返回 -EBUSY 阻止空闲流程重入挂起。
 // 名称：scsi_runtime_idle
 // 地址：0xc059f8b4
 // 组件：Linux

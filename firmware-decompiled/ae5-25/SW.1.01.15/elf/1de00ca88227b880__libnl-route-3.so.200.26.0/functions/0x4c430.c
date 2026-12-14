@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_data、rtnl_tc_get_ops 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_tc_data、rtnl_tc_get_ops，操作全局量 DAT_00073cbc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004c430
 // 地址：0x4c430
 // 组件：libnl-route-3.so.200.26.0

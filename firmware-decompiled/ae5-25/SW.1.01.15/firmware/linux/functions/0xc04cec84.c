@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_find_and_get_ns、kernfs_rename_ns 的调用。
+// 功能：重命名 sysfs 符号链接：kernfs_find_and_get_ns 找到旧链接节点，kernfs_rename_ns 改成新名，最后 kernfs_put 释放。
 // 名称：sysfs_rename_link_ns
 // 地址：0xc04cec84
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QMetaType::destroy。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_414d7bdc、operator_delete，根据条件分支处理。
 // 名称：FUN_415a4454
 // 地址：0x415a4454
 // 组件：libQt5Core.so.5.3.2

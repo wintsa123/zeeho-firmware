@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、memchr 的调用。
+// 功能：实现 gzgets：处理相关业务逻辑；调用 FUN_4215c410、CARRY4、memchr、memcpy，操作全局量 LAB_4215c9f8、LAB_4215caa4，根据条件分支处理，包含循环遍历。
 // 名称：gzgets
 // 地址：0x4215c9b4
 // 组件：libz.so.1.2.11

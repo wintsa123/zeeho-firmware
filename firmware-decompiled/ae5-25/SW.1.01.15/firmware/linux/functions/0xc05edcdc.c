@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的分配路径（i2c_mux_alloc），调用 devm_kmalloc。
+// 功能：分配 i2c_mux_priv 及通道数组：用 devm_kmalloc 按通道数加 8 申请内存，设置父适配器、父设备、通道数与标志位。
 // 名称：i2c_mux_alloc
 // 地址：0xc05edcdc
 // 组件：Linux

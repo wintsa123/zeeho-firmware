@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unlink、driver_get_log_level 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 unlink、FUN_00019628、driver_get_log_level、fprintf、driver_send_register，使用字符串 "[GOC-E] over....%s"，并访问全局量 DAT_001316b0，根据条件分支处理。
 // 名称：FUN_00020000
 // 地址：0x20000
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、inet_ntop 的调用。
+// 功能：实现 nl_addr2str：处理相关业务逻辑；调用 snprintf、inet_ntop、strlen、strncat、FUN_0001b13c，使用字符串 "none"，并访问全局量 LAB_0001701a，按多分支选择处理路径。
 // 名称：nl_addr2str
 // 地址：0x16ff8
 // 组件：libnl-3.so.200.26.0

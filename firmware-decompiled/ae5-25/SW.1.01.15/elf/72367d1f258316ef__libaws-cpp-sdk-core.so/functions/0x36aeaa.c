@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回红黑树节点中 pair<const string,JsonView> 值域指针；const 重载返回只读指针。（const 成员重载）
 // 名称：_M_valptr
 // 地址：0x36aeaa
 // 组件：libaws-cpp-sdk-core.so

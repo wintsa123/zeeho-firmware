@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterStartAttributeNS、xmlTextWriterWriteString 的调用。
+// 功能：实现 xmlTextWriterWriteAttributeNS：设置、写入或发送数据；调用 xmlTextWriterStartAttributeNS、xmlTextWriterWriteString、xmlTextWriterEndAttribute，根据条件分支处理。
 // 名称：xmlTextWriterWriteAttributeNS
 // 地址：0x9e52a
 // 组件：libxml2.so.2.7.8

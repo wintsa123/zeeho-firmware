@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at_translated 的调用。
+// 功能：实现 dfb_primary_layer_pixelformat：处理相关业务逻辑；调用 dfb_layer_at_translated，返回处理结果。
 // 名称：dfb_primary_layer_pixelformat
 // 地址：0x54884
 // 组件：libdirectfb-1.6.so.0.3.0

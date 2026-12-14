@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CARRY4 的调用。
+// 功能：实现 BIO_read_ex：查询、读取或获取所需数据；调用 ERR_put_error、CARRY4，使用字符串 "crypto/bio/bio_lib.c"，并访问全局量 LAB_0007d02c，根据条件分支处理。
 // 名称：BIO_read_ex
 // 地址：0x7cfe0
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 operator.cast.to.basic_string_view：处理相关业务逻辑；调用 std::basic_string_view<wchar_t, std::char_traits<wchar_t> >、std::__cxx11::wstring::operator_cast_to_basic_string_view，读写参数对象字段。
 // 名称：operator.cast.to.basic_string_view
 // 地址：0x41d3ae48
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、__aeabi_atexit 的调用。
+// 功能：静态初始化：构造空的全局 QString 并注册析构，同时将 gActivityManagerImpl 置空并注册退出析构。
 // 名称：_INIT_3
 // 地址：0x41f9797c
 // 组件：libappframework.so.1.0.0

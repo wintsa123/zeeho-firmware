@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkdev_issue_discard、CARRY4 的调用。
+// 功能：执行延迟 swap cluster 丢弃：循环取 discard_clusters 队首 cluster，暂放锁后调用 discard_swap_cluster 对其槽位发 discard 请求，再加锁把 cluster 移回 free_clusters。
 // 名称：swap_do_scheduled_discard
 // 地址：0xc04876f0
 // 组件：Linux

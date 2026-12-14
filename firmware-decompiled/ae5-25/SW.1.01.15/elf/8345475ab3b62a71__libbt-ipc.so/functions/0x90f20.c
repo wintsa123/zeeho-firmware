@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_ResetResample48khzTo8khz、WebRtcVad_set_mode_core 的调用。
+// 功能：初始化 VAD 实例内部状态：清除特征/历史缓存、重置重采样器、写入默认阈值并设为 mode 0。
 // 名称：WebRtcVad_InitCore
 // 地址：0x90f20
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_inode_fast、out_of_line_wait_on_bit 的调用。
+// 功能：按 (sb, ino) 查找 inode：find_inode_fast 快查，命中正在 I_NEW 的 inode 时等待其初始化完成后重查，找不到或失败返回 NULL。
 // 名称：ilookup
 // 地址：0xc04a3254
 // 组件：Linux

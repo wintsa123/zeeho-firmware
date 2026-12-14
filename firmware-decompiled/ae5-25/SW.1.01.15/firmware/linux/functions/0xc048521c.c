@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、warn_slowpath_null 的调用。
+// 功能：从 memblock_type 删除指定下标的 region：memmove 后续项前移、减少 cnt 和 total_size，若删空则重置为单个空区域并校验 total_size；供 memblock_remove_range 使用。
 // 名称：memblock_remove_region
 // 地址：0xc048521c
 // 组件：Linux

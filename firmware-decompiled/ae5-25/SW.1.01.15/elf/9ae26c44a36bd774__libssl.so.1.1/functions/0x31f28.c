@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcasecmp、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcasecmp、strcmp、EC_curve_nist2nid、OBJ_sn2nid、EC_KEY_new_by_curve_name，使用字符串 "+automatic"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00031f28
 // 地址：0x31f28
 // 组件：libssl.so.1.1

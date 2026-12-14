@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、get 的调用。
+// 功能：返回 Array<JsonValue> 指定下标的元素引用；const 重载返回只读引用。（参数：unsigned int）
 // 名称：GetItem
 // 地址：0x36a520
 // 组件：libaws-cpp-sdk-core.so

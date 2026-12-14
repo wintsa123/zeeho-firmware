@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_send_h2c 的调用。
+// 功能：实现 rtl8733b_req_txrpt_cmd：处理相关业务逻辑；调用 rtw_halmac_send_h2c，读写参数对象字段。
 // 名称：rtl8733b_req_txrpt_cmd
 // 地址：0xad7b8
 // 组件：8733bs.ko

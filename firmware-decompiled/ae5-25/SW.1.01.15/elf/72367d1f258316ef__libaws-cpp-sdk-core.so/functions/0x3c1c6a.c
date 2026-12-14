@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为 Aws::Utils::Crypto::Sha256 创建 shared_ptr 控制块并构造 SHA-256 哈希对象，用于摘要计算。
 // 名称：allocate_shared<Aws::Utils::Crypto::Sha256,std::allocator<Aws::Utils::Crypto::Sha256>>
 // 地址：0x3c1c6a
 // 组件：libaws-cpp-sdk-core.so

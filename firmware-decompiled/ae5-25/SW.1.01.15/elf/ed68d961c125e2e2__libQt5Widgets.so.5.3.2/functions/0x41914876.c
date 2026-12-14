@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zoomIn 的调用。
+// 功能：实现 zoomOut：处理相关业务逻辑；调用 QPlainTextEdit::zoomOut、zoomIn，返回处理结果。
 // 名称：zoomOut
 // 地址：0x41914876
 // 组件：libQt5Widgets.so.5.3.2

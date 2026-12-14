@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupSystemVer::clickedSlot：打印退出系统信息日志并关闭当前界面。
 // 名称：clickedSlot
 // 地址：0x890a8
 // 组件：libsetupviews.so.1.0.0

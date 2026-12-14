@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、get 的调用。
+// 功能：Array<Document>::GetItem(unsigned int)：断言下标合法后返回可写的 Document 元素引用，按每个元素 0x20 字节定位。
 // 名称：GetItem
 // 地址：0x3480d8
 // 组件：libaws-cpp-sdk-core.so

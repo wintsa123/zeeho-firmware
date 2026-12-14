@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 std::__cxx11::ostringstream::ostringstream、Json::Value::resolveReference、__assert_fail、str、c_str，使用字符串 "in Json::Value::resolveReference(): requires …"，并访问全局量 LAB_001be5ac，根据条件分支处理。
 // 名称：FUN_001be4b0
 // 地址：0x1be4b0
 // 组件：libalibabacloud-oss-cpp-sdk.so

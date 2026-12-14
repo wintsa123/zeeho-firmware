@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、IsSpace 的调用。
+// 功能：跳过逗号后的空白字符并返回下一个字段起始位置。
 // 名称：SkipComma
 // 地址：0xba324
 // 组件：libtesting-resources.so

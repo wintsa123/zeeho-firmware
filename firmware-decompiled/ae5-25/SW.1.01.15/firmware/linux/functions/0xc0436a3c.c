@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __calc_delta 的调用。
+// 功能：计算指定调度实体在 cfs_rq 上的时间片：根据队列任务数、se 权重占 cfs_rq 总权重的比例以及 sched_latency/sched_min_granularity 计算可供运行的时间。
 // 名称：sched_slice
 // 地址：0xc0436a3c
 // 组件：Linux

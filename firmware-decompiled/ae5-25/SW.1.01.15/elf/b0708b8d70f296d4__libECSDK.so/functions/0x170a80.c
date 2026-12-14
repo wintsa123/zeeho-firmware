@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、pthread_create 的调用。
+// 功能：实现 handler_start：初始化、分配或创建对象并建立所需关联；调用 ecLog、pthread_mutex_lock、pthread_create、pthread_attr_init、pthread_attr_setdetachstate，使用字符串 "INFO"，并访问全局量 DAT_0029ecec，根据条件分支处理。
 // 名称：handler_start
 // 地址：0x170a80
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rtw_regsty_init_rx_ampdu_sz_limit：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_0017fcf0、DAT_0017fd00，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_regsty_init_rx_ampdu_sz_limit
 // 地址：0x6a342
 // 组件：8821cs.ko

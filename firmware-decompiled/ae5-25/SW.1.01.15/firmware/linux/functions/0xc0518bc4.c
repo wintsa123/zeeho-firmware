@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、bvec_free_part_0 的调用。
+// 功能：按扇区数拆分 bio：排除非正拆分或拆分长度超过原 bio 的情况，按 bio 类型选择克隆方式，设置新 bio 长度为拆分扇区数乘 512，把原 bio 前进相同字节数并返回新 bio。
 // 名称：bio_split
 // 地址：0xc0518bc4
 // 组件：Linux

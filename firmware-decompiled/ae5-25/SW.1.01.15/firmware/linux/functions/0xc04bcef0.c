@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_trylock、software_udf 的调用。
+// 功能：迁移 AIO 环页：从页面 mapping 的 host 取 kioctx（+0x40），mutex_trylock(ctx+0x88) 失败返回 -EAGAIN；校验旧页在环页数组（ctx+0x58，元素数 ctx+0x5c）中的槽位一致，否则 -EINVAL；增加新页引用后 migrate_page_move_mapping，成功则关中断 migrate_page_copy 复制内容并原子替换环页数组槽位、递减旧页引用（归零 __put_page）；映射迁移失败时递减新页引用并返回错误
 // 名称：aio_migratepage
 // 地址：0xc04bcef0
 // 组件：Linux

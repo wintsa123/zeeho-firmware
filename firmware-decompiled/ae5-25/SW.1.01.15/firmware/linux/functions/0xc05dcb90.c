@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、ncm_do_notify 的调用。
+// 功能：NCM 设备打开：打印 ncm_open 日志，置连接标志 +0xc0=1，把通知状态置为 2，并调用 ncm_do_notify 发送连接通知。
 // 名称：ncm_open
 // 地址：0xc05dcb90
 // 组件：Linux

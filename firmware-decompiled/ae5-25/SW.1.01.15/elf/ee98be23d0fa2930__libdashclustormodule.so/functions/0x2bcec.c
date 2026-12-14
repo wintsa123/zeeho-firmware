@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromStdString、QMessageLogger::debug 的调用。
+// 功能：保存收到的 960 蓝牙设备名到 this+0x468（std::string）与 this+0x488（QString）。
 // 名称：dashclutorModule_recBtDeviceName960
 // 地址：0x2bcec
 // 组件：libdashclustormodule.so

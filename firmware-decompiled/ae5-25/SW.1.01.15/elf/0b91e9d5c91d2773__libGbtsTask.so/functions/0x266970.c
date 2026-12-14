@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存、分配内存的操作。
+// 功能：实现 dm_sm_handle_init_req：解析输入并执行相应处理流程；调用 CsrPmemFree、CsrPmemAlloc、memset、__stack_chk_fail、FUN_002663c4，操作全局量 DAT_0047f398，根据条件分支处理，包含循环遍历。
 // 名称：dm_sm_handle_init_req
 // 地址：0x266970
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 on_each_cpu、timerfd_clock_was_set 的调用。
+// 功能：系统时间被修改后的通知：在所有 CPU 上触发时钟事件重评并通知 timerfd
 // 名称：clock_was_set
 // 地址：0xc04452a8
 // 组件：Linux

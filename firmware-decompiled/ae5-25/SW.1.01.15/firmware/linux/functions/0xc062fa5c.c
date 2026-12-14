@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_get_first、neigh_get_next 的调用。
+// 功能：邻居 netlink 遍历的 next 回调：先继续普通邻居哈希遍历，普通表耗完后切换到 proxy neighbour 表，遍历结束返回 NULL 并递增位置。
 // 名称：neigh_seq_next
 // 地址：0xc062fa5c
 // 组件：Linux

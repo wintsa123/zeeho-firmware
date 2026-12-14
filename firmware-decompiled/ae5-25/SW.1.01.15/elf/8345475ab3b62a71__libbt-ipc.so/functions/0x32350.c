@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、mem_is_zero 的调用。
+// 功能：把 NVM 数据库重置为出厂默认内容（版本号、日期、FSC-CARKIT 配置项、支持的 profiles 等）并回写两个数据库页。
 // 名称：FUN_00032350
 // 地址：0x32350
 // 组件：libbt-ipc.so

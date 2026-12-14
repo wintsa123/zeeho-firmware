@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、CodeLocation 的调用。
+// 功能：析构含 CodeLocation 与 string 成员的测试派生类对象。
 // 名称：FUN_000b9072
 // 地址：0xb9072
 // 组件：libtesting-resources.so

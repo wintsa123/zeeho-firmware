@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fxstat、getsockopt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __fxstat、getsockopt、__errno_location，操作全局量 LAB_00034496、LAB_0003445c，根据条件分支处理，返回处理结果。
 // 名称：FUN_00034430
 // 地址：0x34430
 // 组件：dbus-daemon

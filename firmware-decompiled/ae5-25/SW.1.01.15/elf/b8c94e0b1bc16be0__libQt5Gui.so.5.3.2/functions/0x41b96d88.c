@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::isEmpty、QPainterPath::QPainterPath 的调用。
+// 功能：实现 intersect：处理相关业务逻辑；调用 QPathClipper::intersect、QPainterPath::isEmpty、QPainterPath::QPainterPath、QPainterPath::elementCount、QPainterPath::elementAt，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：intersect
 // 地址：0x41b96d88
 // 组件：libQt5Gui.so.5.3.2

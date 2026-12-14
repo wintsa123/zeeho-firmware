@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：AWS sresolveHMAC102；入参 无显式参数，主要调用 aws_logger_get，返回单字节标志/状态（日志/常量 "found static libcrypto 1.0.2 HMAC symbols"）。
 // 名称：s_resolve_hmac_102
 // 地址：0x545ee4
 // 组件：libaws-cpp-sdk-core.so

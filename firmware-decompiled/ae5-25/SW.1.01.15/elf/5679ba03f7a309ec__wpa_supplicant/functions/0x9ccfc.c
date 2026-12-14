@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memset、FUN_0009cc68、FUN_0009cbdc、FUN_0009165c、free，使用字符串 "Failed to request a scan of neighboring BSSes…"，并访问全局量 LAB_0009c796_1，根据条件分支处理。
 // 名称：FUN_0009ccfc
 // 地址：0x9ccfc
 // 组件：wpa_supplicant

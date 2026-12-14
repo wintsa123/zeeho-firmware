@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 _gfortran_specific__sign_i8：转换、编码或序列化数据；调用 CARRY4，读写参数对象字段，返回处理结果。
 // 名称：_gfortran_specific__sign_i8
 // 地址：0xa565c
 // 组件：libgfortran.so.5.0.0

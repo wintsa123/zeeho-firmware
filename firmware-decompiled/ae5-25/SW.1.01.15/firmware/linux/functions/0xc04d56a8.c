@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、kill_litter_super 的调用。
+// 功能：释放 ramfs 超级块：释放挂载选项字符串并 kill_litter_super 释放 inode/dentry。
 // 名称：ramfs_kill_sb
 // 地址：0xc04d56a8
 // 组件：Linux

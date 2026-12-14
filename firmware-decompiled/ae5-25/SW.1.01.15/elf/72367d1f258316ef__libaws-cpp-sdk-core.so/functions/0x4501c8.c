@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_connection_is_client 的调用。
+// 功能：激活 HTTP 流：校验流、连接及客户端角色后调用流虚表的激活函数
 // 名称：aws_http_stream_activate
 // 地址：0x4501c8
 // 组件：libaws-cpp-sdk-core.so

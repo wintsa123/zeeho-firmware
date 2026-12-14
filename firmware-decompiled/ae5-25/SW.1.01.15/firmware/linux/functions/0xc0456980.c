@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 css_clear_dir、disableIRQinterrupts 的调用。
+// 功能：终止 css：标记 CSS_DYING，调用 css_clear_dir 清目录，必要时增加父 css 引用，再对 css 的 percpu_ref 执行 kill_and_confirm。
 // 名称：kill_css
 // 地址：0xc0456980
 // 组件：Linux

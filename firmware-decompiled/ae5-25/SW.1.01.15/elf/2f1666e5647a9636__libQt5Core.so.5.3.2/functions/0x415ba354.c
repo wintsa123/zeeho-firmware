@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、QString::arg 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 __errno_location、FUN_415baaec、QString::arg、FUN_414d7bdc，使用字符串 "%1: permission denied"，并访问全局量 LAB_415ba3e4，根据条件分支处理。
 // 名称：FUN_415ba354
 // 地址：0x415ba354
 // 组件：libQt5Core.so.5.3.2

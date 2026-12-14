@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close_pdeo 的调用。
+// 功能：proc_reg_release：proc 文件 release 回调；遍历 pde+0x4c 的打开者链表，找到与当前 file 匹配的 pde_opener 后调用 close_pdeo 执行 fops->release 并释放记录。
 // 名称：proc_reg_release
 // 地址：0xc04c3bf0
 // 组件：Linux

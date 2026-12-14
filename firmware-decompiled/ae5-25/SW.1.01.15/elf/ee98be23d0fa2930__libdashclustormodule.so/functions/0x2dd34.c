@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 m_signal_bleTireFrontLost、SUB41 的调用。
+// 功能：前轮信号丢失处理：置状态字为 1，发出 m_signal_bleTireFrontLost 并记录状态日志。
 // 名称：dashclutorModule_getBleTireFrontLost
 // 地址：0x2dd34
 // 组件：libdashclustormodule.so

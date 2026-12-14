@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、SBORROW4 的调用。
+// 功能：HTB 出队主循环：取当前时间更新等待树与 throttle 状态，按活跃优先级位图经 htb_lookup_leaf 找叶子类并调用子 qdisc->dequeue，取包后按层级扣减令牌、更新类统计与速率估计，必要时 htb_change_class_mode/htb_add_to_wait_tree 并按需 qdisc_watchdog_schedule_ns 重新调度。
 // 名称：htb_dequeue
 // 地址：0xc06432e8
 // 组件：Linux

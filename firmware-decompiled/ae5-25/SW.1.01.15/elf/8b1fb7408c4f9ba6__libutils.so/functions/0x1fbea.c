@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 operator>：处理相关业务逻辑；调用 android::CallStack::TEMPNAMEPLACEHOLDERVALUE、memcmp，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：operator>
 // 地址：0x1fbea
 // 组件：libutils.so

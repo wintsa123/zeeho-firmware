@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询麦克风是否处于静音状态，返回布尔值。
 // 名称：BTPhoneIMPL_isMicMute
 // 地址：0x3e7b4
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询指定设备的蓝牙服务 UUID 列表写入 param_2。
 // 名称：BTIMPL_GetDeviceUuid
 // 地址：0x3cb00
 // 组件：libbluetoothmodule.so

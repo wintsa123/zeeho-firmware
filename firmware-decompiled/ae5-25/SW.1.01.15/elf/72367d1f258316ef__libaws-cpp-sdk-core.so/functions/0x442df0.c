@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：处理 PUSH_PROMISE：校验帧可接收后，因未完整支持 PUSH_PROMISE 而自动拒绝承诺流，记录日志并以错误码 7 发送 RST_STREAM 关闭保留流
 // 名称：aws_h2_stream_on_decoder_push_promise
 // 地址：0x442df0
 // 组件：libaws-cpp-sdk-core.so

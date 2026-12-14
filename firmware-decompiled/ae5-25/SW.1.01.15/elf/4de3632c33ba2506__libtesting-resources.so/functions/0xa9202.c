@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、std::__cxx11::string::empty 的调用。
+// 功能：EqFailure：生成相等断言失败消息，含两个表达式、对比值、可选忽略大小写及逐行统一 diff。
 // 名称：EqFailure
 // 地址：0xa9202
 // 组件：libtesting-resources.so

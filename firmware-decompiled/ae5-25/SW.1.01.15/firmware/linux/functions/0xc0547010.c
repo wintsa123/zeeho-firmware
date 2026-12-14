@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：把 GPIO 设为原始输出（带合法性检查的包装）：desc 为空返回 NULL；IS_ERR 返回原错误并 printk；desc->chip 为空打印并返回 -EINVAL；芯片已移除 dev_warn 后返回 0；否则调用 _gpiod_direction_output_raw(desc, value) 并返回其结果。
 // 名称：gpiod_direction_output_raw
 // 地址：0xc0547010
 // 组件：Linux

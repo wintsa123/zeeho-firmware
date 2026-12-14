@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：根据接收路径和路由 MTU 初始化接收端 MSS 缓存值。
 // 名称：tcp_initialize_rcv_mss
 // 地址：0xc065f580
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<AlibabaCloud::OSS::DeleteMarkerSummary_const*,AlibabaCloud::OSS::DeleteMarkerS…：复制、移动或整理数据；对传入参数执行基本运算并返回结果。
 // 名称：uninitialized_copy<AlibabaCloud::OSS::DeleteMarkerSummary_const*,AlibabaCloud::OSS::DeleteMarkerSummary*>
 // 地址：0x2005ca
 // 组件：libalibabacloud-oss-cpp-sdk.so

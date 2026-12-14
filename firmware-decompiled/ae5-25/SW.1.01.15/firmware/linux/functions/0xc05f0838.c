@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：按 CPU 号获取 policy 并增加引用计数，若 policy 已注销则打印告警并返回 NULL。
 // 名称：cpufreq_cpu_get
 // 地址：0xc05f0838
 // 组件：Linux

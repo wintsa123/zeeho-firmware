@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_del_file、kfree 的调用。
+// 功能：按对象类型删除对象：文件走 yaffs_del_file，符号链接释放别名后通用删除，目录检查为空后删除，硬链接摘除链接节点后通用删除，其他类型调用 yaffs_generic_obj_del，未知类型返回 -1。
 // 名称：yaffs_del_obj
 // 地址：0xc04f46fc
 // 组件：Linux

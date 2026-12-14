@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00037a90。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00037a90，使用字符串 "DPP: TCP socket %d ready for TX"。
 // 名称：FUN_00037dbc
 // 地址：0x37dbc
 // 组件：wpa_supplicant

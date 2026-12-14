@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_is_valid、aws_fatal_assert 的调用。
+// 功能：从优先队列指定下标移除元素：读取该项到输出，若不在末尾则与末项交换并弹出末项，清理末项反向索引后修复该位置堆序
 // 名称：FUN_0057a1f4
 // 地址：0x57a1f4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：上键长按处理：置标志并按界面查询结果当前页签，清除 TRIP1 或 TRIP2 小计里程。
 // 名称：button_long_click_up
 // 地址：0x6b354
 // 组件：libcfeasyconnect.so

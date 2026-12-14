@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、big_endian_read_16 的调用。
+// 功能：SDP 客户端 L2CAP 事件处理：管理连接建立、发送查询 PDU、接收并流式解析响应、完成/断开及重试调度。
 // 名称：sdp_client_packet_handler
 // 地址：0x63098
 // 组件：libbt-ipc.so

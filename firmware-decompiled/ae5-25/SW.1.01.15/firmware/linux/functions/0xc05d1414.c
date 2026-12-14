@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtou8 的调用。
+// 功能：configfs 写配置描述符 bmAttributes：解析 u8，要求 bit7 置位且低 5 位为 0（仅允许 0x80/0xA0/0xC0 等），合法则写入配置描述符偏移 0xbe。
 // 名称：gadget_config_desc_bmAttributes_store
 // 地址：0xc05d1414
 // 组件：Linux

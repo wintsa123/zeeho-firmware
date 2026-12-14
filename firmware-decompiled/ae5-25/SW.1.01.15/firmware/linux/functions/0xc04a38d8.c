@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __atime_needs_update、__sb_start_write 的调用。
+// 功能：更新 inode 访问时间：先用 __atime_needs_update 判断，再取 sb 写锁与 mnt 写计数，current_time 生成新 atime 并标记 inode 脏，最后释放写权限。
 // 名称：touch_atime
 // 地址：0xc04a38d8
 // 组件：Linux

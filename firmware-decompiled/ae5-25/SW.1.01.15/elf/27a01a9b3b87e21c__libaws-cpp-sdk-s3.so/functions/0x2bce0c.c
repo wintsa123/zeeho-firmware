@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 MakeUnique<std::thread,std::thread>：处理相关业务逻辑；调用 Aws::Deleter<std::thread> > Aws::MakeUnique<std::thread, std::thread>、Aws::MakeUnique<std::thread,std::thread>、std::forward<std::thread>、New<std::thread,std::thread>、Aws::Deleter<std::thread>>::unique_ptr<A…
 // 名称：MakeUnique<std::thread,std::thread>
 // 地址：0x2bce0c
 // 组件：libaws-cpp-sdk-s3.so

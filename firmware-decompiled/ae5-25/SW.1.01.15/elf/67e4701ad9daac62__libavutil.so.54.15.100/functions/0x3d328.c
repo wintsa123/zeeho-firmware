@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 av_get_picture_type_char：查询、读取或获取所需数据；操作全局量 DAT_00045c13，根据条件分支处理，返回处理结果。
 // 名称：av_get_picture_type_char
 // 地址：0x3d328
 // 组件：libavutil.so.54.15.100

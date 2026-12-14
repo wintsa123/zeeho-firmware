@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gap_bond_req、CsrPmemFree 的调用。
+// 功能：实现 delay_pair_handle：解析输入并执行相应处理流程；调用 gap_bond_req、__stack_chk_fail、CsrPmemFree，操作全局量 DAT_000c0524、DAT_000c0528，根据条件分支处理。
 // 名称：delay_pair_handle
 // 地址：0x220c0
 // 组件：gocsdk

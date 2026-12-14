@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::toHex 的调用。
+// 功能：disConnectedSuc，打印断开的地址日志；当 HFP 已连接且 A2DP 未连接时清除连接标志、置状态 this+0x5c=0、this+0x60=9，并发 m_signal_btphone_both_disconnect 与 m_signal_btConnectStatus。
 // 名称：disConnectedSuc
 // 地址：0x34bec
 // 组件：libdashclustormodule.so

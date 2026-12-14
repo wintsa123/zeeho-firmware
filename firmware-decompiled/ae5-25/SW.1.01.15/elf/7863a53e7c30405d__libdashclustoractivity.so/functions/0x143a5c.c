@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::sprintf 的调用。
+// 功能：小时转 12 小时制显示：根据 24 小时制小时数换算并格式化为显示用字符串。
 // 名称：GetFormatHour
 // 地址：0x143a5c
 // 组件：libdashclustoractivity.so

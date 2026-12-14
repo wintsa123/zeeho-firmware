@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count 的调用。
+// 功能：实现 operator-：处理相关业务逻辑；调用 std::chrono::TEMPNAMEPLACEHOLDERVALUE、count、std::ratio<1ll,1000000ll>>::duration<long_long,std::ratio<1ll,1ll>,void>、std::ratio<1ll,1000000ll>>::duration<long_long,void>，读写参数对象字段，返回处理结果。
 // 名称：operator-
 // 地址：0x556ae
 // 组件：libECSink.so

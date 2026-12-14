@@ -1,4 +1,4 @@
-// 功能：功能未能确认；存储卡的读取路径（mmc_ioctl_dvd_read_struct），调用 memdup_user、__memzero、kmem_cache_alloc。
+// 功能：处理 DVD_READ_STRUCT：校验并拷贝用户请求结构，分配缓冲发送 READ DVD STRUCTURE 命令，读取后复制数据到用户态并释放缓冲。
 // 名称：mmc_ioctl_dvd_read_struct
 // 地址：0xc05b6710
 // 组件：Linux

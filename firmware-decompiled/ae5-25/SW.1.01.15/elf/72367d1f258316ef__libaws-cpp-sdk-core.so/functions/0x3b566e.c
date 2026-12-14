@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cmpexch_failure_order、compare_exchange_strong 的调用。
+// 功能：对执行器状态执行强比较交换：以期望值比较并写入新状态，失败时按 __cmpexch_failure_order 计算失败内存序并回写实际值。
 // 名称：compare_exchange_strong
 // 地址：0x3b566e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：慢速查找子项：在父目录 inode 的 i_rwsem 读锁下调用 d_alloc_parallel 分配或查找 dentry，命中已初始化或无效项时分别返回或 d_invalidate 重试，结束时 __d_lookup_done 唤醒并行查找者。
 // 名称：lookup_slow
 // 地址：0xc0498b80
 // 组件：Linux

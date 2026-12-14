@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：统计块内已用 chunk 数量：遍历块位图每个字节调用 __sw_hweight8 累加置位数量并返回。
 // 名称：yaffs_count_chunk_bits
 // 地址：0xc04f9d38
 // 组件：Linux

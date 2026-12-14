@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_free、g_malloc_n 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_free、g_malloc_n、memset，操作全局量 DAT_00016f08、DAT_00016f0c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00009aa0
 // 地址：0x9aa0
 // 组件：glib-genmarshal

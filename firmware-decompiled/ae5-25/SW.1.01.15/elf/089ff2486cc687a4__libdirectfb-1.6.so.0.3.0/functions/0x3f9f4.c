@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 TestEncoderConfig：检查条件或比较数据并返回判断结果；调用 DirectFB::IScreen_Requestor::TestEncoderConfig、fusion_call_execute3、direct_messages_derror、CoreScreen_Call，使用字符串 "%s: CoreScreen_Call( CoreScreen_TestEncoderCo…"，根据条件分支处理，读写参数对象字段。
 // 名称：TestEncoderConfig
 // 地址：0x3f9f4
 // 组件：libdirectfb-1.6.so.0.3.0

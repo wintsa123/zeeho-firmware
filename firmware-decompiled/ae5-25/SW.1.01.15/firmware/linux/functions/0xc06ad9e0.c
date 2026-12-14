@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：UDP 查找时计算候选 socket 的匹配分数：比较本地/远端地址、端口、设备与连接状态。
 // 名称：compute_score.constprop.0
 // 地址：0xc06ad9e0
 // 组件：Linux

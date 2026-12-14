@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、__do_div64 的调用。
+// 功能：按拥塞窗口、MSS 与 RTT 计算并更新 TCP pacing 速率。
 // 名称：tcp_update_pacing_rate
 // 地址：0xc065f940
 // 组件：Linux

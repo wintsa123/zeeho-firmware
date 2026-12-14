@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_last_error 的调用。
+// 功能：向 aws_array_list 尾部追加元素，失败时若列表为空则设置错误码 0x1b。
 // 名称：FUN_0040c180
 // 地址：0x40c180
 // 组件：libaws-cpp-sdk-core.so

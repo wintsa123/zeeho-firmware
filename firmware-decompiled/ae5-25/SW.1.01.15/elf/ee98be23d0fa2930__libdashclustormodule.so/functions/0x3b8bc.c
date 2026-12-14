@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<Data*> 析构：逆序释放 [begin,end) 范围内非空的 Data* 元素（operator_delete 大小8），再调用 QListData::dispose 释放数组头。
 // 名称：FUN_0003b8bc
 // 地址：0x3b8bc
 // 组件：libdashclustormodule.so

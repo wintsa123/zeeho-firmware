@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 SSL_CTX_free：清理、释放相关资源或注销对象；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、X509_VERIFY_PARAM_free、CRYPTO_free，使用字符串 "ssl/ssl_lib.c"，根据条件分支处理，包含循环遍历。
 // 名称：SSL_CTX_free
 // 地址：0x34e1c
 // 组件：libssl.so.1.1

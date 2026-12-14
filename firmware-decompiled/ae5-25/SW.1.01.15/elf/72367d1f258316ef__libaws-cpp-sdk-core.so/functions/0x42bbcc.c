@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：入站响应状态回调：断言对应流存在后，将解码出的状态码写入响应消息对象的首字段，并在日志足够时打印状态码与原因短语
 // 名称：FUN_0042bbcc
 // 地址：0x42bbcc
 // 组件：libaws-cpp-sdk-core.so

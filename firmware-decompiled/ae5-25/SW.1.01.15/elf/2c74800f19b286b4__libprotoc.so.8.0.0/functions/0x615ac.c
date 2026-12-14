@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、WriteFieldDocComment 的调用。
+// 功能：实现 GenerateBuilderMembers：处理相关业务逻辑；调用 google::protobuf::compiler::java::PrimitiveFieldGenerator::GenerateBuilderMembers、google::protobuf::io::Printer::Print、WriteFieldDocComment、GetJavaType，根据条件分支处理，返回处理结果。
 // 名称：GenerateBuilderMembers
 // 地址：0x615ac
 // 组件：libprotoc.so.8.0.0

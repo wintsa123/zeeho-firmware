@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取逻辑块大小：从队列 limits 获取 logical_block_size，未设置时按 512 字节输出。
 // 名称：queue_logical_block_size_show
 // 地址：0xc051ccf0
 // 组件：Linux

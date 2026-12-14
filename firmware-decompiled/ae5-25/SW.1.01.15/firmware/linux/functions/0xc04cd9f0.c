@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：处理 kernfs 文件变更通知的工作队列函数：关中断摘取全局通知链表的节点；对每个节点唤醒其 open_node 的 poll 等待者(poll_count 自增后 __wake_up)，再持 kernfs_mutex 遍历所有挂载超级块，对节点 inode 及其父 inode 调用 ilookup 并发出 fsnotify 修改事件，随后 iput/kernfs_put 释放引用；循环直到链表清空。
 // 名称：kernfs_notify_workfn
 // 地址：0xc04cd9f0
 // 组件：Linux

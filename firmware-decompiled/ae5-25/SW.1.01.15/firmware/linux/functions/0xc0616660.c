@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_alloc 的调用。
+// 功能：轻量创建 socket 结构：sock_alloc 分配 inode/socket，设置 socket 类型字段，不含协议 ops，成功把 socket 存入 *res。
 // 名称：sock_create_lite
 // 地址：0xc0616660
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_buf 的调用。
+// 功能：取出已解析端点结果的属性表；入参 param_1、param_2，主要调用 aws_byte_cursor_from_buf、FUN_0054c208，并更新 p1+0x10、p1+0x24 指针对应字段，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_resolved_endpoint_get_properties
 // 地址：0x54e514
 // 组件：libaws-cpp-sdk-core.so

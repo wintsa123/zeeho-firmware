@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的查找路径（squashfs_xattr_lookup），调用 squashfs_read_metadata。
+// 功能：读取 inode 的 xattr 头：squashfs_read_metadata 取 xattr 表的起始位置、数量和大小（处理大 xattr 标志）。
 // 名称：squashfs_xattr_lookup
 // 地址：0xc04d54a0
 // 组件：Linux

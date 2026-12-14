@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、nla_len 的调用。
+// 功能：实现 nla_strcmp：处理相关业务逻辑；调用 strlen、nla_len、nla_data、memcmp，根据条件分支处理。
 // 名称：nla_strcmp
 // 地址：0x1768c
 // 组件：libnl-3.so.200.26.0

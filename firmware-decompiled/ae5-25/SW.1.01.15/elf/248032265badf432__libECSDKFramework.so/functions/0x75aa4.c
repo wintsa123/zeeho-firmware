@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：Json::Value::Comments::set：把给定槽位（0–2）的注释字符串写入 Comments；内部注释数组未分配时 operator_new 0x48 初始化三组 string，再按 SSO/堆指针搬移语义赋值。
 // 名称：set
 // 地址：0x75aa4
 // 组件：libECSDKFramework.so

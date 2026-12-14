@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：KeyDelegate::BaseTimeLongerThanValue(timespec,timespec,int)：比较两个 timespec 的间隔是否超过给定毫秒阈值（含 -1 无效检查），返回 0/1/2 表示关系，用于按键长按/连发判定。
 // 名称：BaseTimeLongerThanValue
 // 地址：0xdfa28
 // 组件：libdashclustoractivity.so

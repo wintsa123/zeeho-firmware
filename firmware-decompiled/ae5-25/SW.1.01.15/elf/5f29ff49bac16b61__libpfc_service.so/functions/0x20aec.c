@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall 的调用。
+// 功能：实现 pfc_check_ecos_timeout：执行同步、等待或加解锁操作；调用 spplfctrl::PlatformControl::pfc_check_ecos_timeout、IPC_FunctionCall，返回处理结果。
 // 名称：pfc_check_ecos_timeout
 // 地址：0x20aec
 // 组件：libpfc_service.so

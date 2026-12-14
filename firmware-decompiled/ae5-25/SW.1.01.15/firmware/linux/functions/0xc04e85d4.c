@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_invalidate_attr、fuse_update_ctime 的调用。
+// 功能：删除扩展属性后的收尾：失效 inode 属性缓存并更新 ctime，返回成功。
 // 名称：fuse_removexattr.part.0
 // 地址：0xc04e85d4
 // 组件：Linux

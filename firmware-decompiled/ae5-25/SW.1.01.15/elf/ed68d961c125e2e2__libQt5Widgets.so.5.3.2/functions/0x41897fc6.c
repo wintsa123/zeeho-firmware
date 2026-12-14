@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 visualAlignment 的调用。
+// 功能：实现 alignedRect：处理相关业务逻辑；调用 QStyle::alignedRect、visualAlignment、FUN_41876a52，操作全局量 LAB_41898000、LAB_41898018，根据条件分支处理，读写参数对象字段。
 // 名称：alignedRect
 // 地址：0x41897fc6
 // 组件：libQt5Widgets.so.5.3.2

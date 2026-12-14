@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 protobuf_AddDesc_google_2fprotobuf_2fdescriptor_2eproto 的调用。
+// 功能：实现 default_instance：处理相关业务逻辑；调用 google::protobuf::FileDescriptorSet::default_instance、protobuf_AddDesc_google_2fprotobuf_2fdescriptor_2eproto，根据条件分支处理，返回处理结果。
 // 名称：default_instance
 // 地址：0x7c3d0
 // 组件：libprotobuf.so.8.0.0

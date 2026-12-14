@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event 的调用。
+// 功能：接受指定信道的 RFCOMM 连接请求：设置接受状态并触发发送机会以发送 UA 应答。
 // 名称：rfcomm_accept_connection
 // 地址：0x6cf5c
 // 组件：libbt-ipc.so

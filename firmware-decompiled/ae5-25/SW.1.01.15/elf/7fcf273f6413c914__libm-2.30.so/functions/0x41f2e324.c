@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 setpayloadsigf64：处理相关业务逻辑；操作全局量 LAB_41f2e392，根据条件分支处理，读写参数对象字段，使用常量 0x3ff、0x433、0xfffff。
 // 名称：setpayloadsigf64
 // 地址：0x41f2e324
 // 组件：libm-2.30.so

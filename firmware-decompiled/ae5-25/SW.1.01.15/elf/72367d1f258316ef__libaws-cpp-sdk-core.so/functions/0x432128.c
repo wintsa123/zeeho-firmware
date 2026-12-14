@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_schedule_task_now 的调用。
+// 功能：为 H1 流调度跨线程工作：累加待处理字节数到流 offset 0x1a8，检查流状态及已调度标志避免重复排队，解锁后初始化并立即投递流任务到通道线程
 // 名称：FUN_00432128
 // 地址：0x432128
 // 组件：libaws-cpp-sdk-core.so

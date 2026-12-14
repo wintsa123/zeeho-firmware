@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：xt limit match 的 checkentry：把配置的 average/burst（支持秒/分/时/天单位换算）转换为内部 token bucket 速率并校验上界，分配限速状态（kmem_cache_alloc(_DAT_c08424ac)）并初始化 credit/burst 与当前时间，返回 0 或 -ENOMEM/-ENOTSUPP。
 // 名称：limit_mt_check
 // 地址：0xc064f03c
 // 组件：Linux

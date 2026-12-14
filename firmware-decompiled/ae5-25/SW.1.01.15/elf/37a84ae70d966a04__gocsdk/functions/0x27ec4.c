@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gap_get_local_name、strcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gap_get_local_name、FUN_00021644、memset、strcpy、FUN_00023adc，使用字符串 "ER"，根据条件分支处理。
 // 名称：FUN_00027ec4
 // 地址：0x27ec4
 // 组件：gocsdk

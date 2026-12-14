@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringbuf::str 的调用。
+// 功能：构造 HTTP Range 头值 "bytes=<start>-<end>" 的字符串并返回。
 // 名称：FUN_00034884
 // 地址：0x34884
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextEngine::invalidate、QTextEngine::clearLineData 的调用。
+// 功能：实现 beginLayout：处理相关业务逻辑；调用 QTextLayout::beginLayout、QTextEngine::invalidate、QTextEngine::clearLineData、QTextEngine::itemize，返回处理结果。
 // 名称：beginLayout
 // 地址：0x41b1eb96
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_000de5dc、FUN_000204c8、FUN_000dc892、FUN_000d2318，使用字符串 "nl80211: Fetch survey data"，并访问全局量 LAB_000dad48_1，根据条件分支处理。
 // 名称：FUN_000ded60
 // 地址：0xded60
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、Free 的调用。
+// 功能：销毁并释放错误码映射对象：非空时析构 map 后调用 Free 回收 Aws 分配器内存。
 // 名称：Delete<std::map<std::__cxx11::string,Aws::Client::AWSError<Aws::Client::CoreErrors>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>>>
 // 地址：0x3b192c
 // 组件：libaws-cpp-sdk-core.so

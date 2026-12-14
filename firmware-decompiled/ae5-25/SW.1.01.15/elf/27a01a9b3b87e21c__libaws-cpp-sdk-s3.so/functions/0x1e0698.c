@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetEventForName：查询、读取或获取所需数据；调用 Aws::S3::Model::EventMapper::GetEventForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::StoreOverflow，操作全局量 DAT_0034e6a4、DAT_0034e…
 // 名称：GetEventForName
 // 地址：0x1e0698
 // 组件：libaws-cpp-sdk-s3.so

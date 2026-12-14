@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __raw_v4_lookup_constprop_0、skb_copy_bits 的调用。
+// 功能：本地原始报文分发：按协议查找多个匹配的原始套接字，检查多播源过滤后克隆 skb 并逐个调用 raw_rcv 交付，最后释放原包。
 // 名称：raw_local_deliver
 // 地址：0xc0671f64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、pwq_adjust_max_active 的调用。
+// 功能：解冻工作队列：持锁清除 freezing 标志，遍历各 pwq 调用 pwq_adjust_max_active 恢复并发上限，使延迟工作继续执行。
 // 名称：thaw_workqueues
 // 地址：0xc042da9c
 // 组件：Linux

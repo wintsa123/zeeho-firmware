@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：调整 mempool 最小元素数：关中断下按新 size 分配元素数组，补充分配新元素或释放多余元素并更新池计数。
 // 名称：mempool_resize
 // 地址：0xc0464058
 // 组件：Linux

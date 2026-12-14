@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、std::__throw_bad_alloc、FUN_00048f84、FUN_00072600、FUN_00072144，使用字符串 "num_nonzero_coeffs >= 1u"，并访问全局量 LAB_0007fd28，根据条件分支处理。
 // 名称：FUN_0007fb3c
 // 地址：0x7fb3c
 // 组件：gocsdk

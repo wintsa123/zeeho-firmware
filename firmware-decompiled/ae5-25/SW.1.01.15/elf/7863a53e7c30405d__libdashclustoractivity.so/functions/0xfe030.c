@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 pre_button_click 中可见停止定时器。
+// 功能：BaseWidget::pre_button_click(int)：按键预处理；按 Linux 键码 Fn 0x1100225、右 0x1100226、上 0x1100227、下 0x110022b、左 0x110022e 分支，停止两个或三个 QTimer，调用 FUN_000f759a 取当前启动时间，打印 [BaseWidget] buttonTime 与对应全局上次按键时间戳（DAT_021366b8/0xbc、0x2a8？等），未知键直接返回。
 // 名称：pre_button_click
 // 地址：0xfe030
 // 组件：libdashclustoractivity.so

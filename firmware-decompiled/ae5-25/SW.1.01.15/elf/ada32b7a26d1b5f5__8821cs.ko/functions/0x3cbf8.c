@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_mi_status 的调用。
+// 功能：实现 dump_dvobj_mi_status：输出日志或调试信息；调用 printk、dump_mi_status，使用字符串 "%s%sRTW: [ %s ] call %s "，根据条件分支处理，读写参数对象字段。
 // 名称：dump_dvobj_mi_status
 // 地址：0x3cbf8
 // 组件：8821cs.ko

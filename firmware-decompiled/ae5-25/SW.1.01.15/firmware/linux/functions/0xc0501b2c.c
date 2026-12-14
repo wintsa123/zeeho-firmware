@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_instantiation_keyring、key_reject_and_link 的调用。
+// 功能：KEYCTL_REJECT 实现：解析请求授权的目标 keyring，调用 key_reject_and_link 以给定错误码把请求 key 标记为拒绝并链接，随后放弃请求授权。
 // 名称：keyctl_reject_key
 // 地址：0xc0501b2c
 // 组件：Linux

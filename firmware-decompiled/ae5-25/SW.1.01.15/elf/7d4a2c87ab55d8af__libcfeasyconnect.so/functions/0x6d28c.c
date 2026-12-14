@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_cfgwordfun、initCfmotoRide 的调用。
+// 功能：读取车机功能配置字并解析位域到 this+0x120/0x124，随后初始化 CFmoto Ride 并刷新车速。
 // 名称：slots_get_fun_config_word
 // 地址：0x6d28c
 // 组件：libcfeasyconnect.so

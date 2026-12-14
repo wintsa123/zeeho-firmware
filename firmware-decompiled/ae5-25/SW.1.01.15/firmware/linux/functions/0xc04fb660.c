@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_obtain_object_idr、ns_capable 的调用。
+// 功能：IPC 控制命令前置检查：按 id 获取对象、核对序列号，若调用者既非 owner 也无 CAP_SYS_ADMIN 等能力则返回 -EPERM。
 // 名称：ipcctl_pre_down_nolock
 // 地址：0xc04fb660
 // 组件：Linux

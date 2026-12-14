@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_thread_current_thread_id、aws_thread_name 的调用。
+// 功能：获取当前线程名称：先查询当前线程 ID，再调用 aws_thread_name 读取名称字符串返回。
 // 名称：aws_thread_current_name
 // 地址：0x56d808
 // 组件：libaws-cpp-sdk-core.so

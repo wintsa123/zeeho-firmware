@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、spnetwork::SPWifiManager::ReleaseInstance 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00012670、FUN_00012b9c、FUN_0001261c、std::__cxx11::string::_M_dispose、fprintf，使用字符串 "network_control"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00012c6c
 // 地址：0x12c6c
 // 组件：nw_control

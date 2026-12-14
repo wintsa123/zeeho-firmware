@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping、disableIRQinterrupts 的调用。
+// 功能：设置 PG_writeback 并返回旧状态，同时维护 swap cache/radix 写回标签、inode 写回标记及块设备统计。
 // 名称：__test_set_page_writeback
 // 地址：0xc0469694
 // 组件：Linux

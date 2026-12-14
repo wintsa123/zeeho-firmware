@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 eventfd_ctx_get 的调用。
+// 功能：从给定 file 获取 eventfd_ctx 引用：校验 file->f_op 为 eventfd_fops（&DAT_c06d3af0），匹配则调用 eventfd_ctx_get(file->private_data) 返回 ctx，否则返回 -EINVAL
 // 名称：eventfd_ctx_fileget
 // 地址：0xc04bca38
 // 组件：Linux

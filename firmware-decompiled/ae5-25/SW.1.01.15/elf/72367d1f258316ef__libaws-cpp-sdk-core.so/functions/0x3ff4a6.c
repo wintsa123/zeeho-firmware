@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_reset_error、aws_last_error 的调用。
+// 功能：InputStream C 回调 s_Read：清除错误后转调 ReadImpl(aws_byte_buf&)，把异常转换为错误码返回。
 // 名称：s_Read
 // 地址：0x3ff4a6
 // 组件：libaws-cpp-sdk-core.so

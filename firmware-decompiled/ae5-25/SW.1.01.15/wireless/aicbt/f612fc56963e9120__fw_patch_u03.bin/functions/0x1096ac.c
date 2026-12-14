@@ -1,4 +1,4 @@
-// 功能：功能未能确认。在临界区遍历活动连接和延迟记录，检查调度间隔及无线状态，按分支恢复射频配置并输出 latency、rf_reset 诊断。
+// 功能：实现 entry_001096ac：处理相关业务逻辑；调用 isCurrentModePrivileged、isIRQinterruptsEnabled、disableIRQinterrupts、func_0x000841f0、FUN_0010137c，使用字符串 "latency "，并访问全局量 LAB_00109c68_1，根据条件分支处理。
 // 名称：entry_001096ac
 // 地址：0x1096ac
 // 组件：fw_patch_u03.bin

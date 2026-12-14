@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlCheckUTF8 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlStrdup、xmlCheckUTF8、__xmlSimpleError、xmlNewText、xmlDictOwns，使用字符串 "string is not in UTF-8 "，并访问全局量 LAB_000495d4，根据条件分支处理。
 // 名称：FUN_000494c8
 // 地址：0x494c8
 // 组件：libxml2.so.2.9.4

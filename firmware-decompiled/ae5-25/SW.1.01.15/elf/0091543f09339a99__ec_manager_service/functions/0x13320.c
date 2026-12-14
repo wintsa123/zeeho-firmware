@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：递归释放状态记录树节点：先递归释放 +0xc 子树，保存 +8 的 next 指针，释放 +0x10/+0x28/+0x4c 三个 std::string 后 operator_delete 节点。
 // 名称：FUN_00013320
 // 地址：0x13320
 // 组件：ec_manager_service

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_surface_dump_buffer2、direct_messages_once 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_surface_dump_buffer2、direct_messages_once，使用字符串 "IDirectFBSurface_Dump"，并访问全局量 DAT_000c0b41，根据条件分支处理。
 // 名称：FUN_00064284
 // 地址：0x64284
 // 组件：libdirectfb-1.6.so.0.3.0

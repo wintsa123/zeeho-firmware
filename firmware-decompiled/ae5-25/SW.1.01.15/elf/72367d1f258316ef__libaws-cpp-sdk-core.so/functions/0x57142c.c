@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、aws_byte_cursor_advance 的调用。
+// 功能：URI authority 解析阶段：按 / 与 ? 切出 authority，解析 userinfo、主机名、方括号 IPv6 字面量和端口，端口用 utf8_parse_u64 校验范围，异常上报错误码 0x24
 // 名称：FUN_0057142c
 // 地址：0x57142c
 // 组件：libaws-cpp-sdk-core.so

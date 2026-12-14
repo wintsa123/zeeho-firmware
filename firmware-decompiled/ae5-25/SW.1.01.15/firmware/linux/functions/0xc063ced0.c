@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu_gfp 的调用。
+// 功能：初始化每 CPU 目的缓存：用 __alloc_percpu_gfp 分配并清零 0x1c 字节的 per-CPU 结构，记录指针并把 reset_ts 设为 -30000，失败返回 -ENOMEM。
 // 名称：dst_cache_init
 // 地址：0xc063ced0
 // 组件：Linux

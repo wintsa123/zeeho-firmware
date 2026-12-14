@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QtPrivate::RefCount::ref：非永共享对象的引用计数经原子自旋后自增，计数 0 返回 false、-1（永共享）直接返回 true。
 // 名称：ref
 // 地址：0x41fe6af0
 // 组件：libcomwidgets.so.1.0.0

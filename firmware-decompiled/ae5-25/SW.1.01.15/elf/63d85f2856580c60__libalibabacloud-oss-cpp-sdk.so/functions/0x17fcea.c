@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 __invoke_impl<void,void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::…：解析输入并执行相应处理流程；根据条件分支处理。
 // 名称：__invoke_impl<void,void(std::__future_base::_State_baseV2::*)(std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*),std::__future_base::_State_baseV2*,std::function<std::unique_ptr<std::__future_base::_Result_base,std::__future_base::_Result_base::_Deleter>()>*,bool*>
 // 地址：0x17fcea
 // 组件：libalibabacloud-oss-cpp-sdk.so

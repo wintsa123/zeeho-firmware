@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从连接私钥证书解析 s2n_pkey，调用 s2n_pkey_verify 校验收到的签名、待签数据与摘要算法
 // 名称：FUN_0049358c
 // 地址：0x49358c
 // 组件：libaws-cpp-sdk-core.so

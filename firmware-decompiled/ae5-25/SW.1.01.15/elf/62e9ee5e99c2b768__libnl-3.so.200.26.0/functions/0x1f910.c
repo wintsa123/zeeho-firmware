@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncat 的调用。
+// 功能：实现 __flags2str：处理相关业务逻辑；调用 memset、strlen、strncat，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__flags2str
 // 地址：0x1f910
 // 组件：libnl-3.so.200.26.0

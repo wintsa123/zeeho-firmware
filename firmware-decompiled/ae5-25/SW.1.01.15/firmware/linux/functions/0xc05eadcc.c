@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的准备路径（rtc_dev_prepare），调用 cdev_init。
+// 功能：初始化 RTC 字符设备：用 cdev_init 将 rtc 的 cdev 与 rtc_dev_fops 绑定，设置模块 owner 并保存设备号。
 // 名称：rtc_dev_prepare
 // 地址：0xc05eadcc
 // 组件：Linux

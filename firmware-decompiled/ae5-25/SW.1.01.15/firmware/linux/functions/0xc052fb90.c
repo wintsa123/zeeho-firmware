@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：返回 kobject 所属的 namespace 标记（调用 ktype 的 namespace 回调）
 // 名称：kobject_namespace
 // 地址：0xc052fb90
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS12_SAFEBAG_new、ERR_put_error 的调用。
+// 功能：实现 PKCS12_MAKE_SHKEYBAG：处理相关业务逻辑；调用 PKCS12_SAFEBAG_new、ERR_put_error、OBJ_nid2obj、OBJ_nid2sn、EVP_get_cipherbyname，使用字符串 "p12_add.c"，根据条件分支处理。
 // 名称：PKCS12_MAKE_SHKEYBAG
 // 地址：0x216cf8
 // 组件：libECSDK.so

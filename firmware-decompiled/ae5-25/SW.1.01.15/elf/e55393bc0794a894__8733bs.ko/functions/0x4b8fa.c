@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、recvframe_chk_defrag 的调用。
+// 功能：实现 validate_recv_mgnt_frame：检查条件或比较数据并返回判断结果；调用 rtw_get_stainfo、recvframe_chk_defrag、_rtw_memcpy、_rtw_zmalloc、printk，使用字符串 "%s%sRTW: %s(%s) mgmt allocate fail !!!!!!!!!…"，并访问全局量 LAB_0004bb88，按多分支选择处理路径。
 // 名称：validate_recv_mgnt_frame
 // 地址：0x4b8fa
 // 组件：8733bs.ko

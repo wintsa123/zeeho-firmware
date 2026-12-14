@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：查询是否支持 AVRCP 1.4 浏览通道：固定输出 0（不支持）。
 // 名称：BTAudioMgr_isAvrcp14BrowsingChanelSupported
 // 地址：0x37614
 // 组件：libbt-ipc.so

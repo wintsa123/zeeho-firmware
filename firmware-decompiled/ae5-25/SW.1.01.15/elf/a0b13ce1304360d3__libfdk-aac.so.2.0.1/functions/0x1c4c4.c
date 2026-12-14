@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 aacDecoder_AncDataGet：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，使用常量 0xe24、0xe4c，返回处理结果。
 // 名称：aacDecoder_AncDataGet
 // 地址：0x1c4c4
 // 组件：libfdk-aac.so.2.0.1

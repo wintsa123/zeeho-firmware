@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 6 写入 param_1 偏移 0x20 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10b6c、FUN_ram_02e6c0e8、FUN_ram_02e6c0a2、FUN_ram_02e6ef76、FUN_ram_02e6f05a，使用字符串 "/DVD_RTAV"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d4a03e
 // 地址：0x2d4a03e
 // 组件：eCos

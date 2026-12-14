@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QScroller::scroller、VectorSignedToFloat 的调用。
+// 功能：AbstractWheelWidget::event：处理滚轮滚动事件；ScrollPrepare 时为 QScroller 设置 Y 轴吸附位置、视口与内容范围及起始位置，Scroll 时把 contentPos 换算成当前索引、处理回绕并在索引变化时通知 indexChange，其他事件交给 QWidget::event。
 // 名称：event
 // 地址：0x86f08
 // 组件：libsetupviews.so.1.0.0

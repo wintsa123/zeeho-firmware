@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32、disableIRQinterrupts 的调用。
+// 功能：流式 socket 发送缓冲不足时等待内存：检查 socket 错误、信号与超时，计算可等待时间（含 prandom 抖动），释放锁后 schedule_timeout 睡眠并重获锁，返回 -ENOMEM/-EPIPE/-EAGAIN 等错误码。
 // 名称：sk_stream_wait_memory
 // 地址：0xc0620cdc
 // 组件：Linux

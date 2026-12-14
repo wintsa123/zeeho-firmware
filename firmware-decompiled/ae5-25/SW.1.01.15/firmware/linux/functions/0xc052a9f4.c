@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_exit_rl、kfree 的调用。
+// 功能：释放 blkg 的核心逻辑：释放其请求列表 blk_exit_rl，清理各 policy pd 后 kfree 整个 blkg。
 // 名称：blkg_free.part.0
 // 地址：0xc052a9f4
 // 组件：Linux

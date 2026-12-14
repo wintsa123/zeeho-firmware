@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、xmlGetIntSubset 的调用。
+// 功能：实现 xmlNodeDumpOutput：输出日志或调试信息；调用 xmlInitParser、memset、FUN_000bf6a8、xmlGetIntSubset、xmlIsXHTML，使用字符串 "UTF-8"，根据条件分支处理。
 // 名称：xmlNodeDumpOutput
 // 地址：0xc18e0
 // 组件：libxml2.so.2.9.4

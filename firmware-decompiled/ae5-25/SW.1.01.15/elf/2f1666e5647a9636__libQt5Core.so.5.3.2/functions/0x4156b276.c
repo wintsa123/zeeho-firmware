@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 childGroups：处理相关业务逻辑；调用 QSettings::childGroups，返回处理结果。
 // 名称：childGroups
 // 地址：0x4156b276
 // 组件：libQt5Core.so.5.3.2

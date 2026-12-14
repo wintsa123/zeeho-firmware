@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlGetNsProp 的调用。
+// 功能：实现 xlinkIsLink：检查条件或比较数据并返回判断结果；调用 xmlStrEqual、xmlGetNsProp、xmlSearchNs、snprintf，使用字符串 "http://www.w3.org/1999/xhtml/"，并访问全局量 DAT_000ab536，根据条件分支处理。
 // 名称：xlinkIsLink
 // 地址：0x5087c
 // 组件：libxml2.so.2.7.8

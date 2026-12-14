@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：AES-GCM AEAD 加解密：使用 AES-GCM 对明文加密并生成认证标签；主要调用 EVP_EncryptInit_ex、EVP_EncryptUpdate、EVP_EncryptFinal_ex、EVP_CIPHER_CTX_ctrl；返回计算结果或状态码。
 // 名称：FUN_004fee30
 // 地址：0x4fee30
 // 组件：libaws-cpp-sdk-core.so

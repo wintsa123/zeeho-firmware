@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_SetDispEnableEx 的调用。
+// 功能：实现 SetDispEnableEx：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::SetDispEnableEx、MID_DISP_SetDispEnableEx，返回处理结果。
 // 名称：SetDispEnableEx
 // 地址：0x20344
 // 组件：libdisp_service.so

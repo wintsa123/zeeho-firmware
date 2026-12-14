@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire、Http::ConnectionCallbackData::ConnectionCallbackData 的调用。
+// 功能：创建 ConnectionCallbackData：aws_mem_acquire 申请 0x2c 字节并 placement 构造，传入 aws_allocator* 初始化，失败返回空。
 // 名称：New<Aws::Crt::Http::ConnectionCallbackData,aws_allocator*&>
 // 地址：0x3f7c58
 // 组件：libaws-cpp-sdk-core.so

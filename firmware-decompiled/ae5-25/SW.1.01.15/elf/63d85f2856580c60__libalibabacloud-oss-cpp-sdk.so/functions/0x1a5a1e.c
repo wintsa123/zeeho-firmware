@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：实现 make_move_iterator<unsigned_char*>：复制、移动或整理数据；调用 std::move_iterator<unsigned char*> std::make_move_iterator<unsigned char*>、std::make_move_iterator<unsigned_char*>、move_iterator，返回处理结果。
 // 名称：make_move_iterator<unsigned_char*>
 // 地址：0x1a5a1e
 // 组件：libalibabacloud-oss-cpp-sdk.so

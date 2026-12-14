@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clear_page_dirty_for_io、fuse_writepage_locked 的调用。
+// 功能：回写前清理脏页：若页确为脏页则调用 fuse_writepage_locked 锁页并排队写回，成功后等待该页写回结束。
 // 名称：fuse_launder_page
 // 地址：0xc04e655c
 // 组件：Linux

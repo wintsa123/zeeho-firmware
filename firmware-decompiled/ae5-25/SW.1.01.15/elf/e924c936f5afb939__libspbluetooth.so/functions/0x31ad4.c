@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTSrv_stopAutoConnection：中止执行流程或报告断言失败；调用 spbt::SPBlueToothImpl::BTSrv_stopAutoConnection、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、abort、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTSrv_stopAutoConnection"，并访问全局量 LAB_00031b5c，根据条件分支处理。
 // 名称：BTSrv_stopAutoConnection
 // 地址：0x31ad4
 // 组件：libspbluetooth.so

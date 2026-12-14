@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、ERR_put_error 的调用。
+// 功能：实现 ASN1_verify：检查条件或比较数据并返回判断结果；调用 EVP_MD_CTX_new、ERR_put_error、EVP_MD_CTX_free、OBJ_obj2nid、OBJ_nid2sn，使用字符串 "crypto/asn1/a_verify.c"，根据条件分支处理，返回处理结果。
 // 名称：ASN1_verify
 // 地址：0x6bc6c
 // 组件：libcrypto.so.1.1

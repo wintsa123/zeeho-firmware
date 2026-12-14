@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、sock_i_uid 的调用。
+// 功能：填充diag消息扩展属性：写uid/inode/shutdown/mark/cgroup/peer等netlink属性。
 // 名称：inet_diag_msg_attrs_fill
 // 地址：0xc0687a78
 // 组件：Linux

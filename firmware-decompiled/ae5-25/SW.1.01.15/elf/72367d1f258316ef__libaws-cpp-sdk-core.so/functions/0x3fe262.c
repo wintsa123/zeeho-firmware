@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、push_back 的调用。
+// 功能：主机解析完成回调：把 aws_host_address 的 array_list 逐项拷贝为 vector<aws_host_address>，把 host 字符串转为 basic_string，再调用用户 ResolveHost 回调。
 // 名称：s_onHostResolved
 // 地址：0x3fe262
 // 组件：libaws-cpp-sdk-core.so

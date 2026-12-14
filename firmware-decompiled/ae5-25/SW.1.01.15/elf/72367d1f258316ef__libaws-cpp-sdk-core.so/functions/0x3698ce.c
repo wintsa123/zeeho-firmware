@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsObject、std::__cxx11::string::c_str 的调用。
+// 功能：检查 JsonView 是否包含非空值（节点有效且类型非空）。
 // 名称：ValueExists
 // 地址：0x3698ce
 // 组件：libaws-cpp-sdk-core.so

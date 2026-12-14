@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：binder 延迟工作线程主函数：循环取出全局 proc 工作节点，按 pending 位执行 put_files、flush、释放线程/ref/buffer/proc 等清理，并唤醒相关等待者。
 // 名称：binder_deferred_func
 // 地址：0xc0610818
 // 组件：Linux

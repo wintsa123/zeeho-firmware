@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT_GL_MutexLock、__android_log_print 的调用。
+// 功能：实现 BTPhone_dump：输出日志或调试信息；调用 BT_GL_MutexLock、__android_log_print、BTPhone_sm_getState、BTCall_dump、BT_GL_MutexUnlock，使用字符串 "pCtrl NULL "，根据条件分支处理，读写参数对象字段。
 // 名称：BTPhone_dump
 // 地址：0x3f398
 // 组件：libbluetooth_service.so

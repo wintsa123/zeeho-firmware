@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::arg、QLocale::system 的调用。
+// 功能：实现 toString：处理相关业务逻辑；调用 QDate::toString、FUN_414f5538、FUN_414f128c、FUN_414f54e2、QString::arg，使用字符串 "%1-%2-%3"，并访问全局量 LAB_414f2620，按多分支选择处理路径。
 // 名称：toString
 // 地址：0x414f2608
 // 组件：libQt5Core.so.5.3.2

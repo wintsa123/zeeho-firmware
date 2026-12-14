@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42065d3c、png_error、strlen、FUN_42068928、png_write_chunk_data，使用字符串 "iTXt: invalid keyword"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_42069688
 // 地址：0x42069688
 // 组件：libpng16.so.16.37.0

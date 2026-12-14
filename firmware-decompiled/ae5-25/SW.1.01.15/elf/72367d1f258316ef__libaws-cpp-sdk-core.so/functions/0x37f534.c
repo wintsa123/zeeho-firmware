@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::istream::seekg、std::istream::tellg 的调用。
+// 功能：RequestCompression 的 compress 实现：按指定压缩算法压缩输入字节缓冲，成功时输出压缩数据并返回状态。
 // 名称：compress
 // 地址：0x37f534
 // 组件：libaws-cpp-sdk-core.so

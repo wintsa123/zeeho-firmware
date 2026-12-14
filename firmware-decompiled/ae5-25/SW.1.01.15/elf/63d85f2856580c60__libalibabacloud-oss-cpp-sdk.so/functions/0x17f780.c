@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deallocate 的调用。
+// 功能：实现 _M_put_node：设置、写入或发送数据；调用 deallocate。
 // 名称：_M_put_node
 // 地址：0x17f780
 // 组件：libalibabacloud-oss-cpp-sdk.so

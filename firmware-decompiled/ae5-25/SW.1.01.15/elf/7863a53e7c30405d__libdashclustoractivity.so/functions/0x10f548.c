@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 showFN 的调用。
+// 功能：FnClickDialog::button_fn：Fn 键处理；对话框不可见时打开并切到页面 0，否则在页面 0→1→2 间循环切页；清 this+0x38 后调用 showFN 显示并返回 1。
 // 名称：button_fn
 // 地址：0x10f548
 // 组件：libdashclustoractivity.so

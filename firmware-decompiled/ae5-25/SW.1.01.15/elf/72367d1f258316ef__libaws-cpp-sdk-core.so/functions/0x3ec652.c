@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_array 的调用。
+// 功能：从字节数组构造 ByteCursor：调用 aws_byte_cursor_from_array，以指针和长度初始化游标结构。
 // 名称：ByteCursorFromArray
 // 地址：0x3ec652
 // 组件：libaws-cpp-sdk-core.so

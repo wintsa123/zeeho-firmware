@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingSocket、sendto 的调用。
+// 功能：SimpleUDP::SendDataToLocalHost：未连接时按地址族用 ::1 或 127.0.0.1 构造目标并 sendto，已连接时直接 send。
 // 名称：SendDataToLocalHost
 // 地址：0x33d4aa
 // 组件：libaws-cpp-sdk-core.so

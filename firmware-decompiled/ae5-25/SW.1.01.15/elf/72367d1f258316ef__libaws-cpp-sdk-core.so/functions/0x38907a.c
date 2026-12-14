@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::DeleteNode、XMLNode::DeleteChild 的调用。
+// 功能：解除节点的父子链接并从文档标记中移除，随后按节点类型调用对应析构释放内存。
 // 名称：DeleteNode
 // 地址：0x38907a
 // 组件：libaws-cpp-sdk-core.so

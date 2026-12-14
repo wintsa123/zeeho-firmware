@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 149 · 未确认 30 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 149 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libspluspps.so.2.0.2`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · PublisherImpl、\~AutoLock、\~PPSAttribute。以下功能依据静态注释推断。
+共享库 · publish\_priv、publish。以下功能依据静态注释推断。
 
-- [0x13490](functions/0x13490.c) 构造 PublisherImpl 对象。
-- [0x13650](functions/0x13650.c) 析构 AutoLock 对象。
-- [0x1365e](functions/0x1365e.c) 析构 PPSAttribute 对象。
+- [0x1325c](functions/0x1325c.c) 实现 publish\_priv：设置、写入或发送数据；调用 splus\_pps::PublisherImpl::publish\_priv、std::\_\_cxx11::string::string、std::\_\_cxx11::string::append、open64、write，操作全局量 LAB\_00013346，根据条件分支处理，包含循环遍历。
+- [0x133ac](functions/0x133ac.c) 实现 publish：设置、写入或发送数据；调用 splus\_pps::PublisherImpl::publish、std::\_\_cxx11::string::\_S\_copy\_chars、publish\_priv、std::\_\_cxx11::string::\_M\_dispose，使用字符串 "/dev/pps/root"，返回处理结果。
+- [0x133f8](functions/0x133f8.c) 实现 publish：设置、写入或发送数据；调用 splus\_pps::PublisherImpl::publish、std::\_\_cxx11::string::append、access、sprintf、system，使用字符串 "mkdir -p %s"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

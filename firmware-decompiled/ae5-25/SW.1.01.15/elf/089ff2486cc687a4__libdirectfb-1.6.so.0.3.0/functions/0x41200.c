@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、ISurface_Real::SetConfig 的调用。
+// 功能：实现 CoreSurfaceDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::CoreSurfaceDispatch__Dispatch、Core_PushIdentity、ISurface_Real::SetConfig、ISurface_Real::Flip、ISurface_Real::GetPalette，使用字符串 "%s: Looking up palette by ID %u failed! "，并访问全局量 PTR_SetConfig_000bdb54…
 // 名称：CoreSurfaceDispatch__Dispatch
 // 地址：0x41200
 // 组件：libdirectfb-1.6.so.0.3.0

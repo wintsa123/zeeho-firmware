@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：校验 Cognito 配置选项：要求 TLS 上下文、client bootstrap、endpoint 与 identity 均存在，缺失时记录日志并返回 -1。
 // 名称：FUN_004148c4
 // 地址：0x4148c4
 // 组件：libaws-cpp-sdk-core.so

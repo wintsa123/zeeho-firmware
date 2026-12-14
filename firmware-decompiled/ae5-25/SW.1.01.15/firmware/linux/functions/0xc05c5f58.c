@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、dma_pool_create 的调用。
+// 功能：为 HCD 创建按固定大小分类的 DMA 缓冲池（4 档大小），任一步失败则回滚销毁已创建的池。
 // 名称：hcd_buffer_create
 // 地址：0xc05c5f58
 // 组件：Linux

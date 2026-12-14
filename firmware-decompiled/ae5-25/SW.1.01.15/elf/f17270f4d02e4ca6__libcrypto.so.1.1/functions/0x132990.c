@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x40 处的操作。
+// 功能：实现 RAND_DRBG_set_reseed_interval：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x1000001，返回处理结果。
 // 名称：RAND_DRBG_set_reseed_interval
 // 地址：0x132990
 // 组件：libcrypto.so.1.1

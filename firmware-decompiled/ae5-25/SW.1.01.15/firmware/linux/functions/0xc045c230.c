@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：cpuset css online 处理：加锁置 online 位，依据父 cpuset 初始化本 css 的 cpus_allowed/mems_allowed 与 spread 标志，按需递增 cpuset static key。
 // 名称：cpuset_css_online
 // 地址：0xc045c230
 // 组件：Linux

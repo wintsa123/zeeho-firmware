@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的读取路径（rtc_read_time），调用 mutex_lock_interruptible、__rtc_read_time、mutex_unlock。
+// 功能：RTC 读时间接口：以可中断方式获取 ops 互斥锁，调用 __rtc_read_time 读取并校验时间后释放锁。
 // 名称：rtc_read_time
 // 地址：0xc05e9b18
 // 组件：Linux

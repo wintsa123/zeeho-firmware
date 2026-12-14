@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、usleep 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 printf、VectorSignedToFloat、FUN_00013f26、FUN_00013f58、FUN_0001407a，使用字符串 "\x1b[36m[MMT][%s][%s:%d]\x1b[0m IN "，并访问全局量 DAT_0002812c，根据条件分支处理。
 // 名称：FUN_00013e00
 // 地址：0x13e00
 // 组件：mm_daemon

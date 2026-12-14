@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strtol 的调用。
+// 功能：实现 std::stoi：按进制解析字符串，处理非法字符与溢出并返回整数值。
 // 名称：stoi
 // 地址：0x16874
 // 组件：libbt936module.so

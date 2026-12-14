@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_get_boolean 的调用。
+// 功能：把 JsonView 当前节点解释为布尔值：节点存在且 aws_json_value_get_boolean 成功时返回该值，否则返回 false。
 // 名称：AsBool
 // 地址：0x3e980c
 // 组件：libaws-cpp-sdk-core.so

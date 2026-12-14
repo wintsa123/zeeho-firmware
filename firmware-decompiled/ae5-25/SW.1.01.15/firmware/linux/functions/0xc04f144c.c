@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 YAFFS1 tnode 的位压缩数组读取 chunkId 对应的 chunk 地址：按 chunkId 低 4 位与位数计算位偏移和跨字掩码，取值后掩码并左移还原。
 // 名称：yaffs_get_group_base
 // 地址：0xc04f144c
 // 组件：Linux

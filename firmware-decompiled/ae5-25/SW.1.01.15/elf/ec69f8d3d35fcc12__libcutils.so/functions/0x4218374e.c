@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_memory_barrier、ExclusiveAccess 的调用。
+// 功能：实现 android_atomic_or：处理相关业务逻辑；调用 android_memory_barrier、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段。
 // 名称：android_atomic_or
 // 地址：0x4218374e
 // 组件：libcutils.so

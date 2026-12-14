@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::FileInputStream::FileInputStream、MessageLite::ParsePartialFromZeroCopyStream 的调用。
+// 功能：实现 ParsePartialFromFileDescriptor：解析输入并执行相应处理流程；调用 google::protobuf::Message::ParsePartialFromFileDescriptor、io::FileInputStream::FileInputStream、MessageLite::ParsePartialFromZeroCopyStream、io::FileInputStream::~FileInputStream，返回处理结果。
 // 名称：ParsePartialFromFileDescriptor
 // 地址：0x8928c
 // 组件：libprotobuf.so.8.0.0

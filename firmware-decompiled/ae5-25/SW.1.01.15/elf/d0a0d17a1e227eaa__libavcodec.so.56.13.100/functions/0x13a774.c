@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0013e4c4、av_log、FUN_0013a730、FUN_000da308、FUN_002c2348，使用字符串 "hardware accelerator failed to decode picture…"，并访问全局量 DAT_0002afcc，根据条件分支处理。
 // 名称：FUN_0013a774
 // 地址：0x13a774
 // 组件：libavcodec.so.56.13.100

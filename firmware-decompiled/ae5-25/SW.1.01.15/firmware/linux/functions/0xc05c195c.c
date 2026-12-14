@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_free_urb、__wake_up 的调用。
+// 功能：在关中断环境下把 URB 从 anchor 链表摘除，清理 anchor 关联字段并释放 URB 引用，anchor 变空时唤醒等待者。
 // 名称：__usb_unanchor_urb
 // 地址：0xc05c195c
 // 组件：Linux

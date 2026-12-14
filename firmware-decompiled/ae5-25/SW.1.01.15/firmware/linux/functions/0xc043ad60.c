@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next、rb_erase 的调用。
+// 功能：从 owner 任务的 pi_waiters 红黑树中删除 PI waiter 节点，维护优先级继承树。
 // 名称：rt_mutex_dequeue_pi
 // 地址：0xc043ad60
 // 组件：Linux

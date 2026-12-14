@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_lru_cache_use_lru_element 的调用。
+// 功能：从两个 LRU 缓存中查找条目，优先第一个缓存
 // 名称：FUN_0045d956
 // 地址：0x45d956
 // 组件：libaws-cpp-sdk-core.so

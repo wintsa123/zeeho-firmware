@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_41e62ebc 是否为空。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 mcheck_check_all、coprocessor_movefromRt、aligned_alloc、memset，操作全局量 DAT_41e62eb8、DAT_41e62ebc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41dc83a0
 // 地址：0x41dc83a0
 // 组件：libc-2.30.so

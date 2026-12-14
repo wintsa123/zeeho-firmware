@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、warn_slowpath_null 的调用。
+// 功能：构造 netlink 回复的属性字段：按属性类型写入 NLA 头与数据（32 位或 64 位保留方式），空间不足时回滚 skb 并返回 NULL。
 // 名称：mk_reply
 // 地址：0xc045dac4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的设置路径（scsi_set_sense_field_pointer），调用 scsi_sense_desc_find。
+// 功能：设置 sense 的 FIELD POINTER 字段（fixed 字节 15-17 或 descriptor TYPE2），支持基于 sense 的长度/偏移标志。
 // 名称：scsi_set_sense_field_pointer
 // 地址：0xc059b50c
 // 组件：Linux

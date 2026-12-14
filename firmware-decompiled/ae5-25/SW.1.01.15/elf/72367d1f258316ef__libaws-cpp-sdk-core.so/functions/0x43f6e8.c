@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h2_validate_stream_id、aws_byte_buf_write_be32 的调用。
+// 功能：创建 RST_STREAM 帧：校验流 ID，分配 4 字节负载并写入 big-endian 错误码
 // 名称：aws_h2_frame_new_rst_stream
 // 地址：0x43f6e8
 // 组件：libaws-cpp-sdk-core.so

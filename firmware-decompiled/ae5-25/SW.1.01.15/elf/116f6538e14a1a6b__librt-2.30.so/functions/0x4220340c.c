@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __socket、__pthread_barrier_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 __socket、__pthread_barrier_init、pthread_attr_init、pthread_attr_setdetachstate、__pthread_get_minstack，操作全局量 DAT_422151ac、DAT_4221520c，根据条件分支处理。
 // 名称：FUN_4220340c
 // 地址：0x4220340c
 // 组件：librt-2.30.so

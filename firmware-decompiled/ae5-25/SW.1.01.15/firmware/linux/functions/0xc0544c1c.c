@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__sg_alloc_table 的调用。
+// 功能：分配链式 scatterlist 表：内联 first_chunk 足够时直接 sg_init_table 初始化，否则调用 __sg_alloc_table 分配剩余条目并初始化，失败时 __sg_free_table 清理返回错误。
 // 名称：sg_alloc_table_chained
 // 地址：0xc0544c1c
 // 组件：Linux

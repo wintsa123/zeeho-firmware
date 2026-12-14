@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::Value、XMLUtil::StringEqual 的调用。
+// 功能：XMLText::ShallowEqual 比较两节点的类型是否同为此类并调用 StringEqual 比较 Value 字符串是否相等，用于判断节点浅层等价。
 // 名称：ShallowEqual
 // 地址：0x387800
 // 组件：libaws-cpp-sdk-core.so

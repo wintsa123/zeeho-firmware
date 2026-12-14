@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、CriticalSectionWrapper::CreateCriticalSection 的调用。
+// 功能：实现 StaticInstance：处理相关业务逻辑；调用 webrtc::TraceImpl::StaticInstance、DataMemoryBarrier、__cxa_guard_acquire、CriticalSectionWrapper::CreateCriticalSection、__cxa_guard_release，操作全局量 DAT_0005c8c4、DAT_0005c928，根据条件分支处理，返回处理结果。
 // 名称：StaticInstance
 // 地址：0x41c14
 // 组件：libwapm.so

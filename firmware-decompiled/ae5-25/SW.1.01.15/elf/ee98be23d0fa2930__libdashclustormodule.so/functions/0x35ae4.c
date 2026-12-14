@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：printPhoneBook，遍历 this+0x4c8 的电话簿列表，逐条打印姓名(+0x80)与号码(+0x100)调试信息。
 // 名称：printPhoneBook
 // 地址：0x35ae4
 // 组件：libdashclustormodule.so

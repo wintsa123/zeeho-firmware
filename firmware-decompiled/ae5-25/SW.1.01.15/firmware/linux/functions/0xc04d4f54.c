@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：直接映射模式页 actor 的下一页回调：递减上一页的 pagefault_disable 计数（下溢告警），推进页索引并对新页递增计数、计算映射地址。
 // 名称：direct_next_page
 // 地址：0xc04d4f54
 // 组件：Linux

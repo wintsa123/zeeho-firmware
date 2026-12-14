@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：usbfs PROC_BULK：校验端点所属接口并占用，分配缓冲、拷贝用户数据，调用 usb_bulk_msg 同步传输后回传结果与长度。
 // 名称：proc_bulk
 // 地址：0xc05c8250
 // 组件：Linux

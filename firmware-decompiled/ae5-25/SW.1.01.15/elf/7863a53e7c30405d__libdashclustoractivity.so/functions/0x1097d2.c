@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_temp_info、read_km_mile_info 的调用。
+// 功能：BaseWidget::slots_theme1_data：主题数据刷新槽（_tStrInfo_SetIt1）；从 param_3 低三字节取温度单位标志与两个字段、从 param_2 高字节取公里/英里标志写入 this+0x114/0x118/0x11c/0x128，变化时调用 read_temp_info、read_km_mile_info、update_dateTime，并按配置字模式刷新前后轮胎压。
 // 名称：slots_theme1_data
 // 地址：0x1097d2
 // 组件：libdashclustoractivity.so

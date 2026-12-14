@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tty_alloc_driver、panic 的调用。
+// 功能：初始化 Unix98 PTY 驱动：分配 pty_master 与 pty_slave 两个 tty 驱动，设置工作队列与操作函数并注册，创建 /dev/ptmx 字符设备及节点，任一步失败 panic 并回滚。
 // 名称：pty_init
 // 地址：0xc07ea678
 // 组件：Linux

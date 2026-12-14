@@ -1,4 +1,4 @@
-// 功能：功能未能确认；KeyDelegate app_key_press_right 中可见启动定时器。
+// 功能：KeyDelegate::app_key_press_right：右键按下处理；清 this[0xbc] 标志，若 this[0x5b] 非 0 启动 this+0x3c 的 QTimer，若 this[0x60] 非 0 再启动 this+0x50 的 QTimer。
 // 名称：app_key_press_right
 // 地址：0xdf996
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapped、disableIRQinterrupts 的调用。
+// 功能：释放一页引用并清理其 swap cache：put_page 后若 PageSwapCache 则调用 release_swap_cache 尝试回收 swap cache 中的该页。
 // 名称：free_page_and_swap_cache
 // 地址：0xc0486b2c
 // 组件：Linux

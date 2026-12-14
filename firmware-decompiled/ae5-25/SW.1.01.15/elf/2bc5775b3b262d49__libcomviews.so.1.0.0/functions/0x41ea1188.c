@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：初始化加载提示界面：设置 1024x600 窗口、遮罩背景与加载图标，并调用 retranslateUi 与 connectSlotsByName。
 // 名称：setupUi
 // 地址：0x41ea1188
 // 组件：libcomviews.so.1.0.0

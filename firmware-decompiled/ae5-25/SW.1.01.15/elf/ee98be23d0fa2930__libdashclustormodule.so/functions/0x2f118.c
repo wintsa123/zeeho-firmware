@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DashClustorModule::final 的调用。
+// 功能：插件收尾 final：模块实例非空时调用 DashClustorModule::final，始终返回 0。
 // 名称：final
 // 地址：0x2f118
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/kpagecount 与 /proc/kpageflags 表项，供查询物理页引用计数与页标志。
 // 名称：proc_page_init
 // 地址：0xc07e86fc
 // 组件：Linux

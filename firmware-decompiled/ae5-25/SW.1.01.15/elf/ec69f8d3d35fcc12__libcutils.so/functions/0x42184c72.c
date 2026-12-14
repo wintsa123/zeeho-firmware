@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recvmsg、__errno_location 的调用。
+// 功能：实现 uevent_kernel_multicast_uid_recv：查询、读取或获取所需数据；调用 recvmsg、memset、__errno_location，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：uevent_kernel_multicast_uid_recv
 // 地址：0x42184c72
 // 组件：libcutils.so

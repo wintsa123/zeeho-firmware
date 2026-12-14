@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_fs_get_srcpath、mnt_fs_is_pseudofs 的调用。
+// 功能：实现 mnt_fs_streq_srcpath：处理相关业务逻辑；调用 mnt_fs_get_srcpath、mnt_fs_is_pseudofs、FUN_00036914、strcmp，根据条件分支处理，返回处理结果。
 // 名称：mnt_fs_streq_srcpath
 // 地址：0x1a894
 // 组件：libmount.so.1.1.0

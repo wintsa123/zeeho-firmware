@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_ref_down、CoreDFB_WaitIdle 的调用。
+// 功能：实现 IDirectFBSurface_Destruct：处理相关业务逻辑；调用 fusion_ref_down、CoreDFB_WaitIdle、dfb_core_memory_permissions_remove、pthread_mutex_lock、pthread_mutex_unlock，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：IDirectFBSurface_Destruct
 // 地址：0x6434c
 // 组件：libdirectfb-1.6.so.0.3.0

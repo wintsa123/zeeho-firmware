@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414dabe4、FUN_414f8bc8。
+// 功能：实现 group：处理相关业务逻辑；调用 QFileInfo::group、FUN_414dabe4、FUN_414f8bc8、FUN_415574f4，操作全局量 DAT_4168a095，根据条件分支处理，返回处理结果。
 // 名称：group
 // 地址：0x41557620
 // 组件：libQt5Core.so.5.3.2

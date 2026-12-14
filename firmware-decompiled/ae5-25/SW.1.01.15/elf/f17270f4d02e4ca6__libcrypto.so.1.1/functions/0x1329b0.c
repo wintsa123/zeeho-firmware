@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_001dc0e4 的操作。
+// 功能：实现 RAND_DRBG_set_reseed_defaults：设置、写入或发送数据；操作全局量 DAT_001dc0e4、DAT_001dc0e8，根据条件分支处理，使用常量 0x1000001、0x100001，返回处理结果。
 // 名称：RAND_DRBG_set_reseed_defaults
 // 地址：0x1329b0
 // 组件：libcrypto.so.1.1

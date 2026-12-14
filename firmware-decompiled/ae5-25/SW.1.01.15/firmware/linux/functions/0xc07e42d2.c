@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_large_system_hash、cmpxchg_futex_value_locked 的调用。
+// 功能：初始化 futex 哈希表：按系统内存分配 futex 哈希桶并探测原子比较交换操作是否可用，用于校验 futex 锁原语。
 // 名称：futex_init
 // 地址：0xc07e42d2
 // 组件：Linux

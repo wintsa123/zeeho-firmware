@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DashTheme01::DoubleBackClick：输出调试日志；蓝牙电话状态为 3/4/5（来电/去电/通话中）时调用 api_btphone_RejectCall 拒接挂断。
 // 名称：DoubleBackClick
 // 地址：0x4cd18
 // 组件：libcfeasyconnect.so

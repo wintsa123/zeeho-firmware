@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__fortify_fail 的调用。
+// 功能：实现 __open64_2：初始化、分配或创建对象并建立所需关联；调用 open64、__fortify_fail，使用字符串 "invalid open64 call: O_CREAT or O_TMPFILE wit…"，根据条件分支处理。
 // 名称：__open64_2
 // 地址：0x41dfd340
 // 组件：libc-2.30.so

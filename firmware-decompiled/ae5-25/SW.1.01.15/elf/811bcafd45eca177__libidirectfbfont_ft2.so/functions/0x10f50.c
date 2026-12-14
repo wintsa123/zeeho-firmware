@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Get_Char_Index 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、FT_Get_Char_Index、pthread_mutex_unlock，操作全局量 DAT_000240cc、DAT_00012ea0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00010f50
 // 地址：0x10f50
 // 组件：libidirectfbfont_ft2.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BtDenyListEventHadnlder::getInstance 的调用。
+// 功能：实现 btSrv_clearDenyConnection：清理、释放相关资源或注销对象；调用 spbt::BlueTooth::btSrv_clearDenyConnection、__android_log_print、pstBtAddr、BtDenyListEventHadnlder::getInstance、BtDenyListEventHadnlder::cleanDenyConnection，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btSrv_clearDenyConnection
 // 地址：0x3ccd8
 // 组件：libbluetooth_service.so

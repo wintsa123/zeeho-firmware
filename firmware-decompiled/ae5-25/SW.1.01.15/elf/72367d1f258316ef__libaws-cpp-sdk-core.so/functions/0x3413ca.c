@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：全局 iostream 初始化桩：当 (param_1==1 && param_2==0xffff) 时对 DAT_0065be?? 对应的 std::ios_base::Init 做构造并经 __aeabi_atexit 注册析构。
 // 名称：FUN_003413ca
 // 地址：0x3413ca
 // 组件：libaws-cpp-sdk-core.so

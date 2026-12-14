@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::deleteLater、QMessageLogger::debug 的调用。
+// 功能：SetupNcmTest::reutrnBtnClicked：关闭 NCM 测试界面并打印 exit NCM test. 日志。
 // 名称：reutrnBtnClicked
 // 地址：0x9ef74
 // 组件：libsetupviews.so.1.0.0

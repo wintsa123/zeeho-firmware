@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc 的调用。
+// 功能：分配 param_1 个 4 字节元素并清零的数组，元素数量超过 0x1fffffff 时抛出 bad_alloc。
 // 名称：FUN_000340b0
 // 地址：0x340b0
 // 组件：libvehiclesignalmodule.so

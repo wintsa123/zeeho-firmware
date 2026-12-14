@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、memmove 的调用。
+// 功能：实现 MD5Update：设置、写入或发送数据；调用 CARRY4、memmove、FUN_0001077c，操作全局量 LAB_00010e82，根据条件分支处理，包含循环遍历。
 // 名称：MD5Update
 // 地址：0x10e44
 // 组件：libspdovcfg.so

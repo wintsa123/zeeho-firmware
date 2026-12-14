@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_bad_inode、kmem_cache_alloc 的调用。
+// 功能：FUSE writepages 入口：拦截坏 inode，分配回调上下文并调用 write_cache_pages 收集脏页，若积累了请求则发送，释放临时上下文和文件引用。
 // 名称：fuse_writepages
 // 地址：0xc04e6638
 // 组件：Linux

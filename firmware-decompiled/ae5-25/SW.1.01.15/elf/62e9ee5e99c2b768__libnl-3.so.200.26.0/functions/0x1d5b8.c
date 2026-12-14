@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_recvmsgs_report 的调用。
+// 功能：实现 nl_recvmsgs：处理相关业务逻辑；调用 nl_recvmsgs_report，返回处理结果。
 // 名称：nl_recvmsgs
 // 地址：0x1d5b8
 // 组件：libnl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::_M_dispose 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001631c、FUN_000170d6、std::__cxx11::string::string、FUN_00018fc4、FUN_00019036，使用字符串 "[ServiceFramework]"，读写参数对象字段。
 // 名称：FUN_000190fc
 // 地址：0x190fc
 // 组件：libservice_framework_2_0.so.1.0.4

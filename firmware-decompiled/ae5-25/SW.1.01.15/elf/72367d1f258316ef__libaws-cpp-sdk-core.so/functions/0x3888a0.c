@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLAttribute::Name、XMLUtil::StringEqual 的调用。
+// 功能：查找指定名称的属性并从元素属性链表中移除，返回是否找到并删除。
 // 名称：DeleteAttribute
 // 地址：0x3888a0
 // 组件：libaws-cpp-sdk-core.so

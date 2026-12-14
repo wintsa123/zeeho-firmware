@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、munmap 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、munmap、unlink、__errno_location、direct_messages_perror，使用字符串 "%s/surface_0x%08x_shared_allocation_%p"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00055ee8
 // 地址：0x55ee8
 // 组件：libdirectfb-1.6.so.0.3.0

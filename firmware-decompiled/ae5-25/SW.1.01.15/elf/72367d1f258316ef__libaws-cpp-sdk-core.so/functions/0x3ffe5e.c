@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TlsContextOptions、aws_tls_ctx_options_init_default_client 的调用。
+// 功能：初始化 TLS 默认客户端上下文：调用 aws_tls_ctx_options_init_default_client。
 // 名称：InitDefaultClient
 // 地址：0x3ffe5e
 // 组件：libaws-cpp-sdk-core.so

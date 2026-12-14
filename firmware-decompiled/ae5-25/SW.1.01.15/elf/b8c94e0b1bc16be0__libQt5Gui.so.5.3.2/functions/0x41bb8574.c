@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84 的调用。
+// 功能：实现 optimize：处理相关业务逻辑；调用 QMatrix4x4::optimize、FUN_41bb6236、FUN_41bb6110、FUN_41bb6260、FUN_41bb6146，操作全局量 LAB_41bb867c，根据条件分支处理，读写参数对象字段。
 // 名称：optimize
 // 地址：0x41bb8574
 // 组件：libQt5Gui.so.5.3.2

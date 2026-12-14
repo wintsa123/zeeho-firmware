@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：解包 __normal_iterator 得到底层裸指针，供 SIMD/底层算法使用
 // 名称：__niter_base<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>
 // 地址：0x3264aa
 // 组件：libaws-cpp-sdk-core.so

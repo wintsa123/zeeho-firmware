@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_unlock 的调用。
+// 功能：在平台线程支持检查通过时对互斥量执行 pthread_mutex_unlock，否则返回 0
 // 名称：FUN_00331a24
 // 地址：0x331a24
 // 组件：libaws-cpp-sdk-core.so

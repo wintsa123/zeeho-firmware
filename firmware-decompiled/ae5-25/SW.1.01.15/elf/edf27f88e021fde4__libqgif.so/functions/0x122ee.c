@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、QImage::detach 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new__、QImage::detach、QImage::bytesPerLine、QImage::bits、QImage::isNull，使用字符串 "QT_GIF_MALLOC_KSIZEMAX"，并访问全局量 LAB_000123a8，按多分支选择处理路径。
 // 名称：FUN_000122ee
 // 地址：0x122ee
 // 组件：libqgif.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 669 · 未确认 480 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
+正文 669 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 5 · 已解释 0 · 剩余疑点 5
 
 原件路径 `filesystems/rootfs/lib/libubsan.so.1.0.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · RegisterUndefinedBehaviorReport、thunk\_FUN\_000204b4、pthread\_self。以下功能依据静态注释推断。
+共享库 · thunk\_FUN\_000185ac、thunk\_FUN\_00038568、thunk\_FUN\_00023ef0。以下功能依据静态注释推断。
 
-- [0x186c8](functions/0x186c8.c) 将 param\_1 写入 DAT\_00057d08。
-- [0x225ac](functions/0x225ac.c) 将调用转交给 software\_interrupt。
-- [0x22bf0](functions/0x22bf0.c) 将调用转发给外部函数 pthread\_self。
+- [0x1863c](functions/0x1863c.c) 实现 thunk\_FUN\_000185ac：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN\_00018690、FUN\_0001b27c，使用字符串 "UndefinedBehaviorSanitizer"，并访问全局量 DAT\_00057d04，根据条件分支处理。
+- [0x22d74](functions/0x22d74.c) 实现 thunk\_FUN\_00038568：处理相关业务逻辑；操作全局量 LAB\_00014208、DAT\_000552d4。
+- [0x23008](functions/0x23008.c) 实现 thunk\_FUN\_00023ef0：处理相关业务逻辑；调用 FUN\_00024434、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN\_00018690，操作全局量 DAT\_000c2be4、DAT\_000c2bdc，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 
-[0x140cc](functions/0x140cc.c) → [0x146a8](functions/0x146a8.c) · [0x1472c](functions/0x1472c.c) → [0x146cc](functions/0x146cc.c) · [0x14770](functions/0x14770.c) → [0x2a528](functions/0x2a528.c) · [0x148bc](functions/0x148bc.c) → [0x23d74](functions/0x23d74.c) · [0x148bc](functions/0x148bc.c) → [0x28e48](functions/0x28e48.c)
+[0x1863c](functions/0x1863c.c) → [0x18690](functions/0x18690.c) · [0x1863c](functions/0x1863c.c) → [0x1b27c](functions/0x1b27c.c) · [0x1863c](functions/0x1863c.c) → [0x159cc](functions/0x159cc.c) · [0x1863c](functions/0x1863c.c) → [0x2212c](functions/0x2212c.c) · [0x1863c](functions/0x1863c.c) → [0x1b95c](functions/0x1b95c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_timer_key、__init_waitqueue_head 的调用。
+// 功能：初始化设备 runtime PM：清零状态、初始化挂起定时器、等待队列和 work。
 // 名称：pm_runtime_init
 // 地址：0xc058b2fc
 // 组件：Linux

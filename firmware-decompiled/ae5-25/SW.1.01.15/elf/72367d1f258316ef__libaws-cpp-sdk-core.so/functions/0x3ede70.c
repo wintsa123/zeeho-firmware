@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003ed61a。
+// 功能：遍历 shared_ptr<ICredentialsProvider> 迭代器区间：对每个元素调用 FUN_003ed61a 取底层 aws_credentials_provider* 并 push_back 到临时 vector，返回该 vector。
 // 名称：FUN_003ede70
 // 地址：0x3ede70
 // 组件：libaws-cpp-sdk-core.so

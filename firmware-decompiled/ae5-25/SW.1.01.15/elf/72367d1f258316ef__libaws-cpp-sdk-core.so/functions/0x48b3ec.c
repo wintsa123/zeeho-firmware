@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：检查 PQ 混合密钥份额是否已按所选 KEM 生成，决定发送检查结果
 // 名称：FUN_0048b3ec
 // 地址：0x48b3ec
 // 组件：libaws-cpp-sdk-core.so

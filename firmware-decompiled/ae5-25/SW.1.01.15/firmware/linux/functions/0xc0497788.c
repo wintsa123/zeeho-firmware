@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_to_wait、mutex_unlock 的调用。
+// 功能：管道等待睡眠：在 pipe->wait 队列上准备等待项，释放 pipe 互斥锁后调用 schedule 让出 CPU，唤醒后移除等待项并重新加锁，供读写阻塞路径使用。
 // 名称：pipe_wait
 // 地址：0xc0497788
 // 组件：Linux

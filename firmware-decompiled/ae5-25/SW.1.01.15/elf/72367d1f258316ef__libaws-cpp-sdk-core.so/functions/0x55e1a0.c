@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：从字节缓冲区构造字节游标：校验缓冲区有效，取其数据指针和已写长度组成游标返回。
 // 名称：aws_byte_cursor_from_buf
 // 地址：0x55e1a0
 // 组件：libaws-cpp-sdk-core.so

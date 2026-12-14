@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_backtrace_symbols、aws_fatal_assert 的调用。
+// 功能：把调用栈符号解析为含源文件名/行号的文本数组：获取 backtrace_symbols，分配输出缓冲区，逐帧解析符号并按模块名构造 addr2line 命令通过 popen 查询，若结果含空格则截取首段，最后把各符号文本写入输出缓冲并返回。
 // 名称：aws_backtrace_addr2line
 // 地址：0x56c348
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pipe2、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003059c、FUN_00024214、FUN_0002e780、FUN_000373d4、FUN_0002f548，使用字符串 "org.freedesktop.DBus.Error.NoMemory"，并访问全局量 LAB_000378d8，根据条件分支处理。
 // 名称：FUN_0003767c
 // 地址：0x3767c
 // 组件：dbus-daemon

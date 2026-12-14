@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：向全局动作处理映射表插入 19 个方法名到处理函数标签的映射（Startup、Shutdown、SetCallback、SetConfigFile、SetLogInfoAction、SetCertificateTime、SetVehicleId、SetVideoResolutionHightPriority、SetBluetoothConfig、Activate、StartResponse、GetDeviceList、GetServerVersion、ActivatedSuccessNotify、ActivatedFailedNotify、StartRequestNotify、MReply、DeviceListReply、ServerVersionReply）。
 // 名称：FUN_000170dc
 // 地址：0x170dc
 // 组件：ec_manager_service

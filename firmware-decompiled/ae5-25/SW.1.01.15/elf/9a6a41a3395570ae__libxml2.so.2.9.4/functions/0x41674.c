@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、xmlSkipBlankChars、FUN_00036234，使用字符串 "All markup of the conditional section is not …"，并访问全局量 LAB_000418d2，根据条件分支处理。
 // 名称：FUN_00041674
 // 地址：0x41674
 // 组件：libxml2.so.2.9.4

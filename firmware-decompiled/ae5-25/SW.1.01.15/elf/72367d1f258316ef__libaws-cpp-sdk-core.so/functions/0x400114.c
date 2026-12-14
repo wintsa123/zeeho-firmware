@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_tls_ctx_options_set_minimum_tls_version 的调用。
+// 功能：设置 TLS 最低版本：断言选项已初始化，调用 aws_tls_ctx_options_set_minimum_tls_version。
 // 名称：SetMinimumTlsVersion
 // 地址：0x400114
 // 组件：libaws-cpp-sdk-core.so

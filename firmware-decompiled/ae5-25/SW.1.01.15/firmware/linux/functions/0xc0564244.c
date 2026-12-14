@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的解析路径（uart_parse_options），调用 simple_strtoul。
+// 功能：解析串口控制台选项字符串（波特率、校验、数据位、流控），写入选项位域并返回波特率。
 // 名称：uart_parse_options
 // 地址：0xc0564244
 // 组件：Linux

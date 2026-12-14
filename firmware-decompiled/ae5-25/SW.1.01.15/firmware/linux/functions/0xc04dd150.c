@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、vfat_find 的调用。
+// 功能：VFAT 删除文件：加锁 vfat_find 找到目录项，fat_remove_entries 删除，清 nlink、更新 ctime 并 detach inode。
 // 名称：vfat_unlink
 // 地址：0xc04dd150
 // 组件：Linux

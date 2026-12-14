@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OPENSSL_sk_num 的调用。
+// 功能：实现 RSA_check_key_ex：检查条件或比较数据并返回判断结果；调用 ERR_put_error、OPENSSL_sk_num、BN_num_bits、FUN_00139918、BN_new，使用字符串 "crypto/rsa/rsa_chk.c"，并访问全局量 LAB_00138248，根据条件分支处理。
 // 名称：RSA_check_key_ex
 // 地址：0x13807c
 // 组件：libcrypto.so.1.1

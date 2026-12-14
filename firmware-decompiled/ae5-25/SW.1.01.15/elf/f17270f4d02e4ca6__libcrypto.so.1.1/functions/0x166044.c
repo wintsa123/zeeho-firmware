@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、OPENSSL_sk_set_cmp_func 的调用。
+// 功能：实现 X509v3_addr_add_prefix：设置、写入或发送数据；调用 FUN_00165ca4、OPENSSL_sk_new_null、OPENSSL_sk_set_cmp_func、FUN_00165850、OPENSSL_sk_push，操作全局量 LAB_00166080，根据条件分支处理。
 // 名称：X509v3_addr_add_prefix
 // 地址：0x166044
 // 组件：libcrypto.so.1.1

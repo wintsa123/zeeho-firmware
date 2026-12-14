@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QVariantAnimation::setKeyValueAt。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_414d6d90、FUN_414d5954。
 // 名称：FUN_414d6dc0
 // 地址：0x414d6dc0
 // 组件：libQt5Core.so.5.3.2

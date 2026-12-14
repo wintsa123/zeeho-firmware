@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 ObexUtilSetPathRequestEx：设置、写入或发送数据；调用 CsrPmemFree、FUN_0015a2bc、FUN_0015c830、FUN_0015c32c、FUN_0015ed1c，操作全局量 LAB_001602e6，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilSetPathRequestEx
 // 地址：0x1602a0
 // 组件：libGbtsTask.so

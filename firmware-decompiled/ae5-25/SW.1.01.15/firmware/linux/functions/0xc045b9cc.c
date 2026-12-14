@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess 的调用。
+// 功能：读取 pids.current：以原子访问读取 pids css 的 current 计数字段（css+0x68 的 64 位）并返回。
 // 名称：pids_current_read
 // 地址：0xc045b9cc
 // 组件：Linux

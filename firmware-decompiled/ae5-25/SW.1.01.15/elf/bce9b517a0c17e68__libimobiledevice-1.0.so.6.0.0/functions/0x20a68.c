@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、debugserver_command_new 的调用。
+// 功能：实现 debugserver_client_set_environment_hex_encoded：设置、写入或发送数据；调用 strdup、debugserver_command_new、debugserver_client_send_command、debugserver_command_free、free，使用字符串 "QEnvironmentHexEncoded:"，根据条件分支处理。
 // 名称：debugserver_client_set_environment_hex_encoded
 // 地址：0x20a68
 // 组件：libimobiledevice-1.0.so.6.0.0

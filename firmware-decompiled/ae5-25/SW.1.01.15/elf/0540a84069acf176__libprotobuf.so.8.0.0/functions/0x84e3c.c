@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::SetInt64 的调用。
+// 功能：实现 SetInt64：设置、写入或发送数据；调用 google::protobuf::internal::GeneratedMessageReflection::SetInt64、FUN_00083f14、FUN_00084040、ExtensionSet::SetInt64，使用字符串 "SetInt64"，根据条件分支处理，读写参数对象字段。
 // 名称：SetInt64
 // 地址：0x84e3c
 // 组件：libprotobuf.so.8.0.0

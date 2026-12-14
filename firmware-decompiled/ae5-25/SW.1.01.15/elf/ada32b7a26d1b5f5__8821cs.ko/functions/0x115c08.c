@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PhySetTxPowerLevel、hal_mpt_SetContinuousTx 的调用。
+// 功能：实现 SetContinuousTx：设置、写入或发送数据；调用 PhySetTxPowerLevel、hal_mpt_SetContinuousTx。
 // 名称：SetContinuousTx
 // 地址：0x115c08
 // 组件：8821cs.ko

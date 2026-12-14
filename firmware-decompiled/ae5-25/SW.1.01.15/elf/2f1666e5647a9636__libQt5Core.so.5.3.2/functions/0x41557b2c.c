@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_func、QString::clear 的调用。
+// 功能：实现 refresh：处理相关业务逻辑；调用 QFileInfo::refresh、d_func、FUN_41557b7c、QString::clear，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：refresh
 // 地址：0x41557b2c
 // 组件：libQt5Core.so.5.3.2

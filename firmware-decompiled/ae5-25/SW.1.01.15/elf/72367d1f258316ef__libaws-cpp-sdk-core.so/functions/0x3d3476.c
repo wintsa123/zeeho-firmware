@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：返回 std::string→std::reference_wrapper<Aws::Config::Profile::SsoSession const> 的节点分配器（将 value 分配器 rebind 到 _Hash_node<pair<std::string const, std::reference_wrapper<Aws::Config::Profile::SsoSession const>>, false> 后的副本）。
 // 名称：_M_node_allocator
 // 地址：0x3d3476
 // 组件：libaws-cpp-sdk-core.so

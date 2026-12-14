@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_rename、unlock_rename 的调用。
+// 功能：锁定重命名涉及的两个工作目录：两目录不同时调用 lock_rename，失败则解锁并打印告警返回 -EIO，目录相同或加锁成功返回 0。
 // 名称：ovl_lock_rename_workdir
 // 地址：0xc04ea690
 // 组件：Linux

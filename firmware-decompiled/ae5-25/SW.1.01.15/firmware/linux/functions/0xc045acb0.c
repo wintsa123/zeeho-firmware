@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_node_from_dentry、mutex_lock 的调用。
+// 功能：填充 cgroupstats 结构：确认 dentry 属于 cgroup 文件系统后，遍历 cgroup 下所有任务，按任务状态累加 running/sleeping/io/uninterruptible 等计数并返回。
 // 名称：cgroupstats_build
 // 地址：0xc045acb0
 // 组件：Linux

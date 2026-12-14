@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_high_res_clock_get_ticks、aws_h2_frame_new_ping 的调用。
+// 功能：主动发送 PING：校验负载为空或 8 字节，读取高精度时钟生成负载，创建 PING 帧并复制负载；锁内加入待发送队列、置待发标志并调度跨线程任务
 // 名称：FUN_004387c0
 // 地址：0x4387c0
 // 组件：libaws-cpp-sdk-core.so

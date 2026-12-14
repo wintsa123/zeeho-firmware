@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：sysfs 设置 max_sectors_kb：解析 KB 值，校验位于 2KB 与硬件 max_hw_sectors 之间，换算成 512 字节扇区写入 q->max_sectors，非法返回 -EINVAL。
 // 名称：queue_max_sectors_store
 // 地址：0xc051ceac
 // 组件：Linux

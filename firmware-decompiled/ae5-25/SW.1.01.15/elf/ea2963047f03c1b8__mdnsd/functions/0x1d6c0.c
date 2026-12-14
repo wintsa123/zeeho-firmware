@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2170 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00034170、FUN_0003cd9c、FUN_000324dc、FUN_0003debc、FUN_000158a4，使用字符串 "AnswerQuestionWithLORecord ERROR m->CurrentRe…"，并访问全局量 LAB_0001d70c，根据条件分支处理。
 // 名称：FUN_0001d6c0
 // 地址：0x1d6c0
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 SSL_SESSION_set1_master_key：设置、写入或发送数据；调用 memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SSL_SESSION_set1_master_key
 // 地址：0x35ac8
 // 组件：libssl.so.1.1

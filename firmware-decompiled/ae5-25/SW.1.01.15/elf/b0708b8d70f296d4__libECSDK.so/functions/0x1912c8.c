@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_EndianSwapRequired、fwrite 的调用。
+// 功能：实现 FileWrite：构造异常对象并抛出异常；调用 ECSDK_MARKUP::FilePos::FileWrite、x_EndianSwapRequired、fwrite、__cxa_throw_bad_array_new_length、operator_new__，使用字符串 "endian_swap"，根据条件分支处理，读写参数对象字段。
 // 名称：FileWrite
 // 地址：0x1912c8
 // 组件：libECSDK.so

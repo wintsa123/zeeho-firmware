@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SharedBuffer::editResize、memmove 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 android::String16::remove、FUN_0001c9ee、SharedBuffer::editResize、memmove、SharedBuffer::release，操作全局量 LAB_0001cf62、LAB_0001cf1c，根据条件分支处理，读写参数对象字段。
 // 名称：remove
 // 地址：0x1cef6
 // 组件：libutils.so

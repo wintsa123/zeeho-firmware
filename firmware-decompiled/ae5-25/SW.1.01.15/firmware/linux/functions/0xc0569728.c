@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_long、__aeabi_uidivmod 的调用。
+// 功能：在 [start, start+range) 内随机选择一个页对齐地址：修正起止页边界后用 get_random_long 取模偏移。
 // 名称：randomize_page
 // 地址：0xc0569728
 // 组件：Linux

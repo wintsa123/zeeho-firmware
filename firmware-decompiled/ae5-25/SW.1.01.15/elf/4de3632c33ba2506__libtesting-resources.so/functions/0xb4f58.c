@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PostFlagParsingInit、WriteToShardStatusFileIfNeeded 的调用。
+// 功能：过滤测试并按随机种子和重复次数调度执行所有测试迭代，汇总并返回测试结果。
 // 名称：RunAllTests
 // 地址：0xb4f58
 // 组件：libtesting-resources.so

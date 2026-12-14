@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、strlen 的调用。
+// 功能：实现 sqlite3_load_extension：查询、读取或获取所需数据；调用 sqlite3_mutex_enter、strlen、VectorShiftRight、sqlite3_mprintf、sqlite3_free，使用字符串 "not authorized"，并访问全局量 LAB_0003ed4a，根据条件分支处理。
 // 名称：sqlite3_load_extension
 // 地址：0x3ecf4
 // 组件：libsqlite3.so.0.8.6

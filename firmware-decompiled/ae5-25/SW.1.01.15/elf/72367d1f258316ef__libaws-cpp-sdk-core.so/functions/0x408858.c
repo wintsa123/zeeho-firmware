@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_string_destroy 的调用。
+// 功能：销毁 IMDS 请求上下文：释放连接、响应与 token 缓冲区、路径字符串、HTTP 消息和重试令牌，并释放客户端与对象内存。
 // 名称：FUN_00408858
 // 地址：0x408858
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 param_set_ulong、mutex_lock 的调用。
+// 功能：设置全局默认磁盘事件轮询间隔：param_set_ulong 解析参数，遍历全部磁盘调用 disk_flush_events 立即生效。
 // 名称：disk_events_set_dfl_poll_msecs
 // 地址：0xc0525540
 // 组件：Linux

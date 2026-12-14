@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 4 写入 param_2 偏移 0x124 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000321ce、FUN_00032344、FUN_0003cd9c、FUN_00035130、FUN_0001584c，使用字符串 "ERROR: SubscribeToDNSPushNotificationServer p…"，并访问全局量 DAT_0006414c，根据条件分支处理。
 // 名称：FUN_00030a7c
 // 地址：0x30a7c
 // 组件：mdnsd

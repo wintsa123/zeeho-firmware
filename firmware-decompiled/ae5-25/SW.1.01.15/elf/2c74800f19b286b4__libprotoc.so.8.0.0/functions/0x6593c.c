@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WriteServiceDocComment、builtin_strncpy 的调用。
+// 功能：实现 Generate：处理相关业务逻辑；调用 google::protobuf::compiler::java::ServiceGenerator::Generate、WriteServiceDocComment、builtin_strncpy、google::protobuf::io::Printer::Print、operator_delete，使用字符串 "static"，根据条件分支处理，返回处理结果。
 // 名称：Generate
 // 地址：0x6593c
 // 组件：libprotoc.so.8.0.0

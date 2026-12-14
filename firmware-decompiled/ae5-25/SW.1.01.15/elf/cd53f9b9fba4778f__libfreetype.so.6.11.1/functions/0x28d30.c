@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_RoundFix、FT_Outline_Transform 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00028350、FT_RoundFix、FT_Outline_Transform、FT_Outline_Translate、FT_Vector_Transform，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00028d30
 // 地址：0x28d30
 // 组件：libfreetype.so.6.11.1

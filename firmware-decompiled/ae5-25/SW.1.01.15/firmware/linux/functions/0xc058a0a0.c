@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：执行 runtime PM 回调：处理 irq-safe 标志与中断开关，调用回调并记录结果，将 -ENOSYS 转为 -EIO。
 // 名称：rpm_callback
 // 地址：0xc058a0a0
 // 组件：Linux

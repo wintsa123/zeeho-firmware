@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_vm_area_node、warn_alloc 的调用。
+// 功能：vmalloc 分配核心：校验 size/align/范围，__get_vm_area_node 取虚拟区，alloc_pages 按 order 分配页（必要时降级），map_vm_area 建立映射；失败回滚区域，返回虚拟地址或 NULL。
 // 名称：__vmalloc_node_range
 // 地址：0xc0483e94
 // 组件：Linux

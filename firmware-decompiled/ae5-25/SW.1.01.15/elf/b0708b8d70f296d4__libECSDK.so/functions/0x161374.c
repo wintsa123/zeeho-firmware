@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsLocalDomain、LogMsgWithLevel 的调用。
+// 功能：实现 mDNS_StartQuery_internal：初始化、分配或创建对象并建立所需关联；调用 IsLocalDomain、LogMsgWithLevel、u、mDNS_NewMessageID、DNSTypeName，使用字符串 "mDNS_StartQuery_internal: Warning! Target.typ…"，并访问全局量 LAB_001613d2，根据条件分支处理。
 // 名称：mDNS_StartQuery_internal
 // 地址：0x161374
 // 组件：libECSDK.so

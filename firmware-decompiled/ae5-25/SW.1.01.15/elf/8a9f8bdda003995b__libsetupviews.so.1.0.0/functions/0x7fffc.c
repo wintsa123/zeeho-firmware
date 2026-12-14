@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupBtView::exitSlot：打印 exitSlot 日志后调用 QObject::deleteLater 销毁蓝牙设置视图。
 // 名称：exitSlot
 // 地址：0x7fffc
 // 组件：libsetupviews.so.1.0.0

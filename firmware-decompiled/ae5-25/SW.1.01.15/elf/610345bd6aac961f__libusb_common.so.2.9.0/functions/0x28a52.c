@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 isAppleCarplaySupport：检查条件或比较数据并返回判断结果；调用 usb::BnUsbManager::isAppleCarplaySupport，读写参数对象字段，返回处理结果。
 // 名称：isAppleCarplaySupport
 // 地址：0x28a52
 // 组件：libusb_common.so.2.9.0

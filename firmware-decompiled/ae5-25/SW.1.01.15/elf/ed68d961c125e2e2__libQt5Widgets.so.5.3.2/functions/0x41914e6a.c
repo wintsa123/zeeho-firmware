@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::textCursor、QTextCursor 的调用。
+// 功能：实现 cursorRect：处理相关业务逻辑；调用 QPlainTextEdit::cursorRect、QWidgetTextControl::textCursor、FUN_419176f0、QTextCursor::~QTextCursor、FUN_418910dc，返回处理结果。
 // 名称：cursorRect
 // 地址：0x41914e6a
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02da470c、FUN_ram_02da44b2、FUN_ram_02da4146、id，使用字符串 "BM_HandleForceRetireDispBuf "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02da47a2
 // 地址：0x2da47a2
 // 组件：eCos

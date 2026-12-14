@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_STORE_free 的调用。
+// 功能：实现 SSL_CTX_set_cert_store：设置、写入或发送数据；调用 X509_STORE_free。
 // 名称：SSL_CTX_set_cert_store
 // 地址：0x35b08
 // 组件：libssl.so.1.1

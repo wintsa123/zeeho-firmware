@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、rtw_sec_read_cam 的调用。
+// 功能：实现 rtw_sec_read_cam_ent：查询、读取或获取所需数据；调用 warn_slowpath_null、rtw_sec_read_cam、_rtw_memcpy，使用字符串 "../sdk/wifi/drivers/rtl8733bs/hal/hal_com.c"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_sec_read_cam_ent
 // 地址：0x9401c
 // 组件：8733bs.ko

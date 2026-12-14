@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_clock_desc、up_read 的调用。
+// 功能：POSIX 定时器 delete 辅助：解析 timer ID 对应时钟，调用 clock_timer_delete 回调删除定时器，并释放时钟文件引用。
 // 名称：pc_timer_delete
 // 地址：0xc044d530
 // 组件：Linux

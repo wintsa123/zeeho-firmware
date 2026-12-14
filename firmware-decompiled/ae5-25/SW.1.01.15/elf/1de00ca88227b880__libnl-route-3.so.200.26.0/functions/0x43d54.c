@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、nlmsg_alloc_simple 的调用。
+// 功能：实现 rtnl_qdisc_build_delete_request：中止执行流程或报告断言失败；调用 fprintf、__assert_fail、nlmsg_alloc_simple、nlmsg_append、nlmsg_free，使用字符串 "APPLICATION BUG: %s:%d:%s: %s "，并访问全局量 LAB_00043df0，根据条件分支处理。
 // 名称：rtnl_qdisc_build_delete_request
 // 地址：0x43d54
 // 组件：libnl-route-3.so.200.26.0

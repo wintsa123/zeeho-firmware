@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find2、av_d2q 的调用。
+// 功能：实现 av_opt_get_q：查询、读取或获取所需数据；调用 av_opt_find2、FUN_0003e99c、av_d2q，操作全局量 LAB_00027eb4、LAB_00027eee，按多分支选择处理路径，读写参数对象字段。
 // 名称：av_opt_get_q
 // 地址：0x27e10
 // 组件：libavutil.so.54.15.100

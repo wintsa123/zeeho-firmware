@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41966228。
+// 功能：实现 windowFrameRect：处理相关业务逻辑；调用 QGraphicsWidget::windowFrameRect、FUN_41966228，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：windowFrameRect
 // 地址：0x4197d5aa
 // 组件：libQt5Widgets.so.5.3.2

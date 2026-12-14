@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：停止并释放音频播放/录音对象，清空全局指针并复位初始化标记。
 // 名称：release
 // 地址：0x5248c
 // 组件：libECSDKFramework.so

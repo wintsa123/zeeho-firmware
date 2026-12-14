@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsInvalid、cJSON_IsArray 的调用。
+// 功能：判断 JSON 值是否为数组：无效节点返回 false，否则通过 cJSON_IsArray 检查节点类型并返回判定结果。
 // 名称：aws_json_value_is_array
 // 地址：0x5687d0
 // 组件：libaws-cpp-sdk-core.so

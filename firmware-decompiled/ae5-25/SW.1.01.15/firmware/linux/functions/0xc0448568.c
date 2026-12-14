@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：占位 POSIX clock 的读取函数，恒返回 0
 // 名称：dummy_clock_read
 // 地址：0xc0448568
 // 组件：Linux

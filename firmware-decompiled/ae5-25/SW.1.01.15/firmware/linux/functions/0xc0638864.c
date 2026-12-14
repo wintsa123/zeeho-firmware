@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_filter、__bpf_prog_release_part_0 的调用。
+// 功能：把过滤器附加到 SO_REUSEPORT 组：__get_filter 获取程序，分配/扩展 reuseport 结构并调用 reuseport_attach_prog 挂载，失败时释放。
 // 名称：sk_reuseport_attach_filter
 // 地址：0xc0638864
 // 组件：Linux

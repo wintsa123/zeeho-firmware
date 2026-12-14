@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 evdev_events 的调用。
+// 功能：evdev 单事件回调：包装为单个事件数组后调用 evdev_events 分发。
 // 名称：evdev_event
 // 地址：0xc05e837c
 // 组件：Linux

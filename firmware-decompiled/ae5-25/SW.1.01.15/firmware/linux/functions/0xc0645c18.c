@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 file_ns_capable、ns_capable 的调用。
+// 功能：检查 netlink socket 的命名空间能力：socket 属于内核 socket 或 file_ns_capable 成立时调用 ns_capable 校验目标命名空间能力。
 // 名称：__netlink_ns_capable
 // 地址：0xc0645c18
 // 组件：Linux

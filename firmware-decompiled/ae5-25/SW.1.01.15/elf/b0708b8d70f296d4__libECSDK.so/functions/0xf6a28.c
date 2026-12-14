@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ec05c。
+// 功能：实现 __to_xstring<std::__cxx11::string,char>：处理相关业务逻辑；调用 __gnu_cxx::__to_xstring<std::__cxx11::string, char>、__gnu_cxx::__to_xstring<std::__cxx11::string,char>、FUN_000ec05c，读写参数对象字段。
 // 名称：__to_xstring<std::__cxx11::string,char>
 // 地址：0xf6a28
 // 组件：libECSDK.so

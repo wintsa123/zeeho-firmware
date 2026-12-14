@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：实现 netlink getname：返回 sockaddr_nl 长度为 16、AF_NETLINK 族，填充本地或对端 pid，对端组播时把最高组号换算成 1<<(group-1) 返回。
 // 名称：netlink_getname
 // 地址：0xc06459c4
 // 组件：Linux

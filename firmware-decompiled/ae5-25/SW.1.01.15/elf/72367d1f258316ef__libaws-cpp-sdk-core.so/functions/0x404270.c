@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按游标添加 bool header：断言 headers 非空，在栈上构造 0x98 字节 header 描述（type=0/1 表示 false/true），调用 FUN_0040272c 入列表。
 // 名称：aws_event_stream_add_bool_header_by_cursor
 // 地址：0x404270
 // 组件：libaws-cpp-sdk-core.so

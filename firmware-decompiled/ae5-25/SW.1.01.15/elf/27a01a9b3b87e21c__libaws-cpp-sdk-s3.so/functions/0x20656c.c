@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 std::__cxx11::stringstream::stringstream、allocator、std::__cxx11::string::string、Aws::Utils::Xml::XmlNode::CreateChildElement、std::__cxx11::string::~string，使用字符串 "PartNumber"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0020656c
 // 地址：0x20656c
 // 组件：libaws-cpp-sdk-s3.so

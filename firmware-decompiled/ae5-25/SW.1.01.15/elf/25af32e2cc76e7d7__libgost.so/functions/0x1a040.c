@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、BN_dec2bn 的调用。
+// 功能：实现 gost94_nid_by_params：处理相关业务逻辑；调用 BN_new、BN_dec2bn、BN_cmp、BN_free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：gost94_nid_by_params
 // 地址：0x1a040
 // 组件：libgost.so

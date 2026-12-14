@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<Aws::S3::Model::InventoryOptionalField*>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::InventoryOptionalField*>、_Destroy_aux<true>::__destroy<Aws::S3::Model::InventoryOptionalField*>，返回处理结果。
 // 名称：_Destroy<Aws::S3::Model::InventoryOptionalField*>
 // 地址：0x2e2b4a
 // 组件：libaws-cpp-sdk-s3.so

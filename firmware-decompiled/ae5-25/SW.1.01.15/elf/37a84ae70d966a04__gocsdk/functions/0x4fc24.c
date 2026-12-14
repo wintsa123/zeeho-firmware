@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、std::__throw_bad_alloc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00078c84、FUN_00078c28、FUN_0004f1fc、FUN_00050f9c、operator_new__，操作全局量 LAB_0004fd4c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004fc24
 // 地址：0x4fc24
 // 组件：gocsdk

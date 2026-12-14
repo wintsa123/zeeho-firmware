@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：从数组构造字节游标：断言长度非零时数组指针非空，记录指针与长度返回。
 // 名称：aws_byte_cursor_from_array
 // 地址：0x55e29c
 // 组件：libaws-cpp-sdk-core.so

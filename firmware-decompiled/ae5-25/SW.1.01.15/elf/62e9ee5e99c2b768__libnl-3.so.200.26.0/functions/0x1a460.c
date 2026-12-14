@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cache_ops_lookup_safe、nl_cache_ops_put 的调用。
+// 功能：实现 __nl_cache_mngt_require：处理相关业务逻辑；调用 nl_cache_ops_lookup_safe、nl_cache_ops_put，根据条件分支处理，返回处理结果。
 // 名称：__nl_cache_mngt_require
 // 地址：0x1a460
 // 组件：libnl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 mDNSPosixProcessFDSet：中止执行流程或报告断言失败；调用 __assert_fail、FUN_00147050，使用字符串 "m != NULL"，并访问全局量 LAB_00147e86，根据条件分支处理。
 // 名称：mDNSPosixProcessFDSet
 // 地址：0x147e34
 // 组件：libECSDK.so

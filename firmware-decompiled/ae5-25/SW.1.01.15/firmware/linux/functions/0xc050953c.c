@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shash_ahash_digest 的调用。
+// 功能：shash 异步适配 digest：准备内部 tfm 并调用 shash_ahash_digest 完成摘要计算。
 // 名称：shash_async_digest
 // 地址：0xc050953c
 // 组件：Linux

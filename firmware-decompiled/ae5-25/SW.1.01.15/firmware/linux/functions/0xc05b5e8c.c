@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、cdrom_mode_sense 的调用。
+// 功能：探测 MRW 驱动器的 Power Condition 能力：读取 MRW 模式页并判断支持情况。
 // 名称：cdrom_mrw_probe_pc
 // 地址：0xc05b5e8c
 // 组件：Linux

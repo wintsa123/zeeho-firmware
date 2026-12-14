@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_value_text16 的调用。
+// 功能：实现 sqlite3_errmsg16：处理相关业务逻辑；调用 FUN_000346c4、sqlite3_mutex_enter、sqlite3_value_text16、FUN_00021a14、FUN_00034e6c，使用字符串 "out of memory"，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_errmsg16
 // 地址：0x35504
 // 组件：libsqlite3.so.0.8.6

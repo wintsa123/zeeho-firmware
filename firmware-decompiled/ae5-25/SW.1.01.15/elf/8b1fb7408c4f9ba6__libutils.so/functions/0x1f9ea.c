@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Looper::MessageEnvelope::MessageEnvelope 的调用。
+// 功能：实现 do_splat：处理相关业务逻辑；调用 Looper::MessageEnvelope::MessageEnvelope，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：do_splat
 // 地址：0x1f9ea
 // 组件：libutils.so

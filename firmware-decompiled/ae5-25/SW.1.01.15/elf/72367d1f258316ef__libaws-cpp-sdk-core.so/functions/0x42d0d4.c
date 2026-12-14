@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：正常解码一条入站消息：必要时先触发入站请求回调获得流，检查流的接收窗口，取读缓冲首消息按窗口裁剪游标调用 aws_h1_decode 推进解码并更新窗口、拷贝标记与流完成状态
 // 名称：FUN_0042d0d4
 // 地址：0x42d0d4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::clearProperty、QTextFormatCollection::indexForFormat 的调用。
+// 功能：实现 insertColumns：设置、写入或发送数据；调用 QTextTable::insertColumns、FUN_41b436b0、FUN_41b2ff10、FUN_41b43554、FUN_41b27422，操作全局量 LAB_41b449c6、LAB_41b449ca，根据条件分支处理，包含循环遍历。
 // 名称：insertColumns
 // 地址：0x41b44968
 // 组件：libQt5Gui.so.5.3.2

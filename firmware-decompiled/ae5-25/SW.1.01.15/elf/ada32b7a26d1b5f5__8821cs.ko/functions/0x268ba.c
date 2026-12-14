@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_buf_free 的调用。
+// 功能：实现 rtw_free_mlme_priv_ie_data：清理、释放相关资源或注销对象；调用 rtw_buf_free，读写参数对象字段。
 // 名称：rtw_free_mlme_priv_ie_data
 // 地址：0x268ba
 // 组件：8821cs.ko

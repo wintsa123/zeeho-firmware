@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String8、RefBase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00026d6a、android::String8::~String8、android::RefBase::~RefBase，操作全局量 DAT_00042c2c、PTR_LAB_00027428_1_00042c50，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000273c4
 // 地址：0x273c4
 // 组件：device_server

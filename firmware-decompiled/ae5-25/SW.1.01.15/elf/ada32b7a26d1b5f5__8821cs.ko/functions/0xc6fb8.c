@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 0xf000 按位与的结果是否为零。
+// 功能：实现 cfg_txagg_sdio_align_88xx：处理相关业务逻辑；使用字符串 "[TRACE]%s ===> "，并访问全局量 LAB_000c707a，根据条件分支处理，包含循环遍历。
 // 名称：cfg_txagg_sdio_align_88xx
 // 地址：0xc6fb8
 // 组件：8821cs.ko

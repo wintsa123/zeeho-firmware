@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWeakPointer、ModuleProperty::getName 的调用。
+// 功能：ModuleManagerImpl::moduleStartup：按名查找模块与属性；若尚未在已启动列表则记录 "startup initialized." 返回 1，否则调用模块启动虚方法并加锁把模块名从待启动列表移入已启动列表，成功时通知状态 2。
 // 名称：moduleStartup
 // 地址：0x41f9ca2c
 // 组件：libappframework.so.1.0.0

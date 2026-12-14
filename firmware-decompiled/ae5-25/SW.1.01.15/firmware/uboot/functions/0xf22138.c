@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 (&DAT_00f5b6dc)[param_1 * 8] 分派处理分支。
+// 功能：实现 thunk_FUN_00f2946c：处理相关业务逻辑；调用 FUN_00f19ce4，使用字符串 "[TCON]unsupport gpio range "，并访问全局量 LAB_00f29518，按多分支选择处理路径。
 // 名称：thunk_FUN_00f2946c
 // 地址：0xf22138
 // 组件：U-Boot

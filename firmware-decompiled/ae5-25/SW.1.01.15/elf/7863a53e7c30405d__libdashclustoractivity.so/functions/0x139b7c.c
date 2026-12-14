@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RightOperator、QSharedPointer 的调用。
+// 功能：MotoSet::ModeaddOperator：若 param_1[100] 非 0，则把 this+0x60 置 1（模式加方向标志），以空 QSharedPointer 调用 RightOperator，之后恢复 this+0x60=0。
 // 名称：ModeaddOperator
 // 地址：0x139b7c
 // 组件：libdashclustoractivity.so

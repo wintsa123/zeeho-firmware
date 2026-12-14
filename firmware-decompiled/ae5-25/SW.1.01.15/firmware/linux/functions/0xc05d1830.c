@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、config_item_init_type_name 的调用。
+// 功能：创建 OS 扩展属性 configfs 项：分配项结构并初始化名字与 config_item 类型，kstrdup 属性名、初始化数据/类型及链表，检查非法名称后挂入接口扩展属性组。
 // 名称：ext_prop_make
 // 地址：0xc05d1830
 // 组件：Linux

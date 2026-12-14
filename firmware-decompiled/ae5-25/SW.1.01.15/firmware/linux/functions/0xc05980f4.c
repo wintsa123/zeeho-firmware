@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_up_process 的调用。
+// 功能：唤醒 host 的 SCSI 错误处理线程。
 // 名称：scsi_eh_wakeup
 // 地址：0xc05980f4
 // 组件：Linux

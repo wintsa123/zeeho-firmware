@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：通过重试策略虚表调度已获取令牌的重试
 // 名称：aws_retry_strategy_schedule_retry
 // 地址：0x4670f4
 // 组件：libaws-cpp-sdk-core.so

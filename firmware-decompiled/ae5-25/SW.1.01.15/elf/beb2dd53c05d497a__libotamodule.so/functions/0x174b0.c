@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref、QString 的调用。
+// 功能：QSharedPointer<QStringList> 的自定义删除器：递减并释放目标 QStringList（逐项析构 QString、销毁列表存储），并释放删除器参数。
 // 名称：deleter
 // 地址：0x174b0
 // 组件：libotamodule.so

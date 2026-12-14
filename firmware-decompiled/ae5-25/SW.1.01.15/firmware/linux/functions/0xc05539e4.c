@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的写入路径（tty_write_message），调用 mutex_lock、tty_lock、tty_unlock。
+// 功能：内核消息写入 tty：加写锁和 tty 锁，若驱动有 write 回调且 tty 已打开则对消息 strlen 后调用 write 输出
 // 名称：tty_write_message
 // 地址：0xc05539e4
 // 组件：Linux

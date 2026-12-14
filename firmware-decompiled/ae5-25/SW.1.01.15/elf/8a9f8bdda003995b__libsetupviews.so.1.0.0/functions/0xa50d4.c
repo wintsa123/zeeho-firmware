@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000a50c4。
+// 功能：QSequentialIterableImpl::atImpl<QList<int>>：按索引取出 QList<int> 的元素并封装为 QVariant 返回。
 // 名称：atImpl<QList<int>>
 // 地址：0xa50d4
 // 组件：libsetupviews.so.1.0.0

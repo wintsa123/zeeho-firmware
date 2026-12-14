@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netif_tx_stop_all_queues 的调用。
+// 功能：实现 _rtw_mi_netif_stop_queue：清理、释放相关资源或注销对象；调用 netif_tx_stop_all_queues，读写参数对象字段，返回处理结果。
 // 名称：_rtw_mi_netif_stop_queue
 // 地址：0x3c108
 // 组件：8733bs.ko

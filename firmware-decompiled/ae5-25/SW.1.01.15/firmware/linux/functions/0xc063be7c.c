@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、dev_seq_printf_stats 的调用。
+// 功能：/proc/net/dev 序列 show 回调：首条记录输出两行表头（Inter-| Receive 与 face |bytes... 列名），其他条目调用 dev_seq_printf_stats 打印设备统计。
 // 名称：dev_seq_show
 // 地址：0xc063be7c
 // 组件：Linux

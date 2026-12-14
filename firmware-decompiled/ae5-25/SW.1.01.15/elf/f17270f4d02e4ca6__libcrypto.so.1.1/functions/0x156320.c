@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_print_errors_cb、OPENSSL_sk_num 的调用。
+// 功能：实现 UI_process：解析输入并执行相应处理流程；调用 ERR_print_errors_cb、OPENSSL_sk_num、OPENSSL_sk_value、ERR_put_error、ERR_add_error_data，使用字符串 "flushing"，并访问全局量 LAB_001552d8_1，根据条件分支处理。
 // 名称：UI_process
 // 地址：0x156320
 // 组件：libcrypto.so.1.1

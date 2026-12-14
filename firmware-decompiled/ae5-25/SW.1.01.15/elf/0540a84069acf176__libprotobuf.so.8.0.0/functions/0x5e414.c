@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::find_first_of 的调用。
+// 功能：实现 SplitStringAllowEmpty：检查条件或比较数据并返回判断结果；调用 google::protobuf::SplitStringAllowEmpty、strlen、std::__cxx11::string::find_first_of、std::__cxx11::string::_M_construct<char_const*>、emplace_back<std::__cxx11::string>，使用字符串 "%s: __pos (which is %zu) > this->size()…
 // 名称：SplitStringAllowEmpty
 // 地址：0x5e414
 // 组件：libprotobuf.so.8.0.0

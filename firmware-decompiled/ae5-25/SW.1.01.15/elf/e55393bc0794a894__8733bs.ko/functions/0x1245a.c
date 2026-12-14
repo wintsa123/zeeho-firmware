@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、_rtw_mfree 的调用。
+// 功能：实现 p2p_protocol_wk_cmd：处理相关业务逻辑；调用 _rtw_zmalloc、_rtw_mfree、_rtw_init_listhead、rtw_enqueue_cmd，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：p2p_protocol_wk_cmd
 // 地址：0x1245a
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00026e98。
+// 功能：实现 sqlite3_result_null：处理相关业务逻辑；调用 FUN_00026e98，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_result_null
 // 地址：0x27a94
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、xfrm_get_acqseq 的调用。
+// 功能：发送 ACQUIRE 协商请求：生成 acquire 序号，构造含策略/模板的 netlink 消息并发送给 KM。
 // 名称：xfrm_send_acquire
 // 地址：0xc0693748
 // 组件：Linux

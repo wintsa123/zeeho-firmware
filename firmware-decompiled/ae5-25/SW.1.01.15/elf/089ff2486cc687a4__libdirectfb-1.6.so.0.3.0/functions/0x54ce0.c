@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_colorhash_invalidate、fusion_reactor_dispatch 的调用。
+// 功能：实现 dfb_palette_update：设置、写入或发送数据；调用 dfb_colorhash_invalidate、fusion_reactor_dispatch，操作全局量 DAT_000bddb4，读写参数对象字段。
 // 名称：dfb_palette_update
 // 地址：0x54ce0
 // 组件：libdirectfb-1.6.so.0.3.0

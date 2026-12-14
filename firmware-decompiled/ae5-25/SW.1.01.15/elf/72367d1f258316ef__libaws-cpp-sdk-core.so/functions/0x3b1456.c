@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、map 的调用。
+// 功能：用 Aws 分配器分配并构造错误码到 AWSError 的映射对象，返回新 map 指针。
 // 名称：New<std::map<std::__cxx11::string,Aws::Client::AWSError<Aws::Client::CoreErrors>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Client::AWSError<Aws::Client::CoreErrors>>>>>
 // 地址：0x3b1456
 // 组件：libaws-cpp-sdk-core.so

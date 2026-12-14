@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_block_constprop_0、memmove 的调用。
+// 功能：排空 per-CPU slab 数组：按部分排空模式决定批量大小，调用 free_block 释放若干对象，memmove 移动剩余数组并更新计数
 // 名称：drain_array_locked.constprop.0
 // 地址：0xc048a94c
 // 组件：Linux

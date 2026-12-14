@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的传输路径（usb_stor_bulk_transfer_buf），调用 usb_stor_msg_common、interpret_urb_result。
+// 功能：usb-storage 线性缓冲区批量传输：配置 bulk URB 并同步等待，输出实际传输长度，返回传输结果码。
 // 名称：usb_stor_bulk_transfer_buf
 // 地址：0xc05cce14
 // 组件：Linux

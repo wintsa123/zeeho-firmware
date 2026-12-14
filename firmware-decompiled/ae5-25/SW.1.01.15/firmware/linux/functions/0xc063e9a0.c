@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_class_hash_alloc、rtnl_is_locked 的调用。
+// 功能：按装填因子扩容 qdisc 类散列表：当元素数*4 超过桶数*3 时分配两倍大小新表，在 RTNL 锁保护下把旧表中所有类节点重新哈希搬移到新表，最后替换表指针/大小/掩码并释放旧表。
 // 名称：qdisc_class_hash_grow
 // 地址：0xc063e9a0
 // 组件：Linux

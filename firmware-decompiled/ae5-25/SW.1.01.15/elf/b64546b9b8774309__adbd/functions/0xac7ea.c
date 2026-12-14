@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fileno 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000295ac、fopen、fileno、ioctl、__errno_location，使用字符串 "ui_openssl.c"，并访问全局量 DAT_000e647c，根据条件分支处理。
 // 名称：FUN_000ac7ea
 // 地址：0xac7ea
 // 组件：adbd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、__aeabi_uidivmod 的调用。
+// 功能：实现 BN_mod_exp_mont_word：处理相关业务逻辑；调用 ERR_put_error、__aeabi_uidivmod、BN_num_bits、BN_set_word、BN_CTX_start，使用字符串 "bn_exp.c"，并访问全局量 LAB_001fbd8c，根据条件分支处理。
 // 名称：BN_mod_exp_mont_word
 // 地址：0x1fbd34
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swr_inject_silence、memcpy 的调用。
+// 功能：实现 swr_inject_silence：处理相关业务逻辑；调用 FUN_00017d44、memset、memcpy、av_log、swr_convert，使用字符串 "adding %d audio samples of silence "，并访问全局量 LAB_00019196，根据条件分支处理。
 // 名称：swr_inject_silence
 // 地址：0x190ac
 // 组件：libswresample.so.1.1.100

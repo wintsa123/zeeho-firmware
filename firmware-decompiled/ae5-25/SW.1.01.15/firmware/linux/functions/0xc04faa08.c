@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_verify_obj_part_0 的调用。
+// 功能：校验对象在所属目录中的登记关系：确认父对象类型为目录，遍历父目录子链表统计该对象出现次数并逐个校验子项，异常时 printk 并用 software_udf 终止。
 // 名称：yaffs_verify_obj_in_dir
 // 地址：0xc04faa08
 // 组件：Linux

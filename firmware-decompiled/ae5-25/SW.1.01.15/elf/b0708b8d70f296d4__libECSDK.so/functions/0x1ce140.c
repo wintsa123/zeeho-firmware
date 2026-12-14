@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncasecmp 的调用。
+// 功能：实现 ENGINE_get_pkey_asn1_meth_str：查询、读取或获取所需数据；调用 strlen、strncasecmp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：ENGINE_get_pkey_asn1_meth_str
 // 地址：0x1ce140
 // 组件：libECSDK.so

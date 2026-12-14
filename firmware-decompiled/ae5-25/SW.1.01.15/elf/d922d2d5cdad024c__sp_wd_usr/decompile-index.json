@@ -9,7 +9,7 @@
     "external": 16,
     "entries": 43,
     "functions": 27,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -180,9 +180,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10784.c",
-      "sha256": "f50957771233cb1673023c6da6bd878e3480cd9625b5c8bd95ab11361a2ed77e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea7a754009cffc0e2d4ae684b106935cf4823992b16163e7668d6f368072676e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getopt、__ctype_b_loc、fprintf、atoi、abort；使用字符串 \"det:T:\"；并访问全局量 LAB_000107a8"
     },
     {
       "address": "0x10a4c",
@@ -246,9 +247,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b0c.c",
-      "sha256": "ed97129d3a37e6d25c2f642005865275247d2d53589d235168fcaccdba5cf948",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "febc07cf626fd14935d97052e95ff45ca6afe6493f50a22f2b551ea473b8096d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、ioctl、puts；使用字符串 \"Got signo %d \"；并访问全局量 DAT_00022068"
     },
     {
       "address": "0x10b64",
@@ -265,9 +267,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ba8.c",
-      "sha256": "840335bd3b09affd3a328eb68b3342895a5ad120aed1976a20d1bf180a0abad5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91dbeed0117ba6afd650211eca46f78398eb3ab67149587180743d0ceaf2a082",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x10bec",

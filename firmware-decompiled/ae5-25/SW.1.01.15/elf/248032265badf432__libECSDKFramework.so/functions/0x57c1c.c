@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报乘员存在状态事件（type 10），以 present 布尔字段发送。
 // 名称：uploadPassengerStatus
 // 地址：0x57c1c
 // 组件：libECSDKFramework.so

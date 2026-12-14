@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 resched_curr 的调用。
+// 功能：任务切换到 RT 类：若任务在运行队列上则更新 rt_rq 队列并按需 resched_curr 触发抢占。
 // 名称：switched_to_rt
 // 地址：0xc0438964
 // 组件：Linux

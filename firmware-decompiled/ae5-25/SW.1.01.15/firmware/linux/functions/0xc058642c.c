@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：按类型和序号读取平台设备资源：遍历 pdev->resource 数组，匹配 IORESOURCE 类型位（0x1f00）并按 index 定位，返回资源指针或 NULL。
 // 名称：platform_get_resource
 // 地址：0xc058642c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_loop_group_get_next_loop 的调用。
+// 功能：获取连接请求指定的或从事件循环组轮转选择的事件循环
 // 名称：FUN_00455184
 // 地址：0x455184
 // 组件：libaws-cpp-sdk-core.so

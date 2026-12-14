@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fmemopen、dcgettext 的调用。
+// 功能：实现 psiginfo：处理相关业务逻辑；调用 fmemopen、FUN_41db7a70、fprintf、dcgettext、__libc_current_sigrtmin，使用字符串 "%s%ssignal %d "，并访问全局量 DAT_41e45c00，按多分支选择处理路径。
 // 名称：psiginfo
 // 地址：0x41da784c
 // 组件：libc-2.30.so

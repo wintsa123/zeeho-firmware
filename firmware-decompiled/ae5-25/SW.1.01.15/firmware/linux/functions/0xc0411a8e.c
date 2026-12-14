@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：通用内存转储：按 32 字节一行打印 [start,end) 区间，先取值后格式化，访问失败用 ??????? 占位
 // 名称：dump_mem
 // 地址：0xc0411a8e
 // 组件：Linux

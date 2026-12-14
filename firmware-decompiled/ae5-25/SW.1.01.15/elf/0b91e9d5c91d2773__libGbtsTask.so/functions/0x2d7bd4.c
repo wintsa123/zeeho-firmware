@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x44 处的操作。
+// 功能：实现 CsrBtGattConnFsmPrivateCentralScanReconnect：解析输入并执行相应处理流程；调用 FUN_002d5b8c、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattConnFsmPrivateCentralScanReconnect
 // 地址：0x2d7bd4
 // 组件：libGbtsTask.so

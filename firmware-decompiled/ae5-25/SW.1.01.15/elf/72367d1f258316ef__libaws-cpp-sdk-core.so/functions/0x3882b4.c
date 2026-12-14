@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::FirstChild、XMLNode::Value 的调用。
+// 功能：取元素首个文本子节点的 Value 并返回，不存在文本子节点时返回空字符串。
 // 名称：GetText
 // 地址：0x3882b4
 // 组件：libaws-cpp-sdk-core.so

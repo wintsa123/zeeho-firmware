@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_open_dyn_buf、avio_w8 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_open_dyn_buf、avio_w8、avio_wb16、avio_wb32、avio_flush，根据条件分支处理。
 // 名称：FUN_00086004
 // 地址：0x86004
 // 组件：libavformat.so.56.15.102

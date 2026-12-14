@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clearSelection 的调用。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QItemSelectionModel::clear、clearSelection，返回处理结果。
 // 名称：clear
 // 地址：0x41582488
 // 组件：libQt5Core.so.5.3.2

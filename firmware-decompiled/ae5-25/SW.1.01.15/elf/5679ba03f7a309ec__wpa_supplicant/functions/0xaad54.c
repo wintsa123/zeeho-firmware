@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00024f92、FUN_000204c8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024f92、FUN_000204c8、FUN_000aacf2、FUN_000aabfc，使用字符串 "RSN: expired PMKSA cache entry for %02x:%02x:…"，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000aad54
 // 地址：0xaad54
 // 组件：wpa_supplicant

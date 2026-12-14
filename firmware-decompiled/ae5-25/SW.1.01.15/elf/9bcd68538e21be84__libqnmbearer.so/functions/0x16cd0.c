@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::userType、QVariant::constData 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00016b94、QVariant::userType、QVariant::constData、FUN_000163d2、QVariant::convert，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00016cd0
 // 地址：0x16cd0
 // 组件：libqnmbearer.so

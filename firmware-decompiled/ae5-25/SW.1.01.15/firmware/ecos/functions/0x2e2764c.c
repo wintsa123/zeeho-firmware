@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(byte *)(iVar4 + 0x40) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e34840、FUN_ram_02e26404、FUN_ram_02e2635e、FUN_ram_02ddbd6c、FUN_ram_02d1b4fc，使用字符串 "PANEL_LVDS_8BIT_HSD080IFW1_A_init"，并访问全局量 LAB_ram_02e28ad4，按多分支选择处理路径。
 // 名称：FUN_ram_02e2764c
 // 地址：0x2e2764c
 // 组件：eCos

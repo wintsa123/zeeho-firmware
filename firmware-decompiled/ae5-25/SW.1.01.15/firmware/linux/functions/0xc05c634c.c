@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示设备描述符 bcdDevice 版本字段（四位十六进制）。
 // 名称：bcdDevice_show
 // 地址：0xc05c634c
 // 组件：Linux

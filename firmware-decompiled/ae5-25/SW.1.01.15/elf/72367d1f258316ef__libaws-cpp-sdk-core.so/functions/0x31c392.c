@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_GetObjectItem 的调用。
+// 功能：在对象成员中按名称查找是否存在匹配键（忽略大小写），存在返回真
 // 名称：cJSON_AS4CPP_HasObjectItem
 // 地址：0x31c392
 // 组件：libaws-cpp-sdk-core.so

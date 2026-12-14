@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem4、IpcModule::ipc_set_setItem4 的调用。
+// 功能：SetMessageBox 元调用分派（qt_static_metacall）：按方法索引分派设置对话框逻辑：0–5 读取/提交 setItem4 等 IPC 配置项，6–10 保存设置前值、写 IPC setItem2/setItem3 并启动定时器，12 校验超时后写入失败配置，13 写 FCW 有效状态，14 更新 FCW 参数。
 // 名称：FUN_00186f5c
 // 地址：0x186f5c
 // 组件：libdashclustoractivity.so

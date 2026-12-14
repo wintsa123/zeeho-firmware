@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTableView::scrollTo 的调用。
+// 功能：实现 scrollToItem：处理相关业务逻辑；调用 QTableWidget::scrollToItem、FUN_4194f64c、FUN_4194e548、QTableView::scrollTo，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：scrollToItem
 // 地址：0x4194ed98
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_aalg_get_byidx、xfrm_ealg_get_byidx 的调用。
+// 功能：构造并广播 SADB_ACQUIRE 请求：按策略地址族与算法数量计算 skb 长度，分配后写 sadb_msg 头，填地址、选择子、模板(模式/reqid/算法)、加密与认证算法扩展及密钥长度等，用 xfrm_aalg_get_byidx/xfrm_ealg_get_byidx 取算法名，最后 pfkey_broadcast 广播。
 // 名称：pfkey_send_acquire
 // 地址：0xc06c5f6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41e09fc0。
+// 功能：实现 __gnu_mcount_nc：处理相关业务逻辑；调用 FUN_41e09fc0。
 // 名称：__gnu_mcount_nc
 // 地址：0x41e0a6f0
 // 组件：libc-2.30.so

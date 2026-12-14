@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、__xmlRegisterNodeDefaultValue 的调用。
+// 功能：实现 xmlNewDoc：初始化、分配或创建对象并建立所需关联；调用 FUN_00040268、memset、xmlStrdup、__xmlRegisterNodeDefaultValue，使用字符串 "1.0"，根据条件分支处理，返回处理结果。
 // 名称：xmlNewDoc
 // 地址：0x41700
 // 组件：libxml2.so.2.7.8

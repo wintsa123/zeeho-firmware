@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QPainterState::QPainterState 的调用。
+// 功能：实现 save：设置、写入或发送数据；调用 QPainter::save、QMessageLogger::warning、FUN_41b88ca8、FUN_41b8f19c、operator_new，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：save
 // 地址：0x41b89064
 // 组件：libQt5Gui.so.5.3.2

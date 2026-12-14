@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 0x20 按位与的结果是否为零。
+// 功能：实现 DecodeCharUTF8：解析输入并执行相应处理流程；调用 ECSDK_MARKUP::CMarkup::DecodeCharUTF8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：DecodeCharUTF8
 // 地址：0x18a2e0
 // 组件：libECSDK.so

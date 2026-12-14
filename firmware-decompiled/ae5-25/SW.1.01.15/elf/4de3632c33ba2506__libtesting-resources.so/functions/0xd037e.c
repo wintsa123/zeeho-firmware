@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 _Hash_node_base* 指针做 std::addressof 并返回其地址（pointer_traits 的 pointer_to）。
 // 名称：pointer_to
 // 地址：0xd037e
 // 组件：libtesting-resources.so

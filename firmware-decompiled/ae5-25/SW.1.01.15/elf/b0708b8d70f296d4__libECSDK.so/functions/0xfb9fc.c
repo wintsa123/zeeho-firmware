@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::condition_variable::notify_one 的调用。
+// 功能：实现 queueFreeBuf：清理、释放相关资源或注销对象；调用 CarbitECSDK::DataService::queueFreeBuf、pthread_mutex_lock、std::__throw_system_error、_M_push_back_aux<CarbitECSDK::ABuffer*const&>、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：queueFreeBuf
 // 地址：0xfb9fc
 // 组件：libECSDK.so

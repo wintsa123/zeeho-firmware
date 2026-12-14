@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：实现 rx_ampdu_apply_sta_tid：处理相关业务逻辑；调用 FUN_00034e4c，根据条件分支处理，读写参数对象字段。
 // 名称：rx_ampdu_apply_sta_tid
 // 地址：0x35014
 // 组件：8821cs.ko

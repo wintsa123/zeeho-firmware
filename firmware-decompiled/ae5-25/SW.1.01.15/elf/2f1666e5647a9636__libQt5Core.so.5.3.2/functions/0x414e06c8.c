@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tryStart 的调用。
+// 功能：实现 tryToStartMoreThreads：初始化、分配或创建对象并建立所需关联；调用 QThreadPoolPrivate::tryToStartMoreThreads、FUN_414e0db4、tryStart、FUN_414e0e16，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：tryToStartMoreThreads
 // 地址：0x414e06c8
 // 组件：libQt5Core.so.5.3.2

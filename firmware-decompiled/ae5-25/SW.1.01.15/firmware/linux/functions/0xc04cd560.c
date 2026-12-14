@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_new_node、kernfs_add_one 的调用。
+// 功能：创建空的 kernfs 目录节点：kernfs_new_node(parent,name,0x416d,KERNFS_DIR) 分配，设置 KERNFS_EMPTY_DIR(0x1000) 标志、root 指针并清空私有数据和 namespace，调用 kernfs_add_one 挂接；成功返回节点，分配失败 -ENOMEM，挂接失败释放节点并返回错误。
 // 名称：kernfs_create_empty_dir
 // 地址：0xc04cd560
 // 组件：Linux

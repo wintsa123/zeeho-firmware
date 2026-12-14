@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::VectorImpl::VectorImpl 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000145a8、android::Mutex::lock、FUN_00019698、FUN_00020bbc、FUN_00014868，使用字符串 "SResourceManager"，并访问全局量 PTR_FUN_000141ac_1_0003d704，根据条件分支处理。
 // 名称：FUN_00019150
 // 地址：0x19150
 // 组件：resourcemanager

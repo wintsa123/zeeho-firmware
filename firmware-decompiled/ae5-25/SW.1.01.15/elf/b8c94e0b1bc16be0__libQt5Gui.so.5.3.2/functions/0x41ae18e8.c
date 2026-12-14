@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTouchEvent::QTouchEvent、QHashData::firstNode 的调用。
+// 功能：实现 processTouchEvent：解析输入并执行相应处理流程；调用 QGuiApplicationPrivate::processTouchEvent、QTouchEvent::QTouchEvent、FUN_41ad9e36、QHashData::firstNode、QHashData::nextNode，操作全局量 PTR_FUN_41ada09c_1_41bf0b7c、LAB_41ae1dde，根据条件分支处理，包含循环遍历。
 // 名称：processTouchEvent
 // 地址：0x41ae18e8
 // 组件：libQt5Gui.so.5.3.2

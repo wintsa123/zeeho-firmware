@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 unique_ptr<JsonView, ArrayDeleter<JsonView>> 内部保存的 ArrayDeleter 删除器引用。
 // 名称：_M_deleter
 // 地址：0x36ac48
 // 组件：libaws-cpp-sdk-core.so

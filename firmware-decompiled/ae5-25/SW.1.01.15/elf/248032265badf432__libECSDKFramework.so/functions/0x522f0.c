@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：初始化音频管理器，登记播放器/录音器，创建播放管理对象并下发启动参数。
 // 名称：initialize
 // 地址：0x522f0
 // 组件：libECSDKFramework.so

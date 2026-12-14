@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fclose、system 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 printf、fclose、system，使用字符串 "\x1b[36m[MMT][%s][%s:%d]\x1b[0m DESTRUCTOR IN…"，并访问全局量 DAT_0002812c，根据条件分支处理。
 // 名称：FUN_00012aa6
 // 地址：0x12aa6
 // 组件：mm_daemon

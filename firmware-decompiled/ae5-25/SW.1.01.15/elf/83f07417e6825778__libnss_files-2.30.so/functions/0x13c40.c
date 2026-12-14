@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、fclose 的调用。
+// 功能：实现 _nss_files_endpwent：处理相关业务逻辑；调用 __pthread_mutex_lock、fclose、__pthread_mutex_unlock，操作全局量 DAT_00027178、DAT_00027190，根据条件分支处理，返回处理结果。
 // 名称：_nss_files_endpwent
 // 地址：0x13c40
 // 组件：libnss_files-2.30.so

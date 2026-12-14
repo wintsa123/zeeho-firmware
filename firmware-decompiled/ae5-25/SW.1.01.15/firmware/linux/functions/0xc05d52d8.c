@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_trylock、DataSynchronizationBarrier 的调用。
+// 功能：USB 端点 9 的批量 OUT 处理：持控制器锁读取 EP9 状态，按 sp_udc_ep9_bulkout_pio 路径搬运 PIO 数据并完成请求。
 // 名称：ep9_handle.constprop.0
 // 地址：0xc05d52d8
 // 组件：Linux

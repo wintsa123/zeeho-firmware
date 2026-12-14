@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setsid、ioctl 的调用。
+// 功能：实现 login_tty：处理相关业务逻辑；调用 setsid、ioctl、coprocessor_movefromRt、dup2、close，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：login_tty
 // 地址：0x10be8
 // 组件：libutil-2.30.so

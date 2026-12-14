@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_select_initial_window 的调用。
+// 功能：初始化 open_request 的接收窗口：按监听套接字的窗口缩放与初始窗口，调用 tcp_select_initial_window 设置 rcv_wnd 与窗口字段。
 // 名称：tcp_openreq_init_rwin
 // 地址：0xc066d6ec
 // 组件：Linux

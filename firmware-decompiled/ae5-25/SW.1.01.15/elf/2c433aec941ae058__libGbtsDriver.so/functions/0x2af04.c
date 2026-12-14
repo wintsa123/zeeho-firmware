@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002ad6c、FUN_0002aa6c。
+// 功能：实现 CsrH4MsgPump：处理相关业务逻辑；调用 FUN_0002ad6c、FUN_0002aa6c，根据条件分支处理。
 // 名称：CsrH4MsgPump
 // 地址：0x2af04
 // 组件：libGbtsDriver.so

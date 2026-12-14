@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<std::pair<std::__cxx11::string,std::__cxx11::string>*,std::pai…：复制、移动或整理数据；调用 std::allocator<std::pair<std::__cxx11::string, std::__cxx11::string > > >、std::allocator<std::pair<std::__cxx11::string,std::__cxx11::string>…
 // 名称：__uninitialized_move_if_noexcept_a<std::pair<std::__cxx11::string,std::__cxx11::string>*,std::pair<std::__cxx11::string,std::__cxx11::string>*,std::allocator<std::pair<std::__cxx11::string,std::__cxx11::string>>>
 // 地址：0x2481a8
 // 组件：libalibabacloud-oss-cpp-sdk.so

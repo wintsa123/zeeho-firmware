@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：实现 cJSON_ReplaceItemInObject：处理相关业务逻辑；调用 __stack_chk_fail、FUN_002bc620、FUN_002bc208、cJSON_Delete，操作全局量 LAB_002bdea2，根据条件分支处理，包含循环遍历。
 // 名称：cJSON_ReplaceItemInObject
 // 地址：0x2bde38
 // 组件：libGbtsTask.so

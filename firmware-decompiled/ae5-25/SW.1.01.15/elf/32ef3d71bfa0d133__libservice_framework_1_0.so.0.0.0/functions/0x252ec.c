@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、android::defaultServiceManager 的调用。
+// 功能：实现 connectToServcie：初始化、分配或创建对象并建立所需关联；调用 accessory::ServiceClientUtilBinder::connectToServcie、AutoTrace::AutoTrace、android::defaultServiceManager、android::String16::String16、android::String16::~String16，使用字符串 "ServiceNotifyListenerUtilBinder"，根据条件分支处理，包含循环遍历。
 // 名称：connectToServcie
 // 地址：0x252ec
 // 组件：libservice_framework_1_0.so.0.0.0

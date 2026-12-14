@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_del_part_0 的调用。
+// 功能：对外接口：删除 kobject 的 sysfs 目录与关联节点
 // 名称：kobject_del
 // 地址：0xc052fad8
 // 组件：Linux

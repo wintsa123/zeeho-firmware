@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_byte_buf_clean_up_secure 的调用。
+// 功能：释放 ECC 密钥对内容：清理公钥/私钥字节缓冲并 EC_KEY_free 后归还对象；入参 param_1，返回无返回值。
 // 名称：FUN_00547038
 // 地址：0x547038
 // 组件：libaws-cpp-sdk-core.so

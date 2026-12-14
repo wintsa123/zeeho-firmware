@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BleGattMgr_addCharacService 的调用。
+// 功能：实现 bleGattMgr_addCharacService：设置、写入或发送数据；调用 spbt::RG440_BlueTooth::bleGattMgr_addCharacService、__android_log_print、BleGattMgr_addCharacService，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：bleGattMgr_addCharacService
 // 地址：0x213d4
 // 组件：libmodule_bluetooth_service.so

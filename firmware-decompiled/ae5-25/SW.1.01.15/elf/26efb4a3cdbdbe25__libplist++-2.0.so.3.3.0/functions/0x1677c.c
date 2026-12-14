@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Node::GetPlist、plist_array_get_item_index 的调用。
+// 功能：实现 Remove：清理、释放相关资源或注销对象；调用 PList::Array::Remove、Node::GetPlist、plist_array_get_item_index、plist_array_remove_item、_M_erase，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Remove
 // 地址：0x1677c
 // 组件：libplist++-2.0.so.3.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvClearStream、CsrBtAvDeactivateCfmSend 的调用。
+// 功能：实现 CsrBtAvCmL2caCancelConnectAcceptCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtAvClearStream、CsrBtAvDeactivateCfmSend、ap_is_log_enable、get_log_level、__android_log_print，操作全局量 LAB_001638b0、DAT_002fd634，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvCmL2caCancelConnectAcceptCfmHandler
 // 地址：0x163874
 // 组件：libGbtsTask.so

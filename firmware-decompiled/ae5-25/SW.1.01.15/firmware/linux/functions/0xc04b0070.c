@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __find_get_block_slow、disableIRQinterrupts 的调用。
+// 功能：清除块设备上对应块的 buffer 元数据：调用 __find_get_block_slow 查目标块，找到后清除 BH_Dirty；若其 BH_Lock 位已置位则 __wait_on_buffer 等待，再清除 BH_Req/Mapped 相关状态位(掩码 0xfffffff7)，最后 __brelse 释放；未找到直接返回。
 // 名称：unmap_underlying_metadata
 // 地址：0xc04b0070
 // 组件：Linux

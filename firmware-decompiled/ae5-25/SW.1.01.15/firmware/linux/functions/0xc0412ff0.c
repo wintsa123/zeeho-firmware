@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、coprocessor_moveto 的调用。
+// 功能：刷新时代名页 cache：建立临时页表映射别名并刷新 D-cache，避免匿名页与用户映射的别名不一致
 // 名称：__flush_anon_page
 // 地址：0xc0412ff0
 // 组件：Linux

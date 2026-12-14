@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：CrtToSdkSignerName 把 CRT 端点鉴权方案名 sigv4、sigv4a、sigv4-s3express、bearer、none 映射为 SDK 的 SignatureV4、AsymmetricSignatureV4、S3ExpressSigner、Bearer、NullSigner；未知名称记录日志并回退为 NullSigner。
 // 名称：CrtToSdkSignerName
 // 地址：0x385810
 // 组件：libaws-cpp-sdk-core.so

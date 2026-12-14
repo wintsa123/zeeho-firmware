@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_S_check_init_len 的调用。
+// 功能：实现 _M_range_initialize<char_const*>：初始化、分配或创建对象并建立所需关联；调用 std::allocator<char> >::_M_range_initialize<char const*>、std::vector<char,std::allocator<char>>::_M_range_initialize<char_const*>、distance<char_const*>、_M_get_Tp_allocator、_S_check_init_len，读写参数对象字段。
 // 名称：_M_range_initialize<char_const*>
 // 地址：0x246aa4
 // 组件：libalibabacloud-oss-cpp-sdk.so

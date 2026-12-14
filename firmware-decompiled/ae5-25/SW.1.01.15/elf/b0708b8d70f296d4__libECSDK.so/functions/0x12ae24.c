@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_alloc、__aeabi_uidivmod 的调用。
+// 功能：实现 _M_rehash：处理相关业务逻辑；调用 __throw_bad_alloc、operator_new、memset、__aeabi_uidivmod、operator_delete，操作全局量 LAB_0012ae76、LAB_0012aea6，根据条件分支处理，包含循环遍历。
 // 名称：_M_rehash
 // 地址：0x12ae24
 // 组件：libECSDK.so

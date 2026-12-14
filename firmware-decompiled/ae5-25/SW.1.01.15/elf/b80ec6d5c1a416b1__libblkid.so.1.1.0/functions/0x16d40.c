@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 blkid_dev_set_search：查询、读取或获取所需数据；调用 strlen、malloc、free、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：blkid_dev_set_search
 // 地址：0x16d40
 // 组件：libblkid.so.1.1.0

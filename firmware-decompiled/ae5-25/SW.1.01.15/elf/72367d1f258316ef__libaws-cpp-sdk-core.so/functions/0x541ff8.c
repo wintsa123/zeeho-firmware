@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_set_padding、EVP_DecryptInit_ex 的调用。
+// 功能：复合 AES-SHA 算法解密初始化：关闭填充并调用 EVP_DecryptInit_ex 绑定密钥和 IV；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00541ff8
 // 地址：0x541ff8
 // 组件：libaws-cpp-sdk-core.so

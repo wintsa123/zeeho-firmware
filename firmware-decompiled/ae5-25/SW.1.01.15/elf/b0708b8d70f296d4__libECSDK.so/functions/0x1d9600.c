@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_new、ERR_put_error 的调用。
+// 功能：实现 d2i_PrivateKey：处理相关业务逻辑；调用 EVP_PKEY_new、ERR_put_error、ENGINE_finish、EVP_PKEY_set_type、d2i_PKCS8_PRIV_KEY_INFO，使用字符串 "d2i_pr.c"，并访问全局量 LAB_001d9672，根据条件分支处理。
 // 名称：d2i_PrivateKey
 // 地址：0x1d9600
 // 组件：libECSDK.so

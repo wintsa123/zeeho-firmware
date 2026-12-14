@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、service_utils::MessageQueue::stop 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、volume::VolumeDetector::stop、service_utils::MessageQueue::stop、FUN_000272d4，使用字符串 "detector"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000247a4
 // 地址：0x247a4
 // 组件：device_server

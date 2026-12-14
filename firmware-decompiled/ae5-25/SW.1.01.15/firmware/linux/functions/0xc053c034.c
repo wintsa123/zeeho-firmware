@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、setup_sgl 的调用。
+// 功能：为 DMA 写入 kfifo 做准备：计算可用空间并用 setup_sgl 构造 scatterlist，返回可供 DMA 写入的字节数；异常分支由 software_udf 标记。
 // 名称：__kfifo_dma_in_prepare_r
 // 地址：0xc053c034
 // 组件：Linux

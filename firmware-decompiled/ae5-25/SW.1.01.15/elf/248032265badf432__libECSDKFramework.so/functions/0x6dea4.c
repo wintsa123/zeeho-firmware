@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 decodeString、Value::Value 的调用。
+// 功能：Json::Reader::decodeString（单参数重载），解码字符串并写回当前 Value。
 // 名称：decodeString
 // 地址：0x6dea4
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrBtGattStdCfmSend 的调用。
+// 功能：实现 CsrBtGattSetEventMaskReqHandler：设置、写入或发送数据；调用 CsrCmnListSearch、CsrBtGattStdCfmSend、CsrCmnListIterate、CsrBtGattScanRspStatusIndSend、ap_is_log_enable，使用字符串 "%s %d"，并访问全局量 DAT_002dd4f5，根据条件分支处理。
 // 名称：CsrBtGattSetEventMaskReqHandler
 // 地址：0x2e0cfc
 // 组件：libGbtsTask.so

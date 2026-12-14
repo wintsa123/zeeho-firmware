@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、printk 的调用。
+// 功能：实现 mmc_interrupt_hpi：处理相关业务逻辑；调用 software_udf、printk、__mmc_claim_host、mmc_send_status、mmc_send_hpi_cmd，操作全局量 LAB_0001078c，根据条件分支处理，包含循环遍历。
 // 名称：mmc_interrupt_hpi
 // 地址：0x10714
 // 组件：mmc_core.ko

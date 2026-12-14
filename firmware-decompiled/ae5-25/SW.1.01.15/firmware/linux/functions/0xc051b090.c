@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_init_rl），调用 __init_waitqueue_head、mempool_create_node。
+// 功能：初始化 legacy request_list：绑定队列、清零在途计数、初始化同步与异步等待队列，并创建请求 mempool；内存不足时返回负错误码并清理。
 // 名称：blk_init_rl
 // 地址：0xc051b090
 // 组件：Linux

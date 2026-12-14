@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 37 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 37 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/bin/as_ctrl`
 
@@ -17,8 +17,8 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10e38](functions/0x10e38.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10e68](functions/0x10e68.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10e8c](functions/0x10e8c.c) 直接返回，伪代码中未见其他操作。
+- [0x10ef8](functions/0x10ef8.c) 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 AudioCreator::createAudioSourceSetting、strcmp、strtol、printf、puts，使用字符串 "front"，并访问全局量 LAB\_00010f5a，根据条件分支处理。
+- [0x115fc](functions/0x115fc.c) 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 AudioCreator::createAudioCodecSetting、strcmp、puts，使用字符串 "poweron"，并访问全局量 LAB\_0001163e，根据条件分支处理。
 
 ## 调用线索
 

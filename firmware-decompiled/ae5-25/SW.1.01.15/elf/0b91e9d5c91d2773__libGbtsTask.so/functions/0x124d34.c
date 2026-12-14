@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hfp_register_at_cmd_state：初始化、分配或创建对象并建立所需关联；调用 block。
 // 名称：hfp_register_at_cmd_state
 // 地址：0x124d34
 // 组件：libGbtsTask.so

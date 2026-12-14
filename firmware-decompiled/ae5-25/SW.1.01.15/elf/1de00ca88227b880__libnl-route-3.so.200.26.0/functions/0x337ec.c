@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_af_data、nl_addr_build 的调用。
+// 功能：实现 rtnl_link_inet6_get_token：查询、读取或获取所需数据；调用 rtnl_link_af_data、nl_addr_build、nl_addr_iszero、nl_addr_put，操作全局量 DAT_00071548，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_link_inet6_get_token
 // 地址：0x337ec
 // 组件：libnl-route-3.so.200.26.0

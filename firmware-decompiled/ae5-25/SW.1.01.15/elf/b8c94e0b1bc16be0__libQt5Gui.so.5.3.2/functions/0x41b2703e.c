@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextObject::document、QTextDocument::docHandle 的调用。
+// 功能：实现 blockRemoved：处理相关业务逻辑；调用 QTextBlockGroup::blockRemoved、FUN_41b27896、FUN_41b26766、QTextObject::document、QTextDocument::docHandle，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：blockRemoved
 // 地址：0x41b2703e
 // 组件：libQt5Gui.so.5.3.2

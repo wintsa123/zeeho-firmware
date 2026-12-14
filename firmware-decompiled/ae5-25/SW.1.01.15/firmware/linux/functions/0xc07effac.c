@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_trie_init、register_pernet_subsys 的调用。
+// 功能：初始化 IPv4 FIB 核心：创建 fib trie 缓存、注册 pernet 子系统、netdevice/inetaddr 通知器和 rtnetlink 路由消息处理器。
 // 名称：ip_fib_init
 // 地址：0xc07effac
 // 组件：Linux

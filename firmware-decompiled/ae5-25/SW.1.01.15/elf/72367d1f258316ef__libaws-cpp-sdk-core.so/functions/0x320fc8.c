@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crt::Http::HttpMessage::SetBody、shared_ptr 的调用。
+// 功能：把内部 HttpRequest 转换为 AWS CRT HttpRequest：复制请求体、请求头、方法和目标 URI 等字段
 // 名称：ToCrtHttpRequest
 // 地址：0x320fc8
 // 组件：libaws-cpp-sdk-core.so

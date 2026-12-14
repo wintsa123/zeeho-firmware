@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_rb_del、rb_next 的调用。
+// 功能：deadline 移除请求：调用 elv_rb_del 从排序树删除，并视情况通过 rb_next 调整下一次 fifo 到期时间。
 // 名称：deadline_remove_request
 // 地址：0xc052b684
 // 组件：Linux

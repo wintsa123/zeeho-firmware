@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：计算 VAD 的 6 个子带对数能量特征：分帧滤波后逐带汇总。
 // 名称：WebRtcVad_CalculateFeatures
 // 地址：0x907b0
 // 组件：libbt-ipc.so

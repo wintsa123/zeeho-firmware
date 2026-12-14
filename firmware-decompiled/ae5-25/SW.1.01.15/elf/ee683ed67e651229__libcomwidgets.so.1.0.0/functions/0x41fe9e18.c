@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QList::detach_helper。
+// 功能：QList<QPixmap> 元素析构辅助：自尾向头遍历 [param_1,param_2) 并对非空元素经虚表偏移 4 调用删除析构。
 // 名称：FUN_41fe9e18
 // 地址：0x41fe9e18
 // 组件：libcomwidgets.so.1.0.0

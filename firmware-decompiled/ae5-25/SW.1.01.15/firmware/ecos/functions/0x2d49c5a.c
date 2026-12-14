@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x800 写入 iVar3 偏移 0x28 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1acd0、FUN_ram_02d1a3fe、FUN_ram_02d1a2ac、FUN_ram_02d7c948、FUN_ram_02d7c920，使用字符串 "ATAPI_DRV"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d49c5a
 // 地址：0x2d49c5a
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、sg_finish_rem_req 的调用。
+// 功能：延迟清理 sg 文件私有结构：关中断检查引用，释放未完成请求与散射表，释放 sg_fd、归还 SCSI 设备引用与模块引用。
 // 名称：sg_remove_sfp_usercontext
 // 地址：0xc05a64f0
 // 组件：Linux

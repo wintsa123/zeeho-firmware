@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_const_cast、_M_end 的调用。
+// 功能：根据插入提示节点定位唯一键插入点，必要时回退到普通查找并检查重复
 // 名称：_M_get_insert_hint_unique_pos
 // 地址：0x339a5c
 // 组件：libaws-cpp-sdk-core.so

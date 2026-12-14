@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：凭证提供器指针区间的整体重定位分派：根据可平凡搬移属性选择 _S_relocate 路径。
 // 名称：__relocate_a<aws_credentials_provider**,aws_credentials_provider**,Aws::Crt::StlAllocator<aws_credentials_provider*>>
 // 地址：0x3f040c
 // 组件：libaws-cpp-sdk-core.so

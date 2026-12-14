@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：自定义内存分配回调：调用 malloc(param_2) 并把指针写入 *param_1、实际字节数写入 *param_3，分配失败返回 -1，成功返回 0。
 // 名称：FUN_004f70bc
 // 地址：0x4f70bc
 // 组件：libaws-cpp-sdk-core.so

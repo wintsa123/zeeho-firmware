@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoull 的调用。
+// 功能：解析字符串为有符号 64 位整数：处理可选负号后用 _kstrtoull 解析绝对值，并检查 LLONG_MIN/LLONG_MAX 范围。
 // 名称：kstrtoll
 // 地址：0xc053e550
 // 组件：Linux

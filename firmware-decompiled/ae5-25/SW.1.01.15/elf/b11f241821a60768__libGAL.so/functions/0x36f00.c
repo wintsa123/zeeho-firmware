@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、gcoOS_AllocateMemory 的调用。
+// 功能：实现 gcoOS_CopyTLS：复制、移动或整理数据；调用 pthread_getspecific、gcoOS_AllocateMemory、pthread_setspecific、syscall、FUN_00035f04，操作全局量 DAT_000757a0、DAT_000554d8，根据条件分支处理，返回处理结果。
 // 名称：gcoOS_CopyTLS
 // 地址：0x36f00
 // 组件：libGAL.so

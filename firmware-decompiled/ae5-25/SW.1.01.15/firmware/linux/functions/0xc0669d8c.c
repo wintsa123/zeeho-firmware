@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、tcp_tsq_handler_part_0 的调用。
+// 功能：处理 TCP TSQ tasklet：遍历任务队列中登记的 socket，逐个在 BH 上下文执行 tcp_tsq_handler 并释放引用。
 // 名称：tcp_tasklet_func
 // 地址：0xc0669d8c
 // 组件：Linux

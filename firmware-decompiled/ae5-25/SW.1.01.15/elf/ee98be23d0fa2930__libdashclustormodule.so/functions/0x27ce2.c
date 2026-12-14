@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00027cd2。
+// 功能：返回 vector<int> 中第 param_2 个元素的地址（Qt 顺序迭代器 at 实现）。
 // 名称：atImpl<std::vector<int,std::allocator<int>>>
 // 地址：0x27ce2
 // 组件：libdashclustormodule.so

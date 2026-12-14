@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、ioremap 的调用。
+// 功能：带设备资源管理的 ioremap：用 devres_alloc_node 注册释放回调，调用 ioremap 映射物理地址；失败时 devres_free 清理并返回 -1，成功则 devres_add 交给设备管理。
 // 名称：devm_ioremap
 // 地址：0xc053e928
 // 组件：Linux

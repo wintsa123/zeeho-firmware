@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_ensure_writable、inet_proto_csum_replace4 的调用。
+// 功能：BPF 辅助函数 bpf_l4_csum_replace：校验 offset 与 flags，确保目标可写，按 IPv4/IPv6 伪首部模式调用 inet_proto_csum_replace4/by_diff 更新 TCP/UDP 校验和，返回 0 或错误。
 // 名称：bpf_l4_csum_replace
 // 地址：0xc0637774
 // 组件：Linux

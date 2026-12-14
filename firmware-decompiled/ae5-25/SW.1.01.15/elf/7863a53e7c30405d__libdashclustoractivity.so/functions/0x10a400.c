@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem4、property_get 的调用。
+// 功能：BaseWidget::button_click_CustomL：左自定义键单击；读取 IPC setItem4 功能码，若 persist.sys.customdialog 为 yes 且功能码为 0x1f 则发 sig_CustomDialog 信号，否则调用 CustomKeyFunctionSet(功能码, true)。
 // 名称：button_click_CustomL
 // 地址：0x10a400
 // 组件：libdashclustoractivity.so

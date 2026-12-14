@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：qSharedPointerCast<SetupOnoffItem,SetupItem>：将 SetupItem 的 QSharedPointer 转为 SetupOnoffItem 共享指针并递增引用计数，控制块为空时返回空。
 // 名称：qSharedPointerCast<SetupOnoffItem,SetupItem>
 // 地址：0x6a036
 // 组件：libsetupviews.so.1.0.0

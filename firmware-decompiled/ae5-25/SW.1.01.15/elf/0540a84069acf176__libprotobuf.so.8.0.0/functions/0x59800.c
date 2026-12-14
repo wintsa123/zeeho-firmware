@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、_M_find_before_node 的调用。
+// 功能：实现 Find：查询、读取或获取所需数据；调用 google::protobuf::internal::GeneratedExtensionFinder::Find、__aeabi_uidivmod、_M_find_before_node，操作全局量 DAT_000c1330，根据条件分支处理，读写参数对象字段。
 // 名称：Find
 // 地址：0x59800
 // 组件：libprotobuf.so.8.0.0

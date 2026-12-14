@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。
+// 功能：实现 assign<QObject>：设置、写入或发送数据；调用 QWeakPointer<QObject>& QWeakPointer<QObject>::assign<QObject>、QWeakPointer<QObject>::assign<QObject>、QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：assign<QObject>
 // 地址：0x1a548
 // 组件：libqtaudio_magicsound.so.1.0.0

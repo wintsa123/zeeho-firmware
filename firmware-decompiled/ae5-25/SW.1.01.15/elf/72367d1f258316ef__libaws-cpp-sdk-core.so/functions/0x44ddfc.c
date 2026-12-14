@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：向头集合添加一条头记录：校验名称/值游标，名称非空，去除值两侧 HTTP 空白，按名称和值总长度分配连续存储并把名称与修剪后的值复制进去；按标志追加到尾部或插入头部，失败回滚释放
 // 名称：FUN_0044ddfc
 // 地址：0x44ddfc
 // 组件：libaws-cpp-sdk-core.so

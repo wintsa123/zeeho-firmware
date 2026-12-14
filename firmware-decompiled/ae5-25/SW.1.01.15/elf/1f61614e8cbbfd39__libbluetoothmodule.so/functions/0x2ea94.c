@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BlueToothModulePlugin::startup：从 this+0x10 取 BlueToothModule，空则返回 -1；否则内联执行模块初始化流程并返回 0。
 // 名称：startup
 // 地址：0x2ea94
 // 组件：libbluetoothmodule.so

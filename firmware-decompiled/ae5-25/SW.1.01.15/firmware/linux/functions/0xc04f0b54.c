@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在 chunk 缓存数组中线性查找指定 (yaffs_obj, chunkId) 的缓存项：命中递增缓存查询计数并返回项指针，缓存未启用或遍历完未命中返回 NULL。
 // 名称：yaffs_find_chunk_cache
 // 地址：0xc04f0b54
 // 组件：Linux

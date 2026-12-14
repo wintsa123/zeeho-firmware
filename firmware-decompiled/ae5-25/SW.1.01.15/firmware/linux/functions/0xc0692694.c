@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_policy_walk 的调用。
+// 功能：导出策略列表：推进 xfrm_policy_walk 并逐项填充 netlink 消息。
 // 名称：xfrm_dump_policy
 // 地址：0xc0692694
 // 组件：Linux

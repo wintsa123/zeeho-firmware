@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：停止看门狗内部实现：检查设备注销或未打开状态，关中断清除启动标志并取消延迟喂狗，或调用驱动 stop 回调停止硬件。
 // 名称：watchdog_stop.part.0
 // 地址：0xc05efe00
 // 组件：Linux

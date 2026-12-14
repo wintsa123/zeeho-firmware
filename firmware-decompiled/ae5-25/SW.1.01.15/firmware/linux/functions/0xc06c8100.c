@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x20 写入 param_3 偏移 4 处的操作。
+// 功能：SIOCGIWSTATS 的 ioctl 处理辅助：从 netdev 的 wireless_handlers 取 get_stats 回调，调用得到 iw_statistics 并拷贝 16 字节到用户输出结构，写回长度0x20；若未取到统计则保留 quality 状态位清除逻辑，设备无无线处理或回调时返回-EOPNOTSUPP。
 // 名称：iw_handler_get_iwstats
 // 地址：0xc06c8100
 // 组件：Linux

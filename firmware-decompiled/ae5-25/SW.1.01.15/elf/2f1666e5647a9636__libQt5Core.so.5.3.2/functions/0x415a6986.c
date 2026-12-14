@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaStringTable::QMetaStringTable、QMetaStringTable::enter 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_415a57a2、FUN_415a5718、FUN_415a7e88、FUN_415a7e6a、FUN_415a57ce，操作全局量 LAB_415a705c、LAB_415a69d0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_415a6986
 // 地址：0x415a6986
 // 组件：libQt5Core.so.5.3.2

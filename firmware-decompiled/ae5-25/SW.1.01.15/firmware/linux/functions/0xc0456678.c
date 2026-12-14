@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_addrm_files 的调用。
+// 功能：为 css 创建控制文件目录：创建 cgroup.procs 或子系统各项 cftype 对应的 kernfs 节点，失败时回滚已建文件。
 // 名称：css_populate_dir
 // 地址：0xc0456678
 // 组件：Linux

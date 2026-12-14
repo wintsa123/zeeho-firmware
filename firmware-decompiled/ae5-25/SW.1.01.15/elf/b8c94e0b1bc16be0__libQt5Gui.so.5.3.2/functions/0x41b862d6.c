@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::inverted、QTransform::map 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTransform::inverted、QTransform::map、FUN_41ad8038、FUN_41ae3544。
 // 名称：FUN_41b862d6
 // 地址：0x41b862d6
 // 组件：libQt5Gui.so.5.3.2

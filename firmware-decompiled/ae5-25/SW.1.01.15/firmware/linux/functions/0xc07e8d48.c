@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_init_ids 的调用。
+// 功能：初始化初始 IPC 命名空间的 ID 分配结构，调用 ipc_init_ids 设置信号量/消息/共享内存的序列与最大 ID。
 // 名称：ipc_ns_init
 // 地址：0xc07e8d48
 // 组件：Linux

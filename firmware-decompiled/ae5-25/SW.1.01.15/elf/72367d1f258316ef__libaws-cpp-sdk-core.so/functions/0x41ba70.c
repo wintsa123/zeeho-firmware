@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up、aws_byte_cursor_from_string 的调用。
+// 功能：构造 STS Web Identity 的端点字符串：校验分配器/输出缓冲/区域等参数非空，清理输出缓冲后把参数 4 的字符串和参数 3 的字节内容按固定分隔符拼接，并对非 cn-north-1/cn-northwest-1 区域追加不同后缀。
 // 名称：FUN_0041ba70
 // 地址：0x41ba70
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4 的调用。
+// 功能：实现 __gnu_satfractdida：处理相关业务逻辑；调用 SBORROW4，操作全局量 LAB_420d7320，根据条件分支处理，返回处理结果。
 // 名称：__gnu_satfractdida
 // 地址：0x420d72f4
 // 组件：libgcc_s.so.1

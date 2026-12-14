@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a2f38、FUN_003a2f50。
+// 功能：从 XML Outcome 转换回调（39dec8）捕获区取上下文指针，经 3a2f24/3a2f3c 两段访问。
 // 名称：FUN_003a27ee
 // 地址：0x3a27ee
 // 组件：libaws-cpp-sdk-core.so

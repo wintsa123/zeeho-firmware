@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000342e8 是否为空。
+// 功能：实现 wpa_msg_ctrl：处理相关业务逻辑；调用 vsnprintf、malloc、wpa_printf、bin_clear_free，使用字符串 "wpa_msg_ctrl: Failed to allocate message buff…"，并访问全局量 DAT_000342e8，根据条件分支处理。
 // 名称：wpa_msg_ctrl
 // 地址：0x196e8
 // 组件：libwpa_cli.so

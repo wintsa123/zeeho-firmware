@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_netdevice_notifiers_info 的调用。
+// 功能：设置设备 MTU：新值与当前值相同直接返回，负值返回 -EINVAL；对运行设备先发预变更通知并校验可否继续，未提供 ndo_change_mtu 时直接更新 mtu 字段，否则调用驱动回调；随后广播 MTU 变化通知，被拒绝时调用回调回滚旧值并返回错误。
 // 名称：dev_set_mtu
 // 地址：0xc06246a0
 // 组件：Linux

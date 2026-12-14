@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、string_escape_mem 的调用。
+// 功能：把字符串转义并复制为可打印形式（用于日志引用）：按 include_nl 决定是否转义换行，返回 kmalloc 的新字符串或 NULL。
 // 名称：kstrdup_quotable
 // 地址：0xc053d9d0
 // 组件：Linux

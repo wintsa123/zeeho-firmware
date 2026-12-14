@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x254 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d895fe、FUN_ram_02e6869e、FUN_ram_02db2476、FUN_ram_02db24a0、FUN_ram_02d828d6，使用字符串 "<Audio_Change>Only one audio in this mpg file…"，并访问全局量 LAB_ram_02dc29a8，根据条件分支处理。
 // 名称：FUN_ram_02dc28a2
 // 地址：0x2dc28a2
 // 组件：eCos

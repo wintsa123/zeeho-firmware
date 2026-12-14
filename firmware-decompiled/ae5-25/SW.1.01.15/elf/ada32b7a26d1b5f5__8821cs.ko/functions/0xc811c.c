@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pinmux_parser_88xx 的调用。
+// 功能：实现 pinmux_get_func_8821c：查询、读取或获取所需数据；调用 FUN_000c7f98、pinmux_parser_88xx，使用字符串 "[TRACE]%s ===> "，按多分支选择处理路径，读写参数对象字段。
 // 名称：pinmux_get_func_8821c
 // 地址：0xc811c
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<QString,QSharedPointer<OperatorWidget>>::detach：共享时新建数据块并深拷贝整棵树，释放旧数据引用，重置最左节点缓存。
 // 名称：detach
 // 地址：0x1167de
 // 组件：libdashclustoractivity.so

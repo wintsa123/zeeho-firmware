@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
+// 功能：为 std::vector<int> 惰性注册 Qt 元类型（构造类型名并 qRegisterNormalizedMetaType），缓存 metatype id。
 // 名称：qt_metatype_id
 // 地址：0x286f8
 // 组件：libdashclustormodule.so

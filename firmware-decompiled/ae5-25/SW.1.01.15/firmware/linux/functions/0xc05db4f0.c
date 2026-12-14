@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_unregister_driver、put_tty_driver 的调用。
+// 功能：清理 gserial 的 tty 驱动：注销 tty 驱动、释放 tty_driver 引用并清空全局指针。
 // 名称：userial_cleanup
 // 地址：0xc05db4f0
 // 组件：Linux

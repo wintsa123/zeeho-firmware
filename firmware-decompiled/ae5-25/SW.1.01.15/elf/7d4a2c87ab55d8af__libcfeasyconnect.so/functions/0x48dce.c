@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QtPrivate::RefCount::deref：原子引用计数减一，返回减后计数仍非零（0 表示对象应被另处释放）。
 // 名称：deref
 // 地址：0x48dce
 // 组件：libcfeasyconnect.so

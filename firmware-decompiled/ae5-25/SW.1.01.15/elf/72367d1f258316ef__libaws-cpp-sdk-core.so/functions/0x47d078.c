@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get1_RSA、__tls_get_addr 的调用。
+// 功能：把 EVP_PKEY 转换为 s2n RSA 私钥回调对象
 // 名称：FUN_0047d078
 // 地址：0x47d078
 // 组件：libaws-cpp-sdk-core.so

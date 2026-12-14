@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：输出 profile 解析上下文日志（源文件、行号、当前 profile/property），级别由开关控制；入参 param_1、param_2，返回无返回值。
 // 名称：FUN_0054a078
 // 地址：0x54a078
 // 组件：libaws-cpp-sdk-core.so

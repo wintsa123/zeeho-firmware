@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 part_round_stats、HintPreloadData 的调用。
+// 功能：结束一次块 I/O 统计：用当前时间与起始时间计算耗时并累加到服务时间字段，更新分区统计后递减队列和分区的 in_flight 计数。
 // 名称：generic_end_io_acct
 // 地址：0xc051751c
 // 组件：Linux

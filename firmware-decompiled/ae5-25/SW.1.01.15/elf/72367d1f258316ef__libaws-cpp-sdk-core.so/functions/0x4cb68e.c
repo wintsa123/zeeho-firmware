@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 数据接收：从传输层读满一条完整 TLS 记录到连接输入缓冲；先检查 param_3 是否为空；把结果写入输出参数 *param_3、*param_2；主要调用 FUN_004825b4、FUN_0048297c、FUN_004cb5ec、FUN_004fbab4；失败返回 -1。
 // 名称：FUN_004cb68e
 // 地址：0x4cb68e
 // 组件：libaws-cpp-sdk-core.so

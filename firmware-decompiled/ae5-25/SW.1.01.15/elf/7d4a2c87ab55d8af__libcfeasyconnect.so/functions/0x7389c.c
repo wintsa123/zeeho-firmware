@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：刷新 WiFi 连接灯：连接成功按 sig 等级(上限4)更新图标与等级，否则调用断开分支。
 // 名称：refrash_lamp_wificontrol
 // 地址：0x7389c
 // 组件：libcfeasyconnect.so

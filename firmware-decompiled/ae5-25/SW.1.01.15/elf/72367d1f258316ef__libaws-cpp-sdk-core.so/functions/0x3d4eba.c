@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_map_allocator、allocate 的调用。
+// 功能：为 deque<function<void()>*> 分配指定数量指针的 map 数组，返回 _Deque_base::_M_map 指针。
 // 名称：_M_allocate_map
 // 地址：0x3d4eba
 // 组件：libaws-cpp-sdk-core.so

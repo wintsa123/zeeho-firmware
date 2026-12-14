@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_slist_free_all 的调用。
+// 功能：实现 curl_mime_headers：处理相关业务逻辑；调用 curl_slist_free_all，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：curl_mime_headers
 // 地址：0x36494
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0007c194、FUN_00096ed8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007c194、FUN_00096ed8、FUN_0001a730、FUN_0001dabc、FUN_0008b8ec，使用字符串 "ignoring file \'%s\' (no such user)"，并访问全局量 DAT_000aa7bc，根据条件分支处理。
 // 名称：FUN_0007f780
 // 地址：0x7f780
 // 组件：busybox

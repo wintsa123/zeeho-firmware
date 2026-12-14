@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把 inode 插入 hash 并设置 I_NEW 状态：在 s_inode_hash_lock 下按 i_ino 入桶，若发现同 ino 的旧 inode 则等待其释放后重试，成功返回 0。
 // 名称：insert_inode_locked
 // 地址：0xc04a32c8
 // 组件：Linux

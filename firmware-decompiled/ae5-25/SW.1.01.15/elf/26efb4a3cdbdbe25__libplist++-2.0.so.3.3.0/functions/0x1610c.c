@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_to_xml、std::__throw_logic_error 的调用。
+// 功能：实现 ToXml[abi:cxx11]：处理相关业务逻辑；调用 PList::Structure::ToXml_abi_cxx11_、plist_to_xml、std::__throw_logic_error、std::__cxx11::string::_M_create、memcpy，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LAB_00016148，根据条件分支处理。
 // 名称：ToXml[abi:cxx11]
 // 地址：0x1610c
 // 组件：libplist++-2.0.so.3.3.0

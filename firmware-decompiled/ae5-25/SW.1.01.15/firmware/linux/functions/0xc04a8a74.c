@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：hlist 带表头定位（seq_hlist_start_head）：pos 为 0 时返回表头哨兵（以 1 表示），否则从 head->first 起步进 pos-1 次，遇 NULL 返回
 // 名称：seq_hlist_start_head
 // 地址：0xc04a8a74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、__tls_get_addr 的调用。
+// 功能：实现 CsrBtHfSendHfDisconnectInd：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、ap_is_log_enable、get_log_level、__tls_get_addr、snprintf，使用字符串 "%04X%02X%06X"，并访问全局量 PTR_0046c7b8，根据条件分支处理。
 // 名称：CsrBtHfSendHfDisconnectInd
 // 地址：0x17c520
 // 组件：libGbtsTask.so

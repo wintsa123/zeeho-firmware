@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_hash_lookup、direct_calloc 的调用。
+// 功能：实现 dfb_font_get_glyph_data：查询、读取或获取所需数据；调用 direct_hash_lookup、direct_calloc、direct_messages_warn、dfb_font_manager_get_cache、dfb_font_cache_get_row，使用字符串 "dfb_font_get_glyph_data"，并访问全局量 LAB_000479c8，根据条件分支处理。
 // 名称：dfb_font_get_glyph_data
 // 地址：0x47998
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的传输路径（usb_stor_bulk_transfer_sg），调用 usb_stor_bulk_transfer_buf、usb_stor_bulk_transfer_sglist_part_0。
+// 功能：批量 SG 传输统一入口：未使用 SG 时走线性缓冲路径，否则走 sglist 路径，并回填实际传输量。
 // 名称：usb_stor_bulk_transfer_sg
 // 地址：0xc05cd180
 // 组件：Linux

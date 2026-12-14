@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：blkcg 绑定回调：加锁遍历已注册的 blkcg 策略，对存在对应 pd 的 blkg 调用策略的 bind 回调。
 // 名称：blkcg_bind
 // 地址：0xc052a600
 // 组件：Linux

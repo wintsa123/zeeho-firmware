@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、_S_max_size 的调用。
+// 功能：检查 vector<string> 请求的初始元素数是否超过 max_size；超限时抛出 length_error，避免分配溢出。
 // 名称：_S_check_init_len
 // 地址：0x3c5370
 // 组件：libaws-cpp-sdk-core.so

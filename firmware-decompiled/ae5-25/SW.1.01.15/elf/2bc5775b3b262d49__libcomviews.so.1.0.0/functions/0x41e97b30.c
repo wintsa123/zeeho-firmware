@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 baseKeyEvent、spappframework::ModuleManager::self 的调用。
+// 功能：按键释放事件：电源键(0x1100261)走关机逻辑（ModuleManager 允许时执行 poweroff 命令），其余键转发 baseKeyEvent。
 // 名称：keyReleaseEvent
 // 地址：0x41e97b30
 // 组件：libcomviews.so.1.0.0

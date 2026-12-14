@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 GOMP_offload_register：初始化、分配或创建对象并建立所需关联；操作全局量 LAB_00017c94。
 // 名称：GOMP_offload_register
 // 地址：0x29f48
 // 组件：libgomp.so.1.0.0

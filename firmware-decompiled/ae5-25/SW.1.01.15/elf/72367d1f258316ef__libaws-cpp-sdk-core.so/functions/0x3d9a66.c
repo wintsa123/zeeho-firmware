@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：返回 std::string→std::reference_wrapper<Aws::Config::Profile::SsoSession const> 的const 键提取器（_Select1st）引用，用于从哈希节点值 pair<std::string const,std::reference_wrapper<Aws::Config::Profile::SsoSession const>> 中取出键。
 // 名称：_M_extract
 // 地址：0x3d9a66
 // 组件：libaws-cpp-sdk-core.so

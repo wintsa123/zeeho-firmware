@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、valueToString_abi_cxx11_ 的调用。
+// 功能：Json::Value::asString：把标量转成字符串：字符串复制、布尔输出 true/false、整数与浮点走 valueToString，其他类型抛 LogicError。
 // 名称：asString[abi:cxx11]
 // 地址：0x74020
 // 组件：libECSDKFramework.so

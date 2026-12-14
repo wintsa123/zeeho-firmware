@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul、console_lock 的调用。
+// 功能：sysfs 属性 fbstate 的 store 回调：从 device 私有数据取 fb_info（+0x4c），用 simple_strtoul 解析用户输入状态值；在 console_lock 与 lock_fb_info 保护下调用 fb_set_suspend(fb_info, state) 挂起或恢复帧缓冲；锁获取失败返回 -ENODEV，成功返回写入字节数 count。
 // 名称：store_fbstate
 // 地址：0xc054b974
 // 组件：Linux

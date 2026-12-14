@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__get_task_comm 的调用。
+// 功能：校验 capability 系统调用用户传入的版本 magic：识别 0x19980330/0x20071026/0x20080522，兼容旧版本时打印警告并设置版本号，失败写回当前版本并返回 -EINVAL。
 // 名称：cap_validate_magic
 // 地址：0xc0423648
 // 组件：Linux

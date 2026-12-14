@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 napi_gro_flush、hrtimer_start_range_ns 的调用。
+// 功能：NAPI 轮询结束处理：先 napi_gro_flush 刷新聚合流，处理 busy_poll/timer 待处理计数，取消或安排定时器，检查并清除调度位、必要时重新挂起 NET_RX softirq，返回是否仍有待处理工作。
 // 名称：napi_complete_done
 // 地址：0xc0627234
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：构造并广播 SADB_X_NAT_T_NEW_MAPPING 通知：校验状态地址族为 IPv4/IPv6 及其映射地址存在，按地址扩展长度分配 skb，填 sadb_msg 头(类型0x17及长度)与 SRC/DST/SPORT/DPORT 扩展，用 pfkey_sockaddr_fill 填地址后调用 pfkey_broadcast 广播。
 // 名称：pfkey_send_new_mapping
 // 地址：0xc06c5dac
 // 组件：Linux

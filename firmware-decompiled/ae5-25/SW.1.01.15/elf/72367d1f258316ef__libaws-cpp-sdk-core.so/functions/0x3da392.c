@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：返回 void*→Aws::Utils::ComponentRegistry::ComponentDescriptor 哈希表的键相等谓词 std::equal_to<void*> 引用（_M_eq 成员）。
 // 名称：_M_eq
 // 地址：0x3da392
 // 组件：libaws-cpp-sdk-core.so

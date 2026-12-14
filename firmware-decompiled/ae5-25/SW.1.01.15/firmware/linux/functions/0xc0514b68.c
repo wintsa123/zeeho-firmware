@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_alloc_ahash、crypto_ahash_setkey 的调用。
+// 功能：初始化散列会话：分配 ahash 变换，可选设置 HMAC 密钥，记录摘要长度与块大小，初始化等待队列和异步摘要请求缓冲并写入算法完成回调。
 // 名称：cryptodev_hash_init
 // 地址：0xc0514b68
 // 组件：Linux

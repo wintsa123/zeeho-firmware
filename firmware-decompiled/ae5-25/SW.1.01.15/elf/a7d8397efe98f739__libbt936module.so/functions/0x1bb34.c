@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理挂断动作并发送挂断 AT 命令。
 // 名称：Hangup
 // 地址：0x1bb34
 // 组件：libbt936module.so

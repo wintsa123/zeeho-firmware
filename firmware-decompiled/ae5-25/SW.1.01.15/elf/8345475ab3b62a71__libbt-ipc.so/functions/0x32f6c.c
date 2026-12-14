@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、bw_debug 的调用。
+// 功能：铃声播放线程：从配置打开的铃声文件按 4KB 读取 PCM 写入 ringtone audio track，读到文件尾后回卷到 0x2c 循环播放。
 // 名称：FUN_00032f6c
 // 地址：0x32f6c
 // 组件：libbt-ipc.so

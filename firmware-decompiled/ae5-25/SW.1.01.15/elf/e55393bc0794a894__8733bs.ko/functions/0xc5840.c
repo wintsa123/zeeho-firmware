@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pwr_seq_parser_87xx、init_adapter_dynamic_param_87xx 的调用。
+// 功能：实现 mac_pwr_switch_sdio_8733b：处理相关业务逻辑；调用 pwr_seq_parser_87xx、init_adapter_dynamic_param_87xx，使用字符串 "[TRACE]%s ===> "，并访问全局量 LAB_000c5980，根据条件分支处理。
 // 名称：mac_pwr_switch_sdio_8733b
 // 地址：0xc5840
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 WaitIdle：执行同步、等待或加解锁操作；调用 DirectFB::ICore_Requestor::WaitIdle、fusion_call_execute3、direct_messages_derror、CoreDFB_Call，使用字符串 "%s: CoreDFB_Call( CoreDFB_WaitIdle ) failed! "，根据条件分支处理，返回处理结果。
 // 名称：WaitIdle
 // 地址：0x370a0
 // 组件：libdirectfb-1.6.so.0.3.0

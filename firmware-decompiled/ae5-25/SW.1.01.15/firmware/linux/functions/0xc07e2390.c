@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：解析核心转储过滤掩码参数：simple_strtoul 读取数值，仅保留低 9 位并左移 2 位后写入全局 coredump_filter。
 // 名称：coredump_filter_setup
 // 地址：0xc07e2390
 // 组件：Linux

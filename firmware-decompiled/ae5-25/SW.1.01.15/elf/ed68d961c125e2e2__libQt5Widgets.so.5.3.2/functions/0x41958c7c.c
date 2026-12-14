@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isClipped、QPainterPath::QPainterPath 的调用。
+// 功能：实现 clipPath：处理相关业务逻辑；调用 QGraphicsItem::clipPath、isClipped、QPainterPath::QPainterPath、QPainterPath::addRect、itemTransform，操作全局量 LAB_41958d54，根据条件分支处理，包含循环遍历。
 // 名称：clipPath
 // 地址：0x41958c7c
 // 组件：libQt5Widgets.so.5.3.2

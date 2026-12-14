@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 rfc_send_server_connect_cfm：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、FUN_0027e3c0、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_send_server_connect_cfm
 // 地址：0x27e5f4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、skb_panic 的调用。
+// 功能：扩展 skb 尾部 len 字节并返回原尾部指针；要求数据全在线性区，越界时触发 skb_panic，同时递增 len 与 tail。
 // 名称：skb_put
 // 地址：0xc061cc40
 // 组件：Linux

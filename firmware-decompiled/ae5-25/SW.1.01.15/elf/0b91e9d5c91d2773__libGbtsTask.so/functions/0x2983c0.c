@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAmFindStreamByAppConnId、CsrAmAudioPathReleaseCfmSend 的调用。
+// 功能：实现 CsrAmAudioPathReleaseReqHandler：清理、释放相关资源或注销对象；调用 CsrAmFindStreamByAppConnId、CsrAmAudioPathReleaseCfmSend、CsrAmFreeOperationMessage、CsrAmChangeState、CsrAmIssueBccmdStreamTransStart，使用字符串 "/media/soldier/work/LOCAL_CODE/GBTS/GBTS_Prof…"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrAmAudioPathReleaseReqHandler
 // 地址：0x2983c0
 // 组件：libGbtsTask.so

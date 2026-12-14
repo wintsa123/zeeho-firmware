@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_frequency_table_verify 的调用。
+// 功能：通用频率表校验回调：确认 policy->freq_table 存在后调用 cpufreq_frequency_table_verify。
 // 名称：cpufreq_generic_frequency_table_verify
 // 地址：0xc05f2ab0
 // 组件：Linux

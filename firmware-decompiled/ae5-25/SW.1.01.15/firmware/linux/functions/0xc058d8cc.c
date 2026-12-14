@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、regmap_volatile 的调用。
+// 功能：外部 raw 读取接口：校验寄存器与长度，加锁后调用 _regmap_raw_read。
 // 名称：regmap_raw_read
 // 地址：0xc058d8cc
 // 组件：Linux

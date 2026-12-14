@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：user 类型密钥的 describe 回调：输出 key 的描述字符串；若已实例化则再用 seq_printf 追加 payload 数据长度。
 // 名称：user_describe
 // 地址：0xc05035ac
 // 组件：Linux

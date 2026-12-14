@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __genl_register_family、printk 的调用。
+// 功能：注册 taskstats 通用 netlink 协议族，失败时打印注册错误码并返回。
 // 名称：taskstats_init
 // 地址：0xc07e4af0
 // 组件：Linux

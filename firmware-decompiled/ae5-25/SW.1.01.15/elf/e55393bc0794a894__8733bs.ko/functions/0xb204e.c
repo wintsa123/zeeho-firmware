@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_hwseq_no 的调用。
+// 功能：实现 rtl8733b_init_xmit_priv：初始化、分配或创建对象并建立所需关联；调用 rtw_get_hwseq_no，读写参数对象字段。
 // 名称：rtl8733b_init_xmit_priv
 // 地址：0xb204e
 // 组件：8733bs.ko

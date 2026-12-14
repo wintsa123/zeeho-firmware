@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_object_class_list_properties、g_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_object_class_list_properties、FUN_0000b0e0、g_free、g_value_init、g_param_spec_get_name，使用字符串 "Element Properties: "，并访问全局量 DAT_0000fb64，按多分支选择处理路径。
 // 名称：FUN_0000b9e8
 // 地址：0xb9e8
 // 组件：gst-inspect-1.0

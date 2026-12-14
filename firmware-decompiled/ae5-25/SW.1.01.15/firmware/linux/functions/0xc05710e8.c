@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_AtomGet、gckOS_StartTimer 的调用。
+// 功能：监控定时器回调：轮询 GPU 命令活动计数，若长期无进展达到阈值则触发 gckKERNEL_Recovery。
 // 名称：_MonitorTimerFunction
 // 地址：0xc05710e8
 // 组件：Linux

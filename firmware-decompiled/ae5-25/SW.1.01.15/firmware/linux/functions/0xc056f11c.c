@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：向 seq_file 打印单组内存计数器：Counter 名称及 Current/Maximum/Total 的 64 位值。
 // 名称：_PrintCounter
 // 地址：0xc056f11c
 // 组件：Linux

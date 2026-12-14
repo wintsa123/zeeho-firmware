@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00474f7c、FUN_00476236。
+// 功能：从 PEM 公钥字节加载证书链并校验其合法性
 // 名称：s2n_cert_chain_and_key_load_public_pem_bytes
 // 地址：0x476854
 // 组件：libaws-cpp-sdk-core.so

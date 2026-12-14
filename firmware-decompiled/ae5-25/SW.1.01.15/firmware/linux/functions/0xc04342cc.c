@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_dl_task_timer、init_entity_runnable_average 的调用。
+// 功能：初始化 fork 出的新任务的调度状态：清零各调度字段，调用 init_dl_task_timer 与 init_entity_runnable_average，继承父任务静态优先级、初始化 se 并设置 sched_class 指针，优先级非法时返回 -EINVAL。
 // 名称：sched_fork
 // 地址：0xc04342cc
 // 组件：Linux

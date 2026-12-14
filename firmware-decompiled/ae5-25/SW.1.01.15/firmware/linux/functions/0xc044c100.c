@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_div64 的调用。
+// 功能：计算 clocksource 不溢出的最大纳秒数：由计数掩码、mult、shift 及最大调整量估算周期上限，并用 64 位除法留出安全余量。
 // 名称：clocks_calc_max_nsecs
 // 地址：0xc044c100
 // 组件：Linux

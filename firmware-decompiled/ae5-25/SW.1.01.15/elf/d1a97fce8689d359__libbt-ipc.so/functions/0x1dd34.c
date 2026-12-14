@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmd_write 的调用。
+// 功能：实现 BTSrv_startDiscovery：初始化、分配或创建对象并建立所需关联；调用 cmd_write、__stack_chk_fail，使用字符串 "SD"，根据条件分支处理。
 // 名称：BTSrv_startDiscovery
 // 地址：0x1dd34
 // 组件：libbt-ipc.so

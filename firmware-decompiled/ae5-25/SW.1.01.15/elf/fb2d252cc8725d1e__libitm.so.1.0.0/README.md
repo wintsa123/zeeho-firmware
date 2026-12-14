@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 301 · 未确认 241 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 72 · 已解释 1 · 剩余疑点 71
+正文 301 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 72 · 已解释 1 · 剩余疑点 71
 
 原件路径 `filesystems/rootfs/lib/libitm.so.1.0.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · new、nothrow\_t\_const&amp;)、new\[\]。以下功能依据静态注释推断。
 
-- [0x15a88](functions/0x15a88.c) 回滚并轮询事务方法状态，按事务属性选择 9 或 10 作为恢复现场的返回值。
-- [0x15b04](functions/0x15b04.c) 检查事务中止原因并回滚，用原帧或栈上的 0x98 字节副本恢复上下文。
-- [0x17028](functions/0x17028.c) 保存事务上下文，按 0x40 和 0x200 两项能力位分别保存浮点和协处理器寄存器，向 0x15c6c 传递帧地址。
+- [0x1434c](functions/0x1434c.c) 实现 new：初始化、分配或创建对象并建立所需关联；调用 operator\_new、coprocessor\_movefromRt、FUN\_0001413c，根据条件分支处理，返回处理结果。
+- [0x14380](functions/0x14380.c) 实现 nothrow\_t\_const&amp;)：处理相关业务逻辑；调用 new、operator\_new、std::nothrow\_t\_const\_\_、coprocessor\_movefromRt、FUN\_0001413c，操作全局量 LAB\_00014334\_1，根据条件分支处理。
+- [0x143ac](functions/0x143ac.c) 实现 new\[\]：初始化、分配或创建对象并建立所需关联；调用 new\_\_、operator\_new\_\_、coprocessor\_movefromRt、FUN\_0001413c，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x15a88](functions/0x15a88.c) → [0x157d0](functions/0x157d0.c) · [0x15a88](functions/0x15a88.c) → [0x167e0](functions/0x167e0.c) · [0x15a88](functions/0x15a88.c) → [0x17070](functions/0x17070.c) · [0x15a88](functions/0x15a88.c) → [0x16c34](functions/0x16c34.c) · [0x15b04](functions/0x15b04.c) → [0x157d0](functions/0x157d0.c)
+[0x1434c](functions/0x1434c.c) → [0x1413c](functions/0x1413c.c) · [0x14380](functions/0x14380.c) → [0x1413c](functions/0x1413c.c) · [0x143ac](functions/0x143ac.c) → [0x1413c](functions/0x1413c.c) · [0x139a4](functions/0x139a4.c) → [0x13d7c](functions/0x13d7c.c) · [0x13e00](functions/0x13e00.c) → [0x13da0](functions/0x13da0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在 futex 哈希桶的等待链表中查找指定 futex_key 且优先级最高的 waiter，跳过队列头占位项。
 // 名称：futex_top_waiter
 // 地址：0xc044fcec
 // 组件：Linux

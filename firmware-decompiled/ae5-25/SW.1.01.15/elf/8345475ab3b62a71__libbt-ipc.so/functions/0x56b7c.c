@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_bt_nvm_database、hci_is_packet_buffer_reserved 的调用。
+// 功能：在 NVM 启用且包缓冲已预留时发送 SCO 数据包，校验 SCO 发送窗口并定位连接后经传输层类型 3 发出，条件不满足释放缓冲并返回 0x59。
 // 名称：hci_send_sco_packet
 // 地址：0x56b7c
 // 组件：libbt-ipc.so

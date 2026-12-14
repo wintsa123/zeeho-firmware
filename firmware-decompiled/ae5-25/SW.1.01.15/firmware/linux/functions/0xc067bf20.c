@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现IP_DROP_MEMBERSHIP：查找目标组播组，先调用ip_mc_leave_src离开源过滤，再ip_mc_dec_group减少组引用。
 // 名称：ip_mc_leave_group
 // 地址：0xc067bf20
 // 组件：Linux

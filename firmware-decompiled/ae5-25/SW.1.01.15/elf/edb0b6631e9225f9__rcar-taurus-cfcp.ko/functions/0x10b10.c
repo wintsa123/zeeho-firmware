@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、check_FRAME0 的调用。
+// 功能：实现 construct_one_frame：处理相关业务逻辑；调用 memcpy、check_FRAME0、printk，使用字符串 "construct_one_frame"，并访问全局量 DAT_0001576c，根据条件分支处理。
 // 名称：construct_one_frame
 // 地址：0x10b10
 // 组件：rcar-taurus-cfcp.ko

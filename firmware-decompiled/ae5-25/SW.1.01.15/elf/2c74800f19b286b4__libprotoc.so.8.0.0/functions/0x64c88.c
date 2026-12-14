@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateBlockingStub：处理相关业务逻辑；调用 google::protobuf::compiler::java::ServiceGenerator::GenerateBlockingStub、google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent、GenerateBlockingMethodSignature、google::protobuf::io::Printer::Outdent，操作…
 // 名称：GenerateBlockingStub
 // 地址：0x64c88
 // 组件：libprotoc.so.8.0.0

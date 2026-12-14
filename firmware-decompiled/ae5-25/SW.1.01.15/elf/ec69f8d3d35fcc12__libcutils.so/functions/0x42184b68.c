@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl 的调用。
+// 功能：实现 ashmem_unpin_region：处理相关业务逻辑；调用 ioctl。
 // 名称：ashmem_unpin_region
 // 地址：0x42184b68
 // 组件：libcutils.so

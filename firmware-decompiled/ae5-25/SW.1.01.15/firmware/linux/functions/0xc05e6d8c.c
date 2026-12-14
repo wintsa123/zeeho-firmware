@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_to_user 的调用。
+// 功能：向用户空间输出 input_event 结构，调用 arm_copy_to_user 返回拷贝状态。
 // 名称：input_event_to_user
 // 地址：0xc05e6d8c
 // 组件：Linux

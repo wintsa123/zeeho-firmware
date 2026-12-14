@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、lib_serial_port_can_send 的调用。
+// 功能：从 FIFO 槽0xc取 AAP 发送数据，按 MTU 分片调用 lib_serial_port_send_data 并请求发送。
 // 名称：aap_send_data_packet
 // 地址：0x4e76c
 // 组件：libbt-ipc.so

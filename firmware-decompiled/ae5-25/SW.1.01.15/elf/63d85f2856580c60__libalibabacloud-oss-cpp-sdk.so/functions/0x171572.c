@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ListObjectsRequest::ListObjectsRequest、shared_ptr 的调用。
+// 功能：实现 ListObjectsAsync：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::ListObjectsAsync、ListObjectsRequest::ListObjectsRequest、FUN_0017d68c、shared_ptr、FUN_0017cf3a，返回处理结果。
 // 名称：ListObjectsAsync
 // 地址：0x171572
 // 组件：libalibabacloud-oss-cpp-sdk.so

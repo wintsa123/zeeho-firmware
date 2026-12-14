@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setattr_prepare、ovl_want_write 的调用。
+// 功能：overlay setattr 实现：setattr_prepare 后获取写权限，对需要写盘的属性先 copy_up，按标志清除 S_ISUID/S_ISGID，持真实 inode 写锁并以覆盖凭证对 upper dentry 调用 notify_change，成功后同步属性回 overlay inode。
 // 名称：ovl_setattr
 // 地址：0xc04ea254
 // 组件：Linux

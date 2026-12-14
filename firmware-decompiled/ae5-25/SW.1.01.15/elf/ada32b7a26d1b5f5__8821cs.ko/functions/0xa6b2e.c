@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_cmn_info_query 的调用。
+// 功能：实现 rtw_phydm_get_min_rssi：查询、读取或获取所需数据；调用 phydm_cmn_info_query，读写参数对象字段，返回处理结果。
 // 名称：rtw_phydm_get_min_rssi
 // 地址：0xa6b2e
 // 组件：8821cs.ko

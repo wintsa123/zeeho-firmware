@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmSdsUnRegisterExtReqSend 的调用。
+// 功能：实现 SdsRoleDeregister：处理相关业务逻辑；调用 CsrBtCmSdsUnRegisterExtReqSend、__stack_chk_fail，操作全局量 LAB_001baff0、LAB_001bafb8，根据条件分支处理，读写参数对象字段。
 // 名称：SdsRoleDeregister
 // 地址：0x1baf64
 // 组件：libGbtsTask.so

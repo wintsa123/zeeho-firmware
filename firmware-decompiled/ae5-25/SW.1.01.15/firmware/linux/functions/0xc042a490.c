@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffff8ad0 写入 iVar6 偏移 0x10 处的操作。
+// 功能：把延迟工作提升到活跃队列：根据 work 的 pwq 找到延迟链表，把当前及后续带 WORK_STRUCT_DELAYED 位的节点移入活跃链表，清除延迟位并递增 nr_active。
 // 名称：pwq_activate_delayed_work
 // 地址：0xc042a490
 // 组件：Linux

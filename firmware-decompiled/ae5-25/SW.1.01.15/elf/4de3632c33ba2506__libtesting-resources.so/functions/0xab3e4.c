@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HasSameFixtureClass、internal::GetUnitTestImpl 的调用。
+// 功能：执行当前测试用例：先校验夹具类一致性，再调用测试体，最后依据致命失败或跳过状态返回是否通过。
 // 名称：Run
 // 地址：0xab3e4
 // 组件：libtesting-resources.so

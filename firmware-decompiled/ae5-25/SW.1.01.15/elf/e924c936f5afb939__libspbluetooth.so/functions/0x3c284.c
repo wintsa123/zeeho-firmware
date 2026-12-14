@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrv_GattaddCharacService：处理相关业务逻辑；调用 spbt::BpBlueToothImpl::btSrv_GattaddCharacService、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "IBlueTooth"，并访问全局量 LAB_0003c2c6，根据…
 // 名称：btSrv_GattaddCharacService
 // 地址：0x3c284
 // 组件：libspbluetooth.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_and_config_mp_8821c_phy_reg、odm_read_and_config_mp_8821c_phy_reg_pg_type0x28 的调用。
+// 功能：实现 odm_config_bb_with_header_file：处理相关业务逻辑；调用 odm_read_and_config_mp_8821c_phy_reg、odm_read_and_config_mp_8821c_phy_reg_pg_type0x28、odm_read_and_config_mp_8821c_phy_reg_pg、odm_read_and_config_mp_8821c_agc_tab_diff、odm_read_and_config_mp_8821c_phy_reg_mp，使用字…
 // 名称：odm_config_bb_with_header_file
 // 地址：0xd23c8
 // 组件：8821cs.ko

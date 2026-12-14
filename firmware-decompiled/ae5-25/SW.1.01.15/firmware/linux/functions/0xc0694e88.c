@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、unix_detach_fds 的调用。
+// 功能：释放 unix skb 的控制信息：分离已传递 fd、释放 pid、销毁 SCM 凭证并释放 sock 写记账。
 // 名称：unix_destruct_scm
 // 地址：0xc0694e88
 // 组件：Linux

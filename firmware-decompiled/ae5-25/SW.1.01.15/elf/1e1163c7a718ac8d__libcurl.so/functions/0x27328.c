@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockname、accept 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getsockname、accept、FUN_00020dc4、FUN_00020e30、FUN_0003c1f0，使用字符串 "Error accept()ing server connect"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00027328
 // 地址：0x27328
 // 组件：libcurl.so

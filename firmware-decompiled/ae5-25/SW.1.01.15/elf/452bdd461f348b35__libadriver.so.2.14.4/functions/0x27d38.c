@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、PerformanceChecker::PerformanceChecker 的调用。
+// 功能：实现 AUDIF_CmdProcess：解析输入并执行相应处理流程；调用 memset、snprintf、PerformanceChecker::PerformanceChecker、audioPrint、IPC_FunctionCall，使用字符串 "CmdID:%u"，并访问全局量 LAB_00028146，按多分支选择处理路径。
 // 名称：AUDIF_CmdProcess
 // 地址：0x27d38
 // 组件：libadriver.so.2.14.4

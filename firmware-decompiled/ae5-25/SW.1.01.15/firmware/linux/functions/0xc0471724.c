@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mntget 的调用。
+// 功能：创建 shmem 后备文件的内部实现：分配 inode/dentry/file，检查内存配额并设置伪路径。
 // 名称：__shmem_file_setup.part.0
 // 地址：0xc0471724
 // 组件：Linux

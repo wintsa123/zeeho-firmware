@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、little_endian_store_16 的调用。
+// 功能：生成 L2CAP 配置响应内容：非 ERTM 时写 MTU 配置项，双方均为 ERTM 时写模式、窗口和最大帧数配置项。
 // 名称：FUN_0005e0f8
 // 地址：0x5e0f8
 // 组件：libbt-ipc.so

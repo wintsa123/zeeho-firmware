@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001f084。
+// 功能：实现 FT_Stroker_GetCounts：查询、读取或获取所需数据；调用 FUN_0001f084，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Stroker_GetCounts
 // 地址：0x206b4
 // 组件：libfreetype.so.6.11.1

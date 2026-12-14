@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock 的调用。
+// 功能：实现 dbus_threads_init：初始化、分配或创建对象并建立所需关联；调用 FUN_420306d8、FUN_420306e8、FUN_420306b0、FUN_4203051c、pthread_mutex_lock，操作全局量 DAT_4204949c、DAT_4204941c，根据条件分支处理，包含循环遍历。
 // 名称：dbus_threads_init
 // 地址：0x42029ba8
 // 组件：libdbus-1.so.3.8.12

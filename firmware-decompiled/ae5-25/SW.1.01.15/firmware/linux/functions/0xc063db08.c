@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sch_direct_xmit、__netif_schedule 的调用。
+// 功能：运行 qdisc 发送循环：从 qdisc 的待重发链表（+0x48）、gso_skb（+0x84）或 dequeue 回调取 skb（按 GSO/字节量或最多 8 个聚合），调用 sch_direct_xmit 发送并按配额 0x40 递减，仍有配额且无需调度时重试，最后递增 qdisc 运行计数。
 // 名称：__qdisc_run
 // 地址：0xc063db08
 // 组件：Linux

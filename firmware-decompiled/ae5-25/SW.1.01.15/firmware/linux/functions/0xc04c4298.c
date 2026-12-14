@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、capable 的调用。
+// 功能：timerslack_ns_show：/proc/pid/timerslack_ns 读取；get_pid_task 取任务，仅允许任务自身或具有 CAP_SYS_NICE(capable(0x17)) 的调用者读取，命中后用 seq_printf 输出 task+0x458 的 64 位 ns 值，否则返回 -EPERM。
 // 名称：timerslack_ns_show
 // 地址：0xc04c4298
 // 组件：Linux

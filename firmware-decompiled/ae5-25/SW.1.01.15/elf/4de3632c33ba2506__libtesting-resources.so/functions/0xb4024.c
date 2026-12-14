@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::Passed 的调用。
+// 功能：判断本次测试运行是否全部通过（委托给 UnitTestImpl::Passed）。
 // 名称：Passed
 // 地址：0xb4024
 // 组件：libtesting-resources.so

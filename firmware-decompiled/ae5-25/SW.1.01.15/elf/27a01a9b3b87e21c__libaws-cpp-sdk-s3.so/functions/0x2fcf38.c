@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a_1<Aws::S3::Model::TargetGrant*,Aws::S3::Model::TargetGrant*,std::allocator<Aws::S3::…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::TargetGrant> >、std::allocator<Aws::S3::Model::TargetGrant>>、__addressof<Aws::S3::Model::TargetGrant>，包含循环遍历。
 // 名称：__relocate_a_1<Aws::S3::Model::TargetGrant*,Aws::S3::Model::TargetGrant*,std::allocator<Aws::S3::Model::TargetGrant>>
 // 地址：0x2fcf38
 // 组件：libaws-cpp-sdk-s3.so

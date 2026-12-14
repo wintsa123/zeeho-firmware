@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_mi_status_by_ifbmp 的调用。
+// 功能：实现 rtw_ap_chbw_decision：处理相关业务逻辑；调用 printk、rtw_mi_status_by_ifbmp、rtw_ies_get_chbw、warn_slowpath_null、rtw_rfctl_dfs_domain_unknown，使用字符串 "%s%sRTW: %s ifbmp:0x%02x excl_ifbmp:0x%02x re…"，并访问全局量 LAB_0005367e，根据条件分支处理。
 // 名称：rtw_ap_chbw_decision
 // 地址：0x53180
 // 组件：8821cs.ko

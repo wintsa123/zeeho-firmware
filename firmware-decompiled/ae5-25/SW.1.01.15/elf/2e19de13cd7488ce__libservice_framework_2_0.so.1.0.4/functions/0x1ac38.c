@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::Parcel::Parcel 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001631c、__android_log_print、FUN_000187e0、android::Parcel::Parcel、android::Parcel::writeCString，使用字符串 "[ServiceFramework]"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001ac38
 // 地址：0x1ac38
 // 组件：libservice_framework_2_0.so.1.0.4

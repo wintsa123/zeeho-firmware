@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_srcu_struct、panic 的调用。
+// 功能：初始化 fsnotify 的 SRCU 结构，供文件系统通知标记的延迟回收使用，初始化失败时 panic。
 // 名称：fsnotify_init
 // 地址：0xc07e80cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_def_var、rtl8733b_get_tx_desc_size 的调用。
+// 功能：实现 rtl8733bs_mgnt_xmit：处理相关业务逻辑；调用 rtw_hal_get_def_var、rtl8733b_get_tx_desc_size、rtl8733b_update_txdesc、__aeabi_uidiv、rtw_count_tx_stats，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtl8733bs_mgnt_xmit
 // 地址：0xb342c
 // 组件：8733bs.ko

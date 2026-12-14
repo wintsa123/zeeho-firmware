@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreDelete 的调用。
+// 功能：实现 SOBJ_Finalize：清理、释放相关资源或注销对象；调用 GL_SemaphoreDelete，根据条件分支处理，返回处理结果。
 // 名称：SOBJ_Finalize
 // 地址：0x1dec8
 // 组件：libpregine.so

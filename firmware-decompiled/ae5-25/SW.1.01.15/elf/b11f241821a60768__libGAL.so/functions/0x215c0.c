@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_Get2DEngine、gcoSURF_Lock 的调用。
+// 功能：实现 gcoSURF_MonoBlit：处理相关业务逻辑；调用 gcoHAL_Get2DEngine、FUN_00033918、FUN_00028d54、FUN_000301d0、FUN_0002a674，操作全局量 DAT_00055534、LAB_00021608，根据条件分支处理，包含循环遍历。
 // 名称：gcoSURF_MonoBlit
 // 地址：0x215c0
 // 组件：libGAL.so

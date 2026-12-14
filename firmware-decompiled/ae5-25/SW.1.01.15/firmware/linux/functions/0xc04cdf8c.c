@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_get_active、file_update_time 的调用。
+// 功能：kernfs vma page_mkwrite 回调：取 vma 对应 open_file 的 vm_ops；无 vm_ops 或 kernfs_get_active 失败返回 VM_FAULT_SIGBUS(2)；若 vm_ops->page_mkwrite 存在则调用并返回其结果，否则调用 file_update_time 更新文件时间并返回 0；最后释放 active 引用。
 // 名称：kernfs_vma_page_mkwrite
 // 地址：0xc04cdf8c
 // 组件：Linux

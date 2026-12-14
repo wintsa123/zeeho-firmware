@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_cmp、ASN1_STRING_cmp 的调用。
+// 功能：实现 GENERAL_NAME_cmp：处理相关业务逻辑；调用 OBJ_cmp、ASN1_STRING_cmp、X509_NAME_cmp、ASN1_OCTET_STRING_cmp，操作全局量 LAB_000e8bb8，按多分支选择处理路径，返回处理结果。
 // 名称：GENERAL_NAME_cmp
 // 地址：0x1eb2bc
 // 组件：libECSDK.so

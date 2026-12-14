@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：xt MARK 匹配器：取 skb->mark 与 mask 后判断 (mark & mask) == value，再按 invert 标志翻转，返回是否匹配。
 // 名称：mark_mt
 // 地址：0xc064e594
 // 组件：Linux

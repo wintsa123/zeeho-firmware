@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、fusion_ref_up 的调用。
+// 功能：实现 IDirectFBPalette_Construct：处理相关业务逻辑；调用 direct_calloc、fusion_ref_up、direct_free，操作全局量 LAB_00060394_1、LAB_000603f4_1，根据条件分支处理，读写参数对象字段。
 // 名称：IDirectFBPalette_Construct
 // 地址：0x606d8
 // 组件：libdirectfb-1.6.so.0.3.0

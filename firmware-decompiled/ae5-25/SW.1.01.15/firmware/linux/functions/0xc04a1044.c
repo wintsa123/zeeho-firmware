@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shrink_dcache_parent、d_walk 的调用。
+// 功能：卸载时销毁一棵 dentry 树：先用 shrink_dcache_parent 回收子项，再用 d_walk 把所有 dentry 从哈希摘除，最后 dput 根 dentry。
 // 名称：do_one_tree
 // 地址：0xc04a1044
 // 组件：Linux

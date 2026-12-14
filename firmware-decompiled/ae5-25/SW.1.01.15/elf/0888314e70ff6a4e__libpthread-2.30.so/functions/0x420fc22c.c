@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 pthread_sigmask：处理相关业务逻辑；调用 memcpy、FUN_420ffc30，根据条件分支处理，返回处理结果。
 // 名称：pthread_sigmask
 // 地址：0x420fc22c
 // 组件：libpthread-2.30.so

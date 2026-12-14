@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_mq_requeue_request.part.0），调用 software_udf。
+// 功能：仅包含 software_udf 陷阱调用的不可达桩函数（blk_mq_requeue_request 的分裂片段），用于处理非法重排队状态。
 // 名称：blk_mq_requeue_request.part.0
 // 地址：0xc052135c
 // 组件：Linux

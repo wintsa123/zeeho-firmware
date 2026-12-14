@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在未初始化存储上对 unsigned char 数组执行默认初始化（写 0）n 个元素，返回填充后的尾指针，供 Allocate 后初始化使用。
 // 名称：__uninitialized_default_n_a<unsigned_char*,unsigned_int,unsigned_char>
 // 地址：0x3c9000
 // 组件：libaws-cpp-sdk-core.so

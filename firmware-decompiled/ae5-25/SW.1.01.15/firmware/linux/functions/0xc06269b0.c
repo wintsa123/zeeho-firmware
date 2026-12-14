@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：启用网络时间戳：递增时间戳使用计数，计数由 0 变 1 时启用静态键并排队工作队列执行时间戳状态同步。
 // 名称：net_enable_timestamp
 // 地址：0xc06269b0
 // 组件：Linux

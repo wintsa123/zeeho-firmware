@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 av_bprint_init_for_buffer：初始化、分配或创建对象并建立所需关联；读写参数对象字段。
 // 名称：av_bprint_init_for_buffer
 // 地址：0x1acac
 // 组件：libavutil.so.54.15.100

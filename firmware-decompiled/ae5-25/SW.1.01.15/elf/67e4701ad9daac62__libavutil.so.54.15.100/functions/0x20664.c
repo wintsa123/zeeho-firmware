@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_buffer_unref 的调用。
+// 功能：实现 av_frame_set_qp_table：设置、写入或发送数据；调用 av_buffer_unref，读写参数对象字段，返回处理结果。
 // 名称：av_frame_set_qp_table
 // 地址：0x20664
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_config_mac_8821c 的调用。
+// 功能：实现 odm_read_and_config_mp_8821c_mac_reg：查询、读取或获取所需数据；调用 printk、odm_config_mac_8821c、s、t，使用字符串 "%s%sRTW: [PHYDM] ===> %s "，根据条件分支处理，包含循环遍历。
 // 名称：odm_read_and_config_mp_8821c_mac_reg
 // 地址：0xf7f74
 // 组件：8821cs.ko

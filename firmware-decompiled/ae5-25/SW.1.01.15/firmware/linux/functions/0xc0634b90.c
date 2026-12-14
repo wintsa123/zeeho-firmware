@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、nla_strlcpy 的调用。
+// 功能：处理 RTM_SETLINK 请求：解析 nlmsg 属性，按 ifindex 或 ifname 找到设备，调用 do_setlink 应用请求的 flags/mtu/name/address 等修改。
 // 名称：rtnl_setlink
 // 地址：0xc0634b90
 // 组件：Linux

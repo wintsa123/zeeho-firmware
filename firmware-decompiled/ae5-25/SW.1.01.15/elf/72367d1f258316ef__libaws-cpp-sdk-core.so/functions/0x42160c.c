@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signing_result_get_property_list、aws_http_message_get_request_path 的调用。
+// 功能：把签名结果中的 query_params 属性列表应用到 HTTP 请求路径：解析原请求路径 URI 与查询参数，将各 name/value 参数插入 URI 构建器并重建请求路径，出错返回 -1 并清理临时对象。
 // 名称：FUN_0042160c
 // 地址：0x42160c
 // 组件：libaws-cpp-sdk-core.so

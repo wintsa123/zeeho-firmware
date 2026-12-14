@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_alloc_cursor 的调用。
+// 功能：目录 open 回调：调用 d_alloc_cursor 分配目录游标 dentry 并存入 file->private_data(0x78)，分配失败返回 -ENOMEM(0xfffffff4)。
 // 名称：dcache_dir_open
 // 地址：0xc04a9a14
 // 组件：Linux

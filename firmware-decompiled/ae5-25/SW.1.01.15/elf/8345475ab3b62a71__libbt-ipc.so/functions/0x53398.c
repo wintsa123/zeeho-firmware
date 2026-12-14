@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 run_loop_init、hci_init 的调用。
+// 功能：初始化蓝牙协议栈核心：运行循环、HCI 初始化及事件/ACL 包处理注册、GAP 可连接控制。
 // 名称：Blueware_Core_Init
 // 地址：0x53398
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、next_bio 的调用。
+// 功能：构造 write_same 请求的 bio 链：校验对齐与设备能力，按上限拆分区间，循环 next_bio 设置操作类型 WRITE_SAME、源页和长度，最后同步等待完成。
 // 名称：blkdev_issue_write_same
 // 地址：0xc05204d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、_rtw_zmalloc、CARRY4、arm_copy_from_user、rtw_pm_set_lps，使用字符串 "%s%sRTW: %s: in=%s "，并访问全局量 LAB_0006fb1c，根据条件分支处理。
 // 名称：FUN_0006f88c
 // 地址：0x6f88c
 // 组件：8733bs.ko

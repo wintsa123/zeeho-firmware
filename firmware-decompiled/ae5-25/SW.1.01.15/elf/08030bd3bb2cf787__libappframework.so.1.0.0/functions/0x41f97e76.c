@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSemaphore::acquire、Autolock::Autolock 的调用。
+// 功能：从工作队列取出任务：获取信号量后在互斥锁保护下弹出 deque 前端 WorkItem 的 QSharedPointer，必要时回收空块并返回该任务。
 // 名称：dequeueWork
 // 地址：0x41f97e76
 // 组件：libappframework.so.1.0.0

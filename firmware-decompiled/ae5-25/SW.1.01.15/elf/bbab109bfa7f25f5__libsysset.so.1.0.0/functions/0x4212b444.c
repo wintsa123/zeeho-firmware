@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::detach_helper、QtPrivate::RefCount::deref 的调用。
+// 功能：QHash<QString,QVariant>::detach：当哈希数据共享计数大于 1 时调用 QHashData::detach_helper 复制节点（duplicateNode/deleteNode2，节点大小 0x20），递减旧数据引用计数，归零则 free_helper，最后指向新数据。
 // 名称：detach
 // 地址：0x4212b444
 // 组件：libsysset.so.1.0.0

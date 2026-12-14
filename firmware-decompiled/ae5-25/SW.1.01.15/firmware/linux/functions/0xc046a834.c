@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_mapping、disableIRQinterrupts 的调用。
+// 功能：取消页的脏标记并回退 wb 脏页统计，处理匿名页与映射页的计数。
 // 名称：cancel_dirty_page
 // 地址：0xc046a834
 // 组件：Linux

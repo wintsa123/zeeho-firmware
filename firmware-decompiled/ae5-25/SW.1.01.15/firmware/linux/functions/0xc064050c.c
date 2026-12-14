@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcf_action_init、tcf_action_init_1 的调用。
+// 功能：校验并解析 tcf_exts 动作属性：存在 police 属性时创建单个 kind='police' 的唯一动作（类型码 7）并写入 actions[0]；否则解析 actions 属性经 tcf_action_init 批量创建动作拷贝进 actions 数组并记录数量，返回错误码。
 // 名称：tcf_exts_validate
 // 地址：0xc064050c
 // 组件：Linux

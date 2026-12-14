@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_is_adapter_up、adapter_allow_bmc_data_rx 的调用。
+// 功能：实现 rtw_mi_buddy_clone_bcmc_packet：复制、移动或整理数据；调用 rtw_is_adapter_up、adapter_allow_bmc_data_rx、rtw_alloc_recvframe、_rtw_init_listhead、_rtw_memcpy，使用字符串 "%s%sRTW: %s()-%d: rtw_os_alloc_recvframe() fa…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mi_buddy_clone_bcmc_packet
 // 地址：0x3d4c4
 // 组件：8733bs.ko

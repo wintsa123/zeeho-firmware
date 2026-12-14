@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、avio_feof 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 avio_seek、avio_feof、avio_rl16、avio_rl32、av_log，使用字符串 "invalid tag length: %d "，并访问全局量 LAB_00098b00，根据条件分支处理。
 // 名称：FUN_000989ec
 // 地址：0x989ec
 // 组件：libavformat.so.56.15.102

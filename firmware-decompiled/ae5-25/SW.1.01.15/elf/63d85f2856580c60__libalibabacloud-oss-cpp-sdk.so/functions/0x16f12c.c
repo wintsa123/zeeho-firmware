@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::_Sp_counted_base::_M_release。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0016f0a0、FUN_0016f102、FUN_0016f0cc，根据条件分支处理，返回处理结果。
 // 名称：FUN_0016f12c
 // 地址：0x16f12c
 // 组件：libalibabacloud-oss-cpp-sdk.so

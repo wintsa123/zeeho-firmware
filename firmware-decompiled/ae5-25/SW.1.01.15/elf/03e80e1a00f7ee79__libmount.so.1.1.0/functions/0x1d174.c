@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、mnt_get_builtin_optmap 的调用。
+// 功能：实现 mnt_optstr_apply_flags：处理相关业务逻辑；调用 getpid、fprintf、FUN_0001c5dc、mnt_get_builtin_optmap、mnt_optstr_prepend_option，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_optstr_apply_flags
 // 地址：0x1d174
 // 组件：libmount.so.1.1.0

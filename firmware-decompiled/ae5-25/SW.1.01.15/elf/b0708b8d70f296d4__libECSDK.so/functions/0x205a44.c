@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、BIO_puts 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OBJ_obj2nid、BIO_puts、d2i_RSA_PSS_PARAMS、d2i_X509_ALGOR、RSA_PSS_PARAMS_free，使用字符串 " "，并访问全局量 LAB_00205a62，根据条件分支处理。
 // 名称：FUN_00205a44
 // 地址：0x205a44
 // 组件：libECSDK.so

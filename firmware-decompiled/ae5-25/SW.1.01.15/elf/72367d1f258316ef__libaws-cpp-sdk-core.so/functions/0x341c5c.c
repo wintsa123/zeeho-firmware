@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：DeepDeleteDirectory 的删除回调：DirectoryEntry 为文件时调用 RemoveFileIfExists，否则调用 RemoveDirectoryIfExists，并把结果写回捕获的布尔标志。
 // 名称：DeepCopyDirectory
 // 地址：0x341c5c
 // 组件：libaws-cpp-sdk-core.so

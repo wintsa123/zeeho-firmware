@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、rb_first 的调用。
+// 功能：输出 epoll 文件描述符信息：持 ep->mtx 遍历红黑树全部 epitem，用 seq_printf 按 "tfd: %8d events: %8x data: %16llx\n" 打印被监视 fd、events 与 data；seq 缓冲满时提前结束
 // 名称：ep_show_fdinfo
 // 地址：0xc04ba190
 // 组件：Linux

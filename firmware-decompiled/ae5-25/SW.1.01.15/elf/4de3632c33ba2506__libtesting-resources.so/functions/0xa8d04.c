@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 list 的调用。
+// 功能：析构统一 diff 状态结构中的三个 std::list 成员并返回原对象。
 // 名称：FUN_000a8d04
 // 地址：0xa8d04
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_get_page、__alloc_pages_nodemask 的调用。
+// 功能：读取缓存页：pagecache_get_page 查找；缺页时分配新页、加入 pagecache/lru 后调用 filler 读入内容，必要时重新查页、加锁等待并 mark_page_accessed，返回页或错误。
 // 名称：do_read_cache_page
 // 地址：0xc046247c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_read_frame、av_packet_unref 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_read_frame、FUN_00033f8c、FUN_00033d7c、av_packet_unref、memcpy，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 LAB_00034428，根据条件分支处理。
 // 名称：FUN_00034320
 // 地址：0x34320
 // 组件：libavformat.so.56.15.102

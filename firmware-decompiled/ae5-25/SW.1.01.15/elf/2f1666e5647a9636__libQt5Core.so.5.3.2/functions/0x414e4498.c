@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fromBase64 的调用。
+// 功能：实现 fromBase64：处理相关业务逻辑；调用 QByteArray::fromBase64，返回处理结果。
 // 名称：fromBase64
 // 地址：0x414e4498
 // 组件：libQt5Core.so.5.3.2

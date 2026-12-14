@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 check_for_release、cgroup_file_notify 的调用。
+// 功能：更新 cgroup 的 populated 计数并逐级向父 cgroup 传播：计数变化时递增/递减，从 0 变 1 时调用 check_for_release 并通过 cgroup_file_notify 通知 populated 文件。
 // 名称：cgroup_update_populated
 // 地址：0xc0458cc0
 // 组件：Linux

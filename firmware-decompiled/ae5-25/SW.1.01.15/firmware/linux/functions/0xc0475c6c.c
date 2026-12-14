@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、warn_slowpath_null 的调用。
+// 功能：percpu 内存分配：slab 可用时走 __kmalloc，否则用 vzalloc 零初始化分配。
 // 名称：pcpu_mem_zalloc
 // 地址：0xc0475c6c
 // 组件：Linux

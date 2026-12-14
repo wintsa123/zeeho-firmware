@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_421b4190 是否为空。
+// 功能：实现 fakeLogOpen：初始化、分配或创建对象并建立所需关联；调用 getenv、strcmp，使用字符串 "ANDROID_WRAPSIM"，并访问全局量 DAT_421b4190，根据条件分支处理。
 // 名称：fakeLogOpen
 // 地址：0x421a2d30
 // 组件：liblog.so

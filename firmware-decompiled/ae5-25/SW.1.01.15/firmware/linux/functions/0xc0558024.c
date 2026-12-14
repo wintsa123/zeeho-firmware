@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 tty flip buffer 剩余空间：limit 减 used，负值钳位为 0
 // 名称：tty_buffer_space_avail
 // 地址：0xc0558024
 // 组件：Linux

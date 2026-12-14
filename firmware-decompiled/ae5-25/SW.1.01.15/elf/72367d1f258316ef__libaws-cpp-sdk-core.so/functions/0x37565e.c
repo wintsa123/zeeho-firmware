@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：将 HTTP 头名字符串转为小写并在排除/白名单 std::set 中查找，返回是否命中。
 // 名称：FUN_0037565e
 // 地址：0x37565e
 // 组件：libaws-cpp-sdk-core.so

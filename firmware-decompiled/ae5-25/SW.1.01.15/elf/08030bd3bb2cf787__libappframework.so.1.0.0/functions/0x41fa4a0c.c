@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 spappframework::UIManagerIpml::initHierarchy。
+// 功能：QSharedPointer 释放辅助：强引用归零时调用自定义删除器，控制块弱引用归零时释放控制块。
 // 名称：FUN_41fa4a0c
 // 地址：0x41fa4a0c
 // 组件：libappframework.so.1.0.0

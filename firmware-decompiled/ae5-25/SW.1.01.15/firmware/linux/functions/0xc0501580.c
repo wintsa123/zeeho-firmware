@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、capable 的调用。
+// 功能：KEYCTL_KEYRING_CLEAR 实现：查找 keyring，校验属主或 CAP_SYS_ADMIN 权限后调用 keyring_clear 清空其内容并释放引用。
 // 名称：keyctl_keyring_clear
 // 地址：0xc0501580
 // 组件：Linux

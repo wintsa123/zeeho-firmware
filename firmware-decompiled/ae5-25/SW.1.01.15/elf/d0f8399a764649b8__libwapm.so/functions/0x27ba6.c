@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivW32W16 的调用。
+// 功能：实现 WebRtcSpl_DivW32HiLow：处理相关业务逻辑；调用 WebRtcSpl_DivW32W16，返回处理结果。
 // 名称：WebRtcSpl_DivW32HiLow
 // 地址：0x27ba6
 // 组件：libwapm.so

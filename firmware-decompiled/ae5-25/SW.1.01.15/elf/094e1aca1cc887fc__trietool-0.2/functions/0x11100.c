@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 trie_is_dirty、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 trie_is_dirty、snprintf、trie_save、fprintf、trie_free，使用字符串 "%s/%s.tri"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00011100
 // 地址：0x11100
 // 组件：trietool-0.2

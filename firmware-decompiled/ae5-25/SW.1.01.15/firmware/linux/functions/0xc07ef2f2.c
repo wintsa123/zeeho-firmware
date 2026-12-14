@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、alloc_large_system_hash 的调用。
+// 功能：初始化 TCP 子系统：创建 tcp_bind_bucket 缓存，分配 established/bind 哈希表及锁，设置内存阈值，初始化 tcp_metrics、拥塞控制和 tasklet。
 // 名称：tcp_init
 // 地址：0xc07ef2f2
 // 组件：Linux

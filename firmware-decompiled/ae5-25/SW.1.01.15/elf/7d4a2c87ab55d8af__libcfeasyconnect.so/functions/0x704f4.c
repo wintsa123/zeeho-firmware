@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：EPS 故障灯：参数1/2记录故障等级并点亮，其他值清零并熄灭。
 // 名称：slots_lamp_eps_fault
 // 地址：0x704f4
 // 组件：libcfeasyconnect.so

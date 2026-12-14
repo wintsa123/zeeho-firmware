@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：判断链表是否为空
 // 名称：FUN_0045f62c
 // 地址：0x45f62c
 // 组件：libaws-cpp-sdk-core.so

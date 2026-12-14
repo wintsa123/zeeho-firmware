@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PBEPARAM_new、ERR_put_error 的调用。
+// 功能：实现 PKCS5_pbe_set0_algor：设置、写入或发送数据；调用 PBEPARAM_new、ERR_put_error、ASN1_INTEGER_set、CRYPTO_malloc、RAND_bytes，使用字符串 "crypto/asn1/p5_pbe.c"，并访问全局量 LAB_00070ec0，根据条件分支处理。
 // 名称：PKCS5_pbe_set0_algor
 // 地址：0x70e28
 // 组件：libcrypto.so.1.1

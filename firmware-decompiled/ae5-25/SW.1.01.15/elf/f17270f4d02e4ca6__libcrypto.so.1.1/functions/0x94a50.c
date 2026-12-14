@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、BN_set_word 的调用。
+// 功能：实现 BN_dec2bn：处理相关业务逻辑；调用 FUN_000a5114、BN_new、BN_set_word、FUN_00090b70、BN_free，操作全局量 LAB_00094b54、LAB_00094b04，根据条件分支处理，包含循环遍历。
 // 名称：BN_dec2bn
 // 地址：0x94a50
 // 组件：libcrypto.so.1.1

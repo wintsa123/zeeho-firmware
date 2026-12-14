@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_pid、kfree 的调用。
+// 功能：RCU回调释放flowlabel：put_pid清除属主pid后kfree。
 // 名称：fl_free_rcu
 // 地址：0xc06b99b4
 // 组件：Linux

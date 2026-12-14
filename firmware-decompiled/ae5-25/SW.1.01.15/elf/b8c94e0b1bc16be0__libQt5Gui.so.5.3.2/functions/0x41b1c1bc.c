@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 attributes、QTextBlock::isValid 的调用。
+// 功能：实现 previousLogicalPosition：处理相关业务逻辑；调用 QTextEngine::previousLogicalPosition、attributes、QTextBlock::isValid、QTextBlock::length，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：previousLogicalPosition
 // 地址：0x41b1c1bc
 // 组件：libQt5Gui.so.5.3.2

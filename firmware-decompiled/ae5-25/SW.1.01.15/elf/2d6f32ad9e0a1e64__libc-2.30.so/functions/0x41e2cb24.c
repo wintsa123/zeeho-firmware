@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_41e62e9c 的操作。
+// 功能：实现 malloc_set_state：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_41e62e9c、DAT_41e62e84，根据条件分支处理，包含循环遍历，使用常量 0x444c4541、0xffffffff、0xfffffffe。
 // 名称：malloc_set_state
 // 地址：0x41e2cb24
 // 组件：libc-2.30.so

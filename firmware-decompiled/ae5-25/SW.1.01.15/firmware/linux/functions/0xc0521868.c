@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的检查路径（blk_mq_check_expired），调用 blk_mq_rq_timed_out。
+// 功能：超时扫描迭代回调：忽略未启动请求；未到期请求把最早 deadline 记入迭代器参数，已到期请求置 COMPLETE 位并调用 blk_mq_rq_timed_out。
 // 名称：blk_mq_check_expired
 // 地址：0xc0521868
 // 组件：Linux

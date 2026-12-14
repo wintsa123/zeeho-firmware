@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_24、big_endian_store_16 的调用。
+// 功能：查询 AVRCP 目标支持的播放器事件集合，构造 GetSupportedEvents 命令并请求发送。
 // 名称：lib_avctp_controller_get_supported_events
 // 地址：0x64fb8
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorUnsignedToFloat 的调用。
+// 功能：实现 InfiniteStep：处理相关业务逻辑；调用 webrtc::intelligibility::VarianceArray::InfiniteStep、FUN_000507d4、VectorUnsignedToFloat、FUN_00088518，操作全局量 LAB_00050854、LAB_00050934，根据条件分支处理，包含循环遍历。
 // 名称：InfiniteStep
 // 地址：0x50804
 // 组件：gocsdk

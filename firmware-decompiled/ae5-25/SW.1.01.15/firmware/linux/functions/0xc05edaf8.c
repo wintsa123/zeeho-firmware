@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、cdev_init 的调用。
+// 功能：为适配器创建 i2c-dev 实例：分配 i2c_dev 挂入全局链表，按适配器编号注册 cdev 并创建 /dev/i2c-%d 设备节点。
 // 名称：i2cdev_attach_adapter.part.0
 // 地址：0xc05edaf8
 // 组件：Linux

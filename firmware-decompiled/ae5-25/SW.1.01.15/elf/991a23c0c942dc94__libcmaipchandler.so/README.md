@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 27 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 27 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libcmaipchandler.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · IPC\_CmaCallBk\_Begin\_Handler、IPC\_CmaCallBk\_End\_Handler、IPC\_CmaCallBk\_DumpMem\_Handler。以下功能依据静态注释推断。
+共享库 · IPC\_CmaCallBk\_AllocMem\_Handler、IPC\_CmaCallBk\_UbootBufUseDone\_Handler、IPC\_CmaCallBk\_FreeMem\_Handler。以下功能依据静态注释推断。
 
-- [0x10840](functions/0x10840.c) 直接返回常量 0。
-- [0x109f4](functions/0x109f4.c) 直接返回常量 0。
-- [0x10ac4](functions/0x10ac4.c) 调用 printf 向标准输出写入格式化内容。
+- [0x10844](functions/0x10844.c) 实现 IPC\_CmaCallBk\_AllocMem\_Handler：初始化、分配或创建对象并建立所需关联；调用 \_\_android\_log\_print、ioctl、usleep、system，使用字符串 "CmaIPC"，并访问全局量 LAB\_00010914，根据条件分支处理。
+- [0x10958](functions/0x10958.c) 实现 IPC\_CmaCallBk\_UbootBufUseDone\_Handler：处理相关业务逻辑；调用 system，使用字符串 "echo 0 &gt; /sys/devices/virtual/misc/chunkmem/f…"，根据条件分支处理，读写参数对象字段。
+- [0x10978](functions/0x10978.c) 实现 IPC\_CmaCallBk\_FreeMem\_Handler：清理、释放相关资源或注销对象；调用 ioctl、\_\_android\_log\_print，使用字符串 "CmaIPC"，并访问全局量 LAB\_000109ae，根据条件分支处理。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、fopen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getenv、fopen、coprocessor_movefromRt、fgets_unlocked、strchrnul，使用字符串 "RESOLV_HOST_CONF"，并访问全局量 LAB_41e1c15e，根据条件分支处理。
 // 名称：FUN_41e1c0f4
 // 地址：0x41e1c0f4
 // 组件：libc-2.30.so

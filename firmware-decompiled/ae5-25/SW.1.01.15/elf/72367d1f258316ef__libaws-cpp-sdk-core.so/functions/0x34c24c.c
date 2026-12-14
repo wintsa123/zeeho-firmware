@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::ios::fill 的调用。
+// 功能：StringUtils::URLEncode(const char*)：逐字节处理，字母数字及 '-'、'_'、'.'、'~' 原样输出，其余字节按大写 %XX 写入 stringstream 并返回编码串。
 // 名称：URLEncode[abi:cxx11]
 // 地址：0x34c24c
 // 组件：libaws-cpp-sdk-core.so

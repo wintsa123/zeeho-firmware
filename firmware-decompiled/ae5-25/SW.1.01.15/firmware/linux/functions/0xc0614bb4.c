@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_remove 的调用。
+// 功能：删除 USB debugfs 的两个全局调试文件，完成 usb debugfs 清理。
 // 名称：usb_debugfs_cleanup
 // 地址：0xc0614bb4
 // 组件：Linux

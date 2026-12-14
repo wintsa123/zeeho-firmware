@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorMultiplyAccumulate 的调用。
+// 功能：执行 32 kHz 到 24 kHz 的 4:3 多相 FIR 重采样。
 // 名称：WebRtcSpl_Resample32khzTo24khz
 // 地址：0x8d2e0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4 的调用。
+// 功能：实现 MemoryPool_Free：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、CARRY4、pthread_mutex_unlock，操作全局量 LAB_0016ff42，根据条件分支处理，包含循环遍历。
 // 名称：MemoryPool_Free
 // 地址：0x16ff00
 // 组件：libECSDK.so

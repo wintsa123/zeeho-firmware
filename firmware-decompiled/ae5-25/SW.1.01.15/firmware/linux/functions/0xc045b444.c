@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：freezer 子系统 css offline：加 freezer_mutex，若 css 带有冻结标志（&6）则清零该字段并递减全局 freezing 计数。
 // 名称：freezer_css_offline
 // 地址：0xc045b444
 // 组件：Linux

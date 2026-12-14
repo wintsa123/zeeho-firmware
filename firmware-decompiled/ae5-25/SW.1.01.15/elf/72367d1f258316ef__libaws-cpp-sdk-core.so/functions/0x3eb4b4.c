@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算两个 __normal_iterator<JsonView*> 的间距：返回两迭代器内部的裸指针之差，作为 difference_type。
 // 名称：operator-
 // 地址：0x3eb4b4
 // 组件：libaws-cpp-sdk-core.so

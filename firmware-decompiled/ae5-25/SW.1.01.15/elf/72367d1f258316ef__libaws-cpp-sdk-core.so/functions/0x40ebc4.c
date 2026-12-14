@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_reserve_relative 的调用。
+// 功能：构造凭证作用域与签名键前缀：依次拼接日期、区域、服务与 aws4_request 到 credential_scope，再把 access key 和作用域拼成签名密钥前缀。
 // 名称：FUN_0040ebc4
 // 地址：0x40ebc4
 // 组件：libaws-cpp-sdk-core.so

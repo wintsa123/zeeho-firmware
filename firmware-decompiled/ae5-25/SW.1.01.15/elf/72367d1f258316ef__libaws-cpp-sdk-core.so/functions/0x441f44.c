@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：激活流并发送 HEADERS：校验消息协议版本为 3，根据是否有消息体流或手动写标记决定 END_STREAM，创建 HEADERS 帧入队、设置 OPEN 或 HALF_CLOSED_LOCAL 状态并记录时间/窗口信息
 // 名称：aws_h2_stream_on_activated
 // 地址：0x441f44
 // 组件：libaws-cpp-sdk-core.so

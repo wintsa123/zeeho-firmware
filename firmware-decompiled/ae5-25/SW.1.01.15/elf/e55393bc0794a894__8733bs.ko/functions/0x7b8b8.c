@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_txq_params_cmd 的调用。
+// 功能：实现 cfg80211_rtw_set_txq_params：设置、写入或发送数据；调用 set_txq_params_cmd，操作全局量 LAB_0007b908、LAB_0007b922，按多分支选择处理路径，包含循环遍历。
 // 名称：cfg80211_rtw_set_txq_params
 // 地址：0x7b8b8
 // 组件：8733bs.ko

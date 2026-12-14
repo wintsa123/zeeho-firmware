@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_InitBuffer、WebRtc_InitDelayEstimatorFarend 的调用。
+// 功能：初始化 AEC 核心参数与状态：设置采样相关门限、初始化全部缓冲/延迟估计器、清零滤波器状态并挂接算法函数指针。
 // 名称：WebRtcAec_InitAec
 // 地址：0x83fd8
 // 组件：libbt-ipc.so

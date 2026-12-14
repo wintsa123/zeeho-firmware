@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000867c0、av_log、avio_seek、SBORROW4、avio_close_dyn_buf，使用字符串 "Received no start marker; dropping frame "，并访问全局量 DAT_000b54f0，根据条件分支处理。
 // 名称：FUN_0008a514
 // 地址：0x8a514
 // 组件：libavformat.so.56.15.102

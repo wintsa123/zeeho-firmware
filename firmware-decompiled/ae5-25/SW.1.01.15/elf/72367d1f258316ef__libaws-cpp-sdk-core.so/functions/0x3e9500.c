@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回当前 JsonObject 的错误消息：对象内 aws_json_value* 为空（解析失败）时返回 s_errorMessage，否则返回 s_okMessage。
 // 名称：GetErrorMessage[abi:cxx11]
 // 地址：0x3e9500
 // 组件：libaws-cpp-sdk-core.so

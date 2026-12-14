@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_00048fb8 的操作。
+// 功能：实现 BTPhoneMgr_BTPhonebook_unregPhonebookCallback：清理、释放相关资源或注销对象；调用 block，操作全局量 DAT_00048fb8，根据条件分支处理。
 // 名称：BTPhoneMgr_BTPhonebook_unregPhonebookCallback
 // 地址：0x17fec
 // 组件：libbt-ipc.so

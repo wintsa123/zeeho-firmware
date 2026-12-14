@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Outline_EmboldenXY、FT_GlyphSlot_Own_Bitmap 的调用。
+// 功能：实现 FT_GlyphSlot_Embolden：处理相关业务逻辑；调用 FT_Outline_EmboldenXY、FT_GlyphSlot_Own_Bitmap、FT_Bitmap_Embolden，根据条件分支处理，读写参数对象字段。
 // 名称：FT_GlyphSlot_Embolden
 // 地址：0x20bbc
 // 组件：libfreetype.so.6.11.1

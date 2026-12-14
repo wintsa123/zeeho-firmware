@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取配置描述符 bmAttributes：以 0x%02x 格式输出 gadget 偏移 0xbe 的属性字节，返回 5 字节。
 // 名称：gadget_config_desc_bmAttributes_show
 // 地址：0xc05d1600
 // 组件：Linux

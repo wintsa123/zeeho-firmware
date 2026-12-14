@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_copy_code：复制、移动或整理数据；读写参数对象字段。
 // 名称：_M_copy_code
 // 地址：0x2f5ff6
 // 组件：libaws-cpp-sdk-s3.so

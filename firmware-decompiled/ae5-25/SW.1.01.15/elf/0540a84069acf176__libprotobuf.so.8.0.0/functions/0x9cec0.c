@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Consume、LocationRecorder::LocationRecorder 的调用。
+// 功能：实现 ParseMessageDefinition：输出日志或调试信息；调用 google::protobuf::compiler::Parser::ParseMessageDefinition、Consume、LocationRecorder::LocationRecorder、LocationRecorder::RecordLegacyLocation、operator_new，使用字符串 "message"，根据条件分支处理，读写参数对象字段。
 // 名称：ParseMessageDefinition
 // 地址：0x9cec0
 // 组件：libprotobuf.so.8.0.0

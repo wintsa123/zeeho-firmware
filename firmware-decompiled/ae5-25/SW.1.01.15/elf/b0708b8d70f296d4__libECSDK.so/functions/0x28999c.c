@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::facet::_S_get_c_locale 的调用。
+// 功能：实现 classic_table：处理相关业务逻辑；调用 locale::facet::_S_get_c_locale，返回处理结果。
 // 名称：classic_table
 // 地址：0x28999c
 // 组件：libECSDK.so

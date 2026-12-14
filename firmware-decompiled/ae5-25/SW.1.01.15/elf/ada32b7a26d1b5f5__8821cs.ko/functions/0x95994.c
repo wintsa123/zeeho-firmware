@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、rtw_sctx_wait 的调用。
+// 功能：实现 c2h_iqk_offload_wait：执行同步、等待或加解锁操作；调用 _rtw_get_current_time、rtw_sctx_wait，使用字符串 "c2h_iqk_offload_wait"，读写参数对象字段。
 // 名称：c2h_iqk_offload_wait
 // 地址：0x95994
 // 组件：8821cs.ko

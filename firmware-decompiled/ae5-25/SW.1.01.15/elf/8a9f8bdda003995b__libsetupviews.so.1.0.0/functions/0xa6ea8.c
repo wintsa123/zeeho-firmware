@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupAudioEffect::exitSig、QObject::deleteLater 的调用。
+// 功能：SetupAudioEffect 信号分发器：case0 发出 exitSig；case1 发出 exitSig 并 deleteLater；case10 校验 exitSig 方法指针并清理。
 // 名称：FUN_000a6ea8
 // 地址：0xa6ea8
 // 组件：libsetupviews.so.1.0.0

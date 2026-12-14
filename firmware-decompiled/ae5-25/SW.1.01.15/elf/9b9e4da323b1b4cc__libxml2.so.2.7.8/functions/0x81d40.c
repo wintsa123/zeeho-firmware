@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaGetBuiltInType、xmlStrEqual 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00076718、FUN_00078e9c、xmlSchemaGetBuiltInType、FUN_0007a9cc、FUN_0007612c，使用字符串 "name"，并访问全局量 DAT_000c01d0，根据条件分支处理。
 // 名称：FUN_00081d40
 // 地址：0x81d40
 // 组件：libxml2.so.2.7.8

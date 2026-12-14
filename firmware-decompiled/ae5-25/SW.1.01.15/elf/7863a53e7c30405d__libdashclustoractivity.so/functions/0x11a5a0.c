@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<configListItem> 写时复制 detach_helper：分离数据块并把旧节点逐个复制到新块（含指针元素复制），旧共享块引用归零时调用 FUN_00119e92 释放。
 // 名称：detach_helper
 // 地址：0x11a5a0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：Qt 共享指针外部计数块释放（与 0x64b9e 相同实现）：弱计数归零回调，强计数归零释放内存。
 // 名称：FUN_00065818
 // 地址：0x65818
 // 组件：libsetupviews.so.1.0.0

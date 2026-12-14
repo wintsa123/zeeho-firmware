@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ENGINE_ctrl_cmd、ERR_get_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ENGINE_ctrl_cmd、ERR_get_error、ERR_error_string、FUN_000204c8，使用字符串 "LOAD_CERT_CTRL"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000adb14
 // 地址：0xadb14
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的分配路径（scsi_alloc_target），调用 scsi_is_host_device、__kmalloc、device_initialize。
+// 功能：在 host 上分配或查找指定 channel/id 的 SCSI target，初始化设备结构、引用和锁，并调用 transport/host 分配回调。
 // 名称：scsi_alloc_target
 // 地址：0xc059b820
 // 组件：Linux

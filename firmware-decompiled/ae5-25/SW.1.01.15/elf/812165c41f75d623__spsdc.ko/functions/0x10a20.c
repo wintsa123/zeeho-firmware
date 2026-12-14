@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__mmc_claim_host 的调用。
+// 功能：实现 config_show：处理相关业务逻辑；调用 printk、__mmc_claim_host、mmc_release_host、pm_runtime_enable、__pm_runtime_disable，使用字符串 "configures start with \'*\' could be configur…"，并访问全局量 DAT_0001365c，根据条件分支处理。
 // 名称：config_show
 // 地址：0x10a20
 // 组件：spsdc.ko

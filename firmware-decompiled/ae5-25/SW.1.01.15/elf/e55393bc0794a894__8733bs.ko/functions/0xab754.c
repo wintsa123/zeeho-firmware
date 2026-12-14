@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_mp_set_single_tone、rtw_hal_write_rfreg 的调用。
+// 功能：实现 hal_mpt_SetSingleToneTx：设置、写入或发送数据；调用 phydm_mp_set_single_tone、rtw_hal_write_rfreg、rtw_hal_write_bbreg、write_bbreg、rtw_hal_read_rfreg，根据条件分支处理，读写参数对象字段。
 // 名称：hal_mpt_SetSingleToneTx
 // 地址：0xab754
 // 组件：8733bs.ko

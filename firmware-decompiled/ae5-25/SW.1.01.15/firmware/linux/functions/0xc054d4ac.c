@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的准备路径（clk_prepare_lock），调用 mutex_trylock、mutex_lock、warn_slowpath_null。
+// 功能：获取全局时钟 prepare 锁：先 mutex_trylock，失败时若当前任务已是持锁者则只递增递归计数（允许嵌套），否则阻塞 mutex_lock；加锁后检查并告警锁递归/抢占场景（warn_slowpath_null，clk.c 行号 100/0x65），记录持锁任务指针并设置持锁计数。
 // 名称：clk_prepare_lock
 // 地址：0xc054d4ac
 // 组件：Linux

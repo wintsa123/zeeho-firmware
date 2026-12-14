@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：编码普通 H2 控制帧到发送消息：循环从待发链表取首帧，调用 aws_h2_encode_frame 写入缓冲；整帧编完后摘链销毁并更新当前帧指针，空间不足则保留帧并停止，编码失败记录帧类型/流 ID/错误名并返回 -1
 // 名称：FUN_00435528
 // 地址：0x435528
 // 组件：libaws-cpp-sdk-core.so

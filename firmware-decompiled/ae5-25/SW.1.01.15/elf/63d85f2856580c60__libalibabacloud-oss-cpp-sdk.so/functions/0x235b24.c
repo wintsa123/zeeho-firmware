@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_visited：处理相关业务逻辑；根据条件分支处理。
 // 名称：_M_visited
 // 地址：0x235b24
 // 组件：libalibabacloud-oss-cpp-sdk.so

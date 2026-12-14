@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_cleanse、ASN1_STRING_free 的调用。
+// 功能：实现 ASN1_STRING_clear_free：清理、释放相关资源或注销对象；调用 OPENSSL_cleanse、ASN1_STRING_free，根据条件分支处理。
 // 名称：ASN1_STRING_clear_free
 // 地址：0x1e1478
 // 组件：libECSDK.so

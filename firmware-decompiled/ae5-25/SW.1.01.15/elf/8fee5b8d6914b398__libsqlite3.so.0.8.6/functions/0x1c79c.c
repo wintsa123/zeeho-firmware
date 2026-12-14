@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：实现 sqlite3_free：清理、释放相关资源或注销对象；调用 sqlite3_mutex_enter、sqlite3_mutex_leave，操作全局量 DAT_000992f8、DAT_00099324，根据条件分支处理。
 // 名称：sqlite3_free
 // 地址：0x1c79c
 // 组件：libsqlite3.so.0.8.6

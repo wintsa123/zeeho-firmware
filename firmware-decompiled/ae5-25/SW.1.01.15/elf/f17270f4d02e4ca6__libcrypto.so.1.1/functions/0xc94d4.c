@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_zalloc 的调用。
+// 功能：实现 EC_GROUP_new：初始化、分配或创建对象并建立所需关联；调用 ERR_put_error、CRYPTO_zalloc、BN_new、BN_free、CRYPTO_free，使用字符串 "crypto/ec/ec_lib.c"，并访问全局量 LAB_000c9500，根据条件分支处理。
 // 名称：EC_GROUP_new
 // 地址：0xc94d4
 // 组件：libcrypto.so.1.1

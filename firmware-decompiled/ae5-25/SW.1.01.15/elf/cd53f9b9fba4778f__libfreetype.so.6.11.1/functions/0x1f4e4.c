@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Vector_From_Polar、FT_Angle_Diff 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f370、FT_Vector_From_Polar、FUN_0001f1c4、FT_Angle_Diff、FT_Cos，操作全局量 LAB_0001f518、LAB_0001f68a，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001f4e4
 // 地址：0x1f4e4
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_00f999e0 与掩码 0x40000000 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f19ce4、s、FUN_00f58db0、FUN_00f4a5e4、FUN_00f4fc24，使用字符串 "yaffs: **>> yaffs: get_block_info block %d is…"，并访问全局量 LAB_00f5e6e8_1，根据条件分支处理。
 // 名称：FUN_00f50a04
 // 地址：0xf50a04
 // 组件：U-Boot

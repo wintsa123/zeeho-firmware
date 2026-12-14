@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::compiler::python::Generator::Generator、google::protobuf::compiler::CommandLineInterface::Run 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 google::protobuf::compiler::CommandLineInterface::CommandLineInterface、FUN_00010ea0、google::protobuf::compiler::CommandLineInterface::AllowPlugins、operator_delete、google::protobuf::compiler::cpp::CppGenerator::CppGenerator，使用字符串 "prot…
 // 名称：FUN_00010c0c
 // 地址：0x10c0c
 // 组件：protoc

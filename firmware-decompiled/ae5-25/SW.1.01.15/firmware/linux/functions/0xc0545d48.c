@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询 gpio_chip 指定线是否已被申请：offset < chip->ngpio(+0x44) 且对应 gpio_desc 的 flags bit0 置位（已申请）时返回 desc->label 标签字符串，否则返回 NULL。
 // 名称：gpiochip_is_requested
 // 地址：0xc0545d48
 // 组件：Linux

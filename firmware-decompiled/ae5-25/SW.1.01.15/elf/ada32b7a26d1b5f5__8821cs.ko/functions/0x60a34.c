@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sreset_restore_network_status 的调用。
+// 功能：实现 sreset_start_adapter：初始化、分配或创建对象并建立所需关联；调用 printk、s、sreset_restore_network_status、mod_timer、netif_tx_wake_queue，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，包含循环遍历。
 // 名称：sreset_start_adapter
 // 地址：0x60a34
 // 组件：8821cs.ko

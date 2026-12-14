@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 0x5ac 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00048cda、FUN_000204c8、FUN_00054846，使用字符串 "P2P: Ignore own channel preference %d MHz due…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004b210
 // 地址：0x4b210
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::SortedVectorImpl、__aeabi_atexit 的调用。
+// 功能：实现 _INIT_5：初始化全局对象并登记析构回调；调用 android::SortedVectorImpl::SortedVectorImpl、__aeabi_atexit、pthread_mutex_init，操作全局量 PTR__SortedVector_00039d44、DAT_0003a404。
 // 名称：_INIT_5
 // 地址：0x21568
 // 组件：libservice_framework_1_0.so.0.0.0

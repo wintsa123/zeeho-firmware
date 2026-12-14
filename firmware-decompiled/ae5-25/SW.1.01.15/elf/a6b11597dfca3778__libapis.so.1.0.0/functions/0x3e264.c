@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、QMessageLogger::debug 的调用。
+// 功能：CfcpControl::connect()：创建 AF_NETLINK/SOCK_DGRAM（protocol 0x16）套接字，绑定 nl_pid=getpid() 的本地地址并设置收发缓冲 0x80000，成功返回 socket fd，失败关闭并返回 -1。
 // 名称：connect
 // 地址：0x3e264
 // 组件：libapis.so.1.0.0

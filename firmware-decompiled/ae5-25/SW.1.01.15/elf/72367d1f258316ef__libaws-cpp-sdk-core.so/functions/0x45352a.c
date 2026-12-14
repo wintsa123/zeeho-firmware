@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_schedule_task_now 的调用。
+// 功能：按指定时间把通道任务加入调度队列并安排推迟执行
 // 名称：FUN_0045352a
 // 地址：0x45352a
 // 组件：libaws-cpp-sdk-core.so

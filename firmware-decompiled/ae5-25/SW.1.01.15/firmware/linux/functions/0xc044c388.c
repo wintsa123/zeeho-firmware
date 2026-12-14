@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clocksource_update_freq_scale、mutex_lock 的调用。
+// 功能：注册 clocksource：加锁设置 rating、调用 __clocksource_update_freq_scale 计算参数，挂入链表并触发时钟源选择/恢复流程。
 // 名称：__clocksource_register_scale
 // 地址：0xc044c388
 // 组件：Linux

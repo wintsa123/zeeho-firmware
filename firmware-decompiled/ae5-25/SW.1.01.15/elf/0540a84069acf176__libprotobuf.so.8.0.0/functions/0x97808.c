@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::istream::read 的调用。
+// 功能：实现 Read：查询、读取或获取所需数据；调用 google::protobuf::io::IstreamInputStream::CopyingIstreamInputStream::Read、std::istream::read，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Read
 // 地址：0x97808
 // 组件：libprotobuf.so.8.0.0

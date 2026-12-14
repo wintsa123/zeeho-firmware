@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002a0e6、FUN_0002a4bc。
+// 功能：实现 popContext：处理相关业务逻辑；调用 QXmlNamespaceSupport::popContext、FUN_0002a0e6、FUN_0002a4bc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：popContext
 // 地址：0x243a8
 // 组件：libQt5Xml.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__ipv6_addr_type 的调用。
+// 功能：netlink IPv6 地址表遍历回调：遍历命名空间内各设备的地址链表，分批用 inet6_fill_ifaddr 填充 RTM_GETADDR 响应并支持断点续导。
 // 名称：inet6_dump_addr
 // 地址：0xc069de8c
 // 组件：Linux

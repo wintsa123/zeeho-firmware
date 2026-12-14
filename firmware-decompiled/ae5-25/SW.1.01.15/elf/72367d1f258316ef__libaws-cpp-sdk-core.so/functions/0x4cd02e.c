@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 重协商：在重协商期间读取并缓存应用数据；先检查 param_5 是否为空；把结果写入输出参数 *param_4、*param_5；主要调用 s2n_recv；失败返回 -1。
 // 名称：FUN_004cd02e
 // 地址：0x4cd02e
 // 组件：libaws-cpp-sdk-core.so

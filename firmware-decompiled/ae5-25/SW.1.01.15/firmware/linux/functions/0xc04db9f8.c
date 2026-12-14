@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time64_to_tm 的调用。
+// 功能：把 Unix 时间转换为 FAT 日期/时间字段：time64_to_tm 分解年月日时分秒，按 FAT 位域打包并处理 1980 年边界。
 // 名称：fat_time_unix2fat
 // 地址：0xc04db9f8
 // 组件：Linux

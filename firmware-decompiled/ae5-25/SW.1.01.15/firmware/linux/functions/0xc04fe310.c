@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、ipc_lock 的调用。
+// 功能：关闭共享内存映射：写锁下 ipc_lock 找到段，刷新 shm_dtim/shm_lprid，递减 shm_nattch；若段已标记删除且无人附加则调用 shm_destroy。
 // 名称：shm_close
 // 地址：0xc04fe310
 // 组件：Linux

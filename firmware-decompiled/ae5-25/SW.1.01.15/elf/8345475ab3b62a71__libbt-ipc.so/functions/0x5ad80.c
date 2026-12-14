@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hci_get_btchipset_vnd_instance 的调用。
+// 功能：Blueware HCI 电源控制：关闭时置状态 3 并调用关闭清理，开启时初始化芯片与传输层并置状态 1，发出 HCI 状态变更事件后驱动状态机。
 // 名称：Blueware_HCI_Power_Control
 // 地址：0x5ad80
 // 组件：libbt-ipc.so

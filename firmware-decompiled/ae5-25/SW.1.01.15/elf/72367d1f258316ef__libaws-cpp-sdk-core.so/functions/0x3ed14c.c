@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_get_secret_access_key 的调用。
+// 功能：获取凭证的 Secret Access Key：调用 aws_credentials_get_secret_access_key 返回指向密钥字节的游标。
 // 名称：GetSecretAccessKey
 // 地址：0x3ed14c
 // 组件：libaws-cpp-sdk-core.so

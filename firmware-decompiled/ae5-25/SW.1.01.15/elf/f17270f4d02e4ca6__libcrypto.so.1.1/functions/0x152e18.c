@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_INTEGER_get、TS_RESP_CTX_set_status_info 的调用。
+// 功能：实现 TS_RESP_CTX_set_status_info_cond：执行同步、等待或加解锁操作；调用 ASN1_INTEGER_get、TS_RESP_CTX_set_status_info，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：TS_RESP_CTX_set_status_info_cond
 // 地址：0x152e18
 // 组件：libcrypto.so.1.1

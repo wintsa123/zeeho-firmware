@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、audio_recorder_impl_create_uplink 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0001e62c、get_log_level、__android_log_print、audio_recorder_impl_create_uplink、audio_recorder_impl_start，使用字符串 "%s 230220 audio_record_started:%d sco_use_msb…"，并访问全局量 DAT_00088cf8，根据条件分支处理。
 // 名称：FUN_0003919c
 // 地址：0x3919c
 // 组件：gocsdk

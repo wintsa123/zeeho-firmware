@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的归还路径（i2c_put_adapter），调用 put_device、module_put。
+// 功能：释放 I2C 适配器引用：对适配器内嵌设备执行 put_device，并释放其所属模块引用；空指针直接返回。
 // 名称：i2c_put_adapter
 // 地址：0xc05ecadc
 // 组件：Linux

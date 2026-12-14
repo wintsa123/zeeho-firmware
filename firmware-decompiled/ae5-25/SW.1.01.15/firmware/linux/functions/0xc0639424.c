@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_module 的调用。
+// 功能：为缺失的 inet 诊断处理器自动加载模块：根据请求类型检查兼容回调或协议处理器是否存在，缺失时 request_module 请求 net-pf-16-proto-4-type-2/10。
 // 名称：sock_diag_bind
 // 地址：0xc0639424
 // 组件：Linux

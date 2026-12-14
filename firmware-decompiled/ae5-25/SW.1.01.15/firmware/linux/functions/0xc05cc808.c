@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_port_reset 的调用。
+// 功能：SCSI 总线复位回调：调用 usb_stor_port_reset 复位 USB 存储端口并返回 SCSI 复位状态码。
 // 名称：bus_reset
 // 地址：0xc05cc808
 // 组件：Linux

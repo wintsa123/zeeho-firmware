@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_rf_reg 的调用。
+// 功能：实现 aac_check_8821c：检查条件或比较数据并返回判断结果；调用 printk、odm_get_rf_reg、odm_set_rf_reg，使用字符串 "%s%sRTW: [RF] [LCK]AAC check for 8821c "，根据条件分支处理，读写参数对象字段。
 // 名称：aac_check_8821c
 // 地址：0xfb32a
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _dl_get_tls_static_info：查询、读取或获取所需数据；读写参数对象字段。
 // 名称：_dl_get_tls_static_info
 // 地址：0x4100d25c
 // 组件：ld-2.30.so

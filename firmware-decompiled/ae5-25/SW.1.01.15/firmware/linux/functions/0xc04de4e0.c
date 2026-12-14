@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put 的调用。
+// 功能：卸载 NLS 字符集：module_put 释放字符集模块引用。
 // 名称：unload_nls
 // 地址：0xc04de4e0
 // 组件：Linux

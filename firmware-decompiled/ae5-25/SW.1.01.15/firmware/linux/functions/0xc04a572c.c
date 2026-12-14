@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、propagate_mount_busy 的调用。
+// 功能：may_umount：判断 mount 是否可卸载：持 namespace_sem 读锁调用 propagate_mount_busy(real_mount(mnt), 2)，busy 则返回 0，否则返回 1。
 // 名称：may_umount
 // 地址：0xc04a572c
 // 组件：Linux

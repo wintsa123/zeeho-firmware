@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、seq_printf 的调用。
+// 功能：输出各 zone 不可用页与碎片化指数统计。
 // 名称：unusable_show
 // 地址：0xc04749bc
 // 组件：Linux

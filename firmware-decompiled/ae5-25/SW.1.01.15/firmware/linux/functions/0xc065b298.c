@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、software_udf 的调用。
+// 功能：丢弃未被 accept 的子请求套接字：释放其路由与引用，必要时调用 inet_csk_destroy_sock 回收。
 // 名称：inet_child_forget
 // 地址：0xc065b298
 // 组件：Linux

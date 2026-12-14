@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush::QBrush、QStyle::proxy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418b4d0c、FUN_4188a9c6、QBrush::QBrush、QStyle::proxy、QPalette::QPalette，操作全局量 LAB_418bdd42、LAB_418be456，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_418bda88
 // 地址：0x418bda88
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：初始化蓝牙查找控件：创建三个 QTimer 存入 +0xd4/+0xd8/+0xdc，初始化列表模型与视图，有设备时选首行，并调用 +0x9c 对象的虚表 +0x34 与自身虚表 +0x100。
 // 名称：InitWidget
 // 地址：0x167d8c
 // 组件：libdashclustoractivity.so

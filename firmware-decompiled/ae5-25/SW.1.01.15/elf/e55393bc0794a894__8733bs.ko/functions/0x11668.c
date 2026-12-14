@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、_rtw_mfree 的调用。
+// 功能：实现 rtw_free_assoc_resources_cmd：清理、释放相关资源或注销对象；调用 _rtw_zmalloc、_rtw_mfree、_rtw_init_listhead、rtw_enqueue_cmd、rtw_sctx_init，使用字符串 "rtw_free_assoc_resources_cmd"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_free_assoc_resources_cmd
 // 地址：0x11668
 // 组件：8733bs.ko

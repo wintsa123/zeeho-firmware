@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ComDialog 取消按钮槽：以按钮 ID 1 发出按钮点击事件。
 // 名称：cancelClickedSlot
 // 地址：0x41e9f126
 // 组件：libcomviews.so.1.0.0

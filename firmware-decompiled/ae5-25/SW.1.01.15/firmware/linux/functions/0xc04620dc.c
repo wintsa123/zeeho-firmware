@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：页缓存插入内部实现：确认页未锁定并递增引用，调用 page_cache_tree_insert 插入后初始化页的 index/计数，失败时回滚页缓存状态。
 // 名称：__add_to_page_cache_locked.part.0
 // 地址：0xc04620dc
 // 组件：Linux

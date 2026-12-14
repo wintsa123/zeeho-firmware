@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_4byte、odm_write_4byte 的调用。
+// 功能：实现 _phy_iqk_debug_inner_lpbk_psd_8821c：输出日志或调试信息；调用 odm_read_4byte、odm_write_4byte、odm_write_1byte、printk、ODM_delay_us，使用字符串 "%s%sRTW: [RF] "，并访问全局量 LAB_001016ee，根据条件分支处理。
 // 名称：_phy_iqk_debug_inner_lpbk_psd_8821c
 // 地址：0x101486
 // 组件：8821cs.ko

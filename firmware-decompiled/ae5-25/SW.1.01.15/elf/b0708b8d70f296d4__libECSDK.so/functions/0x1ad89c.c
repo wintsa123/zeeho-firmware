@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_001a9198、FUN_001a612c、FUN_001a9238、FUN_0019a704、FUN_001a6144，使用字符串 "Moving trailers state machine from initialize…"，并访问全局量 LAB_001ad9c2，根据条件分支处理。
 // 名称：FUN_001ad89c
 // 地址：0x1ad89c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_phydm_watchdog_in_lps_lclk 的调用。
+// 功能：实现 rtw_hal_dm_watchdog_in_lps：处理相关业务逻辑；调用 rtw_phydm_watchdog_in_lps_lclk，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_dm_watchdog_in_lps
 // 地址：0x90fc8
 // 组件：8733bs.ko

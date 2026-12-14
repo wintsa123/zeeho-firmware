@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_hci_exit_sniff_mode、dm_hci_exit_park_mode 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_0019e178、dm_hci_exit_sniff_mode、dm_hci_exit_park_mode、__stack_chk_fail，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_0019e338
 // 地址：0x19e338
 // 组件：libGbtsTask.so

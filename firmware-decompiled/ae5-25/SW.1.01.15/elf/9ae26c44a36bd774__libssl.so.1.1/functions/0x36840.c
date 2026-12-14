@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_zalloc 的调用。
+// 功能：实现 SSL_new：初始化、分配或创建对象并建立所需关联；调用 ERR_put_error、CRYPTO_zalloc、DataMemoryBarrier、CRYPTO_THREAD_lock_new、CRYPTO_free，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_00036b3a，根据条件分支处理。
 // 名称：SSL_new
 // 地址：0x36840
 // 组件：libssl.so.1.1

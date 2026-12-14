@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BtTransport_Q_printAllNode：输出日志或调试信息；操作全局量 DAT_00022084，包含循环遍历。
 // 名称：BtTransport_Q_printAllNode
 // 地址：0x10dbc
 // 组件：libbt_transport.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_get_reply_serial 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4201a548、FUN_4202609c、FUN_42026034、FUN_4202c6b8、dbus_message_get_reply_serial，操作全局量 LAB_4201a618，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4201a5b8
 // 地址：0x4201a5b8
 // 组件：libdbus-1.so.3.8.12

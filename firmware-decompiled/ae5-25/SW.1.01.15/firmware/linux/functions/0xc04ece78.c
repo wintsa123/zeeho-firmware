@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：递归删除 debugfs 目录树：持父目录写锁遍历子 dentry，先删空节点/目录，遇非空目录解锁下钻，最终删除根节点并 synchronize_srcu。
 // 名称：debugfs_remove_recursive
 // 地址：0xc04ece78
 // 组件：Linux

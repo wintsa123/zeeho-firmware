@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、QIcon::QIcon 的调用。
+// 功能：实现 insertSeparator：设置、写入或发送数据；调用 QComboBox::insertSeparator、count、QIcon::QIcon、insertItem、QVariant::~QVariant，根据条件分支处理，返回处理结果。
 // 名称：insertSeparator
 // 地址：0x418cbbcc
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 trackMe：处理相关业务逻辑；调用 android::RefBase::weakref_type::trackMe，返回处理结果。
 // 名称：trackMe
 // 地址：0x1bfdc
 // 组件：libutils.so

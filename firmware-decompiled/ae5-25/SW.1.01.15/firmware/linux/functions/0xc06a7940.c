@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、fib6_walker_link 的调用。
+// 功能：seq_file 起始迭代：初始化 walker 并定位到第一条 FIB6 路由，支持按给定位置 seek。
 // 名称：ipv6_route_seq_start
 // 地址：0xc06a7940
 // 组件：Linux

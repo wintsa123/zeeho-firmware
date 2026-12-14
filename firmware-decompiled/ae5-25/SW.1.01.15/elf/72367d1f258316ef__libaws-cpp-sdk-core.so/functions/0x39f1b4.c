@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::condition_variable::wait 的调用。
+// 功能：条件变量等待循环：反复 wait 直到谓词 3933da 返回真（信号量可用条件）。
 // 名称：FUN_0039f1b4
 // 地址：0x39f1b4
 // 组件：libaws-cpp-sdk-core.so

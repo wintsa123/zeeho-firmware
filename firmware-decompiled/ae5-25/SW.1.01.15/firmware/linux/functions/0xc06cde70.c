@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：旧式信号量带超时获取慢路径(__down_timeout)：每次检查剩余超时参数<1时摘链返回 -ETIME(-62)；否则设置 TASK_UNINTERRUPTIBLE(2)、enableIRQinterrupts 后 schedule_timeout(timeout) 睡眠，被 __up 唤醒返回0。
 // 名称：__down_timeout
 // 地址：0xc06cde70
 // 组件：Linux

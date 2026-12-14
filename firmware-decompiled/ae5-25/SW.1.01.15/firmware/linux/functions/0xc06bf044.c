@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_gro_receive 的调用。
+// 功能：IPv4-in-IPv6 GRO接收：剥离外层后调用inet_gro_receive合并内层IPv4流。
 // 名称：ip4ip6_gro_receive
 // 地址：0xc06bf044
 // 组件：Linux

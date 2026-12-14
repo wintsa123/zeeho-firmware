@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_cfg80211_indicate_scan_done 的调用。
+// 功能：实现 rtw_wdev_unregister：清理、释放相关资源或注销对象；调用 printk、s、rtw_cfg80211_indicate_scan_done、rtw_cfg80211_indicate_disconnect、unregister_netdev，使用字符串 "%s%sRTW: %s(wdev=%p) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_wdev_unregister
 // 地址：0x84664
 // 组件：8821cs.ko

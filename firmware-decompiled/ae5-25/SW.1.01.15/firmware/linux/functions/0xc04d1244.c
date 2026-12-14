@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_make_dirent、configfs_create 的调用。
+// 功能：为 configfs 符号链接创建 dirent 与 inode：configfs_make_dirent 登记，configfs_create 建立 inode，失败释放 dirent。
 // 名称：configfs_create_link
 // 地址：0xc04d1244
 // 组件：Linux

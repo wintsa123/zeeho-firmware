@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUcs2ByteStrLen、CsrPmemAlloc 的调用。
+// 功能：实现 CsrUcs2ByteString2Utf8：处理相关业务逻辑；调用 CsrUcs2ByteStrLen、CsrPmemAlloc、__stack_chk_fail，操作全局量 LAB_0028bb24、LAB_0028bab0，根据条件分支处理，包含循环遍历。
 // 名称：CsrUcs2ByteString2Utf8
 // 地址：0x28ba48
 // 组件：libGbtsTask.so

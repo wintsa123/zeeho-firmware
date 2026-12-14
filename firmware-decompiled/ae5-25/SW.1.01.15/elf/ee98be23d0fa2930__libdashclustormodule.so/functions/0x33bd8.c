@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf8、getInstance 的调用。
+// 功能：comparePhoneBookData，电话簿记录排序比较器：把两条记录经 getInstance()->getPy 拆成 QString 列表后逐项比较，全部相同则按列表长度决定先后。
 // 名称：comparePhoneBookData
 // 地址：0x33bd8
 // 组件：libdashclustormodule.so

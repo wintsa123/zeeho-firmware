@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、_rtw_get_current_time 的调用。
+// 功能：实现 rtw_tkip_decrypt：处理相关业务逻辑；调用 rtw_get_stainfo、_rtw_get_current_time、_rtw_get_passing_time_ms、printk、s，使用字符串 "%s%sRTW: %s(%s) no_gkey_bc_cnt:%u, no_gkey_mc…"，并访问全局量 DAT_001c5524，根据条件分支处理。
 // 名称：rtw_tkip_decrypt
 // 地址：0x1523e
 // 组件：8733bs.ko

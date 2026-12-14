@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExeSvcControl::stageReady、ExeSvcControl::stopped 的调用。
+// 功能：ExeSvcControl 阶段事件/调用分发辅助：param_2==0 时按 param_3 选择调用 stageReady、stopped、pfc_server_start，或在 param_3==3 时按 param_4[1] 的值(0..3)内联执行 resume/direct/normal/highPriority 阶段流程；param_2==10 时把 param_4[1] 指向的函数指针与 stageReady/stopped/pfc_server_start 比较，将识别出的编号(0/1/2)写入 *param_4。
 // 名称：FUN_421e897c
 // 地址：0x421e897c
 // 组件：libexesvc.so.1.0.0

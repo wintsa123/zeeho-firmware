@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、regexec 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __android_log_print、regexec、regerror、__assert_fail、volume::Regex::match，使用字符串 "string"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00023b60
 // 地址：0x23b60
 // 组件：device_server

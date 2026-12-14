@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4、__local_bh_enable_ip 的调用。
+// 功能：原始套接字 ioctl：支持 SIOCGSTAMP 取接收时间戳与 SIOCINQ/FIONREAD 返回首个排队 skb 长度，拷贝结果到用户空间。
 // 名称：raw_ioctl
 // 地址：0xc06710c8
 // 组件：Linux

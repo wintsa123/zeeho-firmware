@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_queue 的调用。
+// 功能：将 Unicode 码点编码为 UTF-8 字节序列并经 put_queue 输出，跳过代理区与超范围码点。
 // 名称：to_utf8
 // 地址：0xc055cf50
 // 组件：Linux

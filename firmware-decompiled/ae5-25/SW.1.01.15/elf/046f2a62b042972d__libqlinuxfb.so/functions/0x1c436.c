@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformCursor::QPlatformCursor、QImage::QImage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPlatformCursor::QPlatformCursor、operator_new、QImage::QImage、QPlatformCursorImage::set、FUN_0001c430，操作全局量 PTR_metaObject_00033a1c，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001c436
 // 地址：0x1c436
 // 组件：libqlinuxfb.so

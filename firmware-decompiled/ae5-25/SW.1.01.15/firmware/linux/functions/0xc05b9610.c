@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_warn 的调用。
+// 功能：处理根 hub 掉电：打印警告并标记根 hub 状态需要重新初始化。
 // 名称：usb_root_hub_lost_power
 // 地址：0xc05b9610
 // 组件：Linux

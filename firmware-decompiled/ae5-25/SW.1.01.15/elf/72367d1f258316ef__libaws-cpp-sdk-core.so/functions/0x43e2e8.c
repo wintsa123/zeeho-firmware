@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：把 HTTP/2 错误码编号转换为名称字符串，未知错误码返回 UNKNOWN_ERROR
 // 名称：aws_http2_error_code_to_str
 // 地址：0x43e2e8
 // 组件：libaws-cpp-sdk-core.so

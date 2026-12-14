@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorCopyLong、VectorAdd 的调用。
+// 功能：执行 QMF 合成滤波：把两个子带样本经全通滤波和加减组合还原为宽带 PCM。
 // 名称：WebRtcSpl_SynthesisQMF
 // 地址：0x8efe4
 // 组件：libbt-ipc.so

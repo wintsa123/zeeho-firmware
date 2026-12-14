@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pbap_disconnect、pbap_get_vcard_decode_type 的调用。
+// 功能：实现 pbap_disconnect_all：清理、释放相关资源或注销对象；调用 pbap_disconnect、pbap_get_vcard_decode_type、pbapQueueSendMsg、__stack_chk_fail，根据条件分支处理。
 // 名称：pbap_disconnect_all
 // 地址：0x138f28
 // 组件：libGbtsTask.so

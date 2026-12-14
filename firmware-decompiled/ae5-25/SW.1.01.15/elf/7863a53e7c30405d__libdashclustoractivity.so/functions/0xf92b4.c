@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QString::fromUtf8 的调用。
+// 功能：FUN_000f92b4(QString*,RefCount*,undefined4)：QString 追加快捷辅助；把 param_2 写入返回串并 ref，再 QString::fromUtf8 生成换行\"\n\" 并 QString::append（参数类型混淆），返回 param_1。
 // 名称：FUN_000f92b4
 // 地址：0xf92b4
 // 组件：libdashclustoractivity.so

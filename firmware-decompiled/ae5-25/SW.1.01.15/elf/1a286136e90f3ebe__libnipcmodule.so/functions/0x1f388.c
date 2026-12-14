@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、VectorUnsignedToFloat 的调用。
+// 功能：Api_VeData::api_logic_speed：按车速单位类型把输入换算为 km/h 或 mph（向上取整、上限299），写入 this+0x7c。
 // 名称：api_logic_speed
 // 地址：0x1f388
 // 组件：libnipcmodule.so

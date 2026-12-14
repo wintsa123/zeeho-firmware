@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从尾部向前把 unsigned char 区间移动赋值到更高地址目标区（处理重叠），返回目标区起点。
 // 名称：move_backward<unsigned_char*,unsigned_char*>
 // 地址：0x3680be
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 __asan_internal_strcmp：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xffffffff。
 // 名称：__asan_internal_strcmp
 // 地址：0x35c94
 // 组件：libubsan.so.1.0.0

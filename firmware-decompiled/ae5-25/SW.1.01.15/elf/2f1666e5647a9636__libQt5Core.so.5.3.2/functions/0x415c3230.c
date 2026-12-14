@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractTransition::sourceState、registerEventTransition 的调用。
+// 功能：实现 maybeRegisterEventTransition：初始化、分配或创建对象并建立所需关联；调用 QStateMachinePrivate::maybeRegisterEventTransition、QAbstractTransition::sourceState、FUN_415c80b0、registerEventTransition，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：maybeRegisterEventTransition
 // 地址：0x415c3230
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::QByteArray 的调用。
+// 功能：发起蓝牙连接：Api_BtPhone 与地址指针有效时打印类型和 6 字节地址的十六进制，调用 api_btphone_setconnect 发起连接。
 // 名称：ConnectBTPhone
 // 地址：0x1690ac
 // 组件：libdashclustoractivity.so

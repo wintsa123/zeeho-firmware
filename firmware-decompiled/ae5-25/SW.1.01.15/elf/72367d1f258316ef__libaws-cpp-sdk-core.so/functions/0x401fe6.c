@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mqtt_validate_utf8_text、memchr 的调用。
+// 功能：校验 MQTT 主题过滤器：先检查游标非空、aws_mqtt_validate_utf8_text 通过且长度小于 64K，按 "/" 分段并拒绝 NUL；仅在允许通配时接受单段 "+" 与末尾 "#"，且 "#" 后不得再出现段。
 // 名称：FUN_00401fe6
 // 地址：0x401fe6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、software_udf 的调用。
+// 功能：从邻接链表中移除单个 adjacent_dev 节点：引用计数归零时删除 sysfs 链接并释放 kmem_cache 对象，必要时 call_rcu_sched 延迟回收，同时维护 master 邻接标记与双向链表。
 // 名称：__netdev_adjacent_dev_remove
 // 地址：0xc0625e3c
 // 组件：Linux

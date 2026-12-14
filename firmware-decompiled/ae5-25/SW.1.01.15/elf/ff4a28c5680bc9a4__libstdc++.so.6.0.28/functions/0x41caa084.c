@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::locale、_M_call_callbacks 的调用。
+// 功能：实现 imbue：处理相关业务逻辑；调用 std::ios_base::imbue、locale::locale、_M_call_callbacks，返回处理结果。
 // 名称：imbue
 // 地址：0x41caa084
 // 组件：libstdc++.so.6.0.28

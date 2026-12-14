@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、pfn_valid 的调用。
+// 功能：激活 CMA 保留区域：为每个 CMA 分配位图，校验页帧有效并逐个页块调用 init_cma_reserved_pageblock，初始化 CMA 互斥锁与 gcma 信息，失败时释放位图并告警。
 // 名称：cma_init_reserved_areas
 // 地址：0xc07e7338
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setState、currentIndex 的调用。
+// 功能：实现 rowsAboutToBeRemoved：处理相关业务逻辑；调用 QAbstractItemView::rowsAboutToBeRemoved、setState、currentIndex、FUN_418cd85a、FUN_418cd89c，操作全局量 LAB_419267e8、LAB_41926822，根据条件分支处理，包含循环遍历。
 // 名称：rowsAboutToBeRemoved
 // 地址：0x41926744
 // 组件：libQt5Widgets.so.5.3.2

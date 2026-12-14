@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_autoresume_device 的调用。
+// 功能：重新授权 USB 设备：重新读取设备描述符、选择配置、设置配置并更新授权状态。
 // 名称：usb_authorize_device
 // 地址：0xc05bc558
 // 组件：Linux

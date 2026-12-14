@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysconf、setttyent 的调用。
+// 功能：实现 ttyslot：处理相关业务逻辑；调用 sysconf、setttyent、ttyname_r、rindex、getttyent，操作全局量 LAB_41e05a08，根据条件分支处理，包含循环遍历。
 // 名称：ttyslot
 // 地址：0x41e059d4
 // 组件：libc-2.30.so

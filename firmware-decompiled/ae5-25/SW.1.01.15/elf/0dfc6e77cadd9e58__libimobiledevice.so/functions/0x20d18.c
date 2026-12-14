@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 np_post_notification：设置、写入或发送数据；调用 FUN_00020988、plist_new_dict、plist_new_string、plist_dict_set_item、property_list_service_send_xml_plist，使用字符串 "PostNotification"，根据条件分支处理，返回处理结果。
 // 名称：np_post_notification
 // 地址：0x20d18
 // 组件：libimobiledevice.so

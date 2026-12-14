@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBitArray、QByteArray::data 的调用。
+// 功能：实现 operator~：清理、释放相关资源或注销对象；调用 QBitArray::TEMPNAMEPLACEHOLDERVALUE、FUN_414e2982、QBitArray、QByteArray::data，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：operator~
 // 地址：0x414e26a8
 // 组件：libQt5Core.so.5.3.2

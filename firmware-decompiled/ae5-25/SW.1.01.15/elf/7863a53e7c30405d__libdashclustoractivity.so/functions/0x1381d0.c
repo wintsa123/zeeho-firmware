@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RightOperator、QSharedPointer 的调用。
+// 功能：MenuSet::ModeaddOperator：以空 QSharedPointer<OperatorWidget> 直接转发调用 RightOperator(param_1)。
 // 名称：ModeaddOperator
 // 地址：0x1381d0
 // 组件：libdashclustoractivity.so

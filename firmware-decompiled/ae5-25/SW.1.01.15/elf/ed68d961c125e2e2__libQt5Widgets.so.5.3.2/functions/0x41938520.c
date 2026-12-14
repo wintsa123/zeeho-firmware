@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::selectionBehavior、QAbstractItemView::selectionMode 的调用。
+// 功能：实现 selectRow：查询、读取或获取所需数据；调用 block、QTableView::selectRow、QAbstractItemView::selectionBehavior、QAbstractItemView::selectionMode、QPersistentModelIndex::operator_cast_to_QModelIndex_，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：selectRow
 // 地址：0x41938520
 // 组件：libQt5Widgets.so.5.3.2

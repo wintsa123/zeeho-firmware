@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Credentials、aws_mem_release 的调用。
+// 功能：销毁 Credentials 包装对象：调用 ~Credentials（可能释放底层 aws_credentials 引用）后 aws_mem_release 归还 wrapper 内存。
 // 名称：Delete<Aws::Crt::Auth::Credentials>
 // 地址：0x3eee3c
 // 组件：libaws-cpp-sdk-core.so

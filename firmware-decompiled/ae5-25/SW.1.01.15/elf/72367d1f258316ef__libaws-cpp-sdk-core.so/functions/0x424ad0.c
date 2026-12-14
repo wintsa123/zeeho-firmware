@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：第五份数组列表按索引读取元素：索引小于 length 时 memcpy 到输出缓冲并返回 0，越界上报错误码 10。
 // 名称：FUN_00424ad0
 // 地址：0x424ad0
 // 组件：libaws-cpp-sdk-core.so

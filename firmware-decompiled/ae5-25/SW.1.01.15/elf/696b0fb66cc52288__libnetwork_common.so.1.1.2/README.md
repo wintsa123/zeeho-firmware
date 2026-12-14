@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 171 · 未确认 12 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 171 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libnetwork_common.so.1.1.2`、`filesystems/spsdk/lib/libnetwork_common.so.1.1.3`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · type、\~ServiceItem。以下功能依据静态注释推断。
+共享库 · serialization、deserialization。以下功能依据静态注释推断。
 
-- [0x14fa8](functions/0x14fa8.c) 直接返回常量 2。
-- [0x150ac](functions/0x150ac.c) 析构 ServiceItem 对象。
-- [0x150b4](functions/0x150b4.c) 析构 ServiceItem 对象。
+- [0x14fac](functions/0x14fac.c) 实现 serialization：处理相关业务逻辑；调用 network::NMSItemManagerCommon::serialization，读写参数对象字段，返回处理结果。
+- [0x14ff6](functions/0x14ff6.c) 实现 deserialization：处理相关业务逻辑；调用 network::NMSItemManagerCommon::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x15234](functions/0x15234.c) 实现 serialization：处理相关业务逻辑；调用 network::NMSNotifyManagerCommon::serialization，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

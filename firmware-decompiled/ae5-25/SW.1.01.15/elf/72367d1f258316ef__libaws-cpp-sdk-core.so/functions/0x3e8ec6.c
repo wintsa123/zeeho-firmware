@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_l2d、WithDouble 的调用。
+// 功能：用 ApiAllocator 将 int64_t 值封装为 JSON 数值节点（WithInt64 重载，键为 const char*），再调用 WithNewKeyValue 写入当前对象。
 // 名称：WithInt64
 // 地址：0x3e8ec6
 // 组件：libaws-cpp-sdk-core.so

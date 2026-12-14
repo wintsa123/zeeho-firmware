@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_mq_sysfs_init），调用 kobject_init。
+// 功能：初始化队列的 sysfs kobject（kobject_init），设置其释放回调与类型。
 // 名称：blk_mq_sysfs_init
 // 地址：0xc05233ec
 // 组件：Linux

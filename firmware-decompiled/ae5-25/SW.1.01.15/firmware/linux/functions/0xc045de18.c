@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__delayacct_add_tsk 的调用。
+// 功能：填充 taskstats 结构（固定配置）：清零后若开启延迟统计则调用 __delayacct_add_tsk 并填充任务字段，再调用 bacct_add_tsk 与 xacct_add_tsk 补齐 BSD/扩展统计。
 // 名称：fill_stats.constprop.0
 // 地址：0xc045de18
 // 组件：Linux

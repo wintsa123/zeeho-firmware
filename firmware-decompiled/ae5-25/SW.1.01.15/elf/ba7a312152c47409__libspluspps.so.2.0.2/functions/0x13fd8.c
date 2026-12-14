@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inotifyRm、std::_Rb_tree_rebalance_for_erase 的调用。
+// 功能：实现 unsubscribe：处理相关业务逻辑；调用 splus_pps::SubscriberImpl::unsubscribe、pthread_mutex_lock、inotifyRm、std::_Rb_tree_rebalance_for_erase、SubscriptionItem::~SubscriptionItem，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：unsubscribe
 // 地址：0x13fd8
 // 组件：libspluspps.so.2.0.2

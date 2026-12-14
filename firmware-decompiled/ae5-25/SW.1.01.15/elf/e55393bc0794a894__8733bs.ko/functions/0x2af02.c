@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_sitesurvey_condition_check、printk 的调用。
+// 功能：实现 rtw_drv_scan_by_self：解析输入并执行相应处理流程；调用 _rtw_sitesurvey_condition_check、printk、s、rtw_is_adapter_up、rtw_init_sitesurvey_parm，使用字符串 "rtw_drv_scan_by_self"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_drv_scan_by_self
 // 地址：0x2af02
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_cmp_int、mbedtls_mpi_init 的调用。
+// 功能：实现 mbedtls_rsa_deduce_private_exponent：处理相关业务逻辑；调用 mbedtls_mpi_cmp_int、mbedtls_mpi_init、mbedtls_mpi_sub_int、mbedtls_mpi_gcd、mbedtls_mpi_mul_mpi，根据条件分支处理。
 // 名称：mbedtls_rsa_deduce_private_exponent
 // 地址：0x23274
 // 组件：libaiot.so

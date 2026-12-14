@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FTC_Manager_LookupFace、FT_Set_Charmap 的调用。
+// 功能：实现 FTC_CMapCache_Lookup：查询、读取或获取所需数据；调用 FUN_0004b060、FUN_0004aeec、FTC_Manager_LookupFace、FT_Set_Charmap、FT_Get_Char_Index，操作全局量 LAB_0004bb98、LAB_0004bbaa，根据条件分支处理，包含循环遍历。
 // 名称：FTC_CMapCache_Lookup
 // 地址：0x4ba4c
 // 组件：libfreetype.so.6.11.1

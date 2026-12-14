@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSendHfAudioInd、CsrBtCmScoAcceptConnectReq_struct 的调用。
+// 功能：实现 CsrBtHfConnectedStateCmScoAcceptConnectCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtHfSendHfAudioInd、CsrBtCmScoAcceptConnectReq_struct、CsrBtCmPutMessageDownstream、CsrBtCmScoDisconnectReq_struct、sendCkpd，操作全局量 LAB_00176ee2、LAB_00176e7a，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfConnectedStateCmScoAcceptConnectCfmHandler
 // 地址：0x176e38
 // 组件：libGbtsTask.so

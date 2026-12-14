@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：实现 nlmsg_reserve：处理相关业务逻辑；调用 __errno_location、fprintf、zu、memset，使用字符串 "DBG<2>%20s:%-4u %s: msg %p: Reserved %zu (%zu…"，并访问全局量 LAB_0001b9f8，根据条件分支处理。
 // 名称：nlmsg_reserve
 // 地址：0x1b9cc
 // 组件：libnl-3.so.200.26.0

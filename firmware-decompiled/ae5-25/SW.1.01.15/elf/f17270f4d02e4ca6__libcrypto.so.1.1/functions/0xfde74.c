@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_THREAD_write_lock 的调用。
+// 功能：实现 ENGINE_remove：清理、释放相关资源或注销对象；调用 ERR_put_error、CRYPTO_THREAD_write_lock、FUN_000fd8f4、CRYPTO_THREAD_unlock，使用字符串 "crypto/engine/eng_list.c"，并访问全局量 DAT_001df5b4，根据条件分支处理。
 // 名称：ENGINE_remove
 // 地址：0xfde74
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：根据曲线名称返回坐标字段字节大小；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_ecc_key_coordinate_byte_size_from_curve_name
 // 地址：0x545538
 // 组件：libaws-cpp-sdk-core.so

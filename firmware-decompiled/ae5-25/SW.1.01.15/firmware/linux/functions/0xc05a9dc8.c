@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__udivsi3 的调用。
+// 功能：分区 OOB 读：按分区偏移换算后调用主设备 mtd_read_oob，并合并 OOB 统计计数。
 // 名称：part_read_oob
 // 地址：0xc05a9dc8
 // 组件：Linux

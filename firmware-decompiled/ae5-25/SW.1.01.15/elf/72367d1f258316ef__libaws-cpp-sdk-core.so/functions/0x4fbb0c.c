@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：IPv6 地址格式化：按 RFC 5952 把 IPv6 地址格式化为压缩文本；主要调用 CONCAT11；通过循环遍历或分批处理数据；返回计算结果或状态码。
 // 名称：FUN_004fbb0c
 // 地址：0x4fbb0c
 // 组件：libaws-cpp-sdk-core.so

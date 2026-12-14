@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存、复制指定字节数的内存的操作。
+// 功能：实现 CsrBtSdDecodeFriendlyName：解析输入并执行相应处理流程；调用 CsrPmemAlloc、memcpy、__stack_chk_fail，操作全局量 LAB_0018ebf0，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSdDecodeFriendlyName
 // 地址：0x18eb64
 // 组件：libGbtsTask.so

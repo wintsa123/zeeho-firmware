@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUtf16StrLen、CsrPmemAlloc 的调用。
+// 功能：实现 CsrUtf16ConcatenateTexts：处理相关业务逻辑；调用 CsrUtf16StrLen、CsrPmemAlloc、CsrUtf16MemCpy、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrUtf16ConcatenateTexts
 // 地址：0x2b4208
 // 组件：libGbtsTask.so

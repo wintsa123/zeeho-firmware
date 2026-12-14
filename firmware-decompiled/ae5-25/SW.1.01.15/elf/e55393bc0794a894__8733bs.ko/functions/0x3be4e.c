@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_get_stainfo 的调用。
+// 功能：实现 rtw_sae_preprocess：处理相关业务逻辑；调用 printk、rtw_get_stainfo、_rtw_mfree、_rtw_zmalloc、_rtw_memcpy，使用字符串 "Commit"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sae_preprocess
 // 地址：0x3be4e
 // 组件：8733bs.ko

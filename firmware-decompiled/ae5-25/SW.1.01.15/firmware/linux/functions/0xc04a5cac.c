@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、HintPreloadData 的调用。
+// 功能：标记挂载过期：持 namespace_sem 写锁遍历挂载命名空间链表，把各 mount 的 mnt_expiry_mark 置 1；对 propagate_mount_busy 判定不忙的挂载移入临时表并统一调用 umount_tree(...,3) 卸载
 // 名称：mark_mounts_for_expiry
 // 地址：0xc04a5cac
 // 组件：Linux

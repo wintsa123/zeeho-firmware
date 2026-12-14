@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、lh_delete 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_lock、lh_delete、lh_num_items、lh_free、CRYPTO_free，使用字符串 "err.c"，并访问全局量 DAT_00371218，根据条件分支处理。
 // 名称：FUN_001b7258
 // 地址：0x1b7258
 // 组件：libECSDK.so

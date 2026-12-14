@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、update_rq_clock_part_0 的调用。
+// 功能：设置任务 nice 值：关中断锁运行队列，更新 static_prio/normal_prio 与调度权重，调整 CFS/RT 实体并按需触发抢占。
 // 名称：set_user_nice.part.0
 // 地址：0xc0432bb4
 // 组件：Linux

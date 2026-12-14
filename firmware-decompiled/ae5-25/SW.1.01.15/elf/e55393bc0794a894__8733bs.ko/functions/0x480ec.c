@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1 与掩码 0x80 按位与的结果是否为零。
+// 功能：实现 rtw_chplan_get_default_regd_2g：查询、读取或获取所需数据；根据条件分支处理，返回处理结果。
 // 名称：rtw_chplan_get_default_regd_2g
 // 地址：0x480ec
 // 组件：8733bs.ko

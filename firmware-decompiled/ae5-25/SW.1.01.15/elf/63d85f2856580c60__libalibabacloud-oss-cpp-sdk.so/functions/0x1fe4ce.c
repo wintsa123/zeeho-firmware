@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001fe562、FUN_0019b674。
+// 功能：实现 __uninit_copy<std::move_iterator<AlibabaCloud::OSS::MultipartUpload*>,AlibabaCloud::OSS::Multipar…：清理、释放相关资源或注销对象；调用 FUN_001fe562、FUN_0019b674、FUN_001fe5a6、FUN_001fe602、FUN_001fe584，包含循环遍历。
 // 名称：__uninit_copy<std::move_iterator<AlibabaCloud::OSS::MultipartUpload*>,AlibabaCloud::OSS::MultipartUpload*>
 // 地址：0x1fe4ce
 // 组件：libalibabacloud-oss-cpp-sdk.so

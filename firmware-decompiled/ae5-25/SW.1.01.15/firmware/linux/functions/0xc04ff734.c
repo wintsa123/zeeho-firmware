@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：持锁完成密钥实例化与链接：加锁调用 type->instantiate 构造 payload，成功则置 INSTANTIATED 标志、更新时间，再用 __key_link 链入 keyring，失败则吊销并通过 wake_up_bit 唤醒等待者。
 // 名称：__key_instantiate_and_link
 // 地址：0xc04ff734
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的注销路径（__blk_mq_unregister_dev），调用 blk_mq_unregister_hctx_part_0、kobject_put、kobject_uevent。
+// 功能：注销 mq 设备的 sysfs 表示：逐个注销 hctx，发送 KOBJ_REMOVE uevent，删除并释放队列 kobject。
 // 名称：__blk_mq_unregister_dev
 // 地址：0xc05232c4
 // 组件：Linux

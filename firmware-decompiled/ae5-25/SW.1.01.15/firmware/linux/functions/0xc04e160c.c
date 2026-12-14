@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：清空目录项缓存超时（dentry 的 d_fsdata 首 8 字节），使该 dentry 下次重新验证。
 // 名称：fuse_invalidate_entry_cache
 // 地址：0xc04e160c
 // 组件：Linux

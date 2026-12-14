@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addr_equal、is_log_enable 的调用。
+// 功能：实现 BTPhoneMgr_BTPhone_hangupCall：处理相关业务逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、addr_equal、is_log_enable、get_log_level，使用字符串 "goc-ipc"，并访问全局量 DAT_00048fc4，根据条件分支处理。
 // 名称：BTPhoneMgr_BTPhone_hangupCall
 // 地址：0x1ce30
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BTAddr_t_to_str、is_log_enable 的调用。
+// 功能：实现 BTSrv_connect：初始化、分配或创建对象并建立所需关联；调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、pthread_mutex_lock，使用字符串 "goc-ipc"，并访问全局量 DAT_00048fc4，按多分支选择处理路径。
 // 名称：BTSrv_connect
 // 地址：0x1e334
 // 组件：libbt-ipc.so

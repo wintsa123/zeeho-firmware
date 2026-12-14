@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_config_add_ticket_crypto_key。
+// 功能：更新字节块内容：校验 param_1 后调用 FUN_004f3218(*param_1, param_2)，成功返回 0，失败返回 -1。
 // 名称：FUN_004fd358
 // 地址：0x4fd358
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、ByteCursorToStringView 的调用。
+// 功能：把 aws_string 转 basic_string_view：先用 aws_byte_cursor_from_string 取游标，再经 ByteCursorToStringView 转字符串视图。
 // 名称：CrtStringToStringView
 // 地址：0x3f3a12
 // 组件：libaws-cpp-sdk-core.so

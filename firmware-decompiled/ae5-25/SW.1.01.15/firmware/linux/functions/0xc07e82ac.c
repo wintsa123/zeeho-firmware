@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建文件锁相关 slab 缓存：分别建立 file_lock_ctx 与 file_lock_cache 供文件锁上下文和锁结构分配。
 // 名称：filelock_init
 // 地址：0xc07e82ac
 // 组件：Linux

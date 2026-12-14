@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：根据所需位数与纠错级别求最小 QR 版本（1-40），放不下返回 -1。
 // 名称：QRspec_getMinimumVersion
 // 地址：0x41ea9af0
 // 组件：libcomviews.so.1.0.0

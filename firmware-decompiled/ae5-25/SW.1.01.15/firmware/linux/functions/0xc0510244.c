@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_drop_spawn、kfree 的调用。
+// 功能：释放 authenc 实例：丢弃内嵌的 skcipher 与 ahash 两个 spawn（偏移 0x1d8 与 0x1c0），再 kfree 实例本身。
 // 名称：crypto_authenc_free
 // 地址：0xc0510244
 // 组件：Linux

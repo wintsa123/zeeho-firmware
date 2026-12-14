@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、con_do_clear_unimap 的调用。
+// 功能：设置用户提供的 Unicode 映射：console_lock 下读取 unipair 数组，清空旧 unimap、逐项插入并重建反查表，最终合并/释放旧表。
 // 名称：con_set_unimap
 // 地址：0xc055edbc
 // 组件：Linux

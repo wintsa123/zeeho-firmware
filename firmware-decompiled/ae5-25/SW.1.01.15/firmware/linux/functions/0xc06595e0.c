@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：计算 IPv4 连接哈希：初始化一次随机密钥后，用 jhash 混合源/目的地址与端口并加入 net_hash_mix 随机化，返回 ehash 桶号。
 // 名称：inet_ehashfn
 // 地址：0xc06595e0
 // 组件：Linux

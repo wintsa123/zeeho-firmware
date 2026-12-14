@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 NVM_Get_Sect_Size：检查条件或比较数据并返回判断结果；调用 spplfctrl::SPPlatformControlImpl::NVM_Get_Sect_Size、__android_log_print，使用字符串 "SPPlatformControl"，根据条件分支处理，读写参数对象字段。
 // 名称：NVM_Get_Sect_Size
 // 地址：0x15b28
 // 组件：libsppfc.so

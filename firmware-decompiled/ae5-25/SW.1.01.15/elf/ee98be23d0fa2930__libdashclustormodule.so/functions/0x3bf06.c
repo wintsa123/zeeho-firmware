@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 copy 的调用。
+// 功能：递归复制 QMap<QString,AdapterPressure> 节点：分配新节点并复制键/值，保留节点颜色位（*(this)&1），递归复制左右子树并修正子节点的父指针。
 // 名称：copy
 // 地址：0x3bf06
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_GetScalingSquare、FloatVectorNeg 的调用。
+// 功能：计算 16 位向量的能量：先确定移位量再累加平方并按该移位缩放。
 // 名称：WebRtcSpl_Energy
 // 地址：0x8f0f0
 // 组件：libbt-ipc.so

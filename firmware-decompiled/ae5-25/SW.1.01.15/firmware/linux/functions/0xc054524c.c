@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：结束 GIC 中断应答（EOI）：把 irq 号写入 GIC CPU 接口基址（chip_data+0x8c）+0x10 的 GICC_EOIR 寄存器。
 // 名称：gic_eoi_irq
 // 地址：0xc054524c
 // 组件：Linux

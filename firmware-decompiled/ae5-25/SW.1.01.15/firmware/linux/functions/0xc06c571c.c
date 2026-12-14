@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 present_and_same_family_part_0、__memzero 的调用。
+// 功能：处理 SADB_X_SPDDELETE：要求源/目的地址扩展存在且同族，校验策略索引存在与策略类型≤2；清零 xfrm_policy 选择子，用 pfkey_sockaddr_extract 填源/目的地址、前缀长度、协议与端口，xfrm_policy_bysel_ctx 查找策略后删除并 km_policy_notify 通知，最后 xfrm_garbage_collect 回收对象。
 // 名称：pfkey_spddelete
 // 地址：0xc06c571c
 // 组件：Linux

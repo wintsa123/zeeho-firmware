@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::QTimer、QObject::connectImpl 的调用。
+// 功能：双击委托初始化定时器：若尚未创建则 new QTimer(this)，连接 timeout 信号到 slot_oneClick。
 // 名称：NewTimer
 // 地址：0x80a9c
 // 组件：libcfeasyconnect.so

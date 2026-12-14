@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_debug_at_always、direct_messages_unimplemented 的调用。
+// 功能：实现 TEST_Transform_Triangles：转换、编码或序列化数据；调用 direct_debug_at_always、s、direct_messages_unimplemented、memset、FUN_00019b58，使用字符串 "%s( %p, %p [%u] ) "，并访问全局量 PTR_s_IWater_Interface_TEST_Transform_0002b180，根据条件分支处理。
 // 名称：TEST_Transform_Triangles
 // 地址：0x18ac4
 // 组件：libiwater_default.so

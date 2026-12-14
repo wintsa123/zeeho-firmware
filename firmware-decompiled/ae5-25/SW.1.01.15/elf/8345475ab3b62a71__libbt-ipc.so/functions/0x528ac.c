@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、lib_hid_device_unregister_service 的调用。
+// 功能：HID 键盘状态机切换：注册/注销 HID 服务、更新 profile 状态并同步连接地址。
 // 名称：hid_kbd_set_state
 // 地址：0x528ac
 // 组件：libbt-ipc.so

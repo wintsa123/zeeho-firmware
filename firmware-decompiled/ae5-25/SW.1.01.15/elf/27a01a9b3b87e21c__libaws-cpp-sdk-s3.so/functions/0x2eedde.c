@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_uses_single_bucket：处理相关业务逻辑；对传入参数执行基本运算并返回结果。
 // 名称：_M_uses_single_bucket
 // 地址：0x2eedde
 // 组件：libaws-cpp-sdk-s3.so

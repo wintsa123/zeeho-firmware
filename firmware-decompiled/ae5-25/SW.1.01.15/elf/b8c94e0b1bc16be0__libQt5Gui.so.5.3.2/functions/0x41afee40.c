@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::QImage、QImage::scanLine 的调用。
+// 功能：实现 toImage：处理相关业务逻辑；调用 QRasterPlatformPixmap::toImage、QImage::QImage、QImage::scanLine、QImage::bytesPerLine、QImage::format，操作全局量 PTR__QImage_41bf1754，根据条件分支处理，读写参数对象字段。
 // 名称：toImage
 // 地址：0x41afee40
 // 组件：libQt5Gui.so.5.3.2

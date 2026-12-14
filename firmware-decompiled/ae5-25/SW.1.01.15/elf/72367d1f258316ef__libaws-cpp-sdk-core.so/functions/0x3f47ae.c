@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：为 string_view 键节点分配并构造：申请 _Hash_node 内存，再用 const pair<string_view,vector<string_view>> 拷贝构造节点值。
 // 名称：_M_allocate_node<std::pair<Aws::Crt::basic_string_view<char,std::char_traits<char>>const,std::vector<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::StlAllocator<Aws::Crt::basic_string_view<char,std::char_traits<char>>>>>const&>
 // 地址：0x3f47ae
 // 组件：libaws-cpp-sdk-core.so

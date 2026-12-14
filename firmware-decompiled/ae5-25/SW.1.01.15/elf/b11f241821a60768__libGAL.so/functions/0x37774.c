@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigaction、sigemptyset 的调用。
+// 功能：实现 gcoOS_AddSignalHandler：执行同步、等待或加解锁操作；调用 sigaction、sigemptyset，操作全局量 LAB_00035a6c_1，根据条件分支处理，返回处理结果。
 // 名称：gcoOS_AddSignalHandler
 // 地址：0x37774
 // 组件：libGAL.so

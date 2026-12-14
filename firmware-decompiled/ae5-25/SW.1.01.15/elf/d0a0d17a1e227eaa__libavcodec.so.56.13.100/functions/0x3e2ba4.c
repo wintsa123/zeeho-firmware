@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、av_malloc、FUN_00340694、av_free、avpriv_request_sample，使用字符串 "Packet size %d is too small "，并访问全局量 DAT_0045dd88，根据条件分支处理。
 // 名称：FUN_003e2ba4
 // 地址：0x3e2ba4
 // 组件：libavcodec.so.56.13.100

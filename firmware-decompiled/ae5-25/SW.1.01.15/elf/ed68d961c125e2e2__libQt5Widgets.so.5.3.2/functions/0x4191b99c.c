@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QProgressDialog::canceled、QProgressDialog::reset 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QProgressDialog::canceled、QProgressDialog::reset、QProgressDialog::setMaximum、QProgressDialog::setMinimum、QProgressBar::setRange，使用字符串 "2canceled()"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_4191b99c
 // 地址：0x4191b99c
 // 组件：libQt5Widgets.so.5.3.2

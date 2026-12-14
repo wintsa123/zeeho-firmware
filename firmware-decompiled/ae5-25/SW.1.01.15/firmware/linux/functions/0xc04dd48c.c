@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_2 与掩码 0xa00 按位与的结果是否为零。
+// 功能：VFAT 大小写不敏感 dentry 重验证：拒绝 LOOKUP_RCU（返回 -ECHILD），正 dentry 直接有效，负 dentry 仅在无特定查找标志时比父 inode 与目录项位置。
 // 名称：vfat_revalidate_ci
 // 地址：0xc04dd48c
 // 组件：Linux

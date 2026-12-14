@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00011f0c、FUN_00011c18。
+// 功能：实现 __uuid_generate_random：处理相关业务逻辑；调用 FUN_00011f0c、FUN_00011c18、FUN_00011ab4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__uuid_generate_random
 // 地址：0x118dc
 // 组件：libuuid.so.1.3.0

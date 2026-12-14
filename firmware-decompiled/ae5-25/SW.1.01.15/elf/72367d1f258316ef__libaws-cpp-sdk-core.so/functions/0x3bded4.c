@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Config::ConfigFileProfileFSM::FlushSection、_lambda 的调用。
+// 功能：将 ConfigFileProfileFSM::FlushSection 内部用于筛选节键的 lambda 封装为迭代谓词对象，供算法比较 char const* 元素。
 // 名称：__pred_iter<Aws::Config::ConfigFileProfileFSM::FlushSection(Aws::Config::ConfigFileProfileFSM::State,std::__cxx11::string_const&,std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>&)::{lambda(char_const*)#1}>
 // 地址：0x3bded4
 // 组件：libaws-cpp-sdk-core.so

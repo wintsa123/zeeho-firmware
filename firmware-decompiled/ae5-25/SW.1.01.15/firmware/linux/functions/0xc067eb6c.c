@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、fib_dump_info 的调用。
+// 功能：广播FIB路由事件：分配skb调用fib_dump_info填充，设置端口id后rtnl_notify通知监听者，失败则释放并按需设置错误。
 // 名称：rtmsg_fib
 // 地址：0xc067eb6c
 // 组件：Linux

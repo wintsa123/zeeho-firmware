@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：在 string→Aws::Utils::Event::EventHeaderValue 红黑树中按字符串键查找唯一插入位置：从根遍历比较键，返回插入点及是否重复的节点位置信息。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x3c44c4
 // 组件：libaws-cpp-sdk-core.so

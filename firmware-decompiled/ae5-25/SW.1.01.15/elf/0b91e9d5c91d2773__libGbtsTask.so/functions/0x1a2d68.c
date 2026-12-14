@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_security_req 的调用。
+// 功能：实现 CsrBtCmSmLeSecurityReqHandler：处理相关业务逻辑；调用 dm_sm_security_req、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmSmLeSecurityReqHandler
 // 地址：0x1a2d68
 // 组件：libGbtsTask.so

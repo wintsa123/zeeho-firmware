@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 htmlNewParserCtxt、xmlParserInputBufferCreateMem 的调用。
+// 功能：实现 htmlCreateMemoryParserCtxt：初始化、分配或创建对象并建立所需关联；调用 htmlNewParserCtxt、xmlParserInputBufferCreateMem、xmlNewInputStream、xmlFreeParserCtxt、xmlBufResetInput，根据条件分支处理，返回处理结果。
 // 名称：htmlCreateMemoryParserCtxt
 // 地址：0x5fbd4
 // 组件：libxml2.so.2.9.4

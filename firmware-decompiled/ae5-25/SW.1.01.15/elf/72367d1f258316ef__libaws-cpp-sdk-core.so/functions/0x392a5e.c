@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compare_exchange_strong、std::thread::get_id 的调用。
+// 功能：以原子 CAS 将执行器状态从 Stopped 切到 Running，创建新线程执行传入的 std::function，并把线程对象登记到线程表。
 // 名称：SubmitToThread
 // 地址：0x392a5e
 // 组件：libaws-cpp-sdk-core.so

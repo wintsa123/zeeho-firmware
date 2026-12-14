@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckHARDWARE_IsFeatureAvailable 的调用。
+// 功能：初始化上下文切换命令缓冲：按硬件特性选择指令数并预置 pipe 选择、事件信号和重置命令序列。
 // 名称：_InitializeContextBuffer
 // 地址：0xc057b320
 // 组件：Linux

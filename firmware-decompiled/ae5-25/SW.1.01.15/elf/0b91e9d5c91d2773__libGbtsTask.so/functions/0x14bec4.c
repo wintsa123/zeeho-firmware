@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 4 写入 iVar1 偏移 0x84 处的操作。
+// 功能：实现 csrBtHidd_do_connect：初始化、分配或创建对象并建立所需关联；调用 block、FUN_0014bb60，根据条件分支处理，读写参数对象字段。
 // 名称：csrBtHidd_do_connect
 // 地址：0x14bec4
 // 组件：libGbtsTask.so

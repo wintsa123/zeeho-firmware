@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 ParseArguments：解析输入并执行相应处理流程；调用 google::protobuf::compiler::CommandLineInterface::ParseArguments、strlen、std::__cxx11::string::_M_replace、ParseArgument、std::__ostream_insert<char,std::char_traits<char>>，使用字符串 "Missing value for flag:"，并访问全局量 LAB_000395d6，…
 // 名称：ParseArguments
 // 地址：0x39224
 // 组件：libprotoc.so.8.0.0

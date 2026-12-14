@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 updateDispaly、QObject::sender 的调用。
+// 功能：数字键点击：未满 4 位时追加一位、更新显示，从发送者 SpDisLabel 取数字累入密码值；满位后启动延时定时器。
 // 名称：clickNumBtn
 // 地址：0x41ea5684
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EFUSE_IsBTAddressMasked_MP_8733B_MSDIO 的调用。
+// 功能：实现 efuse_IsBT_Masked：检查条件或比较数据并返回判断结果；调用 EFUSE_IsBTAddressMasked_MP_8733B_MSDIO，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：efuse_IsBT_Masked
 // 地址：0x60fd8
 // 组件：8733bs.ko

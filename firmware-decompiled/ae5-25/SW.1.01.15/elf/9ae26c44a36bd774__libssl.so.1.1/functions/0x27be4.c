@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorAdd、EVP_CIPHER_CTX_cipher 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 VectorAdd、EVP_CIPHER_CTX_cipher、EVP_CIPHER_flags、SUB168、undefined1，操作全局量 LAB_0002809c、LAB_00027c80，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00027be4
 // 地址：0x27be4
 // 组件：libssl.so.1.1

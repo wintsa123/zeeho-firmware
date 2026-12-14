@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：char_traits<char>::move：在源与目标可能重叠时用 memmove 搬运 n 个字符并返回目标起始指针。
 // 名称：move
 // 地址：0x3ea2f2
 // 组件：libaws-cpp-sdk-core.so

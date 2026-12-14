@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_ehashfn、HintPreloadData 的调用。
+// 功能：在IPv6 ehash中查找已建立TCP套接字：按四元组计算哈希并遍历链表比较地址端口，命中后返回sk。
 // 名称：__inet6_lookup_established
 // 地址：0xc06bfb28
 // 组件：Linux

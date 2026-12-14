@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 _M_extract_wday_or_month：查询、读取或获取所需数据；调用 use_facet<std::ctype<char>>、FUN_41cf0a28、strlen，操作全局量 LAB_41cf304e、LAB_41cf2e80，根据条件分支处理，包含循环遍历。
 // 名称：_M_extract_wday_or_month
 // 地址：0x41cf2df8
 // 组件：libstdc++.so.6.0.28

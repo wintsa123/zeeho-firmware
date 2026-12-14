@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant 的调用。
+// 功能：实现 styleValues：处理相关业务逻辑；调用 QCss::Declaration::styleValues、FUN_41b4ca50、FUN_41b468f0、QVariant::~QVariant，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：styleValues
 // 地址：0x41b46bc8
 // 组件：libQt5Gui.so.5.3.2

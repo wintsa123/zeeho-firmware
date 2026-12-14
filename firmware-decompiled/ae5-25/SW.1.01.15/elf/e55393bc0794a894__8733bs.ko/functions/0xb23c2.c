@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8733b_get_tx_desc_size、_rtw_zmalloc 的调用。
+// 功能：实现 sdio_write_data_h2c：设置、写入或发送数据；调用 rtl8733b_get_tx_desc_size、_rtw_zmalloc、_rtw_memcpy、rtl8733bs_write_port、_rtw_mfree，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sdio_write_data_h2c
 // 地址：0xb23c2
 // 组件：8733bs.ko

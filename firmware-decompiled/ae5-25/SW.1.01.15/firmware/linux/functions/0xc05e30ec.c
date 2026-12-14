@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_string_id、printk 的调用。
+// 功能：向 USB 复合设备注册 HID gadget 接口：分配字符串 ID，创建 hidg 字符设备与 hid_dev 工作队列，初始化功能回调并通过 usb_add_function 挂接。
 // 名称：hidg_bind_config
 // 地址：0xc05e30ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：初始化设备选择界面：1024x600 窗口内含遮罩、USB 标题图标和 SpTableList 设备列表，并设置调色板与红字高亮。
 // 名称：setupUi
 // 地址：0x41ea1ed0
 // 组件：libcomviews.so.1.0.0

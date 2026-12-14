@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 _M_refcopy：处理相关业务逻辑；调用 block、std::string::_Rep::_M_refcopy、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_refcopy
 // 地址：0x288b7c
 // 组件：libECSDK.so

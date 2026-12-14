@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cmdGetParameterLen、is_digital_string 的调用。
+// 功能：AAP 发送数据命令：校验 AAP 使能位，解析十进制长度（1..0xfec）与数据指针后调用 app_send_data_packet。
 // 名称：FUN_0003bb44
 // 地址：0x3bb44
 // 组件：libbt-ipc.so

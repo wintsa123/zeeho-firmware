@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_write、BIO_ctrl 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_write、FUN_000acb4c、BIO_ctrl、FUN_00020e90、SSL_read，使用字符串 "Decryption failed - BIO_write"，并访问全局量 LAB_000aeed2，根据条件分支处理。
 // 名称：FUN_000aeebc
 // 地址：0xaeebc
 // 组件：wpa_supplicant

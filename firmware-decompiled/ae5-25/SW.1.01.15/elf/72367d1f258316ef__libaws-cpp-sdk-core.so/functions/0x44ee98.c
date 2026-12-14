@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：判断 HTTP 消息是否为请求：检查请求字段区指针是否非空
 // 名称：aws_http_message_is_request
 // 地址：0x44ee98
 // 组件：libaws-cpp-sdk-core.so

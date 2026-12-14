@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_mapcount、printk 的调用。
+// 功能：输出页结构诊断信息：打印 page 指针、refcount、mapcount、mapping、index、flags、compound 头与 last_cpupid 等字段，并在给出 reason 时附带转储原因。
 // 名称：__dump_page
 // 地址：0xc0479010
 // 组件：Linux

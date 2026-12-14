@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_current_mss、tcp_skb_mark_lost_uncond_verify 的调用。
+// 功能：执行简单重传决策：根据当前 MSS 标记需要重传的 skb，更新丢失计数并触发重传发送。
 // 名称：tcp_simple_retransmit
 // 地址：0xc0662a9c
 // 组件：Linux

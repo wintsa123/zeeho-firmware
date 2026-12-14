@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：向 GOEP/OBEX 请求体追加静态数据。
 // 名称：goep_client_body_add_static
 // 地址：0x6f0d4
 // 组件：libbt-ipc.so

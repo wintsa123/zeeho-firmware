@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QtPrivate::RefCount::ref 的调用。
+// 功能：ComDeviceSelect 设备项点击：索引合法时取设备名并发出选择设备信号。
 // 名称：itemClicked
 // 地址：0x41e9f834
 // 组件：libcomviews.so.1.0.0

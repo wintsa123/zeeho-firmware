@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_free、HintPreloadData 的调用。
+// 功能：释放 skb 控制块本身：普通 skb 归还 skbuff_head_cache，fclone 类型的 skb 先递减 fclone 共享计数，计数归零时才连 fclone 缓存一起释放。
 // 名称：kfree_skbmem
 // 地址：0xc061b110
 // 组件：Linux

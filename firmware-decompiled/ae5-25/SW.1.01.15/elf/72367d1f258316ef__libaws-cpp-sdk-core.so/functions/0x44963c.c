@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_get_request_path、aws_uri_init_parse 的调用。
+// 功能：为经代理发送的请求重写 URI：解析原请求路径，提取 path/query，按代理配置的 scheme、authority 和目标主机重建绝对 URI，设置回请求路径；若为 CONNECT 风格请求则去掉末尾斜杠
 // 名称：aws_http_rewrite_uri_for_proxy_request
 // 地址：0x44963c
 // 组件：libaws-cpp-sdk-core.so

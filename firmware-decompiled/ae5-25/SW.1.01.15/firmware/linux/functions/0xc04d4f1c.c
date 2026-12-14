@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：直接映射模式页 actor 的收尾回调：若当前有映射页则递减当前任务的 pagefault_disable 计数，计数下溢时 WARN 记录。
 // 名称：direct_finish_page
 // 地址：0xc04d4f1c
 // 组件：Linux

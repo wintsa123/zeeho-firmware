@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_FreeBinaryDelayEstimatorFarend 的调用。
+// 功能：创建二元延迟估计远端状态：分配 0xc 字节结构和两套历史长度数组。
 // 名称：WebRtc_CreateBinaryDelayEstimatorFarend
 // 地址：0x8b258
 // 组件：libbt-ipc.so

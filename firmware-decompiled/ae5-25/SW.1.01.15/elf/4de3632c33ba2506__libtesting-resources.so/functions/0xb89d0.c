@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::GetNotDefaultOrNull、testing::internal::IsTrue 的调用。
+// 功能：返回 TearDownTestSuite/TearDownTestCase 钩子中非默认者，冲突时打印日志。
 // 名称：FUN_000b89d0
 // 地址：0xb89d0
 // 组件：libtesting-resources.so

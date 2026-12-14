@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_pointer、_M_clone 的调用。
+// 功能：管理 std::function 中 SsoSession const 属性读取成员函数指针的类型擦除状态（复制/销毁/取址）。
 // 名称：_M_manager
 // 地址：0x3c63cc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 mbedtls_x509_crt_verify_info：检查条件或比较数据并返回判断结果；调用 snprintf、reason，使用字符串 "%sUnknown reason (this should not happen) "，并访问全局量 UNK_000527f4，根据条件分支处理。
 // 名称：mbedtls_x509_crt_verify_info
 // 地址：0x2d35c
 // 组件：libaiot.so

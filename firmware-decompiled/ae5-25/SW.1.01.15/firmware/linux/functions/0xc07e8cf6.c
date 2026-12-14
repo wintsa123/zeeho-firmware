@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_init_ids、ipc_init_proc_interface 的调用。
+// 功能：初始化 System V 信号量：调用 ipc_init_ids 初始化信号量数组 id 管理，并创建 /proc/sysvipc/sem 展示文件。
 // 名称：sem_init
 // 地址：0xc07e8cf6
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、__memzero 的调用。
+// 功能：设置 SOL_SOCKET 选项：解析用户 optval，处理 SO_BINDTODEVICE(0x19，需 CAP_NET_RAW)、SO_SNDBUF/RCVBUF、SO_KEEPALIVE、SO_LINGER、SO_REUSEADDR/PORT、各类时间戳和超时，更新 sk 字段并处理错误。
 // 名称：sock_setsockopt
 // 地址：0xc061a468
 // 组件：Linux

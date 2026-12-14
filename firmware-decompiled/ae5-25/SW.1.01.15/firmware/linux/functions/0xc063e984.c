@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、free_pages 的调用。
+// 功能：释放 qdisc 类散列表：大小不超过 1024 桶时用 kfree 释放，否则用 free_pages 释放对应阶数的页。
 // 名称：qdisc_class_hash_free
 // 地址：0xc063e984
 // 组件：Linux

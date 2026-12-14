@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDocumentFragment::fromHtml、insertFragment 的调用。
+// 功能：实现 insertHtml：设置、写入或发送数据；调用 QTextCursor::insertHtml、FUN_41b3fa9a、QTextDocumentFragment::fromHtml、insertFragment、QTextDocumentFragment::~QTextDocumentFragment，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：insertHtml
 // 地址：0x41b3e6b4
 // 组件：libQt5Gui.so.5.3.2

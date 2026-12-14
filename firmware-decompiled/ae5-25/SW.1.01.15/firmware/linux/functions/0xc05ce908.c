@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查设备是否在 usb_usual 忽略表中（按 idVendor、idProduct、bcdDevice 范围匹配），命中返回 -ENODEV。
 // 名称：usb_usual_ignore_device
 // 地址：0xc05ce908
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qrcodegen_getSize、__aeabi_idiv 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 qrcodegen_getSize、FUN_0016e914、FUN_0016e7f8、FUN_0016e6d4、FUN_0016e7b0，使用字符串 "0 <= k && k <= 9"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0016e324
 // 地址：0x16e324
 // 组件：libECSDK.so

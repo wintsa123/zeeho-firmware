@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：scatterlist 页迭代器前进一格：跨页/跨段移动游标并更新页码
 // 名称：__sg_page_iter_next.part.0
 // 地址：0xc0537fe8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ParseInfoTree 的调用。
+// 功能：实现 CreateNested：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::TextFormat::ParseInfoTree::CreateNested、operator_new、ParseInfoTree、std::tuple<google::protobuf::FieldDescriptor_const*const&>,std::tuple<>>、_M_realloc_insert<google::protobuf::TextFormat::ParseInfoTree…
 // 名称：CreateNested
 // 地址：0x8d670
 // 组件：libprotobuf.so.8.0.0

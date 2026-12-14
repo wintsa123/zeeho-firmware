@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_free 的调用。
+// 功能：实现 X509_VERIFY_PARAM_new：检查条件或比较数据并返回判断结果；调用 CRYPTO_malloc、memset、CRYPTO_free、sk_pop_free，使用字符串 "x509_vpm.c"，并访问全局量 DAT_001e8b6d，根据条件分支处理。
 // 名称：X509_VERIFY_PARAM_new
 // 地址：0x1e8c18
 // 组件：libECSDK.so

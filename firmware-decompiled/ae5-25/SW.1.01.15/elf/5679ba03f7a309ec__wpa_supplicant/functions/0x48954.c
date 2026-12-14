@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ce238、FUN_000204c8。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000ce238、FUN_000204c8、FUN_000c3ede、FUN_000c4a28、FUN_000c4a6c，使用字符串 "Unsupported AP mode: HOSTAPD_MODE_IEEE80211AD"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00048954
 // 地址：0x48954
 // 组件：wpa_supplicant

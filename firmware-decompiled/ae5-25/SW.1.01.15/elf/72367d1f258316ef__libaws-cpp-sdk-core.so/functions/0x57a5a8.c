@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_is_valid、aws_fatal_assert 的调用。
+// 功能：清空优先队列：遍历 backpointers 将所有节点的 index 置为 -1，再清空反向索引与容器两个数组列表并校验
 // 名称：aws_priority_queue_clear
 // 地址：0x57a5a8
 // 组件：libaws-cpp-sdk-core.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,650 · 未确认 367 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 43 · 已解释 0 · 剩余疑点 43
+正文 2,650 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 43 · 已解释 0 · 剩余疑点 43
 
 原件路径 `filesystems/spapp/lib/activity/libcfeasyconnect.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · QString、\~QString、findNode。以下功能依据静态注释推断。
+共享库 · ref、deref、ChangeLanguage。以下功能依据静态注释推断。
 
-- [0x48df8](functions/0x48df8.c) 构造 QString 对象。
-- [0x48e1a](functions/0x48e1a.c) 析构 QString 对象。
-- [0x48e56](functions/0x48e56.c) QMapData：查找 Node。
+- [0x48dac](functions/0x48dac.c) QtPrivate::RefCount::ref：原子引用计数加一的循环 CAS 实现，计数为 0 视为静态对象、返回 0，为 -1 视为永久对象、不加计数。
+- [0x48dce](functions/0x48dce.c) QtPrivate::RefCount::deref：原子引用计数减一，返回减后计数仍非零（0 表示对象应被另处释放）。
+- [0x48e94](functions/0x48e94.c) 切换翻译语言：在语言 QMap 中查找目标语言名，卸载旧 QTranslator，新建并加载 /tmp/sp/usr/local/share/%1.qm，最后安装该翻译器。
 
 ## 调用线索
 

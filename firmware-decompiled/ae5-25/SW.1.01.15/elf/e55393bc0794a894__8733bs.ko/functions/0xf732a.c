@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_efuse_one_byte_read、printk 的调用。
+// 功能：实现 phydm_get_thermal_trim_offset_8198f：查询、读取或获取所需数据；调用 odm_efuse_one_byte_read、printk，使用字符串 "%s%sRTW: [RF] [kfree] 8198f efuse thermal tri…"，并访问全局量 LAB_000f73ba，根据条件分支处理。
 // 名称：phydm_get_thermal_trim_offset_8198f
 // 地址：0xf732a
 // 组件：8733bs.ko

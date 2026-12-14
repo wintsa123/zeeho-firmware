@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 NoopTracerProvider 内预置的共享 NoopTracer 指针。
 // 名称：GetTracer
 // 地址：0x3a3d14
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、sendto 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 __errno_location、FUN_000787a0、FUN_00078798、sendto、BIO_clear_flags，根据条件分支处理，返回处理结果。
 // 名称：FUN_0007fa58
 // 地址：0x7fa58
 // 组件：libcrypto.so.1.1

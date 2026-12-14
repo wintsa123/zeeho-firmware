@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrBtAvSecurityControlCfmSend 的调用。
+// 功能：实现 CsrBtAvSecurityReqHandler：处理相关业务逻辑；调用 CsrPmemFree、CsrBtAvSecurityControlCfmSend、FUN_0016556c、CsrPmemAlloc、memcpy，操作全局量 DAT_002dc6c0、LAB_001682a0，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvSecurityReqHandler
 // 地址：0x168154
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：回环网卡统计查询：在关中断保护下读取 per-CPU 统计数据并填充 rtnl_link_stats64。
 // 名称：loopback_get_stats64
 // 地址：0xc05b5690
 // 组件：Linux

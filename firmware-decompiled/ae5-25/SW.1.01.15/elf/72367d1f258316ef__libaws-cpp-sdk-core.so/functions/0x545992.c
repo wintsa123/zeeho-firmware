@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_from_array 的调用。
+// 功能：完成哈希计算：将摘要输出到调用方缓冲区并清理临时结果；入参 param_1、param_2、param_3，主要调用 FUN_00545870、aws_byte_buf_from_array，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_hash_finalize
 // 地址：0x545992
 // 组件：libaws-cpp-sdk-core.so

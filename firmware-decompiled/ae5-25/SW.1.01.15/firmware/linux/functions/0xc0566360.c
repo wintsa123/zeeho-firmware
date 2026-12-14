@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的插入路径（uart_insert_char），调用 __tty_insert_flip_char。
+// 功能：串口接收字符入队：根据端口标志处理帧/奇偶/溢出错误，将字符或 break/错误标记插入 tty flip 缓冲。
 // 名称：uart_insert_char
 // 地址：0xc0566360
 // 组件：Linux

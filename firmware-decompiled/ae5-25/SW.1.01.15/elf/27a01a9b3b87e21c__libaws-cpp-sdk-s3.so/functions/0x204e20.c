@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、allocator 的调用。
+// 功能：实现 GetNameForObjectCannedACL[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::Model::ObjectCannedACLMapper::GetNameForObjectCannedACL_abi_cxx11_、std::__cxx11::string::string、allocator、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::RetrieveOverflow…
 // 名称：GetNameForObjectCannedACL[abi:cxx11]
 // 地址：0x204e20
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp 的调用。
+// 功能：实现 __destroy<android::sp<service_utils::AccWorkItem>*>：清理、释放相关资源或注销对象；调用 std::_Destroy_aux<false>::__destroy<android::sp<service_utils::AccWorkItem>*>、sp，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：__destroy<android::sp<service_utils::AccWorkItem>*>
 // 地址：0x12238
 // 组件：libwork_queue.so.2.0.0

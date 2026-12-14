@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：CCS 定速巡航灯：仅 ACC 关闭(this[0x1d8]==0)时处理；param_1==1 点亮并显示速度1，否则熄灭。
 // 名称：slots_lamp_ccs_light
 // 地址：0x72228
 // 组件：libcfeasyconnect.so

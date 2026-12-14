@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。
+// 功能：实现 endUse：处理相关业务逻辑；调用 resourcemanager::CResourceArbiter::endUse、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "endUse"，根据条件分支处理，包含循环遍历。
 // 名称：endUse
 // 地址：0x23b24
 // 组件：libresourcemanager_client.so

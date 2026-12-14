@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：读取设备描述符 bMaxPacketSize0：按 0x%02x 输出 gadget 偏移 0x280 的端点 0 包长，返回 5 字节。
 // 名称：gadget_dev_desc_bMaxPacketSize0_show
 // 地址：0xc05d16e4
 // 组件：Linux

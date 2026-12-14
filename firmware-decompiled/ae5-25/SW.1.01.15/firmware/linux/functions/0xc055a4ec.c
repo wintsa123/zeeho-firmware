@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 redraw_screen、do_blank_screen 的调用。
+// 功能：完成控制台切换：redraw_screen 重绘目标 VC，按 vc 模式处理消隐/取消消隐，必要时向前台进程发信号并 reset_vc，最后 vt_event_post 广播切换事件。
 // 名称：complete_change_console
 // 地址：0xc055a4ec
 // 组件：Linux

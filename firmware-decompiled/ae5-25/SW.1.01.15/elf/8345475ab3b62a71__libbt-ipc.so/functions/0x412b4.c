@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AT_INDICATE_INQUIRY_RESULT、reverse_bd_addr 的调用。
+// 功能：处理 inquiry 扫描结果：应用处于可发现/正在扫描状态时，若未在连接流程则上报经典扫描结果，否则记录 RSSI 最强的候选设备地址。
 // 名称：app_handle_inquiry_scan_result
 // 地址：0x412b4
 // 组件：libbt-ipc.so

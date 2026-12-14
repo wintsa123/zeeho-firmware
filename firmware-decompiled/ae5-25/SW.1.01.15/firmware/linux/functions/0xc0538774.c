@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes 的调用。
+// 功能：生成随机 v4 UUID：用 get_random_bytes 取 16 字节随机数，并把第 7 字节版本位置为 4、第 9 字节变体位高两位置为 10。
 // 名称：generate_random_uuid
 // 地址：0xc0538774
 // 组件：Linux

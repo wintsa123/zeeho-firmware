@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：实现 GOMP_PLUGIN_malloc：初始化、分配或创建对象并建立所需关联；调用 malloc、FUN_00019fd8，使用字符串 "Out of memory allocating %lu bytes"，根据条件分支处理。
 // 名称：GOMP_PLUGIN_malloc
 // 地址：0x2b820
 // 组件：libgomp.so.1.0.0

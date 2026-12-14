@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_wait_queue、fsnotify_notify_queue_is_empty 的调用。
+// 功能：inotify 读接口：向当前任务的等待队列注册等待项，循环等待通知队列非空（O_NONBLOCK 返回 -EAGAIN，有待处理信号返回 -ERESTARTSYS），peek 队首事件并计算其大小（16 字节头 + 对齐后的名称长度），检查用户缓冲可写后逐字段拷贝事件头/名称到用户空间（失败返回 -EFAULT 并销毁事件），移除并销毁已拷贝事件，累计返回字节数
 // 名称：inotify_read
 // 地址：0xc04b9ac4
 // 组件：Linux

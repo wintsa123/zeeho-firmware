@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCursor::currentTable、QTextTable::cellAt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTextCursor::currentTable、QTextTable::cellAt、QTextTableCell::column、QTextTableCell::row、QTextTable::columns，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_419094bc
 // 地址：0x419094bc
 // 组件：libQt5Widgets.so.5.3.2

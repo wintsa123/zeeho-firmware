@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_recursive_mutex_init、sigismember 的调用。
+// 功能：实现 direct_signals_initialize：初始化、分配或创建对象并建立所需关联；调用 direct_recursive_mutex_init、sigismember、sigemptyset、sigaction、__errno_location，使用字符串 "Direct/Signals: Unable to install signal hand…"，并访问全局量 DAT_00036440，根据条件分支处理。
 // 名称：direct_signals_initialize
 // 地址：0x1af50
 // 组件：libdirect-1.6.so.0.3.0

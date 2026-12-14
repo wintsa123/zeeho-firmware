@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_block_size、EVP_Cipher 的调用。
+// 功能：实现 CMAC_Final：处理相关业务逻辑；调用 EVP_CIPHER_CTX_block_size、memset、EVP_Cipher、OPENSSL_cleanse，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CMAC_Final
 // 地址：0x21bda4
 // 组件：libECSDK.so

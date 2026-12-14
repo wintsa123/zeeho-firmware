@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、std::__throw_length_error 的调用。
+// 功能：实现 _M_range_insert<unsigned_char*>：设置、写入或发送数据；调用 std::allocator<unsigned char> >::_M_range_insert<unsigned char*>、std::allocator<unsigned_char>>::_M_range_insert<unsigned_char*>、__copy_m<unsigned_char>、memmove、std::__throw_length_error，使用字符串 "vector::_M_ran…
 // 名称：_M_range_insert<unsigned_char*>
 // 地址：0x42a64
 // 组件：libbluetooth_service.so

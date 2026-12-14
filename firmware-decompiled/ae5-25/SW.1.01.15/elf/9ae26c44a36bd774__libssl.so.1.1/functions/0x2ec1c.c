@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_DIR_read、__errno_location 的调用。
+// 功能：实现 SSL_add_dir_cert_subjects_to_stack：设置、写入或发送数据；调用 OPENSSL_DIR_read、__errno_location、ERR_put_error、ERR_add_error_data、strlen，使用字符串 "ssl/ssl_cert.c"，并访问全局量 DAT_00056a54，根据条件分支处理。
 // 名称：SSL_add_dir_cert_subjects_to_stack
 // 地址：0x2ec1c
 // 组件：libssl.so.1.1

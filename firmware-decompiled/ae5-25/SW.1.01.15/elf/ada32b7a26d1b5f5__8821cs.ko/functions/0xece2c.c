@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、halrf_bubble 的调用。
+// 功能：实现 halrf_b_sort：复制、移动或整理数据；调用 printk、halrf_bubble，使用字符串 "%s%sRTW: [RF] [DACK]bubble!!!!!!!!!!!!"，根据条件分支处理，包含循环遍历。
 // 名称：halrf_b_sort
 // 地址：0xece2c
 // 组件：8821cs.ko

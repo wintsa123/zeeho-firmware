@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtdev_close、mtdev_delete 的调用。
+// 功能：实现 mtdev_close_delete：清理、释放相关资源或注销对象；调用 mtdev_close、mtdev_delete。
 // 名称：mtdev_close_delete
 // 地址：0x11b68
 // 组件：libmtdev.so

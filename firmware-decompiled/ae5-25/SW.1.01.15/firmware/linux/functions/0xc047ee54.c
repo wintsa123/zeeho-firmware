@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vma、__split_vma_constprop_0 的调用。
+// 功能：执行 munmap：校验地址长度与 VMA 边界，必要时 split_vma 切出待解除段，detach_vmas_to_be_unmapped、unmap_region 解除映射并回收页表，remove_vma_list 释放 VMA 并更新统计。
 // 名称：do_munmap
 // 地址：0xc047ee54
 // 组件：Linux

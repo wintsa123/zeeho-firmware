@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read、__errno_location 的调用。
+// 功能：实现 direct_file_read：查询、读取或获取所需数据；调用 read、__errno_location、errno2result，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：direct_file_read
 // 地址：0x1f804
 // 组件：libdirect-1.6.so.0.3.0

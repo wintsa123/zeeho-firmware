@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_is_valid 的调用。
+// 功能：序列化单个 chunk-extension（";名称=值"）：依次向缓冲写入分号、扩展名游标、等号、扩展值游标，返回四次写入是否全成功
 // 名称：FUN_00430b58
 // 地址：0x430b58
 // 组件：libaws-cpp-sdk-core.so

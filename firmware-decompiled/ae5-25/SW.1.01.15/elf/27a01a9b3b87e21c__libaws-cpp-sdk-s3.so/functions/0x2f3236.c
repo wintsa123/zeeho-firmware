@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：实现 _M_valptr：处理相关业务逻辑；调用 _M_ptr。
 // 名称：_M_valptr
 // 地址：0x2f3236
 // 组件：libaws-cpp-sdk-s3.so

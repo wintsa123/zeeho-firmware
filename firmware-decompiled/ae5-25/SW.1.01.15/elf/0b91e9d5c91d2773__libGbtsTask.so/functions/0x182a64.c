@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
+// 功能：实现 CsrBtSppAllStateSppGetInstancesQIDReqHandler：查询、读取或获取所需数据；调用 CsrPmemAlloc、memcpy、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "%s channel:0x%x"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtSppAllStateSppGetInstancesQIDReqHandler
 // 地址：0x182a64
 // 组件：libGbtsTask.so

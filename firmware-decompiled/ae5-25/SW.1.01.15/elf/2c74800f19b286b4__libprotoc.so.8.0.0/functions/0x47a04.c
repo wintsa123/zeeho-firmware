@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::StringReplace、SUB41 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::_M_construct<char_const*>、google::protobuf::StringReplace、operator_delete，根据条件分支处理，返回处理结果。
 // 名称：FUN_00047a04
 // 地址：0x47a04
 // 组件：libprotoc.so.8.0.0

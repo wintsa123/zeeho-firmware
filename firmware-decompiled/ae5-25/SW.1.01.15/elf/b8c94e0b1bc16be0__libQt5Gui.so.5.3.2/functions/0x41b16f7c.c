@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 parseFontName、qt_defaultDpiY 的调用。
+// 功能：实现 pointSizes：处理相关业务逻辑；调用 QFontDatabase::pointSizes、parseFontName、FUN_41b13978、FUN_41ad9c3a、FUN_41b1562c，操作全局量 LAB_41b17032、LAB_41b17066，根据条件分支处理，包含循环遍历。
 // 名称：pointSizes
 // 地址：0x41b16f7c
 // 组件：libQt5Gui.so.5.3.2

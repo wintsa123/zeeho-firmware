@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、printk 的调用。
+// 功能：实现 dump_aid_status：输出日志或调试信息；调用 _rtw_zmalloc、printk、RTW_BUF_DUMP_SEL、seq_printf、_rtw_mfree，使用字符串 "%s%sRTW: used_cnt:%u/%u "，根据条件分支处理，包含循环遍历。
 // 名称：dump_aid_status
 // 地址：0x4e75a
 // 组件：8733bs.ko

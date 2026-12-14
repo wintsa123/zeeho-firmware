@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_new_line、nl_dump 的调用。
+// 功能：实现 rtnl_tc_dump_line：输出日志或调试信息；调用 nl_new_line、nl_dump、nl_cache_mngt_require_safe、rtnl_tc_handle2str、FUN_0004c430，使用字符串 "route/link"，并访问全局量 DAT_00073cbc，根据条件分支处理。
 // 名称：rtnl_tc_dump_line
 // 地址：0x4c480
 // 组件：libnl-route-3.so.200.26.0

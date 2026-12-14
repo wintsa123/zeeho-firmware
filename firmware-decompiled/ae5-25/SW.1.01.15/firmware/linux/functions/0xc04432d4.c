@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、wake_up_process 的调用。
+// 功能：解除任务冻结：清除 PF_FROZEN 标志并唤醒被冻结的任务
 // 名称：__thaw_task
 // 地址：0xc04432d4
 // 组件：Linux

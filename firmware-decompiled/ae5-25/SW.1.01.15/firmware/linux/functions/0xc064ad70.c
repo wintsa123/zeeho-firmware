@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：清空 nfnetlink batch 处理中的错误链表：遍历链表把节点逐个摘除并 kfree，最后重置链表头。
 // 名称：nfnl_err_reset.constprop.0
 // 地址：0xc064ad70
 // 组件：Linux

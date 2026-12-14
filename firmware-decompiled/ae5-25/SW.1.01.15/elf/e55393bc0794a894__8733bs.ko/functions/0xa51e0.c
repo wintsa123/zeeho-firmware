@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、is_client_associated_to_ap 的调用。
+// 功能：实现 dump_sta_traffic：输出日志或调试信息；调用 printk、is_client_associated_to_ap、rtw_get_current_tx_sgi、d、rtw_get_current_tx_rate，使用字符串 "%s%sRTW: "，并访问全局量 LAB_000a52f8，根据条件分支处理。
 // 名称：dump_sta_traffic
 // 地址：0xa51e0
 // 组件：8733bs.ko

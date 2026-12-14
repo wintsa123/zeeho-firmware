@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、FUN_000ef110，根据条件分支处理。
 // 名称：FUN_000f1a04
 // 地址：0xf1a04
 // 组件：libasan.so.5.0.0

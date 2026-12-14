@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的移除路径（fuse_ctl_remove_conn），调用 d_invalidate、drop_nlink。
+// 功能：从控制文件系统删除连接入口：若控制超级块存在，遍历该连接的 dentry 数组并清空对应 inode 私有连接指针、dput 各目录项，最后递减控制根 inode 链接计数。
 // 名称：fuse_ctl_remove_conn
 // 地址：0xc04e83dc
 // 组件：Linux

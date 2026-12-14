@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：获取任务的指定类型 pid 结构并增加引用：按 type 取 task->pids，校验有效后原子递增 pid 引用计数。
 // 名称：get_task_pid
 // 地址：0xc042e1c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：每个 tick 更新本 CPU 的负载统计：把 rq 当前活跃数累加到 calc_load_active 并把增量并入全局 calc_load_tasks，同时将 rq->calc_load_update 推进 501 ticks。
 // 名称：calc_global_load_tick
 // 地址：0xc0435b8c
 // 组件：Linux

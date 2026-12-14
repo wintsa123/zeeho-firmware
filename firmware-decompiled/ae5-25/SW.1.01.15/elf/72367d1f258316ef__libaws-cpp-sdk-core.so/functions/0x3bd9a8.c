@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_pointer、___ 的调用。
+// 功能：管理 std::function<void(Profile::SsoSession&, string const&)> 内的 SsoSession 成员函数指针包装对象的生命周期并处理调用分派。
 // 名称：_M_manager
 // 地址：0x3bd9a8
 // 组件：libaws-cpp-sdk-core.so

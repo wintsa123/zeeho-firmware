@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0004a9f0、FUN_00020a34。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004a9f0、FUN_00020a34、FUN_00020b58、FUN_000519ec，使用字符串 "P2P: GO not found for p2p_connect-auto - fall…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00051d90
 // 地址：0x51d90
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fs_type、builtin_strncpy 的调用。
+// 功能：cpuset 文件系统 mount：获取 cgroup 文件系统类型，构造选项字符串 cpuset,noprefix,release_agent=/sbin/cpuset_release_agent 后调用其 mount。
 // 名称：cpuset_mount
 // 地址：0xc045c318
 // 组件：Linux

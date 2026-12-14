@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：ww_mutex 快速加锁(__ww_mutex_lock)：原子递减锁计数，结果负(已锁或有等待者)则调用 __ww_mutex_lock_slowpath；快速获得锁后把 ctx 记录到锁结构、ctx 获取计数+1，若锁计数显示有等待者则遍历等待队列 wake_up_process 全部唤醒，返回0或慢路径错误码。
 // 名称：__ww_mutex_lock
 // 地址：0xc06cdb64
 // 组件：Linux

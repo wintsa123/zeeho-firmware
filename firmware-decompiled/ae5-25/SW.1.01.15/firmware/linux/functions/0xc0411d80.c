@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：DMA 一致性映射：根据 page 与内核 page 数组的偏移计算物理地址，并加上设备 DMA offset
 // 名称：arm_coherent_dma_map_page
 // 地址：0xc0411d80
 // 组件：Linux

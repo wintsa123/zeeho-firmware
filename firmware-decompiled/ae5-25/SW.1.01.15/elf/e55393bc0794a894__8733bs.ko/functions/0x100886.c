@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ODM_sleep_ms、ODM_delay_ms 的调用。
+// 功能：实现 odm_config_bb_phy_8733b：处理相关业务逻辑；调用 ODM_sleep_ms、ODM_delay_ms、ODM_delay_us、odm_set_bb_reg、phydm_set_reg_by_fw，使用字符串 "%s%sRTW: [PHYDM] ===> config_bb: [PHY_REG] %0…"，根据条件分支处理，读写参数对象字段。
 // 名称：odm_config_bb_phy_8733b
 // 地址：0x100886
 // 组件：8733bs.ko

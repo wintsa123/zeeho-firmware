@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_samename、ns_format_ttl 的调用。
+// 功能：实现 ns_sprintrrf：处理相关业务逻辑；调用 ns_samename、FUN_000174d0、FUN_00017548、FUN_00017748、ns_format_ttl，使用字符串 "%s %s"，并访问全局量 LAB_00017b34，按多分支选择处理路径。
 // 名称：ns_sprintrrf
 // 地址：0x177bc
 // 组件：libresolv-2.30.so

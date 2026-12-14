@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_update_pmtu、tcp_sync_mss 的调用。
+// 功能：TCP PMTU 缩减处理主体：用 inet_csk_update_pmtu 更新路径 MTU，tcp_sync_mss 同步 MSS，并触发简单重传以适配新报文大小。
 // 名称：tcp_v4_mtu_reduced.part.0
 // 地址：0xc066c4d8
 // 组件：Linux

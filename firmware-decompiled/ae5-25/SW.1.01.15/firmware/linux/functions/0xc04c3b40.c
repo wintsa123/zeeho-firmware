@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 truncate_inode_pages_final、clear_inode 的调用。
+// 功能：proc_evict_inode：回收 proc inode；truncate_inode_pages_final 清页面、clear_inode，put_pid 释放 pid 引用，pde 存在时 pde_put，若关联 sysctl 则调 proc_sys_evict_inode。
 // 名称：proc_evict_inode
 // 地址：0xc04c3b40
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_trim、HintPreloadData 的调用。
+// 功能：向订阅指定组播组的多个 netlink socket 广播 skb：遍历协议表 socket 链表，按组位图与过滤回调筛选接收者，必要时 trim/clone 并对每个接收者记账、过滤、入队或唤醒；无接收者返回 -ESRCH。
 // 名称：netlink_broadcast_filtered
 // 地址：0xc0646aa8
 // 组件：Linux

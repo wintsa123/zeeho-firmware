@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_queue、empty 的调用。
+// 功能：实现 _M_main_dispatch：解析输入并执行相应处理流程；调用 _M_queue、empty、get、size、fill_n<bool*,unsigned_int,bool>，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_main_dispatch
 // 地址：0x232bae
 // 组件：libalibabacloud-oss-cpp-sdk.so

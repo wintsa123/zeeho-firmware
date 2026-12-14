@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、dbg_rtw_mfree 的调用。
+// 功能：实现 report_surveydone_event：处理相关业务逻辑；调用 dbg_rtw_zmalloc、dbg_rtw_mfree、_rtw_init_listhead、ATOMIC_INC_RETURN、printk，使用字符串 "report_surveydone_event"，根据条件分支处理，读写参数对象字段。
 // 名称：report_surveydone_event
 // 地址：0x365b8
 // 组件：8821cs.ko

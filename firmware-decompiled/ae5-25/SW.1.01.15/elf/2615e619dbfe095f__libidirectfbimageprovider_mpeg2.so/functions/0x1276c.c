@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Flush_Buffer、MPEG2_Show_Bits 的调用。
+// 功能：实现 MPEG2_next_start_code：初始化、分配或创建对象并建立所需关联；调用 MPEG2_Flush_Buffer、MPEG2_Show_Bits，包含循环遍历，读写参数对象字段。
 // 名称：MPEG2_next_start_code
 // 地址：0x1276c
 // 组件：libidirectfbimageprovider_mpeg2.so

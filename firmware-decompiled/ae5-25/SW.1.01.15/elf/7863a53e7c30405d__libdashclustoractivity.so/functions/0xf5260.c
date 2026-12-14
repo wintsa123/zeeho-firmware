@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::acceptPairingReq：接受蓝牙配对请求；打日志后若配对信息对象 this+0x170 为空则打 Variable is null 日志，否则取 Api_BtPhone::get_btphone_BtPairingReqInfo() 结果，调用 api_btphone_confirm_btPair(this+0x170, 结果) 确认配对，并调用 (vtable+0x4fc)(this) 通知界面刷新。
 // 名称：acceptPairingReq
 // 地址：0xf5260
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_reqtxrpt 的调用。
+// 功能：实现 rtw_reqtxrpt_cmd_hdl：处理相关业务逻辑；调用 rtw_hal_reqtxrpt。
 // 名称：rtw_reqtxrpt_cmd_hdl
 // 地址：0x3bed0
 // 组件：8821cs.ko

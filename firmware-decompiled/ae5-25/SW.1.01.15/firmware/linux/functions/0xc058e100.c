@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _regmap_write 的调用。
+// 功能：寄存器写入公开接口：加锁后调用 _regmap_write，解锁返回。
 // 名称：regmap_write
 // 地址：0xc058e100
 // 组件：Linux

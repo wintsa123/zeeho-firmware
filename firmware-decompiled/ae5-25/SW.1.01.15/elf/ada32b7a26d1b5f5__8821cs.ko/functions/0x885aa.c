@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：实现 proc_set_rx_ampdu_size_limit：检查条件或比较数据并返回判断结果；调用 warn_slowpath_null、CARRY4、arm_copy_from_user、sscanf、rtw_rx_ampdu_apply，使用字符串 "../sdk/wifi/drivers/rtl8821cs/os_dep/linux/rt…"，根据条件分支处理，包含循环遍历。
 // 名称：proc_set_rx_ampdu_size_limit
 // 地址：0x885aa
 // 组件：8821cs.ko

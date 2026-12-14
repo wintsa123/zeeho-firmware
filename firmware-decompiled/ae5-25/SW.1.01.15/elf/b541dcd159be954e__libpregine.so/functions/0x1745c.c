@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffc8 写入 param_1 偏移 4 处的操作。
+// 功能：实现 IPC_MwCallBk_OpenFunc_Handler：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0xffffffc8，返回处理结果。
 // 名称：IPC_MwCallBk_OpenFunc_Handler
 // 地址：0x1745c
 // 组件：libpregine.so

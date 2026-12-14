@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_msnprintf、SSL_alert_desc_string_long 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 curl_msnprintf、SSL_alert_desc_string_long、s、FUN_00020d40，使用字符串 "TLSv1.0"，并访问全局量 LAB_0005261c，按多分支选择处理路径。
 // 名称：FUN_00052598
 // 地址：0x52598
 // 组件：libcurl.so

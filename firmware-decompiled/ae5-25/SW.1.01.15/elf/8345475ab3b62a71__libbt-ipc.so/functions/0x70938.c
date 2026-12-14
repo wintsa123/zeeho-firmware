@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：GATT 服务端发送调度入口：置位服务端待发标志，遍历连接链表查找状态为 4 的 LE 连接，将其请求标志置 1 并触发底层发送处理。
 // 名称：lib_gatt_server_send_request
 // 地址：0x70938
 // 组件：libbt-ipc.so

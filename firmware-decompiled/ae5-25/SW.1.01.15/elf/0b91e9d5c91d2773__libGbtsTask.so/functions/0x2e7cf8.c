@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrStrDup、CsrBtHoghDeviceInfoIndSend 的调用。
+// 功能：实现 CsrBtHoghConnConfigComplete：处理相关业务逻辑；调用 CsrStrDup、CsrBtHoghDeviceInfoIndSend、CsrCmnListIterate、CsrBtHoghChangeConnState、CsrBtHoghWriteControlPoint，操作全局量 DAT_002e790d，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHoghConnConfigComplete
 // 地址：0x2e7cf8
 // 组件：libGbtsTask.so

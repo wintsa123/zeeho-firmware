@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars 的调用。
+// 功能：std::string 格式化辅助包装：用指定 printf 风格函数向 128 字节栈缓冲输出内容，按长度构造短/长字符串。
 // 名称：__to_xstring<std::__cxx11::string,char>
 // 地址：0x7a9ec
 // 组件：libcfeasyconnect.so

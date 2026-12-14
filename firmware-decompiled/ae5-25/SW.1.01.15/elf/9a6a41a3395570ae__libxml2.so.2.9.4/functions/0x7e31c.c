@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashCreate 的调用。
+// 功能：实现 xmlNewCatalog：初始化、分配或创建对象并建立所需关联；调用 FUN_0007b720、xmlHashCreate，操作全局量 DAT_000f65c8，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNewCatalog
 // 地址：0x7e31c
 // 组件：libxml2.so.2.9.4

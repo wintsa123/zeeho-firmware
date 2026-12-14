@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fgets 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fopen、FUN_000337a0、fgets、fclose、qsort，使用字符串 "MAC list file \'%s\' not found."，并访问全局量 LAB_00019f86，根据条件分支处理。
 // 名称：FUN_00019ef4
 // 地址：0x19ef4
 // 组件：hostapd

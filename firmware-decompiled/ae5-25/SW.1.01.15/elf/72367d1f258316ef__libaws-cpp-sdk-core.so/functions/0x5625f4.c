@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_base64_compute_decoded_len、SBORROW4 的调用。
+// 功能：把字节游标中的 Base64 文本解码到字节缓冲区：先计算解码长度并检查输出容量，若运行时探测到可用快速路径则调用 FUN_00561bcc 解码（无效输入报错误9），否则逐组按四字符解码、处理填充并更新输出长度。
 // 名称：aws_base64_decode
 // 地址：0x5625f4
 // 组件：libaws-cpp-sdk-core.so

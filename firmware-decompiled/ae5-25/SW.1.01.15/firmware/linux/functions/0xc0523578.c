@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__blkdev_reread_part 的调用。
+// 功能：带锁重读分区表：获取 bd_mutex 后调用 __blkdev_reread_part，最后解锁并返回结果。
 // 名称：blkdev_reread_part
 // 地址：0xc0523578
 // 组件：Linux

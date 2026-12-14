@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见在给定长度内比较字符串的操作。
+// 功能：sysfs 写绑定模式：解析 "manual"/"auto" 字符串更新 manual_bind 标志，返回写入长度。
 // 名称：bind_mode_store
 // 地址：0xc05e3a78
 // 组件：Linux

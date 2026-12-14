@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __libc_readline_unlocked、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __libc_readline_unlocked、coprocessor_movefromRt、__ctype_b_loc、strlen、strpbrk，使用字符串 "# "，并访问全局量 LAB_000124e0，根据条件分支处理。
 // 名称：FUN_000124bc
 // 地址：0x124bc
 // 组件：libnss_files-2.30.so

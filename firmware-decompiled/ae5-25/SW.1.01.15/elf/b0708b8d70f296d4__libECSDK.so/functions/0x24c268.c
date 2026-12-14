@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen、_M_extract_num 的调用。
+// 功能：实现 _M_extract_via_format：查询、读取或获取所需数据；调用 use_facet<std::__timepunct<wchar_t>>、use_facet<std::ctype<wchar_t>>、wcslen、_M_extract_num、_M_get，使用字符串 "%H:%M:%S"，并访问全局量 DAT_002eba55，按多分支选择处理路径。
 // 名称：_M_extract_via_format
 // 地址：0x24c268
 // 组件：libECSDK.so

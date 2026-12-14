@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now 的调用。
+// 功能：实现毫秒级条件变量定时等待：把相对时长换成纳秒时基并加到当前 steady_clock 绝对时点，调用 wait_for 等待并返回超时状态。
 // 名称：wait_for<long_long,std::ratio<1ll,1000ll>>
 // 地址：0x3af4ee
 // 组件：libaws-cpp-sdk-core.so

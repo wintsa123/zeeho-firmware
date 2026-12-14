@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ASN1_OBJECT_new 的调用。
+// 功能：实现 c2i_ASN1_OBJECT：处理相关业务逻辑；调用 ERR_put_error、ASN1_OBJECT_new、CRYPTO_free、CRYPTO_malloc、ASN1_OBJECT_free，使用字符串 "a_object.c"，并访问全局量 LAB_001d68a8，根据条件分支处理。
 // 名称：c2i_ASN1_OBJECT
 // 地址：0x1d6880
 // 组件：libECSDK.so

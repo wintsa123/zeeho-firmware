@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、QString::toDouble 的调用。
+// 功能：实现 realValue：处理相关业务逻辑；调用 QCss::Declaration::realValue、QVariant::toString、QString::toDouble、FUN_41ae827e、QString::endsWith，操作全局量 LAB_41b47e8a、LAB_41b47e70，根据条件分支处理，读写参数对象字段。
 // 名称：realValue
 // 地址：0x41b47e2c
 // 组件：libQt5Gui.so.5.3.2

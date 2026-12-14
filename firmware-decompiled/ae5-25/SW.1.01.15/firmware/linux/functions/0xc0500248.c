@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x5c 处的操作。
+// 功能：keyring 实例化：把 payload 的 quota/nkeys 字段清零，按描述串字符之和 mod 32 计算哈希并把该 keyring 挂入全局名称哈希链表，供按名查找。
 // 名称：keyring_instantiate
 // 地址：0xc0500248
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_channel_task_init 的调用。
+// 功能：分配并初始化 H1 流对象（0x1b8 字节）：设置流 vtable、分配器、所属连接和回调/用户上下文，把发送窗口/计数默认值设为 0xff，初始化名为 http1_stream_cross_thread_work 的通道任务、两个内嵌链表、流 ID 和引用计数
 // 名称：FUN_00432968
 // 地址：0x432968
 // 组件：libaws-cpp-sdk-core.so

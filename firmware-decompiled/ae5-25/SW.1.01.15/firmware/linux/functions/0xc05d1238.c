@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_string_copy 的调用。
+// 功能：configfs 写 gadget 产品名字符串属性：调用 usb_string_copy 更新产品名字段，成功返回写入长度。
 // 名称：gadget_strings_product_store
 // 地址：0xc05d1238
 // 组件：Linux

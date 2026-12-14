@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、cJSON_AS4CPP_CreateInt64 的调用。
+// 功能：Document::WithInt64(char const*, long long)：保证根对象存在，用 cJSON_CreateInt64 构造 64 位整数节点并经插入辅助写入键。
 // 名称：WithInt64
 // 地址：0x346718
 // 组件：libaws-cpp-sdk-core.so

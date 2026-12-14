@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strstr、coprocessor_movefromRt、strtoul、FUN_41d95de0，使用字符串 "plural="，并访问全局量 DAT_41e60994，根据条件分支处理。
 // 名称：FUN_41d96434
 // 地址：0x41d96434
 // 组件：libc-2.30.so

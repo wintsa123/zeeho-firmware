@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h1_stream_new_request、aws_logger_get 的调用。
+// 功能：创建客户端 H1 请求流：调用 aws_h1_stream_new_request 分配流，校验连接无错误后解析请求方法与路径并写入流字段，返回流指针，失败记录日志
 // 名称：FUN_0042a58c
 // 地址：0x42a58c
 // 组件：libaws-cpp-sdk-core.so

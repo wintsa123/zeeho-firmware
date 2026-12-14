@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、mbedtls_md_info_from_type 的调用。
+// 功能：实现 mbedtls_md_info_from_string：处理相关业务逻辑；调用 strcmp、mbedtls_md_info_from_type，使用字符串 "SHA1"，根据条件分支处理，返回处理结果。
 // 名称：mbedtls_md_info_from_string
 // 地址：0x2b584
 // 组件：libaiot.so

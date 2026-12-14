@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTPhoneMgr_isPhonebookDownloading 的调用。
+// 功能：实现 btPhoneMgr_isPhonebookDownloading：检查条件或比较数据并返回判断结果；调用 spbt::RG440_BlueTooth::btPhoneMgr_isPhonebookDownloading、__android_log_print、BTPhoneMgr_isPhonebookDownloading，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btPhoneMgr_isPhonebookDownloading
 // 地址：0x1ff84
 // 组件：libmodule_bluetooth_service.so

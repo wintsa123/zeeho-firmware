@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_read_metadata、squashfs_iget 的调用。
+// 功能：按导出文件句柄获取 inode：读取 inode 号与生成号并校验，再调用 squashfs_iget 得到 inode，包装为 d_obtain_alias 的 dentry。
 // 名称：squashfs_export_iget
 // 地址：0xc04d2ebc
 // 组件：Linux

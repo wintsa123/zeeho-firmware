@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、mod_timer 的调用。
+// 功能：实现 rtw_reordering_ctrl_timeout_handler：执行同步、等待或加解锁操作；调用 ATOMIC_READ、FUN_0004c59a、mod_timer、__local_bh_enable_ip，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_reordering_ctrl_timeout_handler
 // 地址：0x4c6a8
 // 组件：8821cs.ko

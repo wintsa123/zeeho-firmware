@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4194f64c、FUN_4194c296。
+// 功能：实现 horizontalHeaderItem：处理相关业务逻辑；调用 QTableWidget::horizontalHeaderItem、FUN_4194f64c、FUN_4194c296，返回处理结果。
 // 名称：horizontalHeaderItem
 // 地址：0x4194ce72
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_get_device_list、realloc 的调用。
+// 功能：实现 idevice_get_device_list_extended：查询、读取或获取所需数据；调用 usbmuxd_get_device_list、realloc、malloc、strdup、memcpy，操作全局量 LAB_00017b9a，根据条件分支处理，包含循环遍历。
 // 名称：idevice_get_device_list_extended
 // 地址：0x17b5c
 // 组件：libimobiledevice-1.0.so.6.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_debug_str 的调用。
+// 功能：Cognito 获取连接回调：失败记录日志；成功保存连接、构造请求并创建/激活 HTTP stream，异常时记录原因并结束请求。
 // 名称：FUN_0041448c
 // 地址：0x41448c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：轮询所有 L2CAP 信道并推进可发送工作：为 ERTM 队列调度发送、检查 ACL 可用性、移动链表项并通知上层。
 // 名称：FUN_0005e860
 // 地址：0x5e860
 // 组件：libbt-ipc.so

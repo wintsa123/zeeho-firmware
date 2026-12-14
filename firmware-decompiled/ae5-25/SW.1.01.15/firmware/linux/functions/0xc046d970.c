@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zone_watermark_ok_safe、disableIRQinterrupts 的调用。
+// 功能：判断 zone 是否已达到回收平衡：调用 zone_watermark_ok_safe 检查水位并考虑 compaction 需求。
 // 名称：zone_balanced
 // 地址：0xc046d970
 // 组件：Linux

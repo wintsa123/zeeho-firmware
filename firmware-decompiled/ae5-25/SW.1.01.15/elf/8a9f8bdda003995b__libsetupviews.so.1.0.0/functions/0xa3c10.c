@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qUnregisterResourceData 的调用。
+// 功能：qCleanupResources_setupres：Qt 静态资源清理入口，调用 qUnregisterResourceData 注销 setupres 资源。
 // 名称：qCleanupResources_setupres
 // 地址：0xa3c10
 // 组件：libsetupviews.so.1.0.0

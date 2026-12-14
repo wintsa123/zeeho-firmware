@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2cdev_attach_adapter_part_0 的调用。
+// 功能：I2C 适配器注册回调：仅对 i2c_bus_type 上的适配器调用内部实现创建 i2c-dev 实例。
 // 名称：i2cdev_attach_adapter
 // 地址：0xc05edbf4
 // 组件：Linux

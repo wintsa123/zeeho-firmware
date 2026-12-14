@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销字符设备号区域：互斥锁下按主设备号哈希桶遍历区域链表，匹配起始号/次设备数后摘链并返回节点
 // 名称：__unregister_chrdev_region
 // 地址：0xc0494ee0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_modules_finish、OPENSSL_sk_num 的调用。
+// 功能：实现 CONF_modules_unload：清理、释放相关资源或注销对象；调用 CONF_modules_finish、OPENSSL_sk_num、OPENSSL_sk_value、OPENSSL_sk_delete、DSO_free，操作全局量 DAT_001dc974，根据条件分支处理，包含循环遍历。
 // 名称：CONF_modules_unload
 // 地址：0xa2b1c
 // 组件：libcrypto.so.1.1

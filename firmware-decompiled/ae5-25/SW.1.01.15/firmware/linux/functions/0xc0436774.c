@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取任务的缩放后 cputime（utimescaled/stimescaled，各 64 位）到可选输出参数，空指针时跳过。
 // 名称：task_cputime_scaled
 // 地址：0xc0436774
 // 组件：Linux

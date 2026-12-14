@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：更新 A2DP 流状态并上报相应 Blueware 事件：处理打开完成、挂起、关闭等状态迁移。
 // 名称：FUN_000660c4
 // 地址：0x660c4
 // 组件：libbt-ipc.so

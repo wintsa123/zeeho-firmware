@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：重置所有握手哈希上下文以开始新的消息摘要
 // 名称：FUN_004ac76c
 // 地址：0x4ac76c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlGetNsProp、xmlGetProp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlGetNsProp、xmlGetProp，使用字符串 "http://www.w3.org/2003/XInclude"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00076500
 // 地址：0x76500
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::write、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QIODevice::write、strlen、QString::fromLatin1_helper、FUN_415d2bc0、FUN_414d7bdc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_415d2d64
 // 地址：0x415d2d64
 // 组件：libQt5Core.so.5.3.2

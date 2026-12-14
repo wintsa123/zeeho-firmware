@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar6 分派处理分支。
+// 功能：实现 pwr_seq_parser_88xx：处理相关业务逻辑；使用字符串 "[ERR]chip info!! "，并访问全局量 LAB_000bf2ac，按多分支选择处理路径，包含循环遍历。
 // 名称：pwr_seq_parser_88xx
 // 地址：0xbefd0
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_buf 的调用。
+// 功能：从代理配置初始化代理选项：复制主机指针、由配置主机字节缓冲生成主机游标，并复制端口、TLS 选项和代理策略字段
 // 名称：aws_http_proxy_options_init_from_config
 // 地址：0x44a5f2
 // 组件：libaws-cpp-sdk-core.so

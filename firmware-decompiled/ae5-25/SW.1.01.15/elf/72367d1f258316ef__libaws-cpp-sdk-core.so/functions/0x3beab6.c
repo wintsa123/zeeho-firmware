@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end 的调用。
+// 功能：删除 vector<EndpointParameter> 中 [first,last) 区间：把尾部有效元素移动覆盖到 first 位置，更新结束指针并销毁多余尾部对象。
 // 名称：_M_erase
 // 地址：0x3beab6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewWifiImg：若 WiFi 图标项存在，将其加入场景并定位到 (913,0)。
 // 名称：NewWifiImg
 // 地址：0x4e790
 // 组件：libcfeasyconnect.so

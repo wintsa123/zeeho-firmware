@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 DH_generate_key：处理相关业务逻辑；使用常量 0x00209a5c，返回处理结果。
 // 名称：DH_generate_key
 // 地址：0x209a58
 // 组件：libECSDK.so

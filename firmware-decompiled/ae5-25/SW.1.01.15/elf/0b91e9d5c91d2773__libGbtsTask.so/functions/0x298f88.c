@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst 的调用。
+// 功能：实现 CsrAmMarkAllSyncEndpoints：执行同步、等待或加解锁操作；调用 CsrCmnListElementGetFirst，包含循环遍历，读写参数对象字段。
 // 名称：CsrAmMarkAllSyncEndpoints
 // 地址：0x298f88
 // 组件：libGbtsTask.so

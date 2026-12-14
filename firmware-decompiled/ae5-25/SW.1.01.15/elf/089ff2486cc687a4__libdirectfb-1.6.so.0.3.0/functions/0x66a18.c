@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CoreWindowStack_BackgroundSetColor 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CoreWindowStack_BackgroundSetColor，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00066a18
 // 地址：0x66a18
 // 组件：libdirectfb-1.6.so.0.3.0

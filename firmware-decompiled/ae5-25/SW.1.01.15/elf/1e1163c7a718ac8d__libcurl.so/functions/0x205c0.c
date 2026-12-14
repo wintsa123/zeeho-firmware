@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、qsort 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00042e04、FUN_0001ec04、fwrite、qsort、FUN_0001ee58，使用字符串 "# Netscape HTTP Cookie File # https://curl.se…"，并访问全局量 DAT_00075880，根据条件分支处理。
 // 名称：FUN_000205c0
 // 地址：0x205c0
 // 组件：libcurl.so

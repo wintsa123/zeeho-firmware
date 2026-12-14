@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_mac_reg、printk 的调用。
+// 功能：实现 phydm_fw_fix_rate：处理相关业务逻辑；调用 odm_set_mac_reg、printk、Rate、phydm_print_rate，使用字符串 "%s%sRTW: [PHYDM] FW fix TX rate[id =%d], %dM,…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_fw_fix_rate
 // 地址：0xd606a
 // 组件：8733bs.ko

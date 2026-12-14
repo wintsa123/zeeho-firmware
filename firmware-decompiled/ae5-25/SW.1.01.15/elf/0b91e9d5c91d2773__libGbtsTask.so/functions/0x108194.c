@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 processMediaElementAttribute：解析输入并执行相应处理流程；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，操作全局量 DAT_002fd634、DAT_0031399c，按多分支选择处理路径，包含循环遍历。
 // 名称：processMediaElementAttribute
 // 地址：0x108194
 // 组件：libGbtsTask.so

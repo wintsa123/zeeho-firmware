@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp6_portaddr_hash、udp6_lib_lookup2 的调用。
+// 功能：UDPv6 socket 查找核心：按本地/远端地址端口与设备计算哈希定位桶，遍历并用 udp6_lib_lookup2 选出匹配项。
 // 名称：__udp6_lib_lookup
 // 地址：0xc06adb54
 // 组件：Linux

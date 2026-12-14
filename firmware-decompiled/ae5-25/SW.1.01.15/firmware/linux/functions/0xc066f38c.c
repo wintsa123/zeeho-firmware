@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在 metrics 哈希桶中按键匹配条目：比较地址族、地址与端口，命中后返回对应 tcp_metrics 指针，否则返回空。
 // 名称：__tcp_get_metrics.constprop.0
 // 地址：0xc066f38c
 // 组件：Linux

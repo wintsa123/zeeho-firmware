@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、_kstrtoul 的调用。
+// 功能：sysfs max_write_same_blocks 写回调：需 CAP_SYS_ADMIN，解析块数；0 表示禁用 WRITE SAME，小于 0x800000 则设置块数并清除禁用位，随后调用 sd_config_write_same 更新队列。
 // 名称：max_write_same_blocks_store
 // 地址：0xc059fbb0
 // 组件：Linux

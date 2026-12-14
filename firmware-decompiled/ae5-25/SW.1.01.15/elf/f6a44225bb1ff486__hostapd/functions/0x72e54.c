@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_set_verify、SSL_set_accept_state 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_set_verify、FUN_00071b30、SSL_set_accept_state、SSL_set_session_id_context，操作全局量 DAT_000d0320，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00072e54
 // 地址：0x72e54
 // 组件：hostapd

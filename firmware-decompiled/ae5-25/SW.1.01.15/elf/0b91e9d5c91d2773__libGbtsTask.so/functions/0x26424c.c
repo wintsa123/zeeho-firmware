@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_client_locks、dm_sm_acl_closed 的调用。
+// 功能：实现 dm_acl_callback_closed：处理相关业务逻辑；调用 dm_acl_client_locks、dm_sm_acl_closed、CH_DisconnectInd、dm_sync_acl_closed、dm_policy_acl_closed，操作全局量 LAB_00264296，按多分支选择处理路径，包含循环遍历。
 // 名称：dm_acl_callback_closed
 // 地址：0x26424c
 // 组件：libGbtsTask.so

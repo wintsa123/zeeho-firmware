@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__netif_schedule 的调用。
+// 功能：唤醒指定发送子队列：校验子队列索引小于 dev->num_tx_queues，清除该队列的停止/XOFF 状态位并调用 __netif_schedule 重新调度 qdisc 发送。
 // 名称：netif_wake_subqueue
 // 地址：0xc0627038
 // 组件：Linux

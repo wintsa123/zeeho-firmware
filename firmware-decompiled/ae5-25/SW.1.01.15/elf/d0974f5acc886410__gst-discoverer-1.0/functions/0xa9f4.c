@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_return_if_fail_warning、g_string_sized_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_return_if_fail_warning、g_string_sized_new、FUN_0000a5d8、gst_discoverer_audio_info_get_language、FUN_0000a570，使用字符串 "gst_stream_audio_information_to_string"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0000a9f4
 // 地址：0xa9f4
 // 组件：gst-discoverer-1.0

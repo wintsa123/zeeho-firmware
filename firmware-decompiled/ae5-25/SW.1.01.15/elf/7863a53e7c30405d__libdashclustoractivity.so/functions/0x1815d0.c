@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::QTimer、QObject::connectImpl 的调用。
+// 功能：DoubleClickDelegate::NewTimer：若 this+0x20 尚无定时器，则 new QTimer(this) 并连接 timeout 信号到 slot_oneClick，保存定时器指针。
 // 名称：NewTimer
 // 地址：0x1815d0
 // 组件：libdashclustoractivity.so

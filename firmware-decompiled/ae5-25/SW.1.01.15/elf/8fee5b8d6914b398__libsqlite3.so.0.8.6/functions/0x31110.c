@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_value_text、sqlite3_value_bytes 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0001cbc0、sqlite3_value_text、sqlite3_value_bytes、sqlite3_malloc、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00031110
 // 地址：0x31110
 // 组件：libsqlite3.so.0.8.6

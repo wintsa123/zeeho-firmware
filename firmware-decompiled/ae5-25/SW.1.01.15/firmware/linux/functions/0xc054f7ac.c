@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _get_maxdiv、clk_hw_get_flags 的调用。
+// 功能：计算 divider 最佳速率：结合 flags、父时钟速率、divider 表和 min/max 限制，用 _div_round_up 与 _next_div 搜索最合适分频并返回输出速率
 // 名称：divider_round_rate
 // 地址：0xc054f7ac
 // 组件：Linux

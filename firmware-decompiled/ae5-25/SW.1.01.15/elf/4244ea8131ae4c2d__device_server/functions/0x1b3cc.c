@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::append、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0001b304、std::__cxx11::string::append、std::__cxx11::string::string、std::__cxx11::string::_M_dispose、FUN_0001b358，使用字符串 "/media/flash/nvm/"，根据条件分支处理。
 // 名称：FUN_0001b3cc
 // 地址：0x1b3cc
 // 组件：device_server

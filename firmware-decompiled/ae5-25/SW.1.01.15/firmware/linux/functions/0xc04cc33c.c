@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_refresh_inode 的调用。
+// 功能：kernfs inode 的 getattr 实现：加 kernfs_mutex 后调用 kernfs_refresh_inode 从节点刷新 inode 的 mode/uid/gid/时间戳/nlink，解锁后用 generic_fillattr 填充 kstat 并返回 0。
 // 名称：kernfs_iop_getattr
 // 地址：0xc04cc33c
 // 组件：Linux

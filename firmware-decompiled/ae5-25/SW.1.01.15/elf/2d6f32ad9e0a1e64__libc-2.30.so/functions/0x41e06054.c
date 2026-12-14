@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 closelog：处理相关业务逻辑；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328、FUN_41e05b58，操作全局量 DAT_41e63480、LAB_41e06072，根据条件分支处理，包含循环遍历。
 // 名称：closelog
 // 地址：0x41e06054
 // 组件：libc-2.30.so

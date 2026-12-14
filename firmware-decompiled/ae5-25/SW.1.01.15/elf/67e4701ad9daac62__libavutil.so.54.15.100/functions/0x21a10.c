@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_hmac_init、av_hmac_update 的调用。
+// 功能：实现 av_hmac_calc：处理相关业务逻辑；调用 av_hmac_init、av_hmac_update、av_hmac_final。
 // 名称：av_hmac_calc
 // 地址：0x21a10
 // 组件：libavutil.so.54.15.100

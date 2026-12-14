@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_msecs、sprintf 的调用。
+// 功能：读取 BQL hold time：把 netdev_queue+0x74 的 jiffies 值经 jiffies_to_msecs 换算后以 %u 输出。
 // 名称：bql_show_hold_time
 // 地址：0xc063b22c
 // 组件：Linux

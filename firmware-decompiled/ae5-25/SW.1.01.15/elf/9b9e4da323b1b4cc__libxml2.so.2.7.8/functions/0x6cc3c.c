@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRMutexLock、__xmlGenericError 的调用。
+// 功能：实现 xmlCatalogCleanup：清理、释放相关资源或注销对象；调用 xmlRMutexLock、__xmlGenericError、__xmlGenericErrorContext、xmlHashFree、xmlFreeCatalog，使用字符串 "Catalogs cleanup "，并访问全局量 DAT_000d7248，根据条件分支处理。
 // 名称：xmlCatalogCleanup
 // 地址：0x6cc3c
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、allocator 的调用。
+// 功能：实现 HandleErrorInMessage：输出日志或调试信息；调用 Aws::S3::Model::SelectObjectContentHandler::HandleErrorInMessage、std::__cxx11::string::string、allocator、find、std::__cxx11::string::~string，使用字符串 "Error type was not found in the event message…"，并访问全局量 LAB_0021e1ca，根据条件分支处理。
 // 名称：HandleErrorInMessage
 // 地址：0x21de88
 // 组件：libaws-cpp-sdk-s3.so

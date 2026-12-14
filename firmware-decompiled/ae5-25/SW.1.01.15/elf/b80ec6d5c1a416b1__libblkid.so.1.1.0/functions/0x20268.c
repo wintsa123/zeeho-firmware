@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 == 0x50。
+// 功能：实现 blkid_partition_is_primary：检查条件或比较数据并返回判断结果；调用 FUN_00020214，返回处理结果。
 // 名称：blkid_partition_is_primary
 // 地址：0x20268
 // 组件：libblkid.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x150 处的操作。
+// 功能：以太网设备 MTU 修改回调：仅接受 68 到 1500 字节之间的 MTU，合法则写入 netdev->mtu 并返回 0，否则返回 -EINVAL。
 // 名称：eth_change_mtu
 // 地址：0xc063cf48
 // 组件：Linux

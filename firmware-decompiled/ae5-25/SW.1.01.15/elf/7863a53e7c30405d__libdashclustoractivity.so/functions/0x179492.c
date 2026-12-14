@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar8 与掩码 7 按位与的结果是否为零。
+// 功能：BitStream_toByte：把位流每 8 比特打包成一个字节，返回新 malloc 的字节数组（不足 8 位余数也补成一个字节）。
 // 名称：BitStream_toByte
 // 地址：0x179492
 // 组件：libdashclustoractivity.so

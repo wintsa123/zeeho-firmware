@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、sprintf、dlopen、dlerror、direct_messages_dlerror，使用字符串 "/home/feng.yang/8269/8368-xu-prebuitsrc/prebu…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00019d90
 // 地址：0x19d90
 // 组件：libdirect-1.6.so.0.3.0

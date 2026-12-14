@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：ScaleSetSlider::itemDataChanged：当该项为本滑块绑定的 QStandardItem 时，把 QVariant::toInt 结果更新到缓存和标签、设置滑块值，并同步控件使能状态。
 // 名称：itemDataChanged
 // 地址：0x688ec
 // 组件：libsetupviews.so.1.0.0

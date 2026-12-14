@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、netlink_rcv_skb 的调用。
+// 功能：generic netlink socket 接收入口：读锁下调用 netlink_rcv_skb 并以 genl_rcv_msg 为回调处理报文，随后释放读锁。
 // 名称：genl_rcv
 // 地址：0xc0648c74
 // 组件：Linux

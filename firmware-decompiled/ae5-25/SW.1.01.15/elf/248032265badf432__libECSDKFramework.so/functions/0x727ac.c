@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、memcmp 的调用。
+// 功能：std::_Rb_tree<std::string,...>::_M_insert_unique：向字符串集合 std::set<std::string> 插入键，先按字典序搜索，存在则返回已有节点，否则 operator_new 新节点并调用 _Rb_tree_insert_and_rebalance 保持平衡。
 // 名称：_M_insert_unique<std::__cxx11::string>
 // 地址：0x727ac
 // 组件：libECSDKFramework.so

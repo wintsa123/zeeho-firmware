@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、android::Parcel::writeInt32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::Parcel::Parcel、android::Parcel::writeInt32、android::String8::String8、android::Parcel::writeCString、android::String8::~String8，使用字符串 "CArbiterTransmitter"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00015044
 // 地址：0x15044
 // 组件：resourcemanager

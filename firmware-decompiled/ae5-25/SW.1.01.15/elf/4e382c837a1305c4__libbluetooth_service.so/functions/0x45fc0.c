@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、DataMemoryBarrier 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 __android_log_print、DataMemoryBarrier、spbt::AutoConnectDroppedDevice::getInstance、__cxa_guard_acquire、__cxa_guard_release，使用字符串 "AutoConnectDroppedDevice"，并访问全局量 PTR_BTServiceCbk_00068718，根据条件分支处理。
 // 名称：FUN_00045fc0
 // 地址：0x45fc0
 // 组件：libbluetooth_service.so

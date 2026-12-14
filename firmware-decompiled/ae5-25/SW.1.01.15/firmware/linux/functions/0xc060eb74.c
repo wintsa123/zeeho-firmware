@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、binder_get_thread 的调用。
+// 功能：binder 的 poll 实现：取得当前线程并挂上 poll_wait 回调，检查线程 todo 与 proc 待处理工作，有工作则返回可读。
 // 名称：binder_poll
 // 地址：0xc060eb74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_send_eh_cmnd 的调用。
+// 功能：为设备发 START STOP UNIT 命令尝试启动介质。
 // 名称：scsi_eh_try_stu.part.0
 // 地址：0xc0597898
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_state_lookup、__alloc_skb 的调用。
+// 功能：查询 SA 的 AE/事件参数并构造 netlink 响应，包含状态与统计信息。
 // 名称：xfrm_get_ae
 // 地址：0xc0691d54
 // 组件：Linux

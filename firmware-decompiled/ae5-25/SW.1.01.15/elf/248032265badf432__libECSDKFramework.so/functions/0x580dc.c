@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报胎压事件（type 13），复制并发送胎压浮点数组。
 // 名称：uploadTirePressure
 // 地址：0x580dc
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_leak_hard 的调用。
+// 功能：实现 rbegin：处理相关业务逻辑；调用 std::wstring::rbegin、_M_leak_hard，根据条件分支处理，返回处理结果。
 // 名称：rbegin
 // 地址：0x29c778
 // 组件：libECSDK.so

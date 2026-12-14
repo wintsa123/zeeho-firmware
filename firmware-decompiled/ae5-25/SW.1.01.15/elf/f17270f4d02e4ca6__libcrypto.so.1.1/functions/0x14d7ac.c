@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 SRP_get_default_gN：查询、读取或获取所需数据；调用 strcmp，操作全局量 DAT_001dc150、DAT_001dc15c，根据条件分支处理，返回处理结果。
 // 名称：SRP_get_default_gN
 // 地址：0x14d7ac
 // 组件：libcrypto.so.1.1

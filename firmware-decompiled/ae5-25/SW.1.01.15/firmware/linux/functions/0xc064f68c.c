@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：xt statistic match 的 checkentry：校验 mode<2 且 flags 仅合法位，分配统计状态并按配置初始化初始值/概率参数，返回 0 或 -EINVAL/-ENOMEM。
 // 名称：statistic_mt_check
 // 地址：0xc064f68c
 // 组件：Linux

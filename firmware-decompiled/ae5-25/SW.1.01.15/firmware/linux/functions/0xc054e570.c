@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的获取路径（clk_get_phase），调用 clk_core_get_phase。
+// 功能：clk 相位获取接口：句柄为空直接返回，否则解引用 core 并调用 clk_core_get_phase 查询当前相位（单位为度）。
 // 名称：clk_get_phase
 // 地址：0xc054e570
 // 组件：Linux

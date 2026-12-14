@@ -9,7 +9,7 @@
     "external": 47,
     "entries": 103,
     "functions": 56,
-    "unconfirmed": 9,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -430,9 +430,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110b0.c",
-      "sha256": "860b448106f7dc1825a6f163ed8ab2bd9015427b82dfed506754da8350a4aa5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a21722859d5b77497289829e42dda2d0683bf2a18cfb6e596a989dd2006c7d58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011010、DAT_00012b68"
     },
     {
       "address": "0x110cc",
@@ -440,9 +441,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110cc.c",
-      "sha256": "d2fd3ae5460b5274afaaea9678a5468b894bd6d5488ccae9d368499393bd002e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05f5ee8cd0ac721c804ab3c0d38409ecf6aa352682be714089b6c9224b2be8ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010f70、DAT_00012b68"
     },
     {
       "address": "0x110f8",
@@ -497,9 +499,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111f4.c",
-      "sha256": "4bdcd9730f62661e3126d8504c2fdc67d31e37dc0a84913df8a60593dad5ac70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "866b68554a2b6dfc5115fe09336f45803fb07d51ceb08824962ae90801d647dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_thread_cancel、direct_thread_join、direct_thread_destroy、ts_close、direct_free；读写参数对象字段"
     },
     {
       "address": "0x1121c",
@@ -507,9 +510,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1121c.c",
-      "sha256": "45379face74520ef0a7f5e695c259736ddd871c4122b7e6f0a96965aa2360926",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3245268e570796f85fd56de8d72442a6057825ea1a1359bd0dd0f13b7dfc354",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ts_open、ts_config、ts_close；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x11284",
@@ -517,9 +521,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11284.c",
-      "sha256": "4c4750ee7f198a8dbfaa9e26057594f1d75ce226f4954ed10979a4c322dbe07f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5e798c5777dc3609f508f712e41c02448e39fd60146d52ff1525952d786e1a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ts_open、direct_messages_error、ts_config、ts_close、snprintf；使用字符串 \"DirectFB/tslib: Error opening `%s\\'! \"；并访问全局量 DAT_00024100"
     },
     {
       "address": "0x114cc",
@@ -527,9 +532,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x114cc.c",
-      "sha256": "59f8002b06ca51c5e7462f000a44e9b7e82613d220435697015e5476b03d11cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ce496d261a4d30ce6645a6bd1bec5a00ddd2880bf5e8ff9aeb396fadc0e151a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SBORROW4、FUN_00012890；操作全局量 DAT_00024148、DAT_00024140；根据条件分支处理"
     },
     {
       "address": "0x1150c",
@@ -537,9 +543,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1150c.c",
-      "sha256": "3bab652c73c29d3e2c32d00e453411de3b23b8a9006bfcafab667c4e47819656",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7072ad4aeaeddec911fdeda7f7977e7085cdb9e3166a794c8d0d8cf9a00c818d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SBORROW4、FUN_00012890；操作全局量 DAT_00024160、DAT_00024158；根据条件分支处理"
     },
     {
       "address": "0x12400",
@@ -547,9 +554,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12400.c",
-      "sha256": "2096b3d659b763c38df3ae5d416c3f298065fea5ca8fa7cbf87e72ef5b003d78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c98312926c4c77c6e2373b10c23793aa9e7eb35366810865707947a91366336",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、ts_read_mt、direct_thread_testcancel、FUN_000114cc；使用字符串 \"tslib Input thread died \"；并访问全局量 LAB_000124da"
     },
     {
       "address": "0x12890",
@@ -557,13 +565,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12890.c",
-      "sha256": "dc2566f25fb68c4b8fe12552fe6e1f05618786f77e7b98e3c60a1f72798ef44c",
-      "unconfirmed": true,
+      "sha256": "95423b4b17b2bcffa42770fa2806e6b10f1d026df1b2ae9e688988169a95bb29",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000128d0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_000128d8；根据条件分支处理"
     },
     {
       "address": "0x12b4c",

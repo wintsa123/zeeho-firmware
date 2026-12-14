@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、pthread_cond_wait 的调用。
+// 功能：在条件变量上无限等待：断言条件变量与互斥量均已初始化，调用 pthread_cond_wait 释放互斥量等待通知并返回映射后的结果。
 // 名称：aws_condition_variable_wait
 // 地址：0x56abdc
 // 组件：libaws-cpp-sdk-core.so

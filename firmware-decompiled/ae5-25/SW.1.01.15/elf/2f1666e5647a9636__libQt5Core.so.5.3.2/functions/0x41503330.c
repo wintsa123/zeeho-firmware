@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isspace、__aeabi_uldivmod 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 isspace、__aeabi_uldivmod、isascii、isalpha、isupper，操作全局量 LAB_4150336e、LAB_41503430，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41503330
 // 地址：0x41503330
 // 组件：libQt5Core.so.5.3.2

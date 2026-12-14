@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_uuid_init、aws_fatal_assert 的调用。
+// 功能：为测试生成本地 socket 端点名称（UUID 加前缀）
 // 名称：aws_socket_endpoint_init_local_address_for_test
 // 地址：0x466e62
 // 组件：libaws-cpp-sdk-core.so

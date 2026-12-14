@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_get_padded_bits_per_pixel 的调用。
+// 功能：实现 av_find_best_pix_fmt_of_2：查询、读取或获取所需数据；调用 av_pix_fmt_desc_get、FUN_0002a8d4、av_get_padded_bits_per_pixel、av_get_pix_fmt_loss，操作全局量 LAB_0002b4d8，根据条件分支处理，读写参数对象字段。
 // 名称：av_find_best_pix_fmt_of_2
 // 地址：0x2b47c
 // 组件：libavutil.so.54.15.100

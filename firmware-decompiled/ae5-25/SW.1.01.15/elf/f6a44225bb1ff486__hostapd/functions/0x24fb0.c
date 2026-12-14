@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0002669a、FUN_0003add0、strlen、snprintf、memcpy，使用字符串 "Could not add NAS-IP-Address"，并访问全局量 LAB_00024fe2，根据条件分支处理。
 // 名称：FUN_00024fb0
 // 地址：0x24fb0
 // 组件：hostapd

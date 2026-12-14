@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pos_ratio_polynom、__udivsi3 的调用。
+// 功能：计算 wb 的位置比例：结合 wb 脏页量、阈值、写带宽与 dirty 域状态，经 pos_ratio_polynom 与 64 位除法求节流比例。
 // 名称：wb_position_ratio
 // 地址：0xc0468ea4
 // 组件：Linux

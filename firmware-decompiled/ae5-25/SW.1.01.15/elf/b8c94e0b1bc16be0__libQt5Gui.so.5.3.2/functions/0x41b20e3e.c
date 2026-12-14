@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 text、QTextLine::glyphRuns 的调用。
+// 功能：实现 glyphRuns：处理相关业务逻辑；调用 QTextLayout::glyphRuns、text、FUN_41ad6ade、FUN_41b22946、QTextLine::glyphRuns，操作全局量 LAB_41b21058，根据条件分支处理，包含循环遍历。
 // 名称：glyphRuns
 // 地址：0x41b20e3e
 // 组件：libQt5Gui.so.5.3.2

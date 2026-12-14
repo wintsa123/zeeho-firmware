@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_alloc_context3、avcodec_close 的调用。
+// 功能：实现 avcodec_dct_init：初始化、分配或创建对象并建立所需关联；调用 avcodec_alloc_context3、FUN_0003a544、FUN_00032b18、FUN_00045194、avcodec_close，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：avcodec_dct_init
 // 地址：0x99908
 // 组件：libavcodec.so.56.13.100

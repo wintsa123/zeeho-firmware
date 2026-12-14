@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slots_FestivalEggsTime 的调用。
+// 功能：节日彩蛋索引槽：收到非 0 索引时调用 slots_FestivalEggsTime 处理节日时间。
 // 名称：slots_FestivalEggsIndex
 // 地址：0x147418
 // 组件：libdashclustoractivity.so

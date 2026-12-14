@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、printk 的调用。
+// 功能：galcore 平台设备 probe：应用配置、构造并启动 GAL 设备、注册字符设备与 graphics 类并创建设备节点。
 // 名称：gpu_probe
 // 地址：0xc05704ec
 // 组件：Linux

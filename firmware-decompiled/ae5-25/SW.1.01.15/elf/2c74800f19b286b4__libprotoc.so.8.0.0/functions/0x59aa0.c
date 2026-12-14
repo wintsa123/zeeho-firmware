@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::StringReplace、SUB41 的调用。
+// 功能：实现 JavaPackageToDir：处理相关业务逻辑；调用 google::protobuf::compiler::java::JavaPackageToDir、std::__cxx11::string::_M_construct<char_const*>、google::protobuf::StringReplace、operator_delete、std::__cxx11::string::_M_append，使用字符串 "basic_string::append"，并访问全局量 DAT_000708…
 // 名称：JavaPackageToDir
 // 地址：0x59aa0
 // 组件：libprotoc.so.8.0.0

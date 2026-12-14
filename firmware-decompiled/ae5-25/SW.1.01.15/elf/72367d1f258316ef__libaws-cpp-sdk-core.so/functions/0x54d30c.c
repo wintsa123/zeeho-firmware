@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init_from_resolved_templated_string、aws_logger_get 的调用。
+// 功能：解析端点 AST 引用/变量表达式：按名称在作用域中查找并生成值对象；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_0054d30c
 // 地址：0x54d30c
 // 组件：libaws-cpp-sdk-core.so

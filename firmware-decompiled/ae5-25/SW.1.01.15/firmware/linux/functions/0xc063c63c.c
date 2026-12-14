@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、hasExclusiveAccess 的调用。
+// 功能：在规则链表中查找匹配规则的 fib 规则：遍历链表按 iif/oif 索引、mark/mask、l3mdev、goto 跳转与 action 匹配条件筛选，调用 match 回调和 action 回调，命中后递增引用计数并写回结果，未命中返回 -ESRCH。
 // 名称：fib_rules_lookup
 // 地址：0xc063c63c
 // 组件：Linux

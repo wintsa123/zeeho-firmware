@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 SBC 帧总长度：根据声道模式、blocks、subbands、bitpool 计算净荷位数并加 4 字节头后向上取整。
 // 名称：internal_CalculateFramelen
 // 地址：0x7cd4c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_clock_t、seq_printf 的调用。
+// 功能：在 /proc/net/igmp6 输出表头或一条组播成员记录（设备、组地址、引用计数、定时器与状态）。
 // 名称：igmp6_mc_seq_show
 // 地址：0xc06b17c0
 // 组件：Linux

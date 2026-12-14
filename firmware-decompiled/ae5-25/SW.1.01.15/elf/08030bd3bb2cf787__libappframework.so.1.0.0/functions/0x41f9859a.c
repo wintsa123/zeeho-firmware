@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0。
+// 功能：QList<QString>::indexOf：从指定下标起线性查找 QString，返回索引，找不到返回 -1；负下标转为从尾部计算。
 // 名称：indexOf
 // 地址：0x41f9859a
 // 组件：libappframework.so.1.0.0

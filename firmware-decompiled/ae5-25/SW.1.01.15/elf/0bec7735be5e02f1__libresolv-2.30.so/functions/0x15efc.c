@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __resolv_context_get 的调用。
+// 功能：实现 __res_send：设置、写入或发送数据；调用 __resolv_context_get、FUN_00015e80。
 // 名称：__res_send
 // 地址：0x15efc
 // 组件：libresolv-2.30.so

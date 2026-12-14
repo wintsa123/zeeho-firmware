@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_is_ble、Send_HCI_Disconnect 的调用。
+// 功能：实现 acl_af_check_acl_required：检查条件或比较数据并返回判断结果；调用 dm_acl_is_ble、Send_HCI_Disconnect、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：acl_af_check_acl_required
 // 地址：0x263754
 // 组件：libGbtsTask.so

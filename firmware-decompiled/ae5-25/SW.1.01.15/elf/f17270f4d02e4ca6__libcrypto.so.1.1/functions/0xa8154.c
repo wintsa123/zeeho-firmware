@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DES_encrypt2 的调用。
+// 功能：实现 DES_decrypt3：处理相关业务逻辑；调用 DES_encrypt2。
 // 名称：DES_decrypt3
 // 地址：0xa8154
 // 组件：libcrypto.so.1.1

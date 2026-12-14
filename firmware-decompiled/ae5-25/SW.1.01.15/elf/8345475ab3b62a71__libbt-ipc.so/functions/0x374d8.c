@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：允许音频输入：置音频占用标志 DAT_000fc5dc=1 并发送 AT+A2DPMUTE=0。
 // 名称：BTAudioMgr_allowAudioIn
 // 地址：0x374d8
 // 组件：libbt-ipc.so

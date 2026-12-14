@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__aeabi_idiv 的调用。
+// 功能：实现 phydm_process_rssi_for_dm：解析输入并执行相应处理流程；调用 printk、__aeabi_idiv、__aeabi_uidiv，使用字符串 "%s%sRTW: [PHYDM] rssi_ofdm=%d "，并访问全局量 LAB_000d1492，根据条件分支处理。
 // 名称：phydm_process_rssi_for_dm
 // 地址：0xd12b8
 // 组件：8821cs.ko

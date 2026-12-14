@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_len、nla_data 的调用。
+// 功能：实现 nla_strlcpy：处理相关业务逻辑；调用 nla_len、nla_data、memset、memcpy，根据条件分支处理，返回处理结果。
 // 名称：nla_strlcpy
 // 地址：0x17618
 // 组件：libnl-3.so.200.26.0

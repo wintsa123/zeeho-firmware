@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：执行指定 clock base 上已到期的 hrtimer：摘除定时器、推进周期到期并调用其回调
 // 名称：__hrtimer_run_queues.constprop.0
 // 地址：0xc0445180
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、__android_log_print 的调用。
+// 功能：实现 PropertyLogTypeVNL：输出日志或调试信息；调用 malloc、vsnprintf、__android_log_print、free，使用字符串 "%s"，并访问全局量 DAT_00011d40，根据条件分支处理。
 // 名称：PropertyLogTypeVNL
 // 地址：0x11790
 // 组件：libproperty.so.2.1.0

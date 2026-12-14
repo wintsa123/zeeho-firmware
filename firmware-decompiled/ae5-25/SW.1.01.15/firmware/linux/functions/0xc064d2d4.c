@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：从协议族 matches 链表注销 xt match：按 family 加锁解链并写毒值 0x100/0x200。
 // 名称：xt_unregister_match
 // 地址：0xc064d2d4
 // 组件：Linux

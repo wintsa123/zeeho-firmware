@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Function_base::_M_empty 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::_Function_base::_M_empty，返回处理结果。
 // 名称：FUN_0017f050
 // 地址：0x17f050
 // 组件：libalibabacloud-oss-cpp-sdk.so

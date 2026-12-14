@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_wait_on_page_writeback、fuse_send_readpages 的调用。
+// 功能：readpages 装填回调：把相邻页合并进同一个读请求，达到 32 页上限、非连续或配置限制时发送当前请求并申请新请求，随后挂页并递增引用。
 // 名称：fuse_readpages_fill
 // 地址：0xc04e40bc
 // 组件：Linux

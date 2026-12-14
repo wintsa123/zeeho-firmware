@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up 的调用。
+// 功能：ADB IN 请求完成回调：请求出错时置错误标志，关中断将请求挂回空闲链表并唤醒等待队列。
 // 名称：adb_complete_in
 // 地址：0xc05dae80
 // 组件：Linux

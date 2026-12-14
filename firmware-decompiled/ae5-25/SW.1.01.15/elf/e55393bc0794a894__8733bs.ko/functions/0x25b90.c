@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_wfd_ie、_rtw_memmove 的调用。
+// 功能：实现 rtw_del_wfd_ie：处理相关业务逻辑；调用 rtw_get_wfd_ie、_rtw_memmove、_rtw_memset，包含循环遍历，返回处理结果。
 // 名称：rtw_del_wfd_ie
 // 地址：0x25b90
 // 组件：8733bs.ko

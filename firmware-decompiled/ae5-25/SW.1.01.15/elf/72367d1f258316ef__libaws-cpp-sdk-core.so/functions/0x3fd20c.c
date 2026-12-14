@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 __uniq_ptr_impl 的 tuple 第 1 个元素（_Result_base::_Deleter）：返回删除器引用。
 // 名称：__get_helper<1u,std::__future_base::_Result_base::_Deleter>
 // 地址：0x3fd20c
 // 组件：libaws-cpp-sdk-core.so

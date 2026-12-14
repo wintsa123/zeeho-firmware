@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：实现 getPhoneFtpBandwidth：查询、读取或获取所需数据；调用 block、CarbitECSDK::ECContext::getPhoneFtpBandwidth、pthread_mutex_lock、std::__throw_system_error、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：getPhoneFtpBandwidth
 // 地址：0x11c5c0
 // 组件：libECSDK.so

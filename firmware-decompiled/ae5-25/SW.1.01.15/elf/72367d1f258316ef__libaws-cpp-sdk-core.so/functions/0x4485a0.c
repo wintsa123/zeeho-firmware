@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire_many 的调用。
+// 功能：克隆并重置 HTTP 代理用户数据：复制连接选项、bootstrap、代理协商器、字符串和配置，重建 ALPN 映射及重置状态，失败时销毁半成品
 // 名称：aws_http_proxy_user_data_new_reset_clone
 // 地址：0x4485a0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_variant_builder_init、g_variant_builder_add 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_variant_builder_init、g_variant_builder_add、memchr、g_assertion_message_expr、g_variant_builder_end，使用字符串 "GLib-GIO"，并访问全局量 DAT_00011034，根据条件分支处理。
 // 名称：FUN_0000bcd0
 // 地址：0xbcd0
 // 组件：glib-compile-schemas

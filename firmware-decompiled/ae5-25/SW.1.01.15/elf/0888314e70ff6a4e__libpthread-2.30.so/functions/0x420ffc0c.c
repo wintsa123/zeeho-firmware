@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tunable_get_val 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __tunable_get_val，操作全局量 LAB_420ffbfc_1。
 // 名称：FUN_420ffc0c
 // 地址：0x420ffc0c
 // 组件：libpthread-2.30.so

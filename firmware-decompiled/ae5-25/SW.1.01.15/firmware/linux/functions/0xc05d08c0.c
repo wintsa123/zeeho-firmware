@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的移除路径（usb_remove_config），调用 remove_config_constprop_0。
+// 功能：从复合设备移除指定配置：加锁后若其不是当前活动配置则直接解绑；否则先遍历函数调用 disable 回调、清除当前配置与速度状态，再执行配置移除。
 // 名称：usb_remove_config
 // 地址：0xc05d08c0
 // 组件：Linux

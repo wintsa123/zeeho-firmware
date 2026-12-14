@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __remove_assoc_queue 的调用。
+// 功能：使 inode 的关联缓冲区失效：检查 inode->i_data 的 assoc 链表(inode+0xfc)是否非空，循环取头节点按容器偏移(-0x2c)调 __remove_assoc_queue 依次摘除所有关联 buffer_head。
 // 名称：invalidate_inode_buffers
 // 地址：0xc04af3c0
 // 组件：Linux

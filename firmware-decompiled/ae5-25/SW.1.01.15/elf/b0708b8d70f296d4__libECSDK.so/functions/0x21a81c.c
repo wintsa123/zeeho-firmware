@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_f_cipher、BIO_new 的调用。
+// 功能：实现 cms_EncryptedContent_init_bio：初始化、分配或创建对象并建立所需关联；调用 BIO_f_cipher、BIO_new、ERR_put_error、BIO_ctrl、OBJ_obj2nid，使用字符串 "cms_enc.c"，并访问全局量 LAB_0021a966，根据条件分支处理。
 // 名称：cms_EncryptedContent_init_bio
 // 地址：0x21a81c
 // 组件：libECSDK.so

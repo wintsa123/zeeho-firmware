@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的读取路径（__fuse_direct_read），调用 is_bad_inode、fuse_direct_io、fuse_invalidate_attr。
+// 功能：FUSE 直接读包装：坏 inode 返回 EIO，否则调用 fuse_direct_io 执行读方向传输并失效 inode 属性缓存。
 // 名称：__fuse_direct_read
 // 地址：0xc04e5ca4
 // 组件：Linux

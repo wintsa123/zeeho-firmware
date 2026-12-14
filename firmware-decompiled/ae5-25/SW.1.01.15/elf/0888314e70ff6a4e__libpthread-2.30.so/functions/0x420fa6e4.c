@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、DataMemoryBarrier 的调用。
+// 功能：实现 pthread_rwlock_unlock：执行同步、等待或加解锁操作；调用 coprocessor_movefromRt、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_420ffc30，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 LAB_420fa730，根据条件分支处理。
 // 名称：pthread_rwlock_unlock
 // 地址：0x420fa6e4
 // 组件：libpthread-2.30.so

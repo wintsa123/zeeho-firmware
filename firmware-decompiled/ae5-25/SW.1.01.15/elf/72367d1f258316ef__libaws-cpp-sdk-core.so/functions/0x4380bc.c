@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h2_stream_new_request、aws_logger_get 的调用。
+// 功能：创建 H2 请求流：调用 aws_h2_stream_new_request，失败记录错误返回 NULL；成功则在连接锁下检查记录的错误码，无错误时打印 "Created HTTP/2 request stream" 日志，有错误时设置错误并打印无法创建流日志
 // 名称：FUN_004380bc
 // 地址：0x4380bc
 // 组件：libaws-cpp-sdk-core.so

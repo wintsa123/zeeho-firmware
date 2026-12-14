@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的归还路径（scsi_cd_put），调用 mutex_lock、sr_kref_release、scsi_device_put。
+// 功能：释放 scsi_cd 引用：持锁清除独占访问标志，kref 归零时调用 sr_kref_release 并归还 scsi_device 引用。
 // 名称：scsi_cd_put
 // 地址：0xc05a38b4
 // 组件：Linux

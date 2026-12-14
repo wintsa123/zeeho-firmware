@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：清理 KEM 结构并释放 +0x3c 的密钥数据
 // 名称：FUN_004b34ee
 // 地址：0x4b34ee
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取链表尾节点指针并校验其链接
 // 名称：FUN_00462ebc
 // 地址：0x462ebc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlUnlinkNode 的调用。
+// 功能：实现 xmlDOMWrapRemoveNode：清理、释放相关资源或注销对象；调用 xmlUnlinkNode、FUN_000470ac、FUN_00048954，操作全局量 LAB_0004dbc2、LAB_0004db6c，根据条件分支处理，包含循环遍历。
 // 名称：xmlDOMWrapRemoveNode
 // 地址：0x4da9c
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_cck_new_agc_chk、odm_get_bb_reg 的调用。
+// 功能：实现 phydm_init_cck_setting：初始化、分配或创建对象并建立所需关联；调用 phydm_cck_new_agc_chk、odm_get_bb_reg、printk、phydm_config_cck_rx_antenna_init、phydm_config_cck_rx_path，使用字符串 "%s%sRTW: [PHYDM] ext_lna_gain=((%d)) "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_init_cck_setting
 // 地址：0xd0106
 // 组件：8733bs.ko

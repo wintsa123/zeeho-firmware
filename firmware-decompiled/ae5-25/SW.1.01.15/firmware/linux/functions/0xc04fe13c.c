@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：共享内存文件 fallocate 回调：取 shmem inode 的 a_ops->fallocate，存在则转发其返回值，缺失返回 -EOPNOTSUPP。
 // 名称：shm_fallocate
 // 地址：0xc04fe13c
 // 组件：Linux

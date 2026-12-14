@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询指定设备音频状态，越界值(>4)归一为 0xff。
 // 名称：BTAudioIMPL_getAudioStatus
 // 地址：0x3f374
 // 组件：libbluetoothmodule.so

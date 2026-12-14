@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、dbg_rtw_mfree 的调用。
+// 功能：实现 rtw_ap_set_sta_key：设置、写入或发送数据；调用 dbg_rtw_zmalloc、dbg_rtw_mfree、_rtw_init_listhead、_rtw_memcpy、rtw_enqueue_cmd，使用字符串 "rtw_ap_set_sta_key"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ap_set_sta_key
 // 地址：0x50aec
 // 组件：8821cs.ko

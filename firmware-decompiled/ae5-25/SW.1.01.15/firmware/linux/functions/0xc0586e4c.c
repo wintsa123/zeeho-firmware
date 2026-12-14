@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf、snprintf 的调用。
+// 功能：生成离线 CPU 列表字符串：输出压缩的 CPU 位图，并在数量大于 1 时追加逗号分隔的 1 或范围。
 // 名称：print_cpus_offline
 // 地址：0xc0586e4c
 // 组件：Linux

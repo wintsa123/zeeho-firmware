@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ObexUtilPutRequestEx 的调用。
+// 功能：实现 CsrBtMapcUpdateInboxReqHandler：设置、写入或发送数据；调用 ObexUtilPutRequestEx、__stack_chk_fail，使用字符串 "x-bt/MAP-messageUpdate"，并访问全局量 DAT_00153429，根据条件分支处理。
 // 名称：CsrBtMapcUpdateInboxReqHandler
 // 地址：0x155b18
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、DataSynchronizationBarrier 的调用。
+// 功能：实现 Ehci_Init_var：初始化、分配或创建对象并建立所需关联；调用 FUN_00010d04、printk、DataSynchronizationBarrier、FUN_00010cd0、kmem_cache_alloc，使用字符串 "in %s %d Malloc error "，并访问全局量 LAB_00016a96，根据条件分支处理。
 // 名称：Ehci_Init_var
 // 地址：0x16918
 // 组件：ehci-hcd.ko

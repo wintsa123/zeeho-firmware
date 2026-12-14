@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的退出路径（blk_exit_rl），调用 mempool_destroy。
+// 功能：销毁 legacy request_list 的 mempool 池并清空请求队列指针，防止重复释放。
 // 名称：blk_exit_rl
 // 地址：0xc051b1fc
 // 组件：Linux

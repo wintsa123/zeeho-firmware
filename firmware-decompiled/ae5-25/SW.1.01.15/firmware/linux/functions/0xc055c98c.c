@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kill_pid、put_pid 的调用。
+// 功能：控制台 spawn 处理：若保存的 pid 存在则 kill_pid 向占用控制台的前台进程发信号，成功后释放 pid 引用并清空。
 // 名称：fn_spawn_con
 // 地址：0xc055c98c
 // 组件：Linux

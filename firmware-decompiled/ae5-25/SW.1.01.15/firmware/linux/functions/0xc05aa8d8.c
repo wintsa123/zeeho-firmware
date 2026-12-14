@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_mtd_device、kfree 的调用。
+// 功能：关闭 MTD 字符设备：释放 mtdchar 私有数据（put_mtd_device 归还设备引用并 kfree）。
 // 名称：mtdchar_close
 // 地址：0xc05aa8d8
 // 组件：Linux

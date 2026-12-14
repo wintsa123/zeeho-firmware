@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SplitWithSpaces、vector 的调用。
+// 功能：StringUtils::Split(const string&, char, unsigned int count, SplitOptions)：通用切分实现：先处理空白相关片段，按分隔符与数量上限切分并按选项保留/丢弃空项，返回 vector<string>。
 // 名称：Split
 // 地址：0x34be92
 // 组件：libaws-cpp-sdk-core.so

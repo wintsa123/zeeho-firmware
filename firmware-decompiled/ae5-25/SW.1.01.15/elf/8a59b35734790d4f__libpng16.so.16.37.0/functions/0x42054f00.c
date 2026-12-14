@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：实现 png_create_info_struct：初始化、分配或创建对象并建立所需关联；调用 FUN_42058ca0、memset，根据条件分支处理，返回处理结果。
 // 名称：png_create_info_struct
 // 地址：0x42054f00
 // 组件：libpng16.so.16.37.0

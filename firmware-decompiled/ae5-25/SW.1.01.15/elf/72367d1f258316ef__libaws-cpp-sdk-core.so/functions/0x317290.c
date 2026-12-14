@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：使用 allocator 构造接收日志级别的 DefaultCRTLogSystem，并返回共享指针
 // 名称：MakeShared<Aws::Utils::Logging::DefaultCRTLogSystem,Aws::Utils::Logging::LogLevel_const&>
 // 地址：0x317290
 // 组件：libaws-cpp-sdk-core.so

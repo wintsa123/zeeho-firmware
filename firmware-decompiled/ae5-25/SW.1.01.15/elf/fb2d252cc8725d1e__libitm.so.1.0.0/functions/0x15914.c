@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00014200、memcpy、coprocessor_movefromRt、FUN_00016c6c、FUN_00016c44，操作全局量 DAT_000301c0、LAB_00015a40，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00015914
 // 地址：0x15914
 // 组件：libitm.so.1.0.0

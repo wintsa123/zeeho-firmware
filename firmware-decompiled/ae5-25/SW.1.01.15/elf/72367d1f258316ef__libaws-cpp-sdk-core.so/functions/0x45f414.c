@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：原子比较并交换 32 位值，失败时回写当前值
 // 名称：FUN_0045f414
 // 地址：0x45f414
 // 组件：libaws-cpp-sdk-core.so

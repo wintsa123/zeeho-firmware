@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QApplication::font、QFont::resolve 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QApplication::font、QFont::resolve、FUN_4196a372、QFont::~QFont。
 // 名称：FUN_4196a44c
 // 地址：0x4196a44c
 // 组件：libQt5Widgets.so.5.3.2

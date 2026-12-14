@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_stop_ic_trx 的调用。
+// 功能：实现 phydm_dc_cancellation：处理相关业务逻辑；调用 printk、phydm_stop_ic_trx、odm_write_dig、halrf_rf_lna_setting、phydm_stop_3_wire，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_dc_cancellation
 // 地址：0xd4c68
 // 组件：8821cs.ko

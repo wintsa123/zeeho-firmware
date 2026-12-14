@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 np_set_notify_callback。
+// 功能：内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB_0001721c。
 // 名称：FUN_00022cf0
 // 地址：0x22cf0
 // 组件：libimobiledevice-1.0.so.6.0.1

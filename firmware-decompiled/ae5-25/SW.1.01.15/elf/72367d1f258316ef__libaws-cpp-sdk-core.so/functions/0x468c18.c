@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_tls_channel_handler_shared_clean_up、s2n_connection_free 的调用。
+// 功能：销毁 TLS 处理程序：清理共享状态、s2n 连接与 TLS 上下文
 // 名称：FUN_00468c18
 // 地址：0x468c18
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：关闭 unix 套接字方向：设置 RCV_SHUTDOWN/SEND_SHUTDOWN，唤醒等待者并触发异步通知。
 // 名称：unix_shutdown
 // 地址：0xc0695130
 // 组件：Linux

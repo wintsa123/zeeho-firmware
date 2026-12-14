@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、SBORROW4 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、FUN_00018834、SBORROW4、CARRY4、__errno_location，使用字符串 "p != NULL"，并访问全局量 DAT_00018dd4，根据条件分支处理。
 // 名称：FUN_00012c3c
 // 地址：0x12c3c
 // 组件：libplist-2.0.so.3.3.0

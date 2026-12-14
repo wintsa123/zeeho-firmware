@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：为设备安装/卸载 XDP 程序：校验 netdev_ops 提供 ndo_xdp 回调（偏移 0xf8）且设备已注册，调用驱动接口设置 fd 与标志；未实现返回 -EOPNOTSUPP。
 // 名称：dev_change_xdp_fd
 // 地址：0xc0623d10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_condattr_init、QElapsedTimer::clockType 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_condattr_init、QElapsedTimer::clockType、pthread_condattr_setclock、pthread_cond_init、FUN_414e1ed8，使用字符串 "cv init"，根据条件分支处理。
 // 名称：FUN_414e1f60
 // 地址：0x414e1f60
 // 组件：libQt5Core.so.5.3.2

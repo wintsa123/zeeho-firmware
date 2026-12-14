@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取蓝牙适配器当前状态。
 // 名称：BTIMPL_GetState
 // 地址：0x3abe4
 // 组件：libbluetoothmodule.so

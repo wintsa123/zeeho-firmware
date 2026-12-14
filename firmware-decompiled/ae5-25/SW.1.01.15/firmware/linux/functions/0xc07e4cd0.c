@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_create_on_node、wake_up_process 的调用。
+// 功能：启动 OOM reaper：创建名为 oom_reaper 的内核线程并唤醒，创建失败时打印错误并返回。
 // 名称：oom_init
 // 地址：0xc07e4cd0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CreateUploadFileHandle、SubmitUpload 的调用。
+// 功能：TransferManager::DoUploadFile（文件路径重载）：以二进制模式打开本地文件流，创建上传句柄并提交上传。
 // 名称：DoUploadFile
 // 地址：0x39774
 // 组件：libvehiclesignalmodule.so

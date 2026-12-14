@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 0x1e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00047d64、FUN_000204c8、frame、FUN_000257a0、FUN_00048078，使用字符串 "RSN: IBSS RX Auth frame (SEQ 2) from %02x:%02…"，并访问全局量 DAT_00047f25，根据条件分支处理。
 // 名称：FUN_0004866e
 // 地址：0x4866e
 // 组件：wpa_supplicant

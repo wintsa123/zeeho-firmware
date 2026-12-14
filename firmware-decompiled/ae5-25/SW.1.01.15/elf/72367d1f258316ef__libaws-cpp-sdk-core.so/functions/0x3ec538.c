@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_from_empty_array 的调用。
+// 功能：从只读字节数组构造空 ByteBuf 视图：调用 aws_byte_buf_from_empty_array，容量为 0 且仅指向给定内存。
 // 名称：ByteBufFromEmptyArray
 // 地址：0x3ec538
 // 组件：libaws-cpp-sdk-core.so

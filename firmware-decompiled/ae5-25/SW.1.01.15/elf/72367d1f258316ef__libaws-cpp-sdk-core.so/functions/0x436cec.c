@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h2_decoder_set_setting_header_table_size、aws_h2_decoder_set_setting_enable_push 的调用。
+// 功能：将对端设置应用 H2 解码器并同步流控：遍历连接 +0x17c 的设置项，与当前值比较后按设置 ID 更新 HEADER_TABLE_SIZE/ENABLE_PUSH（必要时调用 decoder 设置函数），初始窗口大小变化时遍历所有活动流调用 aws_h2_stream_window_size_change 并检查溢出，异常返回 H2 协议错误
 // 名称：FUN_00436cec
 // 地址：0x436cec
 // 组件：libaws-cpp-sdk-core.so

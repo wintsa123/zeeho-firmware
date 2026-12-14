@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSUrlPresigner::AWSUrlPresigner、shared_ptr 的调用。
+// 功能：带 ServiceSpecificParameters 的 String 返回重载（另一参数布局）：构造解析器并转发预签名请求。
 // 名称：GeneratePresignedUrl[abi:cxx11]
 // 地址：0x39aeee
 // 组件：libaws-cpp-sdk-core.so

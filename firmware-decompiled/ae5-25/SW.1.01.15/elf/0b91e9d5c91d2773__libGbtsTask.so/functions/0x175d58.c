@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSetCurrentConnIndexFromConnId、print_hex 的调用。
+// 功能：实现 CsrBtHfHandleMultipleAtCommand：解析输入并执行相应处理流程；调用 CsrBtHfSetCurrentConnIndexFromConnId、print_hex、CsrPmemFree、CsrMessageQueuePop、CsrBtHfCommonAtCmdPrimReqHandler，使用字符串 "REV AT:"，并访问全局量 LAB_00175dc0，按多分支选择处理路径。
 // 名称：CsrBtHfHandleMultipleAtCommand
 // 地址：0x175d58
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_ex_i2d、ASN1_object_size 的调用。
+// 功能：实现 ASN1_template_i2d：处理相关业务逻辑；调用 ASN1_item_ex_i2d、ASN1_object_size、ASN1_put_object、sk_num、sk_value，使用字符串 "tasn_enc.c"，根据条件分支处理，包含循环遍历。
 // 名称：ASN1_template_i2d
 // 地址：0x1daae4
 // 组件：libECSDK.so

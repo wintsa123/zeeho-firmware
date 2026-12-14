@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：剥离 std::vector<unsigned char> 迭代器包装，返回其底层 unsigned char* 指针供算法使用。
 // 名称：__niter_base<unsigned_char*,std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x368296
 // 组件：libaws-cpp-sdk-core.so

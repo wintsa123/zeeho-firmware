@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _FS_GetOneFromPool、plf_mem_free 的调用。
+// 功能：实现 _FS_GetFileTempReadBuffer：查询、读取或获取所需数据；调用 _FS_GetOneFromPool、plf_mem_free、plf_mem_noncache_alloc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_FS_GetFileTempReadBuffer
 // 地址：0x27678
 // 组件：libadriver.so.2.14.4

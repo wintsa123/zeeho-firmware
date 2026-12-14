@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、software_udf 的调用。
+// 功能：分配大规模系统哈希表：按可用内存规模（totalram_pages 右移 shift）计算表项数，受 min/max 限制并按 2 的幂向上对齐，早期用 memblock、slab 可用后用 alloc_pages_exact 申请，失败 panic，最后打印表大小与哈希位数。
 // 名称：alloc_large_system_hash
 // 地址：0xc07e5278
 // 组件：Linux

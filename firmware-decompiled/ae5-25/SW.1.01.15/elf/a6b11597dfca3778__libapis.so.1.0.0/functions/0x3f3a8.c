@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLatin1String::QLatin1String、QString::fromLatin1_helper 的调用。
+// 功能：PlatformControlPrivate::getSDKVer()：通过内部对象虚函数（vtable+0x30）取 SDK 版本 C 串，经 QLatin1String 与 QString::fromLatin1_helper 构造 QString 返回。
 // 名称：getSDKVer
 // 地址：0x3f3a8
 // 组件：libapis.so.1.0.0

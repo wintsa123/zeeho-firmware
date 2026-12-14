@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：单位列表 IPC 更新槽：按 setItem1 中的三个单位字段刷新对应标题行状态并更新选中行。
 // 名称：slot_setItem1_updata
 // 地址：0x141f40
 // 组件：libdashclustoractivity.so

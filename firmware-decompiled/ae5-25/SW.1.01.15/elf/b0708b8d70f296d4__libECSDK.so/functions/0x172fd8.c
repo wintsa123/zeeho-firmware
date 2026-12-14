@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、Value 的调用。
+// 功能：实现 strictMode：处理相关业务逻辑；调用 Json::CharReaderBuilder::strictMode、Value::Value、Value::~Value，使用字符串 "allowComments"，返回处理结果。
 // 名称：strictMode
 // 地址：0x172fd8
 // 组件：libECSDK.so

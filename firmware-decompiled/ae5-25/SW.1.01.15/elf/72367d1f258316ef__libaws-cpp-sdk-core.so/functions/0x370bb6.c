@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::ReaderLockGuard::ReaderLockGuard、AWSCredentials::IsEmpty 的调用。
+// 功能：在共享锁下检查凭据是否为空或已过期，必要时升级写锁并调用 Reload 重新向 STS 换取凭据。
 // 名称：RefreshIfExpired
 // 地址：0x370bb6
 // 组件：libaws-cpp-sdk-core.so

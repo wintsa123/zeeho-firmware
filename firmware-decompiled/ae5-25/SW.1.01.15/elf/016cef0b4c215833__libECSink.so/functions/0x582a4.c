@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OALWorkQueue::dequeueWork、OALThread::yield 的调用。
+// 功能：实现 run：解析输入并执行相应处理流程；调用 OALWorkQueueThread::run、OALWorkQueue::dequeueWork、OALThread::yield、shared_ptr，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：run
 // 地址：0x582a4
 // 组件：libECSink.so

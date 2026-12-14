@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 __uninit_copy<std::move_iterator<AlibabaCloud::OSS::DeletedObject*>,AlibabaCloud::OSS::DeletedObj…：清理、释放相关资源或注销对象；调用 __addressof<AlibabaCloud::OSS::DeletedObject>，包含循环遍历。
 // 名称：__uninit_copy<std::move_iterator<AlibabaCloud::OSS::DeletedObject*>,AlibabaCloud::OSS::DeletedObject*>
 // 地址：0x1e4676
 // 组件：libalibabacloud-oss-cpp-sdk.so

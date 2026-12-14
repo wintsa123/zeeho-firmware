@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush::QBrush、QBrush 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 QPainterState::init、QBrush::QBrush、QBrush::~QBrush、QPen::QPen、QPen::~QPen，读写参数对象字段，返回处理结果。
 // 名称：init
 // 地址：0x41b883f2
 // 组件：libQt5Gui.so.5.3.2

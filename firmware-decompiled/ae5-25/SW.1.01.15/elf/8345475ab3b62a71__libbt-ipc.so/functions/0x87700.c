@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取噪声抑制器的先验语音概率，未初始化或空实例时返回 -1.0。
 // 名称：WebRtcNs_prior_speech_probability
 // 地址：0x87700
 // 组件：libbt-ipc.so

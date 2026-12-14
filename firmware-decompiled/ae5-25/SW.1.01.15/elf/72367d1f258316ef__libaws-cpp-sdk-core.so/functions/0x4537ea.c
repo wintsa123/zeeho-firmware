@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_channel_slot_set_handler。
+// 功能：遍历槽位链按每个处理程序的初始窗口大小累计计算槽位窗口偏移
 // 名称：FUN_004537ea
 // 地址：0x4537ea
 // 组件：libaws-cpp-sdk-core.so

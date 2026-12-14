@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::QColor、QString::QString 的调用。
+// 功能：初始化列表项基础样式：写入选中黄色 #FAF051、三种 Alibaba PuHuiTi 字体（字号 0x1a/0x20/0x14）、#00000/#FFFFFF 颜色及 0x78–0x90 的尺寸字段。
 // 名称：SetFirstBaseStyle
 // 地址：0x166f8c
 // 组件：libdashclustoractivity.so

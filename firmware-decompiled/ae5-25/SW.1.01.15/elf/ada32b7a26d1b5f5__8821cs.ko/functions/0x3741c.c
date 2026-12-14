@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_my_bssid、_rtw_memcmp 的调用。
+// 功能：实现 OnDisassoc：处理相关业务逻辑；调用 get_my_bssid、_rtw_memcmp、printk、s、del_timer，使用字符串 "%s%sRTW: %s(%s) - Start to Disconnect "，根据条件分支处理，读写参数对象字段。
 // 名称：OnDisassoc
 // 地址：0x3741c
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、DeviceListModel::GetInfo 的调用。
+// 功能：移除未配对 Wi-Fi 项：detach 后遍历保存网络列表，与设备模型项比对名称，删除未配对成功项并释放。
 // 名称：RemoveUnPairedFailed
 // 地址：0x15a2ac
 // 组件：libdashclustoractivity.so

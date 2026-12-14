@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的启用路径（usb_enable_ltm），调用 usb_control_msg。
+// 功能：通过控制请求启用 USB3 LTM。
 // 名称：usb_enable_ltm
 // 地址：0xc05b9d58
 // 组件：Linux

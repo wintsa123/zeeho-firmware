@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414dabe4、FUN_414f8bc8。
+// 功能：实现 imageData：处理相关业务逻辑；调用 QMimeData::imageData、FUN_414dabe4、FUN_414f8bc8、FUN_415a8e30、FUN_414d7bdc，使用字符串 "application/x-qt-image"，返回处理结果。
 // 名称：imageData
 // 地址：0x415a94d0
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_write 的调用。
+// 功能：实现 ASN1_STRING_print：输出日志或调试信息；调用 BIO_write，操作全局量 LAB_00211110，根据条件分支处理，包含循环遍历。
 // 名称：ASN1_STRING_print
 // 地址：0x211094
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：cap_capable 能力检查：在目标 user_namespace 链上检查 cred 的有效能力位；若目标命名空间等于凭据所在命名空间则直接查 cap_effective，否则沿父命名空间检查 owner 是否匹配（uid 与命名空间所有者），最终允许或返回 -EPERM。
 // 名称：cap_capable
 // 地址：0xc0503a20
 // 组件：Linux

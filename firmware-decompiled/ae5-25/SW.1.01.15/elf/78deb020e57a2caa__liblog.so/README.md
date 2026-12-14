@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 94 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 94 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/spsdk/lib/liblog.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、android\_log\_format\_new、android\_log\_setPrintFormat。以下功能依据静态注释推断。
+共享库 · entry、android\_log\_shouldPrintLine、android\_log\_format\_free。以下功能依据静态注释推断。
 
 - [0x421a12a8](functions/0x421a12a8.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x421a1a8c](functions/0x421a1a8c.c) 调用 calloc 分配清零的内存。
-- [0x421a1abc](functions/0x421a1abc.c) 将 param\_2 写入 param\_1 偏移 8 处的字段。
+- [0x421a1a60](functions/0x421a1a60.c) 实现 android\_log\_shouldPrintLine：检查条件或比较数据并返回判断结果；调用 strcmp，操作全局量 LAB\_421a1a7c、LAB\_421a1a7e，根据条件分支处理，包含循环遍历。
+- [0x421a1aa0](functions/0x421a1aa0.c) 实现 android\_log\_format\_free：转换、编码或序列化数据；调用 free，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ShutdownAndWait、lambda 的调用。
+// 功能：ShutdownAndWait 使用的条件变量等待，等待 lambda 判断资源回收完成
 // 名称：wait<Aws::Utils::ExclusiveOwnershipResourceManager<void*>::ShutdownAndWait(unsigned_int)::{lambda()#1}>
 // 地址：0x327a4e
 // 组件：libaws-cpp-sdk-core.so

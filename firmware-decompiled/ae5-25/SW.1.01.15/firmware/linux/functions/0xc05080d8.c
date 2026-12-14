@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、nla_put 的调用。
+// 功能：构造 skcipher 类型（"skcipher"）的 netlink 报告，填充 blocksize、ivsize、min/max keysize 等属性。
 // 名称：crypto_skcipher_report
 // 地址：0xc05080d8
 // 组件：Linux

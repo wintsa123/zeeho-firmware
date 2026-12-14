@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phydm_dig_dym_boundary_decision：处理相关业务逻辑；调用 printk，使用字符串 "%s%sRTW: [PHYDM] No-Link, Dyn{Max, Min}={0x%x…"，并访问全局量 LAB_000d38c2，根据条件分支处理。
 // 名称：phydm_dig_dym_boundary_decision
 // 地址：0xd3892
 // 组件：8733bs.ko

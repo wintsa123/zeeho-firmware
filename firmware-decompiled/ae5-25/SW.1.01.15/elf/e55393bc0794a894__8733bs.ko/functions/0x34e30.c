@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、rtw_rfctl_is_tx_blocked_by_ch_waiting 的调用。
+// 功能：实现 issue_del_ba_ex：处理相关业务逻辑；调用 _rtw_get_current_time、rtw_rfctl_is_tx_blocked_by_ch_waiting、FUN_00031936、ATOMIC_READ、rtw_msleep_os，使用字符串 ", acked"，并访问全局量 LAB_00034e6c，根据条件分支处理。
 // 名称：issue_del_ba_ex
 // 地址：0x34e30
 // 组件：8733bs.ko

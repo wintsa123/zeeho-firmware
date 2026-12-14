@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在未初始化缓冲区中以移动构造（无异常保证时回退拷贝）搬移 pair<string,shared_ptr<Hash>> 元素，返回搬移后的尾指针。
 // 名称：__uninitialized_move_if_noexcept_a<std::pair<std::__cxx11::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>*,std::pair<std::__cxx11::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>*,std::allocator<std::pair<std::__cxx11::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>>>
 // 地址：0x3c3094
 // 组件：libaws-cpp-sdk-core.so

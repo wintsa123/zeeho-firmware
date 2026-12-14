@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_ChangeSupicStream：处理相关业务逻辑；调用 spfileplayer::FilePlayer::FILE_ChangeSupicStream，操作全局量 LAB_000233fc，返回处理结果。
 // 名称：FILE_ChangeSupicStream
 // 地址：0x2d1e2
 // 组件：libfileplayer_service.so

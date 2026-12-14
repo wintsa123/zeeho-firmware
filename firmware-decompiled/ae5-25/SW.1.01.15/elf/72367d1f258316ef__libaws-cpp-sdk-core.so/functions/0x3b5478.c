@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::mutex::try_lock 的调用。
+// 功能：尝试锁定 unique_lock 所管理的互斥量：未关联互斥时抛错，已持锁时抛出 0x23，成功则加锁并标记持有。
 // 名称：try_lock
 // 地址：0x3b5478
 // 组件：libaws-cpp-sdk-core.so

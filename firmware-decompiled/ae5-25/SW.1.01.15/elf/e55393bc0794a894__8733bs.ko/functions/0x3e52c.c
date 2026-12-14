@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：实现 rtw_get_camid：查询、读取或获取所需数据；调用 printk、s、warn_slowpath_null、_rtw_camid_search、__aeabi_idivmod，使用字符串 "%s%sRTW: %s(%s) mac_address is NULL "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_get_camid
 // 地址：0x3e52c
 // 组件：8733bs.ko

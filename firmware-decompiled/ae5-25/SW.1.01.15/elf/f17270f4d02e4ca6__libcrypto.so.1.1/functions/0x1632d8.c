@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EVP_PKEY_free 的调用。
+// 功能：实现 X509_PUBKEY_get0：查询、读取或获取所需数据；调用 FUN_00163104、ERR_put_error、EVP_PKEY_free，使用字符串 "crypto/x509/x_pubkey.c"，根据条件分支处理，读写参数对象字段。
 // 名称：X509_PUBKEY_get0
 // 地址：0x1632d8
 // 组件：libcrypto.so.1.1

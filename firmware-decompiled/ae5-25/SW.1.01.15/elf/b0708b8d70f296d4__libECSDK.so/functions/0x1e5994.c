@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_dup、sk_num 的调用。
+// 功能：实现 X509_STORE_CTX_get1_chain：设置、写入或发送数据；调用 sk_dup、sk_num、sk_value、CRYPTO_add_lock，使用字符串 "x509_cmp.c"，根据条件分支处理，包含循环遍历。
 // 名称：X509_STORE_CTX_get1_chain
 // 地址：0x1e5994
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验 aws_array_list 结构的容量、长度、数据指针和元素大小关系。
 // 名称：FUN_004075fc
 // 地址：0x4075fc
 // 组件：libaws-cpp-sdk-core.so

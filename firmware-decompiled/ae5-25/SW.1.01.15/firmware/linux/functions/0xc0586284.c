@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kobject_create_and_add 的调用。
+// 功能：创建 class_compat 兼容类：分配包装结构并在 class 兼容 kset 下创建同名 kobject。
 // 名称：class_compat_register
 // 地址：0xc0586284
 // 组件：Linux

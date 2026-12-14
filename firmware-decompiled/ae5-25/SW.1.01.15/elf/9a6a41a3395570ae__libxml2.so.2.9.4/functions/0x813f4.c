@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlAllocOutputBuffer、xmlC14NExecute 的调用。
+// 功能：实现 xmlC14NDocDumpMemory：输出日志或调试信息；调用 FUN_0007fa30、xmlAllocOutputBuffer、FUN_0007fa6c、xmlC14NExecute、FUN_0007fcb8，使用字符串 "dumping doc to memory"，并访问全局量 LAB_00080270_1，根据条件分支处理。
 // 名称：xmlC14NDocDumpMemory
 // 地址：0x813f4
 // 组件：libxml2.so.2.9.4

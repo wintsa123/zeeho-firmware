@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_mknod、inc_nlink 的调用。
+// 功能：创建 shmem 目录：以 S_IFDIR 调用 shmem_mknod 并增加父目录连接数。
 // 名称：shmem_mkdir
 // 地址：0xc0471614
 // 组件：Linux

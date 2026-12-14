@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __uselocale、wctob 的调用。
+// 功能：实现 do_narrow：处理相关业务逻辑；调用 __uselocale、wctob，操作全局量 LAB_41cc3e7a，根据条件分支处理，包含循环遍历。
 // 名称：do_narrow
 // 地址：0x41cc3e1c
 // 组件：libstdc++.so.6.0.28

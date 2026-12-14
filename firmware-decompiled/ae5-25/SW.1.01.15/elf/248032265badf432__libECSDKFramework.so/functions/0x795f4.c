@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::resize 的调用。
+// 功能：Json::StyledStreamWriter::unindent：把缩进缓冲 this+0x10 的长度减去缩进单位长度 this+0x30。
 // 名称：unindent
 // 地址：0x795f4
 // 组件：libECSDKFramework.so

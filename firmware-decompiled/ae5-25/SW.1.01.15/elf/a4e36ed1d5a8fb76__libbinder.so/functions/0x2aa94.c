@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::readObject、android::RefBase::incStrong 的调用。
+// 功能：实现 unflatten_binder：处理相关业务逻辑；调用 android::unflatten_binder、Parcel::readObject、android::RefBase::incStrong、android::RefBase::decStrong、ProcessState::getStrongProxyForHandle，操作全局量 LAB_0002aab4，根据条件分支处理，返回处理结果。
 // 名称：unflatten_binder
 // 地址：0x2aa94
 // 组件：libbinder.so

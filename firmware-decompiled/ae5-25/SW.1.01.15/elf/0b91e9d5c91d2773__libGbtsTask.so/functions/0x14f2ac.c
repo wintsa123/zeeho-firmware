@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSbcMemMove、__android_log_print 的调用。
+// 功能：实现 polyPhaseSynthesisSB8：处理相关业务逻辑；调用 CsrSbcMemMove、ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "%s p1 or tmp16_ptr1 is null do not decode mor…"，并访问全局量 LAB_0014f750，根据条件分支处理。
 // 名称：polyPhaseSynthesisSB8
 // 地址：0x14f2ac
 // 组件：libGbtsTask.so

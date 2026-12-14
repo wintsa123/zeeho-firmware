@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 功能：实现 BleGattMgr_SetAdvertiseStart：初始化、分配或创建对象并建立所需关联；调用 is_log_enable、get_log_level、__android_log_print、memset、sprintf，使用字符串 "goc-ipc"，并访问全局量 LAB_00020180，根据条件分支处理。
 // 名称：BleGattMgr_SetAdvertiseStart
 // 地址：0x200b4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、app_get_database 的调用。
+// 功能：读取本地蓝牙名称（NVM 数据库偏移 0x24 的字符串）并复制到调用方缓冲，按缓冲长度截断并补 NUL。
 // 名称：BTSrv_getLocalBtName
 // 地址：0x34f68
 // 组件：libbt-ipc.so

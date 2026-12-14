@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 mbedtls_cipher_info_from_string：处理相关业务逻辑；调用 strcmp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：mbedtls_cipher_info_from_string
 // 地址：0x2c36c
 // 组件：libaiot.so

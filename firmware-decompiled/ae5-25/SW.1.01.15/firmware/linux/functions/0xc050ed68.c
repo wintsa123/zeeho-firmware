@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：AES 块解密：载入 16 字节输入，使用逆轮密钥执行初始轮密钥加与多轮 InvSubBytes/InvShiftRows/InvMixColumns 逆变换，输出 16 字节明文。
 // 名称：aes_decrypt
 // 地址：0xc050ed68
 // 组件：Linux

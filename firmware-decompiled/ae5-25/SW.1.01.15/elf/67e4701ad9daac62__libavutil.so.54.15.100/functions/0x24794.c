@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_md5_init、av_md5_update 的调用。
+// 功能：实现 av_md5_sum：处理相关业务逻辑；调用 av_md5_init、av_md5_update、av_md5_final。
 // 名称：av_md5_sum
 // 地址：0x24794
 // 组件：libavutil.so.54.15.100

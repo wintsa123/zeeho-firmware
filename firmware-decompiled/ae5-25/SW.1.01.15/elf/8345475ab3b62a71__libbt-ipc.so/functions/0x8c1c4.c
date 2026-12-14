@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorCopyLong、VectorShiftLeft 的调用。
+// 功能：对 16 位向量做位右移或左移：按 param_4 正负选择方向并逐元素写入目标。
 // 名称：WebRtcSpl_VectorBitShiftW16
 // 地址：0x8c1c4
 // 组件：libbt-ipc.so

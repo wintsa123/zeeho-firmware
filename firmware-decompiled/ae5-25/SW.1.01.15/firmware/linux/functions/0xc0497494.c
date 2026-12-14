@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：管道 ioctl 处理：仅支持 FIONREAD(0x541b)，加锁后遍历 pipe 的缓冲区环计算可读字节总数并通过 __put_user_4 返回用户态，其他命令返回 -EINVAL。
 // 名称：pipe_ioctl
 // 地址：0xc0497494
 // 组件：Linux

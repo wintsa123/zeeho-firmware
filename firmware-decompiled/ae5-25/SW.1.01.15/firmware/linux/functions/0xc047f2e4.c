@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、insert_vm_struct 的调用。
+// 功能：安装 special mapping 的内部实现：检查 flags 与地址，分配 VMA 并设置 vm_ops/vm_private_data/vm_pgoff，调用 insert_vm_struct 与 vm_stat_account，失败释放 VMA。
 // 名称：__install_special_mapping
 // 地址：0xc047f2e4
 // 组件：Linux

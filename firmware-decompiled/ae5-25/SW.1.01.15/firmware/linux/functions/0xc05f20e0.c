@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_fallback_governor、printk 的调用。
+// 功能：初始化 policy 的调速器：校验 governor 的 min/max 频率约束，必要时回退默认调速器，try_module_get 持有模块引用并调用其 init 回调。
 // 名称：cpufreq_init_governor
 // 地址：0xc05f20e0
 // 组件：Linux

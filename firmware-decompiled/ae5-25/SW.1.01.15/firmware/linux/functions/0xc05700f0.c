@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_UnmapMemoryEx、gckKERNEL_AttachProcessEx 的调用。
+// 功能：关闭 galcore 文件描述符：解除进程映射、对三个内核逐一 detach 并释放私有结构。
 // 名称：drv_release
 // 地址：0xc05700f0
 // 组件：Linux

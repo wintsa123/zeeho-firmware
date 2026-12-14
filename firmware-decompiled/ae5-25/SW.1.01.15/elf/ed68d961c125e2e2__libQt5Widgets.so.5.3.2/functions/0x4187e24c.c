@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_6 == 0。
+// 功能：实现 qSmartMaxSize：检查条件或比较数据并返回判断结果；调用 FUN_4187ea64，操作全局量 LAB_4187e2ca、LAB_4187e2d4，根据条件分支处理，读写参数对象字段。
 // 名称：qSmartMaxSize
 // 地址：0x4187e24c
 // 组件：libQt5Widgets.so.5.3.2

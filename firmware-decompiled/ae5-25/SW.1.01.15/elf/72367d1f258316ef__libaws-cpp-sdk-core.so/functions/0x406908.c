@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_acquire 的调用。
+// 功能：增加 S3 平台信息加载器的引用计数并返回该对象。
 // 名称：aws_s3_platform_info_loader_acquire
 // 地址：0x406908
 // 组件：libaws-cpp-sdk-core.so

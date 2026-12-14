@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d7f4ee、FUN_ram_02d9ddb8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7f4ee、FUN_ram_02d9ddb8、FUN_ram_02e6869e、FUN_ram_02db1238、FUN_ram_02d1bc02，使用字符串 "[xun]%s-%d:waitting dec done loop_counter=%d.…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02db04ba
 // 地址：0x2db04ba
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、FUN_0004ca0c、FUN_0004c9a0、ematch__create_buffer，使用字符串 "out of dynamic memory in ematch__create_buffe…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004cb00
 // 地址：0x4cb00
 // 组件：libnl-route-3.so.200.26.0

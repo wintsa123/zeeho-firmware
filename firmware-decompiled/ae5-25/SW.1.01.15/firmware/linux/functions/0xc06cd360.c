@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、__wait_on_bit 的调用。
+// 功能：慢路径等待位清除(out_of_line_wait_on_bit)：调用 bit_waitqueue 根据地址/位号取得哈希等待队列，在栈上构造 wait_bit_queue 描述(address、bit、队列节点)，再用 __wait_on_bit 以指定 action 和等待模式执行等待。
 // 名称：out_of_line_wait_on_bit
 // 地址：0xc06cd360
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_is_list_empty、printk 的调用。
+// 功能：实现 rtw_xmit_dequeue_callback：处理相关业务逻辑；调用 rtw_is_list_empty、printk、s、rtw_hal_xmit、__local_bh_enable_ip，使用字符串 "%s%sRTW: %s(%s): de-queue tx frame of macid=%…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_xmit_dequeue_callback
 // 地址：0x58af0
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的获取路径（clk_core_get_rate），调用 clk_prepare_lock、__clk_recalc_rates、clk_prepare_unlock。
+// 功能：获取时钟速率：prepare 锁内对 flags 第 6 位（flags<<0x19 符号）置位的时钟调用 __clk_recalc_rates 刷新，读取 core+0x20 的 rate；仅当没有父来源（num_parents 为 0）或已解析出 parent 时返回该速率，否则返回 0，最后解锁。
 // 名称：clk_core_get_rate
 // 地址：0xc054dfbc
 // 组件：Linux

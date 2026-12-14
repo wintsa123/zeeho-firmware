@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：弹出数组列表尾元素并清零槽位
 // 名称：FUN_0045b91c
 // 地址：0x45b91c
 // 组件：libaws-cpp-sdk-core.so

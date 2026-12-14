@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、ERR_put_error 的调用。
+// 功能：实现 CMS_SignerInfo_verify_content：检查条件或比较数据并返回判断结果；调用 EVP_MD_CTX_new、ERR_put_error、CMS_signed_get_attr_count、OBJ_nid2obj、CMS_signed_get0_data_by_OBJ，使用字符串 "crypto/cms/cms_sd.c"，并访问全局量 LAB_0009f23c，根据条件分支处理。
 // 名称：CMS_SignerInfo_verify_content
 // 地址：0x9f1c8
 // 组件：libcrypto.so.1.1

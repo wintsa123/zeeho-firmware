@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置服务端最大分片长度扩展发送值
 // 名称：s2n_config_send_max_fragment_length
 // 地址：0x4995a8
 // 组件：libaws-cpp-sdk-core.so

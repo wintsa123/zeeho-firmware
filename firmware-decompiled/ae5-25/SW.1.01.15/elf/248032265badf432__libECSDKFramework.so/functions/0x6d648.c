@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::Value、decodeNumber 的调用。
+// 功能：Json::Reader::decodeNumber（单参数重载），解码数字并写回当前 Value。
 // 名称：decodeNumber
 // 地址：0x6d648
 // 组件：libECSDKFramework.so

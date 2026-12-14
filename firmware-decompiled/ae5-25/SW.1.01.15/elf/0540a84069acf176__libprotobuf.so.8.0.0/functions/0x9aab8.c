@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 Add：设置、写入或发送数据；调用 block、google::protobuf::compiler::SourceLocationTable::Add、operator_new、_M_get_insert_unique_pos、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_0009ab9e、LAB_0009abc2，根据条件分支处理，包含循环遍历。
 // 名称：Add
 // 地址：0x9aab8
 // 组件：libprotobuf.so.8.0.0

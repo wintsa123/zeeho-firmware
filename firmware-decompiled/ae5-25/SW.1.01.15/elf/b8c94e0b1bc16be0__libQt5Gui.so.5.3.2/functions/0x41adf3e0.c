@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::processEvents、QWindowSystemInterface::flushWindowSystemEvents 的调用。
+// 功能：实现 sync：执行同步、等待或加解锁操作；调用 QGuiApplication::sync、QCoreApplication::processEvents、QWindowSystemInterface::flushWindowSystemEvents，根据条件分支处理，返回处理结果。
 // 名称：sync
 // 地址：0x41adf3e0
 // 组件：libQt5Gui.so.5.3.2

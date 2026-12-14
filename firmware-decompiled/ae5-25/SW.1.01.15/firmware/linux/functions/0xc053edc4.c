@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kfree 的调用。
+// 功能：递归销毁 assoc_array 子树：区分叶节点与内部节点，释放节点内存并处理叶子对象，结构异常时 software_udf 触发 BUG。
 // 名称：assoc_array_destroy_subtree.part.0
 // 地址：0xc053edc4
 // 组件：Linux

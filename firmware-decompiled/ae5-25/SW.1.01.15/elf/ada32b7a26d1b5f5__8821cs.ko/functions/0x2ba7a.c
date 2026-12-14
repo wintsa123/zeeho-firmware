@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、rtw_get_stainfo 的调用。
+// 功能：实现 OnAction_vht：处理相关业务逻辑；调用 _rtw_memcmp、rtw_get_stainfo、rtw_process_vht_op_mode_notify，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：OnAction_vht
 // 地址：0x2ba7a
 // 组件：8821cs.ko

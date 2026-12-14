@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_sm_retry_authentication_event 的调用。
+// 功能：实现 dm_sm_hci_auth_failure：处理相关业务逻辑；调用 dm_acl_find_by_handle、dm_sm_retry_authentication_event、timer_start、FUN_00264e04、__stack_chk_fail，操作全局量 DAT_000f4240、DAT_00264ee5，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_hci_auth_failure
 // 地址：0x265a7c
 // 组件：libGbtsTask.so

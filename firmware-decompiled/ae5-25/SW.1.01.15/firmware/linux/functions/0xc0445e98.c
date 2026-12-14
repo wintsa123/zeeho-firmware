@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_kernel_time64 的调用。
+// 功能：读取 CLOCK_REALTIME_COARSE 粗粒度实时时间并转换为 timespec
 // 名称：posix_get_realtime_coarse
 // 地址：0xc0445e98
 // 组件：Linux

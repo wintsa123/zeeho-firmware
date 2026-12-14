@@ -9,7 +9,7 @@
     "external": 19,
     "entries": 66,
     "functions": 47,
-    "unconfirmed": 10,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -330,9 +330,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10990.c",
-      "sha256": "dcface7c00192bbec37afcb8188f68624de32438e04fb06c81855726558b111e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d183c06744d89653c6f6044f09aea96d426ee6767b0284497f7f36ea4c530baf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts；使用字符串 \"[Bt_Stack][bt_uart]BT UART set baudrate to 11…\"；按多分支选择处理路径"
     },
     {
       "address": "0x10a58",
@@ -340,9 +341,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a58.c",
-      "sha256": "652ea6010bf9483974e4cb3a896322312e2198bd1eeedbbefbc4f7124c215159",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a34c0aee480e50cf864fa9878fb551687f5953f20efa91974e8a0ce8e4cb73a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010990、tcgetattr、logsystem_get_level、puts、tcflush；使用字符串 \"[Bt_Stack][bt_uart]can not get standard input…\"；并访问全局量 LAB_00010aac"
     },
     {
       "address": "0x10b78",
@@ -377,9 +379,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b84.c",
-      "sha256": "18e3f6010cb460fd97b298fa85f74acdaa64f9b55684695c0656e849c4344980",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c66915e50c716501a7eb8d7f0d5bb828858755595c58addabaedf8285c7e446f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010990、sprintf、logsystem_get_level、printf、open64；使用字符串 \"/dev/ttyS%d\"；并访问全局量 LAB_00010c38"
     },
     {
       "address": "0x10d64",
@@ -396,9 +399,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d68.c",
-      "sha256": "e14d48f1a7b4966187e4ec5372100cedd00fefdf1d358b6fb02c90f74804fcf1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c97dabc1875ce7f286545e0f6fb08583c28726b8d04eb0f89b25302948f82e3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts、printf；使用字符串 \"[Bt_Stack][bt_transport]queue is empty,can no…\"；并访问全局量 DAT_00022084"
     },
     {
       "address": "0x10dbc",
@@ -406,9 +410,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10dbc.c",
-      "sha256": "5276be6b8fd0f2c32fdb8cd8b0e9087391752b91f14728bf09853d8092b49b10",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e47772933677e73f6f162a8fd85ad4bbacb6e9048e87e7ffefaf29d0333e529d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00022084；包含循环遍历"
     },
     {
       "address": "0x10dd0",
@@ -416,9 +421,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10dd0.c",
-      "sha256": "c0e17e4e0f845ccef36f5191c4146466917025138898bb9682d8acc74be1ee7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1746c154c6a23c048134e95e26ed612931e58420443223ba8a97c0be79cdb8d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、printf、BtUart_devInit、BT_GL_Malloc、puts；使用字符串 \"[Bt_Stack][bt_transport]%s:%d \"；并访问全局量 DAT_00022080"
     },
     {
       "address": "0x10ee8",
@@ -426,9 +432,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ee8.c",
-      "sha256": "23cb17d36b7ab976b6b36bf7fc068e09e753aa447787c0867a2309bb697539e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ea1bc9b82aba37da722753d993d9904f522e643bcaadd36b3de153088dcb656",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010d68、logsystem_get_level、printf、BtUart_read、puts；使用字符串 \"[Bt_Stack][bt_transport]%s Fail,handle is not…\"；根据条件分支处理"
     },
     {
       "address": "0x10f50",
@@ -436,9 +443,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10f50.c",
-      "sha256": "58b0876142fe0db928f9e2da2d9adbe0980b083d2e08c2556d4a5b7439899b0d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4de948f7131d044eb6e45d9bfed6078c5995e8096fecaa3f60c54734f53a2c55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010d68、logsystem_get_level、printf、BtUart_write、puts；使用字符串 \"[Bt_Stack][bt_transport]%s Fail,handle is not…\"；根据条件分支处理"
     },
     {
       "address": "0x10fbc",
@@ -446,9 +454,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fbc.c",
-      "sha256": "040c920a0cc4cc689f289a52a6cc69823aebf9d27b9fa10299d53aeada5c279f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b9e5ef715d8ac785e26931294adc3f9491fceea3a2573b46edacbc8b0187e76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010d68、logsystem_get_level、printf、BtUart_setBaudRate、puts；使用字符串 \"[Bt_Stack][bt_transport]%s Fail,handle is not…\"；根据条件分支处理"
     },
     {
       "address": "0x11040",
@@ -456,9 +465,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11040.c",
-      "sha256": "f3ebedaf49ac740f5f5c0c9e8996ad47bad6fc26c735d97e00b2cff67b7a985a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb3dcd280f033acbaf90ddf1d8e3d376a425348c25786997e9eafb37f9454678",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00010d68、logsystem_get_level、printf、BtUart_devDeInit、puts；使用字符串 \"[Bt_Stack][bt_transport]%s:%d handle=%d \"；并访问全局量 DAT_00022084"
     },
     {
       "address": "0x11160",

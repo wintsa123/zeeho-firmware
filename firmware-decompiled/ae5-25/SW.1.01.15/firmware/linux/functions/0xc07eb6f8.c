@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncmp 的调用。
+// 功能：注册早期平台驱动：初始化其链表节点，若提供参数串则按 class_str 前缀匹配并解析可选 .id 与逗号后的参数，写入驱动的 id 与名称缓冲区。
 // 名称：early_platform_driver_register
 // 地址：0xc07eb6f8
 // 组件：Linux

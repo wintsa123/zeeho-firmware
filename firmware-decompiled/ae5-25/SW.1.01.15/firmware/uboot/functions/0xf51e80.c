@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_00f999e0 与掩码 0x20000 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f4a594、FUN_00f4ac30、FUN_00f4aa24、FUN_00f4fc24、FUN_00f19ce4，使用字符串 "yaffs: Object %d chunk_id %d NAND mismatch ch…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00f51e80
 // 地址：0xf51e80
 // 组件：U-Boot

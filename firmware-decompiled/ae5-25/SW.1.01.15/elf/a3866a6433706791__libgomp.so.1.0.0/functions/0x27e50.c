@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_000258e4、FUN_00025a80，操作全局量 LAB_00027e72，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00027e50
 // 地址：0x27e50
 // 组件：libgomp.so.1.0.0

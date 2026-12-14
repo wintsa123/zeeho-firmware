@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OI_BITSTREAM_ReadInit、OI_BITSTREAM_ReadUINT4Aligned 的调用。
+// 功能：读取 SBC 帧的 scale factor：按声道模式、联合立体声和 blocks×subbands 从位流读取 4/2/1 位缩放因子并存入上下文。
 // 名称：OI_SBC_ReadScalefactors
 // 地址：0x7d568
 // 组件：libbt-ipc.so

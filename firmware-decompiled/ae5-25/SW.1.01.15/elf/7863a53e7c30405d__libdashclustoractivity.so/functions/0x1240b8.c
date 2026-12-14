@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QByteArray::QByteArray 的调用。
+// 功能：CallInfo::CallPhone：蓝牙地址实例、号码字符串均有效且 this+0xac 非空时，打印地址 HEX 与号码调试日志，并调用 Api_BtPhone::api_btphone_dial(保存的地址, 号码) 拨号。
 // 名称：CallPhone
 // 地址：0x1240b8
 // 组件：libdashclustoractivity.so

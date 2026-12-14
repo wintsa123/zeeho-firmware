@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clone_mnt 的调用。
+// 功能：克隆内部挂载：以标志 0x10 调用 clone_mnt 复制给定 vfsmount 对应的 mount，成功则给新 mount 置 MNT_INTERNAL(0x4000) 位并返回其 vfsmount 指针，失败返回错误码
 // 名称：mnt_clone_internal
 // 地址：0xc04a639c
 // 组件：Linux

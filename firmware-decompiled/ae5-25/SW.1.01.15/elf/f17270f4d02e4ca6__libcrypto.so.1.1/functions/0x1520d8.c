@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_INTEGER_to_BN、BN_bn2hex 的调用。
+// 功能：实现 TS_ASN1_INTEGER_print_bio：输出日志或调试信息；调用 ASN1_INTEGER_to_BN、BN_bn2hex、BIO_write、strlen、CRYPTO_free，使用字符串 "0x"，根据条件分支处理，返回处理结果。
 // 名称：TS_ASN1_INTEGER_print_bio
 // 地址：0x1520d8
 // 组件：libcrypto.so.1.1

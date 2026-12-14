@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 charFormat、QTextFormat::clearProperty 的调用。
+// 功能：实现 insertText：设置、写入或发送数据；调用 QTextCursor::insertText、charFormat、QTextFormat::clearProperty、QTextFormat::~QTextFormat，返回处理结果。
 // 名称：insertText
 // 地址：0x41b3e076
 // 组件：libQt5Gui.so.5.3.2

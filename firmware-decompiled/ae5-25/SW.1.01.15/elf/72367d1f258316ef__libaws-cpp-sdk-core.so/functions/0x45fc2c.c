@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：交换两个链表的全部节点
 // 名称：FUN_0045fc2c
 // 地址：0x45fc2c
 // 组件：libaws-cpp-sdk-core.so

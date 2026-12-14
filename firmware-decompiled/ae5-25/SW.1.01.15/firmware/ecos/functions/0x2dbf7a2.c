@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_2 偏移 0x44 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02dc70dc、FUN_ram_02dbf4f4、FUN_ram_02db2476、FUN_ram_02d1bb36、FUN_ram_02da39b6，使用字符串 "****Close File "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dbf7a2
 // 地址：0x2dbf7a2
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_high_res_clock_get_ticks 的调用。
+// 功能：登记事件循环 tick 结束时间并更新负载统计
 // 名称：aws_event_loop_register_tick_end
 // 地址：0x458b7c
 // 组件：libaws-cpp-sdk-core.so

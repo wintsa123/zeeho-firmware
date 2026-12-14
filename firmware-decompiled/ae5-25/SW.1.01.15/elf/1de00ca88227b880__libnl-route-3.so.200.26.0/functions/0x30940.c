@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 rtnl_link_bridge_str2flags：处理相关业务逻辑；操作全局量 LAB_0002519c、DAT_0006eeb8。
 // 名称：rtnl_link_bridge_str2flags
 // 地址：0x30940
 // 组件：libnl-route-3.so.200.26.0

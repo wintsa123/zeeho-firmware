@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothServerToApplicationEventHandler::getInstance 的调用。
+// 功能：实现 establishCallback：处理相关业务逻辑；调用 spbt::BlueTooth::establishCallback、BlueToothServerToApplicationEventHandler::getInstance、BlueToothServerToApplicationEventHandler::establishCallback，返回处理结果。
 // 名称：establishCallback
 // 地址：0x3c240
 // 组件：libbluetooth_service.so

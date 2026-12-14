@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000db6b0、FUN_000204c8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000db6b0、FUN_000204c8、FUN_000dd4ac、FUN_000dd594、FUN_000dab6c，使用字符串 "nl80211: Subscribe to mgmt frames with non-AP…"，并访问全局量 LAB_000dd800，根据条件分支处理。
 // 名称：FUN_000dd7ca
 // 地址：0xdd7ca
 // 组件：wpa_supplicant

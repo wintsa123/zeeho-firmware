@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_imodule_get_value、NCONF_get_section 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CONF_imodule_get_value、NCONF_get_section、OPENSSL_sk_num、ERR_put_error、ERR_add_error_data，使用字符串 "crypto/conf/conf_ssl.c"，并访问全局量 LAB_000a3100，根据条件分支处理。
 // 名称：FUN_000a2fe0
 // 地址：0xa2fe0
 // 组件：libcrypto.so.1.1

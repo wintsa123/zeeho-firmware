@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_rf_reg 的调用。
+// 功能：实现 phydm_set_power_trim_offset_8814b：设置、写入或发送数据；调用 odm_set_rf_reg，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：phydm_set_power_trim_offset_8814b
 // 地址：0xf4b68
 // 组件：8821cs.ko

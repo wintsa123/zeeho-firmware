@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的插入路径（__tty_insert_flip_char），调用 __tty_buffer_request_room。
+// 功能：向 flip buffer 写入单个字符及其 flag：申请 1 字节空间，写数据与标志，更新 used 计数
 // 名称：__tty_insert_flip_char
 // 地址：0xc05583c0
 // 组件：Linux

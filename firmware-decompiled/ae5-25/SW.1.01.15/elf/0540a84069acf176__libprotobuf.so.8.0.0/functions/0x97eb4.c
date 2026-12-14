@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ByteCount：检查条件或比较数据并返回判断结果；调用 google::protobuf::io::FileOutputStream::ByteCount，操作全局量 LAB_00053864，返回处理结果。
 // 名称：ByteCount
 // 地址：0x97eb4
 // 组件：libprotobuf.so.8.0.0

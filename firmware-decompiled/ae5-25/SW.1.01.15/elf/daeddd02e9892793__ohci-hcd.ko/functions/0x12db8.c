@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、msleep 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 block、DataSynchronizationBarrier、msleep、dev_err、init_timer_key，使用字符串 "USB HC takeover failed! (BIOS/SMM bug) "，并访问全局量 DAT_00017478，根据条件分支处理。
 // 名称：FUN_00012db8
 // 地址：0x12db8
 // 组件：ohci-hcd.ko

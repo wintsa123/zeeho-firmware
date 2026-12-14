@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BtRemoveBond::getInstance、BtRemoveBond::isBtBondedRemoving 的调用。
+// 功能：实现 btSrv_getBondedDevicesNum：查询、读取或获取所需数据；调用 spbt::BlueTooth::btSrv_getBondedDevicesNum、BtRemoveBond::getInstance、BtRemoveBond::isBtBondedRemoving、__android_log_print、BTSrv_getBondedDevicesNum，使用字符串 "BlueToothImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：btSrv_getBondedDevicesNum
 // 地址：0x3b520
 // 组件：libbluetooth_service.so

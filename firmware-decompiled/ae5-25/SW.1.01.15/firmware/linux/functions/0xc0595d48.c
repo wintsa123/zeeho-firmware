@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的获取路径（scsi_host_get），调用 get_device。
+// 功能：增加 SCSI host 设备引用计数。
 // 名称：scsi_host_get
 // 地址：0xc0595d48
 // 组件：Linux

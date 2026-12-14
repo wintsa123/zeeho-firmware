@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的调度路径（tty_schedule_flip），调用 queue_work_on。
+// 功能：调度 flip buffer 处理（旧兼容接口）：同 tty_flip_buffer_push 更新指针并排队 flush_to_ldisc 工作
 // 名称：tty_schedule_flip
 // 地址：0xc055807c
 // 组件：Linux

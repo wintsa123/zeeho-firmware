@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::DateTime::Now、Utils::Logging::GetLogSystem 的调用。
+// 功能：递增上下文的尝试/重试计数、记录当前时间戳并写入监控上下文
 // 名称：OnRequestRetry
 // 地址：0x335ec0
 // 组件：libaws-cpp-sdk-core.so

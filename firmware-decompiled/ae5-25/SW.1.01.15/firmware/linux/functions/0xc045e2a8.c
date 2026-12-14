@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：更新任务的 CPU 运行积分：读取 task->acct_timexpd 等字段，按 1/HZ 的 tick 增量与当前时间累积到 utime/stime 缩放统计，避免频繁更新。
 // 名称：__acct_update_integrals
 // 地址：0xc045e2a8
 // 组件：Linux

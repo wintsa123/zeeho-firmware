@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、printk 的调用。
+// 功能：实现 rtw_inetaddr_notifier_call：处理相关业务逻辑；调用 FUN_0006831e、_rtw_memcpy、printk、_rtw_memset，使用字符串 "%s%sRTW: %s[%s]: up IP: %pI4 "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_inetaddr_notifier_call
 // 地址：0x68924
 // 组件：8733bs.ko

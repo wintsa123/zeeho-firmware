@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_adjacent_dev_remove 的调用。
+// 功能：解除两台设备之间的单向邻接记录：从双方的 upper/lower 邻接链表中分别移除对应项，调用 __netdev_adjacent_dev_remove 释放记录。
 // 名称：__netdev_adjacent_dev_unlink
 // 地址：0xc0625eec
 // 组件：Linux

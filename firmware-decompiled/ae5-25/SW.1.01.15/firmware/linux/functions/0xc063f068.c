@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：将 qdisc 插入设备散列表（核心实现）：要求 RTNL 锁，按 handle 乘法哈希得到桶号，把 qdisc 的 hash 节点头插入该桶并更新相邻节点的 pprev 指针。
 // 名称：qdisc_hash_add.part.0
 // 地址：0xc063f068
 // 组件：Linux

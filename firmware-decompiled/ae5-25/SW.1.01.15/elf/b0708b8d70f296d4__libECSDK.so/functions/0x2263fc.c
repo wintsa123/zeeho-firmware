@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cms_content_bio、ERR_put_error 的调用。
+// 功能：实现 CMS_dataInit：初始化、分配或创建对象并建立所需关联；调用 cms_content_bio、ERR_put_error、OBJ_obj2nid、cms_SignedData_init_bio、cms_EnvelopedData_init_bio，使用字符串 "cms_lib.c"，按多分支选择处理路径，返回处理结果。
 // 名称：CMS_dataInit
 // 地址：0x2263fc
 // 组件：libECSDK.so

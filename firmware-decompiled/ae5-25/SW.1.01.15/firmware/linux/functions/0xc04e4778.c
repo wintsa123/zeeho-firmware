@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：写页请求完成收尾：从 inode 写回请求链表摘除该请求，递减全局和 bdi 的写回页计数并调用 wb_writeout_inc 更新统计。
 // 名称：fuse_writepage_finish.constprop.0
 // 地址：0xc04e4778
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、_mxml_strdupf 的调用。
+// 功能：实现 mxmlSetCDATA：设置、写入或发送数据；调用 strncmp、free、_mxml_strdupf，使用字符串 "![CDATA["，根据条件分支处理，读写参数对象字段。
 // 名称：mxmlSetCDATA
 // 地址：0x14d9c
 // 组件：libmxml.so.1.6

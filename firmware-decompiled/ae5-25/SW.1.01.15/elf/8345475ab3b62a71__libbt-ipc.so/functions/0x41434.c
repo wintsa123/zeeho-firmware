@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、MessageCancel 的调用。
+// 功能：停止蓝牙看门狗：取消 6 号看门狗消息并清零相关计数。
 // 名称：app_stop_watchdog
 // 地址：0x41434
 // 组件：libbt-ipc.so

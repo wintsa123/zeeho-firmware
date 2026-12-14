@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表服务 dashclustor_init_ipcmodule 中可见建立信号连接，间接调用目标待核。
+// 功能：获取 IpcModule 单例存入 this+0x4e4/+0x4e8，并连接 m_signal_triggermatch(uint8_t) 到 dashclustorModule_triBleAddrMatch(uint8_t)。
 // 名称：dashclustor_init_ipcmodule
 // 地址：0x28244
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、numpunct，操作全局量 PTR_FUN_41cc180c_1_41d64c20，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41cc180c
 // 地址：0x41cc180c
 // 组件：libstdc++.so.6.0.28

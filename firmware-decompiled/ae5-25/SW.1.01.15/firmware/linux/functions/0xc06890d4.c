@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__ip_route_output_key_hash 的调用。
+// 功能：获取到目的地址的源地址：查输出路由并读saddr写回，最后dst_release释放。
 // 名称：xfrm4_get_saddr
 // 地址：0xc06890d4
 // 组件：Linux

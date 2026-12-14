@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_Resample8khzTo48khz 的调用。
+// 功能：把 8 kHz 语音重采样为 48 kHz，并在 20 ms（0xa0 样本）时处理第二段。
 // 名称：lib_resample_pcm_8_to_48
 // 地址：0x91c90
 // 组件：libbt-ipc.so

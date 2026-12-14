@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、timer_cancel 的调用。
+// 功能：实现 FLOW_Setup：处理相关业务逻辑；调用 CsrPmemAlloc、memset、timer_cancel、FLOW_Free、FUN_00276a6c，使用字符串 "izeof"，并访问全局量 LAB_00278124，根据条件分支处理。
 // 名称：FLOW_Setup
 // 地址：0x277f98
 // 组件：libGbtsTask.so

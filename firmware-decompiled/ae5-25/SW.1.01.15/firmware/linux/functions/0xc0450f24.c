@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、refill_pi_state_cache_part_0 的调用。
+// 功能：执行 PI futex 加锁：准备超时 sleeper，循环获取 futex_key、尝试原子加锁，失败则把等待项插入优先级等待队列并睡眠，醒来后修复 owner 并返回错误码。
 // 名称：futex_lock_pi
 // 地址：0xc0450f24
 // 组件：Linux

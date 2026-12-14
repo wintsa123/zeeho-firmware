@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：设置请求方法：校验为请求对象，HTTP/1.1 写入内部字符串槽，HTTP/2 写入 :method 伪首部；协议未知返回 0x25，请求字段缺失返回 0x26
 // 名称：aws_http_message_set_request_method
 // 地址：0x44ef50
 // 组件：libaws-cpp-sdk-core.so

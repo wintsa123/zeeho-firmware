@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 amsdu_to_msdu、rtw_free_recvframe 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 amsdu_to_msdu、rtw_free_recvframe、rtw_recv_llc_parse、wlanhdr_to_ethhdr、rtw_ap_rx_msdu_act_check，操作全局量 LAB_0004c532，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004c438
 // 地址：0x4c438
 // 组件：8821cs.ko

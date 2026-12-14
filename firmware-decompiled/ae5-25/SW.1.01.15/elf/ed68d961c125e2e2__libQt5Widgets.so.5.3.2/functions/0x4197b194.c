@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsViewPrivate::storeMouseEvent、mapToScene 的调用。
+// 功能：实现 mouseDoubleClickEvent：处理相关业务逻辑；调用 QGraphicsView::mouseDoubleClickEvent、FUN_4186e0fe、QGraphicsViewPrivate::storeMouseEvent、FUN_4187399e、mapToScene，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mouseDoubleClickEvent
 // 地址：0x4197b194
 // 组件：libQt5Widgets.so.5.3.2

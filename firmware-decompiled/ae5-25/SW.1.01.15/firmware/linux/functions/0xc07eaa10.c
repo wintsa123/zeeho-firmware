@@ -1,4 +1,4 @@
-// 功能：功能未能确认；控制台的映射路径（console_map_init），调用 vc_cons_allocated、con_set_default_unimap。
+// 功能：初始化控制台默认 Unicode 映射：遍历前 63 个虚拟控制台，对已分配且默认 Unicode 映射为空的控制台调用 con_set_default_unimap。
 // 名称：console_map_init
 // 地址：0xc07eaa10
 // 组件：Linux

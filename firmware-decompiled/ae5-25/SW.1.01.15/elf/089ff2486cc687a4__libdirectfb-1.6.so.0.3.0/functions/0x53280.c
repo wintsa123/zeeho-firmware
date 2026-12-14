@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_region_lock、dfb_layer_region_unlock 的调用。
+// 功能：实现 dfb_layer_region_deactivate：处理相关业务逻辑；调用 dfb_layer_region_lock、dfb_layer_region_unlock、FUN_00052d0c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dfb_layer_region_deactivate
 // 地址：0x53280
 // 组件：libdirectfb-1.6.so.0.3.0

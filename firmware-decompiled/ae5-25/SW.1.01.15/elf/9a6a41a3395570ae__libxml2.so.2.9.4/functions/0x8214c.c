@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError、__xmlBufferAllocScheme 的调用。
+// 功能：实现 xmlBufCreateSize：初始化、分配或创建对象并建立所需关联；调用 __xmlSimpleError、__xmlBufferAllocScheme、FUN_00081f7c，使用字符串 "creating buffer"，并访问全局量 LAB_00082180，根据条件分支处理。
 // 名称：xmlBufCreateSize
 // 地址：0x8214c
 // 组件：libxml2.so.2.9.4

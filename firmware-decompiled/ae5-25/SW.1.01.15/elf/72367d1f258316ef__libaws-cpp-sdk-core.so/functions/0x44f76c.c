@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回 HTTP 消息的可变头集合指针
 // 名称：aws_http_message_get_headers
 // 地址：0x44f76c
 // 组件：libaws-cpp-sdk-core.so

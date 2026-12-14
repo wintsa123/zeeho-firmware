@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_hwreg、rtw_halmac_poweron 的调用。
+// 功能：实现 rtl8821c_power_on：处理相关业务逻辑；调用 rtw_hal_get_hwreg、rtw_halmac_poweron、rtw_hal_set_hwreg、printk、warn_slowpath_null，使用字符串 "%s%sRTW: ERROR %s: Power ON Fail!! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8821c_power_on
 // 地址：0xaf572
 // 组件：8821cs.ko

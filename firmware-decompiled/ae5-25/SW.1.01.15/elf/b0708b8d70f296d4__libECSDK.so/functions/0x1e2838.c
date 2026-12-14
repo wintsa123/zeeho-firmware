@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_file、BIO_new 的调用。
+// 功能：实现 PEM_ASN1_write：设置、写入或发送数据；调用 BIO_s_file、BIO_new、ERR_put_error、BIO_ctrl、PEM_ASN1_write_bio，使用字符串 "pem_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：PEM_ASN1_write
 // 地址：0x1e2838
 // 组件：libECSDK.so

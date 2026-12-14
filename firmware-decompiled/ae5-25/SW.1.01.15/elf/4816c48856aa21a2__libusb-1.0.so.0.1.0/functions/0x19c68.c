@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_unref_device、realloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_00013230、FUN_00012d88、libusb_unref_device、d、FUN_00012f7c，使用字符串 "linux_enumerate_device"，并访问全局量 LAB_00019d34，根据条件分支处理。
 // 名称：FUN_00019c68
 // 地址：0x19c68
 // 组件：libusb-1.0.so.0.1.0

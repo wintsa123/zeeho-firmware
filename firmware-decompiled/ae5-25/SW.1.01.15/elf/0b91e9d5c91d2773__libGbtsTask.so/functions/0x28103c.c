@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkMallocCreate、CsrPanic 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrMblkMallocCreate、CsrPanic、rfc_create_uih_header、rfc_calc_crbit、write_uints，使用字符串 "BLUESTACK_PANIC"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0028103c
 // 地址：0x28103c
 // 组件：libGbtsTask.so

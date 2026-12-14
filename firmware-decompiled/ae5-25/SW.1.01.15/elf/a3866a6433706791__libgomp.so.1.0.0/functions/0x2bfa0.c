@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、acc_update_self 的调用。
+// 功能：实现 GOACC_update：设置、写入或发送数据；调用 FUN_0002cf8c、coprocessor_movefromRt、FUN_0002b890、acc_update_self、acc_update_device，使用字符串 ">>>> GOACC_update UNHANDLED kind 0x%.2x"，并访问全局量 LAB_0002c04c，按多分支选择处理路径。
 // 名称：GOACC_update
 // 地址：0x2bfa0
 // 组件：libgomp.so.1.0.0

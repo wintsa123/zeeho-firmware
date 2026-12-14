@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2i_ASN1_INTEGER、ERR_put_error 的调用。
+// 功能：实现 SXNET_add_id_asc：设置、写入或发送数据；调用 s2i_ASN1_INTEGER、ERR_put_error、strlen、SXNET_new、ASN1_INTEGER_set，使用字符串 "v3_sxnet.c"，并访问全局量 LAB_001ec5f4，根据条件分支处理。
 // 名称：SXNET_add_id_asc
 // 地址：0x1ec660
 // 组件：libECSDK.so

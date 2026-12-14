@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：写特征客户端配置描述符(CCC)：校验特征属性是否支持通知/指示，保存描述符起止句柄并写入 16 位配置值，置状态 0x23 驱动写请求。
 // 名称：gatt_client_write_client_characteristic_configuration
 // 地址：0x74b40
 // 组件：libbt-ipc.so

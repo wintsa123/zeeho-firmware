@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send、__errno_location 的调用。
+// 功能：实现 send_：设置、写入或发送数据；调用 send、__errno_location、ecLog、socket、strerror，使用字符串 "[%s]send: socket(%s:%d) interrupted"，并访问全局量 DAT_0029ecec，根据条件分支处理。
 // 名称：send_
 // 地址：0x171dc8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、DeviceListItemData::DeviceListItemData 的调用。
+// 功能：添加 Wi-Fi 网络项：构造 DeviceListItemData 并追加到模型（两字符串参数重载）。
 // 名称：AddDevice
 // 地址：0x159c20
 // 组件：libdashclustoractivity.so

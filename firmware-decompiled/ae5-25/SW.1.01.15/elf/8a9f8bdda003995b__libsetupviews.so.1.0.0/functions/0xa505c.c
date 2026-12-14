@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BalanceAdjustArea::valueChangeSig、BalanceAdjustArea::saveDataSig 的调用。
+// 功能：BalanceAdjustArea 信号分发器：信号 0 发 valueChangeSig(int,int)，信号 1 发 saveDataSig()；元方法清理两种连接。
 // 名称：FUN_000a505c
 // 地址：0xa505c
 // 组件：libsetupviews.so.1.0.0

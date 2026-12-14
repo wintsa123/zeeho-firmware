@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_comp 的调用。
+// 功能：map<string,uint>::key_comp：转调红黑树 key_comp 返回键比较器对象。
 // 名称：key_comp
 // 地址：0xc5fdc
 // 组件：libtesting-resources.so

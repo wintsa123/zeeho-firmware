@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、strlen 的调用。
+// 功能：实现 xmlNanoFTPDele：处理相关业务逻辑；调用 snprintf、strlen、send、__xmlIOErr、FUN_00068834，使用字符串 "DELE %s\r "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNanoFTPDele
 // 地址：0x69404
 // 组件：libxml2.so.2.7.8

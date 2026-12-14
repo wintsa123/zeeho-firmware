@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__cleancache_get_page 的调用。
+// 功能：从 NAND 读入一页：优先尝试 cleancache，未命中则持全局锁调用 yaffs_file_rd 按页偏移读取对象数据，成功后置 page uptodate，失败清 uptodate 置错误标志，最后 flush_dcache_page。
 // 名称：yaffs_readpage_nolock
 // 地址：0xc04eee78
 // 组件：Linux

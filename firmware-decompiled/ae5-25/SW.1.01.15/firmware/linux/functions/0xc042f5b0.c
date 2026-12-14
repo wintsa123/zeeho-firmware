@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_sysfs_param、free_module_param_attrs 的调用。
+// 功能：为模块建立参数 sysfs 组：遍历模块参数调用 add_sysfs_param 构造属性，注册 sysfs_group，失败时释放已建属性。
 // 名称：module_param_sysfs_setup
 // 地址：0xc042f5b0
 // 组件：Linux

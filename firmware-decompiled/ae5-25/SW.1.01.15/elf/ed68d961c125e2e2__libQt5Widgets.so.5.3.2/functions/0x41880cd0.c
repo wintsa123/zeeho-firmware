@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLocale::QLocale 的调用。
+// 功能：实现 locale：处理相关业务逻辑；调用 QWidget::locale、QLocale::QLocale，返回处理结果。
 // 名称：locale
 // 地址：0x41880cd0
 // 组件：libQt5Widgets.so.5.3.2

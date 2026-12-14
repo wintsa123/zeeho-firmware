@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genlmsg_put、tcp_metrics_fill_info 的调用。
+// 功能：netlink dump 遍历 tcp_metrics：逐条生成通用 netlink 头并填充度量信息，空间不足时调整消息长度并继续。
 // 名称：tcp_metrics_nl_dump
 // 地址：0xc066ee84
 // 组件：Linux

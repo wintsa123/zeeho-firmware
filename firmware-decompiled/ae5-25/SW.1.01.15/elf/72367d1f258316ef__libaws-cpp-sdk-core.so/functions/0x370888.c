@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：读取 Web Identity token 文件并调用 STS AssumeRoleWithWebIdentity 交换临时凭据，解析结果写入缓存；失败时记录 token 文件或 STS 错误。
 // 名称：Reload
 // 地址：0x370888
 // 组件：libaws-cpp-sdk-core.so

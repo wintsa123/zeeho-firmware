@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00012998、memset、FUN_00012ff0、fwrite、FUN_00013638，使用字符串 "[AST][INF]Found no ID3V2 header, treat as raw…"，并访问全局量 PTR_FUN_00012e44_1_00027df4，根据条件分支处理。
 // 名称：FUN_0001368c
 // 地址：0x1368c
 // 组件：as_spaudiotrack

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_count_free_clusters 的调用。
+// 功能：填写 FAT statfs：调用 fat_count_free_clusters 统计空闲簇并换算块数、总块数和文件节点上限。
 // 名称：fat_statfs
 // 地址：0xc04da1a8
 // 组件：Linux

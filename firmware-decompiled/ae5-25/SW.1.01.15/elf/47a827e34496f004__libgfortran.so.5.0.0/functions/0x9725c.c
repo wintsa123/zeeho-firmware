@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000971e8、FUN_00097cbc。
+// 功能：实现 _gfortran_st_read_done：查询、读取或获取所需数据；调用 FUN_000971e8、FUN_00097cbc、FUN_0009d024、FUN_0009d0c0，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_st_read_done
 // 地址：0x9725c
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestInfo::should_run、TestInfo::result 的调用。
+// 功能：判断指定索引测试是否应运行且失败。
 // 名称：TestFailed
 // 地址：0xbb200
 // 组件：libtesting-resources.so

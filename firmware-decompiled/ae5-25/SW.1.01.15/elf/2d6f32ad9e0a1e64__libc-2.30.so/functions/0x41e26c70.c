@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、passwd2des 的调用。
+// 功能：实现 xdecrypt：处理相关业务逻辑；调用 strlen、malloc、FUN_41e26b20、passwd2des、cbc_crypt，使用字符串 "0123456789abcdef"，根据条件分支处理，包含循环遍历。
 // 名称：xdecrypt
 // 地址：0x41e26c70
 // 组件：libc-2.30.so

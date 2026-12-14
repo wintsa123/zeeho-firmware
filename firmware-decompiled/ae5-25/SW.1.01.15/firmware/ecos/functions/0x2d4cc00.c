@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 local_28 分派处理分支。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_ram_02d55bae、FUN_ram_02d55be6、FUN_ram_02e6869e、s、FUN_ram_02e45098，使用字符串 "_pAspectRatio_in_SPRM = %d, _pDisplayMode_in_…"，并访问全局量 LAB_ram_02d4cd08，按多分支选择处理路径。
 // 名称：FUN_ram_02d4cc00
 // 地址：0x2d4cc00
 // 组件：eCos

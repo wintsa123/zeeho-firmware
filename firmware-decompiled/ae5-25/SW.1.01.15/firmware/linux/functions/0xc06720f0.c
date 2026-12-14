@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：UDP seq_file 取指定桶首条：从给定 udp_table 桶号开始扫描，按协议族选择套接字，必要时释放 bh 锁并继续下一桶。
 // 名称：udp_get_first
 // 地址：0xc06720f0
 // 组件：Linux

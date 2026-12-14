@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：构造测试结果匹配断言：核验 TestPartResultArray 数量与期望类型，并检查消息是否包含指定子串，生成 AssertionResult。
 // 名称：FUN_000a7816
 // 地址：0xa7816
 // 组件：libtesting-resources.so

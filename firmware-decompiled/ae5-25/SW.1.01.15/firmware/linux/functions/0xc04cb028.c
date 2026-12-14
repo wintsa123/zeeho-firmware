@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_header、find_entry 的调用。
+// 功能：查找 sysctl 目录项：grab_header 取父 header，find_entry 按 dentry 名和长度查找 ctl_table；若为符号链接项则增加表项引用并调用 sysctl_follow_link 跟随到实际表/header；然后用 proc_sys_make_inode 创建 inode，成功则 d_set_d_op(DAT_c06d6500)、d_add 挂接 dentry；最后释放新旧 header 引用，未找到或表项注销返回 -ENOENT。
 // 名称：proc_sys_lookup
 // 地址：0xc04cb028
 // 组件：Linux

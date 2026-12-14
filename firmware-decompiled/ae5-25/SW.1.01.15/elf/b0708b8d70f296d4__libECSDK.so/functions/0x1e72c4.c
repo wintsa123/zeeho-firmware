@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、sk_new 的调用。
+// 功能：实现 X509_STORE_new：设置、写入或发送数据；调用 CRYPTO_malloc、sk_new、sk_new_null、X509_VERIFY_PARAM_new、CRYPTO_new_ex_data，使用字符串 "x509_lu.c"，并访问全局量 LAB_001e70bc_1，根据条件分支处理。
 // 名称：X509_STORE_new
 // 地址：0x1e72c4
 // 组件：libECSDK.so

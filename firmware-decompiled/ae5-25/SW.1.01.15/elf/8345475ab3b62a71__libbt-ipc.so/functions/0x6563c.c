@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_accept_ertm_connection 的调用。
+// 功能：配置 AVBP 浏览信道为 ERTM 模式并接受传入的 ERTM 连接参数。
 // 名称：avrcp_browsing_controller_configure_incoming_connection
 // 地址：0x6563c
 // 组件：libbt-ipc.so

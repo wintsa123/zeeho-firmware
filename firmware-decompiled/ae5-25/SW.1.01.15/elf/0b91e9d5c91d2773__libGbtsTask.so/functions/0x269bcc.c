@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_find_by_tbdaddr、sm_find_by_tbdaddr_and_trans 的调用。
+// 功能：实现 sm_abort：处理异常、断言或终止执行流程；调用 sm_find_by_tbdaddr、sm_find_by_tbdaddr_and_trans、sm_acl_from_pairing、sm_pairing_complete、sm_pairing_failed，操作全局量 LAB_00269c42、LAB_00269c84，根据条件分支处理，读写参数对象字段。
 // 名称：sm_abort
 // 地址：0x269bcc
 // 组件：libGbtsTask.so

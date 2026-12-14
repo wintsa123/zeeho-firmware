@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusConnection::isConnected 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QDBusConnection::isConnected、FUN_00040b0a、FUN_00040640、FUN_00022f88、FUN_0002af6e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000407de
 // 地址：0x407de
 // 组件：libQt5DBus.so.5.3.2

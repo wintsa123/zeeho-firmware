@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_destroy、__dst_free 的调用。
+// 功能：销毁 xfrm bundle flow 对象：释放 bundle 持有的 dst 路由并归还 dst 缓存。
 // 名称：xfrm_bundle_flo_delete
 // 地址：0xc068a2fc
 // 组件：Linux

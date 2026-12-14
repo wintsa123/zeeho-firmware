@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfXStateMapScoPcmIndHandler、CsrGeneralExceptionWithInfo 的调用。
+// 功能：实现 CsrBtHfpHandler：处理相关业务逻辑；调用 CsrBtHfXStateMapScoPcmIndHandler、CsrGeneralExceptionWithInfo、CsrBtCmFreeUpstreamMessageContents、ap_is_log_enable、get_log_level，使用字符串 "Unknown CM prim or undefined state IN HF stat…"，并访问全局量 DAT_00466d90，根据条件分支处理。
 // 名称：CsrBtHfpHandler
 // 地址：0x177f08
 // 组件：libGbtsTask.so

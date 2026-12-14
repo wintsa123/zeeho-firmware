@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：vector<EditType>::_S_max_size：返回 allocator max_size 与常量 0x1fffffff 的较小值。
 // 名称：_S_max_size
 // 地址：0xca8ca
 // 组件：libtesting-resources.so

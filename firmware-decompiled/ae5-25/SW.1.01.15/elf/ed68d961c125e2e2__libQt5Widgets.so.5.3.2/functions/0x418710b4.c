@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 process_cmdline、initialize 的调用。
+// 功能：实现 construct：处理相关业务逻辑；调用 QApplicationPrivate::construct、FUN_41991e50、FUN_41991ea4、process_cmdline、FUN_41891dac，返回处理结果。
 // 名称：construct
 // 地址：0x418710b4
 // 组件：libQt5Widgets.so.5.3.2

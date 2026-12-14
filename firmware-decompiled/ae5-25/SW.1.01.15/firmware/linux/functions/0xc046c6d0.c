@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_get_entries 的调用。
+// 功能：批量查找页缓存中的 entries（含 exceptional entry）并填充 pagevec，调用 find_get_entries。
 // 名称：pagevec_lookup_entries
 // 地址：0xc046c6d0
 // 组件：Linux

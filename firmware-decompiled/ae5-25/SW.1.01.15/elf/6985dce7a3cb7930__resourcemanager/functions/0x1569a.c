@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::String8::setTo 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 android::String8::String8、android::String8::setTo、operator_new__、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001569a
 // 地址：0x1569a
 // 组件：resourcemanager

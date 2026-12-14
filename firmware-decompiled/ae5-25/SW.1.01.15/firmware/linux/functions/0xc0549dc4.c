@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 != 0。
+// 功能：按对齐方式填充 fb 行缓冲：将 src 每行 param_4 字节逐字节复制到 dst，拷贝后 dst 前进 param_2 字节（行跨度），重复 param_5 行。
 // 名称：fb_pad_aligned_buffer
 // 地址：0xc0549dc4
 // 组件：Linux

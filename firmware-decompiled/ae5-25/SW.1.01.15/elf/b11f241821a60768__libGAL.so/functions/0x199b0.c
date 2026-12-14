@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoDUMP_FrameEnd、gcoDUMP_FrameBegin 的调用。
+// 功能：实现 gcoDUMP_Control：处理相关业务逻辑；调用 gcoDUMP_FrameEnd、gcoDUMP_FrameBegin、gcoOS_GetPos、gcoOS_SetPos、gcoOS_Write，操作全局量 DAT_000554fc，根据条件分支处理，读写参数对象字段。
 // 名称：gcoDUMP_Control
 // 地址：0x199b0
 // 组件：libGAL.so

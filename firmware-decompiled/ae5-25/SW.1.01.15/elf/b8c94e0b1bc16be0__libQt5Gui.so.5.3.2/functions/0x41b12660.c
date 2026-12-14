@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 inFont：处理相关业务逻辑；调用 QFontMetrics::inFont，操作全局量 LAB_41ac49f4，返回处理结果。
 // 名称：inFont
 // 地址：0x41b12660
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_server_get_address、strlen 的调用。
+// 功能：实现 address：处理相关业务逻辑；调用 QDBusServer::address、dbus_server_get_address、strlen、QString::fromUtf8_helper、FUN_00022f08，根据条件分支处理，返回处理结果。
 // 名称：address
 // 地址：0x2d756
 // 组件：libQt5DBus.so.5.3.2

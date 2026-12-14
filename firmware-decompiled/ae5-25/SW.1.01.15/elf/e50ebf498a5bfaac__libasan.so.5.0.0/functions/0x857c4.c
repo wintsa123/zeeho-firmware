@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__asan_region_is_poisoned 的调用。
+// 功能：实现 __interceptor___isoc99_vsprintf：处理相关业务逻辑；调用 FUN_000d9ddc、FUN_000840bc、CARRY4、FUN_000e833c、FUN_000dbd74，使用字符串 "__isoc99_vsprintf"，并访问全局量 DAT_0015ea00，根据条件分支处理。
 // 名称：__interceptor___isoc99_vsprintf
 // 地址：0x857c4
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、IDataBuffer_Real::Flush 的调用。
+// 功能：实现 DataBufferDispatch__Dispatch：解析输入并执行相应处理流程；调用 DirectFB::DataBufferDispatch__Dispatch、Core_PushIdentity、IDataBuffer_Real::Flush、IDataBuffer_Real::Finish、IDataBuffer_Real::SeekTo，操作全局量 PTR_Flush_000bde34、LAB_0006be9e，按多分支选择处理路径，读写参数对象字段。
 // 名称：DataBufferDispatch__Dispatch
 // 地址：0x6be08
 // 组件：libdirectfb-1.6.so.0.3.0

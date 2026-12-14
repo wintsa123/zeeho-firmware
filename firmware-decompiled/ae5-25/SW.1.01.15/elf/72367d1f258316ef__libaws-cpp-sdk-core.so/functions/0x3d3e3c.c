@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_next、_M_bucket_index 的调用。
+// 功能：把新节点插入 std::string→std::string 的桶链首：若目标桶为空，将节点接到全局链首并更新旧首节点所属桶；否则插入桶首节点之后。
 // 名称：_M_insert_bucket_begin
 // 地址：0x3d3e3c
 // 组件：libaws-cpp-sdk-core.so

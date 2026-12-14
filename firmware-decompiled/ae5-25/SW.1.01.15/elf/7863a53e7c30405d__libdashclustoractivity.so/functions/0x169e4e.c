@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<CCallbacllAdapter<DashTheme04,void>> 节点释放器：倒序 operator_delete 每个 0xc 字节回调节点，再 QListData::dispose。
 // 名称：FUN_00169e4e
 // 地址：0x169e4e
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_is_valid 的调用。
+// 功能：把块长度格式化为十六进制文本写入字节缓冲：用 snprintf("%llX") 生成大写十六进制字符串，再以完整游标追加到缓冲
 // 名称：FUN_00430aa0
 // 地址：0x430aa0
 // 组件：libaws-cpp-sdk-core.so

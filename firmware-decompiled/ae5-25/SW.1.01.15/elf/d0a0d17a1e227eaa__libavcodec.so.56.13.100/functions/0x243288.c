@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_003e7d00、VectorSignedToFloat、VectorUnsignedToFloat、log2、powf，操作全局量 LAB_0024345a、LAB_0024342e，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_00243288
 // 地址：0x243288
 // 组件：libavcodec.so.56.13.100

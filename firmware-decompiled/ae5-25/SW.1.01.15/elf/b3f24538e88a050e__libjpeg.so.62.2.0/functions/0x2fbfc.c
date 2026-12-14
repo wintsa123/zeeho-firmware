@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorMultiplyAccumulate 的调用。
+// 功能：实现 jinit_merged_upsampler：处理相关业务逻辑；调用 FUN_00040654、FUN_00040670、SUB168、VectorMultiplyAccumulate、VectorMultiply，操作全局量 LAB_0002e010_1、DAT_0004068d，根据条件分支处理，包含循环遍历。
 // 名称：jinit_merged_upsampler
 // 地址：0x2fbfc
 // 组件：libjpeg.so.62.2.0

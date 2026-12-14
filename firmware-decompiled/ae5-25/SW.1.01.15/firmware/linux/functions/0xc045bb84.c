@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：fork 时执行 pids 限制：从任务当前 css 沿父链逐级递增 current 计数，超过 max 时打印超限信息、通知 events 文件并返回 -EAGAIN。
 // 名称：pids_can_fork
 // 地址：0xc045bb84
 // 组件：Linux

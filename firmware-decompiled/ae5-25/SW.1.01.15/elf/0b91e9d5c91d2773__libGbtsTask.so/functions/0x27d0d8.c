@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint8、__aeabi_uidivmod 的调用。
+// 功能：实现 att_handle_find_info_rsp：解析输入并执行相应处理流程；调用 read_uint8、__aeabi_uidivmod、read_uint16、att_read_uuid、att_find_info_cfm，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：att_handle_find_info_rsp
 // 地址：0x27d0d8
 // 组件：libGbtsTask.so

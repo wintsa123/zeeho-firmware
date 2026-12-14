@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：后期释放 memblock 内存：校验页对齐后调用 __free_pages_bootmem 把相应页帧释放到伙伴系统。
 // 名称：__memblock_free_late
 // 地址：0xc07e6950
 // 组件：Linux

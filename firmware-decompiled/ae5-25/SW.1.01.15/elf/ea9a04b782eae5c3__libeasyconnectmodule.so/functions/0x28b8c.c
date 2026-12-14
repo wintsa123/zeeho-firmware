@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
+// 功能：ECIntegration::queryPageIcon：把 vector<int> 页面索引参数转发给 *(this+0xc) 虚表 +0x48 的接口查询页面图标，并输出成功/失败日志。
 // 名称：queryPageIcon
 // 地址：0x28b8c
 // 组件：libeasyconnectmodule.so

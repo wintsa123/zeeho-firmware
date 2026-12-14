@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、PropertyLogError 的调用。
+// 功能：实现 PropertySync：中止执行流程或报告断言失败；调用 __assert_fail、FUN_00010de4、PropertyLogError，使用字符串 "property"，根据条件分支处理，读写参数对象字段。
 // 名称：PropertySync
 // 地址：0x11604
 // 组件：libproperty.so.2.1.0

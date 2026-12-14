@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EndpointAttributes、Utils::Json::JsonValue::JsonValue 的调用。
+// 功能：EndpointAttributes 的 BuildEndpointAttributesFromJson 实现：解析端点规则 JSON 的属性定义，构建 EndpointAttributes 对象并填充 URL/头/属性字段。
 // 名称：BuildEndpointAttributesFromJson
 // 地址：0x385a5c
 // 组件：libaws-cpp-sdk-core.so

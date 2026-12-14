@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：从 IPv4 接口哈希链中移除节点：检查 RTNL 锁并告警，将前后驱指针断开并清空 next。
 // 名称：inet_hash_remove
 // 地址：0xc0677b5c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、put_device 的调用。
+// 功能：释放 attribute container 的 class device：置位释放标记并 put_device 回收设备对象，最后 kfree。
 // 名称：attribute_container_release
 // 地址：0xc0587b18
 // 组件：Linux

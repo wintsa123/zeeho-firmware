@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
+// 功能：实现 itemText：处理相关业务逻辑；调用 QComboBox::itemText、QPersistentModelIndex::operator_cast_to_QModelIndex_、FUN_418c9ea8，返回处理结果。
 // 名称：itemText
 // 地址：0x418ca072
 // 组件：libQt5Widgets.so.5.3.2

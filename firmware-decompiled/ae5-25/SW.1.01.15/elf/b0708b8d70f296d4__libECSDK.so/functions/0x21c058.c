@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_EncryptInit_ex 的调用。
+// 功能：实现 CMAC_resume：处理相关业务逻辑；调用 EVP_EncryptInit_ex，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：CMAC_resume
 // 地址：0x21c058
 // 组件：libECSDK.so

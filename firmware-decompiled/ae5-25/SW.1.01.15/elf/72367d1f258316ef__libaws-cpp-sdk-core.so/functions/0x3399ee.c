@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：从红黑树节点存储的 pair<int_const,Aws::Monitoring::HttpClientMetricsType> 中取出 const 键引用
 // 名称：_S_key
 // 地址：0x3399ee
 // 组件：libaws-cpp-sdk-core.so

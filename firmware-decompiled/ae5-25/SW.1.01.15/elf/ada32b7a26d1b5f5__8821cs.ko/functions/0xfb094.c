@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hw_rate_to_m_rate、mpt_to_mgnt_rate 的调用。
+// 功能：实现 odm_tx_pwr_track_set_pwr8821c：设置、写入或发送数据；调用 hw_rate_to_m_rate、mpt_to_mgnt_rate、printk、odm_get_tx_power_index、odm_set_bb_reg，使用字符串 "%s%sRTW: [RF] Call:%s tx_rate=0x%X "，根据条件分支处理，读写参数对象字段。
 // 名称：odm_tx_pwr_track_set_pwr8821c
 // 地址：0xfb094
 // 组件：8821cs.ko

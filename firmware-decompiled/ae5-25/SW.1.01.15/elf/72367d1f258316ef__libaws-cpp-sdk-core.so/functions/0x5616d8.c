@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把日期时间格式化为本地短时间字符串：按格式编号选用短模板作用于本地 tm 缓存，自动检测格式触发断言。
 // 名称：aws_date_time_to_local_time_short_str
 // 地址：0x5616d8
 // 组件：libaws-cpp-sdk-core.so

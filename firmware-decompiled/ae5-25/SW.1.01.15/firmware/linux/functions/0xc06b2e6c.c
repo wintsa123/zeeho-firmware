@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mld_in_v1_mode、mld_send_initial_cr_part_0 的调用。
+// 功能：DAD定时器到期处理：MLDv1模式发报告，否则mld_send_initial_cr发初始组记录或重新安排定时器，末尾释放idev引用。
 // 名称：mld_dad_timer_expire
 // 地址：0xc06b2e6c
 // 组件：Linux

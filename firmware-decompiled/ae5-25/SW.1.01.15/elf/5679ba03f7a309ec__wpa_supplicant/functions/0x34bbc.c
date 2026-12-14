@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_REQ_new、X509_REQ_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000b22ac、FUN_00020f40、X509_REQ_new、FUN_000b2806、FUN_000b2816，使用字符串 "CSR challengePassword"，并访问全局量 LAB_00034c3e，根据条件分支处理。
 // 名称：FUN_00034bbc
 // 地址：0x34bbc
 // 组件：wpa_supplicant

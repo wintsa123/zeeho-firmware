@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getnstimeofday64、CARRY4 的调用。
+// 功能：获取当前 ICMP 时间戳：读取实时钟，按 UTC 当日毫秒数换算并以网络字节序返回 32 位时间戳。
 // 名称：inet_current_timestamp
 // 地址：0xc067ace8
 // 组件：Linux

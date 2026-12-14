@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00485c28 是否为空。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrGetThreadIndex、CsrPanic、CsrPmemAlloc、CsrMutexLock、CsrMutexUnlock，使用字符串 "Invalid destination queue or no external send…"，并访问全局量 DAT_00485c24，根据条件分支处理。
 // 名称：FUN_0029a61c
 // 地址：0x29a61c
 // 组件：libGbtsTask.so

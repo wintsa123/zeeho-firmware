@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、sprintf 的调用。
+// 功能：加锁显示当前配置的 iConfiguration 字符串。
 // 名称：configuration_show
 // 地址：0xc05c6754
 // 组件：Linux

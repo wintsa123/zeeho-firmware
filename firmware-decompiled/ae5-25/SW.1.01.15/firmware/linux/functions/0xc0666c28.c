@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32、tcp_rtx_synack_part_0 的调用。
+// 功能：SYN-ACK 重传包装：为请求套接字设置发送时间戳/随机化参数后调用 tcp_rtx_synack_part_0。
 // 名称：tcp_rtx_synack
 // 地址：0xc0666c28
 // 组件：Linux

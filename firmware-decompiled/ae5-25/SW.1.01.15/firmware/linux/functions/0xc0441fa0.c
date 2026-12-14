@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的分配路径（irq_domain_alloc_irqs_recursive），调用 software_udf、irq_domain_free_irqs_recursive。
+// 功能：递归分配 domain 中断：先向父域申请资源，再调用当前 domain ops 的 alloc 回调
 // 名称：irq_domain_alloc_irqs_recursive
 // 地址：0xc0441fa0
 // 组件：Linux

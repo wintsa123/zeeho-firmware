@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_calloc 的调用。
+// 功能：枚举 PKCS#11 槽位并选择首个带可用令牌的槽
 // 名称：aws_pkcs11_lib_find_slot_with_token
 // 地址：0x47334c
 // 组件：libaws-cpp-sdk-core.so

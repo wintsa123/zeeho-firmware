@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、strsep 的调用。
+// 功能：实现 android_log_addFilterString：设置、写入或发送数据；调用 strdup、strsep、free、android_log_addFilterRule，使用字符串 "\t,"，根据条件分支处理，包含循环遍历。
 // 名称：android_log_addFilterString
 // 地址：0x421a1c94
 // 组件：liblog.so

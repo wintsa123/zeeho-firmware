@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtk_notify_btoperation_to_wifi 的调用。
+// 功能：实现 rtk_parse_command：解析输入并执行相应处理流程；调用 FUN_0001f620、rtk_notify_btoperation_to_wifi，使用字符串 "notify wifi inquiry start"，并访问全局量 LAB_00016248，按多分支选择处理路径。
 // 名称：rtk_parse_command
 // 地址：0x21848
 // 组件：librtkvnd.so

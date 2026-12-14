@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btAudioDoPlayMedia 通过 LAB_00029370 间接转交，实际处理方法待核。
+// 功能：蓝牙音频接口 btAudioDoPlayMedia 转发：向底层实现传递 impl 与 (param_2,param_3,param_4) 播放媒体。
 // 名称：btAudioDoPlayMedia
 // 地址：0x2b978
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_cleanup 的调用。
+// 功能：清理 s2n TLS 静态状态
 // 名称：aws_tls_clean_up_static_state
 // 地址：0x46890c
 // 组件：libaws-cpp-sdk-core.so

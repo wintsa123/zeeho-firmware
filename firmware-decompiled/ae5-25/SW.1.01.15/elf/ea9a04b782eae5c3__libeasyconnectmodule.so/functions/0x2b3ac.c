@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase 的调用。
+// 功能：std::_Rb_tree<int,pair<int const,int>>::_M_erase：递归删除右子树后删除当前节点，再迭代处理左子树，释放整棵红黑树节点。
 // 名称：_M_erase
 // 地址：0x2b3ac
 // 组件：libeasyconnectmodule.so

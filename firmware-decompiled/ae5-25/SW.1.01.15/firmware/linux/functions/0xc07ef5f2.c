@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、__kmalloc 的调用。
+// 功能：分配 TCP metrics 哈希内存：按系统内存计算桶数和 order，先用 __kmalloc 尝试，失败改用 vzalloc。
 // 名称：tcp_net_metrics_init
 // 地址：0xc07ef5f2
 // 组件：Linux

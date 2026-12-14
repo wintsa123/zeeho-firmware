@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::RefBase::RefBase、FUN_00020eac、pthread_mutex_init、android::SortedVectorImpl::SortedVectorImpl、android::RefBase::incStrong，操作全局量 DAT_0003f550、PTR_FUN_0002157c_1_0003f574，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00021608
 // 地址：0x21608
 // 组件：resourcemanager

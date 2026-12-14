@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、curl_easy_strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024d38、FUN_00020e30、strlen、FUN_00026150、FUN_0003cdc0，使用字符串 "Remembering we are in dir "%s""，并访问全局量 LAB_00029956，按多分支选择处理路径。
 // 名称：FUN_0002978c
 // 地址：0x2978c
 // 组件：libcurl.so

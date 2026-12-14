@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置会话状态生命周期
 // 名称：s2n_config_set_session_state_lifetime
 // 地址：0x4997f0
 // 组件：libaws-cpp-sdk-core.so

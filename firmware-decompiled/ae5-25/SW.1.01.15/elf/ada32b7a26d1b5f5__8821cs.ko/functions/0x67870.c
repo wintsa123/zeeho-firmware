@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcmp_decrypt、printk 的调用。
+// 功能：实现 _rtw_gcmp_decrypt：处理相关业务逻辑；调用 gcmp_decrypt、printk、GCMP、_rtw_memcpy、dbg_rtw_mfree，使用字符串 "%s%sRTW: Failed to decrypt GCMP(%u) frame"，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_gcmp_decrypt
 // 地址：0x67870
 // 组件：8821cs.ko

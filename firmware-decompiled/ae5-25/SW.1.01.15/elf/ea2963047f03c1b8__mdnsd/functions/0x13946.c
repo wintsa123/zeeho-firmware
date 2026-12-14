@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_2 偏移 0x84 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0003cd9c、mDNS_busy、mDNS_reentrancy，使用字符串 "%s: Locking Failure! mDNS_busy (%ld) != mDNS_…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00013946
 // 地址：0x13946
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kmem_cache_alloc 的调用。
+// 功能：为 IDR 批量插入预分配 radix-tree 节点到 per-cpu 池
 // 名称：idr_preload
 // 地址：0xc052ea10
 // 组件：Linux

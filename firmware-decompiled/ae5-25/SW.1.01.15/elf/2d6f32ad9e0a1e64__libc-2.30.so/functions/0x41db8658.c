@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、coprocessor_movefromRt 的调用。
+// 功能：实现 fputs：处理相关业务逻辑；调用 strlen、coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 LAB_41db8690、LAB_41db86a6，根据条件分支处理，包含循环遍历。
 // 名称：fputs
 // 地址：0x41db8658
 // 组件：libc-2.30.so

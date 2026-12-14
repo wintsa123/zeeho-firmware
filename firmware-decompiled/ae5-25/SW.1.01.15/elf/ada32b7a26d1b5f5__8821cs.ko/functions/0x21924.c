@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_read8、printk 的调用。
+// 功能：实现 proc_get_ack_timeout：执行同步、等待或加解锁操作；调用 _rtw_read8、printk、us、seq_printf，使用字符串 "%s%sRTW: Current CCK packet ACK Timeout = %d …"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_ack_timeout
 // 地址：0x21924
 // 组件：8821cs.ko

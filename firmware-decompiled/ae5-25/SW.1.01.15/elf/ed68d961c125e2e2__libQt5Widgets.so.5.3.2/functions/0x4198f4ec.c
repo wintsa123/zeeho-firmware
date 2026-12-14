@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush::QBrush 的调用。
+// 功能：实现 opacityMask：处理相关业务逻辑；调用 QGraphicsOpacityEffect::opacityMask、QBrush::QBrush，返回处理结果。
 // 名称：opacityMask
 // 地址：0x4198f4ec
 // 组件：libQt5Widgets.so.5.3.2

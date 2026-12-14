@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_is_le_connection、bw_debug 的调用。
+// 功能：发起 LE 连接：在无其它 LE 连接进行中的前提下按地址查找或分配连接记录（0x344 字节）并加入链表，初始化状态为 0 后运行状态机。
 // 名称：lib_gap_le_connect
 // 地址：0x598fc
 // 组件：libbt-ipc.so

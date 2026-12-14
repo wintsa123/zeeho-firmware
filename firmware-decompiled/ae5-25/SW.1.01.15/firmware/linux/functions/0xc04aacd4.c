@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mod_delayed_work_on、__local_bh_enable_ip 的调用。
+// 功能：唤醒 wb 延迟写回工作：若 wb->work_list(偏移 0x88 区域) 标志位显示有待处理工作，则 mod_delayed_work_on 在 CPU1 的 _DAT_c0842468 工作队列上以 0 延迟调度 &wb->dwork(0x8c)；末尾恢复每 CPU 软中断计数并 __local_bh_enable_ip 重新允许 BH。
 // 名称：wb_wakeup
 // 地址：0xc04aacd4
 // 组件：Linux

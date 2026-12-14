@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 handle、QMessageLogger::warning 的调用。
+// 功能：实现 grabWindow：处理相关业务逻辑；调用 QScreen::grabWindow、handle、QMessageLogger::warning、QPixmap::QPixmap，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，返回处理结果。
 // 名称：grabWindow
 // 地址：0x41aee79c
 // 组件：libQt5Gui.so.5.3.2

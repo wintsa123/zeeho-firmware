@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：计算 std::vector<void*> 扩容后的新长度并检查长度溢出/超 max_size
 // 名称：_M_check_len
 // 地址：0x327fc2
 // 组件：libaws-cpp-sdk-core.so

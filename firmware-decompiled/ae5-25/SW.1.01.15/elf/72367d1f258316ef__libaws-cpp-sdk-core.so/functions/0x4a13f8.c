@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_connection_set_read_fd、s2n_connection_set_write_fd 的调用。
+// 功能：同时设置连接的读写文件描述符
 // 名称：s2n_connection_set_fd
 // 地址：0x4a13f8
 // 组件：libaws-cpp-sdk-core.so

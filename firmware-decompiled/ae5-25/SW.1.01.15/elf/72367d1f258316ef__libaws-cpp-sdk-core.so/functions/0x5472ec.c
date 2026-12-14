@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ecc_key_coordinate_byte_size_from_curve_name、aws_mem_calloc 的调用。
+// 功能：AWS ECC 密钥对新建从私钥实现；入参 param_1、param_2、param_3，主要调用 aws_ecc_key_coordinate_byte_size_from_curve_name、aws_mem_calloc、FUN_00546ff2、EC_KEY_new_by_curve_name，返回处理结果（日志/常量 "Failed to set openssl private key"）。
 // 名称：aws_ecc_key_pair_new_from_private_key_impl
 // 地址：0x5472ec
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRasterPaintEngine::fillPath 的调用。
+// 功能：实现 fillPath：处理相关业务逻辑；调用 QBlitterPaintEngine::fillPath、FUN_41b7e00a、QRasterPaintEngine::fillPath，读写参数对象字段，返回处理结果。
 // 名称：fillPath
 // 地址：0x41b7d180
 // 组件：libQt5Gui.so.5.3.2

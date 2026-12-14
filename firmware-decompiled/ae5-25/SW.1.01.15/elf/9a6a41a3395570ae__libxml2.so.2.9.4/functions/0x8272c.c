@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间、复制指定字节数的内存的操作。
+// 功能：实现 xmlBufResize：处理相关业务逻辑；调用 FUN_00081f7c、memmove、memcpy，使用字符串 "buffer error: text too long "，并访问全局量 LAB_000827bc，按多分支选择处理路径。
 // 名称：xmlBufResize
 // 地址：0x8272c
 // 组件：libxml2.so.2.9.4

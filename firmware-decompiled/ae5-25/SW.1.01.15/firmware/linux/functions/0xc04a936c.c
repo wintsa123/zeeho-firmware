@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xattr_permission、down_write 的调用。
+// 功能：设置文件 xattr：以 XATTR_PERM_WRITE(2) 检查权限，对 inode->i_rwsem 加写锁后调用 cap_inode_setxattr 做能力检查，再调用 __vfs_setxattr_noperm 完成写入，最后解锁返回
 // 名称：vfs_setxattr
 // 地址：0xc04a936c
 // 组件：Linux

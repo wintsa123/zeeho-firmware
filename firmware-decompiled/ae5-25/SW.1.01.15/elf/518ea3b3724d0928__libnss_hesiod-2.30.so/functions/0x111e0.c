@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __libc_secure_getenv、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、__libc_secure_getenv、FUN_00010d28、FUN_000111ac、coprocessor_movefromRt，使用字符串 "HESIOD_CONFIG"，并访问全局量 LAB_00011270，根据条件分支处理。
 // 名称：FUN_000111e0
 // 地址：0x111e0
 // 组件：libnss_hesiod-2.30.so

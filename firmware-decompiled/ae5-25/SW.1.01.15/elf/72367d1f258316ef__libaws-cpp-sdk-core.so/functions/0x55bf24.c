@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_init 的调用。
+// 功能：初始化缓存缓冲区并依次追加多个游标内容：先求所有游标总长度初始化缓冲区，再逐个追加并把原游标推进到已消费位置。
 // 名称：aws_byte_buf_init_cache_and_update_cursors
 // 地址：0x55bf24
 // 组件：libaws-cpp-sdk-core.so

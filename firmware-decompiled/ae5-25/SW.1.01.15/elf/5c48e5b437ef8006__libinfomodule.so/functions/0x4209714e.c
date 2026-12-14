@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromUtf8_helper 的调用。
+// 功能：QDebug 将 const char* 转成 UTF-8 QString 输出后释放临时对象。
 // 名称：operator<<
 // 地址：0x4209714e
 // 组件：libinfomodule.so

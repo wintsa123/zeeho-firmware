@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Compiler、_M_get_nfa 的调用。
+// 功能：实现 __compile_nfa<std::__cxx11::regex_traits<char>,char_const*>：处理相关业务逻辑；调用 std::__detail::__compile_nfa<std::__cxx11::regex_traits<char>, char const*>、std::__detail::__compile_nfa<std::__cxx11::regex_traits<char>,char_const*>、__addressof<char_const>、_Compil…
 // 名称：__compile_nfa<std::__cxx11::regex_traits<char>,char_const*>
 // 地址：0x230380
 // 组件：libalibabacloud-oss-cpp-sdk.so

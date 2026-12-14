@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、unique 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__shared_ptr::operator_cast_to_bool、unique、std::__future_base::_State_baseV2::_M_break_promise、unique_ptr、shared_ptr，根据条件分支处理，返回处理结果。
 // 名称：FUN_00183c86
 // 地址：0x183c86
 // 组件：libalibabacloud-oss-cpp-sdk.so

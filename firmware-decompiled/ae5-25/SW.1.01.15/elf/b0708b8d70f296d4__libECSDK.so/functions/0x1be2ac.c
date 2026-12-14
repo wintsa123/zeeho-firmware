@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x1be1e1 写入 DAT_00362828 的操作。
+// 功能：实现 CRYPTO_set_locked_mem_functions：设置、写入或发送数据；操作全局量 DAT_00362804、DAT_00362814，根据条件分支处理，使用常量 0x1be1e1，返回处理结果。
 // 名称：CRYPTO_set_locked_mem_functions
 // 地址：0x1be2ac
 // 组件：libECSDK.so

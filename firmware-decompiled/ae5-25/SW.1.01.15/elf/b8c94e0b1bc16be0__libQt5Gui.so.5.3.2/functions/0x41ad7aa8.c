@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 4 处的函数指针间接调用。
+// 功能：实现 cleanup：清理、释放相关资源或注销对象；调用 QPlatformAccessibility::cleanup、FUN_41ad79ac，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：cleanup
 // 地址：0x41ad7aa8
 // 组件：libQt5Gui.so.5.3.2

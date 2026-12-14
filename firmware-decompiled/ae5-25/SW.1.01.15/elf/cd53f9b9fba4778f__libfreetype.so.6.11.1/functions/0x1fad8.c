@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Atan2、FT_Angle_Diff 的调用。
+// 功能：实现 FT_Stroker_ConicTo：处理相关业务逻辑；调用 FT_Atan2、FT_Angle_Diff、FUN_0001f6f8、FUN_0001f85c、FT_Cos，操作全局量 LAB_0001fc50、LAB_0001fb8e，根据条件分支处理，包含循环遍历。
 // 名称：FT_Stroker_ConicTo
 // 地址：0x1fad8
 // 组件：libfreetype.so.6.11.1

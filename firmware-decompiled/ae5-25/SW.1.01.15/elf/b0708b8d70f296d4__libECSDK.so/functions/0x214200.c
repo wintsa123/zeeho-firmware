@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_REQ_new、ERR_put_error 的调用。
+// 功能：实现 X509_to_X509_REQ：处理相关业务逻辑；调用 X509_REQ_new、ERR_put_error、CRYPTO_malloc、X509_get_subject_name、X509_REQ_set_subject_name，使用字符串 "x509_req.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_to_X509_REQ
 // 地址：0x214200
 // 组件：libECSDK.so

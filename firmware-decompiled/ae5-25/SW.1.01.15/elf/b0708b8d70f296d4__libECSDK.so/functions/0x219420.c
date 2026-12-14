@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_X509_ALGORS、CMS_signed_add1_attr_by_NID 的调用。
+// 功能：实现 CMS_add_smimecap：设置、写入或发送数据；调用 i2d_X509_ALGORS、CMS_signed_add1_attr_by_NID、CRYPTO_free，根据条件分支处理，返回处理结果。
 // 名称：CMS_add_smimecap
 // 地址：0x219420
 // 组件：libECSDK.so

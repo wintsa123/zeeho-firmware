@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s_get_active_stream_for_incoming_frame、aws_h2err_failed 的调用。
+// 功能：处理入站 HEADERS 头字段回调：按 stream id 用帧类型 1 查找活动流，把名称/值游标及标志转交 aws_h2_stream_on_decoder_headers_i 处理并返回结果
 // 名称：FUN_00436008
 // 地址：0x436008
 // 组件：libaws-cpp-sdk-core.so

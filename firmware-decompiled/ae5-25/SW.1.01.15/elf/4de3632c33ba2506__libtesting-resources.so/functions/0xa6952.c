@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetIgnoredParameterizedTestSuites_abi_cxx11_、begin 的调用。
+// 功能：TypeParameterizedTestSuiteRegistry::CheckForInstantiations：遍历所有类型参数化套件，对其未实例化的套件生成合成失败测试。
 // 名称：CheckForInstantiations
 // 地址：0xa6952
 // 组件：libtesting-resources.so

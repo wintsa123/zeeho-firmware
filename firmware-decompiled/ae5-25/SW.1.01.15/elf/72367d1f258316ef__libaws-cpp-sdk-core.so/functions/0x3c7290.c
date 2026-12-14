@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_extract、_M_v 的调用。
+// 功能：向 SsoSession 引用哈希表插入 pair<const string,reference_wrapper<const SsoSession>> 节点：计算哈希与桶索引，查找重复并决定复用/新建节点。
 // 名称：_M_emplace<std::pair<std::__cxx11::string_const,std::reference_wrapper<Aws::Config::Profile::SsoSession_const>>>
 // 地址：0x3c7290
 // 组件：libaws-cpp-sdk-core.so

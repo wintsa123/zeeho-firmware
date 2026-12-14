@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRectF::contains、scrollTo 的调用。
+// 功能：实现 ensureVisible：处理相关业务逻辑；调用 QScroller::ensureVisible、FUN_4198abf2、FUN_41989af8、FUN_41989b22、QRectF::contains，操作全局量 LAB_4198b948、LAB_4198b970，根据条件分支处理，读写参数对象字段。
 // 名称：ensureVisible
 // 地址：0x4198b864
 // 组件：libQt5Widgets.so.5.3.2

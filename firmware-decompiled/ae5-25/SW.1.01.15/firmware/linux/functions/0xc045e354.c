@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、CARRY4 的调用。
+// 功能：填充 BSD 记账字段：计算任务启动/退出时间、经过的 tick 数、CPU 时间与内存用量，拷贝 comm 名并写入 acct 结构。
 // 名称：bacct_add_tsk
 // 地址：0xc045e354
 // 组件：Linux

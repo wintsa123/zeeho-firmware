@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__init_waitqueue_head 的调用。
+// 功能：初始化 percpu_ida 池：清零结构、初始化等待队列、按 max_size 计算页数并 __get_free_pages 分配全局位图、__alloc_percpu 分配每 CPU 位图，失败时调用销毁函数回滚。
 // 名称：__percpu_ida_init
 // 地址：0xc053c72c
 // 组件：Linux

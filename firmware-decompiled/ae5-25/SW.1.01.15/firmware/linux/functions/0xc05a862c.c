@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_ooblayout_find_region、mmiocpy 的调用。
+// 功能：按 OOB 布局读字节：定位区域后用 mmiocpy 从 OOB 缓冲逐段拷出数据，直到读完请求长度。
 // 名称：mtd_ooblayout_set_bytes
 // 地址：0xc05a862c
 // 组件：Linux

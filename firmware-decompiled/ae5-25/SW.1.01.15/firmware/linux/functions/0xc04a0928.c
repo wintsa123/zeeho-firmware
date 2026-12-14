@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __d_move 的调用。
+// 功能：d_move：对 __d_move 的封装：写 rename_lock 后交换/移动 dentry，再释放序列锁。
 // 名称：d_move
 // 地址：0xc04a0928
 // 组件：Linux

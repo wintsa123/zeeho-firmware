@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_get_per_path_anapar_jgr3 的调用。
+// 功能：实现 phydm_get_anapar_table：查询、读取或获取所需数据；调用 printk、phydm_get_per_path_anapar_jgr3，使用字符串 "%s%sRTW: ------ Analog parameters start -----…"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_get_anapar_table
 // 地址：0xcc60a
 // 组件：8733bs.ko

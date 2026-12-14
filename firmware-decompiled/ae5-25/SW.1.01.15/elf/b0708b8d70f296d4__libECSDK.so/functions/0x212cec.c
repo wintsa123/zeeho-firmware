@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtoul、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strtoul、ERR_put_error、ERR_add_error_data，使用字符串 "asn1_gen.c"，并访问全局量 LAB_00212d56，按多分支选择处理路径。
 // 名称：FUN_00212cec
 // 地址：0x212cec
 // 组件：libECSDK.so

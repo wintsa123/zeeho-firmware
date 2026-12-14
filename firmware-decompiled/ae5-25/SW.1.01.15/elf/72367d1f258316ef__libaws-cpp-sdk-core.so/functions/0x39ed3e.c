@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003841b6。
+// 功能：EndpointParameter 析构函数：释放临时 EndpointParameter（调用 3841b6）。
 // 名称：FUN_0039ed3e
 // 地址：0x39ed3e
 // 组件：libaws-cpp-sdk-core.so

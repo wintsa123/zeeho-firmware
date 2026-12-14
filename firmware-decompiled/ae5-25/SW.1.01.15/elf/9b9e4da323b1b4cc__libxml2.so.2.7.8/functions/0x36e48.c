@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup、xmlNextChar 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00034440、FUN_0003282c、xmlStrndup、xmlNextChar、xmlErrMemory，使用字符串 "') && (cVar2 != '\'')) goto LAB_00036e80; *…"，并访问全局量 LAB_00036e80，根据条件分支处理。
 // 名称：FUN_00036e48
 // 地址：0x36e48
 // 组件：libxml2.so.2.7.8

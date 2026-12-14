@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ENGINE_get_ciphers、ERR_put_error 的调用。
+// 功能：实现 ENGINE_get_cipher：查询、读取或获取所需数据；调用 ENGINE_get_ciphers、ERR_put_error，使用字符串 "tb_cipher.c"，根据条件分支处理，返回处理结果。
 // 名称：ENGINE_get_cipher
 // 地址：0x20c888
 // 组件：libECSDK.so

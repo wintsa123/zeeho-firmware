@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FirstChild、NextSibling 的调用。
+// 功能：XMLNode 的 DeepClone 实现：深拷贝当前 XML 节点及其全部子节点并返回新文档中的副本。
 // 名称：DeepClone
 // 地址：0x386fe4
 // 组件：libaws-cpp-sdk-core.so

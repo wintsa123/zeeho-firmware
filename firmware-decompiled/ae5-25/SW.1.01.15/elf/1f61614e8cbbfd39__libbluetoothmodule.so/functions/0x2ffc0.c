@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置 CP 拒绝连接：蓝牙服务未启用时置 this[0x3d]=1；否则用全 0xff 的地址构造参数调用 BTIMPL_SetDenyConnection 并停止自动连接。
 // 名称：btSetCPDenyConnection
 // 地址：0x2ffc0
 // 组件：libbluetoothmodule.so

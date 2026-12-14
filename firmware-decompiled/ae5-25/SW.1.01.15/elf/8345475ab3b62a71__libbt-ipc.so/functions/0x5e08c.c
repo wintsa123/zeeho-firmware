@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：构造并上报 L2CAP 连接请求指示事件，携带对端地址、PSM 与 MTU 等信息。
 // 名称：FUN_0005e08c
 // 地址：0x5e08c
 // 组件：libbt-ipc.so

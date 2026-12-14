@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCalendarWidget::setMinimumDate、QCalendarWidget::setMaximumDate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418d0370、QCalendarWidget::setMinimumDate、QCalendarWidget::setMaximumDate。
 // 名称：FUN_418d03bc
 // 地址：0x418d03bc
 // 组件：libQt5Widgets.so.5.3.2

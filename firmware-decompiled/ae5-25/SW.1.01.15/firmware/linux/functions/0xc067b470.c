@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：在/proc/net/igmp_mcf遍历中定位下一个组播源项：跨mc_list与source数组前进，返回对应位置。
 // 名称：igmp_mcf_get_next
 // 地址：0xc067b470
 // 组件：Linux

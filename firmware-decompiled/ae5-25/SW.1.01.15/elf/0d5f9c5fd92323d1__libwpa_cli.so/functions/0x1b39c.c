@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_get_reltime、eloop_cancel_timeout 的调用。
+// 功能：实现 eloop_replenish_timeout：执行同步、等待或加解锁操作；调用 os_get_reltime、FUN_0001ae0c、FUN_0001adec、eloop_cancel_timeout、eloop_register_timeout，操作全局量 DAT_000343b0，根据条件分支处理，包含循环遍历。
 // 名称：eloop_replenish_timeout
 // 地址：0x1b39c
 // 组件：libwpa_cli.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、gro_find_receive_by_type 的调用。
+// 功能：以太网 GRO 接收处理：确保线性化以太网头并从帧中取以太网地址/协议，匹配已存在的 GRO 流（同地址与协议），更新 GRO 头偏移、校验和并调用协议 gro_receive 回调继续合并；无匹配或失败时置 NAPI_GRO_CB 完成标志。
 // 名称：eth_gro_receive
 // 地址：0xc063d288
 // 组件：Linux

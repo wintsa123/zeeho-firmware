@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::VectorImpl::VectorImpl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::String8::String8、android::VectorImpl::VectorImpl、FUN_00024838，操作全局量 PTR_FUN_00023718_1_0004286c、DAT_00043610，读写参数对象字段，返回处理结果。
 // 名称：FUN_00024b78
 // 地址：0x24b78
 // 组件：device_server

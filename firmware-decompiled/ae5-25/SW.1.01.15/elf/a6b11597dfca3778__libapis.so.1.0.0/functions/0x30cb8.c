@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、QMessageLogger::debug 的调用。
+// 功能：BT936Control::bt_serial_open()：打开 /dev/ttyS4 串口并配置为 raw 模式、8N1、115200bps，失败打印日志返回 -1，成功返回 0。
 // 名称：bt_serial_open
 // 地址：0x30cb8
 // 组件：libapis.so.1.0.0

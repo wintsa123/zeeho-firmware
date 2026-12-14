@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：vmalloc seq_file 的 start：把 *pos 解释为 64 位项序号，沿全局 vmap_area_list 前进对应节点数，返回该 vmap_area（list node 前 0x18）或 NULL，处理起始偏移与表尾。
 // 名称：s_start
 // 地址：0xc0482800
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__lru_cache_add 的调用。
+// 功能：根据 vma 是否可回收把页加入活动 LRU 或 unevictable 链表，检查页映射与 mlock 状态。
 // 名称：lru_cache_add_active_or_unevictable
 // 地址：0xc046c3b0
 // 组件：Linux

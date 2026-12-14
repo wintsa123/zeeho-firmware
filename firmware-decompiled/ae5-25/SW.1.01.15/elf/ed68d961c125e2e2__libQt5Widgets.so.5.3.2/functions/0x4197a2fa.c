@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mapFromScene、QPolygon::boundingRect 的调用。
+// 功能：实现 invalidateScene：处理相关业务逻辑；调用 QGraphicsView::invalidateScene、mapFromScene、QPolygon::boundingRect、FUN_418a7ee4、QAbstractScrollArea::viewport，根据条件分支处理，返回处理结果。
 // 名称：invalidateScene
 // 地址：0x4197a2fa
 // 组件：libQt5Widgets.so.5.3.2

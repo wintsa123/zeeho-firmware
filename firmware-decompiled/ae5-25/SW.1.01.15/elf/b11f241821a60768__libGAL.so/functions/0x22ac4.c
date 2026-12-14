@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_MapUserMemory、gcoHAL_MapUserMemory 的调用。
+// 功能：实现 gcoSURF_SetWindow：设置、写入或发送数据；调用 FUN_0002088c、FUN_0002ed74、FUN_000378e0、FUN_00020638、gcoOS_MapUserMemory，操作全局量 DAT_00055534、LAB_00022c42，根据条件分支处理，读写参数对象字段。
 // 名称：gcoSURF_SetWindow
 // 地址：0x22ac4
 // 组件：libGAL.so

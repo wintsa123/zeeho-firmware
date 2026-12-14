@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、pthread_getaffinity_np 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_self、pthread_getaffinity_np、__sched_cpucount、sysconf，操作全局量 DAT_00042498、DAT_0004243c，根据条件分支处理，返回处理结果。
 // 名称：FUN_00025ac8
 // 地址：0x25ac8
 // 组件：libgomp.so.1.0.0

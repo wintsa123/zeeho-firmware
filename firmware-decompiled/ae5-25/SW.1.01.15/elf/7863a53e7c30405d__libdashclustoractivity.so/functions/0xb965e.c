@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：Qt 共享指针自定义删除器：从 ExternalRefCountData 偏移 0xc 取出 QStringList 指针，非空时析构 QList<QString> 并 operator_delete 释放。
 // 名称：deleter
 // 地址：0xb965e
 // 组件：libdashclustoractivity.so

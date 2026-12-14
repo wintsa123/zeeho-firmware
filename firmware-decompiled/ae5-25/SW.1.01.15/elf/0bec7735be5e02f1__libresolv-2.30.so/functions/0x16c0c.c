@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、coprocessor_movefromRt 的调用。
+// 功能：实现 ns_name_pton：处理相关业务逻辑；调用 strchr、coprocessor_movefromRt，使用字符串 "0123456789"，并访问全局量 LAB_00016cb2，根据条件分支处理。
 // 名称：ns_name_pton
 // 地址：0x16c0c
 // 组件：libresolv-2.30.so

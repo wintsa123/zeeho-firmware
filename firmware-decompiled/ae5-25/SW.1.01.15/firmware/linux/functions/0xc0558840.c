@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、tty_port_shutdown 的调用。
+// 功能：挂断 tty_port：清 open 计数、置关联 tty 的 hung_up 标志、清 TTY_PORT_ACTIVE，调用 tty_port_shutdown，唤醒 open_wait 并释放 tty 引用
 // 名称：tty_port_hangup
 // 地址：0xc0558840
 // 组件：Linux

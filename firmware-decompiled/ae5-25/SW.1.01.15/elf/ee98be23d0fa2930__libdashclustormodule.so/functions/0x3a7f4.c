@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：请求 BT936 模块上报设备蓝牙地址：打印"get address:"，若 this+0xc8 非空则调用 BT936Module::getAddr。
 // 名称：get_device_bt960address
 // 地址：0x3a7f4
 // 组件：libdashclustormodule.so

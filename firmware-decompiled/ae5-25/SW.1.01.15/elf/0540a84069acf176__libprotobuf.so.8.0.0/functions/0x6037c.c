@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：实现 FindMessageTypeByName：输出日志或调试信息；调用 google::protobuf::FileDescriptor::FindMessageTypeByName、__aeabi_uidivmod、FUN_0005eeb4，操作全局量 DAT_000c1364、DAT_000c1360，根据条件分支处理，包含循环遍历。
 // 名称：FindMessageTypeByName
 // 地址：0x6037c
 // 组件：libprotobuf.so.8.0.0

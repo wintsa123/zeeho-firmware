@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_get_cluster、__fat_fs_error 的调用。
+// 功能：把逻辑簇映射为物理簇：fat_get_cluster 查链，校验文件大小与 EOF 边界，返回簇号或 0，越界报错。
 // 名称：fat_get_mapped_cluster
 // 地址：0xc04d5d98
 // 组件：Linux

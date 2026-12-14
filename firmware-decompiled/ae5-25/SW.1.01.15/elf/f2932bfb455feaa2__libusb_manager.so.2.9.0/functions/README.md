@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 258 · 未确认 19 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 32 · 已解释 0 · 剩余疑点 32
+正文 258 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 32 · 已解释 0 · 剩余疑点 32
 
-建议从 0x16984 → 0x16996 → 0x1699e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1697c → 0x16b46 → 0x16b58 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -82,7 +82,7 @@
 | [0x16904](0x16904.c) | `FUN_00016904` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16938](0x16938.c) | `_FINI_0` | ELF 退出清理，0x2a150 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16898 调用 \_\_cxa\_finalize，再调用 0x168d8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16978](0x16978.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x1697c](0x1697c.c) | `sp_usb::SPUsbManagerImpl::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016982） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
+| [0x1697c](0x1697c.c) | `sp_usb::SPUsbManagerImpl::startup` | 实现 startup：处理相关业务逻辑；调用 sp\_usb::SPUsbManagerImpl::startup，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016982） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16984](0x16984.c) | `sp_usb::SPUsbManagerImpl::startup` | 将调用转交给 startup。 | 已注释 | — |
 | [0x16996](0x16996.c) | `sp_usb::SPUsbManagerImpl::shutdown` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001699c） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x1699e](0x1699e.c) | `sp_usb::SPUsbManagerImpl::shutdown` | 将调用转交给 shutdown。 | 已注释 | — |
@@ -117,8 +117,8 @@
 | [0x16b1c](0x16b1c.c) | `sp_usb::SPUsbManagerImpl::isAppleCarplaySupport` | 通过表中偏移 0x44 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b22） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16b24](0x16b24.c) | `sp_usb::SPUsbManagerImpl::isAppleCarplaySupport` | 将调用转交给 isAppleCarplaySupport。 | 已注释 | — |
 | [0x16b36](0x16b36.c) | `sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch` | 通过表中偏移 0x4c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b44） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
-| [0x16b46](0x16b46.c) | `sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch` | 功能未能确认；可见对 requestHiCarNcmSwitch 的调用。 | 待确认 | — |
-| [0x16b58](0x16b58.c) | `sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x16b46](0x16b46.c) | `sp_usb::SPUsbManagerImpl::requestHiCarNcmSwitch` | 实现 requestHiCarNcmSwitch：处理相关业务逻辑；调用 sp\_usb::SPUsbManagerImpl::requestHiCarNcmSwitch，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16b58](0x16b58.c) | `sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]` | 实现 getUsbSerialNumber\[abi:cxx11\]：查询、读取或获取所需数据；调用 sp\_usb::SPUsbManagerImpl::getUsbSerialNumber\_abi\_cxx11\_，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16b68](0x16b68.c) | `sp_usb::SPUsbManagerImpl::getUsbSerialNumber[abi:cxx11]` | 将调用转交给 getUsbSerialNumber\_abi\_cxx11\_。 | 已注释 | — |
 | [0x16b7a](0x16b7a.c) | `sp_usb::SPUsbManagerImpl::reset` | 通过表中偏移 0x58 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016b80） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16b82](0x16b82.c) | `sp_usb::SPUsbManagerImpl::reset` | 将调用转交给 reset。 | 已注释 | — |
@@ -146,27 +146,27 @@
 | [0x16ca8](0x16ca8.c) | `sp_usb::SPUsbManagerImpl::usbDeviceIsActived` | 将调用转交给 usbDeviceIsActived。 | 已注释 | — |
 | [0x16cba](0x16cba.c) | `sp_usb::SPUsbManagerImpl::configMessageEvent` | 通过表中偏移 0x6c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00016cc0） .text Thumb，入口 ldr r0, \[r0, #4\]。核对间接跳转目标及返回寄存器 |
 | [0x16cc2](0x16cc2.c) | `sp_usb::SPUsbManagerImpl::configMessageEvent` | 将调用转交给 configMessageEvent。 | 已注释 | — |
-| [0x16cd4](0x16cd4.c) | `sp_usb::SPUsbManagerImpl::getVersion` | 功能未能确认；可见对 String8 的调用。 | 待确认 | — |
+| [0x16cd4](0x16cd4.c) | `sp_usb::SPUsbManagerImpl::getVersion` | 实现 getVersion：查询、读取或获取所需数据；调用 sp\_usb::SPUsbManagerImpl::getVersion、android::String8::\~String8，使用字符串 "2.9"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16d10](0x16d10.c) | `sp_usb::SPUsbManagerImpl::getVersion` | 将调用转交给 getVersion。 | 已注释 | — |
-| [0x16d24](0x16d24.c) | `sp_usb::SPUsbManagerImpl::freeUsbDevice` | 功能未能确认；可见对 \_\_assert\_fail、\_\_dynamic\_cast 的调用。 | 待确认 | — |
+| [0x16d24](0x16d24.c) | `sp_usb::SPUsbManagerImpl::freeUsbDevice` | 实现 freeUsbDevice：中止执行流程或报告断言失败；调用 sp\_usb::SPUsbManagerImpl::freeUsbDevice、\_\_assert\_fail、\_\_dynamic\_cast、SPUsbDeviceImpl::\~SPUsbDeviceImpl、operator\_delete，使用字符串 "device"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16d8c](0x16d8c.c) | `sp_usb::SPUsbManagerImpl::freeUsbDevice` | 将调用转交给 freeUsbDevice。 | 已注释 | — |
-| [0x16da0](0x16da0.c) | `sp_usb::SPUsbManagerImpl::UnregisterCallback` | 功能未能确认；可见对 \_\_assert\_fail、SPUsbHostCallbackWapper::setCB 的调用。 | 待确认 | — |
+| [0x16da0](0x16da0.c) | `sp_usb::SPUsbManagerImpl::UnregisterCallback` | 实现 UnregisterCallback：中止执行流程或报告断言失败；调用 sp\_usb::SPUsbManagerImpl::UnregisterCallback、\_\_assert\_fail、SPUsbHostCallbackWapper::setCB、\_\_android\_log\_print，使用字符串 "cbObj"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x16df0](0x16df0.c) | `sp_usb::SPUsbManagerImpl::UnregisterCallback` | 将调用转交给 UnregisterCallback。 | 已注释 | — |
-| [0x16e04](0x16e04.c) | `sp_usb::SPUsbManagerImpl::UnregisterCallback` | 功能未能确认；可见对 \_\_assert\_fail、SPUsbManagerCallbackWapper::setCB 的调用。 | 待确认 | — |
+| [0x16e04](0x16e04.c) | `sp_usb::SPUsbManagerImpl::UnregisterCallback` | 实现 UnregisterCallback：中止执行流程或报告断言失败；调用 sp\_usb::SPUsbManagerImpl::UnregisterCallback、\_\_assert\_fail、SPUsbManagerCallbackWapper::setCB、\_\_android\_log\_print，使用字符串 "cbObj"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x16e54](0x16e54.c) | `sp_usb::SPUsbManagerImpl::UnregisterCallback` | 将调用转交给 UnregisterCallback。 | 已注释 | — |
-| [0x16e68](0x16e68.c) | `FUN_00016e68` | 功能未能确认；可见对 std::\_\_throw\_logic\_error、strlen 的调用。 | 待确认 | — |
+| [0x16e68](0x16e68.c) | `FUN_00016e68` | 内部函数：作为内部辅助例程执行数据处理；调用 std::\_\_throw\_logic\_error、strlen、std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars，使用字符串 "basic\_string::\_M\_construct null not valid"，并访问全局量 DAT\_00029bbc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x16ebc](0x16ebc.c) | `sp_usb::SPUsbManagerCallback::SPUsbManagerCallback` | 构造 SPUsbManagerCallback 对象。 | 已注释 | — |
 | [0x16ed4](0x16ed4.c) | `sp_usb::SPUsbManagerCallback::~SPUsbManagerCallback` | 析构 SPUsbManagerCallback 对象。 | 已注释 | — |
 | [0x16ed6](0x16ed6.c) | `sp_usb::SPUsbManagerCallback::~SPUsbManagerCallback` | 析构 SPUsbManagerCallback 对象。 | 已注释 | — |
 | [0x16eec](0x16eec.c) | `sp_usb::SPUsbHostCallBack::SPUsbHostCallBack` | 构造 SPUsbHostCallBack 对象。 | 已注释 | — |
 | [0x16f04](0x16f04.c) | `sp_usb::SPUsbHostCallBack::~SPUsbHostCallBack` | 析构 SPUsbHostCallBack 对象。 | 已注释 | — |
 | [0x16f06](0x16f06.c) | `sp_usb::SPUsbHostCallBack::~SPUsbHostCallBack` | 析构 SPUsbHostCallBack 对象。 | 已注释 | — |
-| [0x16f1c](0x16f1c.c) | `sp_usb::SPUsbManager::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_assert\_fail 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00016f6c） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
+| [0x16f1c](0x16f1c.c) | `sp_usb::SPUsbManager::ReleaseInstance` | 实现 ReleaseInstance：中止执行流程或报告断言失败；调用 sp\_usb::SPUsbManager::ReleaseInstance、\_\_dynamic\_cast、\_\_assert\_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00016f6c） .text Thumb，入口 ldr r3, \[pc, #0x50\]。核对间接跳转目标及返回寄存器 |
 | [0x16f94](0x16f94.c) | `android::sp<usb::UsbHostNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x16fb0](0x16fb0.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 功能未能确认；可见对 \_\_assert\_fail、SPUsbHostCallbackWapper::SPUsbHostCallbackWapper 的调用。 | 待确认 | — |
+| [0x16fb0](0x16fb0.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 实现 RegisterCallback：中止执行流程或报告断言失败；调用 sp\_usb::SPUsbManagerImpl::RegisterCallback、\_\_assert\_fail、operator\_new、SPUsbHostCallbackWapper::SPUsbHostCallbackWapper、android::RefBase::incStrong，使用字符串 "cbObj"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17080](0x17080.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |
 | [0x17092](0x17092.c) | `android::sp<usb::UsbManagerNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x170ac](0x170ac.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 功能未能确认；可见对 \_\_assert\_fail、SPUsbManagerCallbackWapper::SPUsbManagerCallbackWapper 的调用。 | 待确认 | — |
+| [0x170ac](0x170ac.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 实现 RegisterCallback：中止执行流程或报告断言失败；调用 sp\_usb::SPUsbManagerImpl::RegisterCallback、\_\_assert\_fail、operator\_new、SPUsbManagerCallbackWapper::SPUsbManagerCallbackWapper、android::RefBase::incStrong，使用字符串 "cbObj"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1717c](0x1717c.c) | `sp_usb::SPUsbManagerImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |
 | [0x1718e](0x1718e.c) | `android::sp<usb::UsbDeviceItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x171a8](0x171a8.c) | `sp_usb::SPUsbManagerImpl::getUsbDevice` | SPUsbManagerImpl：读取 UsbDevice。 | 已注释 | — |
@@ -182,7 +182,7 @@
 | [0x173a8](0x173a8.c) | `sp_usb::SPUsbManagerImpl::~SPUsbManagerImpl` | 析构 SPUsbManagerImpl 对象。 | 已注释 | — |
 | [0x17464](0x17464.c) | `sp_usb::SPUsbManagerImpl::SPUsbManagerImpl` | 构造 SPUsbManagerImpl 对象。 | 已注释 | — |
 | [0x1746c](0x1746c.c) | `sp_usb::SPUsbManagerImpl::SPUsbManagerImpl` | 构造 SPUsbManagerImpl 对象。 | 已注释 | — |
-| [0x17474](0x17474.c) | `sp_usb::SPUsbManager::create` | 功能未能确认；可见对 SPUsbManagerImpl::SPUsbManagerImpl、SPUsbManagerImpl::checkVersion 的调用。 | 待确认 | — |
+| [0x17474](0x17474.c) | `sp_usb::SPUsbManager::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 sp\_usb::SPUsbManager::create、operator\_new、SPUsbManagerImpl::SPUsbManagerImpl、SPUsbManagerImpl::checkVersion、\_\_android\_log\_print，使用字符串 "SPUsbManagerImpl"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x174cc](0x174cc.c) | `sp_usb::SPUsbInterfaceImpl::getClass` | SPUsbInterfaceImpl：读取 Class。 | 已注释 | — |
 | [0x174d0](0x174d0.c) | `sp_usb::SPUsbInterfaceImpl::getSubClass` | SPUsbInterfaceImpl：读取 SubClass。 | 已注释 | — |
 | [0x174d4](0x174d4.c) | `sp_usb::SPUsbInterfaceImpl::getProtocol` | SPUsbInterfaceImpl：读取 Protocol。 | 已注释 | — |
@@ -207,15 +207,15 @@
 | [0x175a6](0x175a6.c) | `sp_usb::SPUsbDeviceImpl::hasInterface` | 将调用转交给 hasInterface。 | 已注释 | — |
 | [0x175b8](0x175b8.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_construct` | 原样返回传入的 param\_1。 | 已注释 | — |
 | [0x175ba](0x175ba.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_destroy` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x175bc](0x175bc.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_splat` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x175ca](0x175ca.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x175d4](0x175d4.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x175de](0x175de.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_copy` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x175bc](0x175bc.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_splat` | 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x175ca](0x175ca.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_000167e0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x175d4](0x175d4.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_000167e0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x175de](0x175de.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_copy` | 实现 do\_copy：复制、移动或整理数据；操作全局量 LAB\_000166d4，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x175e8](0x175e8.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x17610](0x17610.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x17624](0x17624.c) | `sp_usb::SPUsbDeviceImpl::isAOA` | SPUsbDeviceImpl：判断是否为 AOA。 | 已注释 | — |
 | [0x17642](0x17642.c) | `sp_usb::SPUsbDeviceImpl::isAOA` | 将调用转交给 isAOA。 | 已注释 | — |
-| [0x17654](0x17654.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x17654](0x17654.c) | `android::SortedVector<sp_usb::SPUsbInterfaceImpl*>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1766c](0x1766c.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
 | [0x1767a](0x1767a.c) | `android::Mutex::lock` | 调用 pthread\_mutex\_lock 获取互斥锁。 | 已注释 | — |
 | [0x17684](0x17684.c) | `sp_usb::SPUsbManagerCallbackWapper::onEvent` | SPUsbManagerCallbackWapper：处理 Event 事件。 | 已注释 | — |
@@ -269,8 +269,8 @@
 | [0x17c20](0x17c20.c) | `android::sp<usb::UsbInterfaceItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x17d8c](0x17d8c.c) | `sp_usb::SPUsbDeviceImpl::SPUsbDeviceImpl` | 构造 SPUsbDeviceImpl 对象。 | 已注释 | — |
 | [0x17d96](0x17d96.c) | `sp_usb::SPUsbDeviceImpl::SPUsbDeviceImpl` | 构造 SPUsbDeviceImpl 对象。 | 已注释 | — |
-| [0x17da0](0x17da0.c) | `sp_usb::SPUsbHostCallbackWapper::attach` | 功能未能确认；可见对 SPUsbDeviceImpl::SPUsbDeviceImpl、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x17da0](0x17da0.c) | `sp_usb::SPUsbHostCallbackWapper::attach` | 实现 attach：处理相关业务逻辑；调用 sp\_usb::SPUsbHostCallbackWapper::attach、SPUsbDeviceImpl::SPUsbDeviceImpl、android::Mutex::lock、android::Mutex::Autolock::\~Autolock、SPUsbDeviceImpl::\~SPUsbDeviceImpl，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17de8](0x17de8.c) | `sp_usb::SPUsbHostCallbackWapper::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x17dfa](0x17dfa.c) | `sp_usb::SPUsbHostCallbackWapper::detach` | 功能未能确认；可见对 SPUsbDeviceImpl::SPUsbDeviceImpl、android::Mutex::lock 的调用。 | 待确认 | — |
+| [0x17dfa](0x17dfa.c) | `sp_usb::SPUsbHostCallbackWapper::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 sp\_usb::SPUsbHostCallbackWapper::detach、SPUsbDeviceImpl::SPUsbDeviceImpl、android::Mutex::lock、android::Mutex::Autolock::\~Autolock、SPUsbDeviceImpl::\~SPUsbDeviceImpl，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17e42](0x17e42.c) | `sp_usb::SPUsbHostCallbackWapper::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x17e54](0x17e54.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

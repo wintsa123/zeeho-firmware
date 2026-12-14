@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、QString::QString 的调用。
+// 功能：LockSet::LeftOperator：返回上一级菜单，取 Menu 的 "MenuSet" 页面并 SetCurrentWidget 切换。
 // 名称：LeftOperator
 // 地址：0x13df58
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_clock、disableIRQinterrupts 的调用。
+// 功能：进程上下文 busy polling：按 sk->sk_napi_id 在 napi_hash 查找 NAPI，循环调用驱动 poll 回调并维护预算与时间限制，处理 softirq 挂起和 napi_complete_done，直到收到数据或超过时限，返回是否有事件处理。
 // 名称：sk_busy_loop
 // 地址：0xc06272cc
 // 组件：Linux

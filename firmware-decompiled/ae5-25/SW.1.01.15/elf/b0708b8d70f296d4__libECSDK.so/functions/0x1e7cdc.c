@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_sign 的调用。
+// 功能：实现 X509_CRL_sign：转换、编码或序列化数据；调用 ASN1_item_sign，返回处理结果。
 // 名称：X509_CRL_sign
 // 地址：0x1e7cdc
 // 组件：libECSDK.so

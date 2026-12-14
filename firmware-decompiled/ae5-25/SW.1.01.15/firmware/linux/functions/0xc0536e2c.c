@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_warmup 的调用。
+// 功能：用给定种子初始化单个 prandom 状态
 // 名称：prandom_seed
 // 地址：0xc0536e2c
 // 组件：Linux

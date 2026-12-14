@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Nvs_FindInList、Nvs_GetFreeListEntry 的调用。
+// 功能：实现 Nvs_PutHidInfo：设置、写入或发送数据；调用 Nvs_FindInList、Nvs_GetFreeListEntry、sprintf、CsrBtFopen、CsrBtFwrite，使用字符串 "dev%04x%02x%06x.hid"，并访问全局量 DAT_00300144，根据条件分支处理。
 // 名称：Nvs_PutHidInfo
 // 地址：0x101958
 // 组件：libGbtsTask.so

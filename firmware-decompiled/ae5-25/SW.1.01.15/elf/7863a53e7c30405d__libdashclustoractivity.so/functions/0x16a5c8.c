@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QList<CCallbacllAdapter<BoardBottomBar,void>> 深拷贝：分配 0xc 字节节点并复制回调的 3 个字段。
 // 名称：node_copy
 // 地址：0x16a5c8
 // 组件：libdashclustoractivity.so

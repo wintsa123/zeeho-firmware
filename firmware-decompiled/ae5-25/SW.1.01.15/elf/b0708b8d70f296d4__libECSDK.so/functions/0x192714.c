@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signal、alarm 的调用。
+// 功能：实现 recv_packet：查询、读取或获取所需数据；调用 signal、alarm、recvfrom、gettimeofday、unpack，根据条件分支处理，返回处理结果。
 // 名称：recv_packet
 // 地址：0x192714
 // 组件：libECSDK.so

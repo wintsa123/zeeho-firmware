@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kmem_cache_alloc 的调用。
+// 功能：分配 blkcg 结构并初始化：kmem_cache_alloc 分配后为各已注册策略分配 policy data，失败时回滚释放。
 // 名称：blkcg_css_alloc
 // 地址：0xc052a6dc
 // 组件：Linux

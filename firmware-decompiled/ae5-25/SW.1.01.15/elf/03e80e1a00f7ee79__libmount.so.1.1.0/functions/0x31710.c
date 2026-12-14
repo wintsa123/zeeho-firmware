@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、epoll_create1 的调用。
+// 功能：实现 mnt_monitor_get_fd：查询、读取或获取所需数据；调用 getpid、fprintf、FUN_00030894、epoll_create1、__errno_location，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_monitor_get_fd
 // 地址：0x31710
 // 组件：libmount.so.1.1.0

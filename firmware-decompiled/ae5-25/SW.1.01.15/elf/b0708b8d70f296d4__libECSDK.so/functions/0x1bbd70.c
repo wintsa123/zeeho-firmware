@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_obj2nid、ERR_put_error 的调用。
+// 功能：实现 PKCS7_add_recipient_info：设置、写入或发送数据；调用 OBJ_obj2nid、ERR_put_error、sk_push，使用字符串 "pk7_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_add_recipient_info
 // 地址：0x1bbd70
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 av_codec_get_pkt_timebase：查询、读取或获取所需数据；读写参数对象字段，使用常量 0x38c、0x388，返回处理结果。
 // 名称：av_codec_get_pkt_timebase
 // 地址：0x340bf8
 // 组件：libavcodec.so.56.13.100

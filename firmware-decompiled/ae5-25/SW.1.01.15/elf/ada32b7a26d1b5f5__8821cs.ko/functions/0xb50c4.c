@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select_and_dequeue_pending_xmitbuf、rtw_is_xmit_blocked 的调用。
+// 功能：实现 _dequeue_writeport：处理相关业务逻辑；调用 select_and_dequeue_pending_xmitbuf、rtw_is_xmit_blocked、rtw_halmac_sdio_tx_allowed、enqueue_pending_xmitbuf_to_head、_rtw_write_port，使用字符串 "%s%sRTW: %s: bSurpriseRemoved(write port) "，并访问全局量 LAB_000b5162，根据条件分支处理。
 // 名称：_dequeue_writeport
 // 地址：0xb50c4
 // 组件：8821cs.ko

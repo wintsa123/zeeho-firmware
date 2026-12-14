@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::jumpToDownload：记录日志后调用 refreshEasyConnectView(this,3) 切换到下载页面。
 // 名称：jumpToDownload
 // 地址：0x51814
 // 组件：libcfeasyconnect.so

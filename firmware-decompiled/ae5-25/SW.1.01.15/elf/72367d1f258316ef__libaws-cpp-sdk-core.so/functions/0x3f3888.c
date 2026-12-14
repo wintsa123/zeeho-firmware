@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按索引读取 aws_array_list 元素：校验列表与目标指针，若 index<length 则 memcpy 元素到输出并返回 0，否则设置错误码 10。
 // 名称：FUN_003f3888
 // 地址：0x3f3888
 // 组件：libaws-cpp-sdk-core.so

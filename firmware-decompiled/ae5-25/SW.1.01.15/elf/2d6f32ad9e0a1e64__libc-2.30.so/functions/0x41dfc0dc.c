@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 posix_spawn_file_actions_destroy：清理、释放相关资源或注销对象；调用 free，操作全局量 LAB_41dfc11e，根据条件分支处理，包含循环遍历。
 // 名称：posix_spawn_file_actions_destroy
 // 地址：0x41dfc0dc
 // 组件：libc-2.30.so

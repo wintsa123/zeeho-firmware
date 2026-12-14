@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterWriteCDATA 的调用。
+// 功能：实现 xmlTextWriterWriteVFormatCDATA：转换、编码或序列化数据；调用 FUN_0009d1c0、xmlTextWriterWriteCDATA，根据条件分支处理，返回处理结果。
 // 名称：xmlTextWriterWriteVFormatCDATA
 // 地址：0x9ea78
 // 组件：libxml2.so.2.7.8

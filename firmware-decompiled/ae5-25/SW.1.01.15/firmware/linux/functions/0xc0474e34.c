@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、bdi_set_max_ratio 的调用。
+// 功能：写 bdi 的 max_ratio：kstrtouint 解析十进制后调用 bdi_set_max_ratio。
 // 名称：max_ratio_store
 // 地址：0xc0474e34
 // 组件：Linux

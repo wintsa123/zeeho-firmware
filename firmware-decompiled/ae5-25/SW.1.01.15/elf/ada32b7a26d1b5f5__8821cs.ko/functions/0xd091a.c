@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_gid 的调用。
+// 功能：实现 phydm_rx_statistic_cal：处理相关业务逻辑；调用 phydm_get_gid，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_rx_statistic_cal
 // 地址：0xd091a
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThreadStorageData::finish 的调用。
+// 功能：实现 cleanupThreadData：清理、释放相关资源或注销对象；调用 QCoreApplicationPrivate::cleanupThreadData、QThreadStorageData::finish、FUN_414de02c、FUN_4159c20a、FUN_414dfd8c，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：cleanupThreadData
 // 地址：0x4159b7f6
 // 组件：libQt5Core.so.5.3.2

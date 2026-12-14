@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_check_purpose、ERR_put_error 的调用。
+// 功能：实现 cms_set1_keyid：设置、写入或发送数据；调用 X509_check_purpose、ERR_put_error、ASN1_STRING_dup、ASN1_OCTET_STRING_free，使用字符串 "cms_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cms_set1_keyid
 // 地址：0x226d28
 // 组件：libECSDK.so

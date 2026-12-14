@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、core_sha256_init 的调用。
+// 功能：实现 core_hmac_sha256：处理相关业务逻辑；调用 memcpy、core_sha256_init、core_sha256_starts、core_sha256_update、core_sha256_finish，根据条件分支处理，包含循环遍历。
 // 名称：core_hmac_sha256
 // 地址：0x33994
 // 组件：libaiot.so

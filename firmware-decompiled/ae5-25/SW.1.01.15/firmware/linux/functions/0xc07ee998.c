@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、snprintf 的调用。
+// 功能：为网络命名空间创建 nf_log 日志 sysctl 表：创建 /proc/net/nf_log 文件，初始化 13 个日志类型参数项，并注册 net/netfilter/nf_log sysctl，失败时删除 proc 文件。
 // 名称：nf_log_net_init
 // 地址：0xc07ee998
 // 组件：Linux

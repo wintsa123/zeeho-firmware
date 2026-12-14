@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：ECC 椭圆曲线运算：按曲线类型生成本端 ECC 密钥对；先检查 param_1 是否为空；返回计算结果或状态码。
 // 名称：FUN_005079e0
 // 地址：0x5079e0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 __asan_addr_is_in_fake_stack：检查条件或比较数据并返回判断结果；调用 FUN_0003c6e8，根据条件分支处理，读写参数对象字段。
 // 名称：__asan_addr_is_in_fake_stack
 // 地址：0x3ec5c
 // 组件：libasan.so.5.0.0

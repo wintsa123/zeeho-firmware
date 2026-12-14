@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000363a4、FUN_00036f6c。
+// 功能：实现 blkid_devno_to_wholedisk：处理相关业务逻辑；调用 FUN_000363a4、FUN_00036f6c、FUN_000346e4，根据条件分支处理。
 // 名称：blkid_devno_to_wholedisk
 // 地址：0x18684
 // 组件：libblkid.so.1.1.0

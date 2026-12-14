@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、LogPrint 的调用。
+// 功能：实现 requestExit：处理相关业务逻辑；调用 XOSAL::Thread::requestExit、Mutex::lock、LogPrint、Mutex::unlock，使用字符串 "<2>[ xosal ][%s %s %s %d] WRN:"，根据条件分支处理，读写参数对象字段。
 // 名称：requestExit
 // 地址：0x17088
 // 组件：libxosal.so

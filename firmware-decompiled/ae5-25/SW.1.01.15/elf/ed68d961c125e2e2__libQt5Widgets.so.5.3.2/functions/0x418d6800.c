@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAction::setChecked、QWidget::windowHandle 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QDockWidget::event、FUN_418d6c74、FUN_418e3884、FUN_418e50a4、FUN_418d5f68，操作全局量 LAB_418d6964、LAB_418d68d4，按多分支选择处理路径，读写参数对象字段。
 // 名称：event
 // 地址：0x418d6800
 // 组件：libQt5Widgets.so.5.3.2

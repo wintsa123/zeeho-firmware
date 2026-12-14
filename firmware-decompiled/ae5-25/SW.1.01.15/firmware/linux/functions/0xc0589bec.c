@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、pm_qos_sysfs_add_latency_tolerance 的调用。
+// 功能：暴露设备 latency_tolerance sysfs：互斥下调用 pm_qos_sysfs_add_latency_tolerance 创建属性。
 // 名称：dev_pm_qos_expose_latency_tolerance
 // 地址：0xc0589bec
 // 组件：Linux

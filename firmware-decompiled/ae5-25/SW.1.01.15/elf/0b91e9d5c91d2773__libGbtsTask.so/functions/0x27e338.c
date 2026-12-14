@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、rfc_host_handler 的调用。
+// 功能：实现 rfc_iface_handler：处理相关业务逻辑；调用 CsrSchedMessageGet、rfc_host_handler、rfc_check_sm_response、CsrPmemFree、rfc_l2cap_handler，按多分支选择处理路径。
 // 名称：rfc_iface_handler
 // 地址：0x27e338
 // 组件：libGbtsTask.so

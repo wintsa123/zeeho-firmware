@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_log_enable、__android_log_print 的调用。
+// 功能：实现 BTSrv_unregSdpRfcommUuid：清理、释放相关资源或注销对象；调用 is_log_enable、get_log_level、__android_log_print、memset、sprintf，使用字符串 "goc-ipc"，根据条件分支处理，包含循环遍历。
 // 名称：BTSrv_unregSdpRfcommUuid
 // 地址：0x1edec
 // 组件：libbt-ipc.so

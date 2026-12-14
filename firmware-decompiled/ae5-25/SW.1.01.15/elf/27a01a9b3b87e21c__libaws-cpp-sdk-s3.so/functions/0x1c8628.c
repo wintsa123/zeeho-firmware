@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetUseArnRegion：查询、读取或获取所需数据；调用 Aws::S3::Endpoint::S3ClientContextParameters::GetUseArnRegion、allocator、std::__cxx11::string::string、Aws::Endpoint::ClientContextParameters::GetParameter、std::__cxx11::string::~string，使用字符串 "UseArnRegion"，返回处理结果。
 // 名称：GetUseArnRegion
 // 地址：0x1c8628
 // 组件：libaws-cpp-sdk-s3.so

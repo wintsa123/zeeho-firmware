@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioControlPrivate::changeCurTrackVolume 的调用。
+// 功能：调整主音轨档位音量的对外封装：以 AudioTag=0 转发到 changeCurTrackVolume。
 // 名称：changeMainTrackStepVolume
 // 地址：0x43aa8
 // 组件：libapis.so.1.0.0

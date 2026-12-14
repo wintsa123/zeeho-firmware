@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
+// 功能：SysEvent::getParameterData：返回系统事件对象偏移 0x10 的 QVariant 参数据。
 // 名称：getParameterData
 // 地址：0x41f98182
 // 组件：libappframework.so.1.0.0

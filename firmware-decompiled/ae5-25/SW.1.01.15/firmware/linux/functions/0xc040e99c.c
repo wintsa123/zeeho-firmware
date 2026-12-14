@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、arm_copy_from_user 的调用。
+// 功能：ptrace 设置 FPA 浮点寄存器：置 VFP/FPA 有效标志，按偏移从用户或内核缓冲复制最多 0x74 字节
 // 名称：fpa_set
 // 地址：0xc040e99c
 // 组件：Linux

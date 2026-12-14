@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、mnt_unref_cache 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 close、mnt_unref_cache，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002668c
 // 地址：0x2668c
 // 组件：libmount.so.1.1.0

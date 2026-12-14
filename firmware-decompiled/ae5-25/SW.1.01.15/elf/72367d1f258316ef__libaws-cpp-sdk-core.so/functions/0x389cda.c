@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SealElementIfJustOpened、Write 的调用。
+// 功能：封装尚打开的父标签，按 cdata 标志输出 <![CDATA[原文]]> 或经 PrintString 转义后的普通文本。
 // 名称：PushText
 // 地址：0x389cda
 // 组件：libaws-cpp-sdk-core.so

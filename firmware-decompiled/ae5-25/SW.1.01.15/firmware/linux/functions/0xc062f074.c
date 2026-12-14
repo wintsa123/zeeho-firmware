@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、neigh_fill_info 的调用。
+// 功能：构造并广播邻居通知：分配 netlink skb，按 RTM_NEWNEIGH/DELNEIGH 填充邻居信息并发送到 RTNLGRP_NEIGH 组；失败时记录套接字错误。
 // 名称：__neigh_notify
 // 地址：0xc062f074
 // 组件：Linux

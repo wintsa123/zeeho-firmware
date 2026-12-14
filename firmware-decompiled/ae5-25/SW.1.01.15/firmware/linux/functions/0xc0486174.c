@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、set_page_dirty 的调用。
+// 功能：swap 写 bio 完成回调：检查 bio 状态，出错时置 PageError 并把页重新置脏，清除 PageReclaim/写回状态，解锁页唤醒等待者，最后 bio_put 释放 bio。
 // 名称：end_swap_bio_write
 // 地址：0xc0486174
 // 组件：Linux

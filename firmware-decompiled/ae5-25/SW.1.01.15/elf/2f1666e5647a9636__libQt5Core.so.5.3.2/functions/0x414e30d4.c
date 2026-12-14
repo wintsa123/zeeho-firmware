@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 startsWith：处理相关业务逻辑；调用 QByteArray::startsWith、memcmp，根据条件分支处理，返回处理结果。
 // 名称：startsWith
 // 地址：0x414e30d4
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Endpoint::BuiltInParameters::GetAllParameters、Aws::Endpoint::ClientContextParameters::GetAllParameters 的调用。
+// 功能：实现 ResolveEndpoint：解析输入并执行相应处理流程；调用 Aws::Endpoint::BuiltInParameters::GetAllParameters、Aws::Endpoint::ClientContextParameters::GetAllParameters、Aws::Endpoint::ResolveEndpointDefaultImpl，读写参数对象字段。
 // 名称：ResolveEndpoint
 // 地址：0x2b07cc
 // 组件：libaws-cpp-sdk-s3.so

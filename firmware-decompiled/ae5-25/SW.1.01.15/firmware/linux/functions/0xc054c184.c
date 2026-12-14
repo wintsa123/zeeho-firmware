@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的查找路径（fb_find_best_display），调用 __memzero、fb_find_best_mode。
+// 功能：在显示模式列表中挑选最佳显示模式：列表为空返回 NULL；优先选择 flag 含 FB_MODE_IS_FIRST（0x10）的首选模式；若 monspecs 未标记隔行（+0x86 bit1）且物理尺寸 max_x/max_y（+0x8a/+0x8b）非 0，则按其换算目标分辨率（*7200/254）调用 fb_find_best_mode 寻找合适模式并返回；否则返回首选模式或链表首项。
 // 名称：fb_find_best_display
 // 地址：0xc054c184
 // 组件：Linux

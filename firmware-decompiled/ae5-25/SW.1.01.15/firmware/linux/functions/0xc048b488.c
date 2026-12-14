@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_percpu、kfree 的调用。
+// 功能：释放 kmem_cache 自身资源：归还 per-CPU 数组，并释放 sysfs 共享 name/stats 结构
 // 名称：__kmem_cache_release
 // 地址：0xc048b488
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、_rtw_time_after 的调用。
+// 功能：实现 rtw_get_oldest_wlan_network：查询、读取或获取所需数据；调用 rtw_end_of_queue_search、_rtw_time_after，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：rtw_get_oldest_wlan_network
 // 地址：0x27058
 // 组件：8821cs.ko

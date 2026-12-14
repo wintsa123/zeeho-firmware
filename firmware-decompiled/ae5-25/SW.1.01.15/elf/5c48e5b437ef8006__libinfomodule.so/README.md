@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 394 · 未确认 47 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 394 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spapp/lib/module/default/libinfomodule.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、getModuleObj、deleter。以下功能依据静态注释推断。
+共享库 · entry、deleter。以下功能依据静态注释推断。
 
 - [0x42096e5c](functions/0x42096e5c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x42096f24](functions/0x42096f24.c) Module：读取 ModuleObj。
 - [0x42096f28](functions/0x42096f28.c) 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。
+- [0x42096f34](functions/0x42096f34.c) 通过共享指针控制块中的删除器间接清理对象，具体析构目标待核。
 
 ## 调用线索
 

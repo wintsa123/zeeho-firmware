@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：以统一格式打印 FAT 文件系统消息：preprint "%sFAT-fs (%s): %pV"，参数含 sb 的设备名与格式化 va_list。
 // 名称：fat_msg
 // 地址：0xc04fac8e
 // 组件：Linux

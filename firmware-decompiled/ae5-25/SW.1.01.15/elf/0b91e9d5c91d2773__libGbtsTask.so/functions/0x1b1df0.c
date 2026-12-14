@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtCmRfcStartInitiateConnection 的调用。
+// 功能：实现 CsrBtCmDmSmAccessCfmHandler：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrBtCmRfcStartInitiateConnection、FUN_001b13c0，操作全局量 DAT_002fd634、LAB_001b1e3e，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmSmAccessCfmHandler
 // 地址：0x1b1df0
 // 组件：libGbtsTask.so

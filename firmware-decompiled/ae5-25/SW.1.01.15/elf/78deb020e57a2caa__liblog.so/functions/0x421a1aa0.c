@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 android_log_format_free：转换、编码或序列化数据；调用 free，包含循环遍历，读写参数对象字段。
 // 名称：android_log_format_free
 // 地址：0x421a1aa0
 // 组件：liblog.so

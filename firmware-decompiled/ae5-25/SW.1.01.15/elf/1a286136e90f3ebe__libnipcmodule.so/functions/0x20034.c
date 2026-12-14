@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：api_logic_cfgwordfun：把16字节配置字逐位解包到 Api_VeData 的 this+0x16a..0x179，并打印原始HEX与解析结果。
 // 名称：api_logic_cfgwordfun
 // 地址：0x20034
 // 组件：libnipcmodule.so

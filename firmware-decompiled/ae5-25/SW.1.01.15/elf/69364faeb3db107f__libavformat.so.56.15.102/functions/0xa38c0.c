@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、av_log 的调用。
+// 功能：实现 avpriv_new_chapter：初始化、分配或创建对象并建立所需关联；调用 SBORROW4、av_log、av_mallocz、av_dynarray_add、av_dict_set，使用字符串 "Chapter end time %lld before start %lld "，并访问全局量 LAB_000a3916，根据条件分支处理。
 // 名称：avpriv_new_chapter
 // 地址：0xa38c0
 // 组件：libavformat.so.56.15.102

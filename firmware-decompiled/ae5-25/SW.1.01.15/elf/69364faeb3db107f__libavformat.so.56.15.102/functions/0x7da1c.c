@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_set_pts_info、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avpriv_set_pts_info、avio_seek、avio_rb32、avio_rb16、avpriv_request_sample，使用字符串 "MLTI with multiple MDPR"，并访问全局量 DAT_000c3f44，根据条件分支处理。
 // 名称：FUN_0007da1c
 // 地址：0x7da1c
 // 组件：libavformat.so.56.15.102

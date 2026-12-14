@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy、close 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread_mutex_destroy、FUN_0002093c、close、memset，操作全局量 DAT_00075874，根据条件分支处理。
 // 名称：FUN_00018d3c
 // 地址：0x18d3c
 // 组件：libcurl.so

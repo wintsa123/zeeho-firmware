@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_align_dimensions2、av_image_fill_linesizes 的调用。
+// 功能：实现 avcodec_default_get_buffer2：中止执行流程或报告断言失败；调用 avcodec_align_dimensions2、av_image_fill_linesizes、FUN_003e7f94、av_image_fill_pointers、av_buffer_pool_uninit，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 LAB_003401fa，根据条件分支处理。
 // 名称：avcodec_default_get_buffer2
 // 地址：0x33ffe8
 // 组件：libavcodec.so.56.13.100

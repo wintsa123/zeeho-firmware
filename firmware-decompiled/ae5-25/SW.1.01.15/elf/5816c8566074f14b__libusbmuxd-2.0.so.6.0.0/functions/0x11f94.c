@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、plist_new_dict 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strdup、plist_new_dict、plist_new_string、plist_dict_set_item、plist_new_uint，使用字符串 "libusbmuxd 2.0.2"，并访问全局量 DAT_000271b8，根据条件分支处理。
 // 名称：FUN_00011f94
 // 地址：0x11f94
 // 组件：libusbmuxd-2.0.so.6.0.0

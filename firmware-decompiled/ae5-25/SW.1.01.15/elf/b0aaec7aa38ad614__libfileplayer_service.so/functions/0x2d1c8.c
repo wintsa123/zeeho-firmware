@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_MP3_GetID3Pic：查询、读取或获取所需数据；调用 spfileplayer::FilePlayer::FILE_MP3_GetID3Pic，操作全局量 LAB_0002335c，返回处理结果。
 // 名称：FILE_MP3_GetID3Pic
 // 地址：0x2d1c8
 // 组件：libfileplayer_service.so

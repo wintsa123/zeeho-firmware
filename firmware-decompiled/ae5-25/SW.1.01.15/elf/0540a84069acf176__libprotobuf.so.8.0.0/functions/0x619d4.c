@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 AddCheckpoint：设置、写入或发送数据；调用 google::protobuf::DescriptorPool::Tables::AddCheckpoint、_M_realloc_insert<google::protobuf::DescriptorPool::Tables::CheckPoint>，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：AddCheckpoint
 // 地址：0x619d4
 // 组件：libprotobuf.so.8.0.0

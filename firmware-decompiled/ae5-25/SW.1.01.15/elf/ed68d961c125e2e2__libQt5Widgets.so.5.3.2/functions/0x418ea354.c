@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAction::isEnabled、QAction::menu 的调用。
+// 功能：实现 internalDelayedPopup：处理相关业务逻辑；调用 QMenu::internalDelayedPopup、FUN_4186e0fe、FUN_4186e10c、FUN_418ea250、QAction::isEnabled，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：internalDelayedPopup
 // 地址：0x418ea354
 // 组件：libQt5Widgets.so.5.3.2

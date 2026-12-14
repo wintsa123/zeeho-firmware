@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_shared_library_clean_up 的调用。
+// 功能：卸载 PKCS#11 库：调用 C_Finalize、清理共享库并释放库描述符
 // 名称：FUN_00472d64
 // 地址：0x472d64
 // 组件：libaws-cpp-sdk-core.so

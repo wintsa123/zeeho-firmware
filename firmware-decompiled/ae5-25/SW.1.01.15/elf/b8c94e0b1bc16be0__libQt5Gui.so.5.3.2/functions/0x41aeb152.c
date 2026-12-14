@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QKeyEvent::modifiers、instance 的调用。
+// 功能：实现 possibleKeys：处理相关业务逻辑；调用 QKeyMapper::possibleKeys、FUN_41ad6a76、FUN_41ad6ade、QKeyEvent::modifiers、FUN_41aeb29a，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：possibleKeys
 // 地址：0x41aeb152
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、nl80211_send_disassoc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 software_udf、nl80211_send_disassoc、warn_slowpath_null、__cfg80211_disconnected、cfg80211_sme_disassoc，使用字符串 "net/wireless/mlme.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000279f8
 // 地址：0x279f8
 // 组件：cfg80211.ko

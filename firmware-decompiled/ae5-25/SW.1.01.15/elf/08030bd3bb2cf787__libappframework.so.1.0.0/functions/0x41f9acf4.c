@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。
+// 功能：ModuleManagerImpl::unloadModuleByName：按模块名卸载；校验模块、模块信息存在且 ModuleOnOff 不为 true 后，移除模块与加载器映射项并调用 QPluginLoader::unload，返回操作结果。
 // 名称：unloadModuleByName
 // 地址：0x41f9acf4
 // 组件：libappframework.so.1.0.0

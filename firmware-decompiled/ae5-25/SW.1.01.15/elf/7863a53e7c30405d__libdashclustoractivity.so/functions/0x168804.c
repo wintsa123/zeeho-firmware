@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙设备搜索 ScanBTPhone 中可见启动定时器。
+// 功能：启动蓝牙扫描：Api_BtPhone 实例存在时置 +0xcc 扫描标志为 1，调用 app_btphone_setscan 并启动 +0xd4 定时器，同时输出调试日志。
 // 名称：ScanBTPhone
 // 地址：0x168804
 // 组件：libdashclustoractivity.so

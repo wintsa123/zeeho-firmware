@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 SOBJ_Get_Vod_pfForceStop：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffa、0x2310，返回处理结果。
 // 名称：SOBJ_Get_Vod_pfForceStop
 // 地址：0x1daf8
 // 组件：libpregine.so

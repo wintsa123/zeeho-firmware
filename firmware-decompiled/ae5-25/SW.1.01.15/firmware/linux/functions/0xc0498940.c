@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_mnt、dput 的调用。
+// 功能：尝试下穿一层挂载：用 lookup_mnt 找当前 dentry 上挂载的第一个 child mount，找到则把 path 切到该挂载的 root dentry（lockref_get 引用），释放旧 dentry/mount 引用并返回 1，否则返回 0。
 // 名称：follow_down_one
 // 地址：0xc0498940
 // 组件：Linux

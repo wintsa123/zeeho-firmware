@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：获取 shmem 属性：先重算 inode 页数，再调用 generic_fillattr 填充大小与块数。
 // 名称：shmem_getattr
 // 地址：0xc04716b8
 // 组件：Linux

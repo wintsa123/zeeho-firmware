@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_total_size 的调用。
+// 功能：实现 nlmsg_set_default_size：检查条件或比较数据并返回判断结果；调用 nlmsg_total_size，操作全局量 DAT_00035404，根据条件分支处理。
 // 名称：nlmsg_set_default_size
 // 地址：0x1b984
 // 组件：libnl-3.so.200.26.0

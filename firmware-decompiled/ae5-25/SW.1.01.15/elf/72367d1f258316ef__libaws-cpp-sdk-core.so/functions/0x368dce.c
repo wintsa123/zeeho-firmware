@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、cJSON_AS4CPP_CreateArray 的调用。
+// 功能：JsonValue::WithArray：向 JSON 对象写入数组：遍历 Aws::Array 元素并添加字符串或 JsonValue 子项。（参数：std::__cxx11::string const&, Aws::Utils::Array<Aws::Utils::Json::JsonValue>&&）
 // 名称：WithArray
 // 地址：0x368dce
 // 组件：libaws-cpp-sdk-core.so

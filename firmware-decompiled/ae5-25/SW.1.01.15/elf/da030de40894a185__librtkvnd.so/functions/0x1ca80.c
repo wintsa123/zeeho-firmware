@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_get_data_length、bw_debug 的调用。
+// 功能：实现 h5_enqueue：设置、写入或发送数据；调用 skb_get_data_length、bw_debug、skb_free、skb_get_pkt_type、RtbQueueTail，使用字符串 "skb len > 0xFFF"，并访问全局量 DAT_00048e04，按多分支选择处理路径。
 // 名称：h5_enqueue
 // 地址：0x1ca80
 // 组件：librtkvnd.so

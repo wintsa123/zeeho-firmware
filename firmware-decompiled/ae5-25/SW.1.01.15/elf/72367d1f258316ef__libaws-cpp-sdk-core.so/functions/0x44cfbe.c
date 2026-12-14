@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：清理自定义数组对象：校验布局后按分配器释放数据存储，并把整个结构清零
 // 名称：FUN_0044cfbe
 // 地址：0x44cfbe
 // 组件：libaws-cpp-sdk-core.so

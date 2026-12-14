@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h2_frame_new_settings 的调用。
+// 功能：修改连接 SETTINGS：校验设置数组与数量匹配，复制设置并创建 SETTINGS 帧；在锁内检查连接开启状态，把帧和设置副本加入待处理队列并调度任务，连接关闭时记录错误并释放
 // 名称：FUN_0043858c
 // 地址：0x43858c
 // 组件：libaws-cpp-sdk-core.so

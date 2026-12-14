@@ -1,4 +1,4 @@
-// 功能：功能未能确认；电源管理 offStateEnter 中可见启动定时器。
+// 功能：PowerManagerModule::offStateEnter 关机状态进入处理：打印日志、置电源状态 this+0x4c=2；按上一状态 this+0x48 处理屏幕开关(0 时仅当 this[0x45] 非零才 openScreen，1 时 closeScreen)，随后 closeBT/closeWiFi；上一状态为1时读取 getVehicleOPCConfig 存 this[0x46]，OPC 模式则等待 MCU 通知退出，否则在 ACC 关闭(this+0x34==0)时打印 10 秒后关机并启动 this+0x30 定时器；上一状态为0且 ACC 关闭同样启动关机定时器。
 // 名称：offStateEnter
 // 地址：0x16194
 // 组件：libpowermanagermodule.so

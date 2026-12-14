@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注册 cleancache 后端：用 cmpxchg 把 ops 写入全局指针，已注册返回 -EBUSY，成功则 iterate_supers 为已有超级块补建缓存池
 // 名称：cleancache_register_ops
 // 地址：0xc048d2d0
 // 组件：Linux

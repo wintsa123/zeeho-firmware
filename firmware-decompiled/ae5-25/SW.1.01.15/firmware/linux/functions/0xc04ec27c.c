@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_listxattr、__kmalloc 的调用。
+// 功能：复制扩展属性从下层到上层：确认双方支持 xattr 后列出源属性名，分配缓冲逐个跳过 overlay 私有属性，用 vfs_getxattr 读取并按需扩容，再用 vfs_setxattr 写入目标，返回错误或 0。
 // 名称：ovl_copy_xattr
 // 地址：0xc04ec27c
 // 组件：Linux

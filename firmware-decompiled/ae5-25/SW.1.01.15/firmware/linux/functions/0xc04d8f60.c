@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、CARRY4 的调用。
+// 功能：预分配文件空间（fallocate）：写锁保护，校验偏移与模式，按需 fat_cont_expand 扩展、fat_add_cluster 分配簇，最后解锁并返回错误。
 // 名称：fat_fallocate
 // 地址：0xc04d8f60
 // 组件：Linux

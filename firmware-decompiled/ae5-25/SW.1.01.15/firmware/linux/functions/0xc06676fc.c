@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__pskb_copy_fclone 的调用。
+// 功能：TCP 报文发送核心：根据 skb 与 tcp_skb_cb 构造并填充 TCP 首部、选项、校验和，交给 IP 层发送并更新在途统计与拥塞控制状态。
 // 名称：__tcp_transmit_skb
 // 地址：0xc06676fc
 // 组件：Linux

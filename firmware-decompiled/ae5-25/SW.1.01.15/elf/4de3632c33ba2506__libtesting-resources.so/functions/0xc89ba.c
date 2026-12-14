@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：map<string,CodeLocation>::_M_lower_bound：按 less<string> 比较向下查找第一个键不小于目标字符串的节点并返回常量迭代器。
 // 名称：_M_lower_bound
 // 地址：0xc89ba
 // 组件：libtesting-resources.so

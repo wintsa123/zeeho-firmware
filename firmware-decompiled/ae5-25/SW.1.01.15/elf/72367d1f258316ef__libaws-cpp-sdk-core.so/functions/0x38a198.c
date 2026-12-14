@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::Value、PushUnknown 的调用。
+// 功能：取未知节点文本并调用 PushUnknown 输出原样标记。
 // 名称：Visit
 // 地址：0x38a198
 // 组件：libaws-cpp-sdk-core.so

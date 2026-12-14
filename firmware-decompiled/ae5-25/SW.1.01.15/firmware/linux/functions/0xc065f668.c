@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x4d8 处的操作。
+// 功能：校验并更新 TCP 重传提示：检查 skb 是否位于 retransmit_skb_hint 之前，需要时更新提示指针。
 // 名称：tcp_verify_retransmit_hint
 // 地址：0xc065f668
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UPRINT、str2dec 的调用。
+// 功能：读取或设置 HFP 配置：输出或修改 theAPP+0xbc 低 5 位，修改后发送延迟通知消息 0xd。
 // 名称：cmdHFPConfigSetting
 // 地址：0x3a8ec
 // 组件：libbt-ipc.so

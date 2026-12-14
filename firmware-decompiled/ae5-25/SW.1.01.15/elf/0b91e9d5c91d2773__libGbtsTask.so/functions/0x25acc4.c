@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Send_HCI_Disconnect、dm_acl_clear_active_mode 的调用。
+// 功能：实现 dm_sync_hci_connect_complete：初始化、分配或创建对象并建立所需关联；调用 FUN_00259c18、FUN_0025a46c、Send_HCI_Disconnect、dm_acl_clear_active_mode、CsrPanic，使用字符串 "BLUESTACK_PANIC"，并访问全局量 LAB_0025ad6a，根据条件分支处理。
 // 名称：dm_sync_hci_connect_complete
 // 地址：0x25acc4
 // 组件：libGbtsTask.so

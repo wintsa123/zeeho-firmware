@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、DoIsATTY 的调用。
+// 功能：判断文件描述符是否连接终端（保存并恢复 errno）。
 // 名称：IsATTY
 // 地址：0xb9f00
 // 组件：libtesting-resources.so

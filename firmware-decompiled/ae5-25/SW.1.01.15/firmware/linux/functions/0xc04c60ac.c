@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、memcmp 的调用。
+// 功能：查找 /proc/pid 下的静态条目：get_pid_task 获取 task 引用，线性遍历 pid_entry 数组，比较名称长度与 memcmp 内容匹配后调用 proc_pident_instantiate；未命中返回 -ENOENT，最后递减 task 引用计数。
 // 名称：proc_pident_lookup
 // 地址：0xc04c60ac
 // 组件：Linux

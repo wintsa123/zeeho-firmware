@@ -1,4 +1,4 @@
-// 功能：功能未能确认；GPIO 引脚的释放路径（gpio_int_free），调用 free_irq。
+// 功能：释放 GPIO 中断：pin<0x24 时调用 free_irq(pin+0x20,0) 注销中断并返回 0，调试开关开启时打印 gpio_int_free；pin 越界打印错误并返回 -1。
 // 名称：gpio_int_free
 // 地址：0xc054988c
 // 组件：Linux

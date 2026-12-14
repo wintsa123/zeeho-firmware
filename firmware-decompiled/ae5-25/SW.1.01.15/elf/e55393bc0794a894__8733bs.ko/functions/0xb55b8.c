@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 bVar5 分派处理分支。
+// 功能：实现 rtw_halmac_get_tx_dma_ch_map：查询、读取或获取所需数据；按多分支选择处理路径，包含循环遍历，读写参数对象字段，使用常量 0xd3c、0x104、0x1ac。
 // 名称：rtw_halmac_get_tx_dma_ch_map
 // 地址：0xb55b8
 // 组件：8733bs.ko

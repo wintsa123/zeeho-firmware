@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 解析原始；入参 param_1、param_2、param_3，主要调用 FUN_00481ea4、FUN_004831bc、FUN_00483458、FUN_00484ba0，并写入 p1+0x234 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0052d6ac
 // 地址：0x52d6ac
 // 组件：libaws-cpp-sdk-core.so

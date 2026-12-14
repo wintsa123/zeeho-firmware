@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、ParseUserDefinedType 的调用。
+// 功能：实现 ParseType：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseType、find、ParseUserDefinedType、io::Tokenizer::Next，操作全局量 DAT_000c1540，根据条件分支处理，返回处理结果。
 // 名称：ParseType
 // 地址：0x9aa84
 // 组件：libprotobuf.so.8.0.0

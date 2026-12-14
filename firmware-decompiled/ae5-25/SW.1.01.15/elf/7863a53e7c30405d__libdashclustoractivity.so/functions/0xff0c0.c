@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 app_keyDoLong 中可见停止定时器。
+// 功能：BaseWidget::app_keyDoLong：长按定时器回调；输出 keylong03s 调试日志并停止按键定时器，未被 isInterceptClick 拦截时置 this[0x1ba]=1 并调用 button_long_click_down。
 // 名称：app_keyDoLong
 // 地址：0xff0c0
 // 组件：libdashclustoractivity.so

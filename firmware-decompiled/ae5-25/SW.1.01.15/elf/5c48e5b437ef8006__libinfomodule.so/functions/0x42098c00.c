@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。
+// 功能：销毁 QMap<QString,QStringList> 的整棵树与 QMapData 头部。
 // 名称：destroy
 // 地址：0x42098c00
 // 组件：libinfomodule.so

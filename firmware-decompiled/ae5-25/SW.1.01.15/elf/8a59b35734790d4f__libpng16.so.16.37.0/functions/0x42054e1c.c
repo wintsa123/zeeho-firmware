@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_mem_fn、png_set_error_fn 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、png_set_mem_fn、png_set_error_fn、_setjmp、FUN_42054d60，操作全局量 LAB_42054a18_1，根据条件分支处理，返回处理结果。
 // 名称：FUN_42054e1c
 // 地址：0x42054e1c
 // 组件：libpng16.so.16.37.0

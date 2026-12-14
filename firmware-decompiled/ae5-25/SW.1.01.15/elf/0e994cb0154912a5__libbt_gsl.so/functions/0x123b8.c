@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_settime、logsystem_get_level 的调用。
+// 功能：实现 GL_TimerEnable：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_lock、timer_settime、pthread_mutex_unlock、logsystem_get_level、__errno_location，使用字符串 "[Bt_Stack][gl_timer]timer_settime,errno=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：GL_TimerEnable
 // 地址：0x123b8
 // 组件：libbt_gsl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrBtCml2caAutoConnectSetup 的调用。
+// 功能：实现 CsrBtCmDmAclDetachAclCloseHandler：清理、释放相关资源或注销对象；调用 CsrBtBdAddrEq、CsrBtCml2caAutoConnectSetup、CsrBtCmL2caConnectCancelCleanup、CsrBtBdAddrEqZero、dm_acl_close_req，操作全局量 LAB_001977aa，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmDmAclDetachAclCloseHandler
 // 地址：0x197778
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x4d4 处的操作。
+// 功能：关闭 TCP FACK 估算：清除 FACK 相关标志并把 fackets 统计并入 sacked_out。
 // 名称：tcp_disable_fack
 // 地址：0xc0662a2c
 // 组件：Linux

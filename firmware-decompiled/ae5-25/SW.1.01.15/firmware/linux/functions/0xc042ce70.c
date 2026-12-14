@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、alloc_workqueue_attrs 的调用。
+// 功能：准备新的工作队列属性：复制属性并为各节点/CPU 计算 cpumask，分配对应 pwq 收集到临时数组，失败时 cleanup 已创建对象。
 // 名称：apply_wqattrs_prepare
 // 地址：0xc042ce70
 // 组件：Linux

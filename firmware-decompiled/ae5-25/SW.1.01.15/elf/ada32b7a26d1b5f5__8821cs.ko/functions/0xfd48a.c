@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_iqk_set_gnt_wl_gnt_bt 的调用。
+// 功能：实现 _lok_one_shot_8821c：处理相关业务逻辑；调用 printk、_iqk_set_gnt_wl_gnt_bt、odm_write_4byte、ODM_delay_us、odm_get_rf_reg，使用字符串 "%s%sRTW: [RF] [IQK]==========S%d LOK ========…"，根据条件分支处理，包含循环遍历。
 // 名称：_lok_one_shot_8821c
 // 地址：0xfd48a
 // 组件：8821cs.ko

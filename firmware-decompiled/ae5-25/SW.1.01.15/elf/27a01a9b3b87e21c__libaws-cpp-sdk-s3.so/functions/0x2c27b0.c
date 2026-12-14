@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：实现 MakeShared<Aws::Http::ServiceSpecificParameters,Aws::Http::ServiceSpecificParameters&>：处理相关业务逻辑；调用 allocator、std::forward<Aws::Http::ServiceSpecificParameters&>。
 // 名称：MakeShared<Aws::Http::ServiceSpecificParameters,Aws::Http::ServiceSpecificParameters&>
 // 地址：0x2c27b0
 // 组件：libaws-cpp-sdk-s3.so

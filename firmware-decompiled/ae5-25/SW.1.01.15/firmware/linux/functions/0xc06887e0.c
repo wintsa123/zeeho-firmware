@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、CARRY4 的调用。
+// 功能：CUBIC拥塞避免：按CUBIC公式计算目标cwnd增量，调用tcp_slow_start/tcp_cong_avoid_ai更新拥塞窗口，处理tcp_cwnd_event。
 // 名称：bictcp_cong_avoid
 // 地址：0xc06887e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、Logging::GetLogSystem 的调用。
+// 功能：返回 ResponseStream 持有的底层流裸指针；未绑定时触发断言。
 // 名称：GetUnderlyingStream
 // 地址：0x391bdc
 // 组件：libaws-cpp-sdk-core.so

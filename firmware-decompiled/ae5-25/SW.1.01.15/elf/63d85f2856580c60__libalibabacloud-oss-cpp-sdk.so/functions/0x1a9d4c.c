@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001a9f66。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::shared_ptr<AlibabaCloud::OSS::EncryptionMaterials>const&>、std::forward<AlibabaCloud::OSS::CryptoConfiguration_const&>、FUN_001a9f66。
 // 名称：FUN_001a9d4c
 // 地址：0x1a9d4c
 // 组件：libalibabacloud-oss-cpp-sdk.so

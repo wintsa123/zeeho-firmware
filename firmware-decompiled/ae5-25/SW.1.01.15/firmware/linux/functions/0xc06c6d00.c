@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__alloc_skb 的调用。
+// 功能：把 XFRM 策略事件转换成 PF_KEY 通知并广播：跳过无监听者或已失效事件，按事件类型(新建/更新/删除/过期)映射 SADB_X_SPD* 类型字节，调用 pfkey_xfrm_policy2msg_prep 与 pfkey_xfrm_policy2msg 构造消息并填序号，再 pfkey_broadcast；SPDEXPIRE 等特殊情况单独构造 16 字节短消息。
 // 名称：pfkey_send_policy_notify
 // 地址：0xc06c6d00
 // 组件：Linux

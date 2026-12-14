@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 rtw_regsty_load_target_tx_power：查询、读取或获取所需数据；操作全局量 DAT_0017fbcc、DAT_0017fbf4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_regsty_load_target_tx_power
 // 地址：0x6a14c
 // 组件：8821cs.ko

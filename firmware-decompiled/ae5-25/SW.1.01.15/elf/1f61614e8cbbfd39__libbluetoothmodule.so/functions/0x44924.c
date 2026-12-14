@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：Qt 插件实例入口：首次调用时以静态 QPointer 懒创建 BlueToothModulePlugin 单例并注册退出析构，随后返回有效单例指针。
 // 名称：qt_plugin_instance
 // 地址：0x44924
 // 组件：libbluetoothmodule.so

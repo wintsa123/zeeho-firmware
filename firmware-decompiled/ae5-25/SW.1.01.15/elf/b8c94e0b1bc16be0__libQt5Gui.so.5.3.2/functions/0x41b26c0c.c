@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 length、QString::reallocData 的调用。
+// 功能：实现 text：处理相关业务逻辑；调用 QTextBlock::text、FUN_41ad6a76、length、QString::reallocData、position，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：text
 // 地址：0x41b26c0c
 // 组件：libQt5Gui.so.5.3.2

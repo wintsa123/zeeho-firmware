@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 region_intersects、warn_slowpath_fmt 的调用。
+// 功能：将物理地址映射为内核虚拟地址：用 region_intersects 判断该范围的资源类型，按 MEMREMAP_WT/WC/WB 标志选择 arch_memremap_wb 或 ioremap_wc，非法/混合范围告警。
 // 名称：memremap
 // 地址：0xc04608f4
 // 组件：Linux

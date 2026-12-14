@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 link、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00022ab8、link、free、__errno_location，根据条件分支处理，返回处理结果。
 // 名称：FUN_000a4444
 // 地址：0xa4444
 // 组件：libgfortran.so.5.0.0

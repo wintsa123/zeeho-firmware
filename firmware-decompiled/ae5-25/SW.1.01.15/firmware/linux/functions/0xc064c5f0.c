@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nfulnl_send、__local_bh_enable_ip 的调用。
+// 功能：nfulnl 实例超时定时器回调：若实例仍有累积 skb 则调用 __nfulnl_send 发送，随后恢复本地 BH 并递减实例引用计数。
 // 名称：nfulnl_timer
 // 地址：0xc064c5f0
 // 组件：Linux

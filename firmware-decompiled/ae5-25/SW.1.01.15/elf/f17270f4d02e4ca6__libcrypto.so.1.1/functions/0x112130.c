@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HMAC_CTX_reset、HMAC_Init_ex 的调用。
+// 功能：实现 HMAC_Init：初始化、分配或创建对象并建立所需关联；调用 HMAC_CTX_reset、HMAC_Init_ex，根据条件分支处理，返回处理结果。
 // 名称：HMAC_Init
 // 地址：0x112130
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x24 处的操作。
+// 功能：实现 rtnl_rule_set_ipproto：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0xfffeffff、0x10000，返回处理结果。
 // 名称：rtnl_rule_set_ipproto
 // 地址：0x4b7c0
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__memzero 的调用。
+// 功能：IP隧道发送主流程：解析目的/源地址与路由，处理TTL/TOS/分片与路径MTU，构造并写入外层IP头，经iptunnel_xmit发送；处理邻居不可达/ICMP错误。
 // 名称：ip_tunnel_xmit
 // 地址：0xc0683fb0
 // 组件：Linux

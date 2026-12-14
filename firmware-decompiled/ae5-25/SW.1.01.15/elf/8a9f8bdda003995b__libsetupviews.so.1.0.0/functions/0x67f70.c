@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、settingChanged 的调用。
+// 功能：ScaleSetSlider::scaleValueChanged：新值与该控件缓存的当前值不同时，更新缓存并以 setting key（this+0x24）发出 settingChanged 信号。
 // 名称：scaleValueChanged
 // 地址：0x67f70
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fsnotify_update_child_dentry_flags_part_0 的调用。
+// 功能：目录 inode 的 fsnotify 子 dentry 标志更新入口：判断 inode 为目录（S_IFDIR）时调用 __fsnotify_update_child_dentry_flags.part.0 遍历更新子 dentry 标志，否则直接返回
 // 名称：__fsnotify_update_child_dentry_flags
 // 地址：0xc04b8c2c
 // 组件：Linux

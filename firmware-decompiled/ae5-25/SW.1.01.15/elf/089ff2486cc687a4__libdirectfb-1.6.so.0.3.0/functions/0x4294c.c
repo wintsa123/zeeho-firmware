@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 SetOpaque：设置、写入或发送数据；调用 DirectFB::IWindow_Requestor::SetOpaque、fusion_call_execute3、direct_messages_derror、CoreWindow_Call，使用字符串 "%s: CoreWindow_Call( CoreWindow_SetOpaque ) f…"，根据条件分支处理，读写参数对象字段。
 // 名称：SetOpaque
 // 地址：0x4294c
 // 组件：libdirectfb-1.6.so.0.3.0

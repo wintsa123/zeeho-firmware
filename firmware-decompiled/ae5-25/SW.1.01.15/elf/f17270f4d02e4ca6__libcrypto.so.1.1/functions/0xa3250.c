@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 conf_ssl_get_cmd：查询、读取或获取所需数据；读写参数对象字段。
 // 名称：conf_ssl_get_cmd
 // 地址：0xa3250
 // 组件：libcrypto.so.1.1

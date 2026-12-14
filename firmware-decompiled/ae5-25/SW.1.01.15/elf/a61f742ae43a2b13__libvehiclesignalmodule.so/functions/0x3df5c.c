@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：将 Aws::Transfer::TransferStatus 枚举值格式化为对应状态名称并写入输出流。
 // 名称：operator<<
 // 地址：0x3df5c
 // 组件：libvehiclesignalmodule.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 246 · 未确认 36 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 246 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x421e4e78 → 0x421e5226 → 0x421e4f40 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x421e4e78 → 0x421e4f42 → 0x421e4f4c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -164,13 +164,13 @@
 | [0x421e4efc](0x421e4efc.c) | `_FINI_0` | ELF 退出清理，0x421fb434 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x421e4e20 调用 \_\_cxa\_finalize，再调用 0x421e4e9c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x421e4f3c](0x421e4f3c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x421e4f40](0x421e4f40.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x421e4f42](0x421e4f42.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Construct` | 功能未能确认。 | 待确认 | — |
+| [0x421e4f42](0x421e4f42.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Construct` | Qt 元类型 SvcControl::ExeStage 的拷贝构造回调：源指针非空时把 4 字节枚举值复制到目标地址。 | 已确认（静态）、重点复核 | — |
 | [0x421e4f4a](0x421e4f4a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x421e4f4c](0x421e4f4c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Construct` | 功能未能确认。 | 待确认 | — |
-| [0x421e4f54](0x421e4f54.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Delete` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x421e4f5e](0x421e4f5e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Delete` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x421e4f68](0x421e4f68.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Create` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x421e4f82](0x421e4f82.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Create` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
+| [0x421e4f4c](0x421e4f4c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Construct` | Qt 元类型 spappframework::ModuleManager::ModuleState 的拷贝构造回调：源非空时复制 4 字节枚举值。 | 已确认（静态）、重点复核 | — |
+| [0x421e4f54](0x421e4f54.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Delete` | Qt 元类型 SvcControl::ExeStage 的销毁回调：对非空指针调用 operator\_delete(ptr,4)。 | 已确认（静态）、重点复核 | — |
+| [0x421e4f5e](0x421e4f5e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Delete` | Qt 元类型 spappframework::ModuleManager::ModuleState 的销毁回调：非空时 operator\_delete(ptr,4)。 | 已确认（静态）、重点复核 | — |
+| [0x421e4f68](0x421e4f68.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<SvcControl::ExeStage,true>::Create` | Qt 元类型 SvcControl::ExeStage 的创建回调：operator\_new(4) 分配枚举对象，有源则复制值、否则置 0。 | 已确认（静态）、重点复核 | — |
+| [0x421e4f82](0x421e4f82.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<spappframework::ModuleManager::ModuleState,true>::Create` | Qt 元类型 spappframework::ModuleManager::ModuleState 的创建回调：operator\_new(4) 分配枚举对象，有源复制、无源置 0。 | 已确认（静态）、重点复核 | — |
 | [0x421e4f9c](0x421e4f9c.c) | `SvcControl::metaObject` | SvcControl：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x421e4fc4](0x421e4fc4.c) | `SvcControl::stageReady` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x421e4ff0](0x421e4ff0.c) | `SvcControl::stopped` | 发出 SvcControl 的 stopped 信号。 | 已注释 | — |
@@ -178,43 +178,43 @@
 | [0x421e5040](0x421e5040.c) | `SvcControl::finished` | 发出 SvcControl 的 finished 信号。 | 已注释 | — |
 | [0x421e5060](0x421e5060.c) | `SvcControl::pfc_server_start` | 发出 SvcControl 的 pfc\_server\_start 信号。 | 已注释 | — |
 | [0x421e5080](0x421e5080.c) | `FUN_421e5080` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
-| [0x421e5144](0x421e5144.c) | `QByteArray::detach` | 功能未能确认；可见对 QByteArray::reallocData 的调用。 | 待确认 | — |
-| [0x421e5172](0x421e5172.c) | `QString::toLocal8Bit` | 功能未能确认；可见对 QString::toLocal8Bit\_helper 的调用。 | 待确认 | — |
+| [0x421e5144](0x421e5144.c) | `QByteArray::detach` | QByteArray::detach：若数据未共享且偏移/容量条件满足则直接返回；否则按当前 size+1 调用 reallocData 复制数据，参数中带 shared\_null 标志及容量预留位。 | 已确认（静态）、重点复核 | — |
+| [0x421e5172](0x421e5172.c) | `QString::toLocal8Bit` | QString::toLocal8Bit 的右值版本：从 QString 的 d 指针取数据与长度，调用 QString::toLocal8Bit\_helper 转成本地 8 位编码字节串返回。 | 已确认（静态）、重点复核 | — |
 | [0x421e5186](0x421e5186.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
 | [0x421e51a8](0x421e51a8.c) | `QDebug::QDebug` | 构造 QDebug 对象。 | 已注释 | — |
 | [0x421e51b4](0x421e51b4.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x421e51c8](0x421e51c8.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x421e51dc](0x421e51dc.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x421e51f0](0x421e51f0.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x421e5214](0x421e5214.c) | `ExeSvcControl::stop` | 功能未能确认。 | 待确认 | — |
+| [0x421e51c8](0x421e51c8.c) | `QDebug::operator<<` | QDebug 输出单个字符：写入内部 QTextStream 后按自动空格标志补分隔空格。 | 已确认（静态）、重点复核 | — |
+| [0x421e51dc](0x421e51dc.c) | `QDebug::operator<<` | QDebug 输出整数：写入内部 QTextStream 后调用 maybeSpace 补分隔空格。 | 已确认（静态）、重点复核 | — |
+| [0x421e51f0](0x421e51f0.c) | `QDebug::operator<<` | QDebug 输出 QString：先写双引号，再写字符串内容，再写双引号，最后补自动空格。 | 已确认（静态）、重点复核 | — |
+| [0x421e5214](0x421e5214.c) | `ExeSvcControl::stop` | ExeSvcControl::stop：把对象偏移 +8 的标志字节按位或 1，置停止标志。 | 已确认（静态）、重点复核 | — |
 | [0x421e521e](0x421e521e.c) | `ExeSvcControl::isResumeMode` | ExeSvcControl：判断是否为 ResumeMode。 | 已注释 | — |
 | [0x421e5226](0x421e5226.c) | `SvcControl::isResumeMode` | 从首参数 +0xc 取出转发对象，保留 r1 至 r3，经 0x421e4ba4 尾跳到 ExeSvcControl::isResumeMode()，本件目标 0x421e521e。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x421e522c](0x421e522c.c) | `SvcControl::stop` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x421e5262](0x421e5262.c) | `QList<QString>::size` | 读取 QList 的尺寸。 | 已注释 | — |
 | [0x421e526c](0x421e526c.c) | `QList<QString>::at` | QList：按位置访问元素。 | 已注释 | — |
-| [0x421e527c](0x421e527c.c) | `QList<QString>::indexOf` | 功能未能确认；检查条件 param\_2 &lt; 0。 | 待确认 | — |
-| [0x421e52d2](0x421e52d2.c) | `QBasicAtomicOps<4>::ref<int>` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x421e527c](0x421e527c.c) | `QList<QString>::indexOf` | QList&lt;QString&gt;::indexOf(QString const&amp;, int from)：from 为负时先加列表长度并钳到 0，随后从 from 开始逐个调用 QString 相等比较，找到返回元素下标，否则返回 -1。 | 已确认（静态）、重点复核 | — |
+| [0x421e52d2](0x421e52d2.c) | `QBasicAtomicOps<4>::ref<int>` | QBasicAtomicOps&lt;4&gt;::ref&lt;int&gt;：自旋等待独占访问后将 int 引用计数加 1，返回新值是否非零。 | 已确认（静态）、重点复核 | — |
 | [0x421e52ec](0x421e52ec.c) | `QtPrivate::RefCount::ref` | 原子递增引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
-| [0x421e5302](0x421e5302.c) | `FUN_421e5302` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x421e5302](0x421e5302.c) | `FUN_421e5302` | QList&lt;QString&gt; 元素引用复制辅助：把源数组(从 param\_3-4 起)的 QString 数据指针复制到目标区间 \[param\_1,param\_2) 并逐个 ref，用于 detach 扩容时搬移元素。 | 已确认（静态）、重点复核 | — |
 | [0x421e531e](0x421e531e.c) | `QList<QString>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x421e535e](0x421e535e.c) | `QSharedPointer<_DependModuleInfo>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
-| [0x421e537c](0x421e537c.c) | `QBasicAtomicOps<4>::deref<int>` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x421e537c](0x421e537c.c) | `QBasicAtomicOps<4>::deref<int>` | QBasicAtomicOps&lt;4&gt;::deref&lt;int&gt;：自旋等待独占访问后把 int 引用计数减 1，返回新计数是否非零。 | 已确认（静态）、重点复核 | — |
 | [0x421e5396](0x421e5396.c) | `QtPrivate::RefCount::deref` | 原子递减引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
 | [0x421e53aa](0x421e53aa.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
-| [0x421e53c4](0x421e53c4.c) | `QDebug::operator<<` | 功能未能确认；可见对 strlen、QString::fromUtf8\_helper 的调用。 | 待确认 | — |
-| [0x421e540c](0x421e540c.c) | `operator<<` | 功能未能确认；可见对 at、QDebug::maybeSpace 的调用。 | 待确认 | — |
-| [0x421e5480](0x421e5480.c) | `operator<<` | 功能未能确认；可见对 QDebug::maybeSpace、QMapNodeBase::nextNode 的调用。 | 待确认 | — |
-| [0x421e5540](0x421e5540.c) | `ExeSvcControl::resumeFileClear` | 功能未能确认；可见对 QtPrivate::RefCount::ref、DataSaveControl::saveResumeData 的调用。 | 待确认 | — |
+| [0x421e53c4](0x421e53c4.c) | `QDebug::operator<<` | QDebug 输出 C 字符串：按 strlen 取长度并用 QString::fromUtf8\_helper 转 QString，写入 QTextStream 后析构临时对象并补自动空格。 | 已确认（静态）、重点复核 | — |
+| [0x421e540c](0x421e540c.c) | `operator<<` | QDebug 输出 QList&lt;QString&gt;：临时关闭自动空格，输出 “(” 后逐个输出 QString 并以 “, ” 分隔，输出 “)” 恢复原标志，再 maybeSpace 并返回 QDebug 副本。 | 已确认（静态）、重点复核 | — |
+| [0x421e5480](0x421e5480.c) | `operator<<` | QDebug 输出 QMap&lt;QString,QSharedPointer&lt;\_DependModuleInfo&gt;&gt;：输出 “QMap(” 后遍历红黑树节点，每项输出 “(key, true/false)” (共享指针非空为 true、空为 false)，最后输出 “)” 恢复自动空格标志并 maybeSpace。 | 已确认（静态）、重点复核 | — |
+| [0x421e5540](0x421e5540.c) | `ExeSvcControl::resumeFileClear` | ExeSvcControl::resumeFileClear：以活动恢复组键 ResumeStrIdConst::activityGroup 和活动名键 activityName 及空 QVariant 调用 DataSaveControl::saveResumeData，清除/覆盖当前活动恢复记录，随后析构局部 QString/QVariant。 | 已确认（静态）、重点复核 | — |
 | [0x421e55b4](0x421e55b4.c) | `QString::operator=` | QString：执行赋值操作。 | 已注释 | — |
 | [0x421e55e8](0x421e55e8.c) | `ExeSvcControl::readResumeActivity` | ExeSvcControl：读取 ResumeActivity。 | 已注释 | — |
-| [0x421e5674](0x421e5674.c) | `FUN_421e5674` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x421e5674](0x421e5674.c) | `FUN_421e5674` | QList&lt;QString&gt; 共享数据析构：从后向前对 \[begin,end) 内每个 QString 元素调用 \~QString，然后 QListData::dispose 释放数据块；供 QList&lt;QString&gt; 的 detach/detach\_helper\_grow 在引用归零时调用。 | 已确认（静态）、重点复核 | — |
 | [0x421e56a0](0x421e56a0.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
 | [0x421e56ba](0x421e56ba.c) | `QList<QString>::~QList` | 析构 QList 对象。 | 已注释 | — |
 | [0x421e56d0](0x421e56d0.c) | `spappframework::ActivityInfo_::~ActivityInfo_` | 析构 ActivityInfo\_ 对象。 | 已注释 | — |
-| [0x421e56ea](0x421e56ea.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<_DependModuleInfo,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QList、QString 的调用。 | 待确认 | — |
+| [0x421e56ea](0x421e56ea.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<_DependModuleInfo,QtSharedPointer::NormalDeleter>::deleter` | \_DependModuleInfo 的 QSharedPointer 自定义删除器：析构其 +4 处的 QList&lt;QString&gt; 与 +0 处 QString，再释放 8 字节对象。 | 已确认（静态）、重点复核 | — |
 | [0x421e570a](0x421e570a.c) | `QList<spappframework::ActivityInfo_>::~QList` | 析构 QList 对象。 | 已注释 | — |
 | [0x421e5752](0x421e5752.c) | `QList<spappframework::_ModuleInfo>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x421e57b0](0x421e57b0.c) | `FUN_421e57b0` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x421e57b0](0x421e57b0.c) | `FUN_421e57b0` | QSharedPointer 控制块释放：先对弱引用计数(param\_1+1)deref，归零时调用控制块 +8 的删除器销毁对象，再对强引用计数(param\_1)deref，归零释放控制块自身。 | 已确认（静态）、重点复核 | — |
 | [0x421e57d6](0x421e57d6.c) | `QSharedPointer<spappframework::ServiceManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x421e57e6](0x421e57e6.c) | `QSharedPointer<spappframework::ModuleManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x421e57f6](0x421e57f6.c) | `ExeSvcControl::loadModulePlugins` | ExeSvcControl：加载 ModulePlugins。 | 已注释 | — |
@@ -224,15 +224,15 @@
 | [0x421e5872](0x421e5872.c) | `QSharedPointer<_ResumeActivityInfo>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x421e5884](0x421e5884.c) | `ExeSvcControl::ExeSvcControl` | 构造 ExeSvcControl 对象。 | 已注释 | — |
 | [0x421e58e4](0x421e58e4.c) | `SvcControl::SvcControl` | 构造 SvcControl 对象。 | 已注释 | — |
-| [0x421e5a90](0x421e5a90.c) | `QList<QString>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x421e5a90](0x421e5a90.c) | `QList<QString>::detach_helper_grow` | QList&lt;QString&gt;::detach\_helper\_grow：调用 QListData::detach\_grow 扩容并在插入位置腾位，使用 FUN\_421e5302 分两段复制原 QString 指针并 ref，deref 旧共享数据并在归零时析构，返回新插入区地址。 | 已确认（静态）、重点复核 | — |
 | [0x421e5b08](0x421e5b08.c) | `QList<QString>::append` | QList：在末尾追加内容。 | 已注释 | — |
 | [0x421e5b58](0x421e5b58.c) | `QList<QString>::insert` | QList：插入元素。 | 已注释 | — |
-| [0x421e5ba8](0x421e5ba8.c) | `QList<QString>::detach` | 功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x421e5ba8](0x421e5ba8.c) | `QList<QString>::detach` | QList&lt;QString&gt;::detach：当共享计数&gt;1 时调用 QListData::detach 创建独立数据，再用 FUN\_421e5302 把全部 QString 指针 ref 复制到新数据，最后 deref 旧数据、归零时析构释放。 | 已确认（静态）、重点复核 | — |
 | [0x421e5bf2](0x421e5bf2.c) | `QMapData<QString,QSharedPointer<_DependModuleInfo>>::findNode` | QMapData：查找 Node。 | 已注释 | — |
 | [0x421e5c2e](0x421e5c2e.c) | `QMapNode<QString,QSharedPointer<_DependModuleInfo>>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
-| [0x421e5c52](0x421e5c52.c) | `QMapData<QString,QSharedPointer<_DependModuleInfo>>::destroy` | 功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。 | 待确认 | — |
-| [0x421e5c72](0x421e5c72.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<_ResumeActivityInfo,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QtPrivate::RefCount::deref、destroy 的调用。 | 待确认 | — |
-| [0x421e5ca8](0x421e5ca8.c) | `QMapNode<QString,QSharedPointer<_DependModuleInfo>>::copy` | 功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x421e5c52](0x421e5c52.c) | `QMapData<QString,QSharedPointer<_DependModuleInfo>>::destroy` | QMapData&lt;QString,QSharedPointer&lt;\_DependModuleInfo&gt;&gt;::destroy：递归析构全部节点并 freeTree，随后 freeData 释放 QMap 数据块。 | 已确认（静态）、重点复核 | — |
+| [0x421e5c72](0x421e5c72.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<_ResumeActivityInfo,QtSharedPointer::NormalDeleter>::deleter` | \_ResumeActivityInfo 的 QSharedPointer 删除器：deref 其 +0xc 的依赖模块映射数据，归零时调用 QMapData&lt;QString,QSharedPointer&lt;\_DependModuleInfo&gt;&gt;::destroy，随后析构 +8 的 QList&lt;QString&gt; 与 +4、+0 的两个 QString，并释放 0x10 字节对象。 | 已确认（静态）、重点复核 | — |
+| [0x421e5ca8](0x421e5ca8.c) | `QMapNode<QString,QSharedPointer<_DependModuleInfo>>::copy` | QMapNode&lt;QString,QSharedPointer&lt;\_DependModuleInfo&gt;&gt;::copy：为映射分离递归复制节点，createNode(0x18) 复制 QString key 引用和 QSharedPointer 值，复制颜色位并递归复制左右子树、修正父指针。 | 已确认（静态）、重点复核 | — |
 | [0x421e5d20](0x421e5d20.c) | `QMap<QString,QSharedPointer<_DependModuleInfo>>::insert` | QMap：插入元素。 | 已注释 | — |
 | [0x421e5df8](0x421e5df8.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
 | [0x421e5e68](0x421e5e68.c) | `ExeSvcControl::~ExeSvcControl` | 析构 ExeSvcControl 对象。 | 已注释 | — |
@@ -241,14 +241,14 @@
 | [0x421e6040](0x421e6040.c) | `AutoPrint::~AutoPrint` | 析构 AutoPrint 对象。 | 已注释 | — |
 | [0x421e611c](0x421e611c.c) | `ExeSvcControl::parseDependences` | ExeSvcControl：解析 Dependences。 | 已注释 | — |
 | [0x421e66b0](0x421e66b0.c) | `ExeSvcControl::checkActivityInfo` | ExeSvcControl：检查 ActivityInfo。 | 已注释 | — |
-| [0x421e6e84](0x421e6e84.c) | `ExeSvcControl::prepare4ActivityResume` | 功能未能确认；可见对 AutoPrint::AutoPrint、readResumeActivity 的调用。 | 待确认 | — |
+| [0x421e6e84](0x421e6e84.c) | `ExeSvcControl::prepare4ActivityResume` | ExeSvcControl::prepare4ActivityResume：在自动打印作用域中读取持久化的活动恢复信息到 QString，输出 “resume &lt;内容&gt;” 调试日志，然后以该字符串和 this+0xc 处的 \_ResumeActivityInfo 指针调用 checkActivityInfo 校验/恢复活动并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0x421e6f5c](0x421e6f5c.c) | `ExeSvcControl::startDependService` | ExeSvcControl：启动 DependService。 | 已注释 | — |
-| [0x421e7110](0x421e7110.c) | `ExeSvcControl::highPriorityStageRun` | 功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x421e7470](0x421e7470.c) | `ExeSvcControl::resumeStageRun` | 功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x421e77e0](0x421e77e0.c) | `ExeSvcControl::_checkServiceState` | 功能未能确认；可见对 QByteArray::QByteArray、QList 的调用。 | 待确认 | — |
-| [0x421e795c](0x421e795c.c) | `ExeSvcControl::directStageRun` | 功能未能确认；可见对 QMessageLogger::debug、QThread::currentThreadId 的调用。 | 待确认 | — |
-| [0x421e83e0](0x421e83e0.c) | `ExeSvcControl::normalStageRun` | 功能未能确认；可见对 QMessageLogger::debug、QThread::currentThreadId 的调用。 | 待确认 | — |
-| [0x421e8788](0x421e8788.c) | `ExeSvcControl::runStage` | 功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x421e7110](0x421e7110.c) | `ExeSvcControl::highPriorityStageRun` | ExeSvcControl::highPriorityStageRun：无高优先级活动(this+0x14==0)时记录错误返回；否则获取 ModuleManager/ActivityManager，置 ro.sdkstep0.start=1，遍历高优先级活动名列表，查 \_DependModuleInfo 映射并 startDependService、通知模块管理器启动对应模块，最后把依赖信息交给 ActivityManager 并启动高优先级活动。 | 已确认（静态）、重点复核 | — |
+| [0x421e7470](0x421e7470.c) | `ExeSvcControl::resumeStageRun` | ExeSvcControl::resumeStageRun：非恢复模式(this+0xc为空或 this+8 的 bit1 未置位)时记录 “not in resume mode” 返回；否则获取 ModuleManager/ActivityManager，置 ro.sdkstep0.start=1，遍历恢复模式活动名列表启动依赖服务与模块，最后通知 ActivityManager 启动恢复活动并置恢复标志。 | 已确认（静态）、重点复核 | — |
+| [0x421e77e0](0x421e77e0.c) | `ExeSvcControl::_checkServiceState` | ExeSvcControl::\_checkServiceState：遍历待检查服务名列表，用 property\_get(&lt;服务名&gt;,“stopped”) 读取属性并与 “running” 比较，运行中的服务输出日志并从列表中删除，最后返回列表是否已空(所有服务均已运行)。反编译中循环列表与参数列表的别名关系不够清晰。 | 已确认（静态）、重点复核 | — |
+| [0x421e795c](0x421e795c.c) | `ExeSvcControl::directStageRun` | ExeSvcControl::directStageRun：记录线程与时间后启动 pfc 服务，依次用 property\_set(“ctl.start”, ...) 拉起 logserver、nwserver、startAp\_p2pl、bluetooth\_server，置 ro.sdkstep0.start=1、拉起 asserver；随后最多 10 次读取 /media/flash/nvm/btlib.ini 判断蓝牙库为 BW2231 或 RG450(RG450 时再启动 gocsdk\_server)；读取环境变量 SDK\_STEP1\_START 按分号拆分并最多约 1001×10ms 等待各服务 running；最后检测停止标志，未停止则加载 directstage 的 activity/module 插件、调用模块管理器并发出 stageReady(1)，否则调用 stopped。 | 已确认（静态）、重点复核 | — |
+| [0x421e83e0](0x421e83e0.c) | `ExeSvcControl::normalStageRun` | ExeSvcControl::normalStageRun：记录线程/时间，读取环境变量 SDK\_LATE\_START 按分号拆分并最多 1001×10ms 轮询 \_checkServiceState 等待相关服务就绪；检测到停止标志则 stopped，否则加载 /application/lib/module 与 /application/lib/activity 插件，调用模块管理器，发出 stageReady(2)，并置 ro.systemstartup.done=1。 | 已确认（静态）、重点复核 | — |
+| [0x421e8788](0x421e8788.c) | `ExeSvcControl::runStage` | ExeSvcControl::runStage(ExeStage) 总调度入口：switch 枚举值 0 恢复阶段(resumeStageRun)、1 直接阶段(directStageRun)、2 正常阶段(normalStageRun)、3 高优先级阶段(highPriorityStageRun)，default 直接返回；反编译把四个阶段函数体内联进了各 case。 | 已确认（静态）、重点复核 | — |
 | [0x421e87a6](0x421e87a6.c) | `SvcControl::exeStage` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x421e87d0](0x421e87d0.c) | `SvcControl::~SvcControl` | 析构 SvcControl 对象。 | 已注释 | — |
 | [0x421e886c](0x421e886c.c) | `SvcControl::~SvcControl` | 析构 SvcControl 对象。 | 已注释 | — |
@@ -258,7 +258,7 @@
 | [0x421e8910](0x421e8910.c) | `ExeSvcControl::stageReady` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x421e893c](0x421e893c.c) | `ExeSvcControl::stopped` | 发出 ExeSvcControl 的 stopped 信号。 | 已注释 | — |
 | [0x421e895c](0x421e895c.c) | `ExeSvcControl::pfc_server_start` | 发出 ExeSvcControl 的 pfc\_server\_start 信号。 | 已注释 | — |
-| [0x421e897c](0x421e897c.c) | `FUN_421e897c` | 功能未能确认；可见对 ExeSvcControl::stageReady、ExeSvcControl::stopped 的调用。 | 待确认 | — |
+| [0x421e897c](0x421e897c.c) | `FUN_421e897c` | ExeSvcControl 阶段事件/调用分发辅助：param\_2==0 时按 param\_3 选择调用 stageReady、stopped、pfc\_server\_start，或在 param\_3==3 时按 param\_4\[1\] 的值(0..3)内联执行 resume/direct/normal/highPriority 阶段流程；param\_2==10 时把 param\_4\[1\] 指向的函数指针与 stageReady/stopped/pfc\_server\_start 比较，将识别出的编号(0/1/2)写入 \*param\_4。 | 已确认（静态）、重点复核 | — |
 | [0x421e8a0c](0x421e8a0c.c) | `ExeSvcControl::qt_metacast` | ExeSvcControl：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x421e8a38](0x421e8a38.c) | `ExeSvcControl::qt_metacall` | ExeSvcControl：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x421e8a74](0x421e8a74.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

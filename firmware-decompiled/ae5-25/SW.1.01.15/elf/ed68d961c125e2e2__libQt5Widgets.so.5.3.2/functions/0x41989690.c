@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QScroller::pixelPerMeter、__aeabi_l2f 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QScroller::pixelPerMeter、__aeabi_l2f、FUN_4198baea、FUN_4198bb14、FUN_4198bbf4，操作全局量 LAB_41989804、LAB_419897bc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41989690
 // 地址：0x41989690
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_DetachItemViaPointer 的调用。
+// 功能：从 cJSON 数组按索引摘除节点：负索引返回空，否则找到子节点并调用 DetachItemViaPointer
 // 名称：cJSON_DetachItemFromArray
 // 地址：0x576040
 // 组件：libaws-cpp-sdk-core.so

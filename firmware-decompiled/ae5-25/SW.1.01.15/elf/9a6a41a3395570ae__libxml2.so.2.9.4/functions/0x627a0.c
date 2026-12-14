@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、switchD_00062912::default 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fwrite、fprintf、fputc，使用字符串 "Entity is NULL"，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_000627a0
 // 地址：0x627a0
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_420f4ef0、FUN_420fdabc，操作全局量 DAT_421142e4、LAB_420f52d2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_420f52b0
 // 地址：0x420f52b0
 // 组件：libpthread-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_MEM_free、SSL_CTX_remove_session 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、FUN_0002b32c、BUF_MEM_free、FUN_0003571c、FUN_00042048，使用字符串 "ssl/statem/statem_lib.c"，并访问全局量 LAB_00048d40，根据条件分支处理。
 // 名称：FUN_0004435c
 // 地址：0x4435c
 // 组件：libssl.so.1.1

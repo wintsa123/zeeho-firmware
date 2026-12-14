@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、mmiocpy 的调用。
+// 功能：dynamic_dname：动态生成 dentry 名字，使 d_name 指向调用者提供的缓冲并用 vsnprintf 按格式写入（如 /proc 中按 pid 生成的目录名），返回 name 指针。
 // 名称：dynamic_dname
 // 地址：0xc04a1f20
 // 组件：Linux

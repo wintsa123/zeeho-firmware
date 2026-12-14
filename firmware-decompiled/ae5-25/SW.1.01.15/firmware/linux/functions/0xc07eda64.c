@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_create_dir、misc_register 的调用。
+// 功能：初始化 Android binder IPC 驱动：创建 binder debugfs 目录与 state/stats/transactions/transaction_log 等调试文件，并注册 binder 杂项设备。
 // 名称：binder_init
 // 地址：0xc07eda64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001a784c。
+// 功能：实现 CsrBtCmPropgateSyncDiscIndEvents：执行同步、等待或加解锁操作；调用 FUN_001a784c、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmPropgateSyncDiscIndEvents
 // 地址：0x1a7d98
 // 组件：libGbtsTask.so

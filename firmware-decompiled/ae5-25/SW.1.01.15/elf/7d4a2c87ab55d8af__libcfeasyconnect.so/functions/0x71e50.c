@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：驾驶模式显示更新：把参数直接透传到 UI 槽 +0x1b0。
 // 名称：slots_driving_mode
 // 地址：0x71e50
 // 组件：libcfeasyconnect.so

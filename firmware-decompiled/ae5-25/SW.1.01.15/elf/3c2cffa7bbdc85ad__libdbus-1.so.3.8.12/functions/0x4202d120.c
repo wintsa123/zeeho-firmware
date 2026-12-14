@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_free、realloc 的调用。
+// 功能：实现 dbus_realloc：处理相关业务逻辑；调用 dbus_free、realloc，根据条件分支处理，返回处理结果。
 // 名称：dbus_realloc
 // 地址：0x4202d120
 // 组件：libdbus-1.so.3.8.12

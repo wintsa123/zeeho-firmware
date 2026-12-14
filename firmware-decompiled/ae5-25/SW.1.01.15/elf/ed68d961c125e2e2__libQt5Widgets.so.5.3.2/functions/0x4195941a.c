@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItemPrivate::remapItemPos、isVisible 的调用。
+// 功能：实现 sceneEvent：处理相关业务逻辑；调用 QGraphicsItem::sceneEvent、QGraphicsItemPrivate::remapItemPos、FUN_4195fee0、FUN_4195ff1a、isVisible，操作全局量 LAB_4195946c、LAB_419595b8，按多分支选择处理路径，包含循环遍历。
 // 名称：sceneEvent
 // 地址：0x4195941a
 // 组件：libQt5Widgets.so.5.3.2

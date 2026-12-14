@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验 aws_array_list 结构完整性：检查列表指针、data/length 一致性、item_size*capacity 无溢出且 length/current_size 在容量内。
 // 名称：FUN_003f3700
 // 地址：0x3f3700
 // 组件：libaws-cpp-sdk-core.so

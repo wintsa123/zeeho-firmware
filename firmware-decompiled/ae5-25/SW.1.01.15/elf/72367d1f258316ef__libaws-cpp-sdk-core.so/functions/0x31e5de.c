@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch、time_point 的调用。
+// 功能：执行时间点与 duration 的加法，返回相加后的新时间点
 // 名称：operator+
 // 地址：0x31e5de
 // 组件：libaws-cpp-sdk-core.so

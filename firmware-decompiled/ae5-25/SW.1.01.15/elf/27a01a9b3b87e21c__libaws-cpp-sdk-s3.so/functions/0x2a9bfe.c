@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Sp_counted_base、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 _Sp_counted_base、Aws::Utils::Outcome<Aws::S3::Model::CopyObjectResult,Aws::S3::S3Error>、allocator、_Impl::_Impl、_M_ptr，操作全局量 PTR___Sp_counted_ptr_inplace_003458bc，读写参数对象字段。
 // 名称：FUN_002a9bfe
 // 地址：0x2a9bfe
 // 组件：libaws-cpp-sdk-s3.so

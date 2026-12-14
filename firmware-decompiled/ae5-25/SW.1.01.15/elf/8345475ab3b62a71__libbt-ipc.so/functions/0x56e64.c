@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、hci_can_send_prepared_acl_packet_now 的调用。
+// 功能：恢复发送被流控中断的 ACL 分片：在控制器处于运行态且存在未发完分片时，按上次偏移继续分片发送并在完成后上报 ACL 完成。
 // 名称：hci_send_blocked_acl_fragment
 // 地址：0x56e64
 // 组件：libbt-ipc.so

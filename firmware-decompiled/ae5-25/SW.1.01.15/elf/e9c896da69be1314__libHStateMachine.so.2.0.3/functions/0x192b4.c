@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 update：设置、写入或发送数据；调用 HierarchicalStateMachine::LogRec::update、std::__cxx11::string::_M_assign，读写参数对象字段，返回处理结果。
 // 名称：update
 // 地址：0x192b4
 // 组件：libHStateMachine.so.2.0.3

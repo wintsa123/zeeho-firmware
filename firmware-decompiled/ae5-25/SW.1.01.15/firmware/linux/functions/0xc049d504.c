@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：从 file 的 fasync 队列摘除指定 fasync_struct：关中断摘链、置 FASYNC_QUEUED 清除标记，call_rcu_sched 延迟释放节点。
 // 名称：fasync_remove_entry
 // 地址：0xc049d504
 // 组件：Linux

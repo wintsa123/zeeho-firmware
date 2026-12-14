@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、alloc_workqueue_attrs 的调用。
+// 功能：分配并初始化工作队列：创建 wq 结构、拷贝名称与属性，为 per-cpu/unbound 建立 pwq、启动初始 worker，并注册 sysfs，是 alloc_workqueue 的核心。
 // 名称：__alloc_workqueue_key
 // 地址：0xc042dd4c
 // 组件：Linux

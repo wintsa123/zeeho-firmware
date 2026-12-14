@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pfkey_xfrm_state2msg、printk 的调用。
+// 功能：把 XFRM 状态事件转换成 PF_KEY 通知：确认命名空间有监听者后，按事件类型调用 __pfkey_xfrm_state2msg 构造 SADB_NEWSA/UPDSA/DELSA/EXPIRE 消息并填类型字节(3/4/8等)、序号，再 pfkey_broadcast 广播；分配失败返回-ENOBUFS，其它事件返回0。
 // 名称：pfkey_send_notify
 // 地址：0xc06c6e2c
 // 组件：Linux

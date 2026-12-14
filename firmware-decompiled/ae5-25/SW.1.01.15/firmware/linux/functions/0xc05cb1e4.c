@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的恢复路径（usb_port_runtime_resume），调用 usb_hub_to_struct_hub、_set_bit、usb_autopm_get_interface。
+// 功能：USB 端口运行时恢复：获取 hub 接口、按需打开端口电源并等待去抖、设置端口特性，更新连接与电源预算状态。
 // 名称：usb_port_runtime_resume
 // 地址：0xc05cb1e4
 // 组件：Linux

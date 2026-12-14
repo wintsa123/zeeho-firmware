@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按描述符读取特征值的接口包装：直接转调 gatt_client_read_characteristic_descriptor_using_descriptor_handle。
 // 名称：lib_gatt_client_read_value_of_characteristic_for_descriptor
 // 地址：0x74c68
 // 组件：libbt-ipc.so

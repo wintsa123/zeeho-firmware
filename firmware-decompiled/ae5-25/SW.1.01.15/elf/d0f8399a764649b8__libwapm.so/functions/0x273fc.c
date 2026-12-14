@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar7 与掩码 0xffff8000 按位与的结果是否为零。
+// 功能：实现 WebRtcSpl_AutoCorrToReflCoef：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xffff8000、0xff800000、0xf8000000。
 // 名称：WebRtcSpl_AutoCorrToReflCoef
 // 地址：0x273fc
 // 组件：libwapm.so

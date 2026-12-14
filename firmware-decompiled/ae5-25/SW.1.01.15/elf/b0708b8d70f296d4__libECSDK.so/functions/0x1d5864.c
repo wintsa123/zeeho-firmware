@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EVP_PKEY_meth_get_encrypt：转换、编码或序列化数据；根据条件分支处理，读写参数对象字段。
 // 名称：EVP_PKEY_meth_get_encrypt
 // 地址：0x1d5864
 // 组件：libECSDK.so

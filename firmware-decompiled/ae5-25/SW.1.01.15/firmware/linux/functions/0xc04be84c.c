@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__init_waitqueue_head 的调用。
+// 功能：初始化栈上 file_lock：用 __memzero 清 0x78 字节，设置 +4/+8 与 +0x14/+0x18 两组自指链表头、清 +0xc/+0x10，初始化 fl_wait 等待队列（+0x34，名 "&fl->fl_wait"）
 // 名称：locks_init_lock
 // 地址：0xc04be84c
 // 组件：Linux

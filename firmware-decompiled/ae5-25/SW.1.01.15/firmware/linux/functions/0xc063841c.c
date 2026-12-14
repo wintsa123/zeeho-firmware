@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pskb_expand_head、skb_push 的调用。
+// 功能：BPF 辅助函数 bpf_skb_change_proto：在 IPv4/IPv6 间切换 skb 协议：扩容以确保头部空间，移动/构造新协议头，更新长度与协议字段，重算传输层校验和，失败回滚。
 // 名称：bpf_skb_change_proto
 // 地址：0xc063841c
 // 组件：Linux

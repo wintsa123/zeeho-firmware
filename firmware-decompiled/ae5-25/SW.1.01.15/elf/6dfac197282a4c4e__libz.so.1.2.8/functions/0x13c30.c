@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x18 处的操作。
+// 功能：实现 inflateBackInit_：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffa、0xfffffffe、0x1710d，返回处理结果。
 // 名称：inflateBackInit_
 // 地址：0x13c30
 // 组件：libz.so.1.2.8

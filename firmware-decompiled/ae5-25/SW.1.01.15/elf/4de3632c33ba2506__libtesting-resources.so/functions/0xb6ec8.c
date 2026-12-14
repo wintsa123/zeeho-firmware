@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::TraceInfo::TraceInfo、std::__cxx11::string::swap 的调用。
+// 功能：将文件、行号和消息构造为 TraceInfo 并压入 UnitTest 跟踪栈。
 // 名称：PushTrace
 // 地址：0xb6ec8
 // 组件：libtesting-resources.so

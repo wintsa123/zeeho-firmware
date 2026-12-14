@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0x801。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00036aa4、FUN_0003a47c，使用字符串 "xmlParseElementChildrenContentDecl : depth %d…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003a978
 // 地址：0x3a978
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrCmnListIterate 的调用。
+// 功能：实现 CsrBtGattConnFsmPrivateCentralReq：处理相关业务逻辑；调用 block、CsrPmemAlloc、memset、CsrCmnListIterate、FUN_002d5234，操作全局量 LAB_002d6060，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattConnFsmPrivateCentralReq
 // 地址：0x2d76a0
 // 组件：libGbtsTask.so

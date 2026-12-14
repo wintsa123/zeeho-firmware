@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 476 · 未确认 164 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 9 · 已解释 0 · 剩余疑点 9
+正文 476 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 9 · 已解释 0 · 剩余疑点 9
 
 原件路径 `filesystems/spsdk/lib/libbt-vendor.so`
 
@@ -16,9 +16,9 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x16d18](functions/0x16d18.c) 直接返回常量 0xffffffff。
-- [0x16e04](functions/0x16e04.c) 读取 heartbeat\_from\_hardware。
-- [0x17d44](functions/0x17d44.c) 直接返回，伪代码中未见其他操作。
+- [0x159d8](functions/0x159d8.c) 实现 Skt\_Read：查询、读取或获取所需数据；调用 poll、\_\_errno\_location、recv，操作全局量 LAB\_00015a64，根据条件分支处理，包含循环遍历。
+- [0x15a70](functions/0x15a70.c) 实现 Skt\_Read\_noblock：查询、读取或获取所需数据；调用 poll、recv，根据条件分支处理，返回处理结果。
+- [0x15abc](functions/0x15abc.c) 实现 Skt\_Send：设置、写入或发送数据；调用 write、\_\_errno\_location，根据条件分支处理，包含循环遍历，返回处理结果。
 
 ## 调用线索
 

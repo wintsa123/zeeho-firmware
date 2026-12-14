@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x18c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02e260fa、FUN_ram_02da36c2、FUN_ram_02da3568、FUN_ram_02e6869e，使用字符串 "Try release CMD Error! "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d856d6
 // 地址：0x2d856d6
 // 组件：eCos

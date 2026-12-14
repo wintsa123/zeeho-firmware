@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Qt 元类型转换器：把 std::vector<int> 转换为 QSequentialIterableImpl，填充容器指针、元素类型、迭代器函数表（size/at/begin/end/advance/get/destroy/equal/assign）并返回成功。
 // 名称：convert
 // 地址：0x635b8
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QtPrivate::RefCount::ref 的调用。
+// 功能：文本换行/截断显示：按显示宽度截取文本并加 "..." 省略号，外层加引号，超长时在 param_3 处插入换行。
 // 名称：wrapText
 // 地址：0x7dfc0
 // 组件：libcfeasyconnect.so

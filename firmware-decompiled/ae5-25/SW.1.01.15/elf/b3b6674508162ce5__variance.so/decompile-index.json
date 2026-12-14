@@ -9,7 +9,7 @@
     "external": 12,
     "entries": 30,
     "functions": 18,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -167,9 +167,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x105f8.c",
-      "sha256": "4d0ad1a1563e5c0f2b3cd6b3fd3ad244bdd31fb1bbe5a4073e8784aa83d3b6a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7479c5453e40b824b0892d210b85774f86c628681096bf298f972e783e99bc18",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000106b8、LAB_00010636；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1076c",
@@ -177,9 +178,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1076c.c",
-      "sha256": "032e2859f5ba21de5be94ab9ae0514abf2ac744bd6b6bc70c3786bfcc9d6a84b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7280384fd0c4419b819740b00de918954befd212a4b63f37093910aeba0021c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、tslib_parse_vars、free；操作全局量 PTR_FUN_000105f8_1_00020ee0、DAT_00020eec；根据条件分支处理"
     },
     {
       "address": "0x10bf0",

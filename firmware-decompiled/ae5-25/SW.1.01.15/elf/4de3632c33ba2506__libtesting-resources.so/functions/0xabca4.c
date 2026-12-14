@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：遍历测试套件内 TestInfo，统计计划运行的测试数量。
 // 名称：test_to_run_count
 // 地址：0xabca4
 // 组件：libtesting-resources.so

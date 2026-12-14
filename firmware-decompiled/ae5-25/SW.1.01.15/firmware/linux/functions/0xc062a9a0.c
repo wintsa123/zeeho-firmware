@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：读取网卡链路设置：新接口调用 get_link_ksettings；旧接口先取 legacy settings 再转换，并用 bitmap/u32 转换兼容旧用户接口。
 // 名称：ethtool_get_settings
 // 地址：0xc062a9a0
 // 组件：Linux

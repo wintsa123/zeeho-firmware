@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::setRgb、QColor::light 的调用。
+// 功能：实现 standardPalette：处理相关业务逻辑；调用 QStyle::standardPalette、QColor::setRgb、QColor::light、QColor::dark、QColor::QColor，返回处理结果。
 // 名称：standardPalette
 // 地址：0x41898272
 // 组件：libQt5Widgets.so.5.3.2

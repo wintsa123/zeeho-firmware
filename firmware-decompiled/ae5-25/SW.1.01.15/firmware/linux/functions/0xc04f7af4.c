@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、software_udf 的调用。
+// 功能：销毁 raw tnode/对象池：遍历释放此前批量申请的 tnode 块与对象块、释放描述节点，清零计数并 kfree dev+0x15c 后端描述结构，置空指针。
 // 名称：yaffs_deinit_raw_tnodes_and_objs
 // 地址：0xc04f7af4
 // 组件：Linux

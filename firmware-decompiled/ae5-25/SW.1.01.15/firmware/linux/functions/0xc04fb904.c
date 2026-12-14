@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、kfree 的调用。
+// 功能：消息 RCU 释放回调：根据消息内存来源调用 vfree 或 kfree 释放 msg_msg 结构。
 // 名称：msg_rcu_free
 // 地址：0xc04fb904
 // 组件：Linux

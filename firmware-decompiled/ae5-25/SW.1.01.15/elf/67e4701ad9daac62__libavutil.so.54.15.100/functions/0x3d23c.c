@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_tree_destroy、av_free 的调用。
+// 功能：实现 av_tree_destroy：清理、释放相关资源或注销对象；调用 av_free，根据条件分支处理。
 // 名称：av_tree_destroy
 // 地址：0x3d23c
 // 组件：libavutil.so.54.15.100

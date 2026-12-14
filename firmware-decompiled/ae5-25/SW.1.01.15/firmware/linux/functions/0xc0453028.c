@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_kernel_text、__module_text_address 的调用。
+// 功能：地址位于内核文本区时直接返回；否则查找所在模块并调用 module_put，找不到模块触发错误中止。
 // 名称：symbol_put_addr
 // 地址：0xc0453028
 // 组件：Linux

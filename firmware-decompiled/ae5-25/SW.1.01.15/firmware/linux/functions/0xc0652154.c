@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_route_output_key_hash、__ip_do_redirect 的调用。
+// 功能：以目的地址重新查询输出路由，将 ICMP 重定向信息交由 __ip_do_redirect 校验和应用，完成后释放临时路由。
 // 名称：ipv4_redirect
 // 地址：0xc0652154
 // 组件：Linux

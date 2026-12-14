@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_get_page、disableIRQinterrupts 的调用。
+// 功能：在 swap cache 中查页：按 swp_type 取 swapper_spaces[type] 并以 offset 调 pagecache_get_page；命中后清页的 0x20000 标志并在原先置位时递增计数，同时更新查找统计，返回 page 或 NULL。
 // 名称：lookup_swap_cache
 // 地址：0xc0486c14
 // 组件：Linux

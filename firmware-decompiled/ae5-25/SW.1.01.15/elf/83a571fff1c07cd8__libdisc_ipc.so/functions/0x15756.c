@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、IPC_FunctionCall 的调用。
+// 功能：实现 VCD_IF_PowerOffResume：处理相关业务逻辑；调用 memset、memcpy、IPC_FunctionCall，根据条件分支处理，返回处理结果。
 // 名称：VCD_IF_PowerOffResume
 // 地址：0x15756
 // 组件：libdisc_ipc.so

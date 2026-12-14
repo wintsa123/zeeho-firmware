@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、calloc 的调用。
+// 功能：实现 __cxa_thread_atexit_impl：处理相关业务逻辑；调用 coprocessor_movefromRt、calloc、_dl_find_dso_for_object、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_41e654c8、LAB_41d99216，根据条件分支处理，包含循环遍历。
 // 名称：__cxa_thread_atexit_impl
 // 地址：0x41d991a8
 // 组件：libc-2.30.so

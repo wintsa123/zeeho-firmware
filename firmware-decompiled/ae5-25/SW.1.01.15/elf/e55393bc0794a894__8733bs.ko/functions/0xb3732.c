@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtl8733bs_alloc_recvbuf_skb：初始化、分配或创建对象并建立所需关联；调用 block、printk、FUN_000b36c0，使用字符串 "%s%sRTW: WARN %s: skb not exist in recv_buf! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8733bs_alloc_recvbuf_skb
 // 地址：0xb3732
 // 组件：8733bs.ko

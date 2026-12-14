@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：按索引遍历 cJSON 子节点：从 child 开始沿 next 走 param_2 步，返回对应节点或空
 // 名称：FUN_00575968
 // 地址：0x575968
 // 组件：libaws-cpp-sdk-core.so

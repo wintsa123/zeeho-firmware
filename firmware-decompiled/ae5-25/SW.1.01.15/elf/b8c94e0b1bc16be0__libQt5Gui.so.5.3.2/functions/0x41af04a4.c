@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ad6a76。
+// 功能：实现 sessionKey：处理相关业务逻辑；调用 QPlatformSessionManager::sessionKey、FUN_41ad6a76，返回处理结果。
 // 名称：sessionKey
 // 地址：0x41af04a4
 // 组件：libQt5Gui.so.5.3.2

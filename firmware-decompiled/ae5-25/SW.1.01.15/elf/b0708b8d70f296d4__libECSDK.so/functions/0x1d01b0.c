@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_push_info_、CRYPTO_free 的调用。
+// 功能：实现 BIO_vprintf：处理相关业务逻辑；调用 CRYPTO_push_info_、doapr、FUN_001cee90、CRYPTO_free、BIO_write，使用字符串 "doapr()"，根据条件分支处理，返回处理结果。
 // 名称：BIO_vprintf
 // 地址：0x1d01b0
 // 组件：libECSDK.so

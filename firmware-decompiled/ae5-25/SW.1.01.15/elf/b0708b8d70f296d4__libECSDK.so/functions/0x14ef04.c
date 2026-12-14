@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CompleteDeregistration、GetRRDisplayString_rdb 的调用。
+// 功能：实现 uDNS_DeregisterRecord：处理相关业务逻辑；调用 CompleteDeregistration、GetRRDisplayString_rdb、LogMsgWithLevel、DNSTypeName、IsLocalDomain，使用字符串 "uDNS_DeregisterRecord: Resource Record %s, st…"，并访问全局量 LAB_0014f00e，按多分支选择处理路径。
 // 名称：uDNS_DeregisterRecord
 // 地址：0x14ef04
 // 组件：libECSDK.so

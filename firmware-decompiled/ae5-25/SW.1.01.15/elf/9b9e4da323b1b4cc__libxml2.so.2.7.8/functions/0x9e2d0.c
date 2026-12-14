@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterWriteVFormatString 的调用。
+// 功能：实现 xmlTextWriterWriteFormatString：转换、编码或序列化数据；调用 xmlTextWriterWriteVFormatString，根据条件分支处理，返回处理结果。
 // 名称：xmlTextWriterWriteFormatString
 // 地址：0x9e2d0
 // 组件：libxml2.so.2.7.8

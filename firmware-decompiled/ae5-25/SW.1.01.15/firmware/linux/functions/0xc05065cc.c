@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_find_alg 的调用。
+// 功能：校验属性格式后取出算法名，调用 crypto_find_alg 按名称和类型查找算法对象并返回结果。
 // 名称：crypto_attr_alg2
 // 地址：0xc05065cc
 // 组件：Linux

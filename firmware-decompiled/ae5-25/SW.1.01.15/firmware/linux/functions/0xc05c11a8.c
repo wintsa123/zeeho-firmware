@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：解除 urb 的阻断/毒化状态：对非空 urb 的原子计数执行递减。
 // 名称：usb_unpoison_urb
 // 地址：0xc05c11a8
 // 组件：Linux

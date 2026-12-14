@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、max_size 的调用。
+// 功能：deque<DirectoryEntry>::_M_push_back_aux：先检查 size 是否达 max_size（否则抛 length_error），再确保 map 余量、分配新节点，在 finish 处构造元素并移动 finish。
 // 名称：_M_push_back_aux<Aws::FileSystem::DirectoryEntry>
 // 地址：0x34534c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：仅在 QUIC 启用时读取对端 QUIC 传输参数并保存到连接
 // 名称：FUN_00489e9c
 // 地址：0x489e9c
 // 组件：libaws-cpp-sdk-core.so

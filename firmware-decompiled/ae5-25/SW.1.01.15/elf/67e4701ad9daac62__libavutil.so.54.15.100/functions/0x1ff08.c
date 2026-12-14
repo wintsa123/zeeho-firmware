@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_fifo_drain 的调用。
+// 功能：实现 av_fifo_generic_read：查询、读取或获取所需数据；调用 memcpy、av_fifo_drain，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_fifo_generic_read
 // 地址：0x1ff08
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 poll、read 的调用。
+// 功能：实现 listener：处理相关业务逻辑；调用 splus_pps::SubscriberImpl::listener、poll、read、handleInotifyEvent，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：listener
 // 地址：0x14358
 // 组件：libspluspps.so.2.0.2

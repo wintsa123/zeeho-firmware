@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_sdio_get_rx_addr、__aeabi_uidiv 的调用。
+// 功能：实现 rtl8733bs_read_port：查询、读取或获取所需数据；调用 rtw_halmac_sdio_get_rx_addr、__aeabi_uidiv、_rtw_zmalloc、rtw_sdio_read_cmd53、_rtw_memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtl8733bs_read_port
 // 地址：0xb253a
 // 组件：8733bs.ko

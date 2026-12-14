@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、gen_kill_estimator 的调用。
+// 功能：释放动作引用并在计数归零时销毁：处理绑定/引用计数递减，计数为 0 时调用动作 ops->cleanup 回调、从哈希链摘除、销毁估算器并 call_rcu_sched 延迟释放；返回 1 表示已销毁、0 表示仍有引用、-1 表示因共享绑定计数为正而拒绝销毁。
 // 名称：__tcf_hash_release
 // 地址：0xc0641638
 // 组件：Linux

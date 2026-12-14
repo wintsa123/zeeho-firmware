@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_error_is_set、dbus_set_error_const 的调用。
+// 功能：实现 dbus_bus_register：初始化、分配或创建对象并建立所需关联；调用 FUN_4202c04c、dbus_error_is_set、FUN_42029ca0、dbus_set_error_const、FUN_42017dcc，使用字符串 "dbus_bus_register"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_bus_register
 // 地址：0x42017ec0
 // 组件：libdbus-1.so.3.8.12

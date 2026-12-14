@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询电话本是否正在下载，返回布尔值。
 // 名称：BTPhoneIMPL_isPhonebookDownloading
 // 地址：0x3d0f4
 // 组件：libbluetoothmodule.so

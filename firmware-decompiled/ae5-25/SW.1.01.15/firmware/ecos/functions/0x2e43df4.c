@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d2a988、FUN_ram_02d2b85c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d2a988、FUN_ram_02d2b85c、FUN_ram_02e6869e，使用字符串 "[Disp][%s:%d] Set TVD Hue=%d PwrOn:%d "，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02e43df4
 // 地址：0x2e43df4
 // 组件：eCos

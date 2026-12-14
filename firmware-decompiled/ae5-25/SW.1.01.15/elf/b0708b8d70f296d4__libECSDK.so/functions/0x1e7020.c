@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ATTRIBUTE_get0_type、ASN1_TYPE_get 的调用。
+// 功能：实现 X509_ATTRIBUTE_get0_data：查询、读取或获取所需数据；调用 X509_ATTRIBUTE_get0_type、ASN1_TYPE_get、ERR_put_error，使用字符串 "x509_att.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_ATTRIBUTE_get0_data
 // 地址：0x1e7020
 // 组件：libECSDK.so

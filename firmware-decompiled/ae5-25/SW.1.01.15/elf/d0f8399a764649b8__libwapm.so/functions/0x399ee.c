@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_set_config 的调用。
+// 功能：实现 ConfigureHandle：解析输入并执行相应处理流程；调用 webrtc::GainControlImpl::ConfigureHandle、WebRtcAgc_set_config，返回处理结果。
 // 名称：ConfigureHandle
 // 地址：0x399ee
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_DisconnectReq 的调用。
+// 功能：实现 sdc_fn_datawrite_cfm_neg：处理相关业务逻辑；调用 L2CA_DisconnectReq、__stack_chk_fail，操作全局量 DAT_0047f328、DAT_0047f312，根据条件分支处理。
 // 名称：sdc_fn_datawrite_cfm_neg
 // 地址：0x256460
 // 组件：libGbtsTask.so

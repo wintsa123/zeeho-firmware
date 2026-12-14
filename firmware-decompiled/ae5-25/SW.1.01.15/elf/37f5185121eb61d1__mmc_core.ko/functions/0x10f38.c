@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mmc_interrupt_hpi 的调用。
+// 功能：实现 mmc_stop_bkops：清理、释放相关资源或注销对象；调用 software_udf、mmc_interrupt_hpi、mmc_retune_release，根据条件分支处理，返回处理结果。
 // 名称：mmc_stop_bkops
 // 地址：0x10f38
 // 组件：mmc_core.ko

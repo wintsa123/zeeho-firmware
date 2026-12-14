@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_index、ipv6_get_lladdr 的调用。
+// 功能：发送 NDP 重定向：校验收包接口与地址、构造含目标链路层地址选项的 ICMPv6 Redirect 并发送。
 // 名称：ndisc_send_redirect
 // 地址：0xc06ab73c
 // 组件：Linux

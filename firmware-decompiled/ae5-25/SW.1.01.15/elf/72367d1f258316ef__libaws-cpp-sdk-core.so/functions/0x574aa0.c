@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、cJSON_ParseWithLengthOpts 的调用。
+// 功能：从 C 字符串解析 JSON：计算 strlen+1 后调用 cJSON_ParseWithLengthOpts，空输入返回空
 // 名称：cJSON_ParseWithOpts
 // 地址：0x574aa0
 // 组件：libaws-cpp-sdk-core.so

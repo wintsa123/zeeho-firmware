@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atapiSendKey 的调用。
+// 功能：实现 ioctl_SendRPC：设置、写入或发送数据；调用 CONCAT62、atapiSendKey。
 // 名称：ioctl_SendRPC
 // 地址：0x11372
 // 组件：libservo_atapi.so

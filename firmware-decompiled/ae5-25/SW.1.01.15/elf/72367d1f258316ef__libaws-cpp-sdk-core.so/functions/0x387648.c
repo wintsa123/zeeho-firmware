@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLDocument::MarkInUse、Unlink 的调用。
+// 功能：XMLNode 的 InsertChildPreamble 实现：插入子节点前校验父节点/文档归属并更新节点父指针。
 // 名称：InsertChildPreamble
 // 地址：0x387648
 // 组件：libaws-cpp-sdk-core.so

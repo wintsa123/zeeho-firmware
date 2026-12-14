@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、HintPreloadData 的调用。
+// 功能：打开 Android accessory 设备：原子检查占用标志，只能在空闲时打开一次并把 accessory 结构挂到 file->private_data，已打开返回 -EBUSY。
 // 名称：acc_open
 // 地址：0xc0615488
 // 组件：Linux

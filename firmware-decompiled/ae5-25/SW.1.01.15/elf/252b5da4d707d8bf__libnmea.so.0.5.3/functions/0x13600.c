@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、ABS 的调用。
+// 功能：实现 nmea_move_horz_ellipsoid：中止执行流程或报告断言失败；调用 __assert_fail、ABS、tan、sqrt、sincos，使用字符串 "start_pos != 0"，根据条件分支处理，包含循环遍历。
 // 名称：nmea_move_horz_ellipsoid
 // 地址：0x13600
 // 组件：libnmea.so.0.5.3

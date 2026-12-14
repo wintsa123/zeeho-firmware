@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_num_items 的调用。
+// 功能：实现 SSL_CTX_ctrl：处理相关业务逻辑；调用 FUN_000514cc、FUN_0004fe8c、OPENSSL_LH_num_items、FUN_00032e5c、FUN_000495a0，操作全局量 LAB_00034808，按多分支选择处理路径，读写参数对象字段。
 // 名称：SSL_CTX_ctrl
 // 地址：0x346b0
 // 组件：libssl.so.1.1

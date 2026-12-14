@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、__local_bh_enable_ip 的调用。
+// 功能：拷贝应用自定义统计（TCA_STATS_APP）：kmemdup 用户数据后用 nla_put_64bit 写入名为 app 的属性，保存到兼容区，失败 kfree 并返回 -1。
 // 名称：gnet_stats_copy_app
 // 地址：0xc06219e0
 // 组件：Linux

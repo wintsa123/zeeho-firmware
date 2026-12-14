@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 delete_profile_from_hash 的调用。
+// 功能：实现 flush_profile_hash：复制、移动或整理数据；调用 pthread_mutex_lock、delete_profile_from_hash、pthread_mutex_unlock，包含循环遍历，读写参数对象字段。
 // 名称：flush_profile_hash
 // 地址：0x1b850
 // 组件：libbt-vendor.so

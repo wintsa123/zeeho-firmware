@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00027d9a、FUN_00026cae。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00027d9a、FUN_00026cae、FUN_000752ca、FUN_0002c180、FUN_000337a0，使用字符串 "No PSK for STA trying to use SAE with PMKSA c…"，并访问全局量 LAB_000215fe，根据条件分支处理。
 // 名称：FUN_000215a2
 // 地址：0x215a2
 // 组件：hostapd

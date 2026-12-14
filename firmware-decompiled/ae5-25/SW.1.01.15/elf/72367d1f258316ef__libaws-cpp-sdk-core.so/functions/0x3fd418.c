@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 tuple<ClientBootstrapCallbackData*, default_delete<...>> 第 1 个元素：返回 default_delete 对象。
 // 名称：__get_helper<1u,std::default_delete<Aws::Crt::Io::ClientBootstrapCallbackData>>
 // 地址：0x3fd418
 // 组件：libaws-cpp-sdk-core.so

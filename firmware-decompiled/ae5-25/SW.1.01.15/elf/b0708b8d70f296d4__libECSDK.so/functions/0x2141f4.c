@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 X509_get_default_cert_file_env：查询、读取或获取所需数据；使用字符串 "SSL_CERT_FILE"，返回处理结果。
 // 名称：X509_get_default_cert_file_env
 // 地址：0x2141f4
 // 组件：libECSDK.so

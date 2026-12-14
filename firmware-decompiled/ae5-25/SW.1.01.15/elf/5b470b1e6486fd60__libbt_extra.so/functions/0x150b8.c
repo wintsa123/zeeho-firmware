@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ISettingVolumeAdaptee::impl_mute 的调用。
+// 功能：实现 impl_mute：处理相关业务逻辑；调用 ISettingVolumeAdaptor::impl_mute、ISettingVolumeAdaptee::impl_mute，读写参数对象字段，返回处理结果。
 // 名称：impl_mute
 // 地址：0x150b8
 // 组件：libbt_extra.so

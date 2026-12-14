@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end、reverse_iterator 的调用。
+// 功能：以 vector<Environment*> 的 end() 迭代器构造 reverse_iterator，实现 rbegin()。
 // 名称：rbegin
 // 地址：0xc326e
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置用于签名的 AccessKey 字符串（+0x9c 槽位）。
 // 名称：SetSigningAccessKey
 // 地址：0x3a45f2
 // 组件：libaws-cpp-sdk-core.so

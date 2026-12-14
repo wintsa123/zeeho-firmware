@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete、software_udf 的调用。
+// 功能：实现 cJSON_ParseWithOpts：解析输入并执行相应处理流程；调用 FUN_002bc0b0、FUN_002bc8c0、cJSON_Delete、software_udf、__stack_chk_fail，操作全局量 DAT_004863d8、LAB_002bd88a，根据条件分支处理，包含循环遍历。
 // 名称：cJSON_ParseWithOpts
 // 地址：0x2bd828
 // 组件：libGbtsTask.so

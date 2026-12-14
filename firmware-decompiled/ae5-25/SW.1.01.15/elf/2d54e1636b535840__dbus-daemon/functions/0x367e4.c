@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opendir、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 opendir、__errno_location、FUN_00034e20、FUN_00031f58、FUN_00024214，使用字符串 "Failed to read directory "%s": %s"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000367e4
 // 地址：0x367e4
 // 组件：dbus-daemon

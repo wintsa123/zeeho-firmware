@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::layoutDirection、QPixmap::QPixmap 的调用。
+// 功能：实现 standardPixmap：处理相关业务逻辑；调用 QCommonStyle::standardPixmap、QGuiApplication::layoutDirection、QPixmap::QPixmap、QGuiApplication::desktopSettingsAware、QIcon::themeName，使用字符串 "messagebox_info"，并访问全局量 LAB_418a52f8，按多分支选择处理路径。
 // 名称：standardPixmap
 // 地址：0x418a5158
 // 组件：libQt5Widgets.so.5.3.2

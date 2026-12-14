@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/cmdline 表项，输出内核启动命令行。
 // 名称：proc_cmdline_init
 // 地址：0xc07e8444
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_release_group_id 的调用。
+// 功能：修改挂载 mnt 的传播类型：新类型为 MS_SHARED(0x100000) 时直接置 MNT_SHARED(0x1000) 返回；否则先查 peer 组父节点，在组内唯一且共享时 mnt_release_group_id 释放 group；把 mnt 从 peer 组(0x58/0x5c 链表)摘除并重置、设置新 peer 组引用；处理 slave 链表(0x68-0x70)迁移到对应 master；若新类型非 MS_SLAVE(0x80000) 则清空 slave 链并重置；按 MS_SHARED/MS_SLAVE(0x20000) 设置 MNT_SHARED(0x1000)/MNT_SLAVE(0x2000) 并清旧标志。
 // 名称：change_mnt_propagation
 // 地址：0xc04ac1bc
 // 组件：Linux

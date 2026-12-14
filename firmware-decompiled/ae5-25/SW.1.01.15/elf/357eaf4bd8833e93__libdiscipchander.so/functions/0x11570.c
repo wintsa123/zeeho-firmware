@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__android_log_print 的调用。
+// 功能：实现 IPC_Disc_ATAPI_AllocateShareMemory_Handler：初始化、分配或创建对象并建立所需关联；调用 open64、__android_log_print、ioctl、close，使用字符串 "/dev/chunkmem"，根据条件分支处理，返回处理结果。
 // 名称：IPC_Disc_ATAPI_AllocateShareMemory_Handler
 // 地址：0x11570
 // 组件：libdiscipchander.so

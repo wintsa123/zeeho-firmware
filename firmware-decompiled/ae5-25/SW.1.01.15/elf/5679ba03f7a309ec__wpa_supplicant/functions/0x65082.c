@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020a34、FUN_000649d8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_000649d8、FUN_000642d8、FUN_00064022、FUN_0006425c，使用字符串 "Interworking: Parsing NAI Realm list from %02…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00065082
 // 地址：0x65082
 // 组件：wpa_supplicant

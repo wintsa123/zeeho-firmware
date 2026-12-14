@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_autoflowlabel_part_0 的调用。
+// 功能：决定 IPv6 自动流标签：若套接字设置自动标签则生成/取标签，否则返回 0。
 // 名称：ip6_autoflowlabel
 // 地址：0xc069a7b4
 // 组件：Linux

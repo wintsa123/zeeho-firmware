@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：vector<pair<char const*,string>>::_S_max_size：计算向量可容纳的最大元素数。
 // 名称：_S_max_size
 // 地址：0xa0054
 // 组件：libtesting-resources.so

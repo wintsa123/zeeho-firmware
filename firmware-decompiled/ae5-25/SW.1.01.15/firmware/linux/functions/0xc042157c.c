@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的退出路径（irq_exit），调用 warn_slowpath_null、__do_softirq、idle_cpu。
+// 功能：退出硬中断上下文：减少 hardirq 计数，若存在挂起软中断且不在中断中则调用 __do_softirq，处理 idle/tick 逻辑。
 // 名称：irq_exit
 // 地址：0xc042157c
 // 组件：Linux

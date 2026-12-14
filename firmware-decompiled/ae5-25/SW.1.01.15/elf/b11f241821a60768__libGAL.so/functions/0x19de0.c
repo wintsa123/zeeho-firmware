@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcfDumpApi 的调用。
+// 功能：实现 gcfDumpArrayToken：输出日志或调试信息；调用 gcfDumpApi，使用字符串 "$$ <nil>"，并访问全局量 DAT_00055500，根据条件分支处理。
 // 名称：gcfDumpArrayToken
 // 地址：0x19de0
 // 组件：libGAL.so

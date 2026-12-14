@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b4cb12。
+// 功能：实现 errorSymbol：输出日志或调试信息；调用 QCss::Parser::errorSymbol、FUN_41b4cb12，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：errorSymbol
 // 地址：0x41b47720
 // 组件：libQt5Gui.so.5.3.2

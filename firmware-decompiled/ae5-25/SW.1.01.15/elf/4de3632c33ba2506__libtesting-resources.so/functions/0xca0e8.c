@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：iter_swap 对 string 迭代器区间：解引用两个迭代器并调用 swap 交换两个字符串内容。
 // 名称：iter_swap<__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__normal_iterator<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>
 // 地址：0xca0e8
 // 组件：libtesting-resources.so

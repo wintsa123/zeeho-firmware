@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_dst_ifdown、HintPreloadData 的调用。
+// 功能：网卡down时使IPv6 xfrm_dst失效：调用xfrm_dst_ifdown、清设备引用并释放inet6_dev。
 // 名称：xfrm6_dst_ifdown
 // 地址：0xc06bb2e8
 // 组件：Linux

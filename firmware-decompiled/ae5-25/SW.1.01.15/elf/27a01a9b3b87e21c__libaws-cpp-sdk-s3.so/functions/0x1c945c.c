@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::S3::Model::SessionCredentials::ExpirationHasBeenSet、Aws::Utils::DateTime::Now 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 Aws::S3::Model::SessionCredentials::ExpirationHasBeenSet、Aws::Utils::DateTime::Now、std::chrono::duration<long_long,std::ratio<60ll,1ll>>::duration<int,void>、duration<long_long,std::ratio<60ll,1ll>,void>、Aws::S3::Model::Ses…
 // 名称：FUN_001c945c
 // 地址：0x1c945c
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、sr_do_ioctl 的调用。
+// 功能：控制光盘托盘开合：根据参数构造 START STOP UNIT 命令（弹出入/关闭托盘），通过 sr_do_ioctl 下发并返回结果。
 // 名称：sr_tray_move
 // 地址：0xc05a4540
 // 组件：Linux

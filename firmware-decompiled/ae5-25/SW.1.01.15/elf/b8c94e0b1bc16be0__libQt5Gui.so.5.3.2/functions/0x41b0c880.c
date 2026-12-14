@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 underlinePosition：处理相关业务逻辑；调用 QFontEngine::underlinePosition，返回处理结果。
 // 名称：underlinePosition
 // 地址：0x41b0c880
 // 组件：libQt5Gui.so.5.3.2

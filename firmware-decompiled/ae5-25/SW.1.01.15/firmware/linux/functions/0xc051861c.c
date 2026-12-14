@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bvec_free_part_0、HintPreloadData 的调用。
+// 功能：内核映射 bio 的完成回调：不操作底层页，直接释放 bio 结构及其 bvec 资源。
 // 名称：bio_map_kern_endio
 // 地址：0xc051861c
 // 组件：Linux

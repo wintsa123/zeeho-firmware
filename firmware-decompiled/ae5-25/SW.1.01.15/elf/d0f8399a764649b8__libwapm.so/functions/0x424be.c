@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：实现 UpdateFileName：设置、写入或发送数据；调用 webrtc::TraceImpl::UpdateFileName、strlen、memcpy、sprintf，使用字符串 "_%lu%s"，根据条件分支处理，包含循环遍历。
 // 名称：UpdateFileName
 // 地址：0x424be
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4193547c。
+// 功能：实现 rectForIndex：处理相关业务逻辑；调用 QListView::rectForIndex、FUN_4193547c，读写参数对象字段，返回处理结果。
 // 名称：rectForIndex
 // 地址：0x419321e8
 // 组件：libQt5Widgets.so.5.3.2

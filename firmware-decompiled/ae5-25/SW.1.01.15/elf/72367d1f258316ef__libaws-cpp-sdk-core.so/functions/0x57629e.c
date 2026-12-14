@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_free、cJSON_ReplaceItemViaPointer 的调用。
+// 功能：在 cJSON 对象中按名称替换成员：释放旧键后复制新键、清除引用标志并替换匹配节点，返回成功状态
 // 名称：FUN_0057629e
 // 地址：0x57629e
 // 组件：libaws-cpp-sdk-core.so

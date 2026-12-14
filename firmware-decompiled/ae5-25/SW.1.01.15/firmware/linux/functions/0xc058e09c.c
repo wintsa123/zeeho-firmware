@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_update_bits_base 的调用。
+// 功能：字段位更新：把掩码和值左移字段起始位后调用 regmap_update_bits_base。
 // 名称：regmap_field_update_bits_base
 // 地址：0xc058e09c
 // 组件：Linux

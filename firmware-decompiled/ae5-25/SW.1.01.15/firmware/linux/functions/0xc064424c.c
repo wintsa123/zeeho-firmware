@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_work_sync、qdisc_watchdog_cancel 的调用。
+// 功能：销毁 HTB qdisc：取消 watchdog work 与类定时器，遍历类哈希表销毁每个类（释放子 qdisc/过滤器/估算器），再销毁类哈希并释放 qdisc。
 // 名称：htb_destroy
 // 地址：0xc064424c
 // 组件：Linux

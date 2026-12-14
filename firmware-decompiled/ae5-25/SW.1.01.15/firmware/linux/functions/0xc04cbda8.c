@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：kernfs show_path 回调：取 superblock 的 super_operations，若存在 show_path 钩子则调用；否则回退到 seq_dentry 输出 dentry 路径，返回 0。
 // 名称：kernfs_sop_show_path
 // 地址：0xc04cbda8
 // 组件：Linux

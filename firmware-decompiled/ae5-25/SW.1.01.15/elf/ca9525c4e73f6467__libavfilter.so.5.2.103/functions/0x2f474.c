@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_clone、av_channel_layout_extract_channel 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_frame_clone、av_channel_layout_extract_channel、av_frame_set_channels、FUN_000399b0、av_frame_free，操作全局量 LAB_0002f4d2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002f474
 // 地址：0x2f474
 // 组件：libavfilter.so.5.2.103

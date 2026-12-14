@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 _gfortran_ttynam：处理相关业务逻辑；调用 FUN_0009792c、FUN_0002298c、FUN_000996e4、strlen、FUN_00097cbc，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_ttynam
 // 地址：0x8cd64
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_reg_read：proc 文件 read 包装；原子获取 pde 引用，调用 proc_fops+0x8 的读回调，无回调返回 -EIO，最后 unuse_pde 释放。
 // 名称：proc_reg_read
 // 地址：0xc04c38f8
 // 组件：Linux

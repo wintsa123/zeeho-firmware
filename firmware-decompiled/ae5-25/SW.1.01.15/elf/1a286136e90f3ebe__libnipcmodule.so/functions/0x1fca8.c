@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：api_logic_fuel：对燃油液位做范围校验、滤波和渐变平滑，更新 this+0x75/0x10c..0x113 及全局标志。
 // 名称：api_logic_fuel
 // 地址：0x1fca8
 // 组件：libnipcmodule.so

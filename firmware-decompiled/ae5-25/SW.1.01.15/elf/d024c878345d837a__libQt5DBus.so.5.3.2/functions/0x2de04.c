@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QDBusAbstractInterface::qt_metacall。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002de04
 // 地址：0x2de04
 // 组件：libQt5DBus.so.5.3.2

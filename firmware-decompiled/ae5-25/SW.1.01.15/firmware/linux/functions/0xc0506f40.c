@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_1 偏移 0x10 处的操作。
+// 功能：初始化 givcipher 操作表：校验 ivsize 上限，根据算法异步标志选择 setkey 入口，填充加解密操作与 IV 回调。
 // 名称：crypto_init_givcipher_ops
 // 地址：0xc0506f40
 // 组件：Linux

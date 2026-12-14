@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：将全局环境 TearDown 开始事件转发给所有已注册监听器。
 // 名称：OnEnvironmentsTearDownStart
 // 地址：0xada9e
 // 组件：libtesting-resources.so

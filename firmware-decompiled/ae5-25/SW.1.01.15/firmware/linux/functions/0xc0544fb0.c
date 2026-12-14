@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _clear_bit、HintPreloadData 的调用。
+// 功能：释放 sbitmap_queue 中的位：原子清除位并扣减对应 CPU 的 batch 计数，若有等待者则通过 __wake_up 唤醒。
 // 名称：sbitmap_queue_clear
 // 地址：0xc0544fb0
 // 组件：Linux

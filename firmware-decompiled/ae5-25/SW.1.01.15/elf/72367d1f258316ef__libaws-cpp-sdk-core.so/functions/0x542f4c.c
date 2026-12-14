@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n kTLSdisabled 读取；入参 无显式参数，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00542f4c
 // 地址：0x542f4c
 // 组件：libaws-cpp-sdk-core.so

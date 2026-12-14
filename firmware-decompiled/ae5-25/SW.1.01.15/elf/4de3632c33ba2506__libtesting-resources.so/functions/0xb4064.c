@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::GetTestSuite 的调用。
+// 功能：按索引返回测试套件（委托给 UnitTestImpl::GetTestSuite）。
 // 名称：GetTestSuite
 // 地址：0xb4064
 // 组件：libtesting-resources.so

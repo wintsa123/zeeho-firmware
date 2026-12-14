@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QAbstractScrollArea::viewport 的调用。
+// 功能：实现 viewportEvent：处理相关业务逻辑；调用 QHeaderView::viewportEvent、FUN_4192ac44、QMetaObject::cast、QAbstractScrollArea::viewport、QCoreApplication::notifyInternal，操作全局量 LAB_41867964，根据条件分支处理，读写参数对象字段。
 // 名称：viewportEvent
 // 地址：0x4192e29a
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_parse_list 的调用。
+// 功能：实现 ASN1_str2mask：处理相关业务逻辑；调用 CONF_parse_list，操作全局量 LAB_0006ccf8_1，读写参数对象字段。
 // 名称：ASN1_str2mask
 // 地址：0x6d174
 // 组件：libcrypto.so.1.1

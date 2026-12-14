@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_mutex_free 的调用。
+// 功能：实现 _halmac_mutex_deinit：清理、释放相关资源或注销对象；调用 _rtw_mutex_free，返回处理结果。
 // 名称：_halmac_mutex_deinit
 // 地址：0xb6e70
 // 组件：8821cs.ko

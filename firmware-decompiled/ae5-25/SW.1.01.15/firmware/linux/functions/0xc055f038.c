@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、conv_uni_to_pc 的调用。
+// 功能：导出旧式 8 位屏幕翻译表到用户态：console_lock 下逐项用 conv_uni_to_pc 计算并回写。
 // 名称：con_get_trans_old
 // 地址：0xc055f038
 // 组件：Linux

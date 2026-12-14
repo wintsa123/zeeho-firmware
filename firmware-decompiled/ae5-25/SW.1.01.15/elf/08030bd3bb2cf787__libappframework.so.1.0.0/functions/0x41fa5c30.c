@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。
+// 功能：QWeakPointer<QObject>::assign：用 ExternalRefCountData::getAndRef 获取参数对象的共享引用块并加引用，替换当前弱引用块并在旧块归零时释放，同时保存对象指针。
 // 名称：assign<QObject>
 // 地址：0x41fa5c30
 // 组件：libappframework.so.1.0.0

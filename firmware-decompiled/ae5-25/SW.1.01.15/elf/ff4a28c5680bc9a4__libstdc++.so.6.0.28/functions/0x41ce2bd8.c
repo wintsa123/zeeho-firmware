@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_convert_from_char：转换、编码或序列化数据；读写参数对象字段，返回处理结果。
 // 名称：_M_convert_from_char
 // 地址：0x41ce2bd8
 // 组件：libstdc++.so.6.0.28

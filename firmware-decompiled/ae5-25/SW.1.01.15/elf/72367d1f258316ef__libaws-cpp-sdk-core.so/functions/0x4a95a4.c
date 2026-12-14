@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把 early data 上下文复制到 PSK，校验长度上限
 // 名称：s2n_psk_set_early_data_context
 // 地址：0x4a95a4
 // 组件：libaws-cpp-sdk-core.so

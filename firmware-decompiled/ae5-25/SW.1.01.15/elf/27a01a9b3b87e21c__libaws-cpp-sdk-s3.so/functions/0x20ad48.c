@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetChecksumAlgorithmName[abi:cxx11]：查询、读取或获取所需数据；调用 GetChecksumAlgorithmName_abi_cxx11_、allocator、std::__cxx11::string::string、ChecksumAlgorithmMapper::GetNameForChecksumAlgorithm_abi_cxx11_，使用字符串 "md5"，根据条件分支处理，读写参数对象字段。
 // 名称：GetChecksumAlgorithmName[abi:cxx11]
 // 地址：0x20ad48
 // 组件：libaws-cpp-sdk-s3.so

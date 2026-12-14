@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::final 的调用。
+// 功能：BlueToothModulePlugin::final：若插件持有的模块指针 this+0x10 非空则调用 BlueToothModule::final 销毁，返回 0。
 // 名称：final
 // 地址：0x2ba08
 // 组件：libbluetoothmodule.so

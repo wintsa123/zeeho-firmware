@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_get、av_strcasecmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_dict_get、av_strcasecmp、av_dict_set、av_dict_free，操作全局量 DAT_000b1968、LAB_00053e9c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00053e58
 // 地址：0x53e58
 // 组件：libavformat.so.56.15.102

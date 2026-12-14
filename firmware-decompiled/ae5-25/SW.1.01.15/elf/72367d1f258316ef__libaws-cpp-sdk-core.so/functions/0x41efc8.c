@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：初始化新的数组列表实例：断言 list/allocator/item_size 合法，清零结构，按 FUN_0041ef88 计算容量、分配并用 0xdd 填充，保存分配器/item_size/current_size 并验证列表有效；失败时报错返回 -1。
 // 名称：FUN_0041efc8
 // 地址：0x41efc8
 // 组件：libaws-cpp-sdk-core.so

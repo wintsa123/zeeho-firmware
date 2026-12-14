@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_aead、crypto_unregister_alg 的调用。
+// 功能：批量注册步长 0x140 的 AEAD 算法数组，任一项失败时逆序注销此前已注册的条目并返回错误码。
 // 名称：crypto_register_aeads
 // 地址：0xc0506e1c
 // 组件：Linux

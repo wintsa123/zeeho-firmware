@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：提取输出内层头信息：按 SA 模式/协议选择 afinfo 的 extract_output 回调写入 skb 内部头。
 // 名称：xfrm_inner_extract_output
 // 地址：0xc0690a78
 // 组件：Linux

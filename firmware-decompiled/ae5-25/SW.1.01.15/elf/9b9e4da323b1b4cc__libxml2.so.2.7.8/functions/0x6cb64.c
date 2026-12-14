@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRMutexLock、xmlLoadACatalog 的调用。
+// 功能：实现 xmlLoadCatalog：查询、读取或获取所需数据；调用 FUN_0006abf8、xmlRMutexLock、xmlLoadACatalog、xmlRMutexUnlock、FUN_0006ad64，操作全局量 DAT_000d7248、DAT_000d724c，根据条件分支处理，返回处理结果。
 // 名称：xmlLoadCatalog
 // 地址：0x6cb64
 // 组件：libxml2.so.2.7.8

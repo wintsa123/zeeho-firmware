@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x21c 处的操作。
+// 功能：实现 SSL_CTX_set_max_early_data：设置、写入或发送数据；读写参数对象字段，使用常量 0x21c，返回处理结果。
 // 名称：SSL_CTX_set_max_early_data
 // 地址：0x37ab4
 // 组件：libssl.so.1.1

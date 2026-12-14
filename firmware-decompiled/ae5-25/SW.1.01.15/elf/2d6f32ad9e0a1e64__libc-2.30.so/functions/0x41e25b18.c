@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rpc_dtablesize、__rpc_thread_svc_fdset 的调用。
+// 功能：实现 xprt_unregister：清理、释放相关资源或注销对象；调用 _rpc_dtablesize、FUN_41e25938、__rpc_thread_svc_fdset、__rpc_thread_svc_max_pollfd、__rpc_thread_svc_pollfd，根据条件分支处理，包含循环遍历。
 // 名称：xprt_unregister
 // 地址：0x41e25b18
 // 组件：libc-2.30.so

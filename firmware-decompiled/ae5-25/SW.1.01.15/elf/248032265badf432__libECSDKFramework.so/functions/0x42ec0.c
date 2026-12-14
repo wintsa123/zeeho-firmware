@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：将已分配节点链接到 ECAudioType→std::atomic<bool> 红黑树并重平衡。
 // 名称：_M_insert_node
 // 地址：0x42ec0
 // 组件：libECSDKFramework.so

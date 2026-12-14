@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x5c 处的函数指针间接调用。
+// 功能：实现 fileName：处理相关业务逻辑；调用 QFile::fileName，返回处理结果，反编译提示：通过 *piVar1 + 0x5c 处的函数指针间接调用。
 // 名称：fileName
 // 地址：0x4155493e
 // 组件：libQt5Core.so.5.3.2

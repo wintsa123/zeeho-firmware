@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __find_acq_core、__local_bh_enable_ip 的调用。
+// 功能：查找或创建 ACQUIRE SA 的锁包装，关 BH 调 __find_acq_core。
 // 名称：xfrm_find_acq
 // 地址：0xc068f264
 // 组件：Linux

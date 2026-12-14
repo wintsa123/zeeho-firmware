@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、prepare_to_wait 的调用。
+// 功能：阻塞打开 tty_port 直至 carrier 就绪或 CLOCAL：循环检查 hung up、carrier_raised、信号与超时，必要时置 TTY_PORT_BLOCKED，非阻塞模式返回 -EAGAIN
 // 名称：tty_port_block_til_ready
 // 地址：0xc05588f0
 // 组件：Linux

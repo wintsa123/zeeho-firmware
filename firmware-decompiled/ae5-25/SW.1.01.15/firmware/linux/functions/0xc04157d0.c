@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、printk 的调用。
+// 功能：查询指定地址分配的可用长度：遍历链表匹配基址，返回记录的大小
 // 名称：dlMalloc_Usable_Size
 // 地址：0xc04157d0
 // 组件：Linux

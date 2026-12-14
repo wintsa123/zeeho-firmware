@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtok、strtol 的调用。
+// 功能：实现 gatt_command_callback_serviceind：处理相关业务逻辑；调用 strtok、strtol、strlen、str_to_int、str_to_uuid_full，使用字符串 "goc-ipc"，并访问全局量 LAB_00028356，根据条件分支处理。
 // 名称：gatt_command_callback_serviceind
 // 地址：0x282ec
 // 组件：libbt-ipc.so

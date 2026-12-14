@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x30 处的函数指针间接调用。
+// 功能：实现 mediaAvailableChanged：处理相关业务逻辑；调用 playback::ClientPlayer::mediaAvailableChanged，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mediaAvailableChanged
 // 地址：0x15218
 // 组件：libplayback.so

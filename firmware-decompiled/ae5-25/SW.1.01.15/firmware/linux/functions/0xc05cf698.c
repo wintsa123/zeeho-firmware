@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、count_configs 的调用。
+// 功能：复合 Gadget 的 ep0 控制请求总入口：处理标准 GET_DESCRIPTOR（设备/配置/字符串/设备限定/OS 描述符）、SET_CONFIGURATION、SET_INTERFACE、GET_STATUS 等请求，并转发到各 function 的 setup/suspend 回调，管理延迟响应状态。
 // 名称：composite_setup
 // 地址：0xc05cf698
 // 组件：Linux

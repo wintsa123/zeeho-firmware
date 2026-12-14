@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、makeEvent 的调用。
+// 功能：实现 postSendCustomData：设置、写入或发送数据；调用 block、CarbitECSDK::ECCustomManager::postSendCustomData、operator_new、AEvent::AEvent、makeEvent，操作全局量 PTR___Sp_counted_ptr_inplace_00321ec0、LAB_00121ac4，根据条件分支处理，包含循环遍历。
 // 名称：postSendCustomData
 // 地址：0x1219d4
 // 组件：libECSDK.so

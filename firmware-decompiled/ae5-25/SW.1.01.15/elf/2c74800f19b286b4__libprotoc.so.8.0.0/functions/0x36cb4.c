@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、_M_widen_init 的调用。
+// 功能：实现 MakeInputsBeProtoPathRelative：处理相关业务逻辑；调用 google::protobuf::compiler::CommandLineInterface::MakeInputsBeProtoPathRelative、google::protobuf::compiler::DiskSourceTree::DiskFileToVirtualFile、std::__cxx11::string::_M_assign、std::__ostream_insert<char,std::ch…
 // 名称：MakeInputsBeProtoPathRelative
 // 地址：0x36cb4
 // 组件：libprotoc.so.8.0.0

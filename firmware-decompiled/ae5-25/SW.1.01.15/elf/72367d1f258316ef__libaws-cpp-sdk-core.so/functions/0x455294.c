@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_release_hold、aws_mem_release 的调用。
+// 功能：释放连接设置回调包装对象，并释放其参数和通道引用
 // 名称：FUN_00455294
 // 地址：0x455294
 // 组件：libaws-cpp-sdk-core.so

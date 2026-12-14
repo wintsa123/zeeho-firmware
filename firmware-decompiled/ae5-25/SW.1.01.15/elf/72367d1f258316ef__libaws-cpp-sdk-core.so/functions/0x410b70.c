@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string 的调用。
+// 功能：获取 access key id：AWS 类型返回 +0x14 字符串游标，ECC 类型（3）返回 +0x14 字符串游标，其他返回空游标。
 // 名称：aws_credentials_get_access_key_id
 // 地址：0x410b70
 // 组件：libaws-cpp-sdk-core.so

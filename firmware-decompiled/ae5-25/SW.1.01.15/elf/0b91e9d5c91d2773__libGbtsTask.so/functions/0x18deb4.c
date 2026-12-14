@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedTimerCancel、__android_log_print 的调用。
+// 功能：实现 CsrBtSdCmReadRemoteNameContinue：查询、读取或获取所需数据；调用 ap_is_log_enable、get_log_level、CsrSchedTimerCancel、__android_log_print、CsrBtSdSearchBufferProcess，使用字符串 "BtSdCmReadRemoteNameContinue searchState:%d,r…"，并访问全局量 LAB_0018ded0，根据条件分支处理。
 // 名称：CsrBtSdCmReadRemoteNameContinue
 // 地址：0x18deb4
 // 组件：libGbtsTask.so

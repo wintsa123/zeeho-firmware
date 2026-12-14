@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_CTX_start 的调用。
+// 功能：实现 ec_GFp_nist_group_set_curve：设置、写入或发送数据；调用 BN_CTX_new、BN_CTX_start、BN_CTX_get、BN_CTX_end、BN_get0_nist_prime_192，使用字符串 "ecp_nist.c"，并访问全局量 LAB_0021f2b0，根据条件分支处理。
 // 名称：ec_GFp_nist_group_set_curve
 // 地址：0x21f230
 // 组件：libECSDK.so

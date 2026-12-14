@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 dfb_surface_pool_enumerate：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：dfb_surface_pool_enumerate
 // 地址：0x5bfd0
 // 组件：libdirectfb-1.6.so.0.3.0

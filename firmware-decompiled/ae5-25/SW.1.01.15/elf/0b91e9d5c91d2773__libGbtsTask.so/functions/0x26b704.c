@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy_to_bd_addr 的调用。
+// 功能：实现 sm_privacy_set_random_address：设置、写入或发送数据；调用 CsrPmemAlloc、tbdaddr_copy_to_bd_addr、dm_own_addrt_add_random_addrt、__stack_chk_fail、send_to_hci，根据条件分支处理，读写参数对象字段。
 // 名称：sm_privacy_set_random_address
 // 地址：0x26b704
 // 组件：libGbtsTask.so

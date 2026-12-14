@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QtPrivate::RefCount::ref 的调用。
+// 功能：GeneralDialog::wrapText：给文本加引号并控制显示宽度，超长时左侧截断并追加省略号，仍超宽则拆成两行显示。
 // 名称：wrapText
 // 地址：0x111908
 // 组件：libdashclustoractivity.so

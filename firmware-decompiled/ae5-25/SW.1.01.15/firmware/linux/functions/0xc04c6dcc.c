@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：分配 proc 文件系统 inode 号：对全局 ida（0xc0844ba8）调用 ida_pre_get，关中断下 ida_get_new_above 取号（遇 -0xb 重试）；号超过 0x10000000 时 ida_remove 并返回 -ENOSPC，成功时把号加 0xf0000000（动态 inode 号基址）写入输出参数并返回 0。
 // 名称：proc_alloc_inum
 // 地址：0xc04c6dcc
 // 组件：Linux

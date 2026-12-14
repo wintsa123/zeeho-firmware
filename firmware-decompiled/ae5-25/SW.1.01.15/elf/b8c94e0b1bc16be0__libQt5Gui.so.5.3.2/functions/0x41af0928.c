@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::QTransform、transformed 的调用。
+// 功能：实现 transformed：处理相关业务逻辑；调用 QBitmap::transformed、QTransform::QTransform，返回处理结果。
 // 名称：transformed
 // 地址：0x41af0928
 // 组件：libQt5Gui.so.5.3.2

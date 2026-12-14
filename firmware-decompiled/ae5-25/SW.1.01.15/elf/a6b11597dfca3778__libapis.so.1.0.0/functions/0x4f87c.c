@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SocketClient::proHead、CmdSocketClient::otaDownloadProgressMessage 的调用。
+// 功能：命令分发器：对长度大于 9 的报文解析头部，按消息类型字段（local_20）分派至 OTA/壁纸/版本处理函数，并内联处理 OTA 与壁纸数据包写入及进度统计。
 // 名称：rectData
 // 地址：0x4f87c
 // 组件：libapis.so.1.0.0

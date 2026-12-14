@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKMirrorManagerImpl::initialize，保存视频播放器与镜像监听器并标记已初始化。
 // 名称：initialize
 // 地址：0x63320
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：platformtheme::property_Stack_read：读取系统属性 persist.sys.festivalindex 与 persist.sys.festivaltime，缺失时写回 "0"；分别按 ":" 拆分，若为 5 段则用 QString::toInt/toUInt 写入 this+0x5dc 与 this+0x5f0 的 5 个槽并打印日志。
 // 名称：property_Stack_read
 // 地址：0xd56b8
 // 组件：libdashclustoractivity.so

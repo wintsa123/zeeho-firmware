@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_wake_function 的调用。
+// 功能：位等待回调：核对 wait key 与位是否仍置位；若该位已清除则调用 default_wake_function 唤醒任务并把等待节点从队列摘下。
 // 名称：wake_bit_function
 // 地址：0xc043a268
 // 组件：Linux

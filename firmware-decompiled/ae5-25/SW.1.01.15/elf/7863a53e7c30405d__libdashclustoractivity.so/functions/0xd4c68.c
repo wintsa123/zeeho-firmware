@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：platformtheme::Stop_Poweron_Animation_Logo：开机动画停止接口；读取系统属性 init.svc.pfc_server，若等于 "running" 且 PlatformControl、DisplayControl 单例均存在，则调用 PlatformControl::Stop_Animation_Logo 并 DisplayControl::startMainDisplay(5) 收起开机 logo，否则输出控制器未就绪日志。
 // 名称：Stop_Poweron_Animation_Logo
 // 地址：0xd4c68
 // 组件：libdashclustoractivity.so

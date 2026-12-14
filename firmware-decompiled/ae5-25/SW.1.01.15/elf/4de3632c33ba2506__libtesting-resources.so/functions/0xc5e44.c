@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：随机访问迭代器版 std::__reverse：先自减尾迭代器，再在首<尾时 iter_swap 两元素并向中间收缩，原地反转区间。
 // 名称：__reverse<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>>
 // 地址：0xc5e44
 // 组件：libtesting-resources.so

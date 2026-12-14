@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_cpu_flags、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_get_cpu_flags、VectorShiftRight、FUN_00019d28、SBORROW4、CARRY4，操作全局量 LAB_00016a1e、LAB_00016950，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00016888
 // 地址：0x16888
 // 组件：libswresample.so.1.1.100

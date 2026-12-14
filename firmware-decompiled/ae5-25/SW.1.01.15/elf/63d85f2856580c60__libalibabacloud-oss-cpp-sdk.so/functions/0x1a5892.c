@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_fill_n_a<unsigned_char*,unsigned_int,unsigned_char,unsigned_char>：处理相关业务逻辑；调用 std::__uninitialized_fill_n_a<unsigned_char*,unsigned_int,unsigned_char,unsigned_char>、uninitialized_fill_n<unsigned_char*,unsigned_int,unsigned_char>。
 // 名称：__uninitialized_fill_n_a<unsigned_char*,unsigned_int,unsigned_char,unsigned_char>
 // 地址：0x1a5892
 // 组件：libalibabacloud-oss-cpp-sdk.so

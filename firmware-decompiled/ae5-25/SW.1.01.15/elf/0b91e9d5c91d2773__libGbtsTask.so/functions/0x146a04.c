@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail、CsrPmemAlloc，使用字符串 "Supported formats in the server: "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_00146a04
 // 地址：0x146a04
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hexdump 的调用。
+// 功能：注册 RFCOMM 服务：打印日志并十六进制转储服务结构体（长度取结构偏移 0x10 的 ushort 字段）。
 // 名称：BTRfcommMgr_regService
 // 地址：0x37160
 // 组件：libbt-ipc.so

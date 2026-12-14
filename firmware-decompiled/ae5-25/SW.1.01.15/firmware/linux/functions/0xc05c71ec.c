@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的移除路径（usb_remove_ep_devs），调用 device_unregister。
+// 功能：注销端点的 sysfs 子设备并清空 ep->ep_dev。
 // 名称：usb_remove_ep_devs
 // 地址：0xc05c71ec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_get_device_list、debug_info_real 的调用。
+// 功能：实现 idevice_get_device_list：查询、读取或获取所需数据；调用 usbmuxd_get_device_list、debug_info_real、realloc、strdup、usbmuxd_device_list_free，使用字符串 "idevice_get_device_list"，根据条件分支处理，包含循环遍历。
 // 名称：idevice_get_device_list
 // 地址：0x1fd6c
 // 组件：libimobiledevice.so

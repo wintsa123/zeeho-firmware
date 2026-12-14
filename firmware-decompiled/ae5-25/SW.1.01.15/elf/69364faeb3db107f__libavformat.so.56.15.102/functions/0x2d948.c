@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_gettime_relative、CARRY4 的调用。
+// 功能：实现 ffurl_read_complete：查询、读取或获取所需数据；调用 FUN_0002d788、av_gettime_relative、CARRY4、SBORROW4、av_usleep，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ffurl_read_complete
 // 地址：0x2d948
 // 组件：libavformat.so.56.15.102

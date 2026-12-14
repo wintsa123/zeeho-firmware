@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018d9e0。
+// 功能：实现 RestoreObject：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::RestoreObject、FUN_0017cf3a、FUN_0018d9e0，返回处理结果。
 // 名称：RestoreObject
 // 地址：0x170d76
 // 组件：libalibabacloud-oss-cpp-sdk.so

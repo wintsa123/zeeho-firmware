@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 engine_table_register 的调用。
+// 功能：实现 ENGINE_register_ciphers：初始化、分配或创建对象并建立所需关联；调用 engine_table_register，操作全局量 DAT_00372d58、LAB_0020c7b8_1，根据条件分支处理，读写参数对象字段。
 // 名称：ENGINE_register_ciphers
 // 地址：0x20c7d4
 // 组件：libECSDK.so

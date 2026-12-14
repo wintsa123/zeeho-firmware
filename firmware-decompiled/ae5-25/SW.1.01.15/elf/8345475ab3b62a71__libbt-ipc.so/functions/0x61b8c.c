@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_header_size 的调用。
+// 功能：在 SDP 记录中按属性 ID 查找并返回对应数据元素指针。
 // 名称：sdp_get_attribute_value_for_attribute_id
 // 地址：0x61b8c
 // 组件：libbt-ipc.so

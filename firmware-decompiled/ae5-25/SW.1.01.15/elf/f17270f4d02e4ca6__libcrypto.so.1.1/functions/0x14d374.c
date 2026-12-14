@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_new 的调用。
+// 功能：实现 SRP_Calc_B：处理相关业务逻辑；调用 BN_CTX_new、BN_new、BN_mod_exp、FUN_0014d140、BN_mod_mul，操作全局量 LAB_0014d40a，根据条件分支处理，返回处理结果。
 // 名称：SRP_Calc_B
 // 地址：0x14d374
 // 组件：libcrypto.so.1.1

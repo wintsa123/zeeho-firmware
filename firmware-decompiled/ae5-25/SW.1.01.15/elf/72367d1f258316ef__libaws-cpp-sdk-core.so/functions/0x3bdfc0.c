@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_comp 的调用。
+// 功能：返回 map<string,Aws::Config::Profile::SsoSession> 的 less<string> 键比较器对象。
 // 名称：key_comp
 // 地址：0x3bdfc0
 // 组件：libaws-cpp-sdk-core.so

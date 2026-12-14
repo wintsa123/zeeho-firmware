@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、proc_cap_handler_part_0 的调用。
+// 功能：capability procfs 参数的读写入口：先检查 capable 权限，权限不足直接返回，否则交给 proc_cap_handler.part.0 处理能力位图。
 // 名称：proc_cap_handler
 // 地址：0xc042a37c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、std::__cxx11::string::rbegin 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0022972c、std::__cxx11::string::size、std::__cxx11::string::rbegin、std::__cxx11::string::begin、std::__cxx11::string::end，操作全局量 LAB_002299e6，根据条件分支处理，包含循环遍历。
 // 名称：FUN_002299a0
 // 地址：0x2299a0
 // 组件：libalibabacloud-oss-cpp-sdk.so

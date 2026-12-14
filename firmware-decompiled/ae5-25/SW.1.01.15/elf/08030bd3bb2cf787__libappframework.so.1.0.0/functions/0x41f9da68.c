@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::QSharedPointer。
+// 功能：QSharedPointer 引用计数双递增辅助。
 // 名称：FUN_41f9da68
 // 地址：0x41f9da68
 // 组件：libappframework.so.1.0.0

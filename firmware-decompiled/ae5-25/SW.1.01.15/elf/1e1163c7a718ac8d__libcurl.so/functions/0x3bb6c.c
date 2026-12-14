@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 != 0xbab1e。
+// 功能：实现 curl_multi_remove_handle：清理、释放相关资源或注销对象；调用 FUN_0001e740、FUN_00039fe8、FUN_0003a3e8、FUN_00035148、FUN_00029e14，操作全局量 LAB_00039054_1，根据条件分支处理，包含循环遍历。
 // 名称：curl_multi_remove_handle
 // 地址：0x3bb6c
 // 组件：libcurl.so

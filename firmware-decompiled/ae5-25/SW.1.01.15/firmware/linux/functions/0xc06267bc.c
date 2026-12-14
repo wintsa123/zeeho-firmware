@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_printk 的调用。
+// 功能：紧急级别设备日志封装：以 KERN_EMERG 级别调用 __netdev_printk 输出与设备关联的紧急消息。
 // 名称：netdev_emerg
 // 地址：0xc06267bc
 // 组件：Linux

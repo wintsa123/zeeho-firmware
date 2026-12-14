@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::mid、QString::toInt 的调用。
+// 功能：十六进制文本转字节数组：按 2 个字符步进截取 QString 子串，解析为整数后逐个追加到 QByteArray。
 // 名称：Hexstring2QByteArray
 // 地址：0x10fcf8
 // 组件：libdashclustoractivity.so

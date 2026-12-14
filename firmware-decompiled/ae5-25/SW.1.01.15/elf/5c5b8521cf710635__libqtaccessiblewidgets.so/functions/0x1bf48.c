@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessibleWidget::widget、QWidget::accessibleName 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAccessibleWidget::widget、QWidget::accessibleName、FUN_0001b912、FUN_0001bd48、QAbstractButton::text，操作全局量 LAB_0001bf98，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001bf48
 // 地址：0x1bf48
 // 组件：libqtaccessiblewidgets.so

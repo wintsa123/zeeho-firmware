@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoSURF_Construct、gcoSURF_Destroy 的调用。
+// 功能：实现 gcoSURF_WrapUserMultiBuffer：处理相关业务逻辑；调用 gcoSURF_Construct、FUN_0001b29c、FUN_0001b268、gcoSURF_Destroy、gcoOS_DebugStatus2Name，操作全局量 DAT_00055534、LAB_000234d0，按多分支选择处理路径，包含循环遍历。
 // 名称：gcoSURF_WrapUserMultiBuffer
 // 地址：0x23490
 // 组件：libGAL.so

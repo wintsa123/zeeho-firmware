@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<QSharedPointer<Notify>> 写时复制并插入空位：detach_grow 分配空间后用 node_copy 搬移前后段共享指针元素，旧数据引用归零时释放。
 // 名称：detach_helper_grow
 // 地址：0x41fa5328
 // 组件：libappframework.so.1.0.0

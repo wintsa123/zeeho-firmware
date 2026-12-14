@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000257a0、FUN_0001e012。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000257a0、FUN_0001e012、FUN_000262c0、FUN_000204c8，使用字符串 "WPS: Failed to update configuration"，并访问全局量 LAB_00071a98_1，根据条件分支处理。
 // 名称：FUN_00071a34
 // 地址：0x71a34
 // 组件：wpa_supplicant

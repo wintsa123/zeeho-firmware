@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_dequeue、disableIRQinterrupts 的调用。
+// 功能：清空 proxy neighbour 的设备队列：循环取出并释放所有 skb，递减队列长度并释放 skb 附带的设备引用。
 // 名称：pneigh_queue_purge
 // 地址：0xc062f130
 // 组件：Linux

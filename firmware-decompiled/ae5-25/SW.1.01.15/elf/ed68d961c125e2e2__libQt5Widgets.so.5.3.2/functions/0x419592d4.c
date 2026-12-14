@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsSceneMouseEvent::pos、QGraphicsItem::mapFromItem 的调用。
+// 功能：实现 remapItemPos：处理相关业务逻辑；调用 QGraphicsItemPrivate::remapItemPos、QGraphicsSceneMouseEvent::pos、QGraphicsItem::mapFromItem、QGraphicsSceneMouseEvent::setPos、QGraphicsSceneMouseEvent::setLastPos，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：remapItemPos
 // 地址：0x419592d4
 // 组件：libQt5Widgets.so.5.3.2

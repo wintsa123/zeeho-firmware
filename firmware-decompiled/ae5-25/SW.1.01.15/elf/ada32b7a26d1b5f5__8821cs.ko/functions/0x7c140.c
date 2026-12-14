@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ieee80211_frequency_to_channel、ATOMIC_INC_RETURN 的调用。
+// 功能：实现 cfg80211_rtw_remain_on_channel：处理相关业务逻辑；调用 ieee80211_frequency_to_channel、ATOMIC_INC_RETURN、printk、s、rtw_chset_search_ch，使用字符串 "%s%sRTW: %s(%s)%s ch:%u duration:%d, cookie:0…"，并访问全局量 LAB_0007c1f8，根据条件分支处理。
 // 名称：cfg80211_rtw_remain_on_channel
 // 地址：0x7c140
 // 组件：8821cs.ko

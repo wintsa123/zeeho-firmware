@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x7d4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02dc943e、FUN_ram_02dbc5fa、FUN_ram_02e6869e、SOBJ_SetStreamRangeEnd、s，使用字符串 "[PE FILE] %s, seek to file end, line = %d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dbcdc4
 // 地址：0x2dbcdc4
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_add_offload、inet6_add_offload 的调用。
+// 功能：初始化 GRE offload：分别为 IPv4 和 IPv6 注册 GRE 协议 offload 处理，第二步失败时撤销第一步。
 // 名称：gre_offload_init
 // 地址：0xc07f0136
 // 组件：Linux

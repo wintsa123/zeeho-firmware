@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nfqnl_enqueue_packet、__skb_gso_segment 的调用。
+// 功能：nfqnetlink 入队入口：处理 GSO 报文时调用 __skb_gso_segment 分段并复制 nf_queue_entry，逐段调用 __nfqnl_enqueue_packet 入队，失败时释放引用与 skb，返回裁决结果。
 // 名称：nfqnl_enqueue_packet
 // 地址：0xc064bfac
 // 组件：Linux

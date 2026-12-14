@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_strutil_is_http_token、aws_strutil_trim_http_whitespace 的调用。
+// 功能：解析并校验入站 HTTP 头行：按冒号拆名称和值，验证 token 与字段值并去除空白，识别 Content-Length/Transfer-Encoding 并拒绝同时出现或对无体消息携带，解析长度、校验编码列表及 chunked 位置；空行时推进到 body/chunk 状态或完成消息
 // 名称：FUN_0042e2b0
 // 地址：0x42e2b0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dtdName：处理相关业务逻辑；调用 QXmlStreamReader::dtdName，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：dtdName
 // 地址：0x415d204e
 // 组件：libQt5Core.so.5.3.2

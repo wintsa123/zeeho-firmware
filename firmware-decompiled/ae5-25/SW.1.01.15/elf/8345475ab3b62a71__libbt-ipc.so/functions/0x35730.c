@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：按蓝牙地址查询设备 UUID：已配对设备按 COD 位填充固定 16/32 字节 UUID，否则在 inquiry 发现表中定位并复制对应 UUID，未找到返回 1。
 // 名称：BTSrv_getDeviceUuid
 // 地址：0x35730
 // 组件：libbt-ipc.so

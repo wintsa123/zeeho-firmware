@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 match_mstat_sniff_rules、printk 的调用。
+// 功能：实现 dbg_rtw_vmalloc：处理相关业务逻辑；调用 match_mstat_sniff_rules、printk、s、vmalloc、rtw_mstat_update，使用字符串 "%s%sRTW: DBG_MEM_ALLOC %s:%d %s(%d) "，根据条件分支处理，返回处理结果。
 // 名称：dbg_rtw_vmalloc
 // 地址：0x680a2
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::QTextStream、QDomNode::save 的调用。
+// 功能：实现 toString：处理相关业务逻辑；调用 QDomDocument::toString、QTextStream::QTextStream、QDomNode::save、QTextStream::~QTextStream，返回处理结果。
 // 名称：toString
 // 地址：0x217d8
 // 组件：libQt5Xml.so.5.3.2

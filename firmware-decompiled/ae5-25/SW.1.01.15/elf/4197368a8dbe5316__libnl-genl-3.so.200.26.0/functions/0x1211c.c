@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genl_family_get_id、genl_family_put 的调用。
+// 功能：实现 genl_ctrl_resolve：解析输入并执行相应处理流程；调用 FUN_00011e94、genl_family_get_id、genl_family_put，根据条件分支处理，返回处理结果。
 // 名称：genl_ctrl_resolve
 // 地址：0x1211c
 // 组件：libnl-genl-3.so.200.26.0

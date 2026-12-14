@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_sec_camid_is_used、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_get_empty_cam_entry：检查条件或比较数据并返回判断结果；调用 _rtw_sec_camid_is_used、__local_bh_enable_ip，操作全局量 LAB_0003eb78，根据条件分支处理，包含循环遍历。
 // 名称：rtw_get_empty_cam_entry
 // 地址：0x3eb38
 // 组件：8733bs.ko

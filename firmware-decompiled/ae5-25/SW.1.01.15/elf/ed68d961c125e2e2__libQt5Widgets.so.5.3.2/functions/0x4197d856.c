@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
+// 功能：实现 propertyChange：处理相关业务逻辑；调用 QGraphicsWidget::propertyChange、QVariant::QVariant，返回处理结果。
 // 名称：propertyChange
 // 地址：0x4197d856
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、drop_nlink 的调用。
+// 功能：销毁 devpts 的 pty 节点：校验 dentry 与 inode，drop_nlink 清链接数，d_delete 删除 dentry 并 dput 释放。
 // 名称：devpts_pty_kill
 // 地址：0xc04d209c
 // 组件：Linux

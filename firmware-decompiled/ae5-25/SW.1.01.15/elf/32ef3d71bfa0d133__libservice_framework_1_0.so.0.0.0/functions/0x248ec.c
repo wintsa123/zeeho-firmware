@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、BpServiceShell::remoteFunctionCall 的调用。
+// 功能：实现 remoteFunctionCall：处理相关业务逻辑；调用 accessory::ServiceClientUtilBinder::remoteFunctionCall、android::Mutex::lock、BpServiceShell::remoteFunctionCall、android::Mutex::Autolock::~Autolock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：remoteFunctionCall
 // 地址：0x248ec
 // 组件：libservice_framework_1_0.so.0.0.0

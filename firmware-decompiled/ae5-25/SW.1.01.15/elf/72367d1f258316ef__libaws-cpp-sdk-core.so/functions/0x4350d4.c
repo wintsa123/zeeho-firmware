@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：执行 H2 出站帧发送任务：断言通道线程与活动标志，结合待发帧队列和连接流控条件决定是否从通道槽获取最大写消息；为消息设置写完成回调和连接上下文，调用帧编码/数据编码填充消息并通过 aws_channel_slot_send_message 发出，随后维护调度标志
 // 名称：FUN_004350d4
 // 地址：0x4350d4
 // 组件：libaws-cpp-sdk-core.so

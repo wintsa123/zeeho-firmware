@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QPropertyAnimation::QPropertyAnimation 的调用。
+// 功能：platformtheme::AnimationMASK_Init：为 this+0x408 的控件创建 "opacity" QPropertyAnimation 并保存到 this+0x558，起止值为 1.0→0.0，加入 this+0x4f0 的动画组。
 // 名称：AnimationMASK_Init
 // 地址：0xcf528
 // 组件：libdashclustoractivity.so

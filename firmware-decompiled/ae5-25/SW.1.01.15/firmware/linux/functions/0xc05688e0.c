@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write_pool_constprop_0 的调用。
+// 功能：/dev/random 写入口：调用 write_pool_constprop_0 向随机池注入用户数据，成功返回写入长度。
 // 名称：random_write
 // 地址：0xc05688e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、AEvent::setVariant 的调用。
+// 功能：上报发动机转速事件（type 3），以 rpm 浮点字段发送。
 // 名称：uploadEngineRpm
 // 地址：0x571bc
 // 组件：libECSDKFramework.so

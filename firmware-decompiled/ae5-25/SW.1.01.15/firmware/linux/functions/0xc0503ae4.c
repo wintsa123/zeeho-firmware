@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 has_ns_capability 的调用。
+// 功能：cap_ptrace_traceme 回调：判断父进程能否 trace 当前进程，比较用户命名空间与能力位，不满足时要求 has_ns_capability(CAP_SYS_PTRACE)。
 // 名称：cap_ptrace_traceme
 // 地址：0xc0503ae4
 // 组件：Linux

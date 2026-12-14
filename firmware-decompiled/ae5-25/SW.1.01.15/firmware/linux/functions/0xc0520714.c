@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（__blk_mq_end_request），调用 blk_account_io_done、blk_mq_free_request。
+// 功能：结束 mq 请求：调用 blk_account_io_done 记录 IO 完成，有 rq->end_io 回调时交给回调，否则调用 blk_mq_free_request 释放请求。
 // 名称：__blk_mq_end_request
 // 地址：0xc0520714
 // 组件：Linux

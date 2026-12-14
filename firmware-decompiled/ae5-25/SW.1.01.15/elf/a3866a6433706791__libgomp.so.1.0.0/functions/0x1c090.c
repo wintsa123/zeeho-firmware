@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、GOMP_parallel_end 的调用。
+// 功能：实现 GOMP_parallel_loop_maybe_nonmonotonic_runtime：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_0001ac88、GOMP_parallel_end，操作全局量 DAT_000421d0，根据条件分支处理，读写参数对象字段。
 // 名称：GOMP_parallel_loop_maybe_nonmonotonic_runtime
 // 地址：0x1c090
 // 组件：libgomp.so.1.0.0

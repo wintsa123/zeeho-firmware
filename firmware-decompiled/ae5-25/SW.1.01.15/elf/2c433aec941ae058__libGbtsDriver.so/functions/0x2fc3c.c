@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、MD5Transform 的调用。
+// 功能：实现 MD5Update：设置、写入或发送数据；调用 memcpy、MD5Transform，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：MD5Update
 // 地址：0x2fc3c
 // 组件：libGbtsDriver.so

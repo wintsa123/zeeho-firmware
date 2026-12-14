@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mutex_lock 的调用。
+// 功能：通道关闭任务：根据初始状态启动首槽位读方向关闭，或在无槽位时直接完成关闭
 // 名称：FUN_00452fd0
 // 地址：0x452fd0
 // 组件：libaws-cpp-sdk-core.so

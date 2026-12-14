@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、open64 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 __android_log_print、open64、FUN_00010b00、read、FUN_00010b80，使用字符串 "DPQToolkit"，并访问全局量 DAT_00022074，根据条件分支处理。
 // 名称：FUN_00010de4
 // 地址：0x10de4
 // 组件：sp_dpq_toolkit

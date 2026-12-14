@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 overlay dentry 是否为 whiteout：要求其 inode 存在、模式为字符设备且 i_rdev 为 0。
 // 名称：ovl_is_whiteout
 // 地址：0xc04e9b70
 // 组件：Linux

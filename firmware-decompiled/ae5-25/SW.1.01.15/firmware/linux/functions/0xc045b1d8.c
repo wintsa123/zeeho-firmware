@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_node_from_dentry、SCARRY4 的调用。
+// 功能：从目录对应的 kernfs 节点获取 cgroup 的指定子系统 css：确认 inode/dentry 属 cgroupfs，取 cgroup 下的目标 css 并原子递增引用，同时检查在线状态。
 // 名称：css_tryget_online_from_dir
 // 地址：0xc045b1d8
 // 组件：Linux

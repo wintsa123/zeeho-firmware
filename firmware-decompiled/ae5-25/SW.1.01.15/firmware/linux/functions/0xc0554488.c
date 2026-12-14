@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_write_room、tty_put_char 的调用。
+// 功能：处理 n_tty 回显缓冲：跳过 0xff 转义序列，逐字符经 do_output_char 输出，空间不足时停止并返回已处理数量
 // 名称：__process_echoes
 // 地址：0xc0554488
 // 组件：Linux

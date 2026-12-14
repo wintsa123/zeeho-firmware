@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、cgroup_taskset_first 的调用。
+// 功能：任务迁移进 freezer css 的回调：遍历 cgroup_taskset，为每个任务同步 css->flags 冻结位，调用 freeze_task/__thaw_task 并沿 cgroup 祖先链维护 freezing 计数与唤醒。
 // 名称：freezer_attach
 // 地址：0xc045b8a4
 // 组件：Linux

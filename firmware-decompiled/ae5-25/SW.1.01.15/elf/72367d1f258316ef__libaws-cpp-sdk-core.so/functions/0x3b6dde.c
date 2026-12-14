@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造预计算哈希对象，把字符串摘要值转发给构造函数，返回 shared_ptr。
 // 名称：MakeShared<Aws::Utils::Crypto::PrecalculatedHash,std::__cxx11::string_const&>
 // 地址：0x3b6dde
 // 组件：libaws-cpp-sdk-core.so

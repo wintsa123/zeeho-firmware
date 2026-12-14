@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_msg、panic 的调用。
+// 功能：处理 FAT 文件系统错误：打印错误消息后按 sb->s_options 中 errors= 策略执行，panic 模式下 panic()，remount-ro 模式下置 sb 标志并提示已改为只读。
 // 名称：__fat_fs_error
 // 地址：0xc04facbe
 // 组件：Linux

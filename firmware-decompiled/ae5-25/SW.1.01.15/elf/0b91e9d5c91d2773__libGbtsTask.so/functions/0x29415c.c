@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见按指定时间暂停执行的操作。
+// 功能：实现 CsrThreadSleep：执行同步、等待或加解锁操作；调用 nanosleep、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrThreadSleep
 // 地址：0x29415c
 // 组件：libGbtsTask.so

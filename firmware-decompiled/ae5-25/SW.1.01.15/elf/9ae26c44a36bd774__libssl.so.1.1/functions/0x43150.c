@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CRYPTO_memdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00042048、memset、strlen、CRYPTO_memdup、CRYPTO_strdup，使用字符串 "ssl/statem/statem_clnt.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00043150
 // 地址：0x43150
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：实现 lower_bound：处理相关业务逻辑；调用 _M_begin、_M_end、_M_lower_bound。
 // 名称：lower_bound
 // 地址：0x2eb400
 // 组件：libaws-cpp-sdk-s3.so

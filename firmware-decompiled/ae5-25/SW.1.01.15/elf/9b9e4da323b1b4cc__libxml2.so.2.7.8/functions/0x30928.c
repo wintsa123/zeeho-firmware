@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlLastError、xmlResetError 的调用。
+// 功能：实现 xmlResetLastError：清理、释放相关资源或注销对象；调用 __xmlLastError、xmlResetError，根据条件分支处理，读写参数对象字段。
 // 名称：xmlResetLastError
 // 地址：0x30928
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QCss::StyleSelector::declarationsForNode。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b4d64c、FUN_41b4d3a2，操作全局量 LAB_41b4d76a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b4d748
 // 地址：0x41b4d748
 // 组件：libQt5Gui.so.5.3.2

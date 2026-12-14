@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、DataMemoryBarrier 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000d9ddc、FUN_000dc3d4、FUN_000d75bc、FUN_000ed6e4、IsPowerOfTwo，使用字符串 "__asan_internal_strnlen"，并访问全局量 DAT_0015e9ec，根据条件分支处理。
 // 名称：FUN_000346a4
 // 地址：0x346a4
 // 组件：libasan.so.5.0.0

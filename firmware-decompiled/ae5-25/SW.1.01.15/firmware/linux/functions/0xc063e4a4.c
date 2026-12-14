@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、qdisc_create_dflt 的调用。
+// 功能：初始化 mq 调度器：要求句柄为根（TC_H_ROOT）且设备队列数大于 1，分配叶子 qdisc 指针数组并为每个发送队列创建默认叶子 qdisc（前 real_num_tx_queues 用 pfifo_fast，其余用 noqueue）、设置类句柄与标志；失败返回 -ENOMEM 或 -EOPNOTSUPP。
 // 名称：mq_init
 // 地址：0xc063e4a4
 // 组件：Linux

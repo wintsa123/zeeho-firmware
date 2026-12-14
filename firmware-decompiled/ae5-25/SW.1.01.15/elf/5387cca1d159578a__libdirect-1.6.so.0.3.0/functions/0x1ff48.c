@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、__errno_location 的调用。
+// 功能：实现 direct_mutex_init：执行同步、等待或加解锁操作；调用 pthread_mutex_init、__errno_location、errno2result，根据条件分支处理。
 // 名称：direct_mutex_init
 // 地址：0x1ff48
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<std::shared_ptr<OALWorkItem>*>：清理、释放相关资源或注销对象；调用 std::_Destroy<std::shared_ptr<OALWorkItem>*>、_Destroy_aux<false>::__destroy<std::shared_ptr<OALWorkItem>*>，返回处理结果。
 // 名称：_Destroy<std::shared_ptr<OALWorkItem>*>
 // 地址：0x53ebe
 // 组件：libECSink.so

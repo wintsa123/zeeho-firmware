@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mutex_lock 的调用。
+// 功能：从 CPU hotplug 状态实例链表移除指定实例，必要时先调用 teardown 回调，再将实例节点摘除并返回 0，状态未启用则返回 -EINVAL。
 // 名称：__cpuhp_state_remove_instance
 // 地址：0xc041f3b8
 // 组件：Linux

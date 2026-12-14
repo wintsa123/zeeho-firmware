@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_current_mss、tcp_init_tso_segs 的调用。
+// 功能：判断当前是否满足立即发送新数据的条件：比较 send_head、snd_nxt、拥塞窗口与 Nagle 状态。
 // 名称：tcp_may_send_now
 // 地址：0xc0667438
 // 组件：Linux

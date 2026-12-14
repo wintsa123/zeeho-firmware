@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：关闭 X.509 证书链验签检查
 // 名称：s2n_config_disable_x509_verification
 // 地址：0x496d14
 // 组件：libaws-cpp-sdk-core.so

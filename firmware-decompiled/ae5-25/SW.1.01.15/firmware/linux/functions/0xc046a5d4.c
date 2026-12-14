@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 global_dirty_limits 的调用。
+// 功能：根据全局 dirty 阈值设置写回限流：计算 task_ratelimit 并写入限流参数全局变量。
 // 名称：writeback_set_ratelimit
 // 地址：0xc046a5d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用 std::allocate_shared 为 Aws::Crt::Http::HttpRequest 一次性分配控制块与对象并构造返回 shared_ptr
 // 名称：allocate_shared<Aws::Crt::Http::HttpRequest,std::allocator<Aws::Crt::Http::HttpRequest>>
 // 地址：0x321ae4
 // 组件：libaws-cpp-sdk-core.so

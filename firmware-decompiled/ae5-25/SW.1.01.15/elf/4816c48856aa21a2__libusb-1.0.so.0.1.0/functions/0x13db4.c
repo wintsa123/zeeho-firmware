@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、libusb_error_name 的调用。
+// 功能：实现 libusb_reset_device：清理、释放相关资源或注销对象；调用 FUN_00013230、FUN_00017964、pthread_mutex_lock、ioctl、FUN_000180c4，使用字符串 "libusb_reset_device"，并访问全局量 LAB_00018192，根据条件分支处理。
 // 名称：libusb_reset_device
 // 地址：0x13db4
 // 组件：libusb-1.0.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 testing::internal::UnitTestOptions::FilterMatchesTest。
+// 功能：析构过滤器对象（调用 FUN_000a72ce 销毁负向与正向成员）并返回原对象。
 // 名称：FUN_000a7622
 // 地址：0xa7622
 // 组件：libtesting-resources.so

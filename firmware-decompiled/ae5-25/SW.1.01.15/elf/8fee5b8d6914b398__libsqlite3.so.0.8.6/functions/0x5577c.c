@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_free 的调用。
+// 功能：实现 sqlite3_backup_finish：处理相关业务逻辑；调用 sqlite3_mutex_enter、FUN_0001f48c、FUN_00046abc、FUN_000555b0、FUN_000277f0，操作全局量 LAB_00055826、LAB_00055818，根据条件分支处理，包含循环遍历。
 // 名称：sqlite3_backup_finish
 // 地址：0x5577c
 // 组件：libsqlite3.so.0.8.6

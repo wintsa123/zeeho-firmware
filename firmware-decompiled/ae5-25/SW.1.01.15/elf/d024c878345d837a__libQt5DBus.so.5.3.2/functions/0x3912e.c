@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00038bc4、FUN_000382c2。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 QDBusArgument::TEMPNAMEPLACEHOLDERVALUE、FUN_00038bc4、FUN_000382c2、FUN_00022f3c，根据条件分支处理，返回处理结果。
 // 名称：operator>>
 // 地址：0x3912e
 // 组件：libQt5DBus.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把传入的 std::string 参数转发并打包为含引用的 tuple，供 map 就地构造使用
 // 名称：forward_as_tuple<std::__cxx11::string>
 // 地址：0x315862
 // 组件：libaws-cpp-sdk-core.so

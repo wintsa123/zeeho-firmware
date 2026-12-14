@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00036dfc。
+// 功能：实现 gcoOS_CacheFlush：复制、移动或整理数据；调用 FUN_00036dfc，返回处理结果。
 // 名称：gcoOS_CacheFlush
 // 地址：0x37224
 // 组件：libGAL.so

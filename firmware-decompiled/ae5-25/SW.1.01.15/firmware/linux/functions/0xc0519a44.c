@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_1 偏移 4 处的操作。
+// 功能：为当前任务启用块层 plug：在当前任务尚无 plug 时初始化同步、异步和回调请求链表，并把 plug 指针挂到 task_struct。
 // 名称：blk_start_plug
 // 地址：0xc0519a44
 // 组件：Linux

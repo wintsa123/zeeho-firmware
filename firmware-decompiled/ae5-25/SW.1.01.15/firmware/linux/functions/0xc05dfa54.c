@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_interface_id、usb_ep_autoconfig_ss 的调用。
+// 功能：EAN 功能绑定：记录 gadget 配置，usb_interface_id 为两个接口申请接口号写入接口描述符；usb_ep_autoconfig_ss 为 IN/OUT 批量端点自动配置并绑定 gadget，usb_copy_descriptors 复制端点描述符，失败释放已分配资源并用 dev_err 打印 can't bind, err 错误码。
 // 名称：ean_bind
 // 地址：0xc05dfa54
 // 组件：Linux

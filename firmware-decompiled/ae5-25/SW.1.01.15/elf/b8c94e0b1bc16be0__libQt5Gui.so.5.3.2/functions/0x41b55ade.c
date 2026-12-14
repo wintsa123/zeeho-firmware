@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b55a10、FUN_41b56e5e。
+// 功能：实现 getSubRange：查询、读取或获取所需数据；调用 QBezier::getSubRange、FUN_41b55a10、FUN_41b56e5e，根据条件分支处理，返回处理结果。
 // 名称：getSubRange
 // 地址：0x41b55ade
 // 组件：libQt5Gui.so.5.3.2

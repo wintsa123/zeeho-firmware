@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf8、QString::append 的调用。
+// 功能：operator+(char const*, QString const&)：以 C 字符串构造 QString 后追加右侧 QString，返回拼接结果。
 // 名称：operator+
 // 地址：0x64d0c
 // 组件：libcfeasyconnect.so

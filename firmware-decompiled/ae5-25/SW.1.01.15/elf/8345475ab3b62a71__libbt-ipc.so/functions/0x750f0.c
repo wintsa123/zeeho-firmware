@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_add_event_handler、linked_list_iterator_init 的调用。
+// 功能：初始化 LE 中央侧 GATT 客户端：清零全局状态、设置默认 MTU/处理回调并注册 HCI 事件与连接发送钩子。
 // 名称：lib_le_central_init
 // 地址：0x750f0
 // 组件：libbt-ipc.so

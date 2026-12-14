@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wiphy_new_nm、printk 的调用。
+// 功能：实现 rtw_wiphy_alloc：初始化、分配或创建对象并建立所需关联；调用 wiphy_new_nm、printk、rtw_regd_init、_rtw_memcpy、_rtw_camctl_chk_cap，使用字符串 "%s%sRTW: ERROR Couldn\'t allocate wiphy devic…"，并访问全局量 DAT_001808a0，根据条件分支处理。
 // 名称：rtw_wiphy_alloc
 // 地址：0x840b8
 // 组件：8821cs.ko

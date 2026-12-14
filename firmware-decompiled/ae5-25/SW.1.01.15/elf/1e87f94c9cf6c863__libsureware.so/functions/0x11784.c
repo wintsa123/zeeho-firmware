@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、ERR_add_error_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_put_error、ERR_add_error_data、CRYPTO_lock、strlen、BIO_write，使用字符串 "e_sureware.c"，并访问全局量 DAT_0001d3cc，按多分支选择处理路径。
 // 名称：FUN_00011784
 // 地址：0x11784
 // 组件：libsureware.so

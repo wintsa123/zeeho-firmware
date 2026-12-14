@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、rfcomm_unregister_service 的调用。
+// 功能：注销串口实例的所有已注册服务：删除各槽的 SDP 记录并调用 rfcomm_unregister_service，清空实例状态。
 // 名称：lib_serial_port_unregister_service
 // 地址：0x6e0c8
 // 组件：libbt-ipc.so

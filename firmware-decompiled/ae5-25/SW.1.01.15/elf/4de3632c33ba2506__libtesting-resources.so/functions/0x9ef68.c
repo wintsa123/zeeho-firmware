@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：FormatForComparison<unsigned long long,unsigned long long>::Format：用 PrintToString<unsigned long long> 把值转成比较文本。
 // 名称：Format[abi:cxx11]
 // 地址：0x9ef68
 // 组件：libtesting-resources.so

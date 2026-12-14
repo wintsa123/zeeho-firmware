@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000948bc、FUN_000929a8、__aeabi_uldivmod、FUN_000929b8、FUN_00092964，使用字符串 "Value overflowed during integer read"，并访问全局量 LAB_00092ee8，按多分支选择处理路径。
 // 名称：FUN_00092e30
 // 地址：0x92e30
 // 组件：libgfortran.so.5.0.0

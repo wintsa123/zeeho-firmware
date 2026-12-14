@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、linked_list_add 的调用。
+// 功能：向 Blueware 主循环注册处理项：已存在同句柄时不重复添加，否则分配0x10节点插入链表。
 // 名称：Blueware_AddProc
 // 地址：0x53acc
 // 组件：libbt-ipc.so

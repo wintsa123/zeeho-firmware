@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：交换两个数组列表的全部字段内容
 // 名称：FUN_0045bad8
 // 地址：0x45bad8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。
+// 功能：实现 getUsbSerialNumber[abi:cxx11]：查询、读取或获取所需数据；调用 usb::BpUsbManager::getUsbSerialNumber_abi_cxx11_、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对…
 // 名称：getUsbSerialNumber[abi:cxx11]
 // 地址：0x2a18c
 // 组件：libusb_common.so.2.9.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：VT 事件等待核心：初始化等待项并在条件未满足时循环 prepare_to_wait_event/schedule，收到事件完成标志后 finish_wait 返回。
 // 名称：__vt_event_wait.part.0
 // 地址：0xc055a250
 // 组件：Linux

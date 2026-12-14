@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：恢复挂死的 I2C 总线：检查 adapter 是否实现 bus_recovery_info 及 recover_bus 回调，未实现返回 -EOPNOTSUPP，否则调用恢复函数指针。
 // 名称：i2c_recover_bus
 // 地址：0xc05eb520
 // 组件：Linux

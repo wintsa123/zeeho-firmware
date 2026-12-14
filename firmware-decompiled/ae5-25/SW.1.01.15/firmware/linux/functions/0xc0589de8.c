@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：销毁设备 PM QoS 约束：隐藏 sysfs 与内部请求，遍历各链表撤销并清空请求，释放约束结构。
 // 名称：dev_pm_qos_constraints_destroy
 // 地址：0xc0589de8
 // 组件：Linux

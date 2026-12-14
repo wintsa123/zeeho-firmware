@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::WireFormatLite::WriteString、internal::WireFormatLite::WriteMessageMaybeToArray 的调用。
+// 功能：实现 SerializeWithCachedSizes：转换、编码或序列化数据；调用 google::protobuf::EnumDescriptorProto::SerializeWithCachedSizes、internal::WireFormatLite::WriteString、internal::WireFormatLite::WriteMessageMaybeToArray、internal::WireFormat::SerializeUnknownFields，根据条件分支处理，包含循环遍历，…
 // 名称：SerializeWithCachedSizes
 // 地址：0x70238
 // 组件：libprotobuf.so.8.0.0

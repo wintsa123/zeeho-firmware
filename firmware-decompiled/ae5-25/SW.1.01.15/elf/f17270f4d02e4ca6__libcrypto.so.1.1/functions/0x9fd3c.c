@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_get0_content、ERR_put_error 的调用。
+// 功能：实现 CMS_verify：检查条件或比较数据并返回判断结果；调用 CMS_get0_content、ERR_put_error、CMS_get0_eContentType、OBJ_obj2nid、CMS_get0_SignerInfos，使用字符串 "crypto/cms/cms_smime.c"，并访问全局量 LAB_0009fea4，根据条件分支处理。
 // 名称：CMS_verify
 // 地址：0x9fd3c
 // 组件：libcrypto.so.1.1

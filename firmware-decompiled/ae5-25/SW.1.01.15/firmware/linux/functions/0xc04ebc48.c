@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、ovl_cache_put 的调用。
+// 功能：overlay 目录释放回调：若目录文件持有缓存引用则在 inode 写锁下调用 ovl_cache_put，随后 fput 真实目录 file 与缓存的 upper file，最后 kfree 目录私有结构。
 // 名称：ovl_dir_release
 // 地址：0xc04ebc48
 // 组件：Linux

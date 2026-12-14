@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hfp_register_report_single_signal_battery_roam_value：初始化、分配或创建对象并建立所需关联；调用 block。
 // 名称：hfp_register_report_single_signal_battery_roam_value
 // 地址：0x124b34
 // 组件：libGbtsTask.so

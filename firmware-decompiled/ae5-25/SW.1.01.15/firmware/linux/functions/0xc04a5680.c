@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 synchronize_sched、kfree 的调用。
+// 功能：替换超级块挂载选项字符串：保存旧 s_options、写入新字符串，经 synchronize_sched 确保读者退出后 kfree 旧字符串。
 // 名称：replace_mount_options
 // 地址：0xc04a5680
 // 组件：Linux

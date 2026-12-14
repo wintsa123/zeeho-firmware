@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 BN_CTX_start、BN_CTX_get、BN_mod_add_quick、BN_mod_lshift_quick、BN_mod_lshift1_quick，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000f6c7c
 // 地址：0xf6c7c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inotify_rm_watch、android::VectorImpl::clear 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 inotify_rm_watch、android::VectorImpl::clear、close、FUN_000270a4、android::Thread::~Thread，操作全局量 PTR_FUN_00027260_1_00042d10、PTR_LAB_00027278_1_00042d40，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000271c0
 // 地址：0x271c0
 // 组件：device_server

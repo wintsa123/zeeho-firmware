@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：IAP/EAN 复合设备读：关中断等待复合设备完成请求链表，对非阻塞读立即返回 -EAGAIN；从完成请求取数据拷贝给用户，按设备状态区分 IAP 或 EAN 通道并重新向对应端点提交读请求，返回读取长度。
 // 名称：iap_ean_read
 // 地址：0xc05dd070
 // 组件：Linux

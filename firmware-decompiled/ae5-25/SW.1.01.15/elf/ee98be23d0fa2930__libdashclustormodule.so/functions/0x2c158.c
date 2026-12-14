@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：控制 960 蓝牙设备 OTA 开关：参数为 1 时打开 OTA，否则关闭。
 // 名称：dashclutorModule_setBtDeviceOTA960
 // 地址：0x2c158
 // 组件：libdashclustormodule.so

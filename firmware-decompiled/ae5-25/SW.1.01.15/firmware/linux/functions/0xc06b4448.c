@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_timer_key、ipv6_mc_reset 的调用。
+// 功能：初始化设备MLD状态：init_timer_key初始化gq/ifc/dad定时器，在BH锁保护下调用ipv6_mc_reset设定默认查询参数。
 // 名称：ipv6_mc_init_dev
 // 地址：0xc06b4448
 // 组件：Linux

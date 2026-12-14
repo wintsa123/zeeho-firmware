@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：写入 MCU 软件版本属性：把字符串以 persist.mcu.software 为键调用 property_set。
 // 名称：SetSYS_PROP_MCU_SW_VERSION_MENU
 // 地址：0x14c79c
 // 组件：libdashclustoractivity.so

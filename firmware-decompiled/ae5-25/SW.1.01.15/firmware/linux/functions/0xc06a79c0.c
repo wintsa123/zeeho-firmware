@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：清除路由项对旧 nexthop 与克隆的引用，回收关联路由对象。
 // 名称：fib6_purge_rt
 // 地址：0xc06a79c0
 // 组件：Linux

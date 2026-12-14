@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 search_exception_tables 的调用。
+// 功能：异常修复查找：按 regs->ARM_pc 查异常表，命中后改写 PC 为修复地址并清除 CPSR 条件位
 // 名称：fixup_exception
 // 地址：0xc0412994
 // 组件：Linux

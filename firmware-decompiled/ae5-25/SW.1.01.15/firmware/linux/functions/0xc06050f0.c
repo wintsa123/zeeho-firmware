@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_close_report、kfree 的调用。
+// 功能：释放 hid_device：关闭并释放报告描述，清空设备指针并 kfree 设备结构。
 // 名称：hid_device_release
 // 地址：0xc06050f0
 // 组件：Linux

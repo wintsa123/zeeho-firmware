@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cmpexch_failure_order2 的调用。
+// 功能：将 __cmpexch_failure_order2 映射为内存序枚举，用于原子 compare_exchange 失败路径。
 // 名称：__cmpexch_failure_order
 // 地址：0x3a3696
 // 组件：libaws-cpp-sdk-core.so

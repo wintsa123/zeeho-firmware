@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathFreeNodeSet、xmlXPtrFreeLocationSet 的调用。
+// 功能：实现 xmlXPathFreeObject：清理、释放相关资源或注销对象；调用 xmlXPathFreeNodeSet、FUN_0005b688、xmlXPtrFreeLocationSet，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathFreeObject
 // 地址：0x5bf10
 // 组件：libxml2.so.2.7.8

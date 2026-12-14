@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LabelContainsSuffix、RemoveLabelSuffix 的调用。
+// 功能：实现 IncrementLabelSuffix：处理相关业务逻辑；调用 LabelContainsSuffix、RemoveLabelSuffix、mDNSRandom、TruncateUTF8ToLength、__aeabi_uidivmod，操作全局量 LAB_00152652、LAB_00152614，根据条件分支处理，包含循环遍历。
 // 名称：IncrementLabelSuffix
 // 地址：0x152644
 // 组件：libECSDK.so

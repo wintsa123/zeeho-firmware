@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iput、__iget 的调用。
+// 功能：drop_pagecache_sb：超级块 inode 遍历回调，扫描 sb 的 inode 链表，对未回写、无脏页且满足条件的 inode 先 __iget 再 invalidate_mapping_pages 清掉页面缓存，中间 _cond_resched 让出 CPU 并 iput 上一个 inode 引用。
 // 名称：drop_pagecache_sb
 // 地址：0xc04c2710
 // 组件：Linux

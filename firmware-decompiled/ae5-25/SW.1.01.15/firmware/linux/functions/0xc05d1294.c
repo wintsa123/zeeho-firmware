@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、mutex_lock 的调用。
+// 功能：configfs 写 OS 扩展属性数据：按写入内容尾部字符计算有效长度并 kmemdup，持锁替换旧数据、更新属性长度及父结构总长度。
 // 名称：ext_prop_data_store
 // 地址：0xc05d1294
 // 组件：Linux

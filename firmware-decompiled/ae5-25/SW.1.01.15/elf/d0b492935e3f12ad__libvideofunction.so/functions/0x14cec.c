@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、sem_init 的调用。
+// 功能：实现 EIPC_Init：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_init、sem_init、pthread_create、IPC_RegFunc、printf，使用字符串 "[ES][ERR]:%s-%d:%s"，并访问全局量 DAT_0002719c，根据条件分支处理。
 // 名称：EIPC_Init
 // 地址：0x14cec
 // 组件：libvideofunction.so

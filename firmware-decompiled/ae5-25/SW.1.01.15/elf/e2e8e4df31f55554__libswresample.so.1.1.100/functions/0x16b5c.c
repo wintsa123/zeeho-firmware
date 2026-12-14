@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 VectorSignedToFloat、NAN、av_mallocz、av_get_bytes_per_sample、av_log，使用字符串 "Unsupported sample format "，并访问全局量 LAB_00016bc6，按多分支选择处理路径。
 // 名称：FUN_00016b5c
 // 地址：0x16b5c
 // 组件：libswresample.so.1.1.100

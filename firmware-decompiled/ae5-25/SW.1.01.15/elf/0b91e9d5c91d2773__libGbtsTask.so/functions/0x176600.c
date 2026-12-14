@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSendHfAudioDisconnectCfm、CsrBtCmScoDisconnectReq_struct 的调用。
+// 功能：实现 CsrBtHfConnectedStateHfAudioDisconnectReqHandler：清理、释放相关资源或注销对象；调用 CsrBtHfSendHfAudioDisconnectCfm、CsrBtCmScoDisconnectReq_struct、CsrBtCmPutMessageDownstream、__stack_chk_fail，操作全局量 LAB_0017668c，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfConnectedStateHfAudioDisconnectReqHandler
 // 地址：0x176600
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16、memcpy 的调用。
+// 功能：格式化 AVRCP 浏览列表项事件：把 Folder/Media/Player 项及名称通过 AT_INDICATE(0x39) 以 F/M/P/R 行上报。
 // 名称：FUN_0004864c
 // 地址：0x4864c
 // 组件：libbt-ipc.so

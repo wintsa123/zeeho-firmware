@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_DecryptBBPgParaFile、strsep 的调用。
+// 功能：实现 phy_ParseBBPgParaFile：解析输入并执行相应处理流程；调用 phy_DecryptBBPgParaFile、strsep、isAllSpaceOrTab、IsCommentString、strncmp，使用字符串 "\r "，并访问全局量 LAB_000a25fe，根据条件分支处理。
 // 名称：phy_ParseBBPgParaFile
 // 地址：0xa2190
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read_trylock、up_read 的调用。
+// 功能：尝试锁定可回收的超级块：down_read_trylock 成功且超级块活跃、非 dying、非冻结时返回 1，否则释放锁返回 0
 // 名称：trylock_super
 // 地址：0xc0494980
 // 组件：Linux

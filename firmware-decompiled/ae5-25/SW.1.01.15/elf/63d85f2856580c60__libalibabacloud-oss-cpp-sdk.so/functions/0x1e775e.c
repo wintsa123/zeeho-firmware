@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate 的调用。
+// 功能：实现 _M_get_node：查询、读取或获取所需数据；调用 allocate。
 // 名称：_M_get_node
 // 地址：0x1e775e
 // 组件：libalibabacloud-oss-cpp-sdk.so

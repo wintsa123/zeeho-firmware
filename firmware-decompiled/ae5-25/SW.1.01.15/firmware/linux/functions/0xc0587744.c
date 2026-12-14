@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、devres_free_part_0 的调用。
+// 功能：按资源匹配获取或登记 devres 节点：关中断在设备链表查找，未命中时分配并填充节点数据。
 // 名称：devres_get
 // 地址：0xc0587744
 // 组件：Linux

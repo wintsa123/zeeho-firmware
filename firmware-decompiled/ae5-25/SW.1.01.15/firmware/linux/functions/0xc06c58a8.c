@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：把 xfrm_address_t 按地址族填入 sockaddr：AF_INET 填 sa_family=2、端口与4字节地址并清零剩余部分，AF_INET6 填10、端口、flowinfo、16字节地址与scope_id；返回地址位数(32/128)供扩展长度计算。
 // 名称：pfkey_sockaddr_fill
 // 地址：0xc06c58a8
 // 组件：Linux

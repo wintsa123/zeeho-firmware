@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_reset 的调用。
+// 功能：s2nAEADChaCha20Poly1305 初始化；入参 param_1，主要调用 EVP_CIPHER_CTX_reset，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0053fc8c
 // 地址：0x53fc8c
 // 组件：libaws-cpp-sdk-core.so

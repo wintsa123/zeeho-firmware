@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_slot_new、aws_tls_client_handler_new 的调用。
+// 功能：在通道末尾创建槽位并安装客户端 TLS 处理程序
 // 名称：FUN_00455584
 // 地址：0x455584
 // 组件：libaws-cpp-sdk-core.so

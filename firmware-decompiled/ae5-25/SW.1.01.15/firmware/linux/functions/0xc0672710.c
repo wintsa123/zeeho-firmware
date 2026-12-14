@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、__udp_disconnect 的调用。
+// 功能：UDP 断连接口：加套接字锁后调用 __udp_disconnect 清除连接信息与路由，解锁并返回 0。
 // 名称：udp_disconnect
 // 地址：0xc0672710
 // 组件：Linux

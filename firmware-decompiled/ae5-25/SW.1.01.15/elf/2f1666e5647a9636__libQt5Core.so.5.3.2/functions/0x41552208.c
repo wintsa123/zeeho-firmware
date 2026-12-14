@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDirIterator::QDirIterator、QDirIterator::hasNext 的调用。
+// 功能：实现 entryInfoList：处理相关业务逻辑；调用 QDir::entryInfoList、FUN_415527a8、FUN_41553578、FUN_41552c48、FUN_41573670，操作全局量 LAB_4155222e、LAB_41552262，根据条件分支处理，包含循环遍历。
 // 名称：entryInfoList
 // 地址：0x41552208
 // 组件：libQt5Core.so.5.3.2

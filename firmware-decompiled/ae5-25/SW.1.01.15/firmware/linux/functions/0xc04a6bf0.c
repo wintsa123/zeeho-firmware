@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 attach_recursive_mnt 的调用。
+// 功能：把挂载树嫁接到目标：先排除源挂载超级块被标记不可用的情况，再比较源/目标挂载的传播标志组合（MS_SHARED/MS_SLAVE/MS_PRIVATE）做合法性校验，非法返回 -EINVAL/-ELOOP，通过后调用 attach_recursive_mnt 完成挂载
 // 名称：graft_tree
 // 地址：0xc04a6bf0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 report_survey_event 的调用。
+// 功能：实现 _rtw_mi_report_survey_event：处理相关业务逻辑；调用 report_survey_event，返回处理结果。
 // 名称：_rtw_mi_report_survey_event
 // 地址：0x3c460
 // 组件：8733bs.ko

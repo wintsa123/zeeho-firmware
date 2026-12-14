@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_option_context_new、g_option_context_set_help_enabled 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0000a320、g_option_context_new、g_option_context_set_help_enabled、gettext、g_option_context_set_summary，使用字符串 "Emit a signal."，并访问全局量 DAT_0000f184，根据条件分支处理。
 // 名称：FUN_0000b160
 // 地址：0xb160
 // 组件：gdbus

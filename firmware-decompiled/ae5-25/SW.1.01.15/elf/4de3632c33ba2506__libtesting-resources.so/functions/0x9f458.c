@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 AWS 资源前缀全局字符串：传入空指针时清空为 ""，否则复制该 C 字符串。
 // 名称：SetAwsResourcePrefix
 // 地址：0x9f458
 // 组件：libtesting-resources.so

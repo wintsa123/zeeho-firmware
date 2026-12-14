@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signing_result_get_property_list、aws_string_eq_ignore_case 的调用。
+// 功能：在指定属性列表内按名称（大小写不敏感）查找值：遍历列表元素，对每项名称字符串调用 aws_string_eq_ignore_case 匹配，命中输出值指针。
 // 名称：aws_signing_result_get_property_value_in_property_list
 // 地址：0x420d30
 // 组件：libaws-cpp-sdk-core.so

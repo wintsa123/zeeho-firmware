@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、av_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcmp、av_malloc、FUN_0009f3a4、avpriv_set_pts_info、av_free，使用字符串 "CELT"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00076128
 // 地址：0x76128
 // 组件：libavformat.so.56.15.102

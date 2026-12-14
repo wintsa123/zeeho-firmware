@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_log_get_timestamp、strlen 的调用。
+// 功能：实现 _core_mqtt_append_rid：设置、写入或发送数据；调用 core_log_get_timestamp、strlen、memset、memcpy、builtin_strncpy，使用字符串 "?_rid="，并访问全局量 DAT_00040f01，根据条件分支处理。
 // 名称：_core_mqtt_append_rid
 // 地址：0x36188
 // 组件：libaiot.so

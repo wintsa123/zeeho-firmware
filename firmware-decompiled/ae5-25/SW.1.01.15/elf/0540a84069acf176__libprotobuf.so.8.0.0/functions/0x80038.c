@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、std::_Rb_tree_increment 的调用。
+// 功能：实现 FindAllExtensionNumbers：查询、读取或获取所需数据；调用 std::__cxx11::string::_M_construct<char*>、memcmp、operator_delete、std::vector<int,std::allocator<int>>::_M_realloc_insert<int_const&>、std::_Rb_tree_increment，操作全局量 LAB_000800a6、LAB_000800aa，根据条件分支处理，包含循环遍历。
 // 名称：FindAllExtensionNumbers
 // 地址：0x80038
 // 组件：libprotobuf.so.8.0.0

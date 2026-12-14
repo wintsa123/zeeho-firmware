@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_phydm_read_rf_reg_8733b、odm_set_bb_reg 的调用。
+// 功能：实现 config_phydm_switch_bandwidth_8733b：处理相关业务逻辑；调用 config_phydm_read_rf_reg_8733b、odm_set_bb_reg、phydm_cck_agc_tab_sel_8733b、phydm_ofdm_agc_tab_sel_8733b、printk，使用字符串 "%s%sRTW: [PHYDM] Fail to switch bw (bw:%d, pr…"，并访问全局量 LAB_000ffb74，根据条件分支处理。
 // 名称：config_phydm_switch_bandwidth_8733b
 // 地址：0xffb40
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pair、string 的调用。
+// 功能：析构类型参数化测试套件记录中的 pair 与字符串成员并返回原地对象。
 // 名称：FUN_000a68fc
 // 地址：0xa68fc
 // 组件：libtesting-resources.so

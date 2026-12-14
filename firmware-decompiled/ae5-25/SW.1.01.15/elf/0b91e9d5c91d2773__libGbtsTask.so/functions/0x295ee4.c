@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 CsrHciDeRegisterScoHandle：初始化、分配或创建对象并建立所需关联；调用 CsrPmemFree，操作全局量 DAT_00485c18，根据条件分支处理，包含循环遍历。
 // 名称：CsrHciDeRegisterScoHandle
 // 地址：0x295ee4
 // 组件：libGbtsTask.so

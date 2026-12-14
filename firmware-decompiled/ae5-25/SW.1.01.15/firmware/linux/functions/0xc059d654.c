@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的释放路径（scsi_device_dev_release_usercontext），调用 cancel_work_sync、blk_put_queue、put_device。
+// 功能：sdev 设备延迟释放：取消事件工作、释放事件队列/VPD/请求队列及相关内存并放下父设备。
 // 名称：scsi_device_dev_release_usercontext
 // 地址：0xc059d654
 // 组件：Linux

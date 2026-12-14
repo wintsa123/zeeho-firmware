@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00016980。
+// 功能：构造内容为“GetDeviceList”的动作名 std::string 临时对象并返回其地址。
 // 名称：FUN_00016d40
 // 地址：0x16d40
 // 组件：ec_manager_service

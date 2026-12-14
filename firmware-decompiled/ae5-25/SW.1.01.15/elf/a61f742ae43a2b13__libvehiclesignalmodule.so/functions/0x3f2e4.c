@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、PartState::Reset 的调用。
+// 功能：将分片标记为失败：锁定状态后重置 PartState，将其从 pending/queued 集合移除并放入 failed 集合，同时记录状态变更日志。
 // 名称：ChangePartToFailed
 // 地址：0x3f2e4
 // 组件：libvehiclesignalmodule.so

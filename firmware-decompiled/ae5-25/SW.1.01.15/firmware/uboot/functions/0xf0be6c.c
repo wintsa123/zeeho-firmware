@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 _DAT_00f828a0 的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f0afb8、FUN_00f19d84、FUN_00f19df4、FUN_00f57ed8、FUN_00f0b0b4，使用字符串 "Unknown command \'%s\' - try \'help\' or use …"，并访问全局量 LAB_00f0be7c，根据条件分支处理。
 // 名称：FUN_00f0be6c
 // 地址：0xf0be6c
 // 组件：U-Boot

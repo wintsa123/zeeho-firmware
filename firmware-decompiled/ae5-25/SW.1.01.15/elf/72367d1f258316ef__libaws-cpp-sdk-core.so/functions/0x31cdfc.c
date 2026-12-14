@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_l2d、SBORROW4 的调用。
+// 功能：创建 64 位整数节点：格式化或设置数值，保留大整数精度并在适当时存入 valueint
 // 名称：cJSON_AS4CPP_CreateInt64
 // 地址：0x31cdfc
 // 组件：libaws-cpp-sdk-core.so

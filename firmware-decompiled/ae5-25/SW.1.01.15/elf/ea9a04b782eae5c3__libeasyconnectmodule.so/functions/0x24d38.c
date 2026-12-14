@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QString 的调用。
+// 功能：spappframework::ModuleProperty 共享指针的自定义删除器：析构两个 QSharedPointer<QStringList> 成员与 QString 基类后释放对象内存。
 // 名称：deleter
 // 地址：0x24d38
 // 组件：libeasyconnectmodule.so

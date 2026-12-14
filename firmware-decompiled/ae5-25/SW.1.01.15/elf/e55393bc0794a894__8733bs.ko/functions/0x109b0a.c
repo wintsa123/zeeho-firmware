@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_1byte、odm_set_bb_reg 的调用。
+// 功能：实现 _dpk_manual_lut_write_8733b：设置、写入或发送数据；调用 odm_write_1byte、odm_set_bb_reg、odm_get_bb_reg，包含循环遍历。
 // 名称：_dpk_manual_lut_write_8733b
 // 地址：0x109b0a
 // 组件：8733bs.ko

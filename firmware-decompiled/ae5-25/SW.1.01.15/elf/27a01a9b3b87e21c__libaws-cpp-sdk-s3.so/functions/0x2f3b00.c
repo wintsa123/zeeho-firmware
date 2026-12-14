@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __destroy<std::shared_ptr<Aws::Client::AWSAuthSigner>*>：清理、释放相关资源或注销对象；调用 __addressof<std::shared_ptr<Aws::Client::AWSAuthSigner>>、_Destroy<std::shared_ptr<Aws::Client::AWSAuthSigner>>，包含循环遍历，返回处理结果。
 // 名称：__destroy<std::shared_ptr<Aws::Client::AWSAuthSigner>*>
 // 地址：0x2f3b00
 // 组件：libaws-cpp-sdk-s3.so

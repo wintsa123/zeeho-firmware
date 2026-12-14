@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kernfs_path_from_node_locked 的调用。
+// 功能：打印 kernfs 节点路径的内核日志辅助函数：关中断后用 kernfs_path_from_node_locked 把节点到根的路径写入全局 0xc0844bf8 缓冲；路径生成错误打印错误提示，长度达到 4096 打印超长提示，否则用格式串输出完整路径。
 // 名称：pr_cont_kernfs_path
 // 地址：0xc04cd0c4
 // 组件：Linux

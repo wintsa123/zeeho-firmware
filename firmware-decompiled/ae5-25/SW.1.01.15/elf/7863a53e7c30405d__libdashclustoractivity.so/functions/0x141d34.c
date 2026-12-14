@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。
+// 功能：单位设置下操作：选中行下移并跳过隐藏行。
 // 名称：DownOperator
 // 地址：0x141d34
 // 组件：libdashclustoractivity.so

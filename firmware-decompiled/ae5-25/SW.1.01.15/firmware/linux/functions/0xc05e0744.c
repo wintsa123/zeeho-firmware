@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_free_request、usb_ep_alloc_request 的调用。
+// 功能：EAN 端点请求预分配：遍历端点空闲请求链表统计数量，不足时逐个 usb_ep_alloc_request 分配请求并用 kmem_cache_alloc 分配数据缓冲、挂到链表，失败时释放本次已分配的请求并返回错误码，最后打印 ean_prealloc 统计信息。
 // 名称：ean_prealloc.constprop.0
 // 地址：0xc05e0744
 // 组件：Linux

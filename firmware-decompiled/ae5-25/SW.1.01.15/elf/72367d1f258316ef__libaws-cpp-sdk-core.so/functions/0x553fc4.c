@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_deep_clean_up 的调用。
+// 功能：清理端点规则的数据树及其子节点；入参 param_1，主要调用 aws_array_list_deep_clean_up，返回无返回值。
 // 名称：aws_endpoints_rule_data_tree_clean_up
 // 地址：0x553fc4
 // 组件：libaws-cpp-sdk-core.so

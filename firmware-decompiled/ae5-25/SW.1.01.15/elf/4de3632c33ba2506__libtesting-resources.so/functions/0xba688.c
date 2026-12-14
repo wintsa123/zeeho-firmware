@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：以原子操作递减 SharedPayloadBase 引用计数，返回是否降到零。
 // 名称：Unref
 // 地址：0xba688
 // 组件：libtesting-resources.so

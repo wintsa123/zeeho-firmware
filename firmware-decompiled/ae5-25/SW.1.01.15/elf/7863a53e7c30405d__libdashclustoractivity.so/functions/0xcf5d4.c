@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 AnimationMEDAL_Init 中可见建立信号连接。
+// 功能：platformtheme::AnimationMEDAL_Init：为勋章/骑行彩蛋动画（this+0x3c8、this+0x3d0 控件）配置属性动画，包括 opacity 3000ms 0→1、scale 0→1、pos 从 (512,300) 到 (360,148) 的 300ms 动画，以及另一控件的淡入，最后连接 this+0x4f4 的 finished 到 hideRideEggs()。
 // 名称：AnimationMEDAL_Init
 // 地址：0xcf5d4
 // 组件：libdashclustoractivity.so

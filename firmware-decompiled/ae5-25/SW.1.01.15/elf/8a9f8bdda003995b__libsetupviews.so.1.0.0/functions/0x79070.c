@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSaveControl::readSettingData、QString 的调用。
+// 功能：SetupEqView::subChanged：子模式滑块变化处理：按左右模式读取 setupASUBLeftData/setupASUBRightData 预设数据，解析为整型列表，更新对应子滑块当前值、缓存值与 "%1" 标签文本，并回存设置项。
 // 名称：subChanged
 // 地址：0x79070
 // 组件：libsetupviews.so.1.0.0

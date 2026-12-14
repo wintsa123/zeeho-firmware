@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、BT_GL_SemaphoreCreate 的调用。
+// 功能：实现 BT_GL_TimerCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、logsystem_get_level、puts、BT_GL_SemaphoreCreate、GL_TaskCreate，使用字符串 "[Bt_Stack][bt_gsl_timer]Malloc ERR!"，并访问全局量 DAT_000133f9，根据条件分支处理。
 // 名称：BT_GL_TimerCreate
 // 地址：0x13424
 // 组件：libbt_gsl.so

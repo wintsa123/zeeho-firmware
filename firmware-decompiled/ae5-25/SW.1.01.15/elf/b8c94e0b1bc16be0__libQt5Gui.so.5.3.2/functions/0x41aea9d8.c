@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMatrix::QMatrix 的调用。
+// 功能：实现 inputItemTransform：转换、编码或序列化数据；调用 QInputMethod::inputItemTransform、QMatrix::QMatrix，读写参数对象字段，返回处理结果。
 // 名称：inputItemTransform
 // 地址：0x41aea9d8
 // 组件：libQt5Gui.so.5.3.2

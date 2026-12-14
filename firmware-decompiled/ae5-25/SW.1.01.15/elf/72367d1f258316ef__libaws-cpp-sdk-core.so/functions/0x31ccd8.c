@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 iVar1 偏移 0xc 处的操作。
+// 功能：分配并初始化 type=2、valueint=1 的 true 节点
 // 名称：cJSON_AS4CPP_CreateTrue
 // 地址：0x31ccd8
 // 组件：libaws-cpp-sdk-core.so

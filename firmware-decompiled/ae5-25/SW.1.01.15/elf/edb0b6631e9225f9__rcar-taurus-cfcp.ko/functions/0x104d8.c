@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：实现 cfcp_version_show：处理相关业务逻辑；调用 sprintf，使用字符串 "%s "，返回处理结果。
 // 名称：cfcp_version_show
 // 地址：0x104d8
 // 组件：rcar-taurus-cfcp.ko

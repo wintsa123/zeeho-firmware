@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、find_ep 的调用。
+// 功能：绑定 IAP 专用端点：在当前 USB 配置中查找 ep8in-bulk 与 ep2out-bulk，设置端点描述符、方向和大包长 0x200，使能 IAP-EAN 通道。
 // 名称：iap_ean_bind
 // 地址：0xc05e2b9c
 // 组件：Linux

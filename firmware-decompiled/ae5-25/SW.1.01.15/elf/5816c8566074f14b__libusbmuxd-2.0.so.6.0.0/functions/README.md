@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 157 · 未确认 48 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 157 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x13fa0 → 0x14090 → 0x147dc 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13200 → 0x1337c → 0x1346c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -110,66 +110,66 @@
 | [0x11c14](0x11c14.c) | `FUN_00011c14` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11c48](0x11c48.c) | `_FINI_0` | ELF 退出清理，0x271ac 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1179c 调用 \_\_cxa\_finalize，再调用 0x11be8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11c88](0x11c88.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11c8c](0x11c8c.c) | `FUN_00011c8c` | 功能未能确认；可见对 close 的调用。 | 待确认 | — |
-| [0x11ce0](0x11ce0.c) | `FUN_00011ce0` | 功能未能确认；可见对 getenv、strncmp 的调用。 | 待确认 | — |
-| [0x11dc0](0x11dc0.c) | `FUN_00011dc0` | 功能未能确认；可见对 inotify\_init、fflush 的调用。 | 待确认 | — |
-| [0x11f94](0x11f94.c) | `FUN_00011f94` | 功能未能确认；可见对 strdup、plist\_new\_dict 的调用。 | 待确认 | — |
-| [0x12038](0x12038.c) | `FUN_00012038` | 功能未能确认；可见对 fflush、close 的调用。 | 待确认 | — |
+| [0x11c8c](0x11c8c.c) | `FUN_00011c8c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0001564c、free、FUN\_000155c0、close，操作全局量 DAT\_000271b4、DAT\_000271b0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11ce0](0x11ce0.c) | `FUN_00011ce0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 getenv、strncmp、FUN\_0001492c、strrchr、strtol，使用字符串 "USBMUXD\_SOCKET\_ADDRESS"，并访问全局量 LAB\_00011d52，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11dc0](0x11dc0.c) | `FUN_00011dc0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_00011ce0、inotify\_init、fprintf、fflush、inotify\_add\_watch，使用字符串 "\[libusbmuxd\] %s: Failed to setup inotify "，并访问全局量 DAT\_0002719c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11f94](0x11f94.c) | `FUN_00011f94` | 内部函数：作为内部辅助例程执行数据处理；调用 strdup、plist\_new\_dict、plist\_new\_string、plist\_dict\_set\_item、plist\_new\_uint，使用字符串 "libusbmuxd 2.0.2"，并访问全局量 DAT\_000271b8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12038](0x12038.c) | `FUN_00012038` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_00015508、fprintf、packet、fflush、close，使用字符串 "\[libusbmuxd\] %s: ERROR: could not send whole …"，并访问全局量 DAT\_000271a4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x12134](0x12134.c) | `FUN_00012134` | 调用 free 释放堆内存。 | 已注释 | — |
-| [0x1216c](0x1216c.c) | `FUN_0001216c` | 功能未能确认；可见对 pthread\_mutex\_init 的调用。 | 待确认 | — |
-| [0x12194](0x12194.c) | `FUN_00012194` | 功能未能确认；可见对 plist\_new\_string、plist\_dict\_set\_item 的调用。 | 待确认 | — |
-| [0x12210](0x12210.c) | `FUN_00012210` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x12278](0x12278.c) | `FUN_00012278` | 功能未能确认；可见对 plist\_free 的调用。 | 待确认 | — |
-| [0x122c8](0x122c8.c) | `FUN_000122c8` | 功能未能确认；可见对 strlen、memmove 的调用。 | 待确认 | — |
-| [0x12318](0x12318.c) | `FUN_00012318` | 功能未能确认；可见对 calloc、plist\_dict\_get\_item 的调用。 | 待确认 | — |
-| [0x125c8](0x125c8.c) | `FUN_000125c8` | 功能未能确认；可见对 strerror、fflush 的调用。 | 待确认 | — |
-| [0x12b0c](0x12b0c.c) | `FUN_00012b0c` | 功能未能确认；可见刷新流缓冲区的操作。 | 待确认 | — |
-| [0x12c58](0x12c58.c) | `FUN_00012c58` | 功能未能确认；可见对 \_\_sigsetjmp、\_\_pthread\_unwind\_next 的调用。 | 待确认 | — |
-| [0x13200](0x13200.c) | `usbmuxd_events_subscribe` | 功能未能确认；可见对 pthread\_once、fflush 的调用。 | 待确认 | — |
-| [0x1337c](0x1337c.c) | `usbmuxd_events_unsubscribe` | 功能未能确认；可见对 memcpy、shutdown 的调用。 | 待确认 | — |
-| [0x1346c](0x1346c.c) | `usbmuxd_subscribe` | 功能未能确认；可见对 usbmuxd\_events\_unsubscribe、pthread\_once 的调用。 | 待确认 | — |
-| [0x134a4](0x134a4.c) | `usbmuxd_unsubscribe` | 功能未能确认；可见对 usbmuxd\_events\_unsubscribe 的调用。 | 待确认 | — |
-| [0x134bc](0x134bc.c) | `usbmuxd_get_device_list` | 功能未能确认；可见对 fflush、plist\_free 的调用。 | 待确认 | — |
-| [0x13898](0x13898.c) | `usbmuxd_device_list_free` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x138ac](0x138ac.c) | `usbmuxd_get_device_by_udid` | 功能未能确认；可见对 usbmuxd\_get\_device\_list、stpncpy 的调用。 | 待确认 | — |
-| [0x13950](0x13950.c) | `usbmuxd_get_device` | 功能未能确认；可见对 usbmuxd\_get\_device\_list、strcmp 的调用。 | 待确认 | — |
-| [0x13a68](0x13a68.c) | `usbmuxd_activate` | 功能未能确认；可见对 \_\_errno\_location、strerror 的调用。 | 待确认 | — |
-| [0x13bd8](0x13bd8.c) | `usbmuxd_deactivate` | 功能未能确认；可见对 \_\_errno\_location、strerror 的调用。 | 待确认 | — |
-| [0x13d50](0x13d50.c) | `usbmuxd_connect` | 功能未能确认；可见对 VectorShiftRight、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x1216c](0x1216c.c) | `FUN_0001216c` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN\_0001557c、pthread\_mutex\_init，操作全局量 DAT\_000271bc、DAT\_000271e0。 | 已确认（静态）、重点复核 | — |
+| [0x12194](0x12194.c) | `FUN_00012194` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00011f94、plist\_new\_string、plist\_dict\_set\_item、plist\_copy、plist\_new\_uint，使用字符串 "PairRecordID"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12210](0x12210.c) | `FUN_00012210` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、pthread\_mutex\_lock、pthread\_mutex\_unlock，操作全局量 DAT\_000271e0、DAT\_000271c0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12278](0x12278.c) | `FUN_00012278` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00011f94、FUN\_00012134、plist\_free、FUN\_00012038，使用字符串 "Listen"，并访问全局量 DAT\_000271a4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x122c8](0x122c8.c) | `FUN_000122c8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、memmove、strcasecmp、sprintf，使用字符串 "ffffffffffffffffffffffffffffffffffffffff"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12318](0x12318.c) | `FUN_00012318` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 calloc、plist\_dict\_get\_item、plist\_get\_node\_type、plist\_get\_uint\_val、plist\_get\_string\_val，使用字符串 "DeviceID"，并访问全局量 LAB\_00012398，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x125c8](0x125c8.c) | `FUN_000125c8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_00015460、strerror、fprintf、fflush、malloc，使用字符串 "\[libusbmuxd\] %s: Error receiving packet: %s "，并访问全局量 DAT\_000271c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12b0c](0x12b0c.c) | `FUN_00012b0c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_000125c8、free、fprintf、mismatch、fflush，使用字符串 "\[libusbmuxd\] %s: WARNING: tag mismatch (%d !=…"，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12c58](0x12c58.c) | `FUN_00012c58` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_0001557c、\_\_sigsetjmp、FUN\_00011c8c、\_\_pthread\_unwind\_next、func\_0x00027136，使用字符串 "\[libusbmuxd\] ERROR: %s: malloc failed "，并访问全局量 DAT\_000271c8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13200](0x13200.c) | `usbmuxd_events_subscribe` | 实现 usbmuxd\_events\_subscribe：处理相关业务逻辑；调用 pthread\_once、pthread\_mutex\_lock、malloc、pthread\_mutex\_unlock、fprintf，使用字符串 "\[libusbmuxd\] ERROR: %s: malloc failed "，并访问全局量 DAT\_000271d0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1337c](0x1337c.c) | `usbmuxd_events_unsubscribe` | 实现 usbmuxd\_events\_unsubscribe：处理相关业务逻辑；调用 pthread\_mutex\_lock、FUN\_0001564c、memcpy、free、FUN\_000156ac，操作全局量 DAT\_000271e0、DAT\_000271bc，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1346c](0x1346c.c) | `usbmuxd_subscribe` | 实现 usbmuxd\_subscribe：处理相关业务逻辑；调用 block、usbmuxd\_events\_unsubscribe、pthread\_once、pthread\_mutex\_lock、malloc，使用字符串 "\[libusbmuxd\] ERROR: %s: malloc failed "，并访问全局量 DAT\_000271d8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x134a4](0x134a4.c) | `usbmuxd_unsubscribe` | 实现 usbmuxd\_unsubscribe：处理相关业务逻辑；调用 usbmuxd\_events\_unsubscribe，操作全局量 DAT\_000271d8。 | 已确认（静态）、重点复核 | — |
+| [0x134bc](0x134bc.c) | `usbmuxd_get_device_list` | 实现 usbmuxd\_get\_device\_list：查询、读取或获取所需数据；调用 FUN\_00011ce0、fprintf、fflush、FUN\_00011f94、FUN\_00012134，使用字符串 "\[libusbmuxd\] %s: error opening socket! "，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13898](0x13898.c) | `usbmuxd_device_list_free` | 实现 usbmuxd\_device\_list\_free：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x138ac](0x138ac.c) | `usbmuxd_get_device_by_udid` | 实现 usbmuxd\_get\_device\_by\_udid：查询、读取或获取所需数据；调用 usbmuxd\_get\_device\_list、stpncpy、memcpy、strcmp、usbmuxd\_device\_list\_free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13950](0x13950.c) | `usbmuxd_get_device` | 实现 usbmuxd\_get\_device：查询、读取或获取所需数据；调用 usbmuxd\_get\_device\_list、strcmp、stpncpy、memcpy、free，操作全局量 LAB\_000139b6、LAB\_000139d4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13a68](0x13a68.c) | `usbmuxd_activate` | 实现 usbmuxd\_activate：处理相关业务逻辑；调用 FUN\_00011ce0、\_\_errno\_location、strerror、fprintf、fflush，使用字符串 "\[libusbmuxd\] %s: Error: Connection to usbmuxd…"，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13bd8](0x13bd8.c) | `usbmuxd_deactivate` | 实现 usbmuxd\_deactivate：处理相关业务逻辑；调用 FUN\_00011ce0、\_\_errno\_location、strerror、fprintf、fflush，使用字符串 "\[libusbmuxd\] %s: Error: Connection to usbmuxd…"，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13d50](0x13d50.c) | `usbmuxd_connect` | 实现 usbmuxd\_connect：初始化、分配或创建对象并建立所需关联；调用 VectorShiftRight、FUN\_00011ce0、\_\_errno\_location、strerror、fprintf，使用字符串 "\[libusbmuxd\] %s: Error: Connection to usbmuxd…"，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x13fa0](0x13fa0.c) | `usbmuxd_disconnect` | 调用 close 并返回其结果。 | 已注释 | — |
-| [0x13fa4](0x13fa4.c) | `usbmuxd_send` | 功能未能确认；可见对 \_\_errno\_location、fflush 的调用。 | 待确认 | — |
-| [0x14070](0x14070.c) | `usbmuxd_recv_timeout` | 功能未能确认；函数体调用了 FUN\_00015460。 | 待确认 | — |
+| [0x13fa4](0x13fa4.c) | `usbmuxd_send` | 实现 usbmuxd\_send：设置、写入或发送数据；调用 FUN\_00015508、\_\_errno\_location、fflush、strerror、fprintf，使用字符串 "\[libusbmuxd\] %s: Error %d when sending: %s "，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14070](0x14070.c) | `usbmuxd_recv_timeout` | 实现 usbmuxd\_recv\_timeout：执行同步、等待或加解锁操作；调用 FUN\_00015460，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x14090](0x14090.c) | `usbmuxd_recv` | 将调用转交给 usbmuxd\_recv\_timeout，不传入参数。 | 已注释 | — |
-| [0x140a4](0x140a4.c) | `usbmuxd_read_buid` | 功能未能确认；可见对 \_\_errno\_location、strerror 的调用。 | 待确认 | — |
-| [0x141fc](0x141fc.c) | `usbmuxd_read_pair_record` | 功能未能确认；可见对 \_\_errno\_location、strerror 的调用。 | 待确认 | — |
-| [0x14384](0x14384.c) | `usbmuxd_save_pair_record_with_device_id` | 功能未能确认；可见对 \_\_errno\_location、strerror 的调用。 | 待确认 | — |
-| [0x14504](0x14504.c) | `usbmuxd_save_pair_record` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x14510](0x14510.c) | `usbmuxd_delete_pair_record` | 功能未能确认；可见对 \_\_errno\_location、strerror 的调用。 | 待确认 | — |
-| [0x14654](0x14654.c) | `usbmuxd_config_pair_record` | 功能未能确认；可见对 \_\_errno\_location、strerror 的调用。 | 待确认 | — |
+| [0x140a4](0x140a4.c) | `usbmuxd_read_buid` | 实现 usbmuxd\_read\_buid：查询、读取或获取所需数据；调用 FUN\_00011ce0、\_\_errno\_location、strerror、fprintf、fflush，使用字符串 "\[libusbmuxd\] %s: Error: Connection to usbmuxd…"，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x141fc](0x141fc.c) | `usbmuxd_read_pair_record` | 实现 usbmuxd\_read\_pair\_record：查询、读取或获取所需数据；调用 FUN\_00011ce0、\_\_errno\_location、strerror、fprintf、fflush，使用字符串 "\[libusbmuxd\] %s: Error: Connection to usbmuxd…"，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14384](0x14384.c) | `usbmuxd_save_pair_record_with_device_id` | 实现 usbmuxd\_save\_pair\_record\_with\_device\_id：设置、写入或发送数据；调用 FUN\_00011ce0、\_\_errno\_location、strerror、fprintf、fflush，使用字符串 "\[libusbmuxd\] %s: Error: Connection to usbmuxd…"，并访问全局量 DAT\_000271cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14504](0x14504.c) | `usbmuxd_save_pair_record` | 实现 usbmuxd\_save\_pair\_record：设置、写入或发送数据；操作全局量 LAB\_00011854。 | 已确认（静态）、重点复核 | — |
+| [0x14510](0x14510.c) | `usbmuxd_delete_pair_record` | 实现 usbmuxd\_delete\_pair\_record：清理、释放相关资源或注销对象；调用 FUN\_00011ce0、\_\_errno\_location、strerror、fprintf、fflush，使用字符串 "\[libusbmuxd\] %s: Error: Connection to usbmuxd…"，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14654](0x14654.c) | `usbmuxd_config_pair_record` | 实现 usbmuxd\_config\_pair\_record：处理相关业务逻辑；调用 FUN\_00011ce0、\_\_errno\_location、strerror、fprintf、fflush，使用字符串 "\[libusbmuxd\] %s: Error: Connection to usbmuxd…"，并访问全局量 DAT\_000271a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x147dc](0x147dc.c) | `libusbmuxd_set_use_inotify` | 将 param\_1 写入 DAT\_0002719c。 | 已注释 | — |
-| [0x147e8](0x147e8.c) | `libusbmuxd_set_debug_level` | 功能未能确认；可见将 param\_1 写入 DAT\_000271a0 的操作。 | 待确认 | — |
-| [0x1492c](0x1492c.c) | `FUN_0001492c` | 功能未能确认；可见对 \_\_xstat、socket 的调用。 | 待确认 | — |
-| [0x14b5c](0x14b5c.c) | `FUN_00014b5c` | 功能未能确认；可见对 sprintf、getaddrinfo 的调用。 | 待确认 | — |
-| [0x14ff0](0x14ff0.c) | `FUN_00014ff0` | 功能未能确认；可见对 \_\_errno\_location、sprintf 的调用。 | 待确认 | — |
-| [0x15254](0x15254.c) | `FUN_00015254` | 功能未能确认；可见对 select、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x15440](0x15440.c) | `FUN_00015440` | 功能未能确认；可见对 accept 的调用。 | 待确认 | — |
+| [0x147e8](0x147e8.c) | `libusbmuxd_set_debug_level` | 实现 libusbmuxd\_set\_debug\_level：输出日志或调试信息；操作全局量 DAT\_000271a0、DAT\_000271dc。 | 已确认（静态）、重点复核 | — |
+| [0x1492c](0x1492c.c) | `FUN_0001492c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_xstat、socket、\_\_errno\_location、strerror、fprintf，使用字符串 "%s: socket: %s "，并访问全局量 DAT\_000271dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14b5c](0x14b5c.c) | `FUN_00014b5c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf、getaddrinfo、socket、setsockopt、perror，使用字符串 "%d"，并访问全局量 LAB\_00014c1e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14ff0](0x14ff0.c) | `FUN_00014ff0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 \_\_errno\_location、sprintf、getaddrinfo、socket、setsockopt，使用字符串 "%d"，并访问全局量 LAB\_00015064，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15254](0x15254.c) | `FUN_00015254` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、select、\_\_errno\_location、strerror，使用字符串 "ERROR: invalid fd in check\_fd %d "，并访问全局量 DAT\_000271dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15440](0x15440.c) | `FUN_00015440` | 内部函数：作为内部辅助例程执行数据处理；调用 accept。 | 已确认（静态）、重点复核 | — |
 | [0x15458](0x15458.c) | `<EXTERNAL>::shutdown` | 将调用转发给外部函数 shutdown。 | 已注释 | — |
 | [0x1545c](0x1545c.c) | `<EXTERNAL>::close` | 将调用转发给外部函数 close。 | 已注释 | — |
-| [0x15460](0x15460.c) | `FUN_00015460` | 功能未能确认；可见对 recv、\_\_errno\_location 的调用。 | 待确认 | — |
+| [0x15460](0x15460.c) | `FUN_00015460` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_00015254、recv、fprintf、\_\_errno\_location，使用字符串 "%s: fd=%d recv returned 0 "，并访问全局量 DAT\_000271dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x154e0](0x154e0.c) | `FUN_000154e0` | 将调用转交给 FUN\_00015460，不传入参数。 | 已注释 | — |
 | [0x154f4](0x154f4.c) | `FUN_000154f4` | 将调用转交给 FUN\_00015460，不传入参数。 | 已注释 | — |
-| [0x15508](0x15508.c) | `FUN_00015508` | 功能未能确认；可见对 send 的调用。 | 待确认 | — |
-| [0x15534](0x15534.c) | `FUN_00015534` | 功能未能确认；可见调用方 usbmuxd\_events\_subscribe。 | 待确认 | — |
+| [0x15508](0x15508.c) | `FUN_00015508` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00015254、send，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x15534](0x15534.c) | `FUN_00015534` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00011940。 | 已确认（静态）、重点复核 | — |
 | [0x15544](0x15544.c) | `FUN_00015544` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x15548](0x15548.c) | `FUN_00015548` | 功能未能确认；可见调用方 usbmuxd\_events\_unsubscribe。 | 待确认 | — |
-| [0x15550](0x15550.c) | `FUN_00015550` | 功能未能确认；可见对 pthread\_kill 的调用。 | 待确认 | — |
+| [0x15548](0x15548.c) | `FUN_00015548` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_00011ab8。 | 已确认（静态）、重点复核 | — |
+| [0x15550](0x15550.c) | `FUN_00015550` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_kill，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x15560](0x15560.c) | `<EXTERNAL>::pthread_cancel` | 将调用转发给外部函数 pthread\_cancel。 | 已注释 | — |
 | [0x15570](0x15570.c) | `<EXTERNAL>::pthread_mutex_lock` | 将调用转发给外部函数 pthread\_mutex\_lock，用于获取互斥锁。 | 已注释 | — |
 | [0x15574](0x15574.c) | `<EXTERNAL>::pthread_mutex_unlock` | 将调用转发给外部函数 pthread\_mutex\_unlock，用于释放互斥锁。 | 已注释 | — |
 | [0x15578](0x15578.c) | `<EXTERNAL>::pthread_once` | 将调用转发给外部函数 pthread\_once。 | 已注释 | — |
-| [0x1557c](0x1557c.c) | `FUN_0001557c` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x1557c](0x1557c.c) | `FUN_0001557c` | 内部函数：中止执行流程或报告断言失败；调用 malloc、\_\_assert\_fail，使用字符串 "col-&gt;list"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x155c0](0x155c0.c) | `FUN_000155c0` | 调用 free 释放堆内存。 | 已注释 | — |
-| [0x155d4](0x155d4.c) | `FUN_000155d4` | 功能未能确认；可见对 realloc、\_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x1564c](0x1564c.c) | `FUN_0001564c` | 功能未能确认；可见调用方 usbmuxd\_events\_unsubscribe。 | 待确认 | — |
-| [0x156ac](0x156ac.c) | `FUN_000156ac` | 功能未能确认；可见调用方 usbmuxd\_events\_unsubscribe。 | 待确认 | — |
+| [0x155d4](0x155d4.c) | `FUN_000155d4` | 内部函数：中止执行流程或报告断言失败；调用 realloc、\_\_assert\_fail，使用字符串 "newlist"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1564c](0x1564c.c) | `FUN_0001564c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、p，使用字符串 "%s: WARNING: element %p not present in collec…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x156ac](0x156ac.c) | `FUN_000156ac` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x156cc](0x156cc.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

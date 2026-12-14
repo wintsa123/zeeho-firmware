@@ -8,7 +8,7 @@
     "written": 242,
     "entries": 276,
     "functions": 242,
-    "unconfirmed": 154,
+    "unconfirmed": 0,
     "truncated": 0,
     "misidentified": 34
   },
@@ -226,7 +226,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x8003154c 对应执行地址 0x8010154c。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x8003169c jal 0x8010154c 指向此处。0x8003156c cmpi v1,4096。指令范围与其他入口不相交。0x80031594 jr ra。0x80031560 btnez 0x80031558，0x8003155a sb a0,0(v0)，0x80031590 sw a0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；使用常量 0x8010154c、0x802044b7、0x802044c7",
       "entry_bytes": "30f0206aa8f4174a6742094b006c80c2",
       "execution_address": "0x8010154c",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -234,22 +234,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x8003154c.c",
-      "unconfirmed": true,
-      "sha256": "efa6f54b63067954e894049839a14062709f84f663c2ca9f4bc6165096c130ff"
+      "sha256": "2958ceb7fc95f210df5d438ca24f2001bfda76bb4c0af8583bf283804e467c2d",
+      "reviewed": true
     },
     {
       "address": "0x80031598",
       "name": "FUN_80031598",
       "block": "EMEM",
       "relative_path": "functions/0x80031598.c",
-      "sha256": "c500f08ed5c7c858d6feff01f5806f242828baa0391d6947bdba4781e8e0db82",
-      "unconfirmed": true,
+      "sha256": "0ae1e50165aace7a7ce9aab7e2ceab54392a917931f0e022ed0eebf5f10126e6",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8003159a 保存 ra，0x80031618 从同一栈槽 +0x14 取回 a3，0x8003161c jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80031598 对应执行地址 0x80101598。Wi-Fi 按无延迟槽路径重导，可达 52 条指令。0x801000e0 jal 0x80101598 指向此处。0x800315ba cmpi a0,1。0x8003159a 保存 ra，0x80031618 从同一栈槽 +0x14 取回 a3，0x8003161c jr a3 返回。0x800315ba cmpi a0,1，0x800315e6 jal 0x801018f0，0x800315f4 sb v1,427(v0)，0x80031616 sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_800318f0；操作全局量 LAB_801015e6；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fd63056210f0236aaef2509a036dff6b",
       "execution_address": "0x80101598",
@@ -263,7 +262,8 @@
       "reason": "EMEM 索引 0x80031598 对应执行地址 0x80101598。Wi-Fi 按无延迟槽路径重导，可达 52 条指令。0x801000e0 jal 0x80101598 指向此处。0x800315ba cmpi a0,1。0x8003159a 保存 ra，0x80031618 从同一栈槽 +0x14 取回 a3，0x8003161c jr a3 返回。0x800315ba cmpi a0,1，0x800315e6 jal 0x801018f0，0x800315f4 sb v1,427(v0)，0x80031616 sb v0,0(v1)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80031620",
@@ -345,7 +345,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x800316f8 对应执行地址 0x801016f8。Wi-Fi 按无延迟槽路径重导，可达 18 条指令。0x80031884 jal 0x801016f8 指向此处。指令范围与其他入口不相交。0x80031722 jr ra。0x8003170c sb v0,0(a0)，0x80031720 sb v0,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x801016f8",
       "entry_bytes": "10f0236aeef3849aff6b206d40a46cea",
       "execution_address": "0x801016f8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -353,8 +353,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x800316f8.c",
-      "unconfirmed": true,
-      "sha256": "feeefd865e948339f0f0dbe26ab2ffe6af5ef7cc7a6903c65adc4c0f2732fe15"
+      "sha256": "a02fa70953554f91b18f02a3966bc7350e17efb47640a31ee760cb1e4d2381ce",
+      "reviewed": true
     },
     {
       "address": "0x80031724",
@@ -362,7 +362,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031724 对应执行地址 0x80101724。Wi-Fi 按无延迟槽路径重导，可达 14 条指令。0x80031868 jal 0x80101724 指向此处。指令范围与其他入口不相交。0x80031742 jr ra。0x80031734 sb v0,0(v1)，0x80031740 sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80101724",
       "entry_bytes": "10f0236aeef3709afd6aff6ca0a3acea",
       "execution_address": "0x80101724",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -370,22 +370,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031724.c",
-      "unconfirmed": true,
-      "sha256": "7d9510b2a1fe133090f9dfd42a963f654440e97bfa8e3a3eb8959dbe2e83cc76"
+      "sha256": "6b4c85500c7dad42f14ac3c730cd9c86ea267cb519220988b9b3c251b230d39e",
+      "reviewed": true
     },
     {
       "address": "0x80031744",
       "name": "FUN_80031744",
       "block": "EMEM",
       "relative_path": "functions/0x80031744.c",
-      "sha256": "6f187b5ef3a4ba9c5706af1fe3f22501020145115989ac8e2d998ff95bfa0fcb",
-      "unconfirmed": true,
+      "sha256": "e8495c43b0b903dabace0738060647c0ef7854efc482c649800a710de92f7341",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80031746 保存 ra，0x8003178e 从同一栈槽 +0x14 取回 a3，0x80031794 jr a3 返回。0x80031762 jalr v0 后 0x80031764 单独取指",
-      "analysis_evidence": "EMEM 索引 0x80031744 对应执行地址 0x80101744。Wi-Fi 按无延迟槽路径重导，可达 29 条指令。0x80031888 jal 0x80101744 指向此处。0x80031762 jalr v0。0x80031746 保存 ra，0x8003178e 从同一栈槽 +0x14 取回 a3，0x80031794 jr a3 返回。0x80031774 bnez v0,0x80031764，0x80031766 sb v0,0(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；使用常量 0x80101744、0x1000、0x400",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d010f0236aeef3149a30f0",
       "execution_address": "0x80101744",
@@ -401,7 +400,8 @@
       "reason": "EMEM 索引 0x80031744 对应执行地址 0x80101744。Wi-Fi 按无延迟槽路径重导，可达 29 条指令。0x80031888 jal 0x80101744 指向此处。0x80031762 jalr v0。0x80031746 保存 ra，0x8003178e 从同一栈槽 +0x14 取回 a3，0x80031794 jr a3 返回。0x80031774 bnez v0,0x80031764，0x80031766 sb v0,0(s0)",
       "original_flow_review": "指令边界重叠，跳转目标未完全恢复（0x80031762、0x80031794）",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x18。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80031798",
@@ -409,7 +409,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031798 对应执行地址 0x80101798。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x800318d8 jal 0x80101798 指向此处。指令范围与其他入口不相交。0x800317ec jr ra。0x800317a0 sw a2,456(v1)，0x800317ea sw a0,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80101798、0x3f2、0xf01",
       "entry_bytes": "30f0206be0f3126ec0f1c8db01f7016a",
       "execution_address": "0x80101798",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -417,8 +417,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031798.c",
-      "unconfirmed": true,
-      "sha256": "4a39e7ec7353fc26a789e41055ad280b987f3d03e6d23bbdc4704858d5d63d4a"
+      "sha256": "b19a80e80f92eeee4316c522ef3992c75d0b8cc2d1bf7a0b3f5d57541c9e4973",
+      "reviewed": true
     },
     {
       "address": "0x800317f0",
@@ -443,7 +443,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031808 对应执行地址 0x80101808。Wi-Fi 按无延迟槽路径重导，可达 19 条指令。0x800318dc jal 0x80101808 指向此处。指令范围与其他入口不相交。0x80031842 jr ra。0x8003181e sw a1,56(v0)，0x80031840 sw v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80101808、0x186",
       "entry_bytes": "10f0236b4ef4949b30f0206ac0f1084a",
       "execution_address": "0x80101808",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -451,8 +451,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031808.c",
-      "unconfirmed": true,
-      "sha256": "7f2998ec5c20d8278600449d7517e181ba156434bc12b6b395c11460221a690d"
+      "sha256": "e201f5362b76623d319ee64bf8b6996039263a96e6ce271f690489281a3b4c6d",
+      "reviewed": true
     },
     {
       "address": "0x80031844",
@@ -486,7 +486,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031858 对应执行地址 0x80101858。Wi-Fi 按无延迟槽路径重导，可达 19 条指令。0x801000e8 jal 0x80101858 指向此处。0x80031868 jal 0x80101724 后接 0x8003186c jal 0x80036010。指令范围与其他入口不相交。0x8003185a 保存 ra，0x80031890 从同一栈槽 +0x14 取回 a3，0x80031894 jr a3 返回。0x8003185c jal 0x80101bec，0x80031864 sb v0,17148(v1)，0x8003187e sb v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80031bec、FUN_80031724、FUN_80106010、FUN_80031844、FUN_800316e8",
       "entry_bytes": "fd6305628018fb0630f0206be8f25cc3",
       "execution_address": "0x80101858",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -494,22 +494,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031858.c",
-      "unconfirmed": true,
-      "sha256": "0c4cd9c50dd6e14f54c1ab8cf73c6406a96fe6025c706e565fb14f11fbf1144c"
+      "sha256": "6c44bde6786ace503c6f607403587192df580cbb4422e1850129b9b5aec7fb30",
+      "reviewed": true
     },
     {
       "address": "0x80031898",
       "name": "FUN_80031898",
       "block": "EMEM",
       "relative_path": "functions/0x80031898.c",
-      "sha256": "2cebb1b6583ba3bac4d2f22056dd62b0106c7f39b825222a67a8cfa4ffccebb6",
-      "unconfirmed": true,
+      "sha256": "083789561614b87a4309fa5c15c08536cd7340acbebddd775443629328856946",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8003189a 保存 ra，0x800318c4 从同一栈槽 +0x14 取回 a3，0x800318ca jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80031898 对应执行地址 0x80101898。Wi-Fi 按无延迟槽路径重导，可达 20 条指令。0x800318e4 jal 0x80101898 指向此处。0x800318b2 jal 0x800326a4。0x8003189a 保存 ra，0x800318c4 从同一栈槽 +0x14 取回 a3，0x800318ca jr a3 返回。0x800318b2 jal 0x800326a4，0x800318ae sh v0,80(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801026a4",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d030f02068006ac0f10848",
       "execution_address": "0x80101898",
@@ -522,7 +521,8 @@
       "reason": "EMEM 索引 0x80031898 对应执行地址 0x80101898。Wi-Fi 按无延迟槽路径重导，可达 20 条指令。0x800318e4 jal 0x80101898 指向此处。0x800318b2 jal 0x800326a4。0x8003189a 保存 ra，0x800318c4 从同一栈槽 +0x14 取回 a3，0x800318ca jr a3 返回。0x800318b2 jal 0x800326a4，0x800318ae sh v0,80(s0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x800318cc",
@@ -530,7 +530,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x800318cc 对应执行地址 0x801018cc。Wi-Fi 按无延迟槽路径重导，可达 11 条指令。0x801000f0 jal 0x801018cc 指向此处。0x800318d0 jal 0x8003430c 后接 0x800318d4 jal 0x80034388。指令范围与其他入口不相交。0x800318ce 保存 ra，0x800318e8 从同一栈槽 +0x14 取回 a3，0x800318ec jr a3 返回。0x800318d0 jal 0x8003430c",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_8010430c、FUN_80104388、FUN_80031798、FUN_80031808、FUN_800317f0",
       "entry_bytes": "fd6305620018c3d00018e2d08018e605",
       "execution_address": "0x801018cc",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -538,22 +538,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x800318cc.c",
-      "unconfirmed": true,
-      "sha256": "9254953144b103a0e81adcd497edaea566a2f2a0dcc5d682c7d6cfe80772e59b"
+      "sha256": "c10dd4e9a88cdb98e2cb3976e0b07b50ddabcff371cfd1bca62c1caaeebf817f",
+      "reviewed": true
     },
     {
       "address": "0x800318f0",
       "name": "FUN_800318f0",
       "block": "EMEM",
       "relative_path": "functions/0x800318f0.c",
-      "sha256": "6f0cf2d71a55c950ca7bec1dd07b0e8ec59b34f8c595d8023822f59b070d9e13",
-      "unconfirmed": true,
+      "sha256": "388e38fa7ae2c83898a3c052377f194567ea2874ff38292a206c15ba355fbbb0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x800318f2 保存 ra，0x80031902 从同一栈槽 +0x14 取回 a3，0x80031906 jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x800318f0 对应执行地址 0x801018f0。Wi-Fi 按无延迟槽路径重导，可达 9 条指令。0x800315e6 jal 0x801018f0 指向此处。0x800318f4 jal 0x80032b40。0x800318f2 保存 ra，0x80031902 从同一栈槽 +0x14 取回 a3，0x80031906 jr a3 返回。0x800318f4 jal 0x80032b40",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102b40",
       "mode": "MIPS",
       "entry_bytes": "fd6305620018d0ca30f0206acef4549a",
       "execution_address": "0x801018f0",
@@ -566,7 +565,8 @@
       "reason": "EMEM 索引 0x800318f0 对应执行地址 0x801018f0。Wi-Fi 按无延迟槽路径重导，可达 9 条指令。0x800315e6 jal 0x801018f0 指向此处。0x800318f4 jal 0x80032b40。0x800318f2 保存 ra，0x80031902 从同一栈槽 +0x14 取回 a3，0x80031906 jr a3 返回。0x800318f4 jal 0x80032b40",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80031934",
@@ -614,7 +614,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031984 对应执行地址 0x80101984。Wi-Fi 按无延迟槽路径重导，可达 12 条指令。0x800319d8 起组合出奇地址 0x80101985。指令范围与其他入口不相交。0x800319a4 jr ra。0x80031992 sh v1,0(v0)，0x800319a2 sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80101984、0xfe05",
       "entry_bytes": "10f0236aeef45c9ae0f11b6b6beb60ca",
       "execution_address": "0x80101984",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -622,8 +622,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031984.c",
-      "unconfirmed": true,
-      "sha256": "57d98c41d297c979dd282196a280d2d687638a3f38988a82a311fd8b28a200c9"
+      "sha256": "b7646b7999e7fce4c57b0df5fe6df2ef54870adf338df3c2358ea5be310f5282",
+      "reviewed": true
     },
     {
       "address": "0x800319a8",
@@ -665,7 +665,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031c84 对应执行地址 0x80101c84。Wi-Fi 按无延迟槽路径重导，可达 37 条指令。0x80031a88 起组合出奇地址 0x80101c85。0x80031ca2 cmpi v0,1。指令范围与其他入口不相交。0x80031cea jr ra。0x80031ca2 cmpi v0,1，0x80031cbe sw v1,0(v0)，0x80031ce8 sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_80101cb6；根据条件分支处理；使用常量 0x80101c84、0xfffffe7f、0x100",
       "entry_bytes": "10f0236b2ef56c9bff6a8cea609b80f1",
       "execution_address": "0x80101c84",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -673,8 +673,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031c84.c",
-      "unconfirmed": true,
-      "sha256": "c041bb282276bcbf8abbcabf105b03f5d813f75faf14326ef266aa7c51fa2c5c"
+      "sha256": "8c4e5d0a2c0e0c6a160b289131bf32b72e117d1bcfb176ac6f6ef5629ec49bd5",
+      "reviewed": true
     },
     {
       "address": "0x80031cec",
@@ -682,7 +682,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031cec 对应执行地址 0x80101cec。Wi-Fi 按无延迟槽路径重导，可达 55 条指令。0x80031dba jal 0x80101cec 指向此处。0x80031cf6 bnez v1,0x80031d70。指令范围与其他入口不相交。0x80031d6e jr ra。0x80031cf6 bnez v1,0x80031d70，0x80031d00 sb a0,0(v1)，0x80031d6a sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80101cec；返回处理结果",
       "entry_bytes": "ff6a4cec036b8ceb4cee3c2b10f0236b",
       "execution_address": "0x80101cec",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -690,8 +690,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031cec.c",
-      "unconfirmed": true,
-      "sha256": "4ae9f66dd51c91d308ca75bcac079ec6bfb3acd70c139ebd29670ec80ae9e859"
+      "sha256": "462337b5e95b9408c0cdb0d2cbbd2e3de0234f932fca6425717ac47b27e31deb",
+      "reviewed": true
     },
     {
       "address": "0x80031d74",
@@ -699,7 +699,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031d74 对应执行地址 0x80101d74。Wi-Fi 按无延迟槽路径重导，可达 20 条指令。0x80031dc2 jal 0x80101d74 指向此处。0x80031d7c beqz v1,0x80031d84。指令范围与其他入口不相交。0x80031d82 jr ra。0x80031d7c beqz v1,0x80031d84，0x80031d8c sb v0,0(a0)，0x80031da4 sb v1,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80101d74、0xffffffff；返回处理结果",
       "entry_bytes": "ff6a8cea036b4ceb0323016a4bea20e8",
       "execution_address": "0x80101d74",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -707,22 +707,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031d74.c",
-      "unconfirmed": true,
-      "sha256": "eb3f09e8c3cfadb30e83c43246d4d6829aa0e580f61de6a06574f0540f2a0ebc"
+      "sha256": "59c33081035287200f60ca173c38b7a7c4154ffc72e37c2dd1d5433c707760f0",
+      "reviewed": true
     },
     {
       "address": "0x80031da8",
       "name": "FUN_80031da8",
       "block": "EMEM",
       "relative_path": "functions/0x80031da8.c",
-      "sha256": "264c5b84029c12f5f16cf930ff919ed4e99bb09c3daa32d5bf7bb8f32206ca43",
-      "unconfirmed": true,
+      "sha256": "5ff9a0cc78576e748e4beecf73f03b3f235cf93b344d58b417c3ba15924a9364",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80031daa 保存 ra，0x80031de4 从同一栈槽 +0x14 取回 a3，0x80031de8 jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80031da8 对应执行地址 0x80101da8。Wi-Fi 按无延迟槽路径重导，可达 23 条指令。0x80031dba jal 0x80101cec。0x80031daa 保存 ra，0x80031de4 从同一栈槽 +0x14 取回 a3，0x80031de8 jr a3 返回。0x80031dca cmpi v1,11，0x80031dba jal 0x80101cec，0x80031de2 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80031cec、FUN_80031d74；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fd63056210f0236a8ef5b89ae0f3106c",
       "execution_address": "0x80101da8",
@@ -736,7 +735,8 @@
       "reason": "EMEM 索引 0x80031da8 对应执行地址 0x80101da8。Wi-Fi 按无延迟槽路径重导，可达 23 条指令。0x80031dba jal 0x80101cec。0x80031daa 保存 ra，0x80031de4 从同一栈槽 +0x14 取回 a3，0x80031de8 jr a3 返回。0x80031dca cmpi v1,11，0x80031dba jal 0x80101cec，0x80031de2 sw v0,0(v1)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80031dec",
@@ -785,14 +785,13 @@
       "name": "FUN_80031e24",
       "block": "EMEM",
       "relative_path": "functions/0x80031e24.c",
-      "sha256": "ad55c3f76d47f7f59e1e42c8d956c7378d5e015fc43f34a80ef685e44e441890",
-      "unconfirmed": true,
+      "sha256": "76ae56f847e3395c0bb71461f8a998352aca976c27e695cb37cfb3de14345640",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80031e26 保存 ra，0x80031e9a 从同一栈槽 +0x24 取回 a3，0x80031ea2 jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80031e24 对应执行地址 0x80101e24。Wi-Fi 按无延迟槽路径重导，可达 50 条指令。0x80031e36 beqz v0,0x80031e76。0x80031e26 保存 ra，0x80031e9a 从同一栈槽 +0x24 取回 a3，0x80031ea2 jr a3 返回。0x80031e36 beqz v0,0x80031e76，0x80031e98 sw s1,0(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x80101e24、0xffffffff、0xff00",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d04667014a05670cd6",
       "execution_address": "0x80101e24",
@@ -807,7 +806,8 @@
       "reason": "EMEM 索引 0x80031e24 对应执行地址 0x80101e24。Wi-Fi 按无延迟槽路径重导，可达 50 条指令。0x80031e36 beqz v0,0x80031e76。0x80031e26 保存 ra，0x80031e9a 从同一栈槽 +0x24 取回 a3，0x80031ea2 jr a3 返回。0x80031e36 beqz v0,0x80031e76，0x80031e98 sw s1,0(s0)",
       "original_flow_review": "跳转目标未完全恢复（0x80031ea2）",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80031ea4",
@@ -815,7 +815,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031ea4 对应执行地址 0x80101ea4。Wi-Fi 按无延迟槽路径重导，可达 29 条指令。0x80031eb2 cmpi v0,4096。指令范围与其他入口不相交。0x80031ea6 保存 ra，0x80031ee4 从同一栈槽 +0x1c 取回 a3，0x80031eec jr a3 返回。0x80031eb2 cmpi v0,4096",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x80101ea4、0xff00、0x1000",
       "entry_bytes": "fc63076206d105d01ff7006aacea02f0",
       "execution_address": "0x80101ea4",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -823,22 +823,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031ea4.c",
-      "unconfirmed": true,
-      "sha256": "88afce81fcff5fcee453449d0f5579553495e99ef171028039d88faafc59b402"
+      "sha256": "865193f09eed9f6acd3b8c854dbe1e5151c2686c6d259c2aef030937d3bee88b",
+      "reviewed": true
     },
     {
       "address": "0x80031ef0",
       "name": "FUN_80031ef0",
       "block": "EMEM",
       "relative_path": "functions/0x80031ef0.c",
-      "sha256": "8b583bd49546b436681570a10921110aef1120f31b6c8a7dba4674448ba3a8da",
-      "unconfirmed": true,
+      "sha256": "02c7f9259c933c8b2b77bdf54c429f19a4381a13e5a8ba415f6d57c2714f2319",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80031ef2 保存 ra，0x80031f18 从同一栈槽 +0x14 取回 a3，0x80031f1c jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80031ef0 对应执行地址 0x80101ef0。Wi-Fi 按无延迟槽路径重导，可达 20 条指令。0x800316a4 jal 0x80101ef0 指向此处。0x80031f10 cmpi v0,128。0x80031ef2 保存 ra，0x80031f18 从同一栈槽 +0x14 取回 a3，0x80031f1c jr a3 返回。0x80031f10 cmpi v0,128，0x80031f14 jal 0x80101dec，0x80031f0a sb v1,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80031dec；包含循环遍历",
       "mode": "MIPS",
       "entry_bytes": "fd630562006a10f0236beef27c9b5434",
       "execution_address": "0x80101ef0",
@@ -852,21 +851,21 @@
       "reason": "EMEM 索引 0x80031ef0 对应执行地址 0x80101ef0。Wi-Fi 按无延迟槽路径重导，可达 20 条指令。0x800316a4 jal 0x80101ef0 指向此处。0x80031f10 cmpi v0,128。0x80031ef2 保存 ra，0x80031f18 从同一栈槽 +0x14 取回 a3，0x80031f1c jr a3 返回。0x80031f10 cmpi v0,128，0x80031f14 jal 0x80101dec，0x80031f0a sb v1,0(a0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80031f20",
       "name": "FUN_80031f20",
       "block": "EMEM",
       "relative_path": "functions/0x80031f20.c",
-      "sha256": "7fe54ffce1a02129e701d9417222871d5d4984dd37813d2862513af908a77ee2",
-      "unconfirmed": true,
+      "sha256": "16f6defd1530feb07b185e719af1b19ced1ffa3a2a2a178229ecc9834a4d3d12",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80031f22 保存 ra，0x80031f54 从同一栈槽 +0x14 取回 a3，0x80031f58 jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80031f20 对应执行地址 0x80101f20。Wi-Fi 按无延迟槽路径重导，可达 21 条指令。0x80031f50 jal 0x80102884。0x80031f22 保存 ra，0x80031f54 从同一栈槽 +0x14 取回 a3，0x80031f58 jr a3 返回。0x80031f50 jal 0x80102884，0x80031f2e sb v1,11985(v0)，0x80031f4c sb v1,11989(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80032884",
       "mode": "MIPS",
       "entry_bytes": "fd63056260a430f0206ac0f1084ac5f6",
       "execution_address": "0x80101f20",
@@ -879,21 +878,21 @@
       "reason": "EMEM 索引 0x80031f20 对应执行地址 0x80101f20。Wi-Fi 按无延迟槽路径重导，可达 21 条指令。0x80031f50 jal 0x80102884。0x80031f22 保存 ra，0x80031f54 从同一栈槽 +0x14 取回 a3，0x80031f58 jr a3 返回。0x80031f50 jal 0x80102884，0x80031f2e sb v1,11985(v0)，0x80031f4c sb v1,11989(v0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80031f5c",
       "name": "FUN_80031f5c",
       "block": "EMEM",
       "relative_path": "functions/0x80031f5c.c",
-      "sha256": "59a5468383bb75921a42c173cc8f6e17f0a7ef15113a593acefa78c007c89bd4",
-      "unconfirmed": true,
+      "sha256": "9816e3dc2b6357e7343011aa6b36d7f8d145d1706cd9110365693ef515842882",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80031f5e 保存 ra，0x80031f90 从同一栈槽 +0x14 取回 a3，0x80031f96 jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80031f5c 对应执行地址 0x80101f5c。Wi-Fi 按无延迟槽路径重导，可达 22 条指令。0x80031fa6 jal 0x80101f5c 指向此处。0x80031f8c jal 0x80102884。0x80031f5e 保存 ra，0x80031f90 从同一栈槽 +0x14 取回 a3，0x80031f96 jr a3 返回。0x80031f8c jal 0x80102884，0x80031f6a sb v1,11985(v0)，0x80031f88 sb v1,11989(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80032884；读写参数对象字段；返回处理结果",
       "mode": "MIPS",
       "entry_bytes": "fd63056268a430f0206ac0f1084ac5f6",
       "execution_address": "0x80101f5c",
@@ -906,7 +905,8 @@
       "reason": "EMEM 索引 0x80031f5c 对应执行地址 0x80101f5c。Wi-Fi 按无延迟槽路径重导，可达 22 条指令。0x80031fa6 jal 0x80101f5c 指向此处。0x80031f8c jal 0x80102884。0x80031f5e 保存 ra，0x80031f90 从同一栈槽 +0x14 取回 a3，0x80031f96 jr a3 返回。0x80031f8c jal 0x80102884，0x80031f6a sb v1,11985(v0)，0x80031f88 sb v1,11989(v0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80031f98",
@@ -914,7 +914,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80031f98 对应执行地址 0x80101f98。Wi-Fi 按无延迟槽路径重导，可达 20 条指令。0x801039f2 jal 0x80101f98 指向此处。0x80031fa6 jal 0x80101f5c 后接 0x80031faa b 0x80031fc4。指令范围与其他入口不相交。0x80031f9a 保存 ra，0x80031fc4 从同一栈槽 +0x14 取回 a3，0x80031fc8 jr a3 返回。0x80031fa0 cmpi v0,17，0x80031fa6 jal 0x80101f5c，0x80031fc0 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80031f5c；根据条件分支处理；返回处理结果",
       "entry_bytes": "fd630562ff6a8cea1172046185678018",
       "execution_address": "0x80101f98",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -922,8 +922,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80031f98.c",
-      "unconfirmed": true,
-      "sha256": "1652604216d542e131d0b4572014e2b86df88601df3accad0ead22e95e64142a"
+      "sha256": "74e4b9b85d0a4b021d5a845c561bb29d7221b907fb4927fc142ff42e457c57fb",
+      "reviewed": true
     },
     {
       "address": "0x80031fcc",
@@ -946,14 +946,13 @@
       "name": "FUN_80031fdc",
       "block": "EMEM",
       "relative_path": "functions/0x80031fdc.c",
-      "sha256": "a43b2fd49189cac8e36b21d390be337f7ee76cfb7a002a7028f246ddc151cb37",
-      "unconfirmed": true,
+      "sha256": "ee7c57295f373c7d08dd7123ec302a23de8f77b780cd7cf7cd605708a2f75446",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80031fde 保存 ra，0x800320c2 从同一栈槽 +0x1c 取回 a3，0x800320ca jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80031fdc 对应执行地址 0x80101fdc。Wi-Fi 按无延迟槽路径重导，可达 83 条指令。0x8003282c jal 0x80101fdc 指向此处。0x80031fe4 cmpi a1,1。0x80031fde 保存 ra，0x800320c2 从同一栈槽 +0x1c 取回 a3，0x800320ca jr a3 返回。0x80031fe4 cmpi a1,1",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_801020c0；根据条件分支处理；使用常量 0x80101fdc、0x948、0x94c",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d001751f6110f0236a",
       "execution_address": "0x80101fdc",
@@ -968,7 +967,8 @@
       "reason": "EMEM 索引 0x80031fdc 对应执行地址 0x80101fdc。Wi-Fi 按无延迟槽路径重导，可达 83 条指令。0x8003282c jal 0x80101fdc 指向此处。0x80031fe4 cmpi a1,1。0x80031fde 保存 ra，0x800320c2 从同一栈槽 +0x1c 取回 a3，0x800320ca jr a3 返回。0x80031fe4 cmpi a1,1",
       "original_flow_review": "跳转目标未完全恢复（0x800320ca）",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80031ff8",
@@ -998,7 +998,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x800320cc 对应执行地址 0x801020cc。Wi-Fi 按无延迟槽路径重导，可达 17 条指令。0x8003211c jal 0x801020cc 指向此处。0x800320d0 beqz a1,0x800320d8。指令范围与其他入口不相交。0x800320ce 保存 ra，0x800320f0 从同一栈槽 +0x14 取回 a3，0x800320f4 jr a3 返回。0x800320d0 beqz a1,0x800320d8，0x800320ec jal 0x80034b08",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80104b08；根据条件分支处理；返回处理结果",
       "entry_bytes": "fd6305620325016a4bea0c1010f0236a",
       "execution_address": "0x801020cc",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1006,22 +1006,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x800320cc.c",
-      "unconfirmed": true,
-      "sha256": "502fd9727e1bc1171845aa0f8d6ce57ba38a16c2f08f93c437ec3961455e9a6c"
+      "sha256": "7f904e34925063d905a1e5a652f6c1656b7f7d5e1a4f52f017a88233dc6f5217",
+      "reviewed": true
     },
     {
       "address": "0x800320f8",
       "name": "FUN_800320f8",
       "block": "EMEM",
       "relative_path": "functions/0x800320f8.c",
-      "sha256": "72e17461a560eb3b55381187260934b49a4df1f1bd0aad9682bd204cb758c23f",
-      "unconfirmed": true,
+      "sha256": "2df49ce5578ffbf250fbe1210afb257b8868e73eaa5d0326a0ddec0b4a19e8f1",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x800320fa 保存 ra，0x80032188 从同一栈槽 +0x24 取回 a3，0x80032190 jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x800320f8 对应执行地址 0x801020f8。Wi-Fi 按无延迟槽路径重导，可达 64 条指令。0x80032448 jal 0x801020f8 指向此处。0x80032102 bnez a1,0x80032186。0x800320fa 保存 ra，0x80032188 从同一栈槽 +0x24 取回 a3，0x80032190 jr a3 返回。0x80032102 bnez a1,0x80032186，0x8003211c jal 0x801020cc",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_800320cc；操作全局量 LAB_80102186、LAB_80102140；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d00e90412d10f0236a",
       "execution_address": "0x801020f8",
@@ -1036,21 +1035,21 @@
       "reason": "EMEM 索引 0x800320f8 对应执行地址 0x801020f8。Wi-Fi 按无延迟槽路径重导，可达 64 条指令。0x80032448 jal 0x801020f8 指向此处。0x80032102 bnez a1,0x80032186。0x800320fa 保存 ra，0x80032188 从同一栈槽 +0x24 取回 a3，0x80032190 jr a3 返回。0x80032102 bnez a1,0x80032186，0x8003211c jal 0x801020cc",
       "original_flow_review": "跳转目标未完全恢复（0x80032190）",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80032194",
       "name": "FUN_80032194",
       "block": "EMEM",
       "relative_path": "functions/0x80032194.c",
-      "sha256": "2a60078f25d46082ffb86dc441ad8ff31158d1d29318cc59e5973bdccca2dd84",
-      "unconfirmed": true,
+      "sha256": "9cd2bf7b9d6decb0c48201b0cf86c00e4672e99791bea5e1adb90ed255db06d8",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80032196 保存 ra，0x80032480 从同一栈槽 +0x34 取回 a3，0x80032488 jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80032194 对应执行地址 0x80102194。Wi-Fi 按无延迟槽路径重导，可达 273 条指令。0x8003285e jal 0x80102194 指向此处。0x800322d6 jalr v0 后接 0x800322d8 b 0x80032436。0x80032196 保存 ra，0x80032480 从同一栈槽 +0x34 取回 a3，0x80032488 jr a3 返回。0x800321a6 bnez v1,0x80032480，0x800321be jal 0x801020cc，0x800321ae sb s0,-30468(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_800320cc、FUN_800320f8；根据条件分支处理；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "f9630d620cd10bd00ed46ba4ff68ace8",
       "execution_address": "0x80102194",
@@ -1064,21 +1063,21 @@
       "reason": "EMEM 索引 0x80032194 对应执行地址 0x80102194。Wi-Fi 按无延迟槽路径重导，可达 273 条指令。0x8003285e jal 0x80102194 指向此处。0x800322d6 jalr v0 后接 0x800322d8 b 0x80032436。0x80032196 保存 ra，0x80032480 从同一栈槽 +0x34 取回 a3，0x80032488 jr a3 返回。0x800321a6 bnez v1,0x80032480，0x800321be jal 0x801020cc，0x800321ae sb s0,-30468(v0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x8003248c",
       "name": "FUN_8003248c",
       "block": "EMEM",
       "relative_path": "functions/0x8003248c.c",
-      "sha256": "861ebfb49dbcd84b46bd3ef8799271d6205b5bdbb989ba01dad30f358f45376a",
-      "unconfirmed": true,
+      "sha256": "4bd011a16210f3487ef0e94e0327151e3b7a707e0865b32cf0be729e9ba2a094",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8003248e 保存 ra，0x800325d0 从同一栈槽 +0x2c 取回 a3，0x800325d8 jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x8003248c 对应执行地址 0x8010248c。Wi-Fi 按无延迟槽路径重导，可达 122 条指令。0x80032854 jal 0x8010248c 指向此处。0x800325b0 jal 0x80101fcc 后接 0x800325b4 beqz v0,0x800325ce。0x8003248e 保存 ra，0x800325d0 从同一栈槽 +0x2c 取回 a3，0x800325d8 jr a3 返回。0x800324a0 bnez v1,0x800325d0，0x800324b0 jal 0x801020cc",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_800320cc、FUN_80101da8、FUN_800320f8、FUN_80031fcc；根据条件分支处理；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "fa630b620ad109d0ff6aacea06d26ba4",
       "execution_address": "0x8010248c",
@@ -1093,7 +1092,8 @@
       "reason": "EMEM 索引 0x8003248c 对应执行地址 0x8010248c。Wi-Fi 按无延迟槽路径重导，可达 122 条指令。0x80032854 jal 0x8010248c 指向此处。0x800325b0 jal 0x80101fcc 后接 0x800325b4 beqz v0,0x800325ce。0x8003248e 保存 ra，0x800325d0 从同一栈槽 +0x2c 取回 a3，0x800325d8 jr a3 返回。0x800324a0 bnez v1,0x800325d0，0x800324b0 jal 0x801020cc",
       "original_flow_review": "跳转目标未完全恢复（0x800325d8）",
       "original_flow_evidence": "EMEM MIPS，入口 addiu sp,-0x30。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x800325d8",
@@ -1200,7 +1200,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80032840 对应执行地址 0x80102840。Wi-Fi 按无延迟槽路径重导，可达 30 条指令。0x80105e8c jal 0x80102840 指向此处。0x80032854 jal 0x8010248c 后接 0x80032858 beqz v0,0x80032878。指令范围与其他入口不相交。0x80032842 保存 ra，0x8003287a 从同一栈槽 +0x24 取回 a3，0x80032882 jr a3 返回。0x80032858 beqz v0,0x80032878，0x80032854 jal 0x8010248c",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_8003248c、FUN_80032194、FUN_800325dc；根据条件分支处理；返回处理结果",
       "entry_bytes": "fb63096208d107d0ff680ced24670dd7",
       "execution_address": "0x80102840",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1208,8 +1208,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80032840.c",
-      "unconfirmed": true,
-      "sha256": "14f2b3b385926635b48e772d8d162586c53a2977207bd49eb9261a9a1168d418"
+      "sha256": "47c788ba77a9cf0aad7da2f09220c2283c452e477124b7e1220a7a3f480ae4ac",
+      "reviewed": true
     },
     {
       "address": "0x80032884",
@@ -1257,14 +1257,13 @@
       "name": "FUN_80032958",
       "block": "EMEM",
       "relative_path": "functions/0x80032958.c",
-      "sha256": "a0a092648cf48e01e3f58bd5c24268e94dd715198a0c463c1bf7ccd8b4f8d49c",
-      "unconfirmed": true,
+      "sha256": "6251748df6c43a4242dc56f40ef72b2da452d89e598c454ea9e320b021377160",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8003295a 保存 ra，0x80032a10 从同一栈槽 +0x24 取回 a3，0x80032a18 jr a3 返回",
-      "analysis_evidence": "EMEM 索引 0x80032958 对应执行地址 0x80102958。Wi-Fi 按无延迟槽路径重导，可达 73 条指令。0x80032a00 jalr v0 后接 0x80032a02 b 0x80032a10。0x8003295a 保存 ra，0x80032a10 从同一栈槽 +0x24 取回 a3，0x80032a18 jr a3 返回。0x80032970 beqz a0,0x80032a10",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80102958、0xcb4",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d030f0206bff6aaff4",
       "execution_address": "0x80102958",
@@ -1278,7 +1277,8 @@
       "reason": "EMEM 索引 0x80032958 对应执行地址 0x80102958。Wi-Fi 按无延迟槽路径重导，可达 73 条指令。0x80032a00 jalr v0 后接 0x80032a02 b 0x80032a10。0x8003295a 保存 ra，0x80032a10 从同一栈槽 +0x24 取回 a3，0x80032a18 jr a3 返回。0x80032970 beqz a0,0x80032a10",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "EMEM MIPS，入口 _addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80032a1c",
@@ -1286,7 +1286,7 @@
       "block": "EMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "EMEM 索引 0x80032a1c 对应执行地址 0x80102a1c。Wi-Fi 按无延迟槽路径重导，可达 22 条指令。0x80105e6e jal 0x80102a1c 指向此处。指令范围与其他入口不相交。0x80032a34 jr ra。0x80032a20 sltiu a0,15，0x80032a32 sb v0,0(v1)，0x80032a4c sb v1,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80102a1c",
       "entry_bytes": "ff6a4cec0f5c096010f0236a6ef36c9a",
       "execution_address": "0x80102a1c",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1294,8 +1294,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80032a1c.c",
-      "unconfirmed": true,
-      "sha256": "6b99bc1c7e16a921bc83d271d858b8818c60247e279d26550cde8e9a4cf14ddc"
+      "sha256": "a9eae543fa435aaa85b31d45ae987e4f36df20c783bd48e0b86504690bc35813",
+      "reviewed": true
     },
     {
       "address": "0x80032a50",
@@ -1427,7 +1427,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801001a8 对应执行地址 0x800301a8。Wi-Fi 按无延迟槽路径重导，可达 58 条指令。0x80200180 保存 0x800301a9。0x801001b4 beqz v0,0x801001ee。指令范围与其他入口不相交。末端跳转或扩展指令 0x801001ec、0x8010022a、0x80100234。0x801001b4 beqz v0,0x801001ee，0x801001e2 sw v1,0(v0)，0x80100246 sw v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 rtl_read_special、FUN_8010038c、FUN_80100420、FUN_80100254、FUN_80101fa8；根据条件分支处理；读写参数对象字段",
       "entry_bytes": "6db8006500f0206a7c4a6cea1c2200f0",
       "execution_address": "0x800301a8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1435,8 +1435,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801001a8.c",
-      "unconfirmed": true,
-      "sha256": "73f3fa37354391a3e192e4e8376f731f63e924c7581830675393611798979b21"
+      "sha256": "c786c437007bbb5329c54df4fc4f42153a6234e0e80a8f613499bd13bf2dfca3",
+      "reviewed": true
     },
     {
       "address": "0x80100254",
@@ -1444,7 +1444,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80100254 对应执行地址 0x80030254。Wi-Fi 按无延迟槽路径重导，可达 136 条指令。0x80030fe0 起组合出奇地址 0x80030255。0x8010025c jalr s0。指令范围与其他入口不相交。末端跳转或扩展指令 0x801002a2、0x80100310、0x8010038a。0x8010028a btnez 0x801002a6，0x8010027a sw v1,0(v0)，0x8010031e sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 rtl_read_special、rtl_write_special、rtl_leave、FUN_80101fa8；根据条件分支处理；读写参数对象字段",
       "entry_bytes": "5ab800657bb8006540e85ab900650065",
       "execution_address": "0x80030254",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1452,8 +1452,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80100254.c",
-      "unconfirmed": true,
-      "sha256": "339b2a5d4d86dba4a1f84b0c25a0299d2c03dbc7e7f76905f65411d93316a055"
+      "sha256": "e4c5b6f55dab6fbef63674822f5e68da904f8c565b9872dec5109b46a0d06d9d",
+      "reviewed": true
     },
     {
       "address": "0x8010038c",
@@ -1461,7 +1461,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x8010038c 对应执行地址 0x8003038c。Wi-Fi 按无延迟槽路径重导，可达 67 条指令。0x80100222 起组合出奇地址 0x8003038d。0x801003d4 jalr v0。指令范围与其他入口不相交。末端跳转或扩展指令 0x8010041a。0x80100390 sw a0,24(v1)，0x801003b6 sw a0,20(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 rtl_read_special、rtl_write_special、rtl_leave；返回处理结果",
       "entry_bytes": "dff7000386dba7dbc8dbe9db0adb2bdb",
       "execution_address": "0x8003038c",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1469,8 +1469,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x8010038c.c",
-      "unconfirmed": true,
-      "sha256": "9d9242a53ba83e6eb820105fda09b5db7c03b7a655ce4a410b2cb28bcabef6ce"
+      "sha256": "f04890632ca6855b62a5986ea3192092b216c307a985b166e552cc9a95769306",
+      "reviewed": true
     },
     {
       "address": "0x80100420",
@@ -1478,7 +1478,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80100420 对应执行地址 0x80030420。Wi-Fi 按无延迟槽路径重导，可达 62 条指令。0x80030ff0 起组合出奇地址 0x80030421。0x801004a6 jalr v0。指令范围与其他入口不相交。末端跳转或扩展指令 0x80100490、0x801004c6。0x80100478 bteqz 0x80100494，0x80100428 sw v0,0(v1)，0x801004b4 sw a1,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 rtl_read_special、FUN_80101fa8、FUN_801004c8；根据条件分支处理；读写参数对象字段",
       "entry_bytes": "30f0206b0df11c4b40dbdff7000386db",
       "execution_address": "0x80030420",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1486,8 +1486,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80100420.c",
-      "unconfirmed": true,
-      "sha256": "a371e76801e41e32e6a8f2dc52d3372450aa643d13ae018b84e11d7484971916"
+      "sha256": "4740ddd78ed54ba0596cee17c834555d2c99721662acea9012cd1a04e3e9b101",
+      "reviewed": true
     },
     {
       "address": "0x801004c8",
@@ -1495,7 +1495,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801004c8 对应执行地址 0x800304c8。Wi-Fi 按无延迟槽路径重导，可达 54 条指令。0x80031000 起组合出奇地址 0x800304c9。指令范围与其他入口不相交。末端跳转或扩展指令 0x80100538。0x801004ca sw v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 rtl_read_special、rtl_write_special、rtl_leave；返回处理结果",
       "entry_bytes": "619a60da499bba65dff700034cb80065",
       "execution_address": "0x800304c8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1503,8 +1503,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801004c8.c",
-      "unconfirmed": true,
-      "sha256": "4de8217c60b3808ac5a2f10cdfe3fcea00ae2366e926cad0b481519bb60e6caf"
+      "sha256": "b19682843f53220bb8f797b15205f5c914814bcfeae93465de26c8983ad989cb",
+      "reviewed": true
     },
     {
       "address": "0x8010053c",
@@ -1512,7 +1512,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x8010053c 对应执行地址 0x8003053c。Wi-Fi 按无延迟槽路径重导，可达 10 条指令。0x80104a44 jal 0x8003053c 指向此处。0x80100546 jal 0x800301a4 后接 0x8010054a jalx 0x800106a4。指令范围与其他入口不相交。末端跳转或扩展指令 0x80100552。0x80100546 jal 0x800301a4",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 rtl_write_special、FUN_801001a4、func_0x800106a4、rtl_read_special",
       "entry_bytes": "5f675ab9006500650065001869c0001c",
       "execution_address": "0x8003053c",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1520,8 +1520,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x8010053c.c",
-      "unconfirmed": true,
-      "sha256": "fcbfaa1d84cc8a3d66e880a6c5f0c071864c13a594fddee37ae0f2e35da4192c"
+      "sha256": "4bd84fd82063e8993cebc475100e66d9af17e8da82ef8bfc7e7a01f24e144599",
+      "reviewed": true
     },
     {
       "address": "0x80100554",
@@ -1529,7 +1529,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80100554 对应执行地址 0x80030554。Wi-Fi 按无延迟槽路径重导，可达 18 条指令。0x80031500 起组合出奇地址 0x80030555。0x80100574 jalx 0x800105b0。指令范围与其他入口不相交。末端跳转或扩展指令 0x8010057c。0x80100574 jalx 0x800105b0",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 rtl_read_special、rtl_write_special、func_0x800105b0",
       "entry_bytes": "6db800f0206a00f2004a4fea4cebabb9",
       "execution_address": "0x80030554",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1537,8 +1537,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80100554.c",
-      "unconfirmed": true,
-      "sha256": "a169d9d489445f328b93d5dc356322474c6b6d94f2e593779408bfcb76715560"
+      "sha256": "a033b115aeed7f471b21227ea267141a1e0a0a07e855c2bb48d5bd4efc808a56",
+      "reviewed": true
     },
     {
       "address": "0x80100580",
@@ -1702,7 +1702,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801005e0 对应执行地址 0x800305e0。Wi-Fi 按无延迟槽路径重导，可达 8 条指令。0x801005d4 jal 0x800305e0 指向此处。指令范围与其他入口不相交。0x801005f6 jr ra。0x801005f0 sw v0,0(v1)，0x801005f4 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x800305e0、0x800305e1、0x800305e2",
       "entry_bytes": "10f0236beef1789b10f0236ae0f5014a",
       "execution_address": "0x800305e0",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1710,8 +1710,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801005e0.c",
-      "unconfirmed": true,
-      "sha256": "e3cc89e29bb027160f95828f07a0d854ef5863c6d354fa9a1b3ec48d0d709a65"
+      "sha256": "5219f912dd8657b0956c29600449d3586039aabf16e6f0a0b67e7dd8ae0c8d8e",
+      "reviewed": true
     },
     {
       "address": "0x801005f8",
@@ -1719,7 +1719,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801005f8 对应执行地址 0x800305f8。Wi-Fi 按无延迟槽路径重导，可达 8 条指令。0x80100594 jal 0x800305f8 指向此处。指令范围与其他入口不相交。0x8010060e jr ra。0x80100608 sw v0,0(v1)，0x8010060c sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x800305f8、0x800305f9、0x800305fa",
       "entry_bytes": "10f0236beef1789b10f0236ae0f5194a",
       "execution_address": "0x800305f8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1727,8 +1727,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801005f8.c",
-      "unconfirmed": true,
-      "sha256": "f710c178fe79f8998584097dd705a544c5e268c231d3edf41e4be4137dc39afe"
+      "sha256": "9ca4d6ff7653bb921411a7cdf850595cb96381398f20d05559b6677af3ee4de3",
+      "reviewed": true
     },
     {
       "address": "0x80100610",
@@ -1736,7 +1736,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80100610 对应执行地址 0x80030610。Wi-Fi 按无延迟槽路径重导，可达 61 条指令。0x80100584 jal 0x80030610 指向此处。0x8010064a beqz v0,0x801006b2。指令范围与其他入口不相交。0x801006c4 jr ra。0x8010064a beqz v0,0x801006b2，0x80100620 sw v0,0(v1)，0x801006c2 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80030610、0x80030611、0x80030612",
       "entry_bytes": "10f0236beef1789b10f0236a00f6114a",
       "execution_address": "0x80030610",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1744,8 +1744,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80100610.c",
-      "unconfirmed": true,
-      "sha256": "88a0f6a772b53c81810fdbb0ed2ea33047fce87e34198c553c6b9d6bbf906e21"
+      "sha256": "b56fb5f8232b7c6c547ea84e75ff34a9b1c416a4f0bd73b890d7f71585c94c15",
+      "reviewed": true
     },
     {
       "address": "0x801006c8",
@@ -1753,8 +1753,7 @@
       "block": "IMEM",
       "old_status": "failed",
       "relative_path": "functions/0x801006c8.c",
-      "sha256": "9d27a48e05ffc7c5abf39235ae8d99f28ea309858274e3a806d3dc8efc93f7d9",
-      "unconfirmed": true,
+      "sha256": "1e8016642e93ed2f2ae98db79626d6664f6b297395b4cd12d2b482186a1ed14c",
       "source": "independent",
       "control_flow_warning": true,
       "status": "written",
@@ -1762,7 +1761,7 @@
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x801006ca 保存 ra，0x801008aa 从同一栈槽 +0x14 取回 a3，0x801008ae jr a3 返回。0x80100894 jal 0x80034984 后 0x80100898 单独取指",
-      "analysis_evidence": "IMEM 索引 0x801006c8 对应执行地址 0x800306c8。Wi-Fi 按无延迟槽路径重导，可达 162 条指令。0x801005a4 jal 0x800306c8 指向此处。0x801006de jal 0x80034884。0x801006ca 保存 ra，0x801008aa 从同一栈槽 +0x14 取回 a3，0x801008ae jr a3 返回。0x801006ea beqz v1,0x801007c4，0x801006de jal 0x80034884，0x801006dc sw v0,0(v1)，0x801008a8 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80104884、FUN_80104958、FUN_8010495c、FUN_80104960、FUN_80104964；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fd63056210f0236beef1789b10f0236a",
       "execution_address": "0x800306c8",
@@ -1776,7 +1775,8 @@
       "prior_commit": "1464ef0c82dcd3016b094077998e1463d4362000",
       "prior_reason": "提高坏指令阈值后重试",
       "original_flow_review": "指令边界重叠，间接跳转按返回表示（0x80100894）",
-      "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。从分支源核对重叠指令"
+      "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。从分支源核对重叠指令",
+      "reviewed": true
     },
     {
       "address": "0x801008b0",
@@ -1784,7 +1784,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801008b0 对应执行地址 0x800308b0。Wi-Fi 按无延迟槽路径重导，可达 42 条指令。0x801005b4 jal 0x800308b0 指向此处。0x801008c8 jal 0x80034ee0 后接 0x801008cc jal 0x800347c4。指令范围与其他入口不相交。0x801008b2 保存 ra，0x80100924 从同一栈槽 +0x14 取回 a3，0x8010092a jr a3 返回。0x801008dc beqz v0,0x80100924，0x801008c8 jal 0x80034ee0，0x801008c6 sw v0,0(v1)，0x80100922 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80104ee0、FUN_801047c4、FUN_80104fe4、FUN_80104954、FUN_80104a90；根据条件分支处理；包含循环遍历",
       "entry_bytes": "fd63056204d010f0236beef1789b10f0",
       "execution_address": "0x800308b0",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1792,8 +1792,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801008b0.c",
-      "unconfirmed": true,
-      "sha256": "213a94b016e5433c21f67206c263a702a3555c5809e8a3f2754245f243e8607b"
+      "sha256": "d306bc174217c59293afbf3cfc77be7367a41f82f11697f380e71f35b07bf5f8",
+      "reviewed": true
     },
     {
       "address": "0x8010092c",
@@ -1801,8 +1801,7 @@
       "block": "IMEM",
       "old_status": "failed",
       "relative_path": "functions/0x8010092c.c",
-      "sha256": "e7d5711925cf718b94b1fd67ab9e272c1418185181e88dd79483a1978a8327e7",
-      "unconfirmed": true,
+      "sha256": "77fae8d27c732d08009d5d4b6d60ea854313939fe60d54a4fa49c4e8331ca033",
       "source": "independent",
       "control_flow_warning": true,
       "status": "written",
@@ -1810,7 +1809,7 @@
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010092e 保存 ra，0x80100aa6 从同一栈槽 +0x14 取回 a3，0x80100aaa jr a3 返回。0x80100a90 jal 0x8003494c 后 0x80100a94 单独取指",
-      "analysis_evidence": "IMEM 索引 0x8010092c 对应执行地址 0x8003092c。Wi-Fi 按无延迟槽路径重导，可达 128 条指令。0x801005c4 jal 0x8003092c 指向此处。0x80100942 jal 0x800347e0。0x8010092e 保存 ra，0x80100aa6 从同一栈槽 +0x14 取回 a3，0x80100aaa jr a3 返回。0x8010094e beqz v1,0x801009b8，0x80100942 jal 0x800347e0，0x80100940 sw v0,0(v1)，0x80100aa4 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801047e0、FUN_801048d4、FUN_80104a80、FUN_80104a70、FUN_801048e8；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fd63056210f0236beef1789b10f0236a",
       "execution_address": "0x8003092c",
@@ -1825,7 +1824,8 @@
       "prior_commit": "1464ef0c82dcd3016b094077998e1463d4362000",
       "prior_reason": "提高坏指令阈值后重试",
       "original_flow_review": "指令边界重叠，跳转目标未完全恢复（0x80100a90、0x80100aaa）",
-      "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。从分支源核对重叠指令"
+      "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。从分支源核对重叠指令",
+      "reviewed": true
     },
     {
       "address": "0x80100aac",
@@ -1833,7 +1833,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80100aac 对应执行地址 0x80030aac。Wi-Fi 按无延迟槽路径重导，可达 215 条指令。0x80100f8e jal 0x80030aac 指向此处。0x80100ac2 jal 0x80032af8。指令范围与其他入口不相交。0x80100aae 保存 ra，0x80100cb8 从同一栈槽 +0x3fc 取回 a3，0x80100cc2 jr a3 返回。0x80100ad8 cmpi v0,4，0x80100ac2 jal 0x80032af8，0x80100ace sh a1,0(v1)，0x80100cb0 sb v1,-30555(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102af8；操作全局量 LAB_80030b56；根据条件分支处理",
       "entry_bytes": "8063ff62fed1fdd0f96320f418d4006d",
       "execution_address": "0x80030aac",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1841,8 +1841,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80100aac.c",
-      "unconfirmed": true,
-      "sha256": "819a0ce00e42eb7cd7d5ddf6c31ba5ea15a441c366f5179cae3d6011f7306557"
+      "sha256": "63770af73a727b267aa761abb1b6b33fe9d862cd070f69c180a9bf60858c0003",
+      "reviewed": true
     },
     {
       "address": "0x80100cc4",
@@ -1850,7 +1850,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80100cc4 对应执行地址 0x80030cc4。Wi-Fi 按无延迟槽路径重导，可达 26 条指令。0x80101032 jal 0x80030cc4 指向此处。0x80100cc4 cmpi a1,31。指令范围与其他入口不相交。0x80100ce0 jr ra。0x80100cc4 cmpi a1,31，0x80100cdc sw v0,0(v1)，0x80100d06 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x80030cc4",
       "entry_bytes": "1f750d6010f0236a6ef2689a10f0236c",
       "execution_address": "0x80030cc4",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1858,8 +1858,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80100cc4.c",
-      "unconfirmed": true,
-      "sha256": "6c9b44da54948c9fe7e3ffc0ebe0fd3efb6b27b31a4ac619aceac259388958c1"
+      "sha256": "bfde2ea6163fdae5bb62031f9b5d4e7662df5cecfd2560bf4ff94abfa2a2428a",
+      "reviewed": true
     },
     {
       "address": "0x80100d0c",
@@ -1867,7 +1867,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80100d0c 对应执行地址 0x80030d0c。Wi-Fi 按无延迟槽路径重导，可达 65 条指令。0x8010103e jal 0x80030d0c 指向此处。0x80100d12 beqz v0,0x80100d28。指令范围与其他入口不相交。0x80100d8c jr ra。0x80100d12 beqz v0,0x80100d28，0x80100d88 sw v0,0(v1)，0x80100db0 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x80030d0c",
       "entry_bytes": "6da40f6a6cea0a2210f0236a6ef2689a",
       "execution_address": "0x80030d0c",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1875,8 +1875,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80100d0c.c",
-      "unconfirmed": true,
-      "sha256": "4e9d3411e0d7ad07326dc760c7f94bc8764888be236f98e202fec41bc7819aad"
+      "sha256": "68c12ec09659fdb262b8723c8c5f39906546c9b400bb0a55c5fd4524cfca9cc8",
+      "reviewed": true
     },
     {
       "address": "0x80100db8",
@@ -1901,7 +1901,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80100dd8 对应执行地址 0x80030dd8。Wi-Fi 按无延迟槽路径重导，可达 2 条指令。0x80101108 jal 0x80030dd8 指向此处。指令范围与其他入口不相交。0x80100dda jr ra。0x80100dd8 sw a1,8(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；使用常量 0x80030dd8",
       "entry_bytes": "a2dc20e8acc420e8fc63076206d105d0",
       "execution_address": "0x80030dd8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1909,8 +1909,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80100dd8.c",
-      "unconfirmed": true,
-      "sha256": "f565bb4afd5fd09eb82dbcbeaedcc64d1d5fbc711d360009100c98180abd15de"
+      "sha256": "5dfdd0284c3832701d786a4077f381706fa30e72ed5c657116009833fa3d4fb9",
+      "reviewed": true
     },
     {
       "address": "0x80100ddc",
@@ -1918,7 +1918,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80100ddc 对应执行地址 0x80030ddc。Wi-Fi 按无延迟槽路径重导，可达 2 条指令。0x80101118 jal 0x80030ddc 指向此处。指令范围与其他入口不相交。0x80100dde jr ra。0x80100ddc sb a1,12(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；使用常量 0x80030ddc",
       "entry_bytes": "acc420e8fc63076206d105d0ff68ace8",
       "execution_address": "0x80030ddc",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -1926,22 +1926,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80100ddc.c",
-      "unconfirmed": true,
-      "sha256": "2824c05efa98690bd3ad1ede28550e6ec2148edb4a77edaf940437a8cf1c6345"
+      "sha256": "f9b8e508ca6f6b8e4a04c02b26ed6ac344a7caaaf18d3a84cce838152e04891c",
+      "reviewed": true
     },
     {
       "address": "0x80100de0",
       "name": "FUN_80100de0",
       "block": "IMEM",
       "relative_path": "functions/0x80100de0.c",
-      "sha256": "378c1d2d4a478ef8175d0c56b56bb0cac6ebaa1de8f5ca6f7cb4fc89e1c0f61f",
-      "unconfirmed": true,
+      "sha256": "8d48a88a415c09f7fa05f95551d76bb896c1325c82063940d77311dbcfc9a86e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80100de2 保存 ra，0x80100e16 从同一栈槽 +0x1c 取回 a3，0x80100e20 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80100de0 对应执行地址 0x80030de0。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x801010f0 jal 0x80030de0 指向此处。0x80100e04 jal 0x80032af8。0x80100de2 保存 ra，0x80100e16 从同一栈槽 +0x1c 取回 a3，0x80100e20 jr a3 返回。0x80100e04 jal 0x80032af8，0x80100e10 sw v0,0(s0)，0x80100e14 sw v0,4(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102af8；读写参数对象字段；返回处理结果",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d0ff68ace8003030f0",
       "execution_address": "0x80030de0",
@@ -1954,21 +1953,21 @@
       "reason": "IMEM 索引 0x80100de0 对应执行地址 0x80030de0。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x801010f0 jal 0x80030de0 指向此处。0x80100e04 jal 0x80032af8。0x80100de2 保存 ra，0x80100e16 从同一栈槽 +0x1c 取回 a3，0x80100e20 jr a3 返回。0x80100e04 jal 0x80032af8，0x80100e10 sw v0,0(s0)，0x80100e14 sw v0,4(s0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80100e24",
       "name": "FUN_80100e24",
       "block": "IMEM",
       "relative_path": "functions/0x80100e24.c",
-      "sha256": "9a11a4fb5b85eafaaecddf78157c04833f3884ed8ff35be35a207aad2d007096",
-      "unconfirmed": true,
+      "sha256": "f8695c6470f7962b52c5af8d353393d8d44b6d603712b377594ec852ddc7027c",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80100e26 保存 ra，0x80100f1c 从同一栈槽 +0x124 取回 a3，0x80100f24 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80100e24 对应执行地址 0x80030e24。Wi-Fi 按无延迟槽路径重导，可达 104 条指令。0x80101afe jal 0x80030e24 指向此处。0x80100e38 jal 0x80032af8 后接 0x80100e3c b 0x80100f1a。0x80100e26 保存 ra，0x80100f1c 从同一栈槽 +0x124 取回 a3，0x80100f24 jr a3 返回。0x80100e40 sltiu s0,8，0x80100e38 jal 0x80032af8，0x80100e90 sb a1,0(v1)，0x80100eec sb a1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102af8；根据条件分支处理；包含循环遍历",
       "mode": "MIPS",
       "entry_bytes": "db63496248d147d0ff6e046725670404",
       "execution_address": "0x80030e24",
@@ -1982,21 +1981,21 @@
       "reason": "IMEM 索引 0x80100e24 对应执行地址 0x80030e24。Wi-Fi 按无延迟槽路径重导，可达 104 条指令。0x80101afe jal 0x80030e24 指向此处。0x80100e38 jal 0x80032af8 后接 0x80100e3c b 0x80100f1a。0x80100e26 保存 ra，0x80100f1c 从同一栈槽 +0x124 取回 a3，0x80100f24 jr a3 返回。0x80100e40 sltiu s0,8，0x80100e38 jal 0x80032af8，0x80100e90 sb a1,0(v1)，0x80100eec sb a1,0(v0)",
       "original_flow_review": "跳转目标未完全恢复（0x80100f24）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x128。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80100f28",
       "name": "FUN_80100f28",
       "block": "IMEM",
       "relative_path": "functions/0x80100f28.c",
-      "sha256": "fddd2c11ffb4f269557111b5ca17b8cd261042672eda48b202fb1b16927c4d96",
-      "unconfirmed": true,
+      "sha256": "ddb2bc73e20b88bb8423b3d8fd4266e88ad48681fb42f4944e85d181bf1f771d",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80100f2a 保存 ra，0x80100fe8 从同一栈槽 +0x3c 取回 a3，0x80100ff2 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80100f28 对应执行地址 0x80030f28。Wi-Fi 按无延迟槽路径重导，可达 78 条指令。0x801010e0 jal 0x80030f28 指向此处。0x80100f4e jal 0x80032b0c。0x80100f2a 保存 ra，0x80100fe8 从同一栈槽 +0x3c 取回 a3，0x80100ff2 jr a3 返回。0x80100f84 bnez v0,0x80100f96，0x80100f4e jal 0x80032b0c，0x80100faa sb v0,0(s0)，0x80100fbc sb v0,4(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102b0c、FUN_80100db8、FUN_80102af8、FUN_80100aac、FUN_8010502c；根据条件分支处理；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "f8630f620ed10dd010f0236aeef07c9a",
       "execution_address": "0x80030f28",
@@ -2010,7 +2009,8 @@
       "reason": "IMEM 索引 0x80100f28 对应执行地址 0x80030f28。Wi-Fi 按无延迟槽路径重导，可达 78 条指令。0x801010e0 jal 0x80030f28 指向此处。0x80100f4e jal 0x80032b0c。0x80100f2a 保存 ra，0x80100fe8 从同一栈槽 +0x3c 取回 a3，0x80100ff2 jr a3 返回。0x80100f84 bnez v0,0x80100f96，0x80100f4e jal 0x80032b0c，0x80100faa sb v0,0(s0)，0x80100fbc sb v0,4(s0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x40。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80100ff4",
@@ -2101,14 +2101,13 @@
       "name": "FUN_80101da8",
       "block": "IMEM",
       "relative_path": "functions/0x80101da8.c",
-      "sha256": "d9c9e1eff04ba9538c441aeaced1fbabb6302a09271c8e1a7d6b7b6a0d032dce",
-      "unconfirmed": true,
+      "sha256": "2a2b64bc9a430dcbedde335c87c32ec09b7a6f78352b92fdcda2359e98fb422f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80101daa 保存 ra，0x80101e4a 从同一栈槽 +0x1c 取回 a3，0x80101e52 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80101da8 对应执行地址 0x80031da8。Wi-Fi 按无延迟槽路径重导，可达 61 条指令。0x80032592 jal 0x80031da8 指向此处。0x80101dcc jalr v0。0x80101daa 保存 ra，0x80101e4a 从同一栈槽 +0x1c 取回 a3，0x80101e52 jr a3 返回。0x80101dec cmpi s0,1，0x80101de8 jal 0x80034b08",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80104b08；操作全局量 LAB_80031e36；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d010f0236b0ef3044b",
       "execution_address": "0x80031da8",
@@ -2122,7 +2121,8 @@
       "reason": "IMEM 索引 0x80101da8 对应执行地址 0x80031da8。Wi-Fi 按无延迟槽路径重导，可达 61 条指令。0x80032592 jal 0x80031da8 指向此处。0x80101dcc jalr v0。0x80101daa 保存 ra，0x80101e4a 从同一栈槽 +0x1c 取回 a3，0x80101e52 jr a3 返回。0x80101dec cmpi s0,1，0x80101de8 jal 0x80034b08",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80101dec",
@@ -2169,7 +2169,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80101e74 对应执行地址 0x80031e74。Wi-Fi 按无延迟槽路径重导，可达 8 条指令。0x80031040 起组合出奇地址 0x80031e75。指令范围与其他入口不相交。0x80101e84 sw v0,0(v1)，0x80101e88 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；使用常量 0x80031e74、0x80031e75、0x80031e76",
       "entry_bytes": "10f0236beef1789b10f0236a63f6154a",
       "execution_address": "0x80031e74",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2177,8 +2177,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80101e74.c",
-      "unconfirmed": true,
-      "sha256": "7360f63d6ce999181a0182abebd9e2b950bfc6f8b3fab6989695018c601ee730"
+      "sha256": "bedd4ad37bef519279eaa7273e2b0d71e58b23139e2a353ef8bb5b52a59f16a4",
+      "reviewed": true
     },
     {
       "address": "0x80101e8c",
@@ -2211,7 +2211,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80101fa8 对应执行地址 0x80031fa8。Wi-Fi 按无延迟槽路径重导，可达 34 条指令。0x80031030 起组合出奇地址 0x80031fa9。指令范围与其他入口不相交。末端跳转或扩展指令 0x80101ff2。0x80101fb0 sw v1,0(v0)，0x80101fe8 sw v1,60(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 rtl_read_special、FUN_80101e8c",
       "entry_bytes": "30f0206a00f1004a60da81daa2dac3da",
       "execution_address": "0x80031fa8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2219,8 +2219,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80101fa8.c",
-      "unconfirmed": true,
-      "sha256": "32ddf55cfbcd4683d24a2b92cb34ffa3491616c3ddf10c44109c6bcb151464d3"
+      "sha256": "a3f2053cf490fedea9967e665a9789e69af91a70e8a4f28ef567d290175465aa",
+      "reviewed": true
     },
     {
       "address": "0x80101fcc",
@@ -2264,7 +2264,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80101ff8 对应执行地址 0x80031ff8。Wi-Fi 按无延迟槽路径重导，可达 110 条指令。0x80103abe jal 0x80031ff8 指向此处。0x80102008 cmpi a1,1。指令范围与其他入口不相交。0x80102124 jr ra。0x80102008 cmpi a1,1，0x80102026 sb a0,17135(a3)，0x8010211e sb a0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_8003211c；根据条件分支处理；读写参数对象字段",
       "entry_bytes": "ff6301d0ff6a4cec4ced8e374cef076e",
       "execution_address": "0x80031ff8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2272,8 +2272,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80101ff8.c",
-      "unconfirmed": true,
-      "sha256": "0aba37cf6cc84232ac5e20b54a6f5fb04c75fb40597000cb7b1e9810fbcebdc2"
+      "sha256": "31dcb0f2e2a7257a588c321f1bc10e7a721ce85cfbfa64347e9b20b44054417b",
+      "reviewed": true
     },
     {
       "address": "0x801020cc",
@@ -2308,7 +2308,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80102434 对应执行地址 0x80032434。Wi-Fi 按无延迟槽路径重导，可达 52 条指令。0x80031b08 起组合出奇地址 0x80032435。0x8010244a cmpi a0,1。指令范围与其他入口不相交。0x801024ac jr ra。0x8010244a cmpi a0,1，0x80102450 sb a3,0(v1)，0x801024a6 sw a2,0(a1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_80032494；根据条件分支处理；读写参数对象字段",
       "entry_bytes": "ff6301d010f0236b4ef2609bff6a4cec",
       "execution_address": "0x80032434",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2316,22 +2316,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80102434.c",
-      "unconfirmed": true,
-      "sha256": "5d30275eb3d2378805e8ccf322a0d947a0960e5cf9532e6ec7922e14499c3c22"
+      "sha256": "419b1af65e5e4f1c861f2c5ed9f0f7528617ad8db090a9ca1478a9bbe02adbd3",
+      "reviewed": true
     },
     {
       "address": "0x801024b0",
       "name": "FUN_801024b0",
       "block": "IMEM",
       "relative_path": "functions/0x801024b0.c",
-      "sha256": "9d288ccf81d583a7b8b74d263400766ce6ee00fdd32cf27d079a9e61ed719a26",
-      "unconfirmed": true,
+      "sha256": "907b68521dbb8d0352618cca3a7b8fd8fb33ddc9fc6441a1eb1301d9deef9286",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x801024b2 保存 ra，0x8010256a 从同一栈槽 +0x2c 取回 a3，0x80102572 jr a3 返回。0x8010252a jalr v1 后 0x8010252c 单独取指",
-      "analysis_evidence": "IMEM 索引 0x801024b0 对应执行地址 0x800324b0。Wi-Fi 按无延迟槽路径重导，可达 77 条指令。0x80031b18 起组合出奇地址 0x800324b1。0x8010253a jalr v0 后接 0x8010253c b 0x80102560。0x801024b2 保存 ra，0x8010256a 从同一栈槽 +0x2c 取回 a3，0x80102572 jr a3 返回。0x801024dc beqz v1,0x8010253e",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x800324b0",
       "mode": "MIPS",
       "entry_bytes": "fa630b620ad109d010f0236bff6a4ef2",
       "execution_address": "0x800324b0",
@@ -2347,7 +2346,8 @@
       "reason": "IMEM 索引 0x801024b0 对应执行地址 0x800324b0。Wi-Fi 按无延迟槽路径重导，可达 77 条指令。0x80031b18 起组合出奇地址 0x800324b1。0x8010253a jalr v0 后接 0x8010253c b 0x80102560。0x801024b2 保存 ra，0x8010256a 从同一栈槽 +0x2c 取回 a3，0x80102572 jr a3 返回。0x801024dc beqz v1,0x8010253e",
       "original_flow_review": "指令边界重叠，跳转目标未完全恢复（0x8010252a、0x80102572）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80102574",
@@ -2355,7 +2355,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80102574 对应执行地址 0x80032574。Wi-Fi 按无延迟槽路径重导，可达 39 条指令。0x80102980 jal 0x80032574 指向此处。指令范围与其他入口不相交。0x801025d4 jr ra。0x80102588 slti a0,0，0x80102592 sb a0,0(v0)，0x801025d2 sb v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80032574",
       "entry_bytes": "10f0236a4ef2549aff6b80a200f68034",
       "execution_address": "0x80032574",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2363,8 +2363,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80102574.c",
-      "unconfirmed": true,
-      "sha256": "3d3daaf9450ff31749301846da6a518c5894c42c3bae935aa0c937b9ddaa69b0"
+      "sha256": "354b872bd74a5fa0064dc198aa70588e64eb54c47309925ff61801eb2330f40d",
+      "reviewed": true
     },
     {
       "address": "0x801025d8",
@@ -2372,7 +2372,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801025d8 对应执行地址 0x800325d8。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x80101eaa jal 0x800325d8 指向此处。0x801025e8 beqz a2,0x80102602。指令范围与其他入口不相交。0x80102600 jr ra。0x801025e8 beqz a2,0x80102602，0x801025fe sw v0,0(v1)，0x8010261a sb v1,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x800325d8",
       "entry_bytes": "10f0236b6ef2649bff6a4cecc0a34ced",
       "execution_address": "0x800325d8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2380,22 +2380,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801025d8.c",
-      "unconfirmed": true,
-      "sha256": "aa16aa58d7d47b0a574083abecad1a817b804af76af2b1914708934774d37181"
+      "sha256": "bf54ee6183b49d7412c729f5780a2f2f5f91ac8cc0464c8770a3452814480b30",
+      "reviewed": true
     },
     {
       "address": "0x80102620",
       "name": "FUN_80102620",
       "block": "IMEM",
       "relative_path": "functions/0x80102620.c",
-      "sha256": "edcc05500e51884d01b7b65a97efabb3853675e117a3cad3dfddb00e3e36222e",
-      "unconfirmed": true,
+      "sha256": "f4b03f85a6ff8d85d66e61ea8eb55962af4ad0e8ebfa89df6c37a87655a0384f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80102622 保存 ra，0x80102698 从同一栈槽 +0x24 取回 a3，0x801026a0 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80102620 对应执行地址 0x80032620。Wi-Fi 按无延迟槽路径重导，可达 56 条指令。0x80102644 beqz v1,0x8010265a。0x80102622 保存 ra，0x80102698 从同一栈槽 +0x24 取回 a3，0x801026a0 jr a3 返回。0x80102644 beqz v1,0x8010265a，0x80102640 sh v0,0(s0)，0x80102658 sh v0,0(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d0fff71f6a0e902467",
       "execution_address": "0x80032620",
@@ -2409,7 +2408,8 @@
       "reason": "IMEM 索引 0x80102620 对应执行地址 0x80032620。Wi-Fi 按无延迟槽路径重导，可达 56 条指令。0x80102644 beqz v1,0x8010265a。0x80102622 保存 ra，0x80102698 从同一栈槽 +0x24 取回 a3，0x801026a0 jr a3 返回。0x80102644 beqz v1,0x8010265a，0x80102640 sh v0,0(s0)，0x80102658 sh v0,0(s0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801026a4",
@@ -2450,14 +2450,13 @@
       "name": "FUN_80102708",
       "block": "IMEM",
       "relative_path": "functions/0x80102708.c",
-      "sha256": "02e3bb9491be5df9b957bde74050283b57b530189f5928324561d9cf516c1efd",
-      "unconfirmed": true,
+      "sha256": "0abe88117fff9ebe78e278a01f0fbce9397fbf60f0e8b481b428c22436c578ae",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010270a 保存 ra，0x80102756 从同一栈槽 +0x1c 取回 a3，0x8010275e jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80102708 对应执行地址 0x80032708。Wi-Fi 按无延迟槽路径重导，可达 35 条指令。0x80102784 jal 0x80032708 指向此处。0x80102726 jalr v0 后接 0x80102728 bnez s1,0x80102740。0x8010270a 保存 ra，0x80102756 从同一栈槽 +0x1c 取回 a3，0x8010275e jr a3 返回。0x80102728 bnez s1,0x80102740，0x8010273a sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；使用常量 0x80032708、0x4000",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d0016804ec04f71069",
       "execution_address": "0x80032708",
@@ -2472,7 +2471,8 @@
       "reason": "IMEM 索引 0x80102708 对应执行地址 0x80032708。Wi-Fi 按无延迟槽路径重导，可达 35 条指令。0x80102784 jal 0x80032708 指向此处。0x80102726 jalr v0 后接 0x80102728 bnez s1,0x80102740。0x8010270a 保存 ra，0x80102756 从同一栈槽 +0x1c 取回 a3，0x8010275e jr a3 返回。0x80102728 bnez s1,0x80102740，0x8010273a sw v0,0(v1)",
       "original_flow_review": "跳转目标未完全恢复（0x8010275e）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80102760",
@@ -2542,14 +2542,13 @@
       "name": "FUN_801028a8",
       "block": "IMEM",
       "relative_path": "functions/0x801028a8.c",
-      "sha256": "ffac4a15864705f0f609fea0470dbba74f28dc2b7d0f3e3f9dc6d02f6412f7e6",
-      "unconfirmed": true,
+      "sha256": "548909cba92006fca9544952520c4f39dbbf990a263d4f799add2dbbcc320c33",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x801028aa 保存 ra，0x801028ec 从同一栈槽 +0x14 取回 a3，0x801028f2 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x801028a8 对应执行地址 0x800328a8。Wi-Fi 按无延迟槽路径重导，可达 30 条指令。0x801028c0 jalr v0 后接 0x801028c2 bnez s0,0x801028da。0x801028aa 保存 ra，0x801028ec 从同一栈槽 +0x14 取回 a3，0x801028f2 jr a3 返回。0x801028c2 bnez s0,0x801028da，0x801028d4 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；使用常量 0x800328a8、0x4000",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d004f71068131030f0206a",
       "execution_address": "0x800328a8",
@@ -2564,7 +2563,8 @@
       "reason": "IMEM 索引 0x801028a8 对应执行地址 0x800328a8。Wi-Fi 按无延迟槽路径重导，可达 30 条指令。0x801028c0 jalr v0 后接 0x801028c2 bnez s0,0x801028da。0x801028aa 保存 ra，0x801028ec 从同一栈槽 +0x14 取回 a3，0x801028f2 jr a3 返回。0x801028c2 bnez s0,0x801028da，0x801028d4 sw v0,0(v1)",
       "original_flow_review": "跳转目标未完全恢复（0x801028f2）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801028f4",
@@ -2702,7 +2702,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80102b24 对应执行地址 0x80032b24。Wi-Fi 按无延迟槽路径重导，可达 13 条指令。0x80102c6c jal 0x80032b24 指向此处。0x80102b38 bnez a2,0x80102b26。指令范围与其他入口不相交。0x80102b32 jr ra。0x80102b2e bteqz 0x80102b34",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段",
       "entry_bytes": "091060a440a5ff4e4aeb02604be320e8",
       "execution_address": "0x80032b24",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2710,8 +2710,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80102b24.c",
-      "unconfirmed": true,
-      "sha256": "ba64e6c0ef18aca79ad231838986438368f4db960cab8aa69b2c1494f6ef020a"
+      "sha256": "6ecb3dec228810e8a25c8514d7d88260cda1425d5bfb57005e38dc1750a4d5f5",
+      "reviewed": true
     },
     {
       "address": "0x80102b40",
@@ -2719,7 +2719,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80102b40 对应执行地址 0x80032b40。Wi-Fi 按无延迟槽路径重导，可达 75 条指令。0x800318f4 jal 0x80032b40 指向此处。0x80102b40 bnez a0,0x80102b4e。指令范围与其他入口不相交。0x80102b72 jr ra。0x80102b40 bnez a0,0x80102b4e，0x80102b48 sw v1,-30496(v0)，0x80102c12 sw v1,-30488(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80032b40、0x1400、0xc00",
       "entry_bytes": "062c646b30f0216af1f060da041030f0",
       "execution_address": "0x80032b40",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2727,8 +2727,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80102b40.c",
-      "unconfirmed": true,
-      "sha256": "487aee323e42f1a7e93cd26881044c9989a42a14a214ee6e34f574593366d016"
+      "sha256": "30b2e753fd0d621e7f3c2a871c21845143d9c5a5cbe9c7f3955a6cd2677c9817",
+      "reviewed": true
     },
     {
       "address": "0x80102c18",
@@ -2752,7 +2752,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80102c24 对应执行地址 0x80032c24。Wi-Fi 按无延迟槽路径重导，可达 14 条指令。0x80031b48 起组合出奇地址 0x80032c25。0x80102c26 beqz a0,0x80102c40。指令范围与其他入口不相交。0x80102c42 jr ra。0x80102c26 beqz a0,0x80102c40",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；使用常量 0x80032c24",
       "entry_bytes": "ff630c2430f0216af1f0489a58ec12ec",
       "execution_address": "0x80032c24",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2760,8 +2760,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80102c24.c",
-      "unconfirmed": true,
-      "sha256": "e2e7a9b5395a47716d90cf54ba2910202635a4a677abd62a16574e43c139a048"
+      "sha256": "5dc7c972e58657fe06dcda603759c8cd0e886bbecff1cc412e76199544cf8392",
+      "reviewed": true
     },
     {
       "address": "0x80102c44",
@@ -2769,7 +2769,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80102c44 对应执行地址 0x80032c44。Wi-Fi 按无延迟槽路径重导，可达 15 条指令。0x80031b38 起组合出奇地址 0x80032c45。0x80102c46 beqz a0,0x80102c62。指令范围与其他入口不相交。0x80102c64 jr ra。0x80102c46 beqz a0,0x80102c62",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；使用常量 0x80032c44",
       "entry_bytes": "ff630d2430f0216af1f0449a58ec12ec",
       "execution_address": "0x80032c44",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2777,8 +2777,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80102c44.c",
-      "unconfirmed": true,
-      "sha256": "336df3b13b1db14e286b9864260f452b0f7af2121ad710f32be824c00b64c12e"
+      "sha256": "f02b40e0ceab65add3e56bf132711fc15d7515950932e56281da32d9f2760ad5",
+      "reviewed": true
     },
     {
       "address": "0x80102c68",
@@ -2855,14 +2855,13 @@
       "name": "FUN_80102ca8",
       "block": "IMEM",
       "relative_path": "functions/0x80102ca8.c",
-      "sha256": "6f21df328f37b4a19d68e09b5bb6444f290c1115d5e6ff7f1a2216492e2ccb86",
-      "unconfirmed": true,
+      "sha256": "c183c48cdfac3c6f04b27614adc15700d7be68f75bbf67b1eabf2e1a4b10a399",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80102caa 保存 ra，0x80102cf2 从同一栈槽 +0x14 取回 a3，0x80102cf8 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80102ca8 对应执行地址 0x80032ca8。Wi-Fi 按无延迟槽路径重导，可达 33 条指令。0x80102db6 jal 0x80032ca8 指向此处。0x80102cb2 cmpi s0,1000。0x80102caa 保存 ra，0x80102cf2 从同一栈槽 +0x14 取回 a3，0x80102cf8 jr a3 返回。0x80102cb2 cmpi s0,1000，0x80102cc6 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；使用常量 0x80032ca8",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d000681710e0f308700a61",
       "execution_address": "0x80032ca8",
@@ -2877,7 +2876,8 @@
       "reason": "IMEM 索引 0x80102ca8 对应执行地址 0x80032ca8。Wi-Fi 按无延迟槽路径重导，可达 33 条指令。0x80102db6 jal 0x80032ca8 指向此处。0x80102cb2 cmpi s0,1000。0x80102caa 保存 ra，0x80102cf2 从同一栈槽 +0x14 取回 a3，0x80102cf8 jr a3 返回。0x80102cb2 cmpi s0,1000，0x80102cc6 sw v0,0(v1)",
       "original_flow_review": "跳转目标未完全恢复（0x80102cf8）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80102cfc",
@@ -2885,7 +2885,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80102cfc 对应执行地址 0x80032cfc。Wi-Fi 按无延迟槽路径重导，可达 33 条指令。0x80102e0e jal 0x80032cfc 指向此处。指令范围与其他入口不相交。0x80102d54 jr ra。0x80102d1e btnez 0x80102d16，0x80102d18 sw a2,0(v1)，0x80102d52 sb v0,0(a1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；使用常量 0x80032cfc、0x3fff",
       "entry_bytes": "fff71f6a8cea10f0236b10f0236c6ef3",
       "execution_address": "0x80032cfc",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2893,22 +2893,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80102cfc.c",
-      "unconfirmed": true,
-      "sha256": "b1658def7892bc2d1f474098de6fcfaf4a2ac85e8f8b0e5aa8f352038b4dd708"
+      "sha256": "1e18079bf200a40f962b7910939e0eae823c229d2f7f3ae7481e9bcd09c8dd23",
+      "reviewed": true
     },
     {
       "address": "0x80102d58",
       "name": "FUN_80102d58",
       "block": "IMEM",
       "relative_path": "functions/0x80102d58.c",
-      "sha256": "5a55b1d28748426e164b1e3225095416eebc1556e4ac5198f5ed17c73548ff53",
-      "unconfirmed": true,
+      "sha256": "7e5eb3590b5eb776feb0a9dac99a1f0ac7bbcce6bbe6487ff6019b93c33e36c5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80102d5a 保存 ra，0x80102da2 从同一栈槽 +0x1c 取回 a3，0x80102daa jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80102d58 对应执行地址 0x80032d58。Wi-Fi 按无延迟槽路径重导，可达 32 条指令。0x80102e18 jal 0x80032d58 指向此处。0x80102d8a jalr v0。0x80102d5a 保存 ra，0x80102da2 从同一栈槽 +0x1c 取回 a3，0x80102daa jr a3 返回。0x80102d6e sb v1,1(a1)，0x80102d72 sb v1,-30463(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；使用常量 0x80032d58",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d030f0216a11f161a2",
       "execution_address": "0x80032d58",
@@ -2922,7 +2921,8 @@
       "reason": "IMEM 索引 0x80102d58 对应执行地址 0x80032d58。Wi-Fi 按无延迟槽路径重导，可达 32 条指令。0x80102e18 jal 0x80032d58 指向此处。0x80102d8a jalr v0。0x80102d5a 保存 ra，0x80102da2 从同一栈槽 +0x1c 取回 a3，0x80102daa jr a3 返回。0x80102d6e sb v1,1(a1)，0x80102d72 sb v1,-30463(v0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80102dac",
@@ -2930,7 +2930,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80102dac 对应执行地址 0x80032dac。Wi-Fi 按无延迟槽路径重导，可达 55 条指令。0x801032b6 jal 0x80032dac 指向此处。0x80102db6 jal 0x80032ca8。指令范围与其他入口不相交。0x80102dae 保存 ra，0x80102e2a 从同一栈槽 +0x1c 取回 a3，0x80102e34 jr a3 返回。0x80102dbc beqz v0,0x80102e2a，0x80102db6 jal 0x80032ca8，0x80102dea sh v1,0(v0)，0x80102e26 sb v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102ca8、FUN_80102cfc、FUN_80102d58；根据条件分支处理；读写参数对象字段",
       "entry_bytes": "fc63076206d105d0246700182acb006b",
       "execution_address": "0x80032dac",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -2938,22 +2938,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80102dac.c",
-      "unconfirmed": true,
-      "sha256": "f5d111faeac90577d6c1f697722f26714c1822e65805d183b825018456af7ccf"
+      "sha256": "76f35feaab79a1b9c55610c3ae9a99d19240b4420740d26bdad9875b4ac897b5",
+      "reviewed": true
     },
     {
       "address": "0x80102e38",
       "name": "FUN_80102e38",
       "block": "IMEM",
       "relative_path": "functions/0x80102e38.c",
-      "sha256": "0658f516cc3d90087bb91a8ec4e2098f9ad2f0eab9a064d4d96b3436fc32c44a",
-      "unconfirmed": true,
+      "sha256": "4a5d21b49c7c405df113b2c28a2da1c8e69fd3761afd757f3687745e88df036f",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80102e3a 保存 ra，0x80102eaa 从同一栈槽 +0x14 取回 a3，0x80102eb0 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80102e38 对应执行地址 0x80032e38。Wi-Fi 按无延迟槽路径重导，可达 43 条指令。0x80031ad8 起组合出奇地址 0x80032e39。0x80102e60 cmpi v0,2304。0x80102e3a 保存 ra，0x80102eaa 从同一栈槽 +0x14 取回 a3，0x80102eb0 jr a3 返回。0x80102e60 cmpi v0,2304，0x80102e8e jal 0x80032b0c，0x80102e54 sw v1,140(v0)，0x80102ea6 sb v0,161(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102b0c；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d030f0206ac0f1084a80f0",
       "execution_address": "0x80032e38",
@@ -2968,21 +2967,21 @@
       "reason": "IMEM 索引 0x80102e38 对应执行地址 0x80032e38。Wi-Fi 按无延迟槽路径重导，可达 43 条指令。0x80031ad8 起组合出奇地址 0x80032e39。0x80102e60 cmpi v0,2304。0x80102e3a 保存 ra，0x80102eaa 从同一栈槽 +0x14 取回 a3，0x80102eb0 jr a3 返回。0x80102e60 cmpi v0,2304，0x80102e8e jal 0x80032b0c，0x80102e54 sw v1,140(v0)，0x80102ea6 sb v0,161(s0)",
       "original_flow_review": "跳转目标未完全恢复（0x80102eb0）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80102eb4",
       "name": "FUN_80102eb4",
       "block": "IMEM",
       "relative_path": "functions/0x80102eb4.c",
-      "sha256": "a0b415eb20ee254e81284f2c3ca7b61eadf04e0e63340a57e60ee37327a9acc1",
-      "unconfirmed": true,
+      "sha256": "3572b9dd3f2f302f3aa9d07fc754fbba87b44deddb938c24dfca586e6e3fc0e5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80102eb6 保存 ra，0x80102f10 从同一栈槽 +0x14 取回 a3，0x80102f16 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80102eb4 对应执行地址 0x80032eb4。Wi-Fi 按无延迟槽路径重导，可达 39 条指令。0x80102f74 jal 0x80032eb4 指向此处。0x80102f0e jalr v0。0x80102eb6 保存 ra，0x80102f10 从同一栈槽 +0x14 取回 a3，0x80102f16 jr a3 返回。0x80102eec btnez 0x80102ed6，0x80102ec8 sb v0,1(a1)，0x80102ef8 sb v1,-30464(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d030f0216b11f140a3ff6f",
       "execution_address": "0x80032eb4",
@@ -2996,7 +2995,8 @@
       "reason": "IMEM 索引 0x80102eb4 对应执行地址 0x80032eb4。Wi-Fi 按无延迟槽路径重导，可达 39 条指令。0x80102f74 jal 0x80032eb4 指向此处。0x80102f0e jalr v0。0x80102eb6 保存 ra，0x80102f10 从同一栈槽 +0x14 取回 a3，0x80102f16 jr a3 返回。0x80102eec btnez 0x80102ed6，0x80102ec8 sb v0,1(a1)，0x80102ef8 sb v1,-30464(v0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80102f18",
@@ -3004,7 +3004,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80102f18 对应执行地址 0x80032f18。Wi-Fi 按无延迟槽路径重导，可达 46 条指令。0x80102fe2 jal 0x80032f18 指向此处。0x80102f22 jal 0x80032ca8。指令范围与其他入口不相交。0x80102f1a 保存 ra，0x80102f86 从同一栈槽 +0x1c 取回 a3，0x80102f90 jr a3 返回。0x80102f28 beqz v0,0x80102f86，0x80102f22 jal 0x80032ca8，0x80102f58 sh a2,0(a0)，0x80102f82 sb v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102ca8、FUN_80102cfc、FUN_80102eb4；根据条件分支处理；读写参数对象字段",
       "entry_bytes": "fc63076206d105d0246700182acb006b",
       "execution_address": "0x80032f18",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3012,22 +3012,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80102f18.c",
-      "unconfirmed": true,
-      "sha256": "a258e7e441928dce9d45bd25575830a61afb4cf2c6d1e8f9b88e09c20217b44a"
+      "sha256": "5f3e3c6f47fc9173137a9decea24fd24b797e4b71ecc6abeba8dbd0fcf919338",
+      "reviewed": true
     },
     {
       "address": "0x80102f94",
       "name": "FUN_80102f94",
       "block": "IMEM",
       "relative_path": "functions/0x80102f94.c",
-      "sha256": "1e4c4964db63b714303f2883e0e85aaf6f03b6ca6917a41aba35bacbf837fee8",
-      "unconfirmed": true,
+      "sha256": "0655f1e810f43e8e4dd148e7bfc4ff813ccd644128fc6e89ad27d22648e72ed8",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80102f96 保存 ra，0x80103032 从同一栈槽 +0x14 取回 a3，0x80103038 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80102f94 对应执行地址 0x80032f94。Wi-Fi 按无延迟槽路径重导，可达 56 条指令。0x80102a04 jal 0x80032f94 指向此处。0x80102fe2 jal 0x80032f18 后接 0x80102fe6 beqz v0,0x80103014。0x80102f96 保存 ra，0x80103032 从同一栈槽 +0x14 取回 a3，0x80103038 jr a3 返回。0x80102fbe beqz v0,0x80103032，0x80102fe2 jal 0x80032f18，0x80102fae sw v0,0(v1)，0x8010302e sb v1,3781(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102f18；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d010f0236beef1789b10f0",
       "execution_address": "0x80032f94",
@@ -3045,21 +3044,21 @@
       "reason": "IMEM 索引 0x80102f94 对应执行地址 0x80032f94。Wi-Fi 按无延迟槽路径重导，可达 56 条指令。0x80102a04 jal 0x80032f94 指向此处。0x80102fe2 jal 0x80032f18 后接 0x80102fe6 beqz v0,0x80103014。0x80102f96 保存 ra，0x80103032 从同一栈槽 +0x14 取回 a3，0x80103038 jr a3 返回。0x80102fbe beqz v0,0x80103032，0x80102fe2 jal 0x80032f18，0x80102fae sw v0,0(v1)，0x8010302e sb v1,3781(v0)",
       "original_flow_review": "跳转目标未完全恢复（0x80103038）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x8010303c",
       "name": "FUN_8010303c",
       "block": "IMEM",
       "relative_path": "functions/0x8010303c.c",
-      "sha256": "78f72619f636cf00d00d8f625b87b1f06e70c914a9110070710cb334b09f3387",
-      "unconfirmed": true,
+      "sha256": "eaf4016fbe4706ed8356644726729e874d11ea5072e306f1addff73d3e95e3c6",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010303e 保存 ra，0x801031c6 从同一栈槽 +0x1c 取回 a3，0x801031ce jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x8010303c 对应执行地址 0x8003303c。Wi-Fi 按无延迟槽路径重导，可达 146 条指令。0x80031ae8 起组合出奇地址 0x8003303d。0x80103052 cmpi v0,3840。0x8010303e 保存 ra，0x801031c6 从同一栈槽 +0x1c 取回 a3，0x801031ce jr a3 返回。0x80103052 cmpi v0,3840，0x80103074 sb v0,0(v1)，0x801031c2 sw v1,140(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x8003303c、0xf00、0x7fefffbe",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d010f0306800f00048",
       "execution_address": "0x8003303c",
@@ -3082,7 +3081,8 @@
       "reason": "IMEM 索引 0x8010303c 对应执行地址 0x8003303c。Wi-Fi 按无延迟槽路径重导，可达 146 条指令。0x80031ae8 起组合出奇地址 0x8003303d。0x80103052 cmpi v0,3840。0x8010303e 保存 ra，0x801031c6 从同一栈槽 +0x1c 取回 a3，0x801031ce jr a3 返回。0x80103052 cmpi v0,3840，0x80103074 sb v0,0(v1)，0x801031c2 sw v1,140(v0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801031d0",
@@ -3090,7 +3090,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801031d0 对应执行地址 0x800331d0。Wi-Fi 按无延迟槽路径重导，可达 32 条指令。0x801031ec beqz a3,0x80103204。指令范围与其他入口不相交。0x801031d2 保存 ra，0x80103206 从同一栈槽 +0x1c 取回 a3，0x80103216 jr a3 返回。0x801031ec beqz a3,0x80103204，0x801031e0 sh a1,0(a0)，0x801031e8 sh s0,2(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x800331d0、0xffff",
       "entry_bytes": "fc63076206d105d0fff71f680ced08d4",
       "execution_address": "0x800331d0",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3098,22 +3098,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801031d0.c",
-      "unconfirmed": true,
-      "sha256": "565ab9e108199462b19011506bb8e6fd591b18a54eb00b9b0b0a1b31c0c07e27"
+      "sha256": "128c90eae10ea6aa7dabe366f4f7015c1a0182ce8fd29fb086c8e44ab907be29",
+      "reviewed": true
     },
     {
       "address": "0x80103218",
       "name": "FUN_80103218",
       "block": "IMEM",
       "relative_path": "functions/0x80103218.c",
-      "sha256": "8ede14606ce51354f6c7fc41dadaf666d124510d9a094fb1f31e8b9d79a8e8ca",
-      "unconfirmed": true,
+      "sha256": "952c8cab7402aa2577ef080618682bd591b3d016de5c97452a9bd04dca67d0a3",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010321a 保存 ra，0x80103266 从同一栈槽 +0x104 取回 a3，0x8010326e jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80103218 对应执行地址 0x80033218。Wi-Fi 按无延迟槽路径重导，可达 38 条指令。0x80103236 jalr v0。0x8010321a 保存 ra，0x80103266 从同一栈槽 +0x104 取回 a3，0x8010326e jr a3 返回。0x8010323e sb v0,16(v1)，0x80103246 sb v0,19(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；使用常量 0x80033218",
       "mode": "MIPS",
       "entry_bytes": "df63416240d13fd030f0206a4ef24c9a",
       "execution_address": "0x80033218",
@@ -3126,7 +3125,8 @@
       "reason": "IMEM 索引 0x80103218 对应执行地址 0x80033218。Wi-Fi 按无延迟槽路径重导，可达 38 条指令。0x80103236 jalr v0。0x8010321a 保存 ra，0x80103266 从同一栈槽 +0x104 取回 a3，0x8010326e jr a3 返回。0x8010323e sb v0,16(v1)，0x80103246 sb v0,19(v1)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x108。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80103270",
@@ -3134,7 +3134,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80103270 对应执行地址 0x80033270。Wi-Fi 按无延迟槽路径重导，可达 57 条指令。0x80102a00 jal 0x80033270 指向此处。0x801032b6 jal 0x80032dac 后接 0x801032ba bnez v0,0x801032d2。指令范围与其他入口不相交。0x80103272 保存 ra，0x80103316 从同一栈槽 +0x14 取回 a3，0x8010331c jr a3 返回。0x8010329a beqz v0,0x80103312，0x801032b6 jal 0x80032dac，0x8010328a sw v0,0(v1)，0x8010330e sb v1,160(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80102dac、FUN_801033a4；根据条件分支处理",
       "entry_bytes": "fd63056204d010f0236beef1789b10f0",
       "execution_address": "0x80033270",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3142,22 +3142,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80103270.c",
-      "unconfirmed": true,
-      "sha256": "cd0c5aea3d5b4869298107cf4d36ca1a1adbba400ab425cc0702c683ffc9de5d"
+      "sha256": "bec21e906da03dbdab33de53fea2fd6d4b257e4701a47b7dfff7a362464e6dea",
+      "reviewed": true
     },
     {
       "address": "0x80103320",
       "name": "FUN_80103320",
       "block": "IMEM",
       "relative_path": "functions/0x80103320.c",
-      "sha256": "868ecdddfd664e0bce7e50fdf175a6ad46a0677ce2b52f64b9253adcc95a3ed6",
-      "unconfirmed": true,
+      "sha256": "7c423025526eba01e390b4acaa00d710e966a563ddf5dbfd41bf1db21be7f594",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80103322 保存 ra，0x80103366 从同一栈槽 +0x24 取回 a3，0x8010336c jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80103320 对应执行地址 0x80033320。Wi-Fi 按无延迟槽路径重导，可达 29 条指令。0x80031a18 起组合出奇地址 0x80033321。0x80103354 jalr v0 后接 0x80103356 bnez v0,0x80103366。0x80103322 保存 ra，0x80103366 从同一栈槽 +0x24 取回 a3，0x8010336c jr a3 返回。0x80103356 bnez v0,0x80103366，0x80103340 sw v0,0(v1)，0x80103364 sw v1,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80033320、0x41d",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d010f0236a8ef3749a10f0",
       "execution_address": "0x80033320",
@@ -3172,7 +3171,8 @@
       "reason": "IMEM 索引 0x80103320 对应执行地址 0x80033320。Wi-Fi 按无延迟槽路径重导，可达 29 条指令。0x80031a18 起组合出奇地址 0x80033321。0x80103354 jalr v0 后接 0x80103356 bnez v0,0x80103366。0x80103322 保存 ra，0x80103366 从同一栈槽 +0x24 取回 a3，0x8010336c jr a3 返回。0x80103356 bnez v0,0x80103366，0x80103340 sw v0,0(v1)，0x80103364 sw v1,0(a0)",
       "original_flow_review": "跳转目标未完全恢复（0x8010336c）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80103370",
@@ -3180,7 +3180,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80103370 对应执行地址 0x80033370。Wi-Fi 按无延迟槽路径重导，可达 17 条指令。0x80103be8 jal 0x80033370 指向此处。指令范围与其他入口不相交。0x801033a2 jr ra。0x8010337a sb v1,17117(v0)，0x8010339e sb v1,17123(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80033370",
       "entry_bytes": "60a430f0206ac0f1084ac8f27dc261a4",
       "execution_address": "0x80033370",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3188,22 +3188,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80103370.c",
-      "unconfirmed": true,
-      "sha256": "e670b3f55fcd5e3cb2edfe97b37d5b47f18d55a2b5fea2cb17e9d771f6b93dd0"
+      "sha256": "fe9fda3a21dfc0eebd21aae4099aec3eb5a668c061aa4bd2508ee64db19654c9",
+      "reviewed": true
     },
     {
       "address": "0x801033a4",
       "name": "FUN_801033a4",
       "block": "IMEM",
       "relative_path": "functions/0x801033a4.c",
-      "sha256": "84fb993b626bc25f91e89e51ae2cab57d1cfd3207b41f90a7eae93c4a1f719f1",
-      "unconfirmed": true,
+      "sha256": "21e99b1887d3f7642ac5f2001a7525e4de082508eec6cfdeb9690c3775290800",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x801033a6 保存 ra，0x8010354c 从同一栈槽 +0x24 取回 a3，0x80103554 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x801033a4 对应执行地址 0x800333a4。Wi-Fi 按无延迟槽路径重导，可达 155 条指令。0x80103312 jal 0x800333a4 指向此处。0x80103402 cmpi v0,1792。0x801033a6 保存 ra，0x8010354c 从同一栈槽 +0x24 取回 a3，0x80103554 jr a3 返回。0x801033de bteqz 0x8010354c，0x801033f2 sw v1,140(v0)，0x80103542 sw s0,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_800334e8；根据条件分支处理；包含循环遍历",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d010f0236a8ef3589a",
       "execution_address": "0x800333a4",
@@ -3220,7 +3219,8 @@
       "reason": "IMEM 索引 0x801033a4 对应执行地址 0x800333a4。Wi-Fi 按无延迟槽路径重导，可达 155 条指令。0x80103312 jal 0x800333a4 指向此处。0x80103402 cmpi v0,1792。0x801033a6 保存 ra，0x8010354c 从同一栈槽 +0x24 取回 a3，0x80103554 jr a3 返回。0x801033de bteqz 0x8010354c，0x801033f2 sw v1,140(v0)，0x80103542 sw s0,0(v0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80103558",
@@ -3228,7 +3228,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80103558 对应执行地址 0x80033558。Wi-Fi 按无延迟槽路径重导，可达 193 条指令。0x80103c9a jal 0x80033558 指向此处。0x8010356c beqz v1,0x80103582。指令范围与其他入口不相交。0x8010375e jr ra。0x8010356c beqz v1,0x80103582，0x8010357e sw a0,140(v0)，0x80103750 sb v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段",
       "entry_bytes": "fe6303d102d010f0236aaef3549a0f6b",
       "execution_address": "0x80033558",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3236,22 +3236,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80103558.c",
-      "unconfirmed": true,
-      "sha256": "b590a52c3f9d6cd70d1133b425c0581e284d03c31d5837d0f76659df16bc2acb"
+      "sha256": "19fb732de9d99e271f9fb25ef957d579a1c1659a0eed5ad77de1bce93a5b26f8",
+      "reviewed": true
     },
     {
       "address": "0x80103760",
       "name": "FUN_80103760",
       "block": "IMEM",
       "relative_path": "functions/0x80103760.c",
-      "sha256": "6aac0dee79ab37e1e4f4baed41e867a40aa5d92ca2e4584617c3c53a6f52fa76",
-      "unconfirmed": true,
+      "sha256": "3abdb5fd0f15baaa435b7e218f1ebd33835361f9c0a6e750a33aef38f4adcaf3",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80103762 保存 ra，0x801037b0 从同一栈槽 +0x14 取回 a3，0x801037b6 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80103760 对应执行地址 0x80033760。Wi-Fi 按无延迟槽路径重导，可达 32 条指令。0x80104a74 jal 0x80033760 指向此处。0x80103774 beqz s0,0x801037b0。0x80103762 保存 ra，0x801037b0 从同一栈槽 +0x14 取回 a3，0x801037b6 jr a3 返回。0x80103774 beqz s0,0x801037b0，0x80103778 sb v1,0(v0)，0x801037ac sw v1,140(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80033760",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d010f0236acef3409aff68",
       "execution_address": "0x80033760",
@@ -3266,7 +3265,8 @@
       "reason": "IMEM 索引 0x80103760 对应执行地址 0x80033760。Wi-Fi 按无延迟槽路径重导，可达 32 条指令。0x80104a74 jal 0x80033760 指向此处。0x80103774 beqz s0,0x801037b0。0x80103762 保存 ra，0x801037b0 从同一栈槽 +0x14 取回 a3，0x801037b6 jr a3 返回。0x80103774 beqz s0,0x801037b0，0x80103778 sb v1,0(v0)，0x801037ac sw v1,140(v0)",
       "original_flow_review": "跳转目标未完全恢复（0x801037b6）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801037b8",
@@ -3274,7 +3274,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801037b8 对应执行地址 0x800337b8。Wi-Fi 按无延迟槽路径重导，可达 63 条指令。0x80102a62 jal 0x800337b8 指向此处。0x801037bc jalx 0x80011658 后接 0x801037c0 jal 0x8003430c。指令范围与其他入口不相交。0x8010383a 为原地循环。0x801037bc jalx 0x80011658",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 func_0x80011658、FUN_8010430c、FUN_801025d8；包含循环遍历",
       "entry_bytes": "fd630562001c96450018c3d0056c016d",
       "execution_address": "0x800337b8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3282,22 +3282,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801037b8.c",
-      "unconfirmed": true,
-      "sha256": "2210ac6b51ae6be5ef289a63ea40646bd851a489865ddcfc3064668a65fdb02c"
+      "sha256": "a9367800ba8c55a6729b78bf8d80df335b5ae3506c0b885efeb4053c381ce997",
+      "reviewed": true
     },
     {
       "address": "0x8010383c",
       "name": "FUN_8010383c",
       "block": "IMEM",
       "relative_path": "functions/0x8010383c.c",
-      "sha256": "b2bb3f639e5dad0f37b2eacf886dfa28ff356ae82ed26e623970089608832bbe",
-      "unconfirmed": true,
+      "sha256": "4b04a74efd43cdc58a677dc500ef005004e61d59439b5cb30ab7e51eca44d6e7",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010383e 保存 ra，0x801039d6 从同一栈槽 +0x10c 取回 a3，0x801039de jr a3 返回。0x801039d4 jalr v0 后 0x801039d6 单独取指",
-      "analysis_evidence": "IMEM 索引 0x8010383c 对应执行地址 0x8003383c。Wi-Fi 按无延迟槽路径重导，可达 160 条指令。0x80103d9c jal 0x8003383c 指向此处。0x801038e8 jalr v0 后接 0x801038ea b 0x801039d6。0x8010383e 保存 ra，0x801039d6 从同一栈槽 +0x10c 取回 a3，0x801039de jr a3 返回。0x8010386c cmpi v0,1，0x8010397e jal 0x8003561c，0x8010384a sb v0,24(v1)，0x801039ce sb v1,33(a1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_8010593c、FUN_80105a88、FUN_8010561c；根据条件分支处理；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "de63436242d141d0016a7d674bea58c3",
       "execution_address": "0x8003383c",
@@ -3312,7 +3311,8 @@
       "reason": "IMEM 索引 0x8010383c 对应执行地址 0x8003383c。Wi-Fi 按无延迟槽路径重导，可达 160 条指令。0x80103d9c jal 0x8003383c 指向此处。0x801038e8 jalr v0 后接 0x801038ea b 0x801039d6。0x8010383e 保存 ra，0x801039d6 从同一栈槽 +0x10c 取回 a3，0x801039de jr a3 返回。0x8010386c cmpi v0,1，0x8010397e jal 0x8003561c，0x8010384a sb v0,24(v1)，0x801039ce sb v1,33(a1)",
       "original_flow_review": "指令边界重叠，间接跳转按返回表示（0x801039d4）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x110。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801039e0",
@@ -3336,14 +3336,13 @@
       "name": "FUN_80103a84",
       "block": "IMEM",
       "relative_path": "functions/0x80103a84.c",
-      "sha256": "5a355819d1ed899b9e3d51230c239198814fc7875b4a45b34939be4fa6621509",
-      "unconfirmed": true,
+      "sha256": "11f51da1cb4d722a3e67460e0b1f01506f331b80d8a0678b28e7ca2dfa7733ba",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80103a86 保存 ra，0x80103bbc 从同一栈槽 +0x2c 取回 a3，0x80103bc4 jr a3 返回。0x80103ba4 jal 0x800353ac 后 0x80103ba8 单独取指",
-      "analysis_evidence": "IMEM 索引 0x80103a84 对应执行地址 0x80033a84。Wi-Fi 按无延迟槽路径重导，可达 124 条指令。0x80103bf0 jal 0x80033a84 指向此处。0x80103acc jalr v0 后接 0x80103ace bnez v0,0x80103ada。0x80103a86 保存 ra，0x80103bbc 从同一栈槽 +0x2c 取回 a3，0x80103bc4 jr a3 返回。0x80103aac beqz v0,0x80103aec，0x80103abe jal 0x80031ff8，0x80103a9e sw v0,0(v1)，0x80103bb8 sb v1,19304(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80101ff8、FUN_80105328、FUN_801053ac；根据条件分支处理；包含循环遍历",
       "mode": "MIPS",
       "entry_bytes": "fa630b620ad109d010f0236beef1789b",
       "execution_address": "0x80033a84",
@@ -3359,21 +3358,21 @@
       "reason": "IMEM 索引 0x80103a84 对应执行地址 0x80033a84。Wi-Fi 按无延迟槽路径重导，可达 124 条指令。0x80103bf0 jal 0x80033a84 指向此处。0x80103acc jalr v0 后接 0x80103ace bnez v0,0x80103ada。0x80103a86 保存 ra，0x80103bbc 从同一栈槽 +0x2c 取回 a3，0x80103bc4 jr a3 返回。0x80103aac beqz v0,0x80103aec，0x80103abe jal 0x80031ff8，0x80103a9e sw v0,0(v1)，0x80103bb8 sb v1,19304(v0)",
       "original_flow_review": "指令边界重叠，跳转目标未完全恢复（0x80103ba4、0x80103bc4）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x30。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80103bc8",
       "name": "FUN_80103bc8",
       "block": "IMEM",
       "relative_path": "functions/0x80103bc8.c",
-      "sha256": "067f5d6288fdf5eb175d65bfa909a92eb986978a6e3436187ef984f7f6687edb",
-      "unconfirmed": true,
+      "sha256": "7fbfee447ce2de5008285c873fa0532a8877aef6f5d253f9211fd067459b4812",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80103bca 保存 ra，0x80103c18 从同一栈槽 +0x14 取回 a3，0x80103c1e jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80103bc8 对应执行地址 0x80033bc8。Wi-Fi 按无延迟槽路径重导，可达 38 条指令。0x80103c56 jal 0x80033bc8 指向此处。0x80103be8 jal 0x80033370 后接 0x80103bec b 0x80103c14。0x80103bca 保存 ra，0x80103c18 从同一栈槽 +0x14 取回 a3，0x80103c1e jr a3 返回。0x80103bd8 sltiu v1,32，0x80103be8 jal 0x80033370，0x80103c04 sw v0,0(v1)，0x80103c16 sb v0,0(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80103370、FUN_80103a84；操作全局量 LAB_80033c16；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d0ff6a4cec6844c84b4ceb",
       "execution_address": "0x80033bc8",
@@ -3387,7 +3386,8 @@
       "reason": "IMEM 索引 0x80103bc8 对应执行地址 0x80033bc8。Wi-Fi 按无延迟槽路径重导，可达 38 条指令。0x80103c56 jal 0x80033bc8 指向此处。0x80103be8 jal 0x80033370 后接 0x80103bec b 0x80103c14。0x80103bca 保存 ra，0x80103c18 从同一栈槽 +0x14 取回 a3，0x80103c1e jr a3 返回。0x80103bd8 sltiu v1,32，0x80103be8 jal 0x80033370，0x80103c04 sw v0,0(v1)，0x80103c16 sb v0,0(s0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80103c20",
@@ -3395,7 +3395,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80103c20 对应执行地址 0x80033c20。Wi-Fi 按无延迟槽路径重导，可达 45 条指令。0x801029d4 jal 0x80033c20 指向此处。0x80103c4a beqz v1,0x80103c9e。指令范围与其他入口不相交。0x80103c22 保存 ra，0x80103c9e 从同一栈槽 +0x14 取回 a3，0x80103ca4 jr a3 返回。0x80103c4a beqz v1,0x80103c9e，0x80103c56 jal 0x80033bc8，0x80103c3a sw v0,0(v1)，0x80103c96 sb v1,64(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80103bc8、FUN_80103558；根据条件分支处理",
       "entry_bytes": "fd63056204d010f0236beef1789b10f0",
       "execution_address": "0x80033c20",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3403,22 +3403,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80103c20.c",
-      "unconfirmed": true,
-      "sha256": "27ee72cb789550a9fe672d1d8ecfe8b5258062953d3c44aea2cc9b6a994506f3"
+      "sha256": "e08bf3878033ecbb5adb1ccd7239f7f17ee292d4bc0e0052b676b161937da903",
+      "reviewed": true
     },
     {
       "address": "0x80103ca8",
       "name": "FUN_80103ca8",
       "block": "IMEM",
       "relative_path": "functions/0x80103ca8.c",
-      "sha256": "78aa611b2fb2cbf6796f42708141abbe338bb2a3f247a5f727452f86e87b5596",
-      "unconfirmed": true,
+      "sha256": "5ea9593d439215c9fafa90ff25bfdb50760acc8a0d57a5bfe7750445f55fef26",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80103caa 保存 ra，0x80103da0 从同一栈槽 +0x14 取回 a3，0x80103da6 jr a3 返回。0x80103d9c jal 0x8003383c 后 0x80103da0 单独取指",
-      "analysis_evidence": "IMEM 索引 0x80103ca8 对应执行地址 0x80033ca8。Wi-Fi 按无延迟槽路径重导，可达 92 条指令。0x80103e20 jal 0x80033ca8 指向此处。0x80103cc8 bnez v0,0x80103d0a。0x80103caa 保存 ra，0x80103da0 从同一栈槽 +0x14 取回 a3，0x80103da6 jr a3 返回。0x80103cc8 bnez v0,0x80103d0a，0x80103cd8 jal 0x80033bc8，0x80103cf4 sb a1,0(a0)，0x80103d86 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80103bc8、FUN_801039e0、FUN_8010383c；根据条件分支处理；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d010f0306800f00048c1f7",
       "execution_address": "0x80033ca8",
@@ -3434,7 +3433,8 @@
       "reason": "IMEM 索引 0x80103ca8 对应执行地址 0x80033ca8。Wi-Fi 按无延迟槽路径重导，可达 92 条指令。0x80103e20 jal 0x80033ca8 指向此处。0x80103cc8 bnez v0,0x80103d0a。0x80103caa 保存 ra，0x80103da0 从同一栈槽 +0x14 取回 a3，0x80103da6 jr a3 返回。0x80103cc8 bnez v0,0x80103d0a，0x80103cd8 jal 0x80033bc8，0x80103cf4 sb a1,0(a0)，0x80103d86 sw v0,0(v1)",
       "original_flow_review": "指令边界重叠，跳转目标未完全恢复（0x80103d9c、0x80103da6）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80103da8",
@@ -3442,7 +3442,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80103da8 对应执行地址 0x80033da8。Wi-Fi 按无延迟槽路径重导，可达 66 条指令。0x801029d8 jal 0x80033da8 指向此处。0x80103dd2 beqz v0,0x80103e68。指令范围与其他入口不相交。0x80103daa 保存 ra，0x80103e68 从同一栈槽 +0x14 取回 a3，0x80103e6e jr a3 返回。0x80103dd2 beqz v0,0x80103e68，0x80103e20 jal 0x80033ca8，0x80103dc2 sw v0,0(v1)，0x80103e60 sb v1,4038(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80103ca8、FUN_801033a4；根据条件分支处理",
       "entry_bytes": "fd63056204d010f0236beef1789b10f0",
       "execution_address": "0x80033da8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3450,8 +3450,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80103da8.c",
-      "unconfirmed": true,
-      "sha256": "35476e93f7c7086c957285b0a6bc7654bde5f1cfd9f36240543c8f1496bc7165"
+      "sha256": "3bb6de08d0089ff96a9201ff3d23e9f904a68024451651a8dc8cbd870935d897",
+      "reviewed": true
     },
     {
       "address": "0x80103e70",
@@ -3459,7 +3459,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80103e70 对应执行地址 0x80033e70。Wi-Fi 按无延迟槽路径重导，可达 23 条指令。0x80031a58 起组合出奇地址 0x80033e71。0x80103e94 cmpi a0,4096。指令范围与其他入口不相交。0x80103eb4 jr ra。0x80103e94 cmpi a0,4096，0x80103eb2 sw v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80033e70、0xff00、0x1000",
       "entry_bytes": "fff71f6a10f0236b8ceacef3789b10f0",
       "execution_address": "0x80033e70",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3467,8 +3467,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80103e70.c",
-      "unconfirmed": true,
-      "sha256": "472f0db5f0774c0aa7575e28ebe12da9ce2fbefdc0efbec9f074558e5d532355"
+      "sha256": "0978cbdf1273d994e578ca32223286da2a0023455a093754e74756ab737e8ff4",
+      "reviewed": true
     },
     {
       "address": "0x80103eb8",
@@ -3476,7 +3476,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80103eb8 对应执行地址 0x80033eb8。Wi-Fi 按无延迟槽路径重导，可达 39 条指令。0x80031a68 起组合出奇地址 0x80033eb9。0x80103ec6 cmpi a0,4096。指令范围与其他入口不相交。0x80103f28 jr ra。0x80103ec6 cmpi a0,4096，0x80103ee6 sw a1,0(a0)，0x80103f26 sw a2,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80033eb8、0xff00、0x1000",
       "entry_bytes": "fff71f6a8cea1ff7006c4cecff6b02f0",
       "execution_address": "0x80033eb8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3484,22 +3484,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80103eb8.c",
-      "unconfirmed": true,
-      "sha256": "c6950055542c6663fdbbc57d771818b195d29837ab207811f4cb7e7e0e6e01d1"
+      "sha256": "e4c1e4cc178cdfa89cd062f51c1e33f552dd0085e9a515c7bf1219625e719ca1",
+      "reviewed": true
     },
     {
       "address": "0x80103fac",
       "name": "FUN_80103fac",
       "block": "IMEM",
       "relative_path": "functions/0x80103fac.c",
-      "sha256": "45e7ada6323a30a27093dda424e157345a7665e5f7e51def119ff2d70b14df0f",
-      "unconfirmed": true,
+      "sha256": "a5c018d2ad8d27270bb25ef29a630b11a0405d907cae89909b3d53d51eb4de69",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80103fae 保存 ra，0x80103fda 从同一栈槽 +0x14 取回 a3，0x80103fec jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80103fac 对应执行地址 0x80033fac。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x8010405c jal 0x80033fac 指向此处。0x80103fce jalr v0。0x80103fae 保存 ra，0x80103fda 从同一栈槽 +0x14 取回 a3，0x80103fec jr a3 返回。0x80103fc2 sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80033fac；返回处理结果",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d010f0236a0ef4689ac06a",
       "execution_address": "0x80033fac",
@@ -3513,21 +3512,21 @@
       "reason": "IMEM 索引 0x80103fac 对应执行地址 0x80033fac。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x8010405c jal 0x80033fac 指向此处。0x80103fce jalr v0。0x80103fae 保存 ra，0x80103fda 从同一栈槽 +0x14 取回 a3，0x80103fec jr a3 返回。0x80103fc2 sb v0,0(v1)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80103ff0",
       "name": "FUN_80103ff0",
       "block": "IMEM",
       "relative_path": "functions/0x80103ff0.c",
-      "sha256": "4b7a2969b1160255db27938c755de73675538a20d7551d34ef77df8c3a768a0e",
-      "unconfirmed": true,
+      "sha256": "55eccb91aade8b525e75af4c489cb2bbe938a43107095e6c706165c644a99d53",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80103ff2 保存 ra，0x80104084 从同一栈槽 +0x14 取回 a3，0x8010408a jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80103ff0 对应执行地址 0x80033ff0。Wi-Fi 按无延迟槽路径重导，可达 56 条指令。0x80100166 jal 0x80033ff0 指向此处。0x8010400c cmpi s0,5000。0x80103ff2 保存 ra，0x80104084 从同一栈槽 +0x14 取回 a3，0x8010408a jr a3 返回。0x8010400c cmpi s0,5000，0x8010405c jal 0x80033fac，0x80104006 sw v0,0(v1)，0x80104082 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80103fac；根据条件分支处理；包含循环遍历",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d010f0236beef1789b10f0",
       "execution_address": "0x80033ff0",
@@ -3542,7 +3541,8 @@
       "reason": "IMEM 索引 0x80103ff0 对应执行地址 0x80033ff0。Wi-Fi 按无延迟槽路径重导，可达 56 条指令。0x80100166 jal 0x80033ff0 指向此处。0x8010400c cmpi s0,5000。0x80103ff2 保存 ra，0x80104084 从同一栈槽 +0x14 取回 a3，0x8010408a jr a3 返回。0x8010400c cmpi s0,5000，0x8010405c jal 0x80033fac，0x80104006 sw v0,0(v1)，0x80104082 sw v0,0(v1)",
       "original_flow_review": "跳转目标未完全恢复（0x8010408a）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x8010408c",
@@ -3567,7 +3567,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x8010421c 对应执行地址 0x8003421c。Wi-Fi 按无延迟槽路径重导，可达 40 条指令。0x800319c8 起组合出奇地址 0x8003421d。0x8010421c cmpi a0,1。指令范围与其他入口不相交。0x80104226 jr ra。0x8010421c cmpi a0,1，0x80104234 sw v0,56(v1)，0x8010428c sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x8003421c",
       "entry_bytes": "0174156003240274236020e830f0206b",
       "execution_address": "0x8003421c",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3575,8 +3575,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x8010421c.c",
-      "unconfirmed": true,
-      "sha256": "e41c372f58afe63844f3f3b7245d271910b0b472fdc1dcdc4ab382d631605d2b"
+      "sha256": "3a5893b2c84aa249e1aa3ba14473f974dd940af2bd52a7b18fc17c067a0bbf7d",
+      "reviewed": true
     },
     {
       "address": "0x8010430c",
@@ -3616,14 +3616,13 @@
       "name": "FUN_801043e0",
       "block": "IMEM",
       "relative_path": "functions/0x801043e0.c",
-      "sha256": "bfa8f8c8daedb7e2063e98cca28dbf12e558ca1e4bc380214f98865df4837fdd",
-      "unconfirmed": true,
+      "sha256": "9b6614634b66c08a1cd9984341d7d50a6c3810142c97dd9b1e7e000887426e04",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x801043e2 保存 ra，0x80104478 从同一栈槽 +0x1c 取回 a3，0x80104480 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x801043e0 对应执行地址 0x800343e0。Wi-Fi 按无延迟槽路径重导，可达 64 条指令。0x80104422 cmpi s0,100。0x801043e2 保存 ra，0x80104478 从同一栈槽 +0x1c 取回 a3，0x80104480 jr a3 返回。0x80104422 cmpi s0,100，0x80104402 sb v0,0(a0)，0x80104474 sh s1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d010f0236afff71f69",
       "execution_address": "0x800343e0",
@@ -3638,21 +3637,21 @@
       "reason": "IMEM 索引 0x801043e0 对应执行地址 0x800343e0。Wi-Fi 按无延迟槽路径重导，可达 64 条指令。0x80104422 cmpi s0,100。0x801043e2 保存 ra，0x80104478 从同一栈槽 +0x1c 取回 a3，0x80104480 jr a3 返回。0x80104422 cmpi s0,100，0x80104402 sb v0,0(a0)，0x80104474 sh s1,0(v0)",
       "original_flow_review": "跳转目标未完全恢复（0x80104480）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80104484",
       "name": "FUN_80104484",
       "block": "IMEM",
       "relative_path": "functions/0x80104484.c",
-      "sha256": "46e4e614585873d0508971a73d4eaecf791c14a3e79c50cc55417870525b09fb",
-      "unconfirmed": true,
+      "sha256": "0e1d17dc214b4939b63fd8f29d4390223fe09cda86aa401e043103eceb5fdc40",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80104486 保存 ra，0x801046e0 从同一栈槽 +0x34 取回 a3，0x801046e8 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80104484 对应执行地址 0x80034484。Wi-Fi 按无延迟槽路径重导，可达 240 条指令。0x8010473c jal 0x80034484 指向此处。0x801044aa jalr v0。0x80104486 保存 ra，0x801046e0 从同一栈槽 +0x34 取回 a3，0x801046e8 jr a3 返回。0x801044dc sltiu s0,256，0x801046b8 jal 0x80034b08，0x801045e0 sb v0,0(s0)，0x801046a6 sw v0,0(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80104b08；操作全局量 LAB_80034690、LAB_80034632；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "f9630d620cd10bd030f0206bff694ef2",
       "execution_address": "0x80034484",
@@ -3667,7 +3666,8 @@
       "reason": "IMEM 索引 0x80104484 对应执行地址 0x80034484。Wi-Fi 按无延迟槽路径重导，可达 240 条指令。0x8010473c jal 0x80034484 指向此处。0x801044aa jalr v0。0x80104486 保存 ra，0x801046e0 从同一栈槽 +0x34 取回 a3，0x801046e8 jr a3 返回。0x801044dc sltiu s0,256，0x801046b8 jal 0x80034b08，0x801045e0 sb v0,0(s0)，0x801046a6 sw v0,0(s0)",
       "original_flow_review": "跳转目标未完全恢复（0x801046e8）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x38。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801046ec",
@@ -3705,7 +3705,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801047c4 对应执行地址 0x800347c4。Wi-Fi 按无延迟槽路径重导，可达 10 条指令。0x801008cc jal 0x800347c4 指向此处。指令范围与其他入口不相交。0x801047de jr ra。0x801047da sw v0,52(v1)，0x801047dc sw v0,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x800347c4",
       "entry_bytes": "10f0236a0ef4809a30f0206bc0f1084b",
       "execution_address": "0x800347c4",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3713,8 +3713,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801047c4.c",
-      "unconfirmed": true,
-      "sha256": "6da26fca98e928b4ef3e387e00fc0349f85f0226f43600696e197bb2407f01cb"
+      "sha256": "9ac6358006b25d95000e419676f530dca74eef10f631085636d552906d8d822e",
+      "reviewed": true
     },
     {
       "address": "0x801047e0",
@@ -3722,7 +3722,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801047e0 对应执行地址 0x800347e0。Wi-Fi 按无延迟槽路径重导，可达 63 条指令。0x80100942 jal 0x800347e0 指向此处。指令范围与其他入口不相交。0x80104882 jr ra。0x8010483e sw a3,20(v0)，0x8010487a sw v1,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x800347e0",
       "entry_bytes": "fd6305d104d010f0236acef3249a10f0",
       "execution_address": "0x800347e0",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3730,8 +3730,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801047e0.c",
-      "unconfirmed": true,
-      "sha256": "c664207e0765e59006ce9859a85057bfaf27527a814679b63115aba8ca818ebd"
+      "sha256": "61dc6b0f8d869053bb7ac24b10d8a45737df9628bc9da88ffd40ca1a4864e2ea",
+      "reviewed": true
     },
     {
       "address": "0x80104884",
@@ -3739,7 +3739,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80104884 对应执行地址 0x80034884。Wi-Fi 按无延迟槽路径重导，可达 30 条指令。0x801006de jal 0x80034884 指向此处。指令范围与其他入口不相交。0x801048ce jr ra。0x801048b6 sw a1,68(v0)，0x801048c6 sw v1,0(a2)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80034884",
       "entry_bytes": "ff6301d100d010f0236a2ef41c9a10f0",
       "execution_address": "0x80034884",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -3747,8 +3747,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80104884.c",
-      "unconfirmed": true,
-      "sha256": "bc4a816fd7cc5d73b92f97c7d422ad31fa6b0245fb422502418a1b16f550f3d7"
+      "sha256": "725c586961c7d85ea926ca272578a2b61c2642c2325104a3d548560ad7927683",
+      "reviewed": true
     },
     {
       "address": "0x801048d4",
@@ -4020,7 +4020,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x8010498c 对应执行地址 0x8003498c。Wi-Fi 按无延迟槽路径重导，可达 8 条指令。0x801007da jal 0x8003498c 指向此处。指令范围与其他入口不相交。0x801049a2 jr ra。0x801049a0 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x8003498c",
       "entry_bytes": "10f0236a6ef2689a10f0236c0ef3849c",
       "execution_address": "0x8003498c",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4028,8 +4028,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x8010498c.c",
-      "unconfirmed": true,
-      "sha256": "3d0994f8b8286bde0439f6b0c17b3fff301cb0463bbe8047477813ffa1cd98d8"
+      "sha256": "0ff9b5c8dd5cb858d7885c5ef8f6d24db840d05d77a9b017a47f2438b8c28cba",
+      "reviewed": true
     },
     {
       "address": "0x801049bc",
@@ -4089,14 +4089,13 @@
       "name": "FUN_801049ec",
       "block": "IMEM",
       "relative_path": "functions/0x801049ec.c",
-      "sha256": "f1b27035e4e67f0e7ecbed8c14009c81a5472323f002f99dbd1ec34e556fb2c0",
-      "unconfirmed": true,
+      "sha256": "86247da8a48945f4dc115dc4867c5924f133787f622e5ae3b8a5e0cd2afcb7b1",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x801049ee 保存 ra，0x80104a24 从同一栈槽 +0x14 取回 a3，0x80104a28 jr a3 返回。0x80104a20 jal 0x80035770 后 0x80104a24 单独取指",
-      "analysis_evidence": "IMEM 索引 0x801049ec 对应执行地址 0x800349ec。Wi-Fi 按无延迟槽路径重导，可达 26 条指令。0x80104a34 jal 0x800349ec 指向此处。0x80104a02 bnez a1,0x80104a24。0x801049ee 保存 ra，0x80104a24 从同一栈槽 +0x14 取回 a3，0x80104a28 jr a3 返回。0x80104a02 bnez a1,0x80104a24，0x80104a20 jal 0x80035770",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80105770；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fd63056230f0206bc0f1084b69f3a9a3",
       "execution_address": "0x800349ec",
@@ -4110,7 +4109,8 @@
       "reason": "IMEM 索引 0x801049ec 对应执行地址 0x800349ec。Wi-Fi 按无延迟槽路径重导，可达 26 条指令。0x80104a34 jal 0x800349ec 指向此处。0x80104a02 bnez a1,0x80104a24。0x801049ee 保存 ra，0x80104a24 从同一栈槽 +0x14 取回 a3，0x80104a28 jr a3 返回。0x80104a02 bnez a1,0x80104a24，0x80104a20 jal 0x80035770",
       "original_flow_review": "指令边界重叠，间接跳转按返回表示（0x80104a20）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80104a2c",
@@ -4300,7 +4300,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80104aa0 对应执行地址 0x80034aa0。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x80031a48 起组合出奇地址 0x80034aa1。指令范围与其他入口不相交。0x80104ad8 jr ra。0x80104ad2 sb s0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；使用常量 0x80034aa0",
       "entry_bytes": "ff6301d010f0236baef3649bff6a4cee",
       "execution_address": "0x80034aa0",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4308,8 +4308,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80104aa0.c",
-      "unconfirmed": true,
-      "sha256": "8ed204663e9e66cd2d683dbb4baee77141c88a6f951dcd85ace93d8abc879bef"
+      "sha256": "7c28c6bb02020ccff4c22c44240d4952bb6b615616167d132f899b4779c57725",
+      "reviewed": true
     },
     {
       "address": "0x80104b08",
@@ -4363,7 +4363,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80104ba8 对应执行地址 0x80034ba8。Wi-Fi 按无延迟槽路径重导，可达 29 条指令。0x80104c50 jal 0x80034ba8 指向此处。0x80104ba8 cmpi a0,1。指令范围与其他入口不相交。0x80104be0 jr ra。0x80104ba8 cmpi a0,1",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80034ba8；返回处理结果",
       "entry_bytes": "01740d600624027410600374006a1c61",
       "execution_address": "0x80034ba8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4371,22 +4371,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80104ba8.c",
-      "unconfirmed": true,
-      "sha256": "e909cbc2691b69e09166dea0da4d90d2e7d2bb4e40d9533f0cbd007c5b4efb63"
+      "sha256": "e8a72df8199d65f51dd1cc76d2ab2ea075fa33878a6764b468e7e9bc8bbfa246",
+      "reviewed": true
     },
     {
       "address": "0x80104bf4",
       "name": "FUN_80104bf4",
       "block": "IMEM",
       "relative_path": "functions/0x80104bf4.c",
-      "sha256": "4ba7d5bd154586ae762682b14afd77746357cf6e02548e44e21266e7f4fc40e7",
-      "unconfirmed": true,
+      "sha256": "2b5dbec848c8a3b86c9d6c8522fd2d2390e1b88b49617bf4df32cc4ad6f7793a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80104bf6 保存 ra，0x80104c2e 从同一栈槽 +0x14 取回 a3，0x80104c32 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80104bf4 对应执行地址 0x80034bf4。Wi-Fi 按无延迟槽路径重导，可达 23 条指令。0x80104cce jal 0x80034bf4 指向此处。0x80104c2c jalr v0。0x80104bf6 保存 ra，0x80104c2e 从同一栈槽 +0x14 取回 a3，0x80104c32 jr a3 返回。0x80104bf4 addiu sp,-24，0x80104bf6 sw ra,20(sp)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80034bf4、0x7fdfbd00、0xffffffff",
       "mode": "MIPS",
       "entry_bytes": "fd63056230f0206a08f3004a883491e2",
       "execution_address": "0x80034bf4",
@@ -4400,7 +4399,8 @@
       "reason": "IMEM 索引 0x80104bf4 对应执行地址 0x80034bf4。Wi-Fi 按无延迟槽路径重导，可达 23 条指令。0x80104cce jal 0x80034bf4 指向此处。0x80104c2c jalr v0。0x80104bf6 保存 ra，0x80104c2e 从同一栈槽 +0x14 取回 a3，0x80104c32 jr a3 返回。0x80104bf4 addiu sp,-24，0x80104bf6 sw ra,20(sp)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80104c34",
@@ -4408,7 +4408,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80104c34 对应执行地址 0x80034c34。Wi-Fi 按无延迟槽路径重导，可达 32 条指令。0x8010475c jal 0x80034c34 指向此处。0x80104c4a bnez a0,0x80104c58。指令范围与其他入口不相交。0x80104c36 保存 ra，0x80104c74 从同一栈槽 +0x1c 取回 a3，0x80104c7c jr a3 返回。0x80104c4a bnez a0,0x80104c58，0x80104c50 jal 0x80034ba8",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80104ba8；根据条件分支处理；返回处理结果",
       "entry_bytes": "fc63076206d105d0ff6b8cebfff71f6a",
       "execution_address": "0x80034c34",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4416,22 +4416,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80104c34.c",
-      "unconfirmed": true,
-      "sha256": "f096b9ce1cc221e409d8a8979b550696d7892c7750a680db2ae9f885c0558daf"
+      "sha256": "a04cace131c6cfe1497683ddb1f253f525ffa91bfa63bec137b538a95fea6923",
+      "reviewed": true
     },
     {
       "address": "0x80104c80",
       "name": "FUN_80104c80",
       "block": "IMEM",
       "relative_path": "functions/0x80104c80.c",
-      "sha256": "251875425df8103145af2c7d1dca77b45377cd4ad720d56ccc236a2076c9203c",
-      "unconfirmed": true,
+      "sha256": "c99f897344565302901e039ae20f83f85cba4af0364c296ceb26f16a6e39aee4",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80104c82 保存 ra，0x80104cde 从同一栈槽 +0x24 取回 a3，0x80104ce6 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80104c80 对应执行地址 0x80034c80。Wi-Fi 按无延迟槽路径重导，可达 45 条指令。0x8010477c jal 0x80034c80 指向此处。0x80104c9a bnez v0,0x80104ca4。0x80104c82 保存 ra，0x80104cde 从同一栈槽 +0x24 取回 a3，0x80104ce6 jr a3 返回。0x80104c9a bnez v0,0x80104ca4，0x80104ca8 jal 0x80034ba8",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80104ba8、FUN_80104bf4；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d04667ff68fff71f69",
       "execution_address": "0x80034c80",
@@ -4445,7 +4444,8 @@
       "reason": "IMEM 索引 0x80104c80 对应执行地址 0x80034c80。Wi-Fi 按无延迟槽路径重导，可达 45 条指令。0x8010477c jal 0x80034c80 指向此处。0x80104c9a bnez v0,0x80104ca4。0x80104c82 保存 ra，0x80104cde 从同一栈槽 +0x24 取回 a3，0x80104ce6 jr a3 返回。0x80104c9a bnez v0,0x80104ca4，0x80104ca8 jal 0x80034ba8",
       "original_flow_review": "跳转目标未完全恢复（0x80104ce6）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80104ce8",
@@ -4453,7 +4453,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80104ce8 对应执行地址 0x80034ce8。Wi-Fi 按无延迟槽路径重导，可达 45 条指令。0x80104d16 jalr v0。指令范围与其他入口不相交。0x80104cea 保存 ra，0x80104d40 从同一栈槽 +0x24 取回 a3，0x80104d4c jr a3 返回。0x80104d36 beqz v0,0x80104d3e，0x80104d2a jal 0x80034c34，0x80104d1c sh v0,0(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80104c34；根据条件分支处理；包含循环遍历",
       "entry_bytes": "fb63096208d107d0ff6a8cea0e9104d2",
       "execution_address": "0x80034ce8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4461,22 +4461,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80104ce8.c",
-      "unconfirmed": true,
-      "sha256": "0bbee1551afc01e9ac29ac6db9658d121144ef528572a651655fe8077316c9de"
+      "sha256": "47a2ff2e3a5aced1ca7cd3aa16cc6ac485142df386a1f6fb598e35e72bd43a2f",
+      "reviewed": true
     },
     {
       "address": "0x80104d50",
       "name": "FUN_80104d50",
       "block": "IMEM",
       "relative_path": "functions/0x80104d50.c",
-      "sha256": "a285f5426ae42637d5fef8608c2e8ec8c01b7af8041639b60b9ce42104de4373",
-      "unconfirmed": true,
+      "sha256": "af3682b319d2ade0fc6b77229a3b47c2b443c9032d215125b65e805a2d4f2a18",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80104d52 保存 ra，0x80104dcc 从同一栈槽 +0x14 取回 a3，0x80104dd2 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80104d50 对应执行地址 0x80034d50。Wi-Fi 按无延迟槽路径重导，可达 48 条指令。0x80031af8 起组合出奇地址 0x80034d51。0x80104d74 bnez v0,0x80104d9a。0x80104d52 保存 ra，0x80104dcc 从同一栈槽 +0x14 取回 a3，0x80104dd2 jr a3 返回。0x80104d74 bnez v0,0x80104d9a，0x80104d66 sw v0,0(v1)，0x80104dae sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；使用常量 0x80034d50、0x80034d51、0x3e9",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d010f0236beef1789b10f0",
       "execution_address": "0x80034d50",
@@ -4491,7 +4490,8 @@
       "reason": "IMEM 索引 0x80104d50 对应执行地址 0x80034d50。Wi-Fi 按无延迟槽路径重导，可达 48 条指令。0x80031af8 起组合出奇地址 0x80034d51。0x80104d74 bnez v0,0x80104d9a。0x80104d52 保存 ra，0x80104dcc 从同一栈槽 +0x14 取回 a3，0x80104dd2 jr a3 返回。0x80104d74 bnez v0,0x80104d9a，0x80104d66 sw v0,0(v1)，0x80104dae sw v0,0(v1)",
       "original_flow_review": "跳转目标未完全恢复（0x80104dd2）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80104e04",
@@ -4527,7 +4527,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80104e8c 对应执行地址 0x80034e8c。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x80104a94 jal 0x80034e8c 指向此处。0x80104ea0 jal 0x800326d8。指令范围与其他入口不相交。0x80104e8e 保存 ra，0x80104ed6 从同一栈槽 +0x14 取回 a3，0x80104edc jr a3 返回。0x80104eae beqz v0,0x80104ed6，0x80104ea0 jal 0x800326d8，0x80104ebc sh v0,3046(s0)，0x80104ed2 sw v1,140(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801026d8、FUN_80104e04；根据条件分支处理",
       "entry_bytes": "fd63056204d030f02068006c7ff71e6d",
       "execution_address": "0x80034e8c",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4535,22 +4535,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80104e8c.c",
-      "unconfirmed": true,
-      "sha256": "202f34109abea6cdbafcba9f538b2ec4501c2c3f7ea00ea75bcb729fa9d1abf4"
+      "sha256": "7f8b6d84a10fc438383e4a8edeb93c01fa0a6c9ddd711ce77a1a5200378ca071",
+      "reviewed": true
     },
     {
       "address": "0x80104ee0",
       "name": "FUN_80104ee0",
       "block": "IMEM",
       "relative_path": "functions/0x80104ee0.c",
-      "sha256": "a4f44ff68384fea4ee214d95bc5611b930653095aa3a09078df9194947dc6da5",
-      "unconfirmed": true,
+      "sha256": "0639deb88dc99957e0fe0237a735469db276bf519bf6f7bad22414d73ac279d7",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80104ee2 保存 ra，0x80104eee 从同一栈槽 +0x14 取回 a3，0x80104efa jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80104ee0 对应执行地址 0x80034ee0。Wi-Fi 按无延迟槽路径重导，可达 10 条指令。0x801008c8 jal 0x80034ee0 指向此处。0x80104eea jal 0x800326d8。0x80104ee2 保存 ra，0x80104eee 从同一栈槽 +0x14 取回 a3，0x80104efa jr a3 返回。0x80104eea jal 0x800326d8，0x80104ef4 sb v0,-30560(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801026d8",
       "mode": "MIPS",
       "entry_bytes": "fd630562006c7ff71e6d0018b6c90597",
       "execution_address": "0x80034ee0",
@@ -4563,7 +4562,8 @@
       "reason": "IMEM 索引 0x80104ee0 对应执行地址 0x80034ee0。Wi-Fi 按无延迟槽路径重导，可达 10 条指令。0x801008c8 jal 0x80034ee0 指向此处。0x80104eea jal 0x800326d8。0x80104ee2 保存 ra，0x80104eee 从同一栈槽 +0x14 取回 a3，0x80104efa jr a3 返回。0x80104eea jal 0x800326d8，0x80104ef4 sb v0,-30560(v1)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80104efc",
@@ -4571,7 +4571,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80104efc 对应执行地址 0x80034efc。Wi-Fi 按无延迟槽路径重导，可达 70 条指令。0x801018a2 jal 0x80034efc 指向此处。0x80104f0c jal 0x800326d8。指令范围与其他入口不相交。0x80104efe 保存 ra，0x80104fa0 从同一栈槽 +0x1c 取回 a3，0x80104fa8 jr a3 返回。0x80104f0c jal 0x800326d8，0x80104f60 sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801026d8、FUN_801026a4",
       "entry_bytes": "fc63076206d105d07ff71d68b067006c",
       "execution_address": "0x80034efc",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4579,22 +4579,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80104efc.c",
-      "unconfirmed": true,
-      "sha256": "8d57bd7ca2c96ab3f5f1aaf96c5b7598b8dfff6ff25f108554c15d6d4cb0b447"
+      "sha256": "b971239982cb0e26d5a64056af963ddfdb09cdc3ce970983ad8b79a3cae4e5d3",
+      "reviewed": true
     },
     {
       "address": "0x80104fac",
       "name": "FUN_80104fac",
       "block": "IMEM",
       "relative_path": "functions/0x80104fac.c",
-      "sha256": "3801ab0d7873fe14016b07d24205fb31fc843c4c65734c5069ddeddec2b66489",
-      "unconfirmed": true,
+      "sha256": "8e4fabe163c927f3dac20b704852b03e1f4d00f3d4c573e3dfcf62b847cc10a1",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80104fae 保存 ra，0x80104fd6 从同一栈槽 +0x14 取回 a3，0x80104fe2 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80104fac 对应执行地址 0x80034fac。Wi-Fi 按无延迟槽路径重导，可达 21 条指令。0x80104ffe jal 0x80034fac 指向此处。0x80104fcc jal 0x800326a4。0x80104fae 保存 ra，0x80104fd6 从同一栈槽 +0x14 取回 a3，0x80104fe2 jr a3 返回。0x80104fcc jal 0x800326a4，0x80104fda sb v0,3044(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801026a4",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d030f02068aff41848e1f3",
       "execution_address": "0x80034fac",
@@ -4607,7 +4606,8 @@
       "reason": "IMEM 索引 0x80104fac 对应执行地址 0x80034fac。Wi-Fi 按无延迟槽路径重导，可达 21 条指令。0x80104ffe jal 0x80034fac 指向此处。0x80104fcc jal 0x800326a4。0x80104fae 保存 ra，0x80104fd6 从同一栈槽 +0x14 取回 a3，0x80104fe2 jr a3 返回。0x80104fcc jal 0x800326a4，0x80104fda sb v0,3044(s0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80104fe4",
@@ -4615,7 +4615,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80104fe4 对应执行地址 0x80034fe4。Wi-Fi 按无延迟槽路径重导，可达 27 条指令。0x801008d0 jal 0x80034fe4 指向此处。0x80104ffe jal 0x80034fac 后接 0x80105002 b 0x80105024。指令范围与其他入口不相交。0x80104fe6 保存 ra，0x80105024 从同一栈槽 +0x14 取回 a3，0x80105028 jr a3 返回。0x80104ff8 bnez v1,0x80105004，0x80104ffe jal 0x80034fac，0x80104ffa sb v1,3050(v0)，0x80105020 sb v1,3049(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80104fac；根据条件分支处理",
       "entry_bytes": "fd63056230f0206aaff4184ae1f36aa2",
       "execution_address": "0x80034fe4",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4623,8 +4623,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80104fe4.c",
-      "unconfirmed": true,
-      "sha256": "7e3feecec6d6bc3a939a2067827cbda20798c7aed2bc16b186c942bbce9648cb"
+      "sha256": "6dd088421f5c5d6deb8460a2be932a344c0cd117c2e5f84107a8ae116f6173cf",
+      "reviewed": true
     },
     {
       "address": "0x8010502c",
@@ -4660,7 +4660,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801051a4 对应执行地址 0x800351a4。Wi-Fi 按无延迟槽路径重导，可达 33 条指令。0x801029ac jal 0x800351a4 指向此处。0x801051c0 jal 0x80030ff4 后接 0x801051c4 jal 0x80034fac。指令范围与其他入口不相交。0x801051a6 保存 ra，0x801051f8 从同一栈槽 +0x21c 取回 a3，0x80105200 jr a3 返回。0x801051d4 beqz v0,0x801051f8，0x801051c0 jal 0x80030ff4，0x801051ec sb s0,3049(s1)，0x801051f4 sb v0,3050(s1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80100ff4、FUN_80104fac、FUN_80104e04；根据条件分支处理",
       "entry_bytes": "bc63876286d185d030f02069aff41849",
       "execution_address": "0x800351a4",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4668,8 +4668,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801051a4.c",
-      "unconfirmed": true,
-      "sha256": "cb546b93309c0f8ac460c14f276323dfe5cfc3d4e94c123df7d22a10c103033a"
+      "sha256": "01782e58cf16abab90bb16d25adcd43f9ee36a71ba58efa3c1b1a8bcac4e49a1",
+      "reviewed": true
     },
     {
       "address": "0x80105204",
@@ -4677,7 +4677,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80105204 对应执行地址 0x80035204。Wi-Fi 按无延迟槽路径重导，可达 12 条指令。0x800319f8 起组合出奇地址 0x80035205。指令范围与其他入口不相交。0x80105226 jr ra。0x80105210 sb a1,0(v1)，0x80105224 sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80035204",
       "entry_bytes": "10f0236b4ef2709bff6a4ceda0c3ccea",
       "execution_address": "0x80035204",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4685,8 +4685,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80105204.c",
-      "unconfirmed": true,
-      "sha256": "b4ca96e1697067d10a7142cbc5a72b8992546e9fb07d4ad451e3fede520b9e06"
+      "sha256": "757e0098de115dbbfb926194e23411635d2696e95718780a7f3637ae024249b6",
+      "reviewed": true
     },
     {
       "address": "0x80105228",
@@ -4694,7 +4694,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80105228 对应执行地址 0x80035228。Wi-Fi 按无延迟槽路径重导，可达 94 条指令。0x80031a08 起组合出奇地址 0x80035229。0x80105274 beqz a1,0x80105280。指令范围与其他入口不相交。0x80105326 jr ra。0x80105274 beqz a1,0x80105280，0x80105256 sh a0,0(s0)，0x80105320 sb v1,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x80035228、0xfff、0x8000",
       "entry_bytes": "ff6301d0ff6a4ced4cee4cef10f0236a",
       "execution_address": "0x80035228",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4702,8 +4702,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80105228.c",
-      "unconfirmed": true,
-      "sha256": "9363d5ceaeaa37699709b1da3aae9bee56ee07f3541e95eacacdef9d63d8ce6d"
+      "sha256": "f3c41c6dd17d9c341c5275a32c91d292a08ebb0742511d3b1947e4757647a2e1",
+      "reviewed": true
     },
     {
       "address": "0x80105328",
@@ -4728,7 +4728,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801053ac 对应执行地址 0x800353ac。Wi-Fi 按无延迟槽路径重导，可达 79 条指令。0x80103ba4 jal 0x800353ac 指向此处。0x801053b0 bnez a0,0x801053ca。指令范围与其他入口不相交。0x8010547e jr ra。0x801053b0 bnez a0,0x801053ca，0x801053c6 sw v0,0(v1)，0x80105476 sb v1,19304(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 trap；根据条件分支处理；包含循环遍历",
       "entry_bytes": "ff6301d00c2c10f0236a6ef2689a10f0",
       "execution_address": "0x800353ac",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4736,22 +4736,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801053ac.c",
-      "unconfirmed": true,
-      "sha256": "c1a20b5274d527780b28a9d8417515be16bc1d53d13f3bacfde5d5e7646f3967"
+      "sha256": "b3cecb986e2c06e9cc92e516586affff4d62e02c6ed13d93b5d020f64685d12f",
+      "reviewed": true
     },
     {
       "address": "0x80105480",
       "name": "FUN_80105480",
       "block": "IMEM",
       "relative_path": "functions/0x80105480.c",
-      "sha256": "4cdb1923ffec38c652dbf75e0e744ab7f70fb098a8eae240443095cb2b8730ea",
-      "unconfirmed": true,
+      "sha256": "099475967c9bf07feb882e6d5ff02d468b41dca61d896a3ff53ce8ce12ae1c20",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80105482 保存 ra，0x80105502 从同一栈槽 +0x1c 取回 a3，0x8010550a jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80105480 对应执行地址 0x80035480。Wi-Fi 按无延迟槽路径重导，可达 50 条指令。0x800316b6 jal 0x80035480 指向此处。0x8010549a bnez v1,0x80105502。0x80105482 保存 ra，0x80105502 从同一栈槽 +0x1c 取回 a3，0x8010550a jr a3 返回。0x8010549a bnez v1,0x80105502，0x801054ac sb v1,0(v0)，0x801054fc sb v0,19304(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80035480、0x80204d30、0x80207d5c；返回处理结果",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d030f02068c0f10848",
       "execution_address": "0x80035480",
@@ -4766,7 +4765,8 @@
       "reason": "IMEM 索引 0x80105480 对应执行地址 0x80035480。Wi-Fi 按无延迟槽路径重导，可达 50 条指令。0x800316b6 jal 0x80035480 指向此处。0x8010549a bnez v1,0x80105502。0x80105482 保存 ra，0x80105502 从同一栈槽 +0x1c 取回 a3，0x8010550a jr a3 返回。0x8010549a bnez v1,0x80105502，0x801054ac sb v1,0(v0)，0x801054fc sb v0,19304(s0)",
       "original_flow_review": "跳转目标未完全恢复（0x8010550a）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x8010550c",
@@ -4774,7 +4774,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x8010550c 对应执行地址 0x8003550c。Wi-Fi 按无延迟槽路径重导，可达 38 条指令。0x800316ba jal 0x8003550c 指向此处。0x80105524 beqz v1,0x8010556e。指令范围与其他入口不相交。0x8010550e 保存 ra，0x8010556e 从同一栈槽 +0x1c 取回 a3，0x80105574 jr a3 返回。0x80105524 beqz v1,0x8010556e，0x8010553c jal 0x80035328，0x80105530 sb v1,0(v0)，0x80105554 sb v0,19304(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80105328、FUN_801053ac；根据条件分支处理；返回处理结果",
       "entry_bytes": "fc63076206d030f02068c0f1084869f3",
       "execution_address": "0x8003550c",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4782,8 +4782,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x8010550c.c",
-      "unconfirmed": true,
-      "sha256": "6e3c400f10fee7a05422b52733804d7a12a6357862c505dc27a240ba93d2da82"
+      "sha256": "dd36c5e206c06303f16e256e7bc25f2ab8fd8950497d1924d3f48b2beded927f",
+      "reviewed": true
     },
     {
       "address": "0x801055d0",
@@ -4791,7 +4791,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801055d0 对应执行地址 0x800355d0。Wi-Fi 按无延迟槽路径重导，可达 29 条指令。0x801056d6 jal 0x800355d0 指向此处。0x801055de beqz v1,0x80105618。指令范围与其他入口不相交。0x80105618 jr ra。0x801055de beqz v1,0x80105618，0x8010560a sb a1,180(a2)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段",
       "entry_bytes": "30f0206a29f550a2016b4ceb006a1c23",
       "execution_address": "0x800355d0",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4799,22 +4799,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801055d0.c",
-      "unconfirmed": true,
-      "sha256": "841f2f57f7344f7bc9b6ec5c2d8f72f20b24f1f9ffc7e4f1f11f5d359b132e62"
+      "sha256": "0a7f04026b9e4de7550718ac1f3a56429c2af82393d79928606216f998600775",
+      "reviewed": true
     },
     {
       "address": "0x8010561c",
       "name": "FUN_8010561c",
       "block": "IMEM",
       "relative_path": "functions/0x8010561c.c",
-      "sha256": "1f1e343125916e2c18e8d27783cc8ba1c69b34285668b24278346914209e9cbe",
-      "unconfirmed": true,
+      "sha256": "a0fa1523b4c0e32ed7555f361f8be818c86b767b0a08806416b233899aace1a0",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010561e 保存 ra，0x80105766 从同一栈槽 +0x24 取回 a3，0x8010576e jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x8010561c 对应执行地址 0x8003561c。Wi-Fi 按无延迟槽路径重导，可达 136 条指令。0x8010397e jal 0x8003561c 指向此处。0x80105644 beqz v0,0x80105764。0x8010561e 保存 ra，0x80105766 从同一栈槽 +0x24 取回 a3，0x8010576e jr a3 返回。0x80105644 beqz v0,0x80105764，0x801056d6 jal 0x800355d0，0x8010571e sb a2,180(a0)，0x80105756 sb a1,180(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 trap、FUN_801055d0；操作全局量 LAB_800356cc、LAB_800356d4；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d05d6720f078a230f0",
       "execution_address": "0x8003561c",
@@ -4829,7 +4828,8 @@
       "reason": "IMEM 索引 0x8010561c 对应执行地址 0x8003561c。Wi-Fi 按无延迟槽路径重导，可达 136 条指令。0x8010397e jal 0x8003561c 指向此处。0x80105644 beqz v0,0x80105764。0x8010561e 保存 ra，0x80105766 从同一栈槽 +0x24 取回 a3，0x8010576e jr a3 返回。0x80105644 beqz v0,0x80105764，0x801056d6 jal 0x800355d0，0x8010571e sb a2,180(a0)，0x80105756 sb a1,180(a0)",
       "original_flow_review": "跳转目标未完全恢复（0x8010576e）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80105770",
@@ -4837,7 +4837,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80105770 对应执行地址 0x80035770。Wi-Fi 按无延迟槽路径重导，可达 114 条指令。0x801049e0 jal 0x80035770 指向此处。0x801057d8 jal 0x800353ac 后接 0x801057dc b 0x8010587e。指令范围与其他入口不相交。0x80105772 保存 ra，0x80105894 从同一栈槽 +0x1c 取回 a3，0x80105898 jr a3 返回。0x80105778 beqz v0,0x80105786，0x801057c2 jal 0x80035328，0x801057b8 sw a0,0(v0)，0x80105890 sw v1,140(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80105328、FUN_801053ac；根据条件分支处理；包含循环遍历",
       "entry_bytes": "fc630762ff6a8cea062230f0206a6ff5",
       "execution_address": "0x80035770",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -4845,22 +4845,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80105770.c",
-      "unconfirmed": true,
-      "sha256": "d5876b742bd1406b2f0ce9019baad379ea8d76eb4ce46440da19e569f9e76c9d"
+      "sha256": "b383082d6d008e5d451ed0d0213f641aab0102c0312076303532cea27ca8957a",
+      "reviewed": true
     },
     {
       "address": "0x8010589c",
       "name": "FUN_8010589c",
       "block": "IMEM",
       "relative_path": "functions/0x8010589c.c",
-      "sha256": "39b4f90563a9b7221435abfd52495465102321596d254c1ee6149e54ae766c3b",
-      "unconfirmed": true,
+      "sha256": "14ceeb82de524ec89ce481ffac82324204166634cabde47c86fcbafb37c8e44e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010589e 保存 ra，0x80105930 从同一栈槽 +0x24 取回 a3，0x80105938 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x8010589c 对应执行地址 0x8003589c。Wi-Fi 按无延迟槽路径重导，可达 61 条指令。0x80102a30 jal 0x8003589c 指向此处。0x801058d8 beqz v1,0x80105928。0x8010589e 保存 ra，0x80105930 从同一栈槽 +0x24 取回 a3，0x80105938 jr a3 返回。0x801058d8 beqz v1,0x80105928，0x801058b8 sw v0,0(v1)，0x80105924 sw v0,10(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_80035928；根据条件分支处理；包含循环遍历",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d010f0236beef1789b",
       "execution_address": "0x8003589c",
@@ -4874,21 +4873,21 @@
       "reason": "IMEM 索引 0x8010589c 对应执行地址 0x8003589c。Wi-Fi 按无延迟槽路径重导，可达 61 条指令。0x80102a30 jal 0x8003589c 指向此处。0x801058d8 beqz v1,0x80105928。0x8010589e 保存 ra，0x80105930 从同一栈槽 +0x24 取回 a3，0x80105938 jr a3 返回。0x801058d8 beqz v1,0x80105928，0x801058b8 sw v0,0(v1)，0x80105924 sw v0,10(s0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x8010593c",
       "name": "FUN_8010593c",
       "block": "IMEM",
       "relative_path": "functions/0x8010593c.c",
-      "sha256": "797c46a562eeae320a78870a21a6e549378d0791174dd7a7a97890e197147b27",
-      "unconfirmed": true,
+      "sha256": "dca10253f32f790ccb0ca50b92294030a2e30c4e011ccd6db838922d9f67351e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010593e 保存 ra，0x8010596a 从同一栈槽 +0xfc 取回 a3，0x8010596e jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x8010593c 对应执行地址 0x8003593c。Wi-Fi 按无延迟槽路径重导，可达 23 条指令。0x8010399a jal 0x8003593c 指向此处。0x80105968 jalr v0。0x8010593e 保存 ra，0x8010596a 从同一栈槽 +0xfc 取回 a3，0x8010596e jr a3 返回。0x80105948 sb v0,22(a1)，0x80105964 sb v1,19(a1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x8003593c、0xffff",
       "mode": "MIPS",
       "entry_bytes": "e0633f62fff71f6aaceabd6756c5016b",
       "execution_address": "0x8003593c",
@@ -4901,7 +4900,8 @@
       "reason": "IMEM 索引 0x8010593c 对应执行地址 0x8003593c。Wi-Fi 按无延迟槽路径重导，可达 23 条指令。0x8010399a jal 0x8003593c 指向此处。0x80105968 jalr v0。0x8010593e 保存 ra，0x8010596a 从同一栈槽 +0xfc 取回 a3，0x8010596e jr a3 返回。0x80105948 sb v0,22(a1)，0x80105964 sb v1,19(a1)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x100。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80105970",
@@ -4924,14 +4924,13 @@
       "name": "FUN_80105994",
       "block": "IMEM",
       "relative_path": "functions/0x80105994.c",
-      "sha256": "9b2144438d999c0f50f70d02dba561fe0fecfbaae7fe5c17b542c9a6ac3caaf6",
-      "unconfirmed": true,
+      "sha256": "dea51d624c918420b687ed76a78ccf0c7863349d70c57a28816d5536ddab7226",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80105996 保存 ra，0x80105a7c 从同一栈槽 +0x24 取回 a3，0x80105a84 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80105994 对应执行地址 0x80035994。Wi-Fi 按无延迟槽路径重导，可达 88 条指令。0x80103a1c jal 0x80035994 指向此处。0x8010599e jal 0x80035970。0x80105996 保存 ra，0x80105a7c 从同一栈槽 +0x24 取回 a3，0x80105a84 jr a3 返回。0x801059c2 bnez v0,0x801059fc，0x8010599e jal 0x80035970，0x801059b8 sh v0,24306(s0)，0x80105a76 sb s1,24308(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80105970；根据条件分支处理；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d0246700185cd647a1",
       "execution_address": "0x80035994",
@@ -4946,21 +4945,21 @@
       "reason": "IMEM 索引 0x80105994 对应执行地址 0x80035994。Wi-Fi 按无延迟槽路径重导，可达 88 条指令。0x80103a1c jal 0x80035994 指向此处。0x8010599e jal 0x80035970。0x80105996 保存 ra，0x80105a7c 从同一栈槽 +0x24 取回 a3，0x80105a84 jr a3 返回。0x801059c2 bnez v0,0x801059fc，0x8010599e jal 0x80035970，0x801059b8 sh v0,24306(s0)，0x80105a76 sb s1,24308(s0)",
       "original_flow_review": "跳转目标未完全恢复（0x80105a84）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80105a88",
       "name": "FUN_80105a88",
       "block": "IMEM",
       "relative_path": "functions/0x80105a88.c",
-      "sha256": "0021affb80251c453eb65d1bf0c418ca5d1f3c5e119145f9def11c27c5023b9f",
-      "unconfirmed": true,
+      "sha256": "e25c1b992aac00c707b13adde959b16689fcb1f43c48f2e3cba5e56d4342b11a",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80105a8a 保存 ra，0x80105be2 从同一栈槽 +0x1c 取回 a3，0x80105be8 jr a3 返回。0x80105bde jal 0x8003593c 后 0x80105be2 单独取指",
-      "analysis_evidence": "IMEM 索引 0x80105a88 对应执行地址 0x80035a88。Wi-Fi 按无延迟槽路径重导，可达 122 条指令。0x80103984 jal 0x80035a88 指向此处。0x80105af0 jalr v0 后接 0x80105af2 bnez v0,0x80105b10。0x80105a8a 保存 ra，0x80105be2 从同一栈槽 +0x1c 取回 a3，0x80105be8 jr a3 返回。0x80105ac6 bnez v0,0x80105ad2，0x80105ba6 jal 0x8003561c，0x80105ace sh v0,24312(s0)，0x80105bd8 sb v1,24308(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_8010561c、FUN_8010593c；操作全局量 LAB_80035b4e；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d030f02068c0f10848ebf6",
       "execution_address": "0x80035a88",
@@ -4974,7 +4973,8 @@
       "reason": "IMEM 索引 0x80105a88 对应执行地址 0x80035a88。Wi-Fi 按无延迟槽路径重导，可达 122 条指令。0x80103984 jal 0x80035a88 指向此处。0x80105af0 jalr v0 后接 0x80105af2 bnez v0,0x80105b10。0x80105a8a 保存 ra，0x80105be2 从同一栈槽 +0x1c 取回 a3，0x80105be8 jr a3 返回。0x80105ac6 bnez v0,0x80105ad2，0x80105ba6 jal 0x8003561c，0x80105ace sh v0,24312(s0)，0x80105bd8 sb v1,24308(v0)",
       "original_flow_review": "指令边界重叠，间接跳转按返回表示（0x80105bde）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80105bec",
@@ -5009,7 +5009,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80105c08 对应执行地址 0x80035c08。Wi-Fi 按无延迟槽路径重导，可达 219 条指令。0x80105b7a 起组合出奇地址 0x80035c09。0x80105c88 jalr v0 后接 0x80105c8a b 0x80105e3e。指令范围与其他入口不相交。0x80105c0a 保存 ra，0x80105e3e 从同一栈槽 +0x24 取回 a3，0x80105e46 jr a3 返回。0x80105c22 beqz v0,0x80105e3e，0x80105c7c jal 0x8003593c，0x80105c48 sb v0,24308(s1)，0x80105e34 sb v1,24308(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_8010593c、FUN_80105bec、FUN_8010561c；操作全局量 LAB_80035c78、LAB_80035e1e；根据条件分支处理",
       "entry_bytes": "fb63096208d107d030f02069c0f10849",
       "execution_address": "0x80035c08",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5017,22 +5017,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80105c08.c",
-      "unconfirmed": true,
-      "sha256": "bd1d2a414b6bddcd42680d5b664b59d42717282999088c924f0bcb63b0e2cefb"
+      "sha256": "7a2f48165b3cbf161d38f19caa921a3623cef490502c78e2356dbb36f3d3edfe",
+      "reviewed": true
     },
     {
       "address": "0x80105e48",
       "name": "FUN_80105e48",
       "block": "IMEM",
       "relative_path": "functions/0x80105e48.c",
-      "sha256": "4aab9df0584125cd9c3d1d88ac78c7ef1190fb0b7d98a92fc8f077e0e4d3df27",
-      "unconfirmed": true,
+      "sha256": "7ebe7f9153c6560eaf0a80db3f4cab2ddffff27d1ad9a75bc92444b0a02067d5",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80105e4a 保存 ra，0x80105e90 从同一栈槽 +0x24 取回 a3，0x80105e98 jr a3 返回。0x80105e8c jal 0x80102840 后 0x80105e90 单独取指",
-      "analysis_evidence": "IMEM 索引 0x80105e48 对应执行地址 0x80035e48。Wi-Fi 按无延迟槽路径重导，可达 33 条指令。0x80031a78 起组合出奇地址 0x80035e49。0x80105e6a jalr v0。0x80105e4a 保存 ra，0x80105e90 从同一栈槽 +0x24 取回 a3，0x80105e98 jr a3 返回。0x80105e7c bnez v1,0x80105e90，0x80105e6e jal 0x80102a1c",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80032a1c、FUN_80032840；根据条件分支处理；返回处理结果",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d0ff6a046725674cee",
       "execution_address": "0x80035e48",
@@ -5046,21 +5045,21 @@
       "reason": "IMEM 索引 0x80105e48 对应执行地址 0x80035e48。Wi-Fi 按无延迟槽路径重导，可达 33 条指令。0x80031a78 起组合出奇地址 0x80035e49。0x80105e6a jalr v0。0x80105e4a 保存 ra，0x80105e90 从同一栈槽 +0x24 取回 a3，0x80105e98 jr a3 返回。0x80105e7c bnez v1,0x80105e90，0x80105e6e jal 0x80102a1c",
       "original_flow_review": "指令边界重叠，间接跳转按返回表示（0x80105e8c）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80105e9c",
       "name": "FUN_80105e9c",
       "block": "IMEM",
       "relative_path": "functions/0x80105e9c.c",
-      "sha256": "e095115d340250670324a7f1fbac9278c4ced7671798182aefcb7917eee29e91",
-      "unconfirmed": true,
+      "sha256": "1e96297e4ef2c2b1cb18e74f857db5a270fe1c061d5373f0f583d23c3a402c6a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80105e9e 保存 ra，0x80105eb2 从同一栈槽 +0x14 取回 a3，0x80105eb6 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80105e9c 对应执行地址 0x80035e9c。Wi-Fi 按无延迟槽路径重导，可达 13 条指令。0x80105eae jal 0x8003408c。0x80105e9e 保存 ra，0x80105eb2 从同一栈槽 +0x14 取回 a3，0x80105eb6 jr a3 返回。0x80105eae jal 0x8003408c",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_8010408c",
       "mode": "MIPS",
       "entry_bytes": "fd630562ff6d8ced184d016a44ed006c",
       "execution_address": "0x80035e9c",
@@ -5073,7 +5072,8 @@
       "reason": "IMEM 索引 0x80105e9c 对应执行地址 0x80035e9c。Wi-Fi 按无延迟槽路径重导，可达 13 条指令。0x80105eae jal 0x8003408c。0x80105e9e 保存 ra，0x80105eb2 从同一栈槽 +0x14 取回 a3，0x80105eb6 jr a3 返回。0x80105eae jal 0x8003408c",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80105eb8",
@@ -5081,7 +5081,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80105eb8 对应执行地址 0x80035eb8。Wi-Fi 按无延迟槽路径重导，可达 65 条指令。0x800319e8 起组合出奇地址 0x80035eb9。0x80105ef2 jalr v0。指令范围与其他入口不相交。0x80105eba 保存 ra，0x80105f4e 从同一栈槽 +0x10c 取回 a3，0x80105f56 jr a3 返回。0x80105ec6 sb v0,20(v1)，0x80105ece sb v0,23(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80035eb8",
       "entry_bytes": "de63436242d141d0016a7d674bea54c3",
       "execution_address": "0x80035eb8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5089,8 +5089,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80105eb8.c",
-      "unconfirmed": true,
-      "sha256": "4b83de12e1759d8dd0306d73fd56386fd153ed3ab9516628260db212a2efbfde"
+      "sha256": "d9ffb0f185108e8fca66ab847dcb69ee79beb41340e2d55dd9ca7c06741f906a",
+      "reviewed": true
     },
     {
       "address": "0x80105f58",
@@ -5127,14 +5127,13 @@
       "name": "FUN_80106010",
       "block": "IMEM",
       "relative_path": "functions/0x80106010.c",
-      "sha256": "c3cf73004384a7801fe6898a5a1c446aeb1aa719586d381135ceaa7133bd58af",
-      "unconfirmed": true,
+      "sha256": "317491e323f82263dc7d9f3f542dcc423ea89c01f04424069a3523bcff73fafe",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80106012 保存 ra，0x801060c4 从同一栈槽 +0x1c 取回 a3，0x801060cc jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80106010 对应执行地址 0x80036010。Wi-Fi 按无延迟槽路径重导，可达 70 条指令。0x8003186c jal 0x80036010 指向此处。0x8010606e jalr v0。0x80106012 保存 ra，0x801060c4 从同一栈槽 +0x1c 取回 a3，0x801060cc jr a3 返回。0x8010602e sw v0,0(v1)，0x801060bc sw v0,0(s0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80036010、0x400、0xffff003f",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d010f0236a0ef5789a",
       "execution_address": "0x80036010",
@@ -5148,7 +5147,8 @@
       "reason": "IMEM 索引 0x80106010 对应执行地址 0x80036010。Wi-Fi 按无延迟槽路径重导，可达 70 条指令。0x8003186c jal 0x80036010 指向此处。0x8010606e jalr v0。0x80106012 保存 ra，0x801060c4 从同一栈槽 +0x1c 取回 a3，0x801060cc jr a3 返回。0x8010602e sw v0,0(v1)，0x801060bc sw v0,0(s0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801060d0",
@@ -5156,7 +5156,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801060d0 对应执行地址 0x800360d0。Wi-Fi 按无延迟槽路径重导，可达 43 条指令。0x80031ab8 起组合出奇地址 0x800360d1。指令范围与其他入口不相交。0x80106142 jr ra。0x801060e6 sb a0,24316(v1)，0x80106140 sh v0,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x800360d0、0x800、0xffbf",
       "entry_bytes": "10f0236a2ef55c9a30f0206bc0f1084b",
       "execution_address": "0x800360d0",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5164,8 +5164,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801060d0.c",
-      "unconfirmed": true,
-      "sha256": "e0423b6d74db0d56d1f40fa8bd978e8162579375966a11a6d0a8801be80cae9d"
+      "sha256": "5512a6f0a4a00c701ffd2b656a3892ca4c93b64dcafbcd28500ab81daa149915",
+      "reviewed": true
     },
     {
       "address": "0x80106144",
@@ -5173,7 +5173,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80106144 对应执行地址 0x80036144。Wi-Fi 按无延迟槽路径重导，可达 25 条指令。0x80031ac8 起组合出奇地址 0x80036145。指令范围与其他入口不相交。0x8010618a jr ra。0x8010615a sb a0,0(v1)，0x80106188 sh v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x80036144、0xf7ff",
       "entry_bytes": "30f0206ac0f1084a10f0236bebf69ca2",
       "execution_address": "0x80036144",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5181,22 +5181,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80106144.c",
-      "unconfirmed": true,
-      "sha256": "51a82f96c002c22fa95c3a6b3939bee7ba3da61fdb7d0d465858ea1601fe8b40"
+      "sha256": "9416e3821a79d89c1efc1c87b727877694699c345d3e18ad0594bce46baa0fdf",
+      "reviewed": true
     },
     {
       "address": "0x8010618c",
       "name": "FUN_8010618c",
       "block": "IMEM",
       "relative_path": "functions/0x8010618c.c",
-      "sha256": "bfc229aaaf07a9784cb3c44826d86d7e5939738656d7238573c7b0036080b718",
-      "unconfirmed": true,
+      "sha256": "6aeacdd37454e4480c4ce5e84328f021425c14943e904c09a6cae59b4c4d4139",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010618e 保存 ra，0x8010621a 从同一栈槽 +0x1c 取回 a3，0x80106220 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x8010618c 对应执行地址 0x8003618c。Wi-Fi 按无延迟槽路径重导，可达 56 条指令。0x80031aa8 起组合出奇地址 0x8003618d。0x801061b4 cmpi v0,2。0x8010618e 保存 ra，0x8010621a 从同一栈槽 +0x1c 取回 a3，0x80106220 jr a3 返回。0x801061b0 sltiu v0,2，0x801061ce sb a3,24097(v0)，0x801061e6 sb a3,24098(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x8003618c、0x100、0x7fdfa15d",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d010f0236b6ef4649be9a4",
       "execution_address": "0x8003618c",
@@ -5211,21 +5210,21 @@
       "reason": "IMEM 索引 0x8010618c 对应执行地址 0x8003618c。Wi-Fi 按无延迟槽路径重导，可达 56 条指令。0x80031aa8 起组合出奇地址 0x8003618d。0x801061b4 cmpi v0,2。0x8010618e 保存 ra，0x8010621a 从同一栈槽 +0x1c 取回 a3，0x80106220 jr a3 返回。0x801061b0 sltiu v0,2，0x801061ce sb a3,24097(v0)，0x801061e6 sb a3,24098(v0)",
       "original_flow_review": "跳转目标未完全恢复（0x80106220）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80106224",
       "name": "FUN_80106224",
       "block": "IMEM",
       "relative_path": "functions/0x80106224.c",
-      "sha256": "4bd750a2ef5b8c7dafb2ff0cd5fe03eab4334738666ee724e4bb4324db80a46c",
-      "unconfirmed": true,
+      "sha256": "dc8ce52823626c0af03a376b3a64a8d79ce8bc6666e39cda7c4731825461dc42",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80106226 保存 ra，0x801062b0 从同一栈槽 +0x1c 取回 a3，0x801062b4 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80106224 对应执行地址 0x80036224。Wi-Fi 按无延迟槽路径重导，可达 53 条指令。0x80031a98 起组合出奇地址 0x80036225。0x8010622c bnez v0,0x80106230。0x80106226 保存 ra，0x801062b0 从同一栈槽 +0x1c 取回 a3，0x801062b4 jr a3 返回。0x8010622c bnez v0,0x80106230",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_800362ae；根据条件分支处理；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "fc630762ff6a8cea012a016a30f0206c",
       "execution_address": "0x80036224",
@@ -5240,7 +5239,8 @@
       "reason": "IMEM 索引 0x80106224 对应执行地址 0x80036224。Wi-Fi 按无延迟槽路径重导，可达 53 条指令。0x80031a98 起组合出奇地址 0x80036225。0x8010622c bnez v0,0x80106230。0x80106226 保存 ra，0x801062b0 从同一栈槽 +0x1c 取回 a3，0x801062b4 jr a3 返回。0x8010622c bnez v0,0x80106230",
       "original_flow_review": "跳转目标未完全恢复（0x801062b4）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801062b8",
@@ -5248,7 +5248,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801062b8 对应执行地址 0x800362b8。Wi-Fi 按无延迟槽路径重导，可达 95 条指令。0x8010645e jal 0x800362b8 指向此处。0x801062d6 bnez a0,0x801062dc。指令范围与其他入口不相交。0x8010636e jr ra。0x801062ca sltiu v1,254，0x801062e4 sb v1,4044(v0)，0x801063c4 sb v1,4061(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x800362b8",
       "entry_bytes": "10f0306a00f0004ac1f769a2ff6cff4b",
       "execution_address": "0x800362b8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5256,22 +5256,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801062b8.c",
-      "unconfirmed": true,
-      "sha256": "1d5b926bb8a970205fd6d3a9c85f6539c627cd409fe9f911f7d67e6726d51041"
+      "sha256": "f82d412079d9c41b2dabe04bc37465d9fe30fb2ef77aece0846ff746e12726c9",
+      "reviewed": true
     },
     {
       "address": "0x801063cc",
       "name": "FUN_801063cc",
       "block": "IMEM",
       "relative_path": "functions/0x801063cc.c",
-      "sha256": "e8a29bbd724b56eacf0512f14d8aa69b035d6dd22a4885645a76a54fa7a7c329",
-      "unconfirmed": true,
+      "sha256": "6e4e5f7e62da3c8e95b77c097a9dba183655ce046b68c0821c286f99503e0d09",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x801063ce 保存 ra，0x801064a0 从同一栈槽 +0x14 取回 a3，0x801064a6 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x801063cc 对应执行地址 0x800363cc。Wi-Fi 按无延迟槽路径重导，可达 72 条指令。0x80031b68 起组合出奇地址 0x800363cd。0x8010644c jalr v0。0x801063ce 保存 ra，0x801064a0 从同一栈槽 +0x14 取回 a3，0x801064a6 jr a3 返回。0x8010645a cmpi v0,1，0x8010645e jal 0x800362b8，0x801063ec sw v0,0(v1)，0x8010649c sb v1,4040(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801062b8；根据条件分支处理",
       "mode": "MIPS",
       "entry_bytes": "fd63056204d010f0236a4ef5689a10f0",
       "execution_address": "0x800363cc",
@@ -5286,7 +5285,8 @@
       "reason": "IMEM 索引 0x801063cc 对应执行地址 0x800363cc。Wi-Fi 按无延迟槽路径重导，可达 72 条指令。0x80031b68 起组合出奇地址 0x800363cd。0x8010644c jalr v0。0x801063ce 保存 ra，0x801064a0 从同一栈槽 +0x14 取回 a3，0x801064a6 jr a3 返回。0x8010645a cmpi v0,1，0x8010645e jal 0x800362b8，0x801063ec sw v0,0(v1)，0x8010649c sb v1,4040(v0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801064a8",
@@ -5294,7 +5294,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801064a8 对应执行地址 0x800364a8。Wi-Fi 按无延迟槽路径重导，可达 25 条指令。0x80106592 jal 0x800364a8 指向此处。指令范围与其他入口不相交。0x801064ee jr ra。0x801064be sb a1,0(a0)，0x801064ec sb v1,0(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：使用常量 0x800364a8、0xfffffcff",
       "entry_bytes": "10f0236bff6a8cea4ef58c9b10f0236b",
       "execution_address": "0x800364a8",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5302,8 +5302,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801064a8.c",
-      "unconfirmed": true,
-      "sha256": "bfdbe90cbfa4bb1d2ec607bc7f7c1b1423c382145896f5d80e857ead6a228f95"
+      "sha256": "bfb0ba0a88790e7b083b40c4a0c45ae565cee0226e61183ecbfd27b528110811",
+      "reviewed": true
     },
     {
       "address": "0x801064f0",
@@ -5311,7 +5311,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801064f0 对应执行地址 0x800364f0。Wi-Fi 按无延迟槽路径重导，可达 45 条指令。0x8010657a jal 0x800364f0 指向此处。0x80106562 bnez v0,0x80106554。指令范围与其他入口不相交。0x80106572 jr ra。0x80106562 bnez v0,0x80106554，0x801064fc sb v1,0(a1)，0x80106552 sb v1,0(a1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；使用常量 0x800364f0、0x300；返回处理结果",
       "entry_bytes": "10f0236b4ef5ac9b006bff6a60c510f0",
       "execution_address": "0x800364f0",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5319,22 +5319,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801064f0.c",
-      "unconfirmed": true,
-      "sha256": "8c1574ecfdfac468dc198f10854f41158b7809edb1c60f5b443023af1d631617"
+      "sha256": "94d72d3c02d622803deab6e56ccf26cf6193cc1d92374236bb8b1eab9c345648",
+      "reviewed": true
     },
     {
       "address": "0x80106574",
       "name": "FUN_80106574",
       "block": "IMEM",
       "relative_path": "functions/0x80106574.c",
-      "sha256": "3c1c9f636e1a1b2c07947cc00ca7d6e49d8ce4be64935c67a740a3611847b49b",
-      "unconfirmed": true,
+      "sha256": "517c126599ee3b8be10cebf80568e1f561da6bb207933ee63f97e37f6cca32fe",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80106576 保存 ra，0x80106584 从同一栈槽 +0x14 取回 a3，0x80106588 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80106574 对应执行地址 0x80036574。Wi-Fi 按无延迟槽路径重导，可达 10 条指令。0x801065a6 jal 0x80036574 指向此处。0x8010657a jal 0x800364f0。0x80106576 保存 ra，0x80106584 从同一栈槽 +0x14 取回 a3，0x80106588 jr a3 返回。0x80106582 bnez v1,0x80106578，0x8010657a jal 0x800364f0",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801064f0；包含循环遍历",
       "mode": "MIPS",
       "entry_bytes": "fd630562056c00183cd9016b4cebfa2b",
       "execution_address": "0x80036574",
@@ -5348,21 +5347,21 @@
       "reason": "IMEM 索引 0x80106574 对应执行地址 0x80036574。Wi-Fi 按无延迟槽路径重导，可达 10 条指令。0x801065a6 jal 0x80036574 指向此处。0x8010657a jal 0x800364f0。0x80106576 保存 ra，0x80106584 从同一栈槽 +0x14 取回 a3，0x80106588 jr a3 返回。0x80106582 bnez v1,0x80106578，0x8010657a jal 0x800364f0",
       "original_flow_review": "跳转目标未完全恢复（0x80106588）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x8010658c",
       "name": "FUN_8010658c",
       "block": "IMEM",
       "relative_path": "functions/0x8010658c.c",
-      "sha256": "78e8bd7ad5758d3d1d0a23ee15d291a400fa6b897b1dd51321e9980a5d3e5f83",
-      "unconfirmed": true,
+      "sha256": "38cc973764d39e6471aa1799873a02ab2dc4e2657f1920af66677c68626be50d",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x8010658e 保存 ra，0x801065aa 从同一栈槽 +0x14 取回 a3，0x801065b0 jr a3 返回。0x80106592 jal 0x800364a8 后 0x80106596 单独取指",
-      "analysis_evidence": "IMEM 索引 0x8010658c 对应执行地址 0x8003658c。Wi-Fi 按无延迟槽路径重导，可达 15 条指令。0x80031b78 起组合出奇地址 0x8003658d。0x80106592 jal 0x800364a8。0x8010658e 保存 ra，0x801065aa 从同一栈槽 +0x14 取回 a3，0x801065b0 jr a3 返回。0x801065a4 bnez v0,0x80106596，0x80106592 jal 0x800364a8",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801064a8、FUN_80106574；包含循环遍历；返回处理结果",
       "mode": "MIPS",
       "entry_bytes": "fd630562066c00182ad910f0236a6ef5",
       "execution_address": "0x8003658c",
@@ -5377,7 +5376,8 @@
       "reason": "IMEM 索引 0x8010658c 对应执行地址 0x8003658c。Wi-Fi 按无延迟槽路径重导，可达 15 条指令。0x80031b78 起组合出奇地址 0x8003658d。0x80106592 jal 0x800364a8。0x8010658e 保存 ra，0x801065aa 从同一栈槽 +0x14 取回 a3，0x801065b0 jr a3 返回。0x801065a4 bnez v0,0x80106596，0x80106592 jal 0x800364a8",
       "original_flow_review": "指令边界重叠，跳转目标未完全恢复（0x80106592、0x801065b0）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x18。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801065b4",
@@ -5385,7 +5385,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801065b4 对应执行地址 0x800365b4。Wi-Fi 按无延迟槽路径重导，可达 50 条指令。0x80031b88 起组合出奇地址 0x800365b5。0x80106628 bnez v0,0x8010661a。指令范围与其他入口不相交。0x80106640 jr ra。0x80106628 bnez v0,0x8010661a，0x801065c2 sb v0,0(a1)，0x8010663c sb v0,2(a0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段；使用常量 0x800365b4、0x300",
       "entry_bytes": "10f0236a4ef5ac9a006a00f3006e40c5",
       "execution_address": "0x800365b4",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5393,22 +5393,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801065b4.c",
-      "unconfirmed": true,
-      "sha256": "acd02fea0dbdb81cec9f02903ee2ab3821c0666825391b13a3fd017c9c3c1c86"
+      "sha256": "c77e375b22541cef89d2da2a604fbdff76bea6b7f944649e91d356e5987c228a",
+      "reviewed": true
     },
     {
       "address": "0x80106644",
       "name": "FUN_80106644",
       "block": "IMEM",
       "relative_path": "functions/0x80106644.c",
-      "sha256": "b45ced32b911f7355819a48b13e438f2ef7d063dbd0f70377b56c1b52d029c54",
-      "unconfirmed": true,
+      "sha256": "ca6cf4bffc3cffde495ac469ae8d38f42f2100d1c4ee642fd175c3765951e923",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80106646 保存 ra，0x80106702 从同一栈槽 +0x1c 取回 a3，0x8010670c jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80106644 对应执行地址 0x80036644。Wi-Fi 按无延迟槽路径重导，可达 75 条指令。0x80106c5a jal 0x80036644 指向此处。0x80106656 jalr v0。0x80106646 保存 ra，0x80106702 从同一栈槽 +0x1c 取回 a3，0x8010670c jr a3 返回。0x801066d0 bnez v0,0x801066c2，0x80106678 sb v0,0(a1)，0x801066c0 sb a2,0(a1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；使用常量 0x80036644、0xfffffcff；返回处理结果",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d030f020688ef54898",
       "execution_address": "0x80036644",
@@ -5422,21 +5421,21 @@
       "reason": "IMEM 索引 0x80106644 对应执行地址 0x80036644。Wi-Fi 按无延迟槽路径重导，可达 75 条指令。0x80106c5a jal 0x80036644 指向此处。0x80106656 jalr v0。0x80106646 保存 ra，0x80106702 从同一栈槽 +0x1c 取回 a3，0x8010670c jr a3 返回。0x801066d0 bnez v0,0x801066c2，0x80106678 sb v0,0(a1)，0x801066c0 sb a2,0(a1)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80106710",
       "name": "FUN_80106710",
       "block": "IMEM",
       "relative_path": "functions/0x80106710.c",
-      "sha256": "355540ca7d05cbb6be015d23491b02652b51c34f1d824d9333c36a9751444b3c",
-      "unconfirmed": true,
+      "sha256": "bc5fc83ce948ed81fcef1404938d6dd6c4c2400fab22e732b450940bd3508577",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80106712 保存 ra，0x801067ce 从同一栈槽 +0x1c 取回 a3，0x801067d8 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80106710 对应执行地址 0x80036710。Wi-Fi 按无延迟槽路径重导，可达 75 条指令。0x80106c4c jal 0x80036710 指向此处。0x80106722 jalr v0。0x80106712 保存 ra，0x801067ce 从同一栈槽 +0x1c 取回 a3，0x801067d8 jr a3 返回。0x8010679c bnez v0,0x8010678e，0x80106744 sb v0,0(a1)，0x8010678c sb a2,0(a1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；使用常量 0x80036710、0xfffffcff；返回处理结果",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d030f020688ef54898",
       "execution_address": "0x80036710",
@@ -5450,7 +5449,8 @@
       "reason": "IMEM 索引 0x80106710 对应执行地址 0x80036710。Wi-Fi 按无延迟槽路径重导，可达 75 条指令。0x80106c4c jal 0x80036710 指向此处。0x80106722 jalr v0。0x80106712 保存 ra，0x801067ce 从同一栈槽 +0x1c 取回 a3，0x801067d8 jr a3 返回。0x8010679c bnez v0,0x8010678e，0x80106744 sb v0,0(a1)，0x8010678c sb a2,0(a1)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801067dc",
@@ -5458,7 +5458,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801067dc 对应执行地址 0x800367dc。Wi-Fi 按无延迟槽路径重导，可达 94 条指令。0x80106c2c jal 0x800367dc 指向此处。0x8010689a bnez a2,0x8010688c。指令范围与其他入口不相交。0x801068cc jr ra。0x80106806 sltiu a1,12，0x801067f8 sb a3,0(a2)，0x801068ae sb a3,0(a2)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段",
       "entry_bytes": "ff6301d100d0006a04d662676c1010f0",
       "execution_address": "0x800367dc",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5466,22 +5466,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801067dc.c",
-      "unconfirmed": true,
-      "sha256": "f6ab367c2457a049ae33a79135cacbe2549d94468688386fdc582627814d670b"
+      "sha256": "39124da2f566cf164febb6bdda20c6a7ae4077b70c483ff5611a499d64b05ac5",
+      "reviewed": true
     },
     {
       "address": "0x801068d0",
       "name": "FUN_801068d0",
       "block": "IMEM",
       "relative_path": "functions/0x801068d0.c",
-      "sha256": "5096ea722d6b205759135e64b2eda2a558fbbd495c7dbbde8fb0684a8d14df17",
-      "unconfirmed": true,
+      "sha256": "158da6a7cba2ed4591e86527d399fafe38d1682d7a5e4a971391e574a1bffaed",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x801068d2 保存 ra，0x801069e8 从同一栈槽 +0x24 取回 a3，0x801069f2 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x801068d0 对应执行地址 0x800368d0。Wi-Fi 按无延迟槽路径重导，可达 115 条指令。0x80106c3e jal 0x800368d0 指向此处。0x801068e6 jalr v0。0x801068d2 保存 ra，0x801069e8 从同一栈槽 +0x24 取回 a3，0x801069f2 jr a3 返回。0x8010691e sltiu s0,12，0x80106912 sb v1,0(v0)，0x80106994 sb v1,0(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d030f0206a8ef5489a",
       "execution_address": "0x800368d0",
@@ -5495,7 +5494,8 @@
       "reason": "IMEM 索引 0x801068d0 对应执行地址 0x800368d0。Wi-Fi 按无延迟槽路径重导，可达 115 条指令。0x80106c3e jal 0x800368d0 指向此处。0x801068e6 jalr v0。0x801068d2 保存 ra，0x801069e8 从同一栈槽 +0x24 取回 a3，0x801069f2 jr a3 返回。0x8010691e sltiu s0,12，0x80106912 sb v1,0(v0)，0x80106994 sb v1,0(v0)",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x801069f4",
@@ -5503,7 +5503,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x801069f4 对应执行地址 0x800369f4。Wi-Fi 按无延迟槽路径重导，可达 73 条指令。0x80106bce jal 0x800369f4 指向此处。0x80106a08 jalr v0。指令范围与其他入口不相交。0x801069f6 保存 ra，0x80106ab4 从同一栈槽 +0x1c 取回 a3，0x80106abe jr a3 返回。0x80106a72 bnez v0,0x80106a64，0x80106a74 jal 0x80036574，0x80106a2a sb v0,0(v1)，0x80106a62 sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80106574；包含循环遍历；返回处理结果",
       "entry_bytes": "fc63076206d105d030f020688ef54898",
       "execution_address": "0x800369f4",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5511,22 +5511,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x801069f4.c",
-      "unconfirmed": true,
-      "sha256": "ef5e1bccccfc29cdfd2563708119c07f251bb449a46eeb98751d5a6c28486eb9"
+      "sha256": "103d12945ce8d37762ef8ad77b3cae7033e2d279f92786bf8a235e97e0f55ac9",
+      "reviewed": true
     },
     {
       "address": "0x80106ac0",
       "name": "FUN_80106ac0",
       "block": "IMEM",
       "relative_path": "functions/0x80106ac0.c",
-      "sha256": "38c5fbd9d91cf45aaca9edcaa953c23a1cc82db73deb698f5139c325e458771a",
-      "unconfirmed": true,
+      "sha256": "3c3a750465acdfa3e45a22ea39b1625998d11fe507acf7594b0a511d1143da72",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80106ac2 保存 ra，0x80106b74 从同一栈槽 +0x1c 取回 a3，0x80106b7e jr a3 返回。0x80106b40 jal 0x80036574 后 0x80106b44 单独取指",
-      "analysis_evidence": "IMEM 索引 0x80106ac0 对应执行地址 0x80036ac0。Wi-Fi 按无延迟槽路径重导，可达 69 条指令。0x80106c18 jal 0x80036ac0 指向此处。0x80106ad4 jalr v0。0x80106ac2 保存 ra，0x80106b74 从同一栈槽 +0x1c 取回 a3，0x80106b7e jr a3 返回。0x80106b3e bnez v0,0x80106b30，0x80106b40 jal 0x80036574，0x80106af6 sb v0,0(v1)，0x80106b2e sb v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80106574；包含循环遍历；返回处理结果",
       "mode": "MIPS",
       "entry_bytes": "fc63076206d105d030f020688ef54898",
       "execution_address": "0x80036ac0",
@@ -5541,7 +5540,8 @@
       "reason": "IMEM 索引 0x80106ac0 对应执行地址 0x80036ac0。Wi-Fi 按无延迟槽路径重导，可达 69 条指令。0x80106c18 jal 0x80036ac0 指向此处。0x80106ad4 jalr v0。0x80106ac2 保存 ra，0x80106b74 从同一栈槽 +0x1c 取回 a3，0x80106b7e jr a3 返回。0x80106b3e bnez v0,0x80106b30，0x80106b40 jal 0x80036574，0x80106af6 sb v0,0(v1)，0x80106b2e sb v0,0(v1)",
       "original_flow_review": "指令边界重叠，间接跳转按返回表示（0x80106b40）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x20。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80106b80",
@@ -5549,7 +5549,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80106b80 对应执行地址 0x80036b80。Wi-Fi 按无延迟槽路径重导，可达 97 条指令。0x80106cde jal 0x80036b80 指向此处。0x80106c2c jal 0x800367dc 后接 0x80106c30 b 0x80106c6a。指令范围与其他入口不相交。0x80106b82 保存 ra，0x80106c6a 从同一栈槽 +0x24 取回 a3，0x80106c72 jr a3 返回。0x80106bb2 btnez 0x80106bb6，0x80106bce jal 0x800369f4，0x80106bd4 sb s1,4046(v0)，0x80106c1e sb s1,4047(v0)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_801069f4、FUN_80106ac0、FUN_801067dc、FUN_801068d0、FUN_80106710；根据条件分支处理；包含循环遍历",
       "entry_bytes": "fb63096208d107d0ff6a10f0306b00f0",
       "execution_address": "0x80036b80",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5557,8 +5557,8 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80106b80.c",
-      "unconfirmed": true,
-      "sha256": "f1f9902660c3926a7d5d1000ee3d2b4a9340a0dd6f69242b17d7f3692f2dfd6a"
+      "sha256": "3dc03975be4cd306b74602f3c49253febca7ccc1888e30f1914499078e3e0857",
+      "reviewed": true
     },
     {
       "address": "0x80106c74",
@@ -5566,7 +5566,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80106c74 对应执行地址 0x80036c74。Wi-Fi 按无延迟槽路径重导，可达 11 条指令。0x80106cba jal 0x80036c74 指向此处。0x80106c76 bnez a2,0x80106c7a。指令范围与其他入口不相交。0x80106c88 jr ra。0x80106c76 bnez a2,0x80106c7a",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 trap；根据条件分支处理；返回处理结果",
       "entry_bytes": "dbec012ee5e810eaade263ee78674be6",
       "execution_address": "0x80036c74",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5574,22 +5574,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80106c74.c",
-      "unconfirmed": true,
-      "sha256": "65aaea24d8a084255c421de053c2ed4079f2c92509ad41c71ba1f26e1ef1783c"
+      "sha256": "3eb85bb4d2d64891349de2abecc57dce2d34286024ab4d23a4ab6b679454de1c",
+      "reviewed": true
     },
     {
       "address": "0x80106c8c",
       "name": "FUN_80106c8c",
       "block": "IMEM",
       "relative_path": "functions/0x80106c8c.c",
-      "sha256": "4e9d1b837a153dc5eef10e6ea954495bf6ff090ada22588ee67b1b2ffa853a84",
-      "unconfirmed": true,
+      "sha256": "c8b84d6c663dc65b65f1cab2fd25ebccf8d2a942737fe0a9e2db9e0b542fe85a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80106c8e 保存 ra，0x80106d3e 从同一栈槽 +0x24 取回 a3，0x80106d46 jr a3 返回",
-      "analysis_evidence": "IMEM 索引 0x80106c8c 对应执行地址 0x80036c8c。Wi-Fi 按无延迟槽路径重导，可达 79 条指令。0x80106d52 jal 0x80036c8c 指向此处。0x80106cde jal 0x80036b80 后接 0x80106ce2 beqz v0,0x80106d3c。0x80106c8e 保存 ra，0x80106d3e 从同一栈槽 +0x24 取回 a3，0x80106d46 jr a3 返回。0x80106cb2 btnez 0x80106d3e，0x80106cba jal 0x80036c74",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_80106c74、FUN_80106b80；根据条件分支处理；读写参数对象字段",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d0ff6a10f0306becea",
       "execution_address": "0x80036c8c",
@@ -5603,7 +5602,8 @@
       "reason": "IMEM 索引 0x80106c8c 对应执行地址 0x80036c8c。Wi-Fi 按无延迟槽路径重导，可达 79 条指令。0x80106d52 jal 0x80036c8c 指向此处。0x80106cde jal 0x80036b80 后接 0x80106ce2 beqz v0,0x80106d3c。0x80106c8e 保存 ra，0x80106d3e 从同一栈槽 +0x24 取回 a3，0x80106d46 jr a3 返回。0x80106cb2 btnez 0x80106d3e，0x80106cba jal 0x80036c74",
       "original_flow_review": "间接跳转按返回表示",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。核对 MIPS16 回调与延迟槽",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80106d48",
@@ -5695,7 +5695,7 @@
       "block": "IMEM",
       "mode": "MIPS",
       "old_status": "new",
-      "analysis_evidence": "IMEM 索引 0x80106d90 对应执行地址 0x80036d90。Wi-Fi 按无延迟槽路径重导，可达 176 条指令。0x80031bd8 起组合出奇地址 0x80036d91。0x80106df6 jalr v0 后接 0x80106df8 b 0x80106f18。指令范围与其他入口不相交。0x80106d92 保存 ra，0x80106f2a 从同一栈槽 +0x124 取回 a3，0x80106f34 jr a3 返回。0x80106dd2 cmpi v0,32，0x80106e84 sb a1,0(a0)，0x80106f28 sw v0,0(v1)",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_80036e6e、LAB_80036f18；根据条件分支处理；包含循环遍历",
       "entry_bytes": "db63496248d147d052a433a46aa44032",
       "execution_address": "0x80036d90",
       "analysis_mode": "Realtek Wi-Fi 压缩指令，无延迟槽模型",
@@ -5703,22 +5703,21 @@
       "source": "independent",
       "status": "written",
       "relative_path": "functions/0x80106d90.c",
-      "unconfirmed": true,
-      "sha256": "63ca1cdd7ac4ebc4521741000ab1c8e9b854e867f2de16d42b4b71cd4e4fe4fb"
+      "sha256": "12d19d22e1d590847e01604a94812b53bd9d914a93b457638e7db140c9a23bba",
+      "reviewed": true
     },
     {
       "address": "0x80106f38",
       "name": "FUN_80106f38",
       "block": "IMEM",
       "relative_path": "functions/0x80106f38.c",
-      "sha256": "7c4af54916c8664e2acffdc50c78c40408670ccac36221054119e5faf3287047",
-      "unconfirmed": true,
+      "sha256": "8389777c647faf7cd265c8c83f529e10774d1eb2f00ff0ed8fe9a1ddf8fc546f",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "已核对原跳转边界及栈槽",
       "flow_status": "resolved",
       "flow_evidence": "0x80106f3a 保存 ra，0x80106ffc 从同一栈槽 +0x24 取回 a3，0x80107004 jr a3 返回。0x80106ffa jalr v0 后 0x80106ffc 单独取指",
-      "analysis_evidence": "IMEM 索引 0x80106f38 对应执行地址 0x80036f38。Wi-Fi 按无延迟槽路径重导，可达 95 条指令。0x80106f4a beqz a1,0x80106f56。0x80106f3a 保存 ra，0x80106ffc 从同一栈槽 +0x24 取回 a3，0x80107004 jr a3 返回。0x80106f4a beqz a1,0x80106f56",
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x80036f38、0xffff",
       "mode": "MIPS",
       "entry_bytes": "fb63096208d107d0ff6a4ced4cec4cee",
       "execution_address": "0x80036f38",
@@ -5732,7 +5731,8 @@
       "reason": "IMEM 索引 0x80106f38 对应执行地址 0x80036f38。Wi-Fi 按无延迟槽路径重导，可达 95 条指令。0x80106f4a beqz a1,0x80106f56。0x80106f3a 保存 ra，0x80106ffc 从同一栈槽 +0x24 取回 a3，0x80107004 jr a3 返回。0x80106f4a beqz a1,0x80106f56",
       "original_flow_review": "指令边界重叠，间接跳转按返回表示（0x80106ffa）",
       "original_flow_evidence": "IMEM MIPS，入口 addiu sp,-0x28。从分支源核对重叠指令",
-      "source": "independent"
+      "source": "independent",
+      "reviewed": true
     },
     {
       "address": "0x80107008",

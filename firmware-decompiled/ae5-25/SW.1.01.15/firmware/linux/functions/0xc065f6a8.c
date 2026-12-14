@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_update_reordering 的调用。
+// 功能：处理 RENO 拥塞算法下重复 ACK 与重排序记录，超过阈值时调用 tcp_update_reordering 调整乱序度量。
 // 名称：tcp_check_reno_reordering
 // 地址：0xc065f6a8
 // 组件：Linux

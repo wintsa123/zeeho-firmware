@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MRateToHwRate、config_phydm_write_txagc_8733b 的调用。
+// 功能：实现 rtl8733b_set_tx_power_index：设置、写入或发送数据；调用 MRateToHwRate、config_phydm_write_txagc_8733b、printk、s、warn_slowpath_null，使用字符串 "UNKNOWN"，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8733b_set_tx_power_index
 // 地址：0xae594
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_seconds、fat_calc_dir_size 的调用。
+// 功能：从目录项/簇号填充 FAT inode：解析时间、大小、属性、起始簇，计算目录大小和链接数，设置 inode 权限与操作。
 // 名称：fat_fill_inode
 // 地址：0xc04db64c
 // 组件：Linux

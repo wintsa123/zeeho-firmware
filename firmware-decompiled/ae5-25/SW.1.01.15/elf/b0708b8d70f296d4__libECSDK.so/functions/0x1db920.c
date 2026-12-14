@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_get_object、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ASN1_get_object、ERR_put_error、FUN_001dd39c、ASN1_template_free、FUN_001dc478，使用字符串 "tasn_dec.c"，并访问全局量 LAB_001db9e6，按多分支选择处理路径。
 // 名称：FUN_001db920
 // 地址：0x1db920
 // 组件：libECSDK.so

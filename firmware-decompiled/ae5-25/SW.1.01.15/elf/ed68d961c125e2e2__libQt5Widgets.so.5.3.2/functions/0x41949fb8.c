@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、isSortingEnabled 的调用。
+// 功能：实现 insertItems：设置、写入或发送数据；调用 QListWidget::insertItems、FUN_4194af5c、QMetaObject::cast、isSortingEnabled、FUN_4194afda，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：insertItems
 // 地址：0x41949fb8
 // 组件：libQt5Widgets.so.5.3.2

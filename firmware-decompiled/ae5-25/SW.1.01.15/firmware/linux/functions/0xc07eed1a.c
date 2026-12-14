@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__mutex_init 的调用。
+// 功能：初始化 iptables 表框架：分配表数组，初始化每张表的互斥锁与链表头，并注册 pernet 子系统，失败时释放数组。
 // 名称：xt_init
 // 地址：0xc07eed1a
 // 组件：Linux

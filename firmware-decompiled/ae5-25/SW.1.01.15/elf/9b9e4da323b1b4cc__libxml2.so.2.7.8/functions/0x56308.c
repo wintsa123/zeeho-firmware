@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、xmlParseCharEncoding 的调用。
+// 功能：实现 htmlNodeDumpFileFormat：转换、编码或序列化数据；调用 xmlInitParser、xmlParseCharEncoding、xmlFindCharEncodingHandler、xmlOutputBufferCreateFile、htmlNodeDumpFormatOutput，使用字符串 "ascii"，并访问全局量 DAT_000a6aea，根据条件分支处理。
 // 名称：htmlNodeDumpFileFormat
 // 地址：0x56308
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::QPainter、QAbstractButton::text 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPainter::QPainter、QAbstractButton::text、QStyleOptionToolBox::QStyleOptionToolBox、FUN_419035b8、QWidget::style，读写参数对象字段。
 // 名称：FUN_4190366a
 // 地址：0x4190366a
 // 组件：libQt5Widgets.so.5.3.2

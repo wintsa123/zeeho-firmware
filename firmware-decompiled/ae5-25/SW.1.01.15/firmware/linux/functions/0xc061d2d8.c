@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release、HintPreloadData 的调用。
+// 功能：在跨网络命名空间转发前清理 skb：释放 dst、递减 secpath 引用并清除 mark；xnet 标志置位时还清除 socket 归属与析构回调。
 // 名称：skb_scrub_packet
 // 地址：0xc061d2d8
 // 组件：Linux

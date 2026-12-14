@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_easy_reset、curl_easy_init 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 curl_easy_reset、curl_easy_init、curl_easy_cleanup、FUN_001d66aa、FUN_001d6b3c，根据条件分支处理。
 // 名称：FUN_001d658c
 // 地址：0x1d658c
 // 组件：libalibabacloud-oss-cpp-sdk.so

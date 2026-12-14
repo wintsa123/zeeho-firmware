@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 floor、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 floor、VectorSignedToFloat、ABS、FUN_0006fe00、FUN_0006fc14，使用字符串 "/home/yangyonghai/code/0_gocsdk/wapm/jni/webr…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0005b48c
 // 地址：0x5b48c
 // 组件：gocsdk

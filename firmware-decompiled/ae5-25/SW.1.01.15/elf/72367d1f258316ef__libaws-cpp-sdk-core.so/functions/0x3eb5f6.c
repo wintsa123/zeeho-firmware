@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：为 JSON map 分配并构造红黑树节点：按 pair<const string,JsonView> 的参数申请 _Rb_tree_node 并 placement 构造其值。
 // 名称：_M_create_node<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>,Aws::Crt::JsonView>
 // 地址：0x3eb5f6
 // 组件：libaws-cpp-sdk-core.so

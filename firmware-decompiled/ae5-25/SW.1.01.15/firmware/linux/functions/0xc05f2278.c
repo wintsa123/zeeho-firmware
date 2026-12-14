@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_cpu_get、down_write 的调用。
+// 功能：刷新指定 CPU 策略：取得 policy 写锁并复制当前策略，调用驱动 get 更新频率后再调用 cpufreq_set_policy 应用并释放引用。
 // 名称：cpufreq_update_policy
 // 地址：0xc05f2278
 // 组件：Linux

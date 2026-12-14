@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen8to16 的调用。
+// 功能：实现 strdup8to16：处理相关业务逻辑；调用 strlen8to16、FUN_42185f20、malloc、FUN_421842a8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：strdup8to16
 // 地址：0x421843b4
 // 组件：libcutils.so

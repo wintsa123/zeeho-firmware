@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_fatal_assert 的调用。
+// 功能：断言库已初始化：未初始化时记录致命日志并触发断言，提示先调用 aws_http_library_init
 // 名称：aws_http_fatal_assert_library_initialized
 // 地址：0x447fdc
 // 组件：libaws-cpp-sdk-core.so

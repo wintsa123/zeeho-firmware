@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的释放路径（input_free_device），调用 devres_destroy、warn_slowpath_null、put_device。
+// 功能：释放未注册的输入设备：若由 devm 分配则 devres_destroy，否则 put_device 释放引用，并做参数检查告警。
 // 名称：input_free_device
 // 地址：0xc05e5334
 // 组件：Linux

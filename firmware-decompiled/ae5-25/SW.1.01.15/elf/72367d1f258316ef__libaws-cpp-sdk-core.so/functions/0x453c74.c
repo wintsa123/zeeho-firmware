@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：结合通道消息池与上游开销申请可用于写入的最大消息缓冲区
 // 名称：aws_channel_slot_acquire_max_message_for_write
 // 地址：0x453c74
 // 组件：libaws-cpp-sdk-core.so

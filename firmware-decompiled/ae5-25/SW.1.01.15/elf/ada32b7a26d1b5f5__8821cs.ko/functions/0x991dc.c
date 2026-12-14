@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、rtw_hal_read_bbreg 的调用。
+// 功能：实现 rtw_dump_phy_rx_counters：输出日志或调试信息；调用 warn_slowpath_null、rtw_hal_read_bbreg、_rtw_read8，使用字符串 "../sdk/wifi/drivers/rtl8821cs/hal/hal_com.c"，并访问全局量 LAB_000992a8，根据条件分支处理。
 // 名称：rtw_dump_phy_rx_counters
 // 地址：0x991dc
 // 组件：8821cs.ko

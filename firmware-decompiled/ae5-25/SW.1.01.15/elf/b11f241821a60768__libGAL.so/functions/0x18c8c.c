@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Free 的调用。
+// 功能：实现 gcoBRUSH_Delete：清理、释放相关资源或注销对象；调用 gcoOS_Free，操作全局量 DAT_000554f4，根据条件分支处理，读写参数对象字段。
 // 名称：gcoBRUSH_Delete
 // 地址：0x18c8c
 // 组件：libGAL.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、add_mtd_blktrans_dev 的调用。
+// 功能：添加 mtdblock 设备：分配 mtdblk_dev 结构并调用 add_mtd_blktrans_dev 注册块设备，失败时释放。
 // 名称：mtdblock_add_mtd
 // 地址：0xc05acaf8
 // 组件：Linux

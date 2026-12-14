@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：FloatLE：判断 float 值是否小于等于给定上界。
 // 名称：FloatLE
 // 地址：0xa98b4
 // 组件：libtesting-resources.so

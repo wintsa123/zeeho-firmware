@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、CsrBtScCancelUiS 的调用。
+// 功能：实现 CsrBtScCmConnectionRejSecurityIndRemoteBondingS：处理相关业务逻辑；调用 block、CsrBtBdAddrEq、CsrBtScCancelUiS、CsrBtScRejectPendingMsg、CsrBtCmAclDetachReqSendEx，操作全局量 LAB_000de5d0、LAB_001855f4，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtScCmConnectionRejSecurityIndRemoteBondingS
 // 地址：0x185528
 // 组件：libGbtsTask.so

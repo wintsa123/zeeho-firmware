@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_deinit、direct_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_mutex_deinit、direct_free，读写参数对象字段，返回处理结果。
 // 名称：FUN_000450f8
 // 地址：0x450f8
 // 组件：libdirectfb-1.6.so.0.3.0

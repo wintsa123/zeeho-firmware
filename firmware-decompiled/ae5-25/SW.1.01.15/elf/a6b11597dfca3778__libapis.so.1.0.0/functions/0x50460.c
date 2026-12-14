@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：释放 QList<WifiStaInfo*> 的全部元素并销毁 QListData：先调用 0x5043e 释放区间 [begin,end) 元素，再 QListData::dispose。
 // 名称：FUN_00050460
 // 地址：0x50460
 // 组件：libapis.so.1.0.0

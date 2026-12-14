@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的注册路径（tty_register_driver），调用 alloc_chrdev_region、register_chrdev_region、tty_cdev_add。
+// 功能：注册 tty 驱动：分配/注册字符设备号，设置 cdev，初始化 ttys/termios 表并加入全局 tty_drivers 链表，创建驱动设备
 // 名称：tty_register_driver
 // 地址：0xc05526c8
 // 组件：Linux

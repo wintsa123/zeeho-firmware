@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算资源对齐要求：按 IORESOURCE_MEM/IO 标志选择取 size 或 start 的对齐值。
 // 名称：resource_alignment
 // 地址：0xc0422450
 // 组件：Linux

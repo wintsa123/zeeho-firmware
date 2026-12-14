@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigprocmask、__errno_location 的调用。
+// 功能：实现 direct_sigprocmask：处理相关业务逻辑；调用 sigprocmask、__errno_location、errno2result，根据条件分支处理。
 // 名称：direct_sigprocmask
 // 地址：0x2016c
 // 组件：libdirect-1.6.so.0.3.0

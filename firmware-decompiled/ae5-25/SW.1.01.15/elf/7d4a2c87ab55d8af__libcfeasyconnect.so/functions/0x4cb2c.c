@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：DashTheme01::SingleBackClick：若蓝牙电话处于来电状态且标志位切换成功，则切换标志并隐藏电话界面；否则通过 ActivityManager 以 "cfeasyconnect" 关闭当前活动并释放返回的共享对象。
 // 名称：SingleBackClick
 // 地址：0x4cb2c
 // 组件：libcfeasyconnect.so

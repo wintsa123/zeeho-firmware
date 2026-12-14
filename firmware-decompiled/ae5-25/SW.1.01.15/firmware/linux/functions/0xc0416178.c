@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_killable、printk 的调用。
+// 功能：chunkmem 打开操作：在线程-块跟踪表中登记当前线程 id，已存在则引用计数加 1，表满 0x32 时返回 -ENOMEM
 // 名称：chunkmem_open
 // 地址：0xc0416178
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 8 处的函数指针间接调用。
+// 功能：若凭据提供者注册了关停回调则调用之，传入保存的用户数据。
 // 名称：aws_credentials_provider_invoke_shutdown_callback
 // 地址：0x41dab0
 // 组件：libaws-cpp-sdk-core.so

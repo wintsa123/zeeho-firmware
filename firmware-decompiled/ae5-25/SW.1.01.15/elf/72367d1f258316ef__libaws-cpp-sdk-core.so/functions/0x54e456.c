@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回已解析端点结果的类型（URL/错误）；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_resolved_endpoint_get_type
 // 地址：0x54e456
 // 组件：libaws-cpp-sdk-core.so

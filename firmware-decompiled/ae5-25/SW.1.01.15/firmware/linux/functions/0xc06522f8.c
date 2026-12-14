@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：刷新 IPv4 路由缓存：递增路由生成号并发出生成号变更通知，使后续查找不再命中旧路由缓存。
 // 名称：rt_cache_flush
 // 地址：0xc06522f8
 // 组件：Linux

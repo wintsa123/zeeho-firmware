@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、wmemmove 的调用。
+// 功能：实现 _M_mutate：处理相关业务逻辑；调用 block、std::wstring::_M_mutate、DataMemoryBarrier、wmemmove、_Rep::_S_create，操作全局量 LAB_41cce7be，根据条件分支处理，包含循环遍历。
 // 名称：_M_mutate
 // 地址：0x41cce738
 // 组件：libstdc++.so.6.0.28

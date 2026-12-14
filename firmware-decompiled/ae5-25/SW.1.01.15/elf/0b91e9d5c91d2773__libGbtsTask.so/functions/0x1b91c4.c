@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBslFindBdAddrIndex、CsrBtBdAddrToEtherAddr 的调用。
+// 功能：实现 CsrBtBslXStateCsrBtCmBnepConnectReqSendTimerHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtBslFindBdAddrIndex、CsrBtBdAddrToEtherAddr、CsrBtCmBnepConnectReq_struct、__stack_chk_fail、CsrBtCmPutMessageDownstream，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtBslXStateCsrBtCmBnepConnectReqSendTimerHandler
 // 地址：0x1b91c4
 // 组件：libGbtsTask.so

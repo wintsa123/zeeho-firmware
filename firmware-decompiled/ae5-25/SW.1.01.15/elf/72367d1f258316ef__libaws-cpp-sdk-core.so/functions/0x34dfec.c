@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::push_back 的调用。
+// 功能：UUID 字节区间转十六进制：遍历 [param_3,param_4) 的每个字节，拆成高/低两个十六进制字符依次 push_back 到目标字符串。
 // 名称：FUN_0034dfec
 // 地址：0x34dfec
 // 组件：libaws-cpp-sdk-core.so

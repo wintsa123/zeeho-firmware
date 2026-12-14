@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：整体重定位 string_view 区间：对可平凡重定位元素调用 _S_relocate 搬移到新存储并返回目标尾。
 // 名称：_S_do_relocate
 // 地址：0x3f5122
 // 组件：libaws-cpp-sdk-core.so

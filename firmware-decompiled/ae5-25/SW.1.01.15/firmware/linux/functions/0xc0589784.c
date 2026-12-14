@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、apply_constraint 的调用。
+// 功能：移除 PM QoS 请求：校验请求已加入后从约束链表删除，调用 apply_constraint 撤销并用 __memzero 清空请求。
 // 名称：__dev_pm_qos_remove_request
 // 地址：0xc0589784
 // 组件：Linux

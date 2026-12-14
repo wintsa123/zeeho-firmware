@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 == iVar2。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001fcd5a，返回处理结果。
 // 名称：FUN_001fcce8
 // 地址：0x1fcce8
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：键盘启动处理：在自旋锁保护下增加 LED 锁计数，若全局 LED 状态有效则调用 kbd_update_leds_helper 把 LED 同步到设备。
 // 名称：kbd_start
 // 地址：0xc055c7d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sec_write_cam_ent、write_cam_cache 的调用。
+// 功能：实现 _write_cam：设置、写入或发送数据；调用 rtw_sec_write_cam_ent、write_cam_cache。
 // 名称：_write_cam
 // 地址：0x3ded8
 // 组件：8821cs.ko

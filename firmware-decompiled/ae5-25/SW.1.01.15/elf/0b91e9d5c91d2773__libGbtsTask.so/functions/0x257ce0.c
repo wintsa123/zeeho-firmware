@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrPmemFree 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrPmemAlloc、CsrPmemFree、writePtrValue、sdp_uint16_w、sdp_uint32_w，根据条件分支处理。
 // 名称：FUN_00257ce0
 // 地址：0x257ce0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_SetDispDisableDirectly 的调用。
+// 功能：实现 SetDispDisableDirectly：清理、释放相关资源或注销对象；调用 dispctrl::DispControl::SetDispDisableDirectly、MID_DISP_SetDispDisableDirectly，返回处理结果。
 // 名称：SetDispDisableDirectly
 // 地址：0x20358
 // 组件：libdisp_service.so

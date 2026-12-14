@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、CARRY4 的调用。
+// 功能：IPv4 UDP GRO 接收：拉取 UDP 头并记录网络头偏移，按 skb 校验和状态处理 UDP 校验与 GRO 校验和完成，设置 CHECKSUM 标志后调用 udp_gro_receive 聚合到同流。
 // 名称：udp4_gro_receive
 // 地址：0xc0675428
 // 组件：Linux

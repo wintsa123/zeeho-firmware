@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：静态初始化 C++ iostream：若 (param_1==1 && param_2==0xffff) 则执行 ios_base::Init 构造并以 __aeabi_atexit 注册析构。
 // 名称：FUN_003fdc5a
 // 地址：0x3fdc5a
 // 组件：libaws-cpp-sdk-core.so

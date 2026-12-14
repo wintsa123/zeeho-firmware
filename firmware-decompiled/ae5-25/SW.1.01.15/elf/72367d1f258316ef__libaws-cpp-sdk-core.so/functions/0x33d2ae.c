@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnderlyingSocket、connect 的调用。
+// 功能：SimpleUDP::ConnectToHost：按 IPv6/IPv4 地址族选择地址构造辅助函数，解析主机与端口后调用 connect。
 // 名称：ConnectToHost
 // 地址：0x33d2ae
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_lookup、blkg_create 的调用。
+// 功能：查找或创建 blkg：在 blkcg 的 radix tree 中查找队列对应 blkg，未命中时调用 blkg_create 创建。
 // 名称：blkg_lookup_create
 // 地址：0xc052b10c
 // 组件：Linux

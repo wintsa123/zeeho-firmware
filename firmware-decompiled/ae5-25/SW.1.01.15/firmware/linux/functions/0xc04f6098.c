@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_dump_packed_tags2_tags_only_part_0、yaffs_dump_tags2_part_0 的调用。
+// 功能：把 yaffs_tags 打包为 YAFFS2 packed tags 的前 16 字节：直接复制 chunkId/seqNumber 等字段，并对非空标签整理 tag 类型、设备号等扩展信息，调试时转储后做端序转换。
 // 名称：yaffs_pack_tags2_tags_only
 // 地址：0xc04f6098
 // 组件：Linux

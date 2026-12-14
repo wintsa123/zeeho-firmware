@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlGetLastChild、xmlNewCDataBlock 的调用。
+// 功能：实现 xmlSAX2CDataBlock：处理相关业务逻辑；调用 xmlGetLastChild、xmlNewCDataBlock、xmlAddChild、xmlTextConcat，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSAX2CDataBlock
 // 地址：0xb8788
 // 组件：libxml2.so.2.9.4

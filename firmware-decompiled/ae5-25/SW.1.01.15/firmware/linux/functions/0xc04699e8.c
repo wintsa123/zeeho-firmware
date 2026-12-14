@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __set_page_dirty_nobuffers、account_page_redirty 的调用。
+// 功能：写回回调中把页重新标脏：调用 __set_page_dirty_nobuffers 置脏并修正 wb 的 redirty 统计。
 // 名称：redirty_page_for_writepage
 // 地址：0xc04699e8
 // 组件：Linux

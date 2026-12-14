@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_write、ASN1_INTEGER_get 的调用。
+// 功能：实现 OCSP_REQUEST_print：输出日志或调试信息；调用 BIO_write、ASN1_INTEGER_get、BIO_printf、lu、GENERAL_NAME_print，使用字符串 "OCSP Request Data: "，根据条件分支处理，包含循环遍历。
 // 名称：OCSP_REQUEST_print
 // 地址：0x123bc8
 // 组件：libcrypto.so.1.1

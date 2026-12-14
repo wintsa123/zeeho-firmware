@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、netlink_rcv_skb 的调用。
+// 功能：sock_diag netlink 接收入口：在全局互斥锁下调用 netlink_rcv_skb，以 sock_diag_rcv_msg 处理消息。
 // 名称：sock_diag_rcv
 // 地址：0xc06393bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：设置 simple_transaction 的结果长度：若长度超过 0xffc（一页减去 4 字节长度头）则触发 software_udf BUG；否则把长度写入 file->private_data(0x78) 指向的事务结构首字段。
 // 名称：simple_transaction_set
 // 地址：0xc04aaa9c
 // 组件：Linux

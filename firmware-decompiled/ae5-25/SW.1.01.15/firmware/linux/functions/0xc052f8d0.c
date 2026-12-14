@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__kmalloc 的调用。
+// 功能：构造 kobject 的完整路径字符串（沿 parent 拼接 kset 名称）
 // 名称：kobject_get_path
 // 地址：0xc052f8d0
 // 组件：Linux

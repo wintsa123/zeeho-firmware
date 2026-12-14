@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、Parameter::writeInt 的调用。
+// 功能：实现 play：处理相关业务逻辑；调用 playback::ClientPlayer::play、XOSAL::RemoteCall::allocParameter、Parameter::writeInt、XOSAL::RemoteCall::trigger、Parameter::readInt，根据条件分支处理，返回处理结果。
 // 名称：play
 // 地址：0x14878
 // 组件：libplayback.so

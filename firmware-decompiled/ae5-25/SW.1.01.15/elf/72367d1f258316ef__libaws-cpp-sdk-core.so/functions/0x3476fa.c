@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsObject、std::__cxx11::string::c_str 的调用。
+// 功能：DocumentView::ValueExists(const string&) const：仅在当前为对象且按键查到非 null 子项时返回 true；非对象或键缺失/值为 null 返回 false。
 // 名称：ValueExists
 // 地址：0x3476fa
 // 组件：libaws-cpp-sdk-core.so

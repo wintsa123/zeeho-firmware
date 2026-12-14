@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial 的调用。
+// 功能：替换 16 字节字段时更新协议校验和：用 csum_partial 计算新旧 16 字节块的校验和差，按 carry 折叠后加到 skb->csum（伪首部场景）。
 // 名称：inet_proto_csum_replace16
 // 地址：0xc06365e4
 // 组件：Linux

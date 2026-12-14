@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、direct_mutex_unlock 的调用。
+// 功能：实现 DirectUnregisterInterface：清理、释放相关资源或注销对象；调用 direct_mutex_lock、direct_mutex_unlock、direct_free、direct_messages_bug，使用字符串 "DirectUnregisterInterface"，并访问全局量 DAT_00035668，根据条件分支处理。
 // 名称：DirectUnregisterInterface
 // 地址：0x18574
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：解析SIT隧道encap netlink属性：填充lwtunnel封装类型与参数。
 // 名称：ipip6_netlink_encap_parms
 // 地址：0xc06bcfa4
 // 组件：Linux

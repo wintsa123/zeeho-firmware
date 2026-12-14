@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_alloc_forget、__memzero 的调用。
+// 功能：按 FUSE 创建/链接响应建立新目录项：发送请求并解析 entry_out，获取或创建 inode，用 d_instantiate_no_diralias 挂接 dentry，更新属性与缓存超时，失败时排队 forget 释放 inode。
 // 名称：create_new_entry.constprop.0
 // 地址：0xc04e2250
 // 组件：Linux

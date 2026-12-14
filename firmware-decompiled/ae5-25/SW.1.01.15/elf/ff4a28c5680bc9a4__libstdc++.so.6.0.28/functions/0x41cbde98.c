@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、std::string::copy 的调用。
+// 功能：实现 __numpunct_fill_cache<wchar_t>：构造异常对象并抛出异常；调用 block、std::__facet_shims::__numpunct_fill_cache<wchar_t>、operator_new__、std::string::copy、DataMemoryBarrier，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__numpunct_fill_cache<wchar_t>
 // 地址：0x41cbde98
 // 组件：libstdc++.so.6.0.28

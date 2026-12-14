@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0。
+// 功能：实现 IDirectFB_SetAppFocus：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x192fa3bb、0x192fa3ac，返回处理结果。
 // 名称：IDirectFB_SetAppFocus
 // 地址：0x36c54
 // 组件：libdirectfb-1.6.so.0.3.0

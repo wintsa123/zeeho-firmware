@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audio::SPAudioSetting::createVolume、QMessageLogger::debug 的调用。
+// 功能：按流类型查询音量：调用 Volume 虚表 +0x98 读取原始值，除以 100.0 并四舍五入得到 0-100 档位，写回输出参数并打印调试日志。
 // 名称：getVolumeByStreamType
 // 地址：0x426e0
 // 组件：libapis.so.1.0.0

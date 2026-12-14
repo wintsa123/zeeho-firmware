@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_erase、printk 的调用。
+// 功能：释放 binder_thread：从 proc 的 threads 树删除，清理其事务栈中的 in/out 事务和待处理回复，唤醒等待者并释放线程结构。
 // 名称：binder_free_thread
 // 地址：0xc060fcc0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_init 的调用。
+// 功能：初始化 qdisc 看门狗高精度定时器：hrtimer_init 指定时钟与模式，保存所属 qdisc 指针并设置到期回调函数。
 // 名称：qdisc_watchdog_init
 // 地址：0xc063e8e4
 // 组件：Linux

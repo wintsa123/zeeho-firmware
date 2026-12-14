@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAbcspMsgSend、driver_CsrQueueMsgTake 的调用。
+// 功能：实现 CsrAbcspBgintSend：设置、写入或发送数据；调用 pthread_mutex_lock、pthread_mutex_unlock、CsrAbcspMsgSend、driver_CsrQueueMsgTake、driver_CsrPmemFree，根据条件分支处理。
 // 名称：CsrAbcspBgintSend
 // 地址：0x313a0
 // 组件：libGbtsDriver.so

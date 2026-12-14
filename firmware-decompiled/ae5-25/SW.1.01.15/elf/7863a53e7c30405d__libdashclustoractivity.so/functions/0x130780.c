@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PkwhDataInfo slot_setItem1_updata 中可见请求重绘。
+// 功能：PkwhDataInfo::slot_setItem1_updata：取参数高字节与 this[0x1b0] 比较，变化时写入并刷新界面。
 // 名称：slot_setItem1_updata
 // 地址：0x130780
 // 组件：libdashclustoractivity.so

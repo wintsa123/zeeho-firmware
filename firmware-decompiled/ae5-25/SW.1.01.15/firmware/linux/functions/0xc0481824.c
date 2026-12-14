@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_check_address、ptep_clear_flush_young 的调用。
+// 功能：检查页在给定 VMA/地址的访问情况：__page_check_address 取 PTE，若 VMA 已锁定则记录锁定标志并结束；否则 ptep_clear_flush_young 判断 young，累加引用计数与 vm_flags，最后递减剩余 mapcount 决定是否继续。
 // 名称：page_referenced_one
 // 地址：0xc0481824
 // 组件：Linux

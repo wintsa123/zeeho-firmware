@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、platform_device_unregister 的调用。
+// 功能：卸载 CFCP 按键平台驱动和设备。
 // 名称：cfcp_keypad_exit
 // 地址：0xc06161f4
 // 组件：Linux

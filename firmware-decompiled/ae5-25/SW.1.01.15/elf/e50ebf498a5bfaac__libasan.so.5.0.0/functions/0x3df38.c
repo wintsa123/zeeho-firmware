@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003c468、FUN_0003c7c4。
+// 功能：实现 __asan_stack_malloc_7：初始化、分配或创建对象并建立所需关联；调用 FUN_0003c468、FUN_0003c7c4、FUN_000ed6e4、AddrIsInMem、FUN_000d39f0，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015e9f4，根据条件分支处理。
 // 名称：__asan_stack_malloc_7
 // 地址：0x3df38
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、snmp6_seq_show_item64_constprop_0 的调用。
+// 功能：输出/proc/net/dev_snmp6/<dev>：打印ifIndex及该设备IPv6、ICMPv6、UDP6统计。
 // 名称：snmp6_dev_seq_show
 // 地址：0xc06bc6b8
 // 组件：Linux

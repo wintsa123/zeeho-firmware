@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_switch_to_get_mode、_IO_free_backup_area 的调用。
+// 功能：实现 __underflow：处理相关业务逻辑；调用 _IO_switch_to_get_mode、FUN_41dc16e4、_IO_free_backup_area、FUN_41dc1600、FUN_41dbf290，操作全局量 LAB_41dc1860，根据条件分支处理，返回处理结果。
 // 名称：__underflow
 // 地址：0x41dc17f8
 // 组件：libc-2.30.so

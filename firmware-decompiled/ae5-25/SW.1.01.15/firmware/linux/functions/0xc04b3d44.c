@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__blkdev_get 的调用。
+// 功能：带 holder 的块设备打开：处理 BLK_OPEN/独占标志，先 get_gendisk 识别整盘或分区并用 bdget_disk 取得对应 bdev；在 bdev mutex 下等待 bd_holder 位锁（bit_waitqueue/prepare_to_wait/schedule），检查 holder 冲突（返回 -EBUSY），成功后写入 holder 标识 0xc04b3d15 并递增计数、唤醒等待者，必要时 disk_block_events，解锁并 iput 返回 bdev
 // 名称：blkdev_get
 // 地址：0xc04b3d44
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateSwap：复制、移动或整理数据；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateSwap、google::protobuf::io::Printer::Print、$classname$::Swap、google::protobuf::io::Printer::Indent、FieldGeneratorMap::get，使用字符串 "void $classname$::Swap($classname$* othe…
 // 名称：GenerateSwap
 // 地址：0x4a1f4
 // 组件：libprotoc.so.8.0.0

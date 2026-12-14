@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattResetPrivateCentralTimer、CsrBtCmLeScanReq_struct 的调用。
+// 功能：实现 CsrBtGattConnFsmPrivateCentralAttConnected：处理相关业务逻辑；调用 CsrBtGattResetPrivateCentralTimer、CsrBtCmLeScanReq_struct、CsrBtCmPutMessageDownstream、CsrBtGattConnInstCentralFindAddressOwner、fsm_32bit_run，使用字符串 "GATT FSM invalid state"，并访问全局量 LAB_002d79dc，根据条件分支处理。
 // 名称：CsrBtGattConnFsmPrivateCentralAttConnected
 // 地址：0x2d7970
 // 组件：libGbtsTask.so

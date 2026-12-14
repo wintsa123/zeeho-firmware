@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flow_cache_cpu_prepare_constprop_0、__flow_cache_shrink 的调用。
+// 功能：flow cache 的 per-netns CPU 热插拔回调：CPU 上线（状态 3/0x13）时准备该 CPU 的哈希表，下线（7/0x17）时收缩清理该 CPU 缓存，其余事件直接返回 1。
 // 名称：flow_cache_cpu
 // 地址：0xc063a968
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num 的调用。
+// 功能：实现 SSL_get0_dane_tlsa：查询、读取或获取所需数据；调用 OPENSSL_sk_num，根据条件分支处理，读写参数对象字段。
 // 名称：SSL_get0_dane_tlsa
 // 地址：0x332e4
 // 组件：libssl.so.1.1

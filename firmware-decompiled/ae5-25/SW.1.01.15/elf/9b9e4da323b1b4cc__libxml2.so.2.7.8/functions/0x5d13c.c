@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00059b1a。
+// 功能：实现 xmlXPathWrapExternal：处理相关业务逻辑；调用 FUN_00059b1a，使用字符串 "creating user object "，根据条件分支处理，返回处理结果。
 // 名称：xmlXPathWrapExternal
 // 地址：0x5d13c
 // 组件：libxml2.so.2.7.8

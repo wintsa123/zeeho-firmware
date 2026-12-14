@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：统计当前构造类型 TLV 下的子 TLV 数量；入参 param_1，主要调用 FUN_005494e8，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_der_decoder_tlv_count
 // 地址：0x54958c
 // 组件：libaws-cpp-sdk-core.so

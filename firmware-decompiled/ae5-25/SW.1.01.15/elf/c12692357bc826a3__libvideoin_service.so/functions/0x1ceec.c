@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::incStrong、CallbackManager::addClient 的调用。
+// 功能：实现 establishCallback：处理相关业务逻辑；调用 videoin::VideoIn::establishCallback、android::RefBase::incStrong、CallbackManager::addClient、sp、__android_log_print，使用字符串 "VideoInImpl"，根据条件分支处理，返回处理结果。
 // 名称：establishCallback
 // 地址：0x1ceec
 // 组件：libvideoin_service.so

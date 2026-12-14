@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：遍历客户端 KeyShare 列表，按所选组查找条目并分派 ECC 或 PQ 混合接收处理
 // 名称：FUN_0048d934
 // 地址：0x48d934
 // 组件：libaws-cpp-sdk-core.so

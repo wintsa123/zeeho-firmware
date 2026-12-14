@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、reciprocal_value 的调用。
+// 功能：分配并初始化 flex_array 容器：按元素大小计算每页可容纳数量、校验元素总数上限，分配结构体并在小对象模式下初始化内联 parts 区。
 // 名称：flex_array_alloc
 // 地址：0xc0538930
 // 组件：Linux

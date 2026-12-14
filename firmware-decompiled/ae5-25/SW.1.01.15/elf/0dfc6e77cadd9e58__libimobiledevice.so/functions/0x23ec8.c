@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_copy 的调用。
+// 功能：实现 mobilebackup2_send_message：输出日志或调试信息；调用 plist_get_node_type、plist_copy、device_link_service_send_process_message、plist_new_dict、plist_new_string，使用字符串 "MessageName"，并访问全局量 LAB_00023ee8，根据条件分支处理。
 // 名称：mobilebackup2_send_message
 // 地址：0x23ec8
 // 组件：libimobiledevice.so

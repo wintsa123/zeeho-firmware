@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、wait_spi_idle 的调用。
+// 功能：读取 SPI NAND 厂商/设备 ID：发送 READID 命令，读取 ID 数据并写回输出参数。
 // 名称：spi_nand_readid
 // 地址：0xc05b3d30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：获取播放器信息的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTAudioMgr_SendCmd_getPlayerInfo
 // 地址：0x37948
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_reallocate_map 的调用。
+// 功能：实现 _M_push_back_aux<CarbitECSDK::ABuffer*const&>：设置、写入或发送数据；调用 _M_push_back_aux<CarbitECSDK::ABuffer* const&>、_M_reallocate_map、operator_new，根据条件分支处理，读写参数对象字段。
 // 名称：_M_push_back_aux<CarbitECSDK::ABuffer*const&>
 // 地址：0xfc234
 // 组件：libECSDK.so

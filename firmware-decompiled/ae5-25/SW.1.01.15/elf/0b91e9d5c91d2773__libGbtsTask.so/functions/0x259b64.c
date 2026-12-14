@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ap_is_log_enable、get_log_level、__android_log_print、FUN_00259a80、__stack_chk_fail，使用字符串 "send_dm_sync_connect_complete_from_sync"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_00259b64
 // 地址：0x259b64
 // 组件：libGbtsTask.so

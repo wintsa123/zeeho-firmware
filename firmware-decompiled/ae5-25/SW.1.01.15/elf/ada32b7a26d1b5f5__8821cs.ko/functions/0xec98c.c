@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 _halrf_dump_subpage：输出日志或调试信息；调用 snprintf、printk、odm_set_bb_reg、odm_get_bb_reg，使用字符串 " ===============[ Subpage_%d start]==========…"，根据条件分支处理，包含循环遍历。
 // 名称：_halrf_dump_subpage
 // 地址：0xec98c
 // 组件：8821cs.ko

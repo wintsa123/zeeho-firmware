@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0056bcc8。
+// 功能：获取 NUMA/CPU 组数量：若系统未提供 numa_num_configured_nodes 函数则返回 1，否则调用它并把结果至少钳制为 1 返回。
 // 名称：aws_get_cpu_group_count
 // 地址：0x56bd58
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、add_wait_queue 的调用。
+// 功能：注销 rtnl_link_ops：持有 RTNL 锁并等待并发 newlink 注册结束（等待队列），调用 __rtnl_link_unregister 删除相关设备，最后 netdev_run_todo 并解锁。
 // 名称：rtnl_link_unregister
 // 地址：0xc0635994
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 complete、kthread_stop 的调用。
+// 功能：释放 usb-storage 实例：停止控制线程、释放私有数据与回调、URB、传输缓冲、coherent DMA 内存和 scsi_host 引用。
 // 名称：release_everything
 // 地址：0xc05cdaac
 // 组件：Linux

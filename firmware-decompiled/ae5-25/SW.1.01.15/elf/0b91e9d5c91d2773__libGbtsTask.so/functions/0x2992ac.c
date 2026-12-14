@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAmGetBcValue、CsrAmGetEndpointToConfig 的调用。
+// 功能：实现 CsrAmStreamConfigCfm：处理相关业务逻辑；调用 CsrAmGetBcValue、CsrAmGetEndpointToConfig、CsrAmIssueBccmdConfigStream、CsrAmIssueBccmdStreamTransStart、CsrCmnListElementGetFirst，根据条件分支处理，读写参数对象字段。
 // 名称：CsrAmStreamConfigCfm
 // 地址：0x2992ac
 // 组件：libGbtsTask.so

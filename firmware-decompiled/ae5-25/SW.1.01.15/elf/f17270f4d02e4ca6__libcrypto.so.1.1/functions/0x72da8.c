@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OPENSSL_sk_new_null 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00072738、ERR_put_error、FUN_00071d10、OPENSSL_sk_new_null、OPENSSL_sk_num，使用字符串 "crypto/asn1/tasn_dec.c"，并访问全局量 LAB_00072f68，根据条件分支处理。
 // 名称：FUN_00072da8
 // 地址：0x72da8
 // 组件：libcrypto.so.1.1

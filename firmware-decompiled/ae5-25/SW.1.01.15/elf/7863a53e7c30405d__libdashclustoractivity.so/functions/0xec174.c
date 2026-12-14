@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 showWarnView、hideFaultDialog 的调用。
+// 功能：BaseDialog::reCreatWarnView：重建告警/故障视图；置 this[0x118]=0，若 this+0x7c 指针非空则 showWarnView(false) 与 showWarnView(true)；若 this[0x126] 非 0 则 hideFaultDialog 并用 this+0xe0 的 DIALOG_INFO 重新 showFaultDialog；最后 this[0x118]=1。
 // 名称：reCreatWarnView
 // 地址：0xec174
 // 组件：libdashclustoractivity.so

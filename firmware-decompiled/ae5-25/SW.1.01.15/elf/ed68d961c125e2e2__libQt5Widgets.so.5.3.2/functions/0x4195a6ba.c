@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant 的调用。
+// 功能：实现 maybeExtraItemCache：处理相关业务逻辑；调用 QGraphicsItemPrivate::maybeExtraItemCache、FUN_4195f97c、FUN_41960b18、QVariant::~QVariant，返回处理结果。
 // 名称：maybeExtraItemCache
 // 地址：0x4195a6ba
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 preempt_schedule_common 的调用。
+// 功能：自旋锁持有期间的 cond_resched 实现：检查抢占计数和 thread_info 的 need_resched 标志，若允许抢占则调用 preempt_schedule_common 让出 CPU，返回 1 表示已重新获取过锁。
 // 名称：__cond_resched_lock
 // 地址：0xc0434144
 // 组件：Linux

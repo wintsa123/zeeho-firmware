@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Alloc_node::_Alloc_node、end 的调用。
+// 功能：_Rb_tree 的 _M_insert_range_unique：把迭代器区间 [first,last) 依次通过 _Alloc_node 插入为唯一键节点。
 // 名称：_M_insert_range_unique<std::_Rb_tree_iterator<std::pair<std::__cxx11::string_const,Aws::FileSystem::DirectoryEntry>>>
 // 地址：0x343f30
 // 组件：libaws-cpp-sdk-core.so

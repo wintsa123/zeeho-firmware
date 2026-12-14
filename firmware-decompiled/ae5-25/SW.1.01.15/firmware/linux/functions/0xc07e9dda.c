@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、static_key_slow_dec 的调用。
+// 功能：初始化 GIC 中断控制器：校验仅有一个 GIC 实例，保存芯片数据与 CPU 映射，注册 CPU 热插拔状态并设置 handle_irq，分配中断描述符、建立 legacy irq domain，配置 distributor 与 CPU 接口。
 // 名称：gic_init
 // 地址：0xc07e9dda
 // 组件：Linux

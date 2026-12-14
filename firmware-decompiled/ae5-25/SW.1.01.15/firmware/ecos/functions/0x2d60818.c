@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d5f0f0、FUN_ram_02d58ce8、FUN_ram_02d54ee6、FUN_ram_02d58ca2、FUN_ram_02d54eda，使用字符串 "[UOP] : DVD_IF_MODULE_NOT_INITIALIZED "，并访问全局量 LAB_ram_02d608c8，按多分支选择处理路径。
 // 名称：FUN_ram_02d60818
 // 地址：0x2d60818
 // 组件：eCos

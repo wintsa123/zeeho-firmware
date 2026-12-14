@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_find、aws_logger_get 的调用。
+// 功能：按入站帧查找对应活动 H2 流：在活动流哈希表按 stream id 查找；不存在时依据 stream id 奇偶、连接角色和 GOAWAY/上次流 ID 判断是否属于 IDLE 非法帧、应忽略还是新建，非法时记录帧类型日志并返回 H2 PROTOCOL_ERROR，必要时在已关闭流缓存中处理
 // 名称：s_get_active_stream_for_incoming_frame
 // 地址：0x435ab4
 // 组件：libaws-cpp-sdk-core.so

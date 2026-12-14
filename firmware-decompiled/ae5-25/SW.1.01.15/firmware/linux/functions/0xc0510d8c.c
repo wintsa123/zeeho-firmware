@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、crypto_alloc_tfm 的调用。
+// 功能：获取默认 RNG：加锁后若全局实例尚未创建，则分配默认 RNG 变换并用随机种子按 seedsize 长度重置（失败销毁 tfm），成功后引用计数加一并返回。
 // 名称：crypto_get_default_rng
 // 地址：0xc0510d8c
 // 组件：Linux

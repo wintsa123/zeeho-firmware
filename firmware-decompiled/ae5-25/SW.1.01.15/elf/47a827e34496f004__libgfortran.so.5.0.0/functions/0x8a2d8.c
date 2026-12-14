@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_generate_error、VectorShiftRight 的调用。
+// 功能：实现 _gfortran_st_backspace：处理相关业务逻辑；调用 block、FUN_00091a8c、FUN_0009792c、_gfortran_generate_error、FUN_00097cbc，使用字符串 "Cannot BACKSPACE a file opened for DIRECT acc…"，并访问全局量 DAT_000c49c4，根据条件分支处理。
 // 名称：_gfortran_st_backspace
 // 地址：0x8a2d8
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：SpTableList::hightColor() const：以值返回全局 QColor 高亮色（DAT_42005c60 起），供列表自绘项使用。
 // 名称：hightColor
 // 地址：0x41fe8c74
 // 组件：libcomwidgets.so.1.0.0

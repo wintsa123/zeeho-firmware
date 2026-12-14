@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_to_user 的调用。
+// 功能：把 RPC 响应拷贝给用户：按消息标志选择小包直接拷贝或大包经 rpc_check_seq 后拷贝，并处理用户缓冲区
 // 名称：rpc_to_user
 // 地址：0xc0417a30
 // 组件：Linux

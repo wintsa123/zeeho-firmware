@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的获取路径（uart_get_info），调用 __memzero、mutex_lock、jiffies_to_msecs。
+// 功能：填充 serial_struct：读取端口类型、基址、IRQ、波特率、flags、xmit_fifo 等字段并返回给调用者。
 // 名称：uart_get_info
 // 地址：0xc056566c
 // 组件：Linux

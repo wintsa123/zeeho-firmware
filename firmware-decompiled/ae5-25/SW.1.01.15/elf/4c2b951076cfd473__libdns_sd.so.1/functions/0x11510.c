@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recv、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 recv、__errno_location、syslog，使用字符串 "dnssd_clientstub read_all: EINTR continue"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00011510
 // 地址：0x11510
 // 组件：libdns_sd.so.1

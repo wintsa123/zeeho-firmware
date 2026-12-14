@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按掩码对两段缓冲执行异或：循环 param_3 字节，把 param_1 与 param_2 对应字节异或后，仅在 param_4 等于 0xff 时写回 param_1，返回 0。
 // 名称：FUN_004fc0ac
 // 地址：0x4fc0ac
 // 组件：libaws-cpp-sdk-core.so

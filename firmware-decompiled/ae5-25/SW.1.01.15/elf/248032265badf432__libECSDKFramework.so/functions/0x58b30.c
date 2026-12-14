@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：加锁上报整车原始信息事件（type 18），以 data 为键发送二进制缓冲。
 // 名称：uploadVehicleInfo
 // 地址：0x58b30
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005aa94。
+// 功能：实现 dfb_surface_pool_leave：处理相关业务逻辑；调用 FUN_0005aa94，操作全局量 DAT_000c0cf8、DAT_000c0cb8，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_surface_pool_leave
 // 地址：0x5b138
 // 组件：libdirectfb-1.6.so.0.3.0

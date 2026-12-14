@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的注册路径（i2c_register_board_info），调用 down_write、up_write、kmem_cache_alloc。
+// 功能：注册板级 I2C 设备信息：获取全局 board_list 写锁，遍历传入的 i2c_board_info 数组，为每项分配节点并设置总线号，把节点挂入全局 board_list，同时更新最大总线号；内核内存不足时返回 -ENOMEM。
 // 名称：i2c_register_board_info
 // 地址：0xc05eb478
 // 组件：Linux

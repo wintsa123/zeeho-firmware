@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、warn_slowpath_fmt 的调用。
+// 功能：BPF 解释器主函数：依据指令集 opcode 循环译码执行 eBPF 程序，维护寄存器/A/X/栈状态，处理 skb 读写、helper 调用、除法、分支与内存访问，遇到未知操作码打印告警。
 // 名称：__bpf_prog_run
 // 地址：0xc045ecf0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pthread_mutexattr_gettype：处理相关业务逻辑；使用常量 0xf000dff，返回处理结果。
 // 名称：pthread_mutexattr_gettype
 // 地址：0x420f92c0
 // 组件：libpthread-2.30.so

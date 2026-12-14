@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、strlen 的调用。
+// 功能：实现 att_debug_ind：输出日志或调试信息；调用 block、CsrPmemAlloc、strlen、CsrMemDup、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：att_debug_ind
 // 地址：0x27c698
 // 组件：libGbtsTask.so

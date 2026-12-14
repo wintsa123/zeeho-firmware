@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init_copy、aws_byte_buf_append_null_terminator 的调用。
+// 功能：IMDS IAM 凭据 JSON 解析回调：拷贝响应、解析 AccessKeyId/SecretAccessKey/Token/Expiration 字段生成凭据对象并回调。
 // 名称：FUN_0040a07a
 // 地址：0x40a07a
 // 组件：libaws-cpp-sdk-core.so

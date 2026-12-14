@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00219c06。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00219c06、std::min<unsigned_int>，返回处理结果。
 // 名称：FUN_0021983a
 // 地址：0x21983a
 // 组件：libalibabacloud-oss-cpp-sdk.so

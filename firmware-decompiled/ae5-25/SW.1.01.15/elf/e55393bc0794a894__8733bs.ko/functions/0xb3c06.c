@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8733bs_recv_hdl、_rtw_up_sema 的调用。
+// 功能：实现 recv_tasklet：查询、读取或获取所需数据；调用 rtl8733bs_recv_hdl、_rtw_up_sema，根据条件分支处理，读写参数对象字段。
 // 名称：recv_tasklet
 // 地址：0xb3c06
 // 组件：8733bs.ko

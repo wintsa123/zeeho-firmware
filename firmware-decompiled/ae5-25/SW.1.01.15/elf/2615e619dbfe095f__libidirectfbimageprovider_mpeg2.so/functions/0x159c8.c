@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_malloc、MPEG2_Error 的调用。
+// 功能：实现 MPEG2_Write_Frame：设置、写入或发送数据；调用 direct_malloc、MPEG2_Error、FUN_0001556c、FUN_00015308、direct_free，使用字符串 "malloc failed"，并访问全局量 DAT_00016fd4，根据条件分支处理。
 // 名称：MPEG2_Write_Frame
 // 地址：0x159c8
 // 组件：libidirectfbimageprovider_mpeg2.so

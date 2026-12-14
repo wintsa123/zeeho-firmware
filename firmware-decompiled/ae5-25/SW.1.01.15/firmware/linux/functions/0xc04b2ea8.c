@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_enter、CARRY4 的调用。
+// 功能：块设备按页读：检查块设备请求队列是否实现 read_page 回调，若存在则进入队列并把 bdev 起始扇区偏移加到页扇区后调用回调，退出队列并返回结果（未实现返回 -EOPNOTSUPP）
 // 名称：bdev_read_page
 // 地址：0xc04b2ea8
 // 组件：Linux

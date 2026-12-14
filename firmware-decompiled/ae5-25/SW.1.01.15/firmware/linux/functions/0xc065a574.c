@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、inet_twsk_put 的调用。
+// 功能：取消 TIME_WAIT 套接字定时器并释放其引用：若定时器已成功删除则执行 kill，否则仅递减引用。
 // 名称：inet_twsk_deschedule_put
 // 地址：0xc065a574
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_destroy 的调用。
+// 功能：释放凭证提供者引用：引用计数减至 1 时调用 aws_credentials_provider_destroy。
 // 名称：aws_credentials_provider_release
 // 地址：0x410fda
 // 组件：libaws-cpp-sdk-core.so

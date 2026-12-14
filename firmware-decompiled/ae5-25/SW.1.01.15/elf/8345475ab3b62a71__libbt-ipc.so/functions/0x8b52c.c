@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、memmove 的调用。
+// 功能：处理二元频谱输入并估计延迟：维护历史统计、执行鲁棒验证/滞回选择并返回延迟值。
 // 名称：WebRtc_ProcessBinarySpectrum
 // 地址：0x8b52c
 // 组件：libbt-ipc.so

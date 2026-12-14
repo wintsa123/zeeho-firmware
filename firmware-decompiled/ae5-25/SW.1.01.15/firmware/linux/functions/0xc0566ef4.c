@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 UART 控制台使用的 tty_driver 指针。
 // 名称：uart_console_device
 // 地址：0xc0566ef4
 // 组件：Linux

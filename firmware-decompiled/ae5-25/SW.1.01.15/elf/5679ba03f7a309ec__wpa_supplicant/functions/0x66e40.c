@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc、free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、FUN_00068100、FUN_000208a8、FUN_00020888、FUN_000202ce，使用字符串 "Session Key Generating Function"，并访问全局量 DAT_001188b6，根据条件分支处理。
 // 名称：FUN_00066e40
 // 地址：0x66e40
 // 组件：wpa_supplicant

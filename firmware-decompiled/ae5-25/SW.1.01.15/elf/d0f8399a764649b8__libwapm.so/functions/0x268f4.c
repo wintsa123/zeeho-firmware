@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Push、memcpy 的调用。
+// 功能：实现 Push：设置、写入或发送数据；调用 webrtc::Resampler::Push、malloc、free、memcpy、WebRtcSpl_UpsampleBy2，操作全局量 LAB_000269b8、LAB_000269f8，按多分支选择处理路径，包含循环遍历。
 // 名称：Push
 // 地址：0x268f4
 // 组件：libwapm.so

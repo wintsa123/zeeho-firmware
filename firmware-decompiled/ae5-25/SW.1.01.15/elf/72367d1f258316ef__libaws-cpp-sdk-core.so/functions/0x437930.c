@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：把已关闭流的 ID 和状态写入最近关闭流 FIFO 缓存（conn+0x1e4）：断言通道线程，调用 aws_cache_put 插入，失败记录日志并返回 -1
 // 名称：FUN_00437930
 // 地址：0x437930
 // 组件：libaws-cpp-sdk-core.so

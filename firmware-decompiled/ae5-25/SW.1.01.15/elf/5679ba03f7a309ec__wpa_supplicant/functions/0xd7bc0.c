@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000d7b72、malloc、FUN_000204c8、free，使用字符串 "scan: Invalid MAC randomization type=0x%x"，并访问全局量 LAB_000d7bde，根据条件分支处理。
 // 名称：FUN_000d7bc0
 // 地址：0xd7bc0
 // 组件：wpa_supplicant

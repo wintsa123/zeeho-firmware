@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_realloc 的调用。
+// 功能：实现 BUF_MEM_grow：处理相关业务逻辑；调用 memset、CRYPTO_malloc、CRYPTO_realloc、ERR_put_error，使用字符串 "buffer.c"，根据条件分支处理，返回处理结果。
 // 名称：BUF_MEM_grow
 // 地址：0x1ce280
 // 组件：libECSDK.so

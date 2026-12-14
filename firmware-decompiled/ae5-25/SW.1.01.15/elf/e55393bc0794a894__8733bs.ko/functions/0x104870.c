@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_1byte、halrf_delay_10us 的调用。
+// 功能：实现 _check_fwiqk_done_8733b：检查条件或比较数据并返回判断结果；调用 odm_read_1byte、halrf_delay_10us、odm_write_1byte、printk，使用字符串 "%s%sRTW: [RF] [IQK]counter = %d "，根据条件分支处理，包含循环遍历。
 // 名称：_check_fwiqk_done_8733b
 // 地址：0x104870
 // 组件：8733bs.ko

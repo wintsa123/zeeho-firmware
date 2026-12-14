@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtol 的调用。
+// 功能：sysfs 写 deadline writes_starved 参数：simple_strtol 解析并写入 deadline_data 的 writes_starved 字段。
 // 名称：deadline_writes_starved_store
 // 地址：0xc052b4dc
 // 组件：Linux

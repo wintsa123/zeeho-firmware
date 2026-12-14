@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail 的调用。
+// 功能：确保 skb 前 len 字节可写：长度不足返回 false，检查数据区是否共享/克隆，必要时调用 __pskb_pull_tail 把数据拉入线性区，成功返回 true。
 // 名称：skb_make_writable
 // 地址：0xc0649a14
 // 组件：Linux

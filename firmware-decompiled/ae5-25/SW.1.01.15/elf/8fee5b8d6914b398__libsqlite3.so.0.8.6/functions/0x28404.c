@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_config、SBORROW4 的调用。
+// 功能：实现 sqlite3_config：处理相关业务逻辑；调用 FUN_00031f9c、SBORROW4，操作全局量 DAT_000993dc、DAT_000992fc，按多分支选择处理路径，读写参数对象字段。
 // 名称：sqlite3_config
 // 地址：0x28404
 // 组件：libsqlite3.so.0.8.6

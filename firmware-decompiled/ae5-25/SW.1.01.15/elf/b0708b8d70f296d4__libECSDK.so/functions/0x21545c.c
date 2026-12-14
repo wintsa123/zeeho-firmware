@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509V3_EXT_get、BIO_printf 的调用。
+// 功能：实现 X509V3_EXT_print：输出日志或调试信息；调用 X509V3_EXT_get、BIO_printf、ASN1_parse_dump、BIO_dump_indent、ASN1_item_d2i，使用字符串 "%*s<Not Supported>"，并访问全局量 LAB_002154f6，根据条件分支处理。
 // 名称：X509V3_EXT_print
 // 地址：0x21545c
 // 组件：libECSDK.so

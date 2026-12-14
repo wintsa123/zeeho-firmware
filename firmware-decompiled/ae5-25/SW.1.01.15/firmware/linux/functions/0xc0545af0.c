@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 GPIO 描述符转为全局 GPIO 编号：返回 chip->base（+0x18c）加上 (desc 地址 - chip->descs 数组（+0x188）)>>4 的索引。
 // 名称：desc_to_gpio
 // 地址：0xc0545af0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QMetaObject::normalizedSignature 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QByteArray::QByteArray、FUN_00025088、FUN_00022f3c、QMetaObject::normalizedSignature、FUN_0002af6e，使用字符串 "type=\'signal\',"，并访问全局量 DAT_00042375，根据条件分支处理。
 // 名称：FUN_00025220
 // 地址：0x25220
 // 组件：libQt5DBus.so.5.3.2

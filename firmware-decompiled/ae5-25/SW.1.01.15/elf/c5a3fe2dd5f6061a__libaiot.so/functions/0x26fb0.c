@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 0x84 处的操作。
+// 功能：实现 mbedtls_ssl_update_handshake_status：设置、写入或发送数据；调用 FUN_000266da，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_ssl_update_handshake_status
 // 地址：0x26fb0
 // 组件：libaiot.so

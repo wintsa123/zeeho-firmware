@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_buckets、_M_begin 的调用。
+// 功能：哈希表 rehash 辅助：遍历旧节点按新桶数重新计算桶位置并迁移桶链表，处理节点 next 重链接。
 // 名称：_M_rehash_aux
 // 地址：0x3f5732
 // 组件：libaws-cpp-sdk-core.so

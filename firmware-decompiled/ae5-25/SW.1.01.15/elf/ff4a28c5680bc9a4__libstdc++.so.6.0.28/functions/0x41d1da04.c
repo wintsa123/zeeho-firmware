@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xstat、__lxstat 的调用。
+// 功能：实现 copy：复制、移动或整理数据；调用 block、std::filesystem::copy、__xstat、__lxstat、__errno_location，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LAB_41d1dab0，根据条件分支处理。
 // 名称：copy
 // 地址：0x41d1da04
 // 组件：libstdc++.so.6.0.28

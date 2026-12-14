@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：HFP 语音识别状态指示：通过 mBTPhoneCBK 以 0x2000 事件上报 VR 状态（param_2 非 0 为 0x2001，否则 0x2002）。
 // 名称：AT_INDICATE_HFP_VOICE_RECOGNITION_STATE
 // 地址：0x3f10c
 // 组件：libbt-ipc.so

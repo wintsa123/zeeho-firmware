@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：EVP 签名封装：安装 EVP 签名私钥覆盖设置；先检查 param_1 是否为空；主要调用 FUN_0050c920；失败返回 -1，成功返回 0。
 // 名称：FUN_0050c92e
 // 地址：0x50c92e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 startReport、QMessageLogger::debug 的调用。
+// 功能：CfcpControl::rxMsg()：调用 startReport 启动上报，失败时关闭设备 fd 并置 -1；成功则循环（this[0x10] 非零）调用 read() 读取帧，空帧打印 msgSize=0，否则调用 parseRxCFCPBuf 解析。
 // 名称：rxMsg
 // 地址：0x3ed14
 // 组件：libapis.so.1.0.0

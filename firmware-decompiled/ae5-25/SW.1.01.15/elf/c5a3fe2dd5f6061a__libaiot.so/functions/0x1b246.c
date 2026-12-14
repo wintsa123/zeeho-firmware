@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_mqtt_get_product_key、core_mqtt_get_device_name 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 core_mqtt_get_product_key、core_mqtt_get_device_name、core_sprintf、aiot_mqtt_setopt，使用字符串 "/sys/%s/%s/thing/bootstrap/notify"，并访问全局量 LAB_0001b2c0_1，根据条件分支处理。
 // 名称：FUN_0001b246
 // 地址：0x1b246
 // 组件：libaiot.so

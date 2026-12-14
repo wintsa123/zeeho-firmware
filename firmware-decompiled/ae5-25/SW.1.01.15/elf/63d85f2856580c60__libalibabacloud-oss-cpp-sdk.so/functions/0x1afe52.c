@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001b0658、operator_new、FUN_001adc78、FUN_001afe3a。
 // 名称：FUN_001afe52
 // 地址：0x1afe52
 // 组件：libalibabacloud-oss-cpp-sdk.so

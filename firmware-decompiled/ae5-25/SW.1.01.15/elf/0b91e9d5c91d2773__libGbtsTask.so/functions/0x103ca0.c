@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 功能：实现 hidd_unplug：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc、CsrSchedMessagePut，使用字符串 "%s, Hid Init fail"，并访问全局量 DAT_0047a838，根据条件分支处理。
 // 名称：hidd_unplug
 // 地址：0x103ca0
 // 组件：libGbtsTask.so

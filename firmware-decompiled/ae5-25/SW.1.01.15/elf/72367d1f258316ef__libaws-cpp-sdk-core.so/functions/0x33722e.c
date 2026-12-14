@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 AWSError 的 response code 是否可重试（错误码为 1 或 2 时返回真）
 // 名称：ShouldRetry
 // 地址：0x33722e
 // 组件：libaws-cpp-sdk-core.so

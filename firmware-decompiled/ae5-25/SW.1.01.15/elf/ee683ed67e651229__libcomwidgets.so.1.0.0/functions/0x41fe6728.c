@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFont::QFont、__aeabi_atexit 的调用。
+// 功能：库加载构造函数：构造两个全局 QFont 并注册进程退出时的析构，同时调用 QColor::invalidate 使颜色缓存失效。
 // 名称：entry
 // 地址：0x41fe6728
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_register、driver_create_file 的调用。
+// 功能：注册 HID 驱动：填充 driver 的总线与 owner 字段并调用 driver_register，成功后创建驱动 sysfs 属性文件，失败返回错误。
 // 名称：__hid_register_driver
 // 地址：0xc0605f68
 // 组件：Linux

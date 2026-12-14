@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_16、big_endian_store_32 的调用。
+// 功能：写入指定类型与长度的 SDP 元素头：按长度选择 1/2/4 字节大端编码。
 // 名称：de_store_descriptor_with_len
 // 地址：0x61610
 // 组件：libbt-ipc.so

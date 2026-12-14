@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：在 uid 哈希桶中查找指定 uid 的 user_struct，命中时原子增加引用计数并返回。
 // 名称：uid_hash_find
 // 地址：0xc0424958
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up_locked 的调用。
+// 功能：epoll 唤醒回调：目标文件 poll_wait 就绪时被调用，根据 epitem 注册的 events 与回调立即掩码判断是否唤醒，将 epitem 挂入 ep->ovflist 或 ep->rdllist，唤醒 ep->wq 等待队列并触发嵌套 epoll 的递归唤醒；对 EPOLLEXCLUSIVE 等待项限制唤醒数量，遇上 POLLFREE（0x4000）时从等待队列摘除该等待项，返回唤醒标记
 // 名称：ep_poll_callback
 // 地址：0xc04ba700
 // 组件：Linux

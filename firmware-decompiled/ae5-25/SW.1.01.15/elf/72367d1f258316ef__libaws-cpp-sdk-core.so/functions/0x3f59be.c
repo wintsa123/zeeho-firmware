@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：键相等谓词：_Hashtable::_M_eq 转调 equal_to<basic_string_view<char>> 比较键内容。
 // 名称：_M_eq
 // 地址：0x3f59be
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGraphicsAnchorLayout::removeAt。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41985478、FUN_4198589a。
 // 名称：FUN_41985926
 // 地址：0x41985926
 // 组件：libQt5Widgets.so.5.3.2

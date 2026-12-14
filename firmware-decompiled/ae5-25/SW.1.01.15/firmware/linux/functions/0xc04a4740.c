@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_zero_bit_le、expand_files 的调用。
+// 功能：__alloc_fd：在 files fd 表中从 start 开始用 find_next_zero_bit 找空闲位，必要时 expand_files 扩容；遵守 rlimit 与 max_fds，成功占用该位并返回 fd，无可用返回 -EMFILE。
 // 名称：__alloc_fd
 // 地址：0xc04a4740
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::locale、QLocale::toString 的调用。
+// 功能：实现 textFromValue：处理相关业务逻辑；调用 QSpinBox::textFromValue、QWidget::locale、QLocale::toString、FUN_4186e0ca、QLocale::~QLocale，根据条件分支处理，返回处理结果。
 // 名称：textFromValue
 // 地址：0x418f30ec
 // 组件：libQt5Widgets.so.5.3.2

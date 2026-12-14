@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _iqk_check_coex_status、_iqk_backup_iqk_8821c 的调用。
+// 功能：实现 phy_txtap_calibrate_8821c：处理相关业务逻辑；调用 _iqk_check_coex_status、_iqk_backup_iqk_8821c、_iqk_backup_mac_bb_8821c、_iqk_backup_rf_8821c、_iqk_configure_macbb_8821c，根据条件分支处理，读写参数对象字段。
 // 名称：phy_txtap_calibrate_8821c
 // 地址：0x101baa
 // 组件：8821cs.ko

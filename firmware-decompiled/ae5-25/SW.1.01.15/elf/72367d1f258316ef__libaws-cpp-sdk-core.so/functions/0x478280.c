@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_free 的调用。
+// 功能：ASN1_STRING_free 包装，释放 ASN.1 字符串
 // 名称：FUN_00478280
 // 地址：0x478280
 // 组件：libaws-cpp-sdk-core.so

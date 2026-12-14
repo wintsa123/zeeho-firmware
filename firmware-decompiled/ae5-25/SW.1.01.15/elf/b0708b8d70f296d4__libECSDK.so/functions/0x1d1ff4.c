@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将一块 Base64 文本解码为字节数据的操作。
+// 功能：实现 EVP_DecodeFinal：解析输入并执行相应处理流程；调用 EVP_DecodeBlock，根据条件分支处理，返回处理结果。
 // 名称：EVP_DecodeFinal
 // 地址：0x1d1ff4
 // 组件：libECSDK.so

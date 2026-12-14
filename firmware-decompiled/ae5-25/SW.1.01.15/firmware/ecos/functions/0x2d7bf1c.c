@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02e472a8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e472a8、FUN_ram_02e485b8、FUN_ram_02e484da、FUN_ram_02e48576，使用字符串 "[CDDA_RIP]init encode BR \t [%d] "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d7bf1c
 // 地址：0x2d7bf1c
 // 组件：eCos

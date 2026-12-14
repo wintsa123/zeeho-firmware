@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_set_hwreg、printk 的调用。
+// 功能：实现 WMMOnAssocRsp：处理相关业务逻辑；调用 rtw_hal_set_hwreg、printk、WMM、wmm_para_seq，使用字符串 "%s%sRTW: WMM(%x): %x, %x "，按多分支选择处理路径，包含循环遍历。
 // 名称：WMMOnAssocRsp
 // 地址：0x3ef98
 // 组件：8821cs.ko

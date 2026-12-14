@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<OperatorWidget*>::detach_helper_grow：分离并增长列表，FUN_0014e42a 复制指针区间并释放旧数据。
 // 名称：detach_helper_grow
 // 地址：0x14eeb4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DeviceControl 的调用。
+// 功能：实现 gcoOS_QueryVideoMemory：查询、读取或获取所需数据；调用 gcoOS_DeviceControl，根据条件分支处理，读写参数对象字段。
 // 名称：gcoOS_QueryVideoMemory
 // 地址：0x36980
 // 组件：libGAL.so

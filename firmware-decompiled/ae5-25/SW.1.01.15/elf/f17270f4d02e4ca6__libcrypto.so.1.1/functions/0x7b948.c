@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、getsockopt 的调用。
+// 功能：实现 BIO_listen：初始化、分配或创建对象并建立所需关联；调用 ERR_put_error、getsockopt、BIO_socket_nbio、setsockopt、__errno_location，使用字符串 "crypto/bio/b_sock2.c"，根据条件分支处理，返回处理结果。
 // 名称：BIO_listen
 // 地址：0x7b948
 // 组件：libcrypto.so.1.1

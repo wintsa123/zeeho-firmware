@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fseek 的调用。
+// 功能：实现 FT_Stream_Open：初始化、分配或创建对象并建立所需关联；调用 fopen、fseek、ftell、fclose，使用字符串 "rb"，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Stream_Open
 // 地址：0x181d0
 // 组件：libfreetype.so.6.11.1

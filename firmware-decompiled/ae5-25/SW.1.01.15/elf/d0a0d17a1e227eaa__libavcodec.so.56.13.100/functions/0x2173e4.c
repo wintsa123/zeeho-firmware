@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_malloc、memcpy、av_log，使用字符串 "imx bitstream filter only applies to mpeg2vid…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002173e4
 // 地址：0x2173e4
 // 组件：libavcodec.so.56.13.100

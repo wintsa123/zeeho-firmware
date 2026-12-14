@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock 的调用。
+// 功能：实现 xmlMutexLock：执行同步、等待或加解锁操作；调用 pthread_mutex_lock，操作全局量 DAT_000d66c0，根据条件分支处理。
 // 名称：xmlMutexLock
 // 地址：0x6dba4
 // 组件：libxml2.so.2.7.8

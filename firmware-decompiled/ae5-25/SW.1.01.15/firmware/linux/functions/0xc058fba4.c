@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：遍历并释放 regmap debugfs 的寄存器转储缓存链表节点。
 // 名称：regmap_debugfs_free_dump_cache
 // 地址：0xc058fba4
 // 组件：Linux

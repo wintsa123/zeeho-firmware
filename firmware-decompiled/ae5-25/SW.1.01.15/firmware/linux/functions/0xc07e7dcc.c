@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、alloc_large_system_hash 的调用。
+// 功能：初始化挂载子系统：创建 mnt_cache 并分配挂载哈希表，初始化 kernfs/sysfs 与 fs kobject，注册并挂载 rootfs，创建初始 mount namespace 并设置进程根目录和当前目录。
 // 名称：mnt_init
 // 地址：0xc07e7dcc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：创建 OpenSSL 安全随机字节生成实现并返回接口。
 // 名称：CreateSecureRandomBytesImplementation
 // 地址：0x35533e
 // 组件：libaws-cpp-sdk-core.so

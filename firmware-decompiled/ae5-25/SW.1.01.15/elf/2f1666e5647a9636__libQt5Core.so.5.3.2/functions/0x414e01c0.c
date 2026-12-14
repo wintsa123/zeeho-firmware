@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414e0bec。
+// 功能：实现 enqueueTask：设置、写入或发送数据；调用 QThreadPoolPrivate::enqueueTask、FUN_414e0bec，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：enqueueTask
 // 地址：0x414e01c0
 // 组件：libQt5Core.so.5.3.2

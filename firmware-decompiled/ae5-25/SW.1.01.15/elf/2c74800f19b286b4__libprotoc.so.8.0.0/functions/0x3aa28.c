@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Clear、ParseArguments 的调用。
+// 功能：实现 Run：解析输入并执行相应处理流程；调用 google::protobuf::compiler::CommandLineInterface::Run、Clear、ParseArguments、google::protobuf::compiler::DiskSourceTree::DiskSourceTree、google::protobuf::compiler::DiskSourceTree::MapPath，使用字符串 ": This file contains services, but --dis…
 // 名称：Run
 // 地址：0x3aa28
 // 组件：libprotoc.so.8.0.0

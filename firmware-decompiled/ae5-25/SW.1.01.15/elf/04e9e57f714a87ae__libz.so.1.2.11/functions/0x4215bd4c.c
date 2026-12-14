@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、lseek64 的调用。
+// 功能：实现 gzseek64：处理相关业务逻辑；调用 CARRY4、lseek64、free、gzrewind，操作全局量 LAB_4215be6c、LAB_4215bda0，根据条件分支处理，读写参数对象字段。
 // 名称：gzseek64
 // 地址：0x4215bd4c
 // 组件：libz.so.1.2.11

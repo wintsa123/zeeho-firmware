@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ramfs_get_inode、strlen 的调用。
+// 功能：创建 ramfs 符号链接：分配 inode，用 page_symlink 写入目标字符串并 d_instantiate，失败 iput 清理。
 // 名称：ramfs_symlink
 // 地址：0xc04d5840
 // 组件：Linux

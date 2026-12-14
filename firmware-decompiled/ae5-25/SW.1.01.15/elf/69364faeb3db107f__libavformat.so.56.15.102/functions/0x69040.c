@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_free_packet、av_init_packet 的调用。
+// 功能：实现 av_interleaved_write_frame：中止执行流程或报告断言失败；调用 av_free_packet、memset、av_init_packet、av_rescale_q、av_rescale_q_rnd，使用字符串 "%lld"，并访问全局量 LAB_00069092，根据条件分支处理。
 // 名称：av_interleaved_write_frame
 // 地址：0x69040
 // 组件：libavformat.so.56.15.102

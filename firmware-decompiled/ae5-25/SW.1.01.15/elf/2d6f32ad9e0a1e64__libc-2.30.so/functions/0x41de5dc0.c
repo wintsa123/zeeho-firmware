@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getrlimit、__open_nocancel 的调用。
+// 功能：实现 sysconf：处理相关业务逻辑；调用 getrlimit、__open_nocancel、coprocessor_movefromRt、__read_nocancel、__close_nocancel，使用字符串 "__rlimit_resource"，并访问全局量 LAB_41de6240，按多分支选择处理路径。
 // 名称：sysconf
 // 地址：0x41de5dc0
 // 组件：libc-2.30.so

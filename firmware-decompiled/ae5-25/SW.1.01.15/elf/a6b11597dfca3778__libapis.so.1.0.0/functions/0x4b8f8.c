@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Wi-Fi 断开清理：发出断开信号、停止校验/自动关机/壁纸相关定时器，并按 0x1000000 重置 OTA 状态字与清空 0x70 字节壁纸状态区。
 // 名称：wifiDisconnectedHandle
 // 地址：0x4b8f8
 // 组件：libapis.so.1.0.0

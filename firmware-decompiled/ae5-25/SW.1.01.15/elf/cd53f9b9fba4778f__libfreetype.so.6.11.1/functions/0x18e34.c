@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_DivFix、FT_MulDiv 的调用。
+// 功能：实现 FT_Request_Metrics：处理相关业务逻辑；调用 FT_DivFix、FT_MulDiv、FT_MulFix，操作全局量 LAB_00018e88、LAB_00018ee6，按多分支选择处理路径，读写参数对象字段。
 // 名称：FT_Request_Metrics
 // 地址：0x18e34
 // 组件：libfreetype.so.6.11.1

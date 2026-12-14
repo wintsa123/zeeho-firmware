@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_register_type、printk 的调用。
+// 功能：注册 IPv4 ESP 协议：登记 ESP xfrm 类型并注册 IP 协议号 50 的 xfrm4 处理，失败时逐项回滚。
 // 名称：esp4_init
 // 地址：0xc07f0304
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avformat_new_stream、avpriv_set_pts_info 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avformat_new_stream、avpriv_set_pts_info，使用字符串 ".7"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00031520
 // 地址：0x31520
 // 组件：libavformat.so.56.15.102

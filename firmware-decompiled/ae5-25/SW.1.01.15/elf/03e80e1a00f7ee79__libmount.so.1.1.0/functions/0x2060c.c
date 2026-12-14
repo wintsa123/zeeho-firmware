@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_table_get_nents、mnt_table_get_intro_comment 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、mnt_table_get_nents、mnt_table_get_intro_comment、getpid、fprintf，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：FUN_0002060c
 // 地址：0x2060c
 // 组件：libmount.so.1.1.0

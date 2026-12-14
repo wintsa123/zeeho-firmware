@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00027d9a、FUN_000337a0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00027d9a、FUN_000337a0、FUN_00033cfc、FUN_0003176c、FUN_00031796，使用字符串 "Beacon request: Too short request data"，并访问全局量 LAB_00032088，根据条件分支处理。
 // 名称：FUN_00031fc4
 // 地址：0x31fc4
 // 组件：hostapd

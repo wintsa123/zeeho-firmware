@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 FILE_CloseSubPathFile：清理、释放相关资源或注销对象；调用 BpFilePlayer::FILE_CloseSubPathFile、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参数对…
 // 名称：FILE_CloseSubPathFile
 // 地址：0x25f14
 // 组件：libfileplayer_service.so

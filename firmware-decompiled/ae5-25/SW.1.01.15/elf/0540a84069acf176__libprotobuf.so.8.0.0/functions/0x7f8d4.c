@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FileDescriptorProto::FileDescriptorProto、MessageLite::ParseFromArray 的调用。
+// 功能：实现 Add：设置、写入或发送数据；调用 google::protobuf::EncodedDescriptorDatabase::Add、FileDescriptorProto::FileDescriptorProto、MessageLite::ParseFromArray、internal::LogMessage::LogMessage、EncodedDescriptorDatabase::Add，使用字符串 "google/protobuf/descriptor_database.cc"，根据条件分支处…
 // 名称：Add
 // 地址：0x7f8d4
 // 组件：libprotobuf.so.8.0.0

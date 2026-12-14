@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_double_array、memblock_insert_region_constprop_0 的调用。
+// 功能：隔离 [base,size) 范围：在 memblock_type 中拆分/裁剪现有 region，使目标范围成为独立一段，记录覆盖的 region 下标区间 start_rgn/end_rgn 供后续删除或改标志；返回 0 或错误。
 // 名称：memblock_isolate_range
 // 地址：0xc0485c4c
 // 组件：Linux

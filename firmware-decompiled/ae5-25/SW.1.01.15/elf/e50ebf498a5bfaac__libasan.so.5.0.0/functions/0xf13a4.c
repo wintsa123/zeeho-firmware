@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lsan_is_turned_off 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 __lsan_is_turned_off、thunk_FUN_000dbec0、FUN_000e44b8、FUN_000e538c、FUN_000e29fc，使用字符串 "InternalMmapVector"，并访问全局量 DAT_00187970，根据条件分支处理。
 // 名称：FUN_000f13a4
 // 地址：0xf13a4
 // 组件：libasan.so.5.0.0

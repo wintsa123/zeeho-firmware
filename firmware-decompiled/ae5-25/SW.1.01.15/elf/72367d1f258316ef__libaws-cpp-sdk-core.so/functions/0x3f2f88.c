@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 unique_ptr<aws_signable,...> 的 tuple 第 1 项（删除器 std::function<void(aws_signable*)>）的引用，用于析构/移动。
 // 名称：__get_helper<1u,std::function<void(aws_signable*)>>
 // 地址：0x3f2f88
 // 组件：libaws-cpp-sdk-core.so

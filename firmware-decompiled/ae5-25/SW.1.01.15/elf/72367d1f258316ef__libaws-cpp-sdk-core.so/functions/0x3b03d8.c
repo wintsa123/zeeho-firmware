@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：事件头映射的 pair emplace 模板：转发 string/EventHeaderValue 键值对，在红黑树中构造节点并返回迭代器与插入标志。
 // 名称：emplace<std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>
 // 地址：0x3b03d8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 AbortMultipartUpload：处理异常、断言或终止执行流程；调用 Aws::S3::S3Client::AbortMultipartUpload、Aws::Utils::Outcome<Aws::S3::Model::AbortMultipartUploadResult,Aws::S3::S3Error>、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounte…
 // 名称：AbortMultipartUpload
 // 地址：0x229dc8
 // 组件：libaws-cpp-sdk-s3.so

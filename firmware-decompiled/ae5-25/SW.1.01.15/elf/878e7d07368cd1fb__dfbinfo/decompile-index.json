@@ -9,7 +9,7 @@
     "external": 17,
     "entries": 43,
     "functions": 26,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -198,9 +198,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10928.c",
-      "sha256": "f46a2f6d8de39e8659171ff3468021193cf1bc9ec61600f57d0156b6e4a5ed3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fd86abaa13041707754f2d663e19b0364984c91db0dae49082ca14e104c783e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __monstartup、Input、__cxa_atexit；使用字符串 \"Input (%02x) %-30s\"；并访问全局量 DAT_0002306c"
     },
     {
       "address": "0x10968",
@@ -208,9 +209,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x10968.c",
-      "sha256": "6ea262c4f2e765639388c93d441afafcd2b6c7f8e74341f473ea6b022818d523",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ddd0d1905b9ad412a761dd144a42f1a43b48d834d0bc8dfab8ee3794fbdfd05",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__monstartup、Input、__cxa_atexit；使用字符串 \"Input (%02x) %-30s\"；并访问全局量 DAT_0002306c"
     },
     {
       "address": "0x1098c",
@@ -256,9 +258,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11200.c",
-      "sha256": "14485c414e3be7d44ff0a69fb79d356a605b814e4d63c650aed8343713b5442d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82de2c11ffdae71187b64250288d162d63f4efc4f6f12483e8963b78b4614faa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11260",

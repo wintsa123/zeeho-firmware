@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：把用户态 flock64 转为内核 file_lock：按 l_whence(SEEK_SET 0/SEEK_CUR 1 基准 file_pos +0x30/SEEK_END 2 基准 inode i_size) 计算起点，做 64 位溢出检查（失败 -EOVERFLOW）；按 l_len 正/负/0 计算 fl_start(+0x40) 与 fl_end(+0x48)（len 0 表示到文件尾）；l_type 须小于 3 否则 -EINVAL；填 fl_file(+0x3c)、fl_owner(+0x1c，取当前进程 +0x330)、fl_pid(+0x28，取当前进程 +0x1ec)、fl_flags(+0x20)=1、清 fl_ops/fl_lmops；返回 0
 // 名称：flock64_to_posix_lock
 // 地址：0xc04be5f4
 // 组件：Linux

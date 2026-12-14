@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btstack_hid_parse_descriptor_item 的调用。
+// 功能：计算指定 Report ID 和报告类型对应的 HID 报告长度：扫描描述符中的 Report Size/Count 与 Report ID 项并汇总位数。
 // 名称：btstack_hid_get_report_size_for_id
 // 地址：0x78338
 // 组件：libbt-ipc.so

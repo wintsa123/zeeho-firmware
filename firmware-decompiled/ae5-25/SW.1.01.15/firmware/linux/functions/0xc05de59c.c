@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acc_ctrlrequest、composite_setup 的调用。
+// 功能：Android gadget setup 入口：初始化配置描述符指针与状态位，遍历 android 函数链表调用各函数的 setup 回调，未被处理时先尝试 acc_ctrlrequest 处理配件请求，仍失败再回退 composite_setup；关中断并记录首次 setup 完成状态。
 // 名称：android_setup
 // 地址：0xc05de59c
 // 组件：Linux

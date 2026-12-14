@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：执行 OTA 升级命令：根据版本前缀选择新旧 AT 命令并校验模式。
 // 名称：OTAUpdate
 // 地址：0x1b140
 // 组件：libbt936module.so

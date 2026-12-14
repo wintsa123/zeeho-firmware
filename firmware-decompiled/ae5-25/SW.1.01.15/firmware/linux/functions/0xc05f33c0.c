@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf 的调用。
+// 功能：sysfs 的 up_threshold 写接口：解析并校验 11-100 范围内的上调阈值，写入 dbs_data。
 // 名称：store_up_threshold
 // 地址：0xc05f33c0
 // 组件：Linux

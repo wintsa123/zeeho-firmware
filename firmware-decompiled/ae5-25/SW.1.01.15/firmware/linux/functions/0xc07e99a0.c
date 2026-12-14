@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_current_timer、prandom_warmup 的调用。
+// 功能：初始化伪随机数生成器的全局状态：调用 read_current_timer 读取计时值作为初始种子并调用 prandom_warmup 预热随机池。
 // 名称：prandom_init
 // 地址：0xc07e99a0
 // 组件：Linux

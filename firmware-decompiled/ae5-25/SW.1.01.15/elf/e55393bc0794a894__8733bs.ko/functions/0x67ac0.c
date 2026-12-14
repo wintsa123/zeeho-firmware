@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：实现 ATOMIC_INC：处理相关业务逻辑；调用 HintPreloadData、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段。
 // 名称：ATOMIC_INC
 // 地址：0x67ac0
 // 组件：8733bs.ko

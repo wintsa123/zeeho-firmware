@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、OBJ_dup 的调用。
+// 功能：实现 TS_RESP_CTX_add_policy：设置、写入或发送数据；调用 OPENSSL_sk_new_null、OBJ_dup、OPENSSL_sk_push、ERR_put_error、ASN1_OBJECT_free，使用字符串 "crypto/ts/ts_rsp_sign.c"，并访问全局量 LAB_00152bd8，根据条件分支处理。
 // 名称：TS_RESP_CTX_add_policy
 // 地址：0x152bcc
 // 组件：libcrypto.so.1.1

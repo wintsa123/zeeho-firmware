@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XML_GetBase、XML_GetCurrentByteIndex 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 XML_GetBase、fprintf、XML_GetCurrentByteIndex、XML_GetCurrentByteCount、XML_GetCurrentLineNumber，使用字符串 "uri="%s""，根据条件分支处理。
 // 名称：FUN_00012138
 // 地址：0x12138
 // 组件：xmlwf

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaCallEvent::QMetaCallEvent、QDBusConnection::QDBusConnection 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaCallEvent::QMetaCallEvent、QDBusConnection::QDBusConnection、FUN_000232d4、QDBusMessage::QDBusMessage，操作全局量 PTR_FUN_00027e84_1_000579c0，读写参数对象字段。
 // 名称：FUN_0002b2c0
 // 地址：0x2b2c0
 // 组件：libQt5DBus.so.5.3.2

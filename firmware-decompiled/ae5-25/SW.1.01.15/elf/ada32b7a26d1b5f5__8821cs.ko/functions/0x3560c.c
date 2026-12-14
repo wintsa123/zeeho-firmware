@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、rtw_rfctl_is_tx_blocked_by_ch_waiting 的调用。
+// 功能：实现 issue_action_SM_PS_wait_ack：执行同步、等待或加解锁操作；调用 _rtw_get_current_time、rtw_rfctl_is_tx_blocked_by_ch_waiting、_issue_action_SM_PS、ATOMIC_READ、_rtw_get_passing_time_ms，使用字符串 "%s%sRTW: %s(%s), %s , %d/%d in %u ms "，并访问全局量 LAB_0003563c，根据条件分支处理。
 // 名称：issue_action_SM_PS_wait_ack
 // 地址：0x3560c
 // 组件：8821cs.ko

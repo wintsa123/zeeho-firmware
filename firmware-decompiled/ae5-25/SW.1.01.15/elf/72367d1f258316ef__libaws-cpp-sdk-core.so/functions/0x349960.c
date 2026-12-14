@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetFileNameFromPathWithExt、std::__cxx11::string::find_last_of 的调用。
+// 功能：PathUtils::GetFileNameFromPathWithoutExt：先经 GetFileNameFromPathWithExt 取带扩展文件名，再找最后一个 '.'，去掉其后缀（点位于开头或不存在时保留原串）。
 // 名称：GetFileNameFromPathWithoutExt
 // 地址：0x349960
 // 组件：libaws-cpp-sdk-core.so

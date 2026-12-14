@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_KEY_free 的调用。
+// 功能：释放 EC 密钥对象：参数槽和内部 EC_KEY 指针均非空时调用 EC_KEY_free。
 // 名称：FUN_00506fe4
 // 地址：0x506fe4
 // 组件：libaws-cpp-sdk-core.so

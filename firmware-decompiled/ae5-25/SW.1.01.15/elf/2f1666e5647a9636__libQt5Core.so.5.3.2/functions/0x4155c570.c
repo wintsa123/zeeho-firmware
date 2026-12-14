@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::tr、QIODevice::setErrorString 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 QProcess::start、FUN_4155b288、QMetaObject::tr、QIODevice::setErrorString、FUN_414d7bdc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：start
 // 地址：0x4155c570
 // 组件：libQt5Core.so.5.3.2

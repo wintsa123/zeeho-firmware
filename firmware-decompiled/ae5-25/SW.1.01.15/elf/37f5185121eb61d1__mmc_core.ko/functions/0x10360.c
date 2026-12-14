@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk 的调用。
+// 功能：实现 mmc_hw_reset：清理、释放相关资源或注销对象；调用 disableIRQinterrupts、FUN_00010348、printk，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mmc_hw_reset
 // 地址：0x10360
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的分配路径（fuse_file_alloc），调用 kmem_cache_alloc、fuse_request_alloc、__init_waitqueue_head。
+// 功能：分配 FUSE 文件对象：从 slab 缓存取内存并分配初始请求，初始化写回链表、poll 等待队列和序号，失败时释放资源返回空。
 // 名称：fuse_file_alloc
 // 地址：0xc04e4ad8
 // 组件：Linux

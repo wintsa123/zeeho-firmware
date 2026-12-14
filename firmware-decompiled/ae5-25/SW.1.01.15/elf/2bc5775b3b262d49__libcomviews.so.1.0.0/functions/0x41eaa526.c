@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strdup 的调用。
+// 功能：QR 字符串自动分段入口：校验非空后将字符串按编码模式切分并追加到 QRinput。
 // 名称：Split_splitStringToQRinput
 // 地址：0x41eaa526
 // 组件：libcomviews.so.1.0.0

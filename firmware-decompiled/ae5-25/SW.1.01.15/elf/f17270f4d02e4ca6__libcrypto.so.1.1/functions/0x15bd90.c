@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_OBJECT_new、X509_OBJECT_up_ref_count 的调用。
+// 功能：实现 X509_STORE_add_crl：设置、写入或发送数据；调用 X509_OBJECT_new、X509_OBJECT_up_ref_count、CRYPTO_THREAD_write_lock、X509_OBJECT_retrieve_match、CRYPTO_THREAD_unlock，使用字符串 "crypto/x509/x509_lu.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_STORE_add_crl
 // 地址：0x15bd90
 // 组件：libcrypto.so.1.1

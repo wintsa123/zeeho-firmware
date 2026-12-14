@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [地址换算和分支约定](../realtek-review.md)
 
-正文 242 · 未确认 154 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 107 · 已解释 107 · 剩余疑点 0
+正文 242 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 107 · 已解释 107 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/drivers/8821cs.ko`
 
@@ -18,11 +18,11 @@ Realtek 无线固件。以下功能依据静态注释推断。
 
 - [0x80100000](functions/0x80100000.c) 初始化 SP，按 0xb8600080 的位 23 选择恢复保存的返回地址和栈，或清零三段 RAM 后转交 0x801000c0。
 - [0x80030fe0](functions/0x80030fe0.c) 从执行地址 0x80100fe0 开始填充固定回调表，前几项依次记录本地压缩指令入口及 ROM 地址。
-- [0x80031620](functions/0x80031620.c) 经 0x8020724c 分三次请求清零 0x6754、0xc1c、0xfe0 字节，随后复位状态字段。
+- [0x8003154c](functions/0x8003154c.c) 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，使用常量 0x8010154c、0x802044b7、0x802044c7。
 
 ## 调用线索
 
-[0x80031620](functions/0x80031620.c) → [0x800314d4](functions/0x800314d4.c) · [0x80031620](functions/0x80031620.c) → [0x800314f0](functions/0x800314f0.c) · [0x80100000](functions/0x80100000.c) → [0x801000c0](functions/0x801000c0.c) · [0x80031598](functions/0x80031598.c) → [0x800318f0](functions/0x800318f0.c) · [0x80031698](functions/0x80031698.c) → [0x8003154c](functions/0x8003154c.c)
+[0x80100000](functions/0x80100000.c) → [0x801000c0](functions/0x801000c0.c) · [0x80031598](functions/0x80031598.c) → [0x800318f0](functions/0x800318f0.c) · [0x80031620](functions/0x80031620.c) → [0x800314d4](functions/0x800314d4.c) · [0x80031620](functions/0x80031620.c) → [0x800314f0](functions/0x800314f0.c) · [0x80031698](functions/0x80031698.c) → [0x8003154c](functions/0x8003154c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

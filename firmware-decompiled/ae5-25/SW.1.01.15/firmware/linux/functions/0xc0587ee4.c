@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_group、attribute_container_class_device_del 的调用。
+// 功能：移除 transport class device：优先调用 tc->remove 回调，否则移除 sysfs 组并执行 attribute_container_class_device_del。
 // 名称：transport_remove_classdev
 // 地址：0xc0587ee4
 // 组件：Linux

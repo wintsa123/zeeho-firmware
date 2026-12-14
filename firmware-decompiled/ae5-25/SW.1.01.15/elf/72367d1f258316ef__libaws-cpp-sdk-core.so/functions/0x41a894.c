@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_xml_node_get_name、aws_byte_cursor_eq_c_str_ignore_case 的调用。
+// 功能：STS Web Identity XML 回调：节点名为 Error 时遍历子节点并调用 0x41a8e5 回调，否则返回 0。
 // 名称：FUN_0041a894
 // 地址：0x41a894
 // 组件：libaws-cpp-sdk-core.so

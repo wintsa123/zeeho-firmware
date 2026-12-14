@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::invalidate、QBrush::QBrush 的调用。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、QColor::invalidate、QBrush::QBrush、QBrush::~QBrush、VectorUnsignedToFloat，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：operator>>
 // 地址：0x41b99274
 // 组件：libQt5Gui.so.5.3.2

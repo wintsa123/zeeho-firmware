@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QSharedPointer 的调用。
+// 功能：SetupRearFilter::adjustPointChange：滤波曲线控制点变化槽，若新坐标与配置中的不同则写入 _FilterInfo+0x18/+0x1c 并调用 exeFilter 应用。
 // 名称：adjustPointChange
 // 地址：0x91c94
 // 组件：libsetupviews.so.1.0.0

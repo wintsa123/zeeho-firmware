@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_avbp_ct_browse_file_system、bw_debug 的调用。
+// 功能：获取 AVRCP 浏览目录接口：调用 lib_avbp_ct_browse_file_system 浏览指定文件夹内容。
 // 名称：btAPI_AVRCP_CT_BROWSING_GetFolder
 // 地址：0x48b34
 // 组件：libbt-ipc.so

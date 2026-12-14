@@ -9,7 +9,7 @@
     "external": 49,
     "entries": 107,
     "functions": 58,
-    "unconfirmed": 9,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -499,9 +499,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11144.c",
-      "sha256": "d20cee0b90a80520daa18be2c3e3006cc5127f941bf0fec547eefb9cfce5953c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e11f6b7174a8bc395fca9a4597628349119c9aa9cc36e8d60663678b16e6d951",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_0001a124；根据条件分支处理"
     },
     {
       "address": "0x1118c",
@@ -509,9 +510,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1118c.c",
-      "sha256": "fa7d38a96ac64cbc6f5ba174bc93e9edc982090d451fdb4d3787a653b86a5ba8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2569c56150bc060c235d74241d0a6c6f7799f2de0ac9c13e0b89ec5999f4600f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CRYPTO_free、ERR_unload_strings；操作全局量 DAT_0001a444、DAT_0001a328；根据条件分支处理"
     },
     {
       "address": "0x11214",
@@ -519,9 +521,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11214.c",
-      "sha256": "17e92cb7f2e5c523eb4db0f9785691e8d894bd6040340a3f1b5091886545391e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d0c97a039b4247288e68a3f5a1d1e7b3507c72dea33981dc4c91c1525515d1d7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、CRYPTO_free、BUF_strdup；使用字符串 \"e_atalla.c\"；并访问全局量 DAT_0001a448"
     },
     {
       "address": "0x11454",
@@ -529,9 +532,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11454.c",
-      "sha256": "f4caf86d9d20478b75295637f797a6eb86bc849906f6cbcab72175f4b53f3527",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6fc067eae48e496459ad1563523d8b014552fbb76115367780117bfc000a3c2f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DSO_load、ERR_get_next_error_library、ERR_put_error、DSO_bind_func、DSO_free；使用字符串 \"atasi\"；并访问全局量 DAT_0001a44c"
     },
     {
       "address": "0x11678",
@@ -539,9 +543,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11678.c",
-      "sha256": "84ad4d1fc4cab3b4a83b7472494281c993cf7636e1ae3bb1d76f796868649520",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4daca7e0397b75db786daf30cf3ffcbc956649577311496505cd2d6670e9e66",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、BN_CTX_start、BN_CTX_get、bn_expand2；使用字符串 \"e_atalla.c\"；并访问全局量 DAT_0001a44c"
     },
     {
       "address": "0x11a38",
@@ -549,9 +554,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11a38.c",
-      "sha256": "a81e55ce827c82de3efb0ca4cd4d64cd8bf3b4e01b553917f8ecc359c54e29b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e46c4471bc28d4b81d2c6ff4b1a43dc0d583e0383cd24324bd5a4e02057e49c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error、FUN_00011678；使用字符串 \"e_atalla.c\"；并访问全局量 DAT_0001a44c"
     },
     {
       "address": "0x11b1c",
@@ -559,9 +565,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11b1c.c",
-      "sha256": "de9e936b8da28480505f3be17a24cda71043e9abf958b09730d02a8b7469156c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abb0525480ebbed87946d01740ca2084c00c4f96915cf199fad4606e4b2a02ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_init、FUN_00011678、BN_mod_mul、BN_free；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x11bc0",
@@ -569,9 +576,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11bc0.c",
-      "sha256": "c35e177f5f7acade71ff4c48eb3c0b0f30a6a658c5a72963d093368637c13f8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06ed64971f10797f70995e50f7fd89b42a746e9a20a2fe6efe53a07c6772c304",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x20000；返回处理结果"
     },
     {
       "address": "0x11bd0",
@@ -579,9 +587,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x11bd0.c",
-      "sha256": "c3b4597ed56459b6a0425b0d65a837ad62ecc53d76b8e2d6d0651f7b7c8394dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ca12be8e981a5e2411270d88d6465861a38a66462086fc9c9336ff666d18c25",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ENGINE_get_static_state、CRYPTO_set_mem_functions、CRYPTO_set_locking_callback、CRYPTO_set_add_lock_callback、CRYPTO_set_dynlock_create_callback；使用字符串 \"atalla\"；并访问全局量 DAT_0001a3b4"
     },
     {
       "address": "0x11e64",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把被传递的 socket 加入 inflight GC 链表并递增其 inflight 计数。
 // 名称：unix_inflight
 // 地址：0xc069772c
 // 组件：Linux

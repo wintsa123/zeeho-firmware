@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 msync 的调用。
+// 功能：实现 vendor_data_msync：处理相关业务逻辑；调用 msync，根据条件分支处理。
 // 名称：vendor_data_msync
 // 地址：0x11b84
 // 组件：libspvendordata.so

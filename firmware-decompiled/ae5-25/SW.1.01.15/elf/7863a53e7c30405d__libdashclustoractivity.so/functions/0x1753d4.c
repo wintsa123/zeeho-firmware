@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：MessageCenter::Init：把标题串赋值到 this+0x68、位置数 5；遍历 CustomFunction 的 DIALOG_INFO 列表，经 checkDialogvaild 过滤并 getIconpath 取图标路径后构造 configListItem(类型9) 组成列表写入 this+0x8c，调用 FirstBaseWidget::InitListView 并连接 sig_MessageCenterUpdate 到 slot_rxMessageCenterUpdate。
 // 名称：Init
 // 地址：0x1753d4
 // 组件：libdashclustoractivity.so

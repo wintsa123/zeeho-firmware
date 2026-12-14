@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_TYPE_unpack_sequence、ASN1_STRING_length 的调用。
+// 功能：实现 ASN1_TYPE_get_int_octetstring：查询、读取或获取所需数据；调用 ASN1_TYPE_unpack_sequence、ASN1_STRING_length、ASN1_STRING_get0_data、memcpy、ERR_put_error，使用字符串 "crypto/asn1/evp_asn1.c"，并访问全局量 DAT_001c60e4，根据条件分支处理。
 // 名称：ASN1_TYPE_get_int_octetstring
 // 地址：0x705dc
 // 组件：libcrypto.so.1.1

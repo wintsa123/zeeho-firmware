@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：WiFi 连接灯槽：接收连接状态与名称列表，读取已保存 WiFi 并按条目数值字段的 50/60/70 阈值分级，保存连接标志与最高等级并刷新 UI。
 // 名称：slots_lamp_wificontrol
 // 地址：0x733cc
 // 组件：libcfeasyconnect.so

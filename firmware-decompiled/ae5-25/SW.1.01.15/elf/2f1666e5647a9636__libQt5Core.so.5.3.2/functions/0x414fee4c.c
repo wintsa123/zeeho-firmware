@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLocalePrivate::bcp47Name 的调用。
+// 功能：实现 bcp47Name：处理相关业务逻辑；调用 QLocale::bcp47Name、QLocalePrivate::bcp47Name、FUN_41501c00、FUN_414d7bbc，返回处理结果。
 // 名称：bcp47Name
 // 地址：0x414fee4c
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d_flags_for_inode、warn_slowpath_null 的调用。
+// 功能：把 inode 实例绑定到 dentry：置 d_flags 的类型位、设置 d_inode、把 dentry 挂到 inode->i_dentry 别名链表（目录只保留一个 alias），若操作表实现 d_instantiate 则调用它。
 // 名称：__d_instantiate
 // 地址：0xc049ffbc
 // 组件：Linux

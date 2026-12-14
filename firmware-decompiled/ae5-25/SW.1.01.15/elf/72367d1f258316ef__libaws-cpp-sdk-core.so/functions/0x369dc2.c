@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 Aws::Utils::Json::JsonView::IsIntegerType。
+// 功能：用非数值字符谓词在字符串区间内扫描并比较返回迭代器与终点，判断是否全部字符均为数值字符。
 // 名称：FUN_00369dc2
 // 地址：0x369dc2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString 的调用。
+// 功能：Qt 共享指针 _FilterInfo 的自定义 deleter：析构对象内两个 QString 成员并释放 0x20 字节内存。
 // 名称：deleter
 // 地址：0x91858
 // 组件：libsetupviews.so.1.0.0

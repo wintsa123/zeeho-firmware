@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::locale 的调用。
+// 功能：实现 getloc：处理相关业务逻辑；调用 std::streambuf::getloc、locale::locale，返回处理结果。
 // 名称：getloc
 // 地址：0x41d0884c
 // 组件：libstdc++.so.6.0.28

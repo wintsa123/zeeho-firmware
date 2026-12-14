@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsSlcEstablished、strchr 的调用。
+// 功能：实现 CsrBtHfVgmSet：设置、写入或发送数据；调用 IsSlcEstablished、strchr、CsrBtHfSendHfMicGainInd、__stack_chk_fail，操作全局量 LAB_00174bde，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtHfVgmSet
 // 地址：0x174b6c
 // 组件：libGbtsTask.so

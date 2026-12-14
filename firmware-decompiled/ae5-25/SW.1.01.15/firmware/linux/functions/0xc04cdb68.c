@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kernfs_get_active 的调用。
+// 功能：kernfs 文件 mmap 实现：要求节点带 mmap 支持标志，否则返回 -ENODEV(-19)；锁 open_file->mutex 并对节点取 active 引用，调用 kernfs_ops->mmap(of,vma)；成功后要求 vma->vm_file 指向本文件，并把 vma->vm_ops 设为 kernfs 自定义 mmap 操作表，记录 of->mmapped 与原始 vm_ops；重复 mmap 或状态冲突返回 -EINVAL(-22)；最后释放 active 引用并解锁。
 // 名称：kernfs_fop_mmap
 // 地址：0xc04cdb68
 // 组件：Linux

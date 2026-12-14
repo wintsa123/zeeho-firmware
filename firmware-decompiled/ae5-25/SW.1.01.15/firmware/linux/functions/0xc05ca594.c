@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_device_is_owned、printk 的调用。
+// 功能：为设备选择可用配置：遍历配置并跳过总线供电不足的项，记录被拒绝数量，返回选中的 bConfigurationValue 或错误。
 // 名称：usb_choose_configuration
 // 地址：0xc05ca594
 // 组件：Linux

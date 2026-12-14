@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、rfc_queue_prim 的调用。
+// 功能：实现 rfc_queue_server_connect_cfm：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、FUN_0027e3c0、rfc_queue_prim、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_queue_server_connect_cfm
 // 地址：0x27e664
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_variant_type_checked_、g_dbus_connection_call_sync 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_variant_type_checked_、g_dbus_connection_call_sync、gettext、g_printerr、g_error_free，使用字符串 "org.freedesktop.DBus.Introspectable"，并访问全局量 DAT_0000ed60，根据条件分支处理。
 // 名称：FUN_0000a644
 // 地址：0xa644
 // 组件：gdbus

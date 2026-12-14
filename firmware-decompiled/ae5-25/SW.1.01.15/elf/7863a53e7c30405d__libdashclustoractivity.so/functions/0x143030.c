@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：时间制式 IPC 更新槽：按 setItem1 字段刷新制式项，并把状态写入 MenuPicInfo 后刷新时间显示。
 // 名称：slot_setItem1_updata
 // 地址：0x143030
 // 组件：libdashclustoractivity.so

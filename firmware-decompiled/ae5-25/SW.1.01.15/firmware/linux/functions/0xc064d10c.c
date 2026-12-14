@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：校验 xtables 表项偏移数组的合法性：检查 entries 偏移与表尺寸边界、表头 size（>=0x20）与 next_offset 范围，逐项遍历确认每个扩展块长度 >=0x20、4 字节对齐且总和不越界，合法返回 0，否则 -EINVAL。
 // 名称：xt_check_entry_offsets
 // 地址：0xc064d10c
 // 组件：Linux

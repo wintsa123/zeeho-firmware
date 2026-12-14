@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpCtPasCurrentCfmBuild、CsrCmnListSearchOffsetUint8 的调用。
+// 功能：实现 CsrBtAvrcpCtPasCurrentReqHandler：处理相关业务逻辑；调用 CsrBtAvrcpCtPasCurrentCfmBuild、CsrCmnListSearchOffsetUint8、CsrBtAvrcpCtUtilCheckRemoteRdy、CsrBtAvrcpCtUtilMsgQueueAdd、CsrBtAvrcpCtPasGetCurrentValCmdSend，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCtPasCurrentReqHandler
 // 地址：0x16e7a0
 // 组件：libGbtsTask.so

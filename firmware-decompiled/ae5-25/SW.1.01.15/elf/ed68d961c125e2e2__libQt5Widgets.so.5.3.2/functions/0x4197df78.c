@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 windowFrameRect 的调用。
+// 功能：实现 boundingRect：处理相关业务逻辑；调用 QGraphicsWidget::boundingRect、windowFrameRect，返回处理结果。
 // 名称：boundingRect
 // 地址：0x4197df78
 // 组件：libQt5Widgets.so.5.3.2

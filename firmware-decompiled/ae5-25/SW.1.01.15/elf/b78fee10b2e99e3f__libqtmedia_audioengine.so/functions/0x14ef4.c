@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAudioDeviceInfo::availableDevices、QAudioDeviceInfo 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001512e、QAudioDeviceInfo::availableDevices、FUN_00015274、FUN_000152be、FUN_000150aa，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00014ef4
 // 地址：0x14ef4
 // 组件：libqtmedia_audioengine.so

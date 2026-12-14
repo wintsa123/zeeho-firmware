@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的写入路径（tty_write_lock），调用 mutex_trylock、mutex_lock_interruptible。
+// 功能：获取 tty 写互斥锁：先 trylock，非阻塞失败返回 -EAGAIN，阻塞模式用 mutex_lock_interruptible，被信号打断返回 -ERESTARTSYS
 // 名称：tty_write_lock
 // 地址：0xc055155c
 // 组件：Linux

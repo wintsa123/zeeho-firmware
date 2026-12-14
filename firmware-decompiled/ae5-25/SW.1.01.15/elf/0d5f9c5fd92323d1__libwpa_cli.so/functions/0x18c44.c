@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 os_zalloc、socket 的调用。
+// 功能：实现 wpa_ctrl_open2：初始化、分配或创建对象并建立所需关联；调用 os_zalloc、socket、getpid、snprintf、fchmod，使用字符串 "/tmp/wpa_ctrl_%d-%d"，并访问全局量 DAT_000342d0，根据条件分支处理。
 // 名称：wpa_ctrl_open2
 // 地址：0x18c44
 // 组件：libwpa_cli.so

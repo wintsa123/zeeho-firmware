@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shutdown 的调用。
+// 功能：实现 shutDownSocket：处理相关业务逻辑；调用 CarbitECSDK::WifiManager::shutDownSocket、shutdown，根据条件分支处理，返回处理结果。
 // 名称：shutDownSocket
 // 地址：0x1450d0
 // 组件：libECSDK.so

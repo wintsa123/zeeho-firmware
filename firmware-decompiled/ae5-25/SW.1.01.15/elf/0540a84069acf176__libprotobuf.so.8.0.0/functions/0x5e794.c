@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、strlen 的调用。
+// 功能：实现 SubstituteAndAppend：设置、写入或发送数据；调用 google::protobuf::strings::SubstituteAndAppend、internal::LogMessage::LogMessage、strings::Substitute、strlen、std::__cxx11::string::_M_create，使用字符串 "google/protobuf/stubs/substitute.cc"，并访问全局量 LAB_0005e7d4，根据条件分支处理。
 // 名称：SubstituteAndAppend
 // 地址：0x5e794
 // 组件：libprotobuf.so.8.0.0

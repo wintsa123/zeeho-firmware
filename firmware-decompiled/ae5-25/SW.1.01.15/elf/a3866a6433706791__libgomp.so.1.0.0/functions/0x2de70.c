@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、acc_is_present 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、acc_is_present、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，使用字符串 "%p is not a mapped block"，并访问全局量 LAB_0002deba，根据条件分支处理。
 // 名称：FUN_0002de70
 // 地址：0x2de70
 // 组件：libgomp.so.1.0.0

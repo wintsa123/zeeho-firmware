@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk 的调用。
+// 功能：Android USB 状态上报工作：关中断读当前相连与配置状态，状态变化时选择 USB_STATE=DISCONNECTED/CONNECTED/CONFIGURED 三种环境变量字符串，调用 kobject_uevent_env 向用户空间发送 KOBJ_CHANGE 事件并打印日志，未变化则直接返回。
 // 名称：android_work
 // 地址：0xc05deb58
 // 组件：Linux

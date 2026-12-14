@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_snprintf 的调用。
+// 功能：实现 BIO_dump_indent_cb：输出日志或调试信息；调用 FUN_001714d8、BIO_snprintf，使用字符串 "%*s%04x -"，根据条件分支处理，包含循环遍历。
 // 名称：BIO_dump_indent_cb
 // 地址：0x78d84
 // 组件：libcrypto.so.1.1

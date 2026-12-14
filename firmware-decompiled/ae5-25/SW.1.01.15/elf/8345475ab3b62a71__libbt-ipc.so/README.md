@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json) · [内嵌载荷与地址映射](../embedded-review.md)
 
-正文 3,030 · 未确认 1,483 · 截断正文 0 · 无正文 0 · 候选 274 · 原始警告 24 · 已解释 0 · 剩余疑点 24
+正文 3,030 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 274 · 原始警告 24 · 已解释 0 · 剩余疑点 24
 
 原件路径 `filesystems/spsdk/lib/BW2231/libbt-ipc.so`
 
@@ -16,9 +16,9 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x30e28](functions/0x30e28.c) 将调用转交给 usleep。
-- [0x30e34](functions/0x30e34.c) 调用 usleep 并返回其结果。
-- [0x30e68](functions/0x30e68.c) 通过表中偏移 0x20 处的函数指针转发调用。
+- [0x30e38](functions/0x30e38.c) 记录系统复位原因到全局变量 bt\_thread\_dead 并输出调试日志的 HAL 复位接口。
+- [0x30eac](functions/0x30eac.c) 获取 host control 实例并调用其虚表初始化/启动回调完成 HUART 初始化。
+- [0x30ed8](functions/0x30ed8.c) 按开关参数控制蓝牙芯片使能：关闭时调用底层回调并延时，开启时轮询芯片检测直到就绪。
 
 ## 调用线索
 

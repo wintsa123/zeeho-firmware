@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_aes_128_ctr 的调用。
+// 功能：实现 CreateAES128_CTRImpl：初始化、分配或创建对象并建立所需关联；调用 AlibabaCloud::OSS::SymmetricCipher::CreateAES128_CTRImpl、EVP_aes_128_ctr、FUN_001a2cd4、shared_ptr<AlibabaCloud::OSS::SymmetricCipherOpenssl,void>、FUN_001a2ae4，返回处理结果。
 // 名称：CreateAES128_CTRImpl
 // 地址：0x1a2872
 // 组件：libalibabacloud-oss-cpp-sdk.so

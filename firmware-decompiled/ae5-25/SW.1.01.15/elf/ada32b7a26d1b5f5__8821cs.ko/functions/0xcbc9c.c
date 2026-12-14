@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_memory_set、printk 的调用。
+// 功能：实现 phydm_avg_phy_val_nss：处理相关业务逻辑；调用 odm_memory_set、printk、__aeabi_uidiv，使用字符串 "[L-OFDM]"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_avg_phy_val_nss
 // 地址：0xcbc9c
 // 组件：8821cs.ko

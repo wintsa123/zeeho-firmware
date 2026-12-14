@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、domain_dirty_limits 的调用。
+// 功能：汇总全局脏页限制：按 zone 统计可用与保留页，调用 domain_dirty_limits 计算全局 dirty/背景阈值。
 // 名称：global_dirty_limits
 // 地址：0xc046a260
 // 组件：Linux

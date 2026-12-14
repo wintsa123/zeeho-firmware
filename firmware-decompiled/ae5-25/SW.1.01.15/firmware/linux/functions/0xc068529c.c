@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：/proc/net/netstat输出TcpExt扩展统计：遍历snmp计数项打印名称与数值。
 // 名称：netstat_seq_show
 // 地址：0xc068529c
 // 组件：Linux

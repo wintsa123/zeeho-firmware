@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 super_block 反查 kernfs_root：仅当 sb->s_op 等于 kernfs_sops(DAT_c06d6800) 时返回 sb->s_fs_info 中的 root 指针，否则返回 NULL。
 // 名称：kernfs_root_from_sb
 // 地址：0xc04cbdf0
 // 组件：Linux

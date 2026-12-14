@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：实现 BN_RECP_CTX_new：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_zalloc、ERR_put_error、FUN_00090344，使用字符串 "crypto/bn/bn_recp.c"，根据条件分支处理，返回处理结果。
 // 名称：BN_RECP_CTX_new
 // 地址：0x95568
 // 组件：libcrypto.so.1.1

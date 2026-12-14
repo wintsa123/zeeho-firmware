@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的更新路径（blk_update_request），调用 ___ratelimit、blk_account_io_completion、bio_advance。
+// 功能：推进请求部分完成进度：记录错误、更新统计，循环 finished bio 并完成整块 bio，按完成字节减少 data_len、前移扇区号并更新请求标志，最后重算段数并返回是否还有数据。
 // 名称：blk_update_request
 // 地址：0xc051b704
 // 组件：Linux

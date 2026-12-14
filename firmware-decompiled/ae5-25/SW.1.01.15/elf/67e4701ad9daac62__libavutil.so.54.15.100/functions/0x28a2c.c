@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_next、av_freep 的调用。
+// 功能：实现 av_opt_copy：复制、移动或整理数据；调用 av_opt_next、av_freep、av_memdup、av_dict_free、av_dict_copy，操作全局量 LAB_00028a8e、LAB_00028aee，按多分支选择处理路径，包含循环遍历。
 // 名称：av_opt_copy
 // 地址：0x28a2c
 // 组件：libavutil.so.54.15.100

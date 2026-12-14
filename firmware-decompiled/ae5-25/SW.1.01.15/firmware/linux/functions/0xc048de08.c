@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zspage_mapping_part_0、warn_slowpath_null 的调用。
+// 功能：解除 zsmalloc 对象的内核映射：校验页私有标记与 class，减少映射计数，对需要临时映射的 class 调用 unmap_kernel_range 释放地址
 // 名称：zs_unmap_object
 // 地址：0xc048de08
 // 组件：Linux

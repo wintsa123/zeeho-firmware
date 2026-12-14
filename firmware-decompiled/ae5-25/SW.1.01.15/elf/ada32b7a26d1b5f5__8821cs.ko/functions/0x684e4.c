@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、match_mstat_sniff_rules 的调用。
+// 功能：实现 dbg_rtw_skb_clone：复制、移动或整理数据；调用 skb_clone、match_mstat_sniff_rules、printk、s、rtw_mstat_update，使用字符串 "dbg_rtw_skb_clone"，并访问全局量 LAB_00068552，根据条件分支处理。
 // 名称：dbg_rtw_skb_clone
 // 地址：0x684e4
 // 组件：8821cs.ko

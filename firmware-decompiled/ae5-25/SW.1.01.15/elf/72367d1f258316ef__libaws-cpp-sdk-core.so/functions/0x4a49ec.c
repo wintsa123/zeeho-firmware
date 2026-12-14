@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_connection_get_client_auth_type 的调用。
+// 功能：读取连接客户端认证类型，判断服务端是否请求了客户端证书
 // 名称：FUN_004a49ec
 // 地址：0x4a49ec
 // 组件：libaws-cpp-sdk-core.so

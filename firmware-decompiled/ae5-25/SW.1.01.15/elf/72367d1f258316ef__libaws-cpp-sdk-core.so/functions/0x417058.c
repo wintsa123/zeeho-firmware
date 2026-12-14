@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_buf_append_dynamic 的调用。
+// 功能：ECS/IMDS 返回角色名后的回调：将角色名缓冲转为游标请求 IMDS 凭证；失败时以错误码 0x1809 调用用户回调并销毁上下文。
 // 名称：FUN_00417058
 // 地址：0x417058
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：校验端点正则模式列表：遍历各字符/字符类节点并检查模式结构是否合法，异常时记录日志并返回错误码。
 // 名称：s_validate_regex
 // 地址：0x557a08
 // 组件：libaws-cpp-sdk-core.so

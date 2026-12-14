@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pskb_expand_head 的调用。
+// 功能：为 skb_shift 做准备：将克隆 skb 的数据区扩展出可写空间，失败返回 false，否则标记可写。
 // 名称：skb_prepare_for_shift
 // 地址：0xc061dc44
 // 组件：Linux

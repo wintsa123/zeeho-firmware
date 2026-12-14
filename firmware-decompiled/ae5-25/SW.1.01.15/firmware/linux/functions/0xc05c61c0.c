@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示设备可移除属性：removable、fixed 或 unknown，依据 dev->removable 取值。
 // 名称：removable_show
 // 地址：0xc05c61c0
 // 组件：Linux

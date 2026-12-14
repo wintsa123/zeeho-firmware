@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、warn_slowpath_null 的调用。
+// 功能：实现 rtw_sta_media_status_rpt：处理相关业务逻辑；调用 printk、s、warn_slowpath_null、rtw_macid_is_used、rtw_macid_is_bmc，使用字符串 "%s%sRTW: %s(%s) sta is NULL "，并访问全局量 LAB_0002aef0，根据条件分支处理。
 // 名称：rtw_sta_media_status_rpt
 // 地址：0x2ae1c
 // 组件：8821cs.ko

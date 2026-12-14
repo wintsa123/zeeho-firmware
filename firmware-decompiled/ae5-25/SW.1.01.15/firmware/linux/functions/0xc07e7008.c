@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、warn_slowpath_fmt 的调用。
+// 功能：建立早期 ioremap 映射：在 7 个固定槽位中查找空槽并校验大小，调用 __set_fixmap 设置临时页表映射，输出物理地址/长度/槽位与虚拟地址信息，异常时告警。
 // 名称：__early_ioremap
 // 地址：0xc07e7008
 // 组件：Linux

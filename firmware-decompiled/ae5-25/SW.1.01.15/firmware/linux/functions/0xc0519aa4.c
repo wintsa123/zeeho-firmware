@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：在运行时挂起流程完成后更新队列 rpm_status：成功标记为 SUSPENDED，失败恢复 ACTIVE 并记录设备运行时错误码。
 // 名称：blk_post_runtime_suspend
 // 地址：0xc0519aa4
 // 组件：Linux

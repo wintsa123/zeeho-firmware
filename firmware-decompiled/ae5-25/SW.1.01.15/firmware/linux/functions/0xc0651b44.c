@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_rt_update_pmtu 的调用。
+// 功能：更新指定 rtable 的 PMTU：若目的项自带 update_pmtu 回调则转调，否则检查 cookie 后直接更新 FIB 异常。
 // 名称：ip_rt_update_pmtu
 // 地址：0xc0651b44
 // 组件：Linux

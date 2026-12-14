@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。
+// 功能：实现 GetMetadata：查询、读取或获取所需数据；调用 google::protobuf::SourceCodeInfo::GetMetadata、GoogleOnceInitImpl、internal::FunctionClosure0::~FunctionClosure0，操作全局量 DAT_000c145c、PTR__FunctionClosure0_000becbc，根据条件分支处理，读写参数对象字段。
 // 名称：GetMetadata
 // 地址：0x734ec
 // 组件：libprotobuf.so.8.0.0

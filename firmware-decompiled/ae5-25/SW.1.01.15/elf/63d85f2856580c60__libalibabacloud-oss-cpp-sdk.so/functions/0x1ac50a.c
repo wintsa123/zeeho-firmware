@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a_1<std::pair<std::pair<std::__cxx11::string,std::__cxx11::string>,std::map<std::__cxx…：处理相关业务逻辑；调用 std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>>>、std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>>，包含循环遍历。
 // 名称：__relocate_a_1<std::pair<std::pair<std::__cxx11::string,std::__cxx11::string>,std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>*,std::pair<std::pair<std::__cxx11::string,std::__cxx11::string>,std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>*,std::allocator<std::pair<std::pair<std::__cxx11::string,std::__cxx11::string>,std::map<std::__cxx11::string,std::__cxx11::string,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>>>
 // 地址：0x1ac50a
 // 组件：libalibabacloud-oss-cpp-sdk.so

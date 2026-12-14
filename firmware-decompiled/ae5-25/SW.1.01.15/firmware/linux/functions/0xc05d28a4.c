@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的入队路径（usb_ep_queue），调用 warn_slowpath_null。
+// 功能：把端点请求排入队列：检查端点已使能且未挂起后调用端点驱动 queue 回调；未使能时打印一次警告并返回 -ESHUTDOWN。
 // 名称：usb_ep_queue
 // 地址：0xc05d28a4
 // 组件：Linux

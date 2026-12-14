@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418fe74e。
+// 功能：实现 dragEnterEvent：处理相关业务逻辑；调用 QTextEdit::dragEnterEvent、FUN_418fe74e，读写参数对象字段，返回处理结果。
 // 名称：dragEnterEvent
 // 地址：0x418fc2c4
 // 组件：libQt5Widgets.so.5.3.2

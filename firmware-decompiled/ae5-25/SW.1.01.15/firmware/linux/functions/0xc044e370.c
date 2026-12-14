@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、smp_call_function_single 的调用。
+// 功能：持有时钟事件锁，通过 smp_call_function_single 在指定 CPU 执行 __clockevents_unbind，把设备从该 CPU 的 tick 链表摘除并返回执行状态。
 // 名称：clockevents_unbind_device
 // 地址：0xc044e370
 // 组件：Linux

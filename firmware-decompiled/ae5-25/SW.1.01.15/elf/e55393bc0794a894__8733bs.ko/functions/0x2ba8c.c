@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ieee802_11_parse_elems、printk 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtw_ieee802_11_parse_elems、printk、ATOMIC_SET，使用字符串 "%s%sRTW: %s: parse fail for %02x:%02x:%02x:%0…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002ba8c
 // 地址：0x2ba8c
 // 组件：8733bs.ko

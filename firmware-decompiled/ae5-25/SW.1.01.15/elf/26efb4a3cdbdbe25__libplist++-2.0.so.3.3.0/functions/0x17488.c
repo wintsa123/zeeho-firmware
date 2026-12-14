@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Structure::UpdateNodeParent、Node::GetPlist 的调用。
+// 功能：实现 Set：设置、写入或发送数据；调用 PList::Dictionary::Set、Structure::UpdateNodeParent、Node::GetPlist、plist_dict_set_item、std::tuple<std::__cxx11::string_const&>,std::tuple<>>，操作全局量 LAB_000175ca、DAT_00018490，根据条件分支处理，包含循环遍历。
 // 名称：Set
 // 地址：0x17488
 // 组件：libplist++-2.0.so.3.3.0

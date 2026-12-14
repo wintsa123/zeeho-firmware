@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EC_GROUP_precompute_mult：处理相关业务逻辑；调用 FUN_000c9594、CRYPTO_zalloc、ERR_put_error、DataMemoryBarrier、CRYPTO_THREAD_lock_new，使用字符串 "crypto/ec/ec_mult.c"，并访问全局量 LAB_000cb740，根据条件分支处理。
 // 名称：EC_GROUP_precompute_mult
 // 地址：0xca568
 // 组件：libcrypto.so.1.1

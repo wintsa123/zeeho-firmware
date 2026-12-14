@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_signable_get_property、aws_byte_buf_append_dynamic 的调用。
+// 功能：从 signable 的 canonical_request 属性重建规范请求缓冲、提取 signed_headers 行并计算其哈希（SigV4A 非对称签名路径）。
 // 名称：FUN_0040f528
 // 地址：0x40f528
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 search_my_process_keyrings、down_read 的调用。
+// 功能：在当前进程及其用户 keyring 中搜索密钥：先调用 search_my_process_keyrings，未命中且请求类型非 request_key_auth 时，读锁下校验并切换到 cred 关联的 uid keyring 递归搜索，最后合并错误码。
 // 名称：search_process_keyrings
 // 地址：0xc0502390
 // 组件：Linux

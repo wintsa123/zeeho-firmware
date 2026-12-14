@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kmem_cache_alloc 的调用。
+// 功能：serport 行规程读入口：分配 serport 端口并注册为 "%s/serio0" serio 设备，等待接收停止位后注销端口并清理状态。
 // 名称：serport_ldisc_read
 // 地址：0xc05e421c
 // 组件：Linux

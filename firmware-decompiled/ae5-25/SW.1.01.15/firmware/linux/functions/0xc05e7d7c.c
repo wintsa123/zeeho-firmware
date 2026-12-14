@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CARRY4 的调用。
+// 功能：把内核字符串安全拷贝到用户空间：strlen 计算长度后 arm_copy_to_user 并返回结果。
 // 名称：str_to_user
 // 地址：0xc05e7d7c
 // 组件：Linux

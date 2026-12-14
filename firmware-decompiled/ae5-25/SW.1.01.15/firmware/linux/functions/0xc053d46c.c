@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、queue_work_on 的调用。
+// 功能：标记一次性初始化完成并调度延迟清理：置 done 标志、从缓存分配 work 结构并初始化，queue_work_on 调度 once_deferred。
 // 名称：__do_once_done
 // 地址：0xc053d46c
 // 组件：Linux

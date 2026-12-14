@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 print_hex、memcpy 的调用。
+// 功能：实现 gap_set_linkey：设置、写入或发送数据；调用 memset、print_hex、memcpy、write_pairlist_except_connected_devices、CsrBtScDbWrite，使用字符串 "gap_set_linkey:"，根据条件分支处理。
 // 名称：gap_set_linkey
 // 地址：0x134d24
 // 组件：libGbtsTask.so

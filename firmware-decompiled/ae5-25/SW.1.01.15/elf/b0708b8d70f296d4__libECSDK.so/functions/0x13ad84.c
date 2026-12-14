@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sort、memcmp 的调用。
+// 功能：实现 compressList：转换、编码或序列化数据；调用 CarbitECSDK::OTAManager::compressList、sort、memcmp、removeOTAResultFile、std::__detail::_List_node_base::_M_unhook，操作全局量 LAB_0013adba、LAB_0013ae0c，根据条件分支处理，包含循环遍历。
 // 名称：compressList
 // 地址：0x13ad84
 // 组件：libECSDK.so

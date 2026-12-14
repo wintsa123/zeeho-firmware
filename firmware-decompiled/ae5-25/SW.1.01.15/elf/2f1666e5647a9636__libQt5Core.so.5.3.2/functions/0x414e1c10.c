@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、QMessageLogger::warning 的调用。
+// 功能：实现 wait：执行同步、等待或加解锁操作；调用 QThread::wait、FUN_414de02c、pthread_self、QMessageLogger::warning、QWaitCondition::wait，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 LAB_414e1c58，根据条件分支处理。
 // 名称：wait
 // 地址：0x414e1c10
 // 组件：libQt5Core.so.5.3.2

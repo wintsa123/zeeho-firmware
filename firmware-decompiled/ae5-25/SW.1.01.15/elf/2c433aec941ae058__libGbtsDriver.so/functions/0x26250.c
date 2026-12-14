@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy 的调用。
+// 功能：实现 CsrStrNCpyZero：处理相关业务逻辑；调用 strncpy，返回处理结果。
 // 名称：CsrStrNCpyZero
 // 地址：0x26250
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示 hctx 的派发统计：按批大小 0、1、2、4、8、16、32+ 分组输出 dispatched 计数。
 // 名称：blk_mq_hw_sysfs_dispatched_show
 // 地址：0xc0522f44
 // 组件：Linux

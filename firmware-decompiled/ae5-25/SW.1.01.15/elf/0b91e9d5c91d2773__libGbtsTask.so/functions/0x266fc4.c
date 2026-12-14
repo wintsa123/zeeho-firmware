@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、dm_acl_unlock 的调用。
+// 功能：实现 dm_sm_handle_bonding_cancel_req：解析输入并执行相应处理流程；调用 dm_acl_find_by_tbdaddr_acl_type、FUN_00264e04、dm_acl_unlock、dm_acl_close、FUN_00264f5c，操作全局量 LAB_0026709c、LAB_00267020，根据条件分支处理，包含循环遍历。
 // 名称：dm_sm_handle_bonding_cancel_req
 // 地址：0x266fc4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_mi_update_ap_bmc_camid 的调用。
+// 功能：实现 rtw_sec_cam_swap：复制、移动或整理数据；调用 block、printk、rtw_mi_update_ap_bmc_camid、_rtw_sec_camid_is_used、_rtw_memcpy，使用字符串 "%s%sRTW: %s - sec_cam %d,%d swap "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sec_cam_swap
 // 地址：0x3e824
 // 组件：8821cs.ko

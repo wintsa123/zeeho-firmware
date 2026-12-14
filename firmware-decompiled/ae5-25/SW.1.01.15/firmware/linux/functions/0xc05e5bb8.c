@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的处理路径（input_handle_event），调用 add_input_randomness、input_alloc_absinfo、input_pass_values_part_0。
+// 功能：处理单个输入事件：按类型检查能力位、规范化值、生成重复键定时器、随机数贡献并把事件交给 handler 转发。
 // 名称：input_handle_event
 // 地址：0xc05e5bb8
 // 组件：Linux

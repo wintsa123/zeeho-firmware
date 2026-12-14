@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_rm、att_attr_remove 的调用。
+// 功能：实现 att_deinit：清理、释放相关资源或注销对象；调用 att_conn_rm、att_attr_remove、__stack_chk_fail、CsrPmemFree，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：att_deinit
 // 地址：0x279140
 // 组件：libGbtsTask.so

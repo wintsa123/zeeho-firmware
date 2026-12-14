@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rt_mutex_setprio 的调用。
+// 功能：按 PI waiter 调整任务优先级：取任务最高优先级 PI waiter 作为有效优先级，并调用 rt_mutex_setprio 更新任务的调度优先级。
 // 名称：__rt_mutex_adjust_prio
 // 地址：0xc043af5c
 // 组件：Linux

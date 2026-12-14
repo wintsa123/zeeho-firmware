@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_002bd054。
+// 功能：实现 cJSON_PrintBuffered：输出日志或调试信息；调用 FUN_002bd054、__stack_chk_fail，操作全局量 DAT_004784ec，根据条件分支处理。
 // 名称：cJSON_PrintBuffered
 // 地址：0x2bd980
 // 组件：libGbtsTask.so

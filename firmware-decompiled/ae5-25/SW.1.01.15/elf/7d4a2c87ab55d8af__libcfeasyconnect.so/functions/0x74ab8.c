@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：换挡提示灯槽：param_1==0 调用虚表 +0x1fc 清除，否则把参数传给 +0x1f8 显示。
 // 名称：slots_lamp_changing
 // 地址：0x74ab8
 // 组件：libcfeasyconnect.so

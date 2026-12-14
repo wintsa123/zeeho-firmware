@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnsureCapacity 的调用。
+// 功能：向保存 MemPoolT<40>::Block* 的 tinyxml2 动态数组追加一个块指针，必要时扩容后写入并递增计数。
 // 名称：Push
 // 地址：0x3bf6b0
 // 组件：libaws-cpp-sdk-core.so

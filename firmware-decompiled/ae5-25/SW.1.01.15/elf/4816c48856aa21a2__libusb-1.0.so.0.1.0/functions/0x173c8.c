@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_handle_events_completed、SCARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 libusb_handle_events_completed、SCARRY4、libusb_error_name、FUN_00013230、libusb_cancel_transfer，使用字符串 "sync_transfer_wait_for_completion"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000173c8
 // 地址：0x173c8
 // 组件：libusb-1.0.so.0.1.0

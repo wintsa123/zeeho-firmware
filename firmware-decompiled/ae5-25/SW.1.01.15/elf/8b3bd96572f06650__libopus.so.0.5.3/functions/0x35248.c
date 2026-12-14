@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opus_multistream_encoder_get_size 的调用。
+// 功能：实现 opus_multistream_surround_encoder_get_size：检查条件或比较数据并返回判断结果；调用 opus_multistream_encoder_get_size，操作全局量 DAT_0003bf48、DAT_0003bf4c，根据条件分支处理，返回处理结果。
 // 名称：opus_multistream_surround_encoder_get_size
 // 地址：0x35248
 // 组件：libopus.so.0.5.3

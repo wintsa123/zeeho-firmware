@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bit_waitqueue、__wait_on_bit 的调用。
+// 功能：可中断等待页上指定位清除：等待队列中按 TASK_KILLABLE 睡眠，返回剩余错误或 0。
 // 名称：wait_on_page_bit_killable
 // 地址：0xc046330c
 // 组件：Linux

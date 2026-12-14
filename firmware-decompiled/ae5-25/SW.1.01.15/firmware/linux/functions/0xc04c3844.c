@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_reg_poll：proc 文件 poll 包装；获取 pde 引用后调用 proc_fops+0x20 的 poll，缺省返回 DEFAULT_POLLMASK(0x145)，随后 unuse_pde 释放。
 // 名称：proc_reg_poll
 // 地址：0xc04c3844
 // 组件：Linux

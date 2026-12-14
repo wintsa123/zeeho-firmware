@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar3 偏移 0x6d90 处的操作。
+// 功能：实现 operator.delete[]：清理、释放相关资源或注销对象；调用 operator_delete__、FUN_000da268、FUN_000e833c、FUN_000dbd74、FUN_000e88fc，操作全局量 DAT_001899ba、DAT_0015e9ec，根据条件分支处理，读写参数对象字段。
 // 名称：operator.delete[]
 // 地址：0xd2dcc
 // 组件：libasan.so.5.0.0

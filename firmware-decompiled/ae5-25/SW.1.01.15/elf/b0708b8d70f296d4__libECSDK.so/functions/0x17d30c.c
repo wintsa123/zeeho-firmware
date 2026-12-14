@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_append 的调用。
+// 功能：实现 indent：处理相关业务逻辑；调用 Json::StyledStreamWriter::indent、std::__cxx11::string::_M_append，返回处理结果。
 // 名称：indent
 // 地址：0x17d30c
 // 组件：libECSDK.so

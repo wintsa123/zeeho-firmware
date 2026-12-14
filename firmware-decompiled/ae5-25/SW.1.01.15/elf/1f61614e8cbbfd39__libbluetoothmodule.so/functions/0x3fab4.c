@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询指定文件夹的信息。
 // 名称：BTAudioIMPL_getFolderInfo
 // 地址：0x3fab4
 // 组件：libbluetoothmodule.so

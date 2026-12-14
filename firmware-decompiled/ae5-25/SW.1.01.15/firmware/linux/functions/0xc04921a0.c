@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：通用 llseek 带指定文件大小：按 whence 计算偏移并检查上下界与 FMODE_UNSIGNED_OFFSET，更新 f_pos 并重置预读状态
 // 名称：generic_file_llseek_size
 // 地址：0xc04921a0
 // 组件：Linux

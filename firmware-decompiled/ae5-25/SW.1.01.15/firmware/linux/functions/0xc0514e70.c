@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_completion、printk 的调用。
+// 功能：导出散列中间状态：调用底层 ahash export 回调把当前上下文写入请求缓冲，异步时等待完成，成功后供后续导入恢复计算。
 // 名称：cryptodev_hash_export
 // 地址：0xc0514e70
 // 组件：Linux

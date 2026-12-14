@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：按 BLE 匹配标记分发适配：若高四位==1 调用 adapterFrontWheelDevice，若低四位==1 调用 adapterRearWheelDevice。
 // 名称：adapterDevice
 // 地址：0x3d44c
 // 组件：libdashclustormodule.so

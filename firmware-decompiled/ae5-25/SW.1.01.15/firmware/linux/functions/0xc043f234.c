@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_create_on_node、sched_setscheduler_nocheck 的调用。
+// 功能：创建 IRQ 专用内核线程（可带强制线程命名 irq/%d-s-%s），设置 SCHED_FIFO 优先级并把 task 记录到描述符
 // 名称：setup_irq_thread
 // 地址：0xc043f234
 // 组件：Linux

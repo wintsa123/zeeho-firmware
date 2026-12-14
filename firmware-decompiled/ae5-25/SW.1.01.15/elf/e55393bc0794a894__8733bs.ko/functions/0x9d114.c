@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phy_get_rate_idx_of_txpwr_by_rate：查询、读取或获取所需数据；调用 printk，使用字符串 "%s%sRTW: WARN Invalid rate 0x%x in %s "，并访问全局量 DAT_00123004，根据条件分支处理。
 // 名称：phy_get_rate_idx_of_txpwr_by_rate
 // 地址：0x9d114
 // 组件：8733bs.ko

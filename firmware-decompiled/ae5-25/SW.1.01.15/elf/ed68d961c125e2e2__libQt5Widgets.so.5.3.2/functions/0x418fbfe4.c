@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 keyReleaseEvent：清理、释放相关资源或注销对象；调用 QTextEdit::keyReleaseEvent，返回处理结果。
 // 名称：keyReleaseEvent
 // 地址：0x418fbfe4
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：创建并插入 blkg：分配 blkg 后再次查重，调用 __radix_tree_insert 挂入 blkcg 的 radix tree 并更新统计，失败释放并返回错误。
 // 名称：blkg_create
 // 地址：0xc052ab48
 // 组件：Linux

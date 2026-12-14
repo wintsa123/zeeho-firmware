@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_token、strspn 的调用。
+// 功能：实现 av_dict_parse_string：解析输入并执行相应处理流程；调用 av_get_token、strspn、av_freep、av_dict_set，操作全局量 LAB_0001d6d6，根据条件分支处理，包含循环遍历。
 // 名称：av_dict_parse_string
 // 地址：0x1d69c
 // 组件：libavutil.so.54.15.100

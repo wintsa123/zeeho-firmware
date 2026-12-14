@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_write_4byte 的调用。
+// 功能：实现 _dpk_setting_8821c：处理相关业务逻辑；调用 printk、odm_write_4byte、odm_set_rf_reg，使用字符串 "%s%sRTW: [RF] [DPK]==========Start the DPD se…"，根据条件分支处理，读写参数对象字段。
 // 名称：_dpk_setting_8821c
 // 地址：0xffbc4
 // 组件：8821cs.ko

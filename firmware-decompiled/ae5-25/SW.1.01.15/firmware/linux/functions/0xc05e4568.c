@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr 的调用。
+// 功能：判断 PS/2 设备 ID 是否为键盘：在已知键盘 ID 列表中用 memchr 查找设备返回的 ID 字节。
 // 名称：ps2_is_keyboard_id
 // 地址：0xc05e4568
 // 组件：Linux

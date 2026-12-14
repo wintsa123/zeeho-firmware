@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncasecmp 的调用。
+// 功能：实现 libusb_setlocale：处理相关业务逻辑；调用 strlen、strncasecmp，使用字符串 "en"，并访问全局量 DAT_0002fd84，根据条件分支处理。
 // 名称：libusb_setlocale
 // 地址：0x172f8
 // 组件：libusb-1.0.so.0.1.0

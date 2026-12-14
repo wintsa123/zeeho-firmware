@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：删除键点击：已输入至少一位时位数减一并把密码值除以 10，刷新显示。
 // 名称：clickDeleteBtn
 // 地址：0x41ea578c
 // 组件：libcomviews.so.1.0.0

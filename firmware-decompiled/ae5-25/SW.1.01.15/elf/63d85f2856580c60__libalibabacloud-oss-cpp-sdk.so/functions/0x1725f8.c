@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBucketAclRequest::GetBucketAclRequest、GetBucketAclRequest 的调用。
+// 功能：实现 DoesBucketExist：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::DoesBucketExist、FUN_0017cf3a、GetBucketAclRequest::GetBucketAclRequest、FUN_0018a416、FUN_0017ddd6，返回处理结果。
 // 名称：DoesBucketExist
 // 地址：0x1725f8
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 postLoop：设置、写入或发送数据；调用 CarbitECSDK::DataService::postLoop、ecLog、DataMemoryBarrier、ECContext::getTransportLoop、getFrameBuf，使用字符串 "INFO"，根据条件分支处理，包含循环遍历。
 // 名称：postLoop
 // 地址：0xfbab8
 // 组件：libECSDK.so

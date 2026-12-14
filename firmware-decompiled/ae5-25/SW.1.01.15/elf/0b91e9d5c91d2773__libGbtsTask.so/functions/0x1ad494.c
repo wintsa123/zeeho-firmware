@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrPmemFree 的调用。
+// 功能：实现 CsrBtCmHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrPmemFree、CsrBtCmSdcArrivalHandler、CsrBtCmL2CaArrivalHandler、CsrBtCmDmArrivalHandler，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并访问全局量 LAB_001ad526，根据条件分支处理。
 // 名称：CsrBtCmHandler
 // 地址：0x1ad494
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_try_recv_datagram、__skb_wait_for_more_packets 的调用。
+// 功能：接收数据报主循环：循环调用 __skb_try_recv_datagram 尝试取包，无数据时按非阻塞标志或超时调用 __skb_wait_for_more_packets 等待，返回 skb 或 NULL。
 // 名称：__skb_recv_datagram
 // 地址：0xc0620318
 // 组件：Linux

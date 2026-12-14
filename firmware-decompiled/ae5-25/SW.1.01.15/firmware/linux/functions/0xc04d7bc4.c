@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_alloc_clusters、CARRY4 的调用。
+// 功能：分配新目录簇并初始化：fat_alloc_clusters 取簇，读入目录块并清零，写入 "." 和 ".." 目录项（带时间戳），失败释放簇。
 // 名称：fat_alloc_new_dir
 // 地址：0xc04d7bc4
 // 组件：Linux

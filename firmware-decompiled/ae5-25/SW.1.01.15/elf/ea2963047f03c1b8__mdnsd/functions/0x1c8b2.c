@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x5b 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0003cd9c、u、FUN_000310a8、FUN_00033476、s，使用字符串 "ValidateParameters: Warning! Target.type = %l…"，并访问全局量 LAB_0001c908，根据条件分支处理。
 // 名称：FUN_0001c8b2
 // 地址：0x1c8b2
 // 组件：mdnsd

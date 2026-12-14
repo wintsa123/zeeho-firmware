@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sendCkpd、CsrStrDup 的调用。
+// 功能：实现 CsrBtHfConnectedStateHfAnswerReqHandler：处理相关业务逻辑；调用 sendCkpd、CsrStrDup、CsrBtHfHsSendCmDataReq、__stack_chk_fail，操作全局量 DAT_003134c8，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfConnectedStateHfAnswerReqHandler
 // 地址：0x1763f0
 // 组件：libGbtsTask.so

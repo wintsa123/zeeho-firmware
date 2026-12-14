@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2a0c 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00030da4、FUN_00011c1a、FUN_0003cd9c、FUN_00011c16、FUN_00011e66，使用字符串 "uDNS_RequestAddress: Setting retryGetAddr to …"，并访问全局量 LAB_0002eb00，根据条件分支处理。
 // 名称：FUN_0002ea88
 // 地址：0x2ea88
 // 组件：mdnsd

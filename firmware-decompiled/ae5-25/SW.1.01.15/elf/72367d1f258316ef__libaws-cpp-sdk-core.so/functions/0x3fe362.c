@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 data、length 的调用。
+// 功能：异步解析主机名：分配并填充 DefaultHostResolveArgs（分配器、回调、host 类），用 aws_string_new_from_array 复制主机名，调用 aws_host_resolver_resolve_host，失败时 Delete 参数并返回错误。
 // 名称：ResolveHost
 // 地址：0x3fe362
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrStateEventExceptionWithInfo 的调用。
+// 功能：实现 CsrBtGattAttAddCfmHandler：设置、写入或发送数据；调用 CsrCmnListSearch、CsrStateEventExceptionWithInfo、CsrBtCmLeGetControllerInfoReq_struct、CsrBtCmPutMessageDownstream、CsrPmemAlloc，使用字符串 "ATT_ADD_CFM received with no qElem"，并访问全局量 LAB_002d1828，根据条件分支处理。
 // 名称：CsrBtGattAttAddCfmHandler
 // 地址：0x2d16e8
 // 组件：libGbtsTask.so

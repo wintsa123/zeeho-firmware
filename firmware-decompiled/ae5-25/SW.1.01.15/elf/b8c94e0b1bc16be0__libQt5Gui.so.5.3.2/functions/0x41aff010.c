@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::depth、QColor::rgba 的调用。
+// 功能：实现 fill：处理相关业务逻辑；调用 QRasterPlatformPixmap::fill、QImage::depth、QColor::rgba、FUN_41af78a6、QImage::color，操作全局量 LAB_41aff06c、DAT_41bca1e6，根据条件分支处理，读写参数对象字段。
 // 名称：fill
 // 地址：0x41aff010
 // 组件：libQt5Gui.so.5.3.2

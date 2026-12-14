@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回当前 NTP 修正后的 tick 长度（纳秒，64 位），即 timekeeper 使用的 tick_nsec 调整值。
 // 名称：ntp_tick_length
 // 地址：0xc044b4a4
 // 组件：Linux

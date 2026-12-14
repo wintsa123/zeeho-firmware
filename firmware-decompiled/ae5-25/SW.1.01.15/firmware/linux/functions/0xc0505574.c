@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_exit_ops、crypto_mod_put 的调用。
+// 功能：销毁并释放 TFM：若算法设置 cra_exit 回调且 TFM 无自定义 exit 则先执行，随后 crypto_exit_ops 清理 op，crypto_mod_put 释放算法引用，kzfree 清零释放 TFM 内存。
 // 名称：crypto_destroy_tfm
 // 地址：0xc0505574
 // 组件：Linux

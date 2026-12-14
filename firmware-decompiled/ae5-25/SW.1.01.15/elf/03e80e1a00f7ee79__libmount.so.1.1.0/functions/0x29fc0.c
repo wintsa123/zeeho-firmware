@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_context_switch_target_ns、mnt_context_get_mtab 的调用。
+// 功能：实现 mnt_context_is_fs_mounted：检查条件或比较数据并返回判断结果；调用 mnt_context_switch_target_ns、mnt_context_get_mtab、mnt_fs_streq_target、strncmp、mnt_unref_table，使用字符串 "/proc"，根据条件分支处理，读写参数对象字段。
 // 名称：mnt_context_is_fs_mounted
 // 地址：0x29fc0
 // 组件：libmount.so.1.1.0

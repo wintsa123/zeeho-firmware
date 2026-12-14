@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005f1d0。
+// 功能：实现 AddFieldByStylizedNames：设置、写入或发送数据；调用 google::protobuf::FileDescriptorTables::AddFieldByStylizedNames、FUN_0005f1d0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：AddFieldByStylizedNames
 // 地址：0x5f8d0
 // 组件：libprotobuf.so.8.0.0

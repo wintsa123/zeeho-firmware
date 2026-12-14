@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、qmi8658_read_accel_xyz 的调用。
+// 功能：实现 acc_work_func：处理相关业务逻辑；调用 printk、qmi8658_read_accel_xyz、input_event、d、__msecs_to_jiffies，使用字符串 "qmi8658%s "，并访问全局量 LAB_00010c40，根据条件分支处理。
 // 名称：acc_work_func
 // 地址：0x10c00
 // 组件：qmi8658.ko

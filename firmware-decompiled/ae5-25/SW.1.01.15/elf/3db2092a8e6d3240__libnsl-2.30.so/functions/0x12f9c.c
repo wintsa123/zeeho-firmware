@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_string、xdr_u_int 的调用。
+// 功能：实现 xdr_ypmap_parms：处理相关业务逻辑；调用 xdr_string、xdr_u_int，根据条件分支处理，返回处理结果。
 // 名称：xdr_ypmap_parms
 // 地址：0x12f9c
 // 组件：libnsl-2.30.so

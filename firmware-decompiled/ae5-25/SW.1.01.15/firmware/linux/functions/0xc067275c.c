@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_checksum_complete、__skb_checksum_complete_head 的调用。
+// 功能：读取接收队列首个报文长度：在 bh 锁下扫描 sk_receive_queue，对未校验 skb 做校验和检查并摘除损坏报文，返回首个报文的有效长度，随后释放锁并回收接收内存。
 // 名称：first_packet_length
 // 地址：0xc067275c
 // 组件：Linux

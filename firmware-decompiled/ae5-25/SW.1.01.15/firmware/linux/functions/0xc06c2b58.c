@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_pull、skb_push 的调用。
+// 功能：TPACKET 环形缓冲接收函数：校验 tp_version（非法时打印 TPACKET version not supported），执行 run_filter 包过滤，V3 用 prb_fill_curr_block/retire_current_block/dispatch_next_block 管理块，V1/V2 用 packet_lookup_frame 找空闲帧并回填 tpacket 头的长度/地址/时间戳/状态，最后 __packet_set_status 发布给用户态；无空间则 consume_skb 丢弃。
 // 名称：tpacket_rcv
 // 地址：0xc06c2b58
 // 组件：Linux

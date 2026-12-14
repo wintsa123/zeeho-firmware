@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 omac1_aes_128_vector 的调用。
+// 功能：实现 omac1_aes_128：处理相关业务逻辑；调用 omac1_aes_128_vector。
 // 名称：omac1_aes_128
 // 地址：0x65fda
 // 组件：8821cs.ko

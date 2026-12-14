@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsync、__errno_location 的调用。
+// 功能：实现 CsrFileFlush：复制、移动或整理数据；调用 fsync、__errno_location、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrFileFlush
 // 地址：0x2921dc
 // 组件：libGbtsTask.so

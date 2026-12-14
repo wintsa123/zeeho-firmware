@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ie、_rtw_memcmp 的调用。
+// 功能：实现 rtw_get_wpa_ie：查询、读取或获取所需数据；调用 rtw_get_ie、_rtw_memcmp、_rtw_memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_get_wpa_ie
 // 地址：0x23a7a
 // 组件：8821cs.ko

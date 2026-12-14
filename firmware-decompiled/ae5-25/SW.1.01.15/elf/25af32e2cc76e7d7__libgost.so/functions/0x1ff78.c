@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、BN_bn2bin 的调用。
+// 功能：实现 store_bignum：设置、写入或发送数据；调用 BN_num_bits、memset、BN_bn2bin，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：store_bignum
 // 地址：0x1ff78
 // 组件：libgost.so

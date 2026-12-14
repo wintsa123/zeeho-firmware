@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_GlyphLoader_Rewind 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FT_GlyphLoader_Rewind，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004e3b0
 // 地址：0x4e3b0
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：读取多个特征值（原始句柄列表）：绑定连接并设置 30 秒超时，保存列表指针与长度，置状态 0x15 驱动 ATT Read Multiple 请求。
 // 名称：gatt_client_read_multiple_characteristic_values
 // 地址：0x746ac
 // 组件：libbt-ipc.so

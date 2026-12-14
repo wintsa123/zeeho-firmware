@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间、向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00059194、FUN_00059434、FUN_00054846、use、memmove，使用字符串 "Ignore local driver frequency preference %u M…"，并访问全局量 LAB_0005be02，根据条件分支处理。
 // 名称：FUN_0005bd28
 // 地址：0x5bd28
 // 组件：wpa_supplicant

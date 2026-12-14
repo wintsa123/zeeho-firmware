@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 AnimationACC_Init 中可见建立信号连接。
+// 功能：platformtheme::AnimationACC_Init：为本组 UI 控件（this 偏移 0xc4/0xb4/0xbc/0x74/0xcc/0x7c/0xd4/0x440/0x448/0x124）批量设置 "opacity" 入场(0→1，800ms)与退场(1→0，800ms)动画，并连接 this+0x504 与 this+0x53c 的 finished 到 slot_startAnimation_finish/slot_endAnimation_finish。
 // 名称：AnimationACC_Init
 // 地址：0xcfb88
 // 组件：libdashclustoractivity.so

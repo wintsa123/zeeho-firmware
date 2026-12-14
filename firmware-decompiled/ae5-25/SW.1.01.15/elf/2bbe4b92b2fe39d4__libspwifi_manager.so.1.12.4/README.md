@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 193 · 未确认 40 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 193 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libspwifi_manager.so.1.12.4`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · do\_construct、do\_destroy。以下功能依据静态注释推断。
+共享库 · do\_splat。以下功能依据静态注释推断。
 
-- [0x16154](functions/0x16154.c) 原样返回传入的 param\_1。
-- [0x16156](functions/0x16156.c) 原样返回传入的 param\_1。
-- [0x16158](functions/0x16158.c) 原样返回传入的 param\_1。
+- [0x16160](functions/0x16160.c) 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。
+- [0x1617c](functions/0x1617c.c) 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。
+- [0x16198](functions/0x16198.c) 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 

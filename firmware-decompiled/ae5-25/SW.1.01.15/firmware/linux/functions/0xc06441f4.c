@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、qdisc_destroy 的调用。
+// 功能：销毁单个 HTB 类：叶子类存在子 qdisc 时先 qdisc_destroy，移除速率估算器、销毁过滤器链，最后 kfree 类对象。
 // 名称：htb_destroy_class.constprop.0
 // 地址：0xc06441f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x80000000 写入 param_1 偏移 8 处的操作。
+// 功能：QModelIndex::data：模型为空时返回无效 QVariant，否则虚调用模型 data 接口获取角色数据。
 // 名称：data
 // 地址：0x41e9ef90
 // 组件：libcomviews.so.1.0.0

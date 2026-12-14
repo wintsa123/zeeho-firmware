@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QList::append。
+// 功能：QSharedPointer 拷贝构造辅助：堆上分配 8 字节保存对象指针与计数指针，复制后对非零计数指针调用引用递增辅助。
 // 名称：FUN_00114188
 // 地址：0x114188
 // 组件：libdashclustoractivity.so

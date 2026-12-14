@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 dbus_internal_do_not_use_get_uuid：查询、读取或获取所需数据；调用 FUN_4202ff68、FUN_4202d504、FUN_4202c26c、FUN_42027ad8，根据条件分支处理。
 // 名称：dbus_internal_do_not_use_get_uuid
 // 地址：0x42027b54
 // 组件：libdbus-1.so.3.8.12

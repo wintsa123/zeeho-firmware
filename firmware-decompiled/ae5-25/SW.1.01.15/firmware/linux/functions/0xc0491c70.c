@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的写入路径（__vfs_write），调用 iov_iter_init、software_udf。
+// 功能：底层写 __vfs_write：优先用 f_op->write，否则 write_iter，构造 iovec 迭代器并调用，处理 O_APPEND 定位
 // 名称：__vfs_write
 // 地址：0xc0491c70
 // 组件：Linux

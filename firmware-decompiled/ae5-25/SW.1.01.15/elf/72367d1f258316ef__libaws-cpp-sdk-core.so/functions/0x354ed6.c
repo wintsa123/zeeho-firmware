@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00354404。
+// 功能：SetSecureRandomFactory：调用 FUN_00354404 获取全局安全随机工厂槽位并赋值传入的 shared_ptr<SecureRandomFactory>。
 // 名称：SetSecureRandomFactory
 // 地址：0x354ed6
 // 组件：libaws-cpp-sdk-core.so

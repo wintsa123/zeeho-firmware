@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_date_and_time、VectorSignedToFloat 的调用。
+// 功能：实现 _gfortran_secnds：处理相关业务逻辑；调用 FUN_0002298c、_gfortran_date_and_time、free、VectorSignedToFloat、fmod，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_gfortran_secnds
 // 地址：0xa3808
 // 组件：libgfortran.so.5.0.0

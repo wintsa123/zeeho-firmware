@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、SSL_SESSION_free 的调用。
+// 功能：实现 SSL_clear：清理、释放相关资源或注销对象；调用 ERR_put_error、FUN_0003a7c0、SSL_SESSION_free、CRYPTO_free、FUN_0004202c，使用字符串 "ssl/ssl_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：SSL_clear
 // 地址：0x35e94
 // 组件：libssl.so.1.1

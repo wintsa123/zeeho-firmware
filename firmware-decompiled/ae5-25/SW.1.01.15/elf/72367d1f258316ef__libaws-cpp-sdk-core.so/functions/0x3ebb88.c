@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在未初始化目标区移动构造 JsonView：遍历 move_iterator<JsonView*> 区间逐个 placement new，返回目标尾迭代器。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::Crt::JsonView*>,Aws::Crt::JsonView*,Aws::Crt::StlAllocator<Aws::Crt::JsonView>>
 // 地址：0x3ebb88
 // 组件：libaws-cpp-sdk-core.so

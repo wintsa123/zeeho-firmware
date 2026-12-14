@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、gckDEBUGFS_IsEnabled 的调用。
+// 功能：按缩进和行号格式化并输出命令缓冲区反汇编/指令流，支持 printk 与 gckDEBUGFS 两条通道。
 // 名称：_PrintBuffer.constprop.0
 // 地址：0xc0575808
 // 组件：Linux

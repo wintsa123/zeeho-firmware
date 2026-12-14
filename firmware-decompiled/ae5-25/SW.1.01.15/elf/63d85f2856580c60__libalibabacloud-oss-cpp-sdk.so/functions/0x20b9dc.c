@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：实现 _M_assign_dispatch<std::_List_const_iterator<AlibabaCloud::OSS::CORSRule>>：解析输入并执行相应处理流程；调用 _M_assign_dispatch<std::_List_const_iterator<AlibabaCloud::OSS::CORSRule> >、begin、end、_List_const_iterator、insert<std::_List_const_iterator<AlibabaCloud::OSS::COR…
 // 名称：_M_assign_dispatch<std::_List_const_iterator<AlibabaCloud::OSS::CORSRule>>
 // 地址：0x20b9dc
 // 组件：libalibabacloud-oss-cpp-sdk.so

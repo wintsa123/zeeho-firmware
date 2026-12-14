@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：从 ehash 起始桶查找首条已建立连接：清零 seq 桶计数后逐桶扫描链表，返回协议匹配的 sock；空桶则释放 bh 锁继续下一桶。
 // 名称：established_get_first
 // 地址：0xc066b438
 // 组件：Linux

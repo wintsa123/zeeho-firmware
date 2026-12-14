@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：递归销毁红黑树子树中的所有节点（pair<std::string_const,long_long> 值）并释放节点内存
 // 名称：_M_erase
 // 地址：0x3217f6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 drop_nlink、__mark_inode_dirty 的调用。
+// 功能：为 tmpfile 创建临时 dentry：用 sprintf 生成“#%llu”形式的唯一名字，d_instantiate 绑定 inode，drop_nlink 去掉 nlink，并把 inode 标记为 dirty。
 // 名称：d_tmpfile
 // 地址：0xc04a1150
 // 组件：Linux

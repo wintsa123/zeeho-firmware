@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_OCTET_STRING_cmp、ERR_put_error 的调用。
+// 功能：实现 CMS_RecipientInfo_kekri_id_cmp：处理相关业务逻辑；调用 ASN1_OCTET_STRING_cmp、ERR_put_error，使用字符串 "cms_env.c"，根据条件分支处理，返回处理结果。
 // 名称：CMS_RecipientInfo_kekri_id_cmp
 // 地址：0x219d04
 // 组件：libECSDK.so

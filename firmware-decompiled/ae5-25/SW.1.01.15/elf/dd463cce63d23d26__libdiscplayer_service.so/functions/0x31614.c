@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 DVD_Set_PlayerConfigForAudio：设置、写入或发送数据；调用 BpDiscPlayer::DVD_Set_PlayerConfigForAudio、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer"，根据条件…
 // 名称：DVD_Set_PlayerConfigForAudio
 // 地址：0x31614
 // 组件：libdiscplayer_service.so

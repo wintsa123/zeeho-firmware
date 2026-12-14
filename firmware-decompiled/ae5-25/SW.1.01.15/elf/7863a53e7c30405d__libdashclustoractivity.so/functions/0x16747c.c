@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeviceListModel::DeviceListModel、QColor::invalidate 的调用。
+// 功能：初始化设备列表模型：创建 DeviceListModel 存入 +0xa0，分配 0xac 字节 ItemStyle 并初始化默认颜色/字体/状态图列表与尺寸，调用 SetFirstBaseStyle 后存到 +0xac。
 // 名称：InitListModel
 // 地址：0x16747c
 // 组件：libdashclustoractivity.so

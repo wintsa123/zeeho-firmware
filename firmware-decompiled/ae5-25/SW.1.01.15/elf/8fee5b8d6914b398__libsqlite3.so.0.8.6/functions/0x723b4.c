@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_reset、sqlite3_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 sqlite3_reset、FUN_00021ea8、sqlite3_malloc、memset、sqlite3_free，操作全局量 LAB_00072618、LAB_00072666，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000723b4
 // 地址：0x723b4
 // 组件：libsqlite3.so.0.8.6

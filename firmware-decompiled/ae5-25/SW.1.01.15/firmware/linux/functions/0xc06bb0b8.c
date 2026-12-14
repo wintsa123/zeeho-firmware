@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：用IPv6路由信息填充xfrm_dst：设置邻居、源地址、设备、pmtu与路由标志等字段。
 // 名称：xfrm6_fill_dst
 // 地址：0xc06bb0b8
 // 组件：Linux

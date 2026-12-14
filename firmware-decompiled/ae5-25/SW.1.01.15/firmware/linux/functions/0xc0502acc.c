@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 out_of_line_wait_on_bit、key_validate 的调用。
+// 功能：等待密钥构造完成：若 key 尚未实例化则用 out_of_line_wait_on_bit 在构造等待位休眠，被杀死或完成后调用 key_validate 返回最终状态错误码。
 // 名称：wait_for_key_construction
 // 地址：0xc0502acc
 // 组件：Linux

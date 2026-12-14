@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disable_percpu_irq 的调用。
+// 功能：CPU 下线时关闭定时器：禁用当前 CPU 的 per-cpu 定时器中断，并在 CPU0 上禁用辅助中断，然后调用 timer 的 dying 回调。
 // 名称：arch_timer_dying_cpu
 // 地址：0xc0604a0c
 // 组件：Linux

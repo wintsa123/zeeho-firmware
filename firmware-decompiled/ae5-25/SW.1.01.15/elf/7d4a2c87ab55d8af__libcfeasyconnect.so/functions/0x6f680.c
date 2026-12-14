@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：平均电耗显示：0 显示 "0.0"，否则乘以0.1并限幅到99.9，按单位设置做 0.621 换算后送到 UI 槽 +0x420。
 // 名称：slots_average_power_consum
 // 地址：0x6f680
 // 组件：libcfeasyconnect.so

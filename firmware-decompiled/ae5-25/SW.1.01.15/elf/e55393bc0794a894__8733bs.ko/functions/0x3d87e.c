@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 & 0x7f 分派处理分支。
+// 功能：实现 ratetbl_val_2wifirate：处理相关业务逻辑；按多分支选择处理路径，返回处理结果。
 // 名称：ratetbl_val_2wifirate
 // 地址：0x3d87e
 // 组件：8733bs.ko

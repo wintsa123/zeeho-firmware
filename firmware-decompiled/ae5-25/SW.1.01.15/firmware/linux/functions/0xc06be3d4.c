@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipip6_tunnel_lookup_constprop_0、ipv4_redirect 的调用。
+// 功能：SIT隧道ICMP错误处理：按内层地址查隧道并转发错误，使用ipv4_redirect、ipv4_update_pmtu或ip6_err_gen_icmpv6_unreach。
 // 名称：ipip6_err
 // 地址：0xc06be3d4
 // 组件：Linux

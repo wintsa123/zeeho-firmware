@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、disableIRQinterrupts 的调用。
+// 功能：处理 KDGKBDIACR/KDSKBDIACR 等重音表 ioctl：校验表大小，分配临时缓冲，在 VC 的 diacr 表中查询或更新组合字符并校验权限，最后回写用户。
 // 名称：vt_do_diacrit
 // 地址：0xc055d8c4
 // 组件：Linux

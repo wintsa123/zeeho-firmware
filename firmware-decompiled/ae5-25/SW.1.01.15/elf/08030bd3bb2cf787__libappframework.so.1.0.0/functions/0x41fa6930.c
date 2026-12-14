@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、spappframework::Animation::finished 的调用。
+// 功能：Animation 的元调用分发辅助：索引 0 时复制 QString 参数并调用 Animation::finished，索引 1 时调用 Animation::animationErr；param_2 为 10 的分支比较回调指针后向 *param_4 写入 0/1。
 // 名称：FUN_41fa6930
 // 地址：0x41fa6930
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dataSize：检查条件或比较数据并返回判断结果；调用 android::Parcel::dataSize，根据条件分支处理，返回处理结果。
 // 名称：dataSize
 // 地址：0x2a564
 // 组件：libbinder.so

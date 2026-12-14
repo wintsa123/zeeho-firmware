@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _iqk_txk_setting_8821c、_iqk_one_shot_8821c 的调用。
+// 功能：实现 _iqk_iqk_by_path_8821c：处理相关业务逻辑；调用 _iqk_txk_setting_8821c、_iqk_one_shot_8821c、printk、halrf_iqk_xym_read、_iqk_rxiqkbystep_8821c，使用字符串 "%s%sRTW: [RF] [IQK]KFail = 0x%x "，根据条件分支处理，包含循环遍历。
 // 名称：_iqk_iqk_by_path_8821c
 // 地址：0xfdd10
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::freeNode、FT_Done_FreeType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00019f7e、FUN_0001d7da、FUN_0001d8f4、FUN_00020e8a、FUN_00020e24，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001e8e0
 // 地址：0x1e8e0
 // 组件：libqlinuxfb.so

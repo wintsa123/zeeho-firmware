@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar7 偏移 0x2a 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02d1acd0、FUN_ram_02d1b476、FUN_ram_02d1ab72、FUN_ram_02dc6cd8，使用字符串 "SUPWait"，并访问全局量 LAB_ram_02dc8fba，根据条件分支处理。
 // 名称：FUN_ram_02dc8466
 // 地址：0x2dc8466
 // 组件：eCos

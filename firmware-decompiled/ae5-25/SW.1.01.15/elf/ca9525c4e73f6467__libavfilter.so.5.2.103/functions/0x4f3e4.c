@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN_0004ebe0、CARRY4、FUN_0007d798、VectorSignedToFloat，操作全局量 LAB_0004fa26、LAB_0004f962，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004f3e4
 // 地址：0x4f3e4
 // 组件：libavfilter.so.5.2.103

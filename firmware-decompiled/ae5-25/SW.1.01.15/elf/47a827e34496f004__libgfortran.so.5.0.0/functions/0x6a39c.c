@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、SUB84 的调用。
+// 功能：实现 _gfortran_pow_c8_i4：处理相关业务逻辑；调用 ABS，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_gfortran_pow_c8_i4
 // 地址：0x6a39c
 // 组件：libgfortran.so.5.0.0

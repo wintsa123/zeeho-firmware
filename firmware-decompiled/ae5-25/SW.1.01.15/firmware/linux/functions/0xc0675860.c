@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_confirm_addr 的调用。
+// 功能：判断是否忽略 ARP 请求：依据接口 arp_ignore 配置与 inet_confirm_addr 检查目标地址是否配置在本机，模式 1/2/3/8 分别对应不同确认范围，返回是否忽略。
 // 名称：arp_ignore
 // 地址：0xc0675860
 // 组件：Linux

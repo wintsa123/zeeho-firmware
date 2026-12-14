@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CfcpControl::sendIntVehiclePropValue、std::__throw_bad_alloc 的调用。
+// 功能：车辆属性发送适配器：param_2==10 时根据 std::function 目标函数指针识别值类型（int/vector/bytes/string）回写类型编号 0–3；param_2==0 时按 param_3 编号把对应的 int、int 向量、字节向量或字符串复制后调用 CfcpControl::send*VehiclePropValue。
 // 名称：FUN_0005a5b0
 // 地址：0x5a5b0
 // 组件：libapis.so.1.0.0

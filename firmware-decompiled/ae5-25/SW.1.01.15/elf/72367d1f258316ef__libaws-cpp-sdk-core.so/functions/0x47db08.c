@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RSA_verify、__tls_get_addr 的调用。
+// 功能：验证 RSA PKCS#1 v1.5 签名
 // 名称：FUN_0047db08
 // 地址：0x47db08
 // 组件：libaws-cpp-sdk-core.so

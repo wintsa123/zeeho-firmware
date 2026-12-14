@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：建立设备上下层关系：校验 RTNL 与设备指针，检查重复链接和环路，广播 CHANGEUPPER 预通知，建立主邻接链表并遍历双方已有邻接关系传递建立下层邻接，失败逐级回滚，成功更新 master 关系。
 // 名称：__netdev_upper_dev_link
 // 地址：0xc0627c78
 // 组件：Linux

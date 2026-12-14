@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41add1a2。
+// 功能：实现 screens：处理相关业务逻辑；调用 QGuiApplication::screens、FUN_41add1a2，返回处理结果。
 // 名称：screens
 // 地址：0x41adf79c
 // 组件：libQt5Gui.so.5.3.2

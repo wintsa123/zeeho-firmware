@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、___sys_sendmsg 的调用。
+// 功能：系统调用 sendmsg：按 fd 查 socket，调用 ___sys_sendmsg 完成发送，按需要 fput 文件并返回结果。
 // 名称：__sys_sendmsg
 // 地址：0xc0617b4c
 // 组件：Linux

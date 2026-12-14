@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_add_lock 的调用。
+// 功能：实现 engine_free_util：清理、释放相关资源或注销对象；调用 ERR_put_error、CRYPTO_add_lock、engine_pkey_meths_free、engine_pkey_asn1_meths_free、CRYPTO_free_ex_data，使用字符串 "eng_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：engine_free_util
 // 地址：0x1ccbc0
 // 组件：libECSDK.so

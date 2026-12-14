@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_EnableOsdScaling 的调用。
+// 功能：实现 EnableOsdScaling：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::EnableOsdScaling、MID_DISP_EnableOsdScaling，返回处理结果。
 // 名称：EnableOsdScaling
 // 地址：0x201f4
 // 组件：libdisp_service.so

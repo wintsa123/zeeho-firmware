@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：Json::OurReader::getLocationLineAndColumn，按字节偏移计算 1 基行列号。
 // 名称：getLocationLineAndColumn
 // 地址：0x6c2cc
 // 组件：libECSDKFramework.so

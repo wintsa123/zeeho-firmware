@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、_rtw_memcpy 的调用。
+// 功能：实现 rtw_reset_securitypriv：清理、释放相关资源或注销对象；调用 _rtw_memset、_rtw_memcpy、__local_bh_enable_ip、printk、s，使用字符串 "%s%sRTW: %s(%s) - End to Disconnect "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_reset_securitypriv
 // 地址：0x785f6
 // 组件：8733bs.ko

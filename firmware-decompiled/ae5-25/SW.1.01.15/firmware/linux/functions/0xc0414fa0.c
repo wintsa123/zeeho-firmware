@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：Cortex-A17 errata 处理：配置辅助控制寄存器并返回修正后 CR 值
 // 名称：__ca17_errata
 // 地址：0xc0414fa0
 // 组件：Linux

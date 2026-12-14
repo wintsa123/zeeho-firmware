@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、PropertyLogError 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、malloc、PropertyLogError、sprintf、fopen64，使用字符串 "Property"，并访问全局量 LAB_00010e8c，根据条件分支处理。
 // 名称：FUN_00010de4
 // 地址：0x10de4
 // 组件：libproperty.so.2.1.0

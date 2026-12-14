@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取电话通话状态：打印运行日志后调用 btSendPhoneCallStatus(this) 发送当前电话通话状态。
 // 名称：btGetPhoneCallStatus
 // 地址：0x3075c
 // 组件：libbluetoothmodule.so

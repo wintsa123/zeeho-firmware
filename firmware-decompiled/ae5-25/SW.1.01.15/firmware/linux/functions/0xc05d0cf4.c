@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的注册路径（usb_function_register），调用 mutex_lock、mutex_unlock。
+// 功能：注册 usb_function 驱动：持锁检查全局 usbfunc 链表是否有同名项，重名返回 -EEXIST，否则把新节点插入双向链表。
 // 名称：usb_function_register
 // 地址：0xc05d0cf4
 // 组件：Linux

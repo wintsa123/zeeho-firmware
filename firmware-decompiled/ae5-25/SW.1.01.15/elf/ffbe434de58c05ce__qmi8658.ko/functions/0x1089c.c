@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sprintf 的调用。
+// 功能：实现 qmi8658_delay_show：执行同步、等待或加解锁操作；调用 printk、sprintf，使用字符串 "qmi8658%s "。
 // 名称：qmi8658_delay_show
 // 地址：0x1089c
 // 组件：qmi8658.ko

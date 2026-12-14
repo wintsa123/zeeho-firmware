@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar12 偏移 0xbc 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e45098、FUN_ram_02e1b336、FUN_ram_02e1ca80、FUN_ram_02e1cbfa、FUN_ram_02e6869e，使用字符串 "[%s] subpicture (%dx%d) "，并访问全局量 DAT_ram_02eac7c8，根据条件分支处理。
 // 名称：FUN_ram_02db8ce8
 // 地址：0x2db8ce8
 // 组件：eCos

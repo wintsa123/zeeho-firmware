@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_initialize 的调用。
+// 功能：实现 sqlite3_open16：初始化、分配或创建对象并建立所需关联；调用 sqlite3_initialize、FUN_0001d698、FUN_0002bce4、FUN_0002fb8c、FUN_0007caec，操作全局量 UNK_00087a4c，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_open16
 // 地址：0x7d1e0
 // 组件：libsqlite3.so.0.8.6

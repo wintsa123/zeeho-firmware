@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、CARRY4 的调用。
+// 功能：默认 llseek 实现：按 SEEK_SET/CUR/END 计算 64 位偏移，校验范围与 unsigned 标志，加锁写回 i_size/f_pos 并唤醒等待者
 // 名称：default_llseek
 // 地址：0xc0491998
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_permission、fsnotify 的调用。
+// 功能：创建符号链接：may_create 检查后调用父目录 i_op->symlink 创建链接 inode，d_instantiate 绑定并 fsnotify_symlink。
 // 名称：vfs_symlink
 // 地址：0xc0499af4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_AddBinaryFarSpectrum 的调用。
+// 功能：向延迟估计器加入浮点远频谱：平滑更新各频点均值并生成二元谱掩码。
 // 名称：WebRtc_AddFarSpectrumFloat
 // 地址：0x8ada8
 // 组件：libbt-ipc.so

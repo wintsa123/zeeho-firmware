@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::ReaderLockGuard::ReaderLockGuard、std::__shared_ptr::operator_cast_to_bool 的调用。
+// 功能：在锁保护下按顺序遍历凭据提供者链，读取各提供者凭据并返回首个访问密钥/密钥均非空的结果；全部为空时记录日志。
 // 名称：GetAWSCredentials
 // 地址：0x36d15c
 // 组件：libaws-cpp-sdk-core.so

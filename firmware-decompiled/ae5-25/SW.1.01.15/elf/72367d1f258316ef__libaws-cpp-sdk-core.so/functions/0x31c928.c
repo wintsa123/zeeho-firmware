@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_2 != 0。
+// 功能：从父节点的子链中摘除指定节点并修复前后指针，清空被摘节点的兄弟指针
 // 名称：cJSON_AS4CPP_DetachItemViaPointer
 // 地址：0x31c928
 // 组件：libaws-cpp-sdk-core.so

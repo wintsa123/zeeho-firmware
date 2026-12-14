@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAecm_echo_path_size_bytes、memcpy 的调用。
+// 功能：实现 WebRtcAecm_GetEchoPath：查询、读取或获取所需数据；调用 WebRtcAecm_echo_path_size_bytes、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：WebRtcAecm_GetEchoPath
 // 地址：0x2f24a
 // 组件：libwapm.so

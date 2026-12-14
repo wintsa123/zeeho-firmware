@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_mem_init、jpeg_get_small 的调用。
+// 功能：实现 jinit_memory_mgr：处理相关业务逻辑；调用 jpeg_mem_init、jpeg_get_small、jpeg_mem_term、getenv、__isoc99_sscanf，使用字符串 "JPEGMEM"，并访问全局量 LAB_0003d4ec_1，根据条件分支处理。
 // 名称：jinit_memory_mgr
 // 地址：0x3de9c
 // 组件：libjpeg.so.62.2.0

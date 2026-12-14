@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rpc_thread_createerr、dcgettext 的调用。
+// 功能：实现 __libc_clntudp_bufcreate：处理相关业务逻辑；调用 malloc、__rpc_thread_createerr、dcgettext、FUN_41db7a70、pmap_getport，使用字符串 "out of memory "，并访问全局量 LAB_41e24e38，根据条件分支处理。
 // 名称：__libc_clntudp_bufcreate
 // 地址：0x41e24d30
 // 组件：libc-2.30.so

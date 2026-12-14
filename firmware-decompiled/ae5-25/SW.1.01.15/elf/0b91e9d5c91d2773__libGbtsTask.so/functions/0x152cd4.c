@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtPacDisconnectIndSend：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理。
 // 名称：CsrBtPacDisconnectIndSend
 // 地址：0x152cd4
 // 组件：libGbtsTask.so

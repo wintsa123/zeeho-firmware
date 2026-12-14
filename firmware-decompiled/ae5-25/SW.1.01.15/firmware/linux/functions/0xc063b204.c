@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、__msecs_to_jiffies 的调用。
+// 功能：设置 BQL hold time：用 kstrtouint 解析十进制输入，经 __msecs_to_jiffies 换算后写入 netdev_queue+0x74，返回调用方传入的写入长度。
 // 名称：bql_set_hold_time
 // 地址：0xc063b204
 // 组件：Linux

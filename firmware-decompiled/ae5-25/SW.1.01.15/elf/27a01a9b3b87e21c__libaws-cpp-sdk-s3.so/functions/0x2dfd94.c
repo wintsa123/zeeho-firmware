@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_S_check_init_len 的调用。
+// 功能：实现 _M_range_initialize<Aws::Endpoint::EndpointParameter_const*>：初始化、分配或创建对象并建立所需关联；调用 _M_range_initialize<Aws::Endpoint::EndpointParameter const*>、distance<Aws::Endpoint::EndpointParameter_const*>、_M_get_Tp_allocator、_S_check_init_len、_M_allocate，读写参数对象字段。
 // 名称：_M_range_initialize<Aws::Endpoint::EndpointParameter_const*>
 // 地址：0x2dfd94
 // 组件：libaws-cpp-sdk-s3.so

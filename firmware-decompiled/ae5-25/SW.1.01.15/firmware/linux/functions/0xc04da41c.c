@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sync_inode_metadata、filemap_fdatawrite 的调用。
+// 功能：回写单个 inode：sync_inode_metadata 与 filemap_fdatawrite 同步数据和元数据。
 // 名称：writeback_inode
 // 地址：0xc04da41c
 // 组件：Linux

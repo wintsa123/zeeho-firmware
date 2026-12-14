@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 touch_atime 的调用。
+// 功能：FUSE 文件 mmap 回调：当映射带共享可写标志时把该文件挂入 inode 的写链表，按 atime 策略更新访问时间，并把 vm_ops 指向 FUSE 的 VM 操作表。
 // 名称：fuse_file_mmap
 // 地址：0xc04e3974
 // 组件：Linux

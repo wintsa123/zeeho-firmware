@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
+// 功能：实现 phydm_bw_ch_adjust：处理相关业务逻辑；调用 memset、strcmp、snprintf、sscanf、phydm_api_switch_bw_channel，使用字符串 "{en} {CH} {pr_ch_idx 1/2/3/4/9/10} {0:20M,1:4…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_bw_ch_adjust
 // 地址：0xcc33c
 // 组件：8733bs.ko

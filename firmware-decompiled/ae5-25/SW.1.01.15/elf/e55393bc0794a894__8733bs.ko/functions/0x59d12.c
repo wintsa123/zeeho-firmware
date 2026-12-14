@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sctx_chk_waring_status、printk 的调用。
+// 功能：实现 rtw_sctx_done_err：处理相关业务逻辑；调用 rtw_sctx_chk_waring_status、printk、complete，使用字符串 "%s%sRTW: %s status:%d "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sctx_done_err
 // 地址：0x59d12
 // 组件：8733bs.ko

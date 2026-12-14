@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、builtin_strncpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、strcpy、builtin_strncpy、strtok、strlen，使用字符串 "Oct 27 2025"，根据条件分支处理。
 // 名称：FUN_00027bc0
 // 地址：0x27bc0
 // 组件：gocsdk

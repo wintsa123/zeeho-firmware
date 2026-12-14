@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_get_pages 的调用。
+// 功能：按页索引批量查找页缓存页并填充 pagevec，调用 find_get_pages。
 // 名称：pagevec_lookup
 // 地址：0xc046b34c
 // 组件：Linux

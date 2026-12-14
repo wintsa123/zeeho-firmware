@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、serio_disconnect_port 的调用。
+// 功能：注销 serio 子端口：持全局互斥锁先断开再销毁指定子端口，随后解锁。
 // 名称：serio_unregister_child_port
 // 地址：0xc05e3734
 // 组件：Linux

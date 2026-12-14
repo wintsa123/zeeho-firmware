@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 _ITM_RU8：处理相关业务逻辑；调用 coprocessor_movefromRt。
 // 名称：_ITM_RU8
 // 地址：0x147f8
 // 组件：libitm.so.1.0.0

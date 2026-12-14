@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x8c0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000a1bcc、FUN_0002d0bc，使用字符串 "DPP: Reconfig Reply wait timeout"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a1bd2
 // 地址：0xa1bd2
 // 组件：wpa_supplicant

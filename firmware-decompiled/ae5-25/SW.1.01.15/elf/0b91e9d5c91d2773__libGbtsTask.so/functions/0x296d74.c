@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrTmBlueCoreActivateTransportCfmHandler 的调用。
+// 功能：实现 CsrBccmdHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrTmBlueCoreActivateTransportCfmHandler、CsrBccmdHciVendorSpecificEventIndHandler、CsrBccmdRestoreMessageHandler、CsrPmemFree，操作全局量 PTR_CsrBccmdReqHandler_004683d8，根据条件分支处理。
 // 名称：CsrBccmdHandler
 // 地址：0x296d74
 // 组件：libGbtsTask.so

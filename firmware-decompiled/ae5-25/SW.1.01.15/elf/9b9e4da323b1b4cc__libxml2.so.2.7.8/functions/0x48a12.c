@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferResize、xmlBufferCreate 的调用。
+// 功能：实现 xmlParserInputBufferGrow：处理相关业务逻辑；调用 FUN_00047c90、xmlBufferResize、FUN_00047966、xmlBufferCreate、xmlBufferAdd，使用字符串 "growing input buffer"，并访问全局量 LAB_0004789c_1，根据条件分支处理。
 // 名称：xmlParserInputBufferGrow
 // 地址：0x48a12
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BccmdHeaderInterpretation、read_handle 的调用。
+// 功能：实现 bccmd_handle：解析输入并执行相应处理流程；调用 BccmdHeaderInterpretation、read_handle、driver_get_log_level、fprintf，使用字符串 "[GOC-D] pskey current read erro %s"，根据条件分支处理。
 // 名称：bccmd_handle
 // 地址：0x25654
 // 组件：libGbtsDriver.so

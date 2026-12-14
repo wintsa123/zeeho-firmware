@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 2,333 · 未确认 1,398 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 333 · 已解释 0 · 剩余疑点 333
+正文 2,333 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 333 · 已解释 0 · 剩余疑点 333
 
 原件路径 `filesystems/rootfs/lib/libasan.so.5.0.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · fopencookie、signal、sigaction。以下功能依据静态注释推断。
 
-- [0xb9fc4](functions/0xb9fc4.c) 按表项上限登记 ioctl 名称和数值；替代反编译仅恢复了部分控制流。
-- [0xe2594](functions/0xe2594.c) 在长度上限和首个零字符之间取较短的长度，分配并复制文本，写入尾零。
-- [0xe25c8](functions/0xe25c8.c) 逐项输出每个可用标志的名称和说明。
+- [0x415ac](functions/0x415ac.c) 实现 fopencookie：处理相关业务逻辑；调用 FUN\_000d9ddc、FUN\_000dc400，操作全局量 DAT\_0015ea00、DAT\_0015aefc，根据条件分支处理，返回处理结果。
+- [0x41680](functions/0x41680.c) 实现 signal：执行同步、等待或加解锁操作；调用 FUN\_000e4728，操作全局量 DAT\_0015af00，根据条件分支处理，返回处理结果。
+- [0x416a8](functions/0x416a8.c) 实现 sigaction：处理相关业务逻辑；调用 FUN\_000e4728，操作全局量 DAT\_0015af04，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0xe2594](functions/0xe2594.c) → [0xe2d74](functions/0xe2d74.c) · [0xe2594](functions/0xe2594.c) → [0xdc2a8](functions/0xdc2a8.c) · [0xe2594](functions/0xe2594.c) → [0xe29fc](functions/0xe29fc.c) · [0xe25c8](functions/0xe25c8.c) → [0xe6ef0](functions/0xe6ef0.c) · [0x2dc94](functions/0x2dc94.c) → [0x2e6cc](functions/0x2e6cc.c)
+[0x415ac](functions/0x415ac.c) → [0xd9ddc](functions/0xd9ddc.c) · [0x415ac](functions/0x415ac.c) → [0xdc400](functions/0xdc400.c) · [0x41680](functions/0x41680.c) → [0xe4728](functions/0xe4728.c) · [0x416a8](functions/0x416a8.c) → [0xe4728](functions/0xe4728.c) · [0x2dc94](functions/0x2dc94.c) → [0x2e6cc](functions/0x2e6cc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

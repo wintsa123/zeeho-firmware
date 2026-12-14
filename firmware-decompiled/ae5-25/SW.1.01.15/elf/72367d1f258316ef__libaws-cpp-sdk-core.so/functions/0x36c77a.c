@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Config::GetCachedConfigProfile、Config::Profile::GetCredentialProcess_abi_cxx11_ 的调用。
+// 功能：读取当前配置 profile 的 credential_process 命令字符串；非空时执行该进程并把解析出的凭据赋给缓存，空值时记录找不到 profile 的日志。
 // 名称：Reload
 // 地址：0x36c77a
 // 组件：libaws-cpp-sdk-core.so

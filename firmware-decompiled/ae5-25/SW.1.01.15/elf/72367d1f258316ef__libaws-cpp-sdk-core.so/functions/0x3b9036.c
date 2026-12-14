@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回红黑树节点中 pair<string const, Profile> 值存储区的地址（节点偏移 0x10）。
 // 名称：_M_valptr
 // 地址：0x3b9036
 // 组件：libaws-cpp-sdk-core.so

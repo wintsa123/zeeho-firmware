@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_ubufs、__skb_clone 的调用。
+// 功能：分配新的 skb 结构体并克隆指定 skb 的头部与共享数据区，保留原数据引用；对 zerocopy 分片先做复制整理。
 // 名称：skb_clone
 // 地址：0xc061bed0
 // 组件：Linux

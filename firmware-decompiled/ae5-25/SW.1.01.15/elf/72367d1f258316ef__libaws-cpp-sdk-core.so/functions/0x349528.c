@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：_Rb_tree<int,string>::_M_lower_bound：沿树比较 int 键，定位首个 key >= target 的节点。
 // 名称：_M_lower_bound
 // 地址：0x349528
 // 组件：libaws-cpp-sdk-core.so

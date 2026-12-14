@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_waitqueue_head 的调用。
+// 功能：分配 fsnotify group：从 kmem_cache_alloc 缓存 DAT_c08424b0 分配并初始化：引用计数 1、空通知链表、通知等待队列、mark_mutex、关闭标志清除、装入 ops 指针；失败返回 NULL
 // 名称：fsnotify_alloc_group
 // 地址：0xc04b8df8
 // 组件：Linux

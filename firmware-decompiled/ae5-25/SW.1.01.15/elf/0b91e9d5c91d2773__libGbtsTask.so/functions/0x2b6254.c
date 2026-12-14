@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrCmnListIterate：处理相关业务逻辑；调用 __stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：CsrCmnListIterate
 // 地址：0x2b6254
 // 组件：libGbtsTask.so

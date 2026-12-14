@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_ts64 的调用。
+// 功能：POSIX 时钟的 ktime_get_ts 包装，读取当前时间写入 timespec
 // 名称：posix_ktime_get_ts
 // 地址：0xc04460f4
 // 组件：Linux

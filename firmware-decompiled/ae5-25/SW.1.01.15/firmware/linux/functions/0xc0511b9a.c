@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jent_memaccess、jent_get_nstime 的调用。
+// 功能：Jitterentropy 单次抖动测量：执行一次随机访存后读取纳秒时间，计算与上次的差值；若时间戳未变化则判定卡滞，否则判断差值是否为 0/1 并返回随机比特。
 // 名称：jent_measure_jitter
 // 地址：0xc0511b9a
 // 组件：Linux

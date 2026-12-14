@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：准备用户态辅助程序请求：分配 subprocess_info，保存 path、argv、envp 以及 init/cleanup 回调和等待模式，返回请求指针。
 // 名称：call_usermodehelper_setup
 // 地址：0xc0429ce4
 // 组件：Linux

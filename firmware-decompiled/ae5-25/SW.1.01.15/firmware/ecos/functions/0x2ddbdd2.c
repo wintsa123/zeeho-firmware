@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e。
+// 功能：实现 default：处理相关业务逻辑；调用 FUN_ram_02e6869e，返回处理结果。
 // 名称：default
 // 地址：0x2ddbdd2
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_buffer_realloc、memcpy 的调用。
+// 功能：实现 av_dup_packet：处理相关业务逻辑；调用 av_buffer_realloc、memcpy、av_free_packet，操作全局量 LAB_00099dc6，根据条件分支处理，读写参数对象字段。
 // 名称：av_dup_packet
 // 地址：0x99db0
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、kfree 的调用。
+// 功能：注册 fib 规则操作集：复制 rules_ops 结构并校验回调表完整性，检查同一地址族是否已注册，随后挂入全局规则操作集链表，返回新操作集或 ENOMEM/EINVAL/EEXIST。
 // 名称：fib_rules_register
 // 地址：0xc063c038
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_chunk_benign_error、png_chunk_warning 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f890、FUN_0001f968、png_chunk_benign_error、png_chunk_warning，使用字符串 "CRC error"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001f9ce
 // 地址：0x1f9ce
 // 组件：libpng16.so.16.2.0

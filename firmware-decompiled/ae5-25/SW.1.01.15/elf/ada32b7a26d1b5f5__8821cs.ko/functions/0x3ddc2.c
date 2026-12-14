@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 decide_wait_for_beacon_timeout：执行同步、等待或加解锁操作；根据条件分支处理，返回处理结果。
 // 名称：decide_wait_for_beacon_timeout
 // 地址：0x3ddc2
 // 组件：8821cs.ko

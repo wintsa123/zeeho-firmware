@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_2 与掩码 4 按位与的结果是否为零。
+// 功能：实现 mmc_switch_status_error：输出日志或调试信息；调用 FUN_000152b0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mmc_switch_status_error
 // 地址：0x1570c
 // 组件：mmc_core.ko

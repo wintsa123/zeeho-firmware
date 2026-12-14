@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtoul 的调用。
+// 功能：实现 xchange_data_print_store：设置、写入或发送数据；调用 simple_strtoul。
 // 名称：xchange_data_print_store
 // 地址：0x10354
 // 组件：rcar-taurus-cfcp.ko

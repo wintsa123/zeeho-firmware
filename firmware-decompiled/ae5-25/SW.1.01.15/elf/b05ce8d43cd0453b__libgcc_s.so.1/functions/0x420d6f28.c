@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_1 << 0x10。
+// 功能：实现 __gnu_satfractsiuhq：处理相关业务逻辑；根据条件分支处理，使用常量 0x10000、0xffffffff，返回处理结果。
 // 名称：__gnu_satfractsiuhq
 // 地址：0x420d6f28
 // 组件：libgcc_s.so.1

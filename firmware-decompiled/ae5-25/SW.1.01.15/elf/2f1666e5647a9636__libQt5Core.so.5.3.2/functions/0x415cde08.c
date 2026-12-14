@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、QtPrivate::QStringList_contains 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 SBORROW4、FUN_414dac86、QtPrivate::QStringList_contains、FUN_414dc9cc、QString::startsWith，操作全局量 DAT_416f90ef，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_415cde08
 // 地址：0x415cde08
 // 组件：libQt5Core.so.5.3.2

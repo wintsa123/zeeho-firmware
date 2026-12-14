@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、audioPrint 的调用。
+// 功能：实现 dumpInputDestinationList：输出日志或调试信息；调用 ClientSourceSetting::dumpInputDestinationList、strlen、audioPrint、RemoteCall::rcalloc、strcpy，使用字符串 "<3>[%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：dumpInputDestinationList
 // 地址：0x25e9c
 // 组件：libasclient.so.2.14.4

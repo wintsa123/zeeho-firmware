@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、__errno_location 的调用。
+// 功能：实现 wait：执行同步、等待或加解锁操作；调用 XOSAL::Condition::wait、clock_gettime、__errno_location、LogPrint、failed，使用字符串 "<3>[ xosal ][%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：wait
 // 地址：0x13a10
 // 组件：libxosal.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递增 inflight 计数，并按标志把 socket 移到 GC 全局链表尾部以防提前回收。
 // 名称：inc_inflight_move_tail
 // 地址：0xc069762c
 // 组件：Linux

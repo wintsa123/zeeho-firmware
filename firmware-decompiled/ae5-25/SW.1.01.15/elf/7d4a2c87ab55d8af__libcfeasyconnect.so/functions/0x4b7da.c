@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper 的调用。
+// 功能：BoardBottomBar::CallNewList：遍历底栏回调适配器列表，逐个通过成员函数指针调用回调（成员指针带虚函数调整时从对象虚表取函数）。
 // 名称：CallNewList
 // 地址：0x4b7da
 // 组件：libcfeasyconnect.so

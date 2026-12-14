@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_name 的调用。
+// 功能：以错误码完成异步 TLS 密钥操作
 // 名称：aws_tls_key_operation_complete_with_error
 // 地址：0x4698b0
 // 组件：libaws-cpp-sdk-core.so

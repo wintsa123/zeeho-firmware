@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、memcmp 的调用。
+// 功能：实现 _M_insert_unique<std::__cxx11::string_const&>：设置、写入或发送数据；调用 _M_insert_unique<std::__cxx11::string const&>、std::_Rb_tree_decrement、memcmp、operator_new、__cxx11::string::_M_construct<char*>，操作全局量 LAB_0006e6e4、LAB_0006e698，根据条件分支处理，包含循环遍历。
 // 名称：_M_insert_unique<std::__cxx11::string_const&>
 // 地址：0x6e608
 // 组件：libprotobuf.so.8.0.0

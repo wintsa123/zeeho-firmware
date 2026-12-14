@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::endsWith、QMetaType::type 的调用。
+// 功能：实现 qDBusParametersForMethod：处理相关业务逻辑；调用 FUN_0003af38、FUN_0002b22e、FUN_0002b086、FUN_0002c05c、QByteArray::endsWith，使用字符串 "Pointers are not supported:"，并访问全局量 LAB_00037d80，根据条件分支处理。
 // 名称：qDBusParametersForMethod
 // 地址：0x37d08
 // 组件：libQt5DBus.so.5.3.2

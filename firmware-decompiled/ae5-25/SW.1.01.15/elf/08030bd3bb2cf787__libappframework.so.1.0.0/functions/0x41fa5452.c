@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<QSharedPointer<Notify>> 写时复制分离：detach 数据后复制有效区间元素到新块，旧数据引用归零时释放。
 // 名称：detach_helper
 // 地址：0x41fa5452
 // 组件：libappframework.so.1.0.0

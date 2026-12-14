@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：销毁 inode：若 superblock 定义了 destroy_inode 则调用之，否则调用 __destroy_inode；随后 RCU 延迟释放或直接归还 inode 缓存。
 // 名称：destroy_inode
 // 地址：0xc04a2e28
 // 组件：Linux

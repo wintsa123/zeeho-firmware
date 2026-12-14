@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hovered、QtSharedPointer::ExternalRefCountData::getAndRef 的调用。
+// 功能：实现 activate：处理相关业务逻辑；调用 QAction::activate、hovered、QtSharedPointer::ExternalRefCountData::getAndRef、setChecked、FUN_4186e0fe，操作全局量 LAB_4186da7a、LAB_4186da8c，根据条件分支处理，读写参数对象字段。
 // 名称：activate
 // 地址：0x4186da20
 // 组件：libQt5Widgets.so.5.3.2

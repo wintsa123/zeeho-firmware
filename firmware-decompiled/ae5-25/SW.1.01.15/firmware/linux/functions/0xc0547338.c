@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：devm gpio_chip 资源匹配：节点或芯片指针为空时 warn_slowpath 并返回 false，否则比较资源中保存的 gpio_chip 指针与目标是否相等。
 // 名称：devm_gpio_chip_match
 // 地址：0xc0547338
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtdev_has_mt_event 的调用。
+// 功能：实现 mtdev_put_event：设置、写入或发送数据；调用 mtdev_has_mt_event、FUN_00011330，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mtdev_put_event
 // 地址：0x11a04
 // 组件：libmtdev.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0029a164、FUN_002ab220。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0029a164、std::forward<std::allocator<int>const&>、FUN_002ab220。
 // 名称：FUN_002aafe0
 // 地址：0x2aafe0
 // 组件：libaws-cpp-sdk-s3.so

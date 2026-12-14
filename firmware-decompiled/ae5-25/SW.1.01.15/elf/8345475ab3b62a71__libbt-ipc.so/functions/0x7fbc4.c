@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、memcpy 的调用。
+// 功能：对 AEC 远端信号做线性插值重采样：按相位对输入样本加权生成输出，并维护历史样本与相位累加值。
 // 名称：WebRtcAec_ResampleLinear
 // 地址：0x7fbc4
 // 组件：libbt-ipc.so

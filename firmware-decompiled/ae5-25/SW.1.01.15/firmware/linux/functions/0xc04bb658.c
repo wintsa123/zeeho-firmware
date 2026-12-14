@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：读取 signalfd：count 小于 128 字节返回 -EINVAL；循环调用 dequeue_signal 从当前任务取出 ctx 掩码内信号，无信号时非阻塞返回 -EAGAIN，否则加入 sighand->signalfd_wqh 等待队列并使任务进入可中断睡眠直到有信号或收到待处理信号（返回 -ERESTARTSYS）；取出信号后填充 struct signalfd_siginfo（signo/errno/code/pid/uid/fd/tid/band/overrun/trapno/status/int/ptr/utime/stime/addr/addr_lsb/syscall）并按 0x80 字节写入用户缓冲，返回已读字节数或 -EFAULT
 // 名称：signalfd_read
 // 地址：0xc04bb658
 // 组件：Linux

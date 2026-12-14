@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECContext::getConfig、strlen 的调用。
+// 功能：实现 getUpdateReportUrl[abi:cxx11]：设置、写入或发送数据；调用 CarbitECSDK::NetworkOTA::getUpdateReportUrl_abi_cxx11_、ECContext::getConfig、strlen、FUN_00133604、operator_delete，使用字符串 "http://"，并访问全局量 LAB_0013502c，根据条件分支处理。
 // 名称：getUpdateReportUrl[abi:cxx11]
 // 地址：0x134e80
 // 组件：libECSDK.so

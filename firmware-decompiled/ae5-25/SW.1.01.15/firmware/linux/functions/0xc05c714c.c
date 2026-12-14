@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示端点描述符 bLength 字段（两位十六进制）。
 // 名称：bLength_show
 // 地址：0xc05c714c
 // 组件：Linux

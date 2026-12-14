@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_get_mtu、rtnl_tc_get_linktype 的调用。
+// 功能：实现 rtnl_tc_build_rate_table：处理相关业务逻辑；调用 rtnl_tc_get_mtu、rtnl_tc_get_linktype、rtnl_tc_get_mpu、rtnl_tc_get_overhead、FUN_00050854，操作全局量 LAB_0004bc2a，根据条件分支处理，包含循环遍历。
 // 名称：rtnl_tc_build_rate_table
 // 地址：0x4bbe8
 // 组件：libnl-route-3.so.200.26.0

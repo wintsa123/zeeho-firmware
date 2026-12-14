@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_new、ENGINE_finish 的调用。
+// 功能：实现 EVP_PKEY_new_raw_private_key：初始化、分配或创建对象并建立所需关联；调用 EVP_PKEY_new、ENGINE_finish、EVP_PKEY_asn1_find、ERR_put_error、EVP_PKEY_free，使用字符串 "crypto/evp/p_lib.c"，并访问全局量 LAB_0010ea08，根据条件分支处理。
 // 名称：EVP_PKEY_new_raw_private_key
 // 地址：0x10e960
 // 组件：libcrypto.so.1.1

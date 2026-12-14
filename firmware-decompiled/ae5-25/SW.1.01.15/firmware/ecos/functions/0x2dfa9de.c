@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xaf2 处的操作。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02dfa95a、FUN_ram_02defeec、FUN_ram_02deffa4，使用字符串 "QT_ResetFillAudioSampleSizeMemory "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dfa9de
 // 地址：0x2dfa9de
 // 组件：eCos

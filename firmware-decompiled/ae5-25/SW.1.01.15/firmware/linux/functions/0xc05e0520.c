@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_netdev、dev_printk 的调用。
+// 功能：注册 USB Ethernet 网卡：gadget 设备未配置时返回 -EINVAL；调用 register_netdev 注册 netdev，失败 dev_printk 记录；成功后打印主机 MAC、netif_carrier_off 置链路 down，在 rtnl_lock 下用 dev_set_mac_address 设置设备 MAC，失败则注销网卡并返回错误。
 // 名称：gether_register_netdev
 // 地址：0xc05e0520
 // 组件：Linux

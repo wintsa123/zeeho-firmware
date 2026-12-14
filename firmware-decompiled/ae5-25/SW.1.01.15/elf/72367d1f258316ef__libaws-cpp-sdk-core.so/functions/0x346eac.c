@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsBool 的调用。
+// 功能：DocumentView::IsBool() const：调用 cJSON_IsBool 判断当前节点是否为布尔类型。
 // 名称：IsBool
 // 地址：0x346eac
 // 组件：libaws-cpp-sdk-core.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 189 · 未确认 121 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 189 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/rootfs/lib/libresolv-2.30.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · inet\_net\_ntop、inet\_net\_pton、inet\_neta。以下功能依据静态注释推断。
 
-- [0x123dc](functions/0x123dc.c) 直接返回，伪代码中未见其他操作。
-- [0x12408](functions/0x12408.c) 直接返回，伪代码中未见其他操作。
-- [0x1247c](functions/0x1247c.c) 直接返回，伪代码中未见其他操作。
+- [0x15f1c](functions/0x15f1c.c) 实现 inet\_net\_ntop：处理相关业务逻辑；调用 coprocessor\_movefromRt、sprintf，使用字符串 "%u"，并访问全局量 LAB\_00015ff0，根据条件分支处理。
+- [0x1604c](functions/0x1604c.c) 实现 inet\_net\_pton：中止执行流程或报告断言失败；调用 coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_\_ctype\_tolower\_loc、\_\_rawmemchr、\_\_assert\_fail，使用字符串 "0123456789abcdef"，并访问全局量 LAB\_0001606e，根据条件分支处理。
+- [0x16358](functions/0x16358.c) 实现 inet\_neta：处理相关业务逻辑；调用 sprintf、builtin\_strncpy、coprocessor\_movefromRt，使用字符串 "%u"，并访问全局量 LAB\_000163c0，根据条件分支处理。
 
 ## 调用线索
 

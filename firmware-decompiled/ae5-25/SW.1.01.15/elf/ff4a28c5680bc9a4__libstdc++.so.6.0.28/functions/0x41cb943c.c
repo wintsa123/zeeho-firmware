@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Safe_sequence_base::_M_get_mutex、__gnu_cxx::__throw_concurrence_lock_error 的调用。
+// 功能：实现 _M_swap：构造异常对象并抛出异常；调用 __gnu_debug::_Safe_unordered_container_base::_M_swap、_Safe_sequence_base::_M_get_mutex、pthread_mutex_lock、FUN_41cb8668、pthread_mutex_unlock，操作全局量 LAB_41cb9534、PTR____concurrence_unlock_error_41d632f0，根据条件分支处理，返回处理结果。
 // 名称：_M_swap
 // 地址：0x41cb943c
 // 组件：libstdc++.so.6.0.28

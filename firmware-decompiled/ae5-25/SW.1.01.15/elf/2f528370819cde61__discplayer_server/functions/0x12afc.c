@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、IPC_RegFunc 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 __android_log_print、IPC_RegFunc、pthread_create、perror、IP_RegFunc，使用字符串 "DiscPlayerServer"，根据条件分支处理。
 // 名称：FUN_00012afc
 // 地址：0x12afc
 // 组件：discplayer_server

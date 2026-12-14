@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、strchr 的调用。
+// 功能：configfs 创建函数目录项：解析“函数名.实例名”，调用 usb_get_function_instance 获取实例并设置 config_item 名称，执行实例 init 回调后挂入 gadget 函数链表。
 // 名称：function_make
 // 地址：0xc05d2250
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_get_adapter、kmem_cache_alloc 的调用。
+// 功能：打开 i2c-dev 字符设备：按次设备号取得适配器引用，分配 i2c_dev 私有结构并命名为 "i2c-dev %d"，挂到文件私有数据。
 // 名称：i2cdev_open
 // 地址：0xc05ed398
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dfb_layer_context_get_stereo_depth：查询、读取或获取所需数据；读写参数对象字段，使用常量 0x1a8、0x1a4，返回处理结果。
 // 名称：dfb_layer_context_get_stereo_depth
 // 地址：0x51330
 // 组件：libdirectfb-1.6.so.0.3.0

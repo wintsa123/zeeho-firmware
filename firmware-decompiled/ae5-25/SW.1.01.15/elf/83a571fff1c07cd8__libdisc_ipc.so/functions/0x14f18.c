@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、__android_log_print 的调用。
+// 功能：实现 CDDA_GetSerial：查询、读取或获取所需数据；调用 IPC_FunctionCall、__android_log_print，使用字符串 "DiscPlayerIPC"，根据条件分支处理，读写参数对象字段。
 // 名称：CDDA_GetSerial
 // 地址：0x14f18
 // 组件：libdisc_ipc.so

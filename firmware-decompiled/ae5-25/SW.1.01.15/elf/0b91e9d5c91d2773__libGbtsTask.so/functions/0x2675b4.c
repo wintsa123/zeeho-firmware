@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_is_ble、CsrPmemFree 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dm_acl_is_ble、CsrPmemFree、CsrPmemAlloc、memset、send_dm_sm_common，操作全局量 LAB_00267662，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002675b4
 // 地址：0x2675b4
 // 组件：libGbtsTask.so

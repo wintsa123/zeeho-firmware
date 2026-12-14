@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::String8::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 android::Mutex::lock、android::String8::append、snprintf、FUN_00019554、android::String8::String8，使用字符串 "ResourceHolder Num [%zd] "，并访问全局量 PTR_FUN_000141ac_1_0003d704，包含循环遍历。
 // 名称：FUN_00019784
 // 地址：0x19784
 // 组件：resourcemanager

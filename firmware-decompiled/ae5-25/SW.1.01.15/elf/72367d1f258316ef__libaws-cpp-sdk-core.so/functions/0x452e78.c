@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_set_statistics_handler 的调用。
+// 功能：通道销毁收尾：遍历销毁全部槽位、清理通道资源并移除统计处理器
 // 名称：FUN_00452e78
 // 地址：0x452e78
 // 组件：libaws-cpp-sdk-core.so

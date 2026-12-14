@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、sigemptyset 的调用。
+// 功能：实现 entry：处理相关业务逻辑；调用 getenv、sigemptyset、malloc、sigaltstack、sigaction，使用字符串 "SEGFAULT_SIGNALS"，并访问全局量 LAB_00010b4c_1，根据条件分支处理。
 // 名称：entry
 // 地址：0x106f8
 // 组件：libSegFault.so

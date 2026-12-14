@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SHA512、OPENSSL_cleanse 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SHA512、FUN_000b6a28、FUN_000b2b1c、FUN_000b1b84、FUN_000b1a04，读写参数对象字段。
 // 名称：FUN_000bc378
 // 地址：0xbc378
 // 组件：libcrypto.so.1.1

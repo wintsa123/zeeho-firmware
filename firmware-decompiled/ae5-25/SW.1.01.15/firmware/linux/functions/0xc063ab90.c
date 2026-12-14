@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、_set_bit 的调用。
+// 功能：刷新指定 netns 的全部 flow cache：持有刷新互斥锁检查缓存是否非空，向所有 CPU 发送 per-cpu 刷新任务、必要时本地执行刷新 tasklet，并等待所有 CPU 完成后解锁返回。
 // 名称：flow_cache_flush
 // 地址：0xc063ab90
 // 组件：Linux

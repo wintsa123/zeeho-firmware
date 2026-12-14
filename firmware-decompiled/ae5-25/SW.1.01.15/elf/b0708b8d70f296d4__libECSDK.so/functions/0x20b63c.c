@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strtol 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcmp、strtol、EVP_PKEY_CTX_ctrl，使用字符串 "dh_paramgen_prime_len"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0020b63c
 // 地址：0x20b63c
 // 组件：libECSDK.so

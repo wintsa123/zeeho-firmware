@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __percpu_init_rwsem、cgroup_init_cftypes 的调用。
+// 功能：完整初始化 cgroup 框架：初始化 cgroup 根与文件类型，建立 v1/v2 默认与旧版控制文件、创建根 cgroup 和 sysfs 挂载点，注册 cgroup 文件系统并创建 proc 表项。
 // 名称：cgroup_init
 // 地址：0xc07e46d0
 // 组件：Linux

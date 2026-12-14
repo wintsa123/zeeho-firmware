@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::Tokenizer::Next、io::Tokenizer::ParseInteger 的调用。
+// 功能：实现 ConsumeSignedInteger：处理相关业务逻辑；调用 google::protobuf::TextFormat::Parser::ParserImpl::ConsumeSignedInteger、io::Tokenizer::Next、operator_delete、io::Tokenizer::ParseInteger、std::__cxx11::string::_M_create，使用字符串 "google/protobuf/text_format.cc"，根据条件分支处理，读写参数对象字段。
 // 名称：ConsumeSignedInteger
 // 地址：0x8e6dc
 // 组件：libprotobuf.so.8.0.0

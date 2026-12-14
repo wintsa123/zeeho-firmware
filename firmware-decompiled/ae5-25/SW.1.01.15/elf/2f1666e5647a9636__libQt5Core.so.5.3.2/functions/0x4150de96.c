@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4150c784、FUN_414fc2bc。
+// 功能：实现 endsWith：处理相关业务逻辑；调用 QStringRef::endsWith、FUN_4150c784、FUN_414fc2bc、FUN_4150c830，根据条件分支处理，返回处理结果。
 // 名称：endsWith
 // 地址：0x4150de96
 // 组件：libQt5Core.so.5.3.2

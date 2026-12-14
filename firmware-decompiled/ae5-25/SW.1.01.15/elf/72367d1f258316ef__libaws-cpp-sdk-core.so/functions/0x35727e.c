@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：Aws::MakeShared 为 DefaultAES_CBCFactory 分配对象存储并默认构造实例，返回 shared_ptr<DefaultAES_CBCFactory>。
 // 名称：MakeShared<DefaultAES_CBCFactory>
 // 地址：0x35727e
 // 组件：libaws-cpp-sdk-core.so

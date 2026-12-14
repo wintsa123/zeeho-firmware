@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、rtw_get_stainfo 的调用。
+// 功能：实现 SetPacketTx：设置、写入或发送数据；调用 _rtw_memcpy、rtw_get_stainfo、rtw_get_bcmc_stainfo、printk、dbg_rtw_mfree，使用字符串 "%s%sRTW: %s:psta = NULL !! "，并访问全局量 LAB_00115ffc，按多分支选择处理路径。
 // 名称：SetPacketTx
 // 地址：0x115c30
 // 组件：8821cs.ko

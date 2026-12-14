@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：分配并初始化 scsi_device 事件结构，供 UEVENT 线程发送。
 // 名称：sdev_evt_alloc
 // 地址：0xc0598d3c
 // 组件：Linux

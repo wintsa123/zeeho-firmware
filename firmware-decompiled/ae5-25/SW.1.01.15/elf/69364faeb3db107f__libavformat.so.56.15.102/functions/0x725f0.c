@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、avio_rb32 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0002e2b0、FUN_0002e300、FUN_0002eec8、SBORROW4、FUN_0002e2e8，使用字符串 "Error stream_id_plus1 is (%lld) "，并访问全局量 LAB_00072656，根据条件分支处理。
 // 名称：FUN_000725f0
 // 地址：0x725f0
 // 组件：libavformat.so.56.15.102

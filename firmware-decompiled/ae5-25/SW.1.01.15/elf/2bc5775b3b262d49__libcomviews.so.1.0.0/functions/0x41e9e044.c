@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EntranceInfo::getEntranceInfos、EntranceInfo_t::EntranceInfo_t 的调用。
+// 功能：获取入口列表：创建共享 QList<EntranceInfo_t>，拷贝 EntranceInfo::getEntranceInfos() 结果并过滤标志位为 0 的项。
 // 名称：getEntranceList
 // 地址：0x41e9e044
 // 组件：libcomviews.so.1.0.0

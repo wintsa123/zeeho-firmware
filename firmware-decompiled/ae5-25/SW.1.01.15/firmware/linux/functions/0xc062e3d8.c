@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb 的调用。
+// 功能：dst 的默认输出丢弃处理：释放传入的 skb（param_3），返回 0。
 // 名称：dst_discard_out
 // 地址：0xc062e3d8
 // 组件：Linux

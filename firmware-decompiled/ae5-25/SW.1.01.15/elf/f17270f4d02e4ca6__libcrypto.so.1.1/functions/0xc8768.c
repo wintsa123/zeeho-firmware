@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_GF2m_simple_method、EC_GROUP_new 的调用。
+// 功能：实现 EC_GROUP_new_curve_GF2m：初始化、分配或创建对象并建立所需关联；调用 EC_GF2m_simple_method、EC_GROUP_new、EC_GROUP_set_curve、EC_GROUP_clear_free，根据条件分支处理。
 // 名称：EC_GROUP_new_curve_GF2m
 // 地址：0xc8768
 // 组件：libcrypto.so.1.1

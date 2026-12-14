@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 vendor_data_read_string：查询、读取或获取所需数据；调用 spplfctrl::PlatformControl::vendor_data_read_string，操作全局量 LAB_0001c9f0，返回处理结果。
 // 名称：vendor_data_read_string
 // 地址：0x2147e
 // 组件：libpfc_service.so

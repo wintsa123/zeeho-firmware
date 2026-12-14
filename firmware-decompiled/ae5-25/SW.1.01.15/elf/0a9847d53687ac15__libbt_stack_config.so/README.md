@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 18 · 未确认 1 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 18 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libbt_stack_config.so`
 
@@ -16,9 +16,9 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
+- [0x105c0](functions/0x105c0.c) 实现 bt\_loadconfig：处理相关业务逻辑；调用 memset、logsystem\_get\_level、puts、printf、PropertyOpen，使用字符串 "\[Bt\_Stack\]\[BT\_STACK\_CONFIG\]type not exist."，并访问全局量 LAB\_000105f6，根据条件分支处理。
 - [0x1051c](functions/0x1051c.c) 直接返回，伪代码中未见其他操作。
 - [0x10548](functions/0x10548.c) 直接返回，伪代码中未见其他操作。
-- [0x105bc](functions/0x105bc.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 

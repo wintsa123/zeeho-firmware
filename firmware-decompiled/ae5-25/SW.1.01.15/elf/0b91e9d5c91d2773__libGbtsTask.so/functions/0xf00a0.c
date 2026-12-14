@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0047a7a0 是否为空。
+// 功能：实现 ap_send_supper_callback：设置、写入或发送数据；调用 block，操作全局量 DAT_0047a7a0，根据条件分支处理。
 // 名称：ap_send_supper_callback
 // 地址：0xf00a0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug 的调用。
+// 功能：ECIntegration::forwardToPhone：把 ECForwardInfo 参数转发给 *(this+0x18) 虚表 +0x18 的接口转入手机端处理，并输出成功/失败日志。
 // 名称：forwardToPhone
 // 地址：0x29220
 // 组件：libeasyconnectmodule.so

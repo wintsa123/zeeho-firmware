@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dcgettext、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dcgettext、FUN_41e10c7c、FUN_41e0db1c、strlen、memcpy，操作全局量 LAB_41e0e1ea、LAB_41e0e252，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41e0e028
 // 地址：0x41e0e028
 // 组件：libc-2.30.so

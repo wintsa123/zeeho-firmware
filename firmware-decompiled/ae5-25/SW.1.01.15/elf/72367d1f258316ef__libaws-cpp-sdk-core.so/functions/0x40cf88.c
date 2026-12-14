@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_signing_build_authorization_value。
+// 功能：判断签名算法是否属于 0 或 4 类（SigV4 族）并返回布尔值。
 // 名称：FUN_0040cf88
 // 地址：0x40cf88
 // 组件：libaws-cpp-sdk-core.so

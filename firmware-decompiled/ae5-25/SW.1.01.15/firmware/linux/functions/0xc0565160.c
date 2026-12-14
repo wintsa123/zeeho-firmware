@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的打开路径（uart_proc_open），调用 single_open。
+// 功能：打开 /proc/tty/driver/serial：以 PDE_DATA 作为驱动数据调用 single_open 绑定 uart_proc_show。
 // 名称：uart_proc_open
 // 地址：0xc0565160
 // 组件：Linux

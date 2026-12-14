@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x310 处的操作。
+// 功能：设置物理块大小：取参数与逻辑块大小的较大值写入 limits，避免物理块小于逻辑块。
 // 名称：blk_queue_physical_block_size
 // 地址：0xc051da30
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：计算 ELF 所有 PT_LOAD 段整体映射跨度：遍历 param_2 个程序头（步长 0x20），记录首个和最后一个 p_type==PT_LOAD(1) 的索引；没有 PT_LOAD 返回 0；否则返回最后一个 PT_LOAD 的 p_vaddr+p_memsz（偏移 +8 与 +0x14）减去首个 PT_LOAD 页对齐 p_vaddr（+8 & 0xfffff000）
 // 名称：total_mapping_size
 // 地址：0xc04c0ad0
 // 组件：Linux

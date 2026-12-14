@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 24 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 24 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/ts/input.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · input\_mod\_init。以下功能依据静态注释推断。
 
-- [0x10644](functions/0x10644.c) 直接返回，伪代码中未见其他操作。
-- [0x10670](functions/0x10670.c) 直接返回，伪代码中未见其他操作。
-- [0x106e4](functions/0x106e4.c) 直接返回，伪代码中未见其他操作。
+- [0x106e8](functions/0x106e8.c) 实现 input\_mod\_init：初始化、分配或创建对象并建立所需关联；调用 malloc、tslib\_parse\_vars、free，操作全局量 PTR\_FUN\_00011378\_1\_00021ee8、DAT\_00021ef4，根据条件分支处理，返回处理结果。
+- [0x10788](functions/0x10788.c) 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ioctl、fwrite、free，使用字符串 "tslib: Unable to un-grab selected input devic…"，根据条件分支处理，包含循环遍历。
+- [0x107fc](functions/0x107fc.c) 内部函数：作为内部辅助例程执行数据处理；调用 ioctl、fwrite、touchscreen，使用字符串 "tslib: Selected device is not a Linux input e…"，并访问全局量 LAB\_000108da，根据条件分支处理。
 
 ## 调用线索
 

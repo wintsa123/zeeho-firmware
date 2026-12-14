@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_write16、printk 的调用。
+// 功能：实现 hw_set_aid：设置、写入或发送数据；调用 _rtw_write16、printk、s，使用字符串 "%s%sRTW: %s(%s) hw port -%d AID: %d "，并访问全局量 DAT_001239f8，根据条件分支处理。
 // 名称：hw_set_aid
 // 地址：0xafe64
 // 组件：8733bs.ko

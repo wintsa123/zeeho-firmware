@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 SWIOTLB 池的字节大小：由 io_tlb_nslabs 乘以每槽 0x800（2KB）计算，未设置时返回默认大小 0x4000000（64MB）。
 // 名称：swiotlb_size_or_default
 // 地址：0xc0543be0
 // 组件：Linux

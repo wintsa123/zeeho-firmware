@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_work_sync、printk 的调用。
+// 功能：cryptodev 文件释放：取消未完成的异步工作、加锁清理会话列表：逐个销毁 cipher/hash 上下文与 tfm、调用 crypto_destroy_session 释放会话，最后释放文件私有结构。
 // 名称：cryptodev_release
 // 地址：0xc0512464
 // 组件：Linux

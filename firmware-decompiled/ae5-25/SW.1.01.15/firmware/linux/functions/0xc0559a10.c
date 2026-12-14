@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send_sig_all 的调用。
+// 功能：SysRq-i 处理：向所有任务发送 SIGKILL 并更新 sysrq 状态计数为 10
 // 名称：sysrq_handle_kill
 // 地址：0xc0559a10
 // 组件：Linux

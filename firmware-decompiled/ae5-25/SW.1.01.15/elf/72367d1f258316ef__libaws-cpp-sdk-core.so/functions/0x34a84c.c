@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：HashingUtils::HashString(const char*)：对空指针返回 0，否则按 h = h*31 + 当前字符 的 djb2 变体遍历到 NUL，返回 32 位哈希值。
 // 名称：HashString
 // 地址：0x34a84c
 // 组件：libaws-cpp-sdk-core.so

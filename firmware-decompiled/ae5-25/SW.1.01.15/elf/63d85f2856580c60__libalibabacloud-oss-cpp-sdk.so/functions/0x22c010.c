@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::Url::Url、AlibabaCloud::OSS::Url::scheme_abi_cxx11_ 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::Url::Url、AlibabaCloud::OSS::Url::scheme_abi_cxx11_、std::__cxx11::string::empty、std::__cxx11::string::~string、AlibabaCloud::OSS::Http::SchemeToString_abi_cxx11_，使用字符串 "://"，并访问全局量 LAB_0022c0e2，根据条件分支处理。
 // 名称：FUN_0022c010
 // 地址：0x22c010
 // 组件：libalibabacloud-oss-cpp-sdk.so

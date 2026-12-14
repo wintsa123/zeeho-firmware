@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、__aeabi_d2lz 的调用。
+// 功能：把浮点秒数直接截断转换为长整型秒数（duration_cast 底层转换）。
 // 名称：__cast<double,std::ratio<1ll,1ll>>
 // 地址：0x3b0dc2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_hal_deinit：清理、释放相关资源或注销对象；调用 printk，使用字符串 "%s%sRTW: rtw_hal_deinit: hal_init fail "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_deinit
 // 地址：0x92d66
 // 组件：8821cs.ko

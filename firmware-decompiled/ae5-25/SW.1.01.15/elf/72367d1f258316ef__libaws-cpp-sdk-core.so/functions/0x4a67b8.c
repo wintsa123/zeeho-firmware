@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取连接当前写方向的记录层 64 位序列号
 // 名称：FUN_004a67b8
 // 地址：0x4a67b8
 // 组件：libaws-cpp-sdk-core.so

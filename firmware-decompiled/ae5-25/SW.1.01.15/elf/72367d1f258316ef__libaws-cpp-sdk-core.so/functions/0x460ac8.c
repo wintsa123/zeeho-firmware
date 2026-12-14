@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mutex_lock 的调用。
+// 功能：处理跨线程任务：清空唤醒管道并取出任务执行
 // 名称：FUN_00460ac8
 // 地址：0x460ac8
 // 组件：libaws-cpp-sdk-core.so

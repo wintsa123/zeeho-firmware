@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00223a58、FUN_0022362c。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00223a58、FUN_0022362c、FUN_00223ae6、FUN_00223b1c、FUN_0017efa2，使用字符串 "vector::_M_realloc_insert"，根据条件分支处理。
 // 名称：FUN_00223814
 // 地址：0x223814
 // 组件：libalibabacloud-oss-cpp-sdk.so

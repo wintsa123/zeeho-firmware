@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：强制按指定长度预读：检查 mapping 可读后对齐索引长度并调用 __do_page_cache_readahead。
 // 名称：force_page_cache_readahead
 // 地址：0xc046afcc
 // 组件：Linux

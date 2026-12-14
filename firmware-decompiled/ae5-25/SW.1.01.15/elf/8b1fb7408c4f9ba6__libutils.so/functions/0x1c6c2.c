@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockBuffer、toupper 的调用。
+// 功能：实现 toUpper：处理相关业务逻辑；调用 android::String8::toUpper、FUN_0001c214、lockBuffer、toupper、unlockBuffer，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：toUpper
 // 地址：0x1c6c2
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_verify、CMS_get0_SignerInfos 的调用。
+// 功能：实现 CMS_verify_receipt：检查条件或比较数据并返回判断结果；调用 CMS_verify、CMS_get0_SignerInfos、OPENSSL_sk_num、CMS_get0_eContentType、OBJ_obj2nid，使用字符串 "crypto/cms/cms_ess.c"，并访问全局量 LAB_0009ca6c，根据条件分支处理。
 // 名称：CMS_verify_receipt
 // 地址：0xa02e4
 // 组件：libcrypto.so.1.1

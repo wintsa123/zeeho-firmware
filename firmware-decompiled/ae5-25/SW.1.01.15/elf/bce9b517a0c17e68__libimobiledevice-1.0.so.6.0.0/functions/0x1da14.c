@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mobilesync_client_free 的调用。
+// 功能：实现 mobilesync_client_new：初始化、分配或创建对象并建立所需关联；调用 FUN_000188f4、malloc、FUN_00018968、mobilesync_client_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mobilesync_client_new
 // 地址：0x1da14
 // 组件：libimobiledevice-1.0.so.6.0.0

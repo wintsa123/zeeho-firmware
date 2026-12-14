@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：创建 H1 解码器：用分配器申请 0x68 字节并清零，复制配置中的最大行长、回调函数和上下文等字段，初始化内部行缓冲后调用 FUN_0042ddaa 置初始状态
 // 名称：aws_h1_decoder_new
 // 地址：0x42f2c0
 // 组件：libaws-cpp-sdk-core.so

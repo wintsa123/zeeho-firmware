@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：计算 Huffman 编码输出长度：遍历输入字节并累加各符号编码位数后向上取整为字节；入参 param_1、param_2、param_3，主要调用 aws_byte_cursor_is_valid、aws_byte_cursor_read_u8，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_huffman_get_encoded_length
 // 地址：0x544bd8
 // 组件：libaws-cpp-sdk-core.so

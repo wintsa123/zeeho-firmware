@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 BTPhonebookParser_atDataParser：处理相关业务逻辑；调用 __android_log_print、FUN_0003d128、memset，使用字符串 "%s "，并访问全局量 DAT_0006ba54，按多分支选择处理路径。
 // 名称：BTPhonebookParser_atDataParser
 // 地址：0x3dd10
 // 组件：libbluetooth_service.so

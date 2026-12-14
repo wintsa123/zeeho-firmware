@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、scan_swap_map_try_ssd_cluster 的调用。
+// 功能：扫描分配空闲 swap 槽：先尝试 SSD cluster 路径，再自 si->cluster_next 起扫描 swap_map，跳过坏槽/不可用 cluster，分配后更新 swap_map、cluster 信息与 next 指针，返回偏移或 0。
 // 名称：scan_swap_map
 // 地址：0xc0487eac
 // 组件：Linux

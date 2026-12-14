@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromUtf8、QString 的调用。
+// 功能：向 QDebug 输出流写入 UTF-8 C 字符串，并按需补分隔空格。
 // 名称：operator<<
 // 地址：0x14c38
 // 组件：Launcher

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的注册路径（scsi_register_interface），调用 class_interface_register。
+// 功能：把类接口的所属类设为 scsi_host_class 并调用 class_interface_register 注册。
 // 名称：scsi_register_interface
 // 地址：0xc059db64
 // 组件：Linux

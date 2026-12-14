@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、QFontEngine::harfbuzzFont 的调用。
+// 功能：实现 shapeTextWithHarfbuzz：处理相关业务逻辑；调用 QTextEngine::shapeTextWithHarfbuzz、memcpy、QFontEngine::harfbuzzFont、QFontEngine::harfbuzzFace、FUN_41b185d8，操作全局量 DAT_41bcc6f8，根据条件分支处理，包含循环遍历。
 // 名称：shapeTextWithHarfbuzz
 // 地址：0x41b185fc
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CData、XMLDocument::ProcessEntities 的调用。
+// 功能：XMLText::ParseDeep 读取文本节点的值：普通文本用 ParseText 读到 "<" 并按 WhitespaceMode 设置空白保留标志，CDATA 段用 flag 2 读到 "]]>" 结束；遇到实体/非法结束或空节点时通过 SetError 报告 XML 错误。
 // 名称：ParseDeep
 // 地址：0x3876e2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、allocate 的调用。
+// 功能：从红黑树节点分配器取得一个含 JsonView 的树节点内存。
 // 名称：_M_get_node
 // 地址：0x36ad7a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：平台总线 match 回调：优先按 driver_override 精确匹配，否则比较 driver->name 或遍历 id_table 名称，命中时记录 id_entry。
 // 名称：platform_match
 // 地址：0xc0586a28
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、add_wait_queue 的调用。
+// 功能：从 HID debug 环形 fifo 读取事件到用户空间：等待数据可读，处理非阻塞、信号和设备注销，再用 __kfifo_to_user 复制。
 // 名称：hid_debug_events_read
 // 地址：0xc060c1a8
 // 组件：Linux

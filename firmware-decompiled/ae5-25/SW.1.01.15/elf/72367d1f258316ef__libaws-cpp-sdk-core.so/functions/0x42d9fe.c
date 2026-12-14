@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memchr 的调用。
+// 功能：在字节范围中查找以 LF 结尾且前一字节为 CR 的行：用 memchr 搜索 '\n'，结合解码器内部缓冲最后字节判断跨块 CR，命中返回 1 并给出含 CRLF 的消费长度，未命中返回 0 并消费全部长度
 // 名称：FUN_0042d9fe
 // 地址：0x42d9fe
 // 组件：libaws-cpp-sdk-core.so

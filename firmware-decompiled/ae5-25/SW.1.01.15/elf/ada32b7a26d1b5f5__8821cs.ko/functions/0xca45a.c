@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cnv_to_sdio_bus_offset_88xx、w_indir_sdio_88xx 的调用。
+// 功能：实现 reg_w32_sdio_8821c：处理相关业务逻辑；调用 cnv_to_sdio_bus_offset_88xx、w_indir_sdio_88xx，使用字符串 "[ERR]convert offset "，根据条件分支处理，读写参数对象字段。
 // 名称：reg_w32_sdio_8821c
 // 地址：0xca45a
 // 组件：8821cs.ko

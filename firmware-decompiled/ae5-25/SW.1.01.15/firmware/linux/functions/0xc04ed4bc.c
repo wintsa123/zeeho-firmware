@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_use_file_start、simple_attr_read 的调用。
+// 功能：debugfs 属性文件读入口：在 SRCU 读锁保护下调用 simple_attr_read 完成属性格式化输出。
 // 名称：debugfs_attr_read
 // 地址：0xc04ed4bc
 // 组件：Linux

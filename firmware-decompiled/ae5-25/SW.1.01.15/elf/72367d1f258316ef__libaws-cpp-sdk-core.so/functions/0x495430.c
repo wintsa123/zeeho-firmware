@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_config_new_minimal。
+// 功能：初始化配置的密码套件偏好，结合全局 TLS1.3/FIPS 开关选择默认策略
 // 名称：FUN_00495430
 // 地址：0x495430
 // 组件：libaws-cpp-sdk-core.so

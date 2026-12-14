@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKFrameworkImpl::initialize，校验配置与监听器并初始化 SDK 参数。
 // 名称：initialize
 // 地址：0x5e328
 // 组件：libECSDKFramework.so

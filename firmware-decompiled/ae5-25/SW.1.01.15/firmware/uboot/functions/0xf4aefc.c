@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_2 偏移 0x1c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f19ce4、s、FUN_00f58db0、FUN_00f51f8c、FUN_00f4a3c8，使用字符串 "yaffs: tragedy: Trying to add an object to a …"，并访问全局量 LAB_00f4af74，根据条件分支处理。
 // 名称：FUN_00f4aefc
 // 地址：0xf4aefc
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：完成读阶段清理，处理连接关闭并推进握手结束状态
 // 名称：FUN_004af090
 // 地址：0x4af090
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<uchar>>::_S_destroy：转调 new_allocator<unsigned char>::destroy 销毁单个 uchar 元素（无实际操作）。
 // 名称：_S_destroy<Aws::Crt::StlAllocator<unsigned_char>,unsigned_char>
 // 地址：0x3535f0
 // 组件：libaws-cpp-sdk-core.so

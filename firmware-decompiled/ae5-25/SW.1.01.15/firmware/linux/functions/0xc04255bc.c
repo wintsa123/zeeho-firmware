@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flush_sigqueue_mask、task_clear_jobctl_pending 的调用。
+// 功能：发送信号前的准备与过滤：处理 SIGKILL 等强制信号、清除被忽略或屏蔽的信号、处理停止与继续类信号的队列清理，返回信号是否应继续传递。
 // 名称：prepare_signal
 // 地址：0xc04255bc
 // 组件：Linux

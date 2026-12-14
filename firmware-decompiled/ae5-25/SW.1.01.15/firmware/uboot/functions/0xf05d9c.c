@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f57ed8、FUN_00f05d30。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_00f57ed8、FUN_00f05d30、FUN_00f19ce4、FUN_00f05c20、FUN_00f3515c，使用字符串 "sp_config_gpio_init gpio_first#0 before = 0x%…"，并访问全局量 PTR_s_pm_sft_mask11_00f70ce0，根据条件分支处理。
 // 名称：FUN_00f05d9c
 // 地址：0xf05d9c
 // 组件：U-Boot

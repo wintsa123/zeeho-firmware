@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 pbVar14[5] 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d1a41a、FUN_ram_02d19dc6、FUN_ram_02e46ab6、last_section_number，使用字符串 "Error! %s failed due to NULL owner!!! "，并访问全局量 LAB_ram_02e21132，按多分支选择处理路径。
 // 名称：FUN_ram_02e205b4
 // 地址：0x2e205b4
 // 组件：eCos

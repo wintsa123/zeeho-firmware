@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 allocator、std::__cxx11::string::string、spnetwork::SPWifiManager::create、std::__cxx11::string::~string，使用字符串 "1.12"，返回处理结果。
 // 名称：FUN_00013cb0
 // 地址：0x13cb0
 // 组件：cfmoto_P2p_server

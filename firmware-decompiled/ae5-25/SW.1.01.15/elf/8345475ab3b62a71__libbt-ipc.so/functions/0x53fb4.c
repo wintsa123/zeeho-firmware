@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0。
+// 功能：判断链表迭代器是否还有下一个节点。
 // 名称：linked_list_iterator_has_next
 // 地址：0x53fb4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、warn_slowpath_null 的调用。
+// 功能：请求普通或线程化 IRQ：分配 action、校验参数并调用 __setup_irq 安装，失败时释放 action 内存
 // 名称：request_threaded_irq
 // 地址：0xc043ff08
 // 组件：Linux

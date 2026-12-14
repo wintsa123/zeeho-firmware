@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、usleep 的调用。
+// 功能：实现 rtkbt_heartbeat_cmpl_cback：处理相关业务逻辑；调用 bw_debug、pthread_mutex_lock、pthread_mutex_unlock、usleep、snprintf，使用字符串 "rtkbt_heartbeat_cmpl_cback: Current SeqNum = …"，并访问全局量 DAT_00049334，根据条件分支处理。
 // 名称：rtkbt_heartbeat_cmpl_cback
 // 地址：0x275ac
 // 组件：librtkvnd.so

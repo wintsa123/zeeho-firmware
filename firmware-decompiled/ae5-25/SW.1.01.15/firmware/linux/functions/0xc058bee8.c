@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：devres 匹配函数：比较 DMA 分配的虚拟地址，不一致返回 0；地址一致但大小或 DMA 地址不同则告警并返回 1。
 // 名称：dmam_match
 // 地址：0xc058bee8
 // 组件：Linux

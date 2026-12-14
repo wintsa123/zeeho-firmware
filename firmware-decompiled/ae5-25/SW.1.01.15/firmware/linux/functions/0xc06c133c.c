@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、vmalloc_to_page 的调用。
+// 功能：把packet ring映射到用户空间：校验块参数后按块把vmalloc页或页帧插入vma并建立映射。
 // 名称：packet_mmap
 // 地址：0xc06c133c
 // 组件：Linux

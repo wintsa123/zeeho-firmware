@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 __insertion_sort<unsigned_long_long*,__gnu_cxx::__ops::_Iter_less_iter>：复制、移动或整理数据；调用 std::__insertion_sort<unsigned long long*, __gnu_cxx::__ops::_Iter_less_iter>、std::__insertion_sort<unsigned_long_long*,__gnu_cxx::__ops::_Iter_less_iter>、FUN_0003c166、…
 // 名称：__insertion_sort<unsigned_long_long*,__gnu_cxx::__ops::_Iter_less_iter>
 // 地址：0x3f5d0
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、Value 的调用。
+// 功能：Json::Value::get(char const* begin, char const* end) const：按区间键调用 find 查找，命中返回对应 Value 副本，未命中返回空值副本。
 // 名称：get
 // 地址：0x76d54
 // 组件：libECSDKFramework.so

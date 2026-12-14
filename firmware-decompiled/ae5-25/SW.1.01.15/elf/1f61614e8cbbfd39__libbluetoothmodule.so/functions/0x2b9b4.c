@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::data 的调用。
+// 功能：把 QByteArray 的前 6 字节复制到 this+0x8c 指向的 6 字节 BT 地址缓冲。
 // 名称：btChangeArrayToBtAddr
 // 地址：0x2b9b4
 // 组件：libbluetoothmodule.so

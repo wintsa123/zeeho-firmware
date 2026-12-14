@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 md5_block_host_order 的调用。
+// 功能：实现 MD5_Final：处理相关业务逻辑；调用 md5_block_host_order，操作全局量 LAB_00156b9c，根据条件分支处理，包含循环遍历。
 // 名称：MD5_Final
 // 地址：0x156b38
 // 组件：libECSDK.so

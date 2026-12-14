@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验第三组 aws_array_list 描述符有效性；入参 param_1，返回单字节标志/状态。
 // 名称：FUN_00551f06
 // 地址：0x551f06
 // 组件：libaws-cpp-sdk-core.so

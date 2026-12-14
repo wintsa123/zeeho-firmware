@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 this 偏移 0x80 处的操作。
+// 功能：移动写入错误的 XML 载荷：把载荷类型标记为 XML（1），并赋值保存 XmlDocument。
 // 名称：SetXmlPayload
 // 地址：0x3b0aea
 // 组件：libaws-cpp-sdk-core.so

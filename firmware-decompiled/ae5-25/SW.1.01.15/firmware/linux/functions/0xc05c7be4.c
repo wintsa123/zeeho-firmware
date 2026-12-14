@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ifnum_to_if、usb_driver_claim_interface 的调用。
+// 功能：usbfs 占用接口：校验接口号与占用位图，调用 usb_driver_claim_interface 绑定 usbfs_driver 并置位占用。
 // 名称：claimintf
 // 地址：0xc05c7be4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、unordered_set 的调用。
+// 功能：解析过滤表达式：按 ':' 拆分后用 partition 分为正向 vector 与负向 unordered_set 并存入输出结构。
 // 名称：FUN_000a711a
 // 地址：0xa711a
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、av_expr_eval 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002c598、VectorSignedToFloat、FUN_0007d5ac、FUN_000399b0、av_expr_eval，操作全局量 LAB_0002c8fe、LAB_0002c9ec，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002c894
 // 地址：0x2c894
 // 组件：libavfilter.so.5.2.103

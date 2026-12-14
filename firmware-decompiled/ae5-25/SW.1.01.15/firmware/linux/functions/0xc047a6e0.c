@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、flush_cache_range 的调用。
+// 功能：把物理 PFN 范围映射给用户 VMA：按 pmd 逐段调用 remap_pmd_range/remap_pte_range，用 vm_page_prot 写入 PTE，处理对齐/边界与 mmu notifier，最后刷新 TLB。
 // 名称：remap_pfn_range
 // 地址：0xc047a6e0
 // 组件：Linux

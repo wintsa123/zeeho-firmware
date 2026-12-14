@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_connected_device、lib_serial_port_connect 的调用。
+// 功能：IAP 连接接口：确定目标地址（默认使用 HFP 已连接设备），调用 lib_serial_port_connect 并记录返回值。
 // 名称：btAPI_IAP_Connect
 // 地址：0x4e2cc
 // 组件：libbt-ipc.so

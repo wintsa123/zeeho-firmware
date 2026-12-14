@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：中断上下文中延迟释放 skb：将 skb 挂入每 CPU 的 completion_queue 并递增计数，队列由空转非空时 raise_softirq_irqoff 触发 NET_TX_SOFTIRQ 稍后统一释放。
 // 名称：__dev_kfree_skb_irq
 // 地址：0xc0624ec8
 // 组件：Linux

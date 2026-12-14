@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strcpy 的调用。
+// 功能：实现 socket_make_sockaddr_un：处理相关业务逻辑；调用 memset、strlen、strcpy、strcat，使用字符串 "/dev/socket/"，并访问全局量 LAB_42183920，根据条件分支处理。
 // 名称：socket_make_sockaddr_un
 // 地址：0x421838e4
 // 组件：libcutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::asBool、OurFeatures::all 的调用。
+// 功能：Json::CharReaderBuilder::newCharReader，按配置创建 OurCharReader 解析器。
 // 名称：newCharReader
 // 地址：0x6cd10
 // 组件：libECSDKFramework.so

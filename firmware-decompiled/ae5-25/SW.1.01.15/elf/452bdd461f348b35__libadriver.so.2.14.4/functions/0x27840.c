@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FS_Seek 的调用。
+// 功能：实现 IPC_FS_SeekHandler：处理相关业务逻辑；调用 printf、puts、FS_Seek，使用字符串 "[%s] "，根据条件分支处理，读写参数对象字段。
 // 名称：IPC_FS_SeekHandler
 // 地址：0x27840
 // 组件：libadriver.so.2.14.4

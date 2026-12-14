@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、printk 的调用。
+// 功能：初始化 nfnetlink_queue：注册 pernet 子系统、netlink 通知器、nfnetlink 子系统与网络设备通知器，失败时逐级回滚。
 // 名称：nfnetlink_queue_init
 // 地址：0xc07eeba8
 // 组件：Linux

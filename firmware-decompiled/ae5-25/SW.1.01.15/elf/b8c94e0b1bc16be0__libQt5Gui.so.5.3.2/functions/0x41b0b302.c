@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLower、QtPrivate::QStringList_contains 的调用。
+// 功能：实现 insertSubstitutions：设置、写入或发送数据；调用 QFont::insertSubstitutions、FUN_41b0939a、QString::toLower、FUN_41b0c044、FUN_41ad6ade，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：insertSubstitutions
 // 地址：0x41b0b302
 // 组件：libQt5Gui.so.5.3.2

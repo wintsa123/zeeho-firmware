@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、cdrom_mode_sense 的调用。
+// 功能：处理 CDROMVOLUME/CDROMVOLREAD：读取或拷贝通道音量结构，通过 mode sense 取得当前卷值，修改后用 mode select 写回并回传结果。
 // 名称：mmc_ioctl_cdrom_volume
 // 地址：0xc05b6180
 // 组件：Linux

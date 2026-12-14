@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zram_free_page、HintPreloadData 的调用。
+// 功能：zsmalloc 槽释放通知回调：调用 zram_free_page 释放对应页并递增释放通知计数。
 // 名称：zram_slot_free_notify
 // 地址：0xc0593a08
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::GetObjectRequest::GetObjectRequest、AlibabaCloud::OSS::SymmetricCipher::Name_abi_cxx11_ 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::GetObjectRequest::GetObjectRequest、AlibabaCloud::OSS::ContentCryptoMaterial::ContentCryptoMaterial、FUN_001a73d8、AlibabaCloud::OSS::ContentCryptoMaterial::CipherName_abi_cxx11_、AlibabaCloud::OSS::SymmetricCipher::Nam…
 // 名称：FUN_001a6302
 // 地址：0x1a6302
 // 组件：libalibabacloud-oss-cpp-sdk.so

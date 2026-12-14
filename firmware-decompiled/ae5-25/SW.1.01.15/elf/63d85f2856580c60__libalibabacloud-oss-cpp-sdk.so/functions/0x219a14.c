@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 uninitialized_copy<std::move_iterator<std::thread*>,std::thread*>：复制、移动或整理数据；调用 std::uninitialized_copy<std::move_iterator<std::thread*>, std::thread*>、std::uninitialized_copy<std::move_iterator<std::thread*>,std::thread*>、__uninit_copy<std::move_iterato…
 // 名称：uninitialized_copy<std::move_iterator<std::thread*>,std::thread*>
 // 地址：0x219a14
 // 组件：libalibabacloud-oss-cpp-sdk.so

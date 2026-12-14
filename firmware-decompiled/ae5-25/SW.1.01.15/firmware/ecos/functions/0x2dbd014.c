@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x5a4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db24ee、FUN_ram_02e6869e、FUN_ram_02dba724、FUN_ram_02d7f480、FUN_ram_02dba772，使用字符串 "[RepeatAB] FindA "，并访问全局量 LAB_ram_02dbd16c，根据条件分支处理。
 // 名称：FUN_ram_02dbd014
 // 地址：0x2dbd014
 // 组件：eCos

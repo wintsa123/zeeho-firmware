@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的释放路径（input_dev_release），调用 input_ff_destroy、input_mt_destroy_slots、module_put。
+// 功能：释放输入设备对象：销毁 FF 效果与 MT 槽位资源，kfree 设备内存并 module_put 释放模块引用。
 // 名称：input_dev_release
 // 地址：0xc05e4f40
 // 组件：Linux

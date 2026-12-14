@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_cond_wait、terminate 的调用。
+// 功能：实现 wait：执行同步、等待或加解锁操作；调用 std::condition_variable::wait、pthread_cond_wait、terminate，根据条件分支处理，返回处理结果。
 // 名称：wait
 // 地址：0x41cb76e0
 // 组件：libstdc++.so.6.0.28

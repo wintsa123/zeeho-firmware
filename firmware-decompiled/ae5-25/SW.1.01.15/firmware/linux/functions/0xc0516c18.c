@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_recount_segments 的调用。
+// 功能：取得 bio 的物理段数量：若 bio 处于克隆状态直接返回缓存的 bi_phys_segments，否则先调用 blk_recount_segments 重新统计再返回。
 // 名称：bio_phys_segments
 // 地址：0xc0516c18
 // 组件：Linux

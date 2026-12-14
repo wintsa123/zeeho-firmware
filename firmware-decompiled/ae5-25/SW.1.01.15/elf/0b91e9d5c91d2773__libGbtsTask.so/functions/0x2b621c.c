@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CsrCmnListGetFromIndex：查询、读取或获取所需数据；调用 block，包含循环遍历，读写参数对象字段。
 // 名称：CsrCmnListGetFromIndex
 // 地址：0x2b621c
 // 组件：libGbtsTask.so

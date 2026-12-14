@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、av_free_packet 的调用。
+// 功能：实现 av_copy_packet_side_data：复制、移动或整理数据；调用 av_malloc、av_free_packet、memcpy、memset，操作全局量 LAB_00099d9a，根据条件分支处理，包含循环遍历。
 // 名称：av_copy_packet_side_data
 // 地址：0x99cdc
 // 组件：libavcodec.so.56.13.100

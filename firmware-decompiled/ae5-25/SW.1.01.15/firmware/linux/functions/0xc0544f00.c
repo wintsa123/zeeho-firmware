@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、prandom_u32 的调用。
+// 功能：带每 CPU 批量缓存的位图分配：优先从当前 CPU 的 batch 取位，耗尽时用 prandom_u32 选起始位从 sbitmap 取一批，返回位号或 -1。
 // 名称：__sbitmap_queue_get
 // 地址：0xc0544f00
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfprintf 的调用。
+// 功能：实现 OPENSSL_showfatal：处理相关业务逻辑；调用 vfprintf。
 // 名称：OPENSSL_showfatal
 // 地址：0x1bddf0
 // 组件：libECSDK.so

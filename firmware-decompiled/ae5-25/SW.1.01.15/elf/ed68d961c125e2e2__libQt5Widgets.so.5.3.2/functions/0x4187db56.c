@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLayoutItem::setAlignment、addChildWidget 的调用。
+// 功能：实现 replaceWidget：处理相关业务逻辑；调用 QLayout::replaceWidget、operator_new、QLayoutItem::setAlignment、addChildWidget，操作全局量 PTR__QWidgetItem_41a285d0，根据条件分支处理，包含循环遍历。
 // 名称：replaceWidget
 // 地址：0x4187db56
 // 组件：libQt5Widgets.so.5.3.2

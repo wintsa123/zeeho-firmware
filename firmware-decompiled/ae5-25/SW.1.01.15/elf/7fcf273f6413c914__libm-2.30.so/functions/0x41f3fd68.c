@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ABS、FUN_41f3e488、FUN_41f3e6b8、VectorSignedToFloat、FUN_41f3e614，操作全局量 DAT_41f5f740、DAT_41f5f5f4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41f3fd68
 // 地址：0x41f3fd68
 // 组件：libm-2.30.so

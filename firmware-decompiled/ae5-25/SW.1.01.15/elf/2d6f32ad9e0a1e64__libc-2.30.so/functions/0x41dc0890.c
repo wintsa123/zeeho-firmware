@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_do_write、_IO_wdo_write 的调用。
+// 功能：实现 _IO_file_close_it：清理、释放相关资源或注销对象；调用 _IO_do_write、_IO_wdo_write、_IO_unsave_markers、FUN_41dbf290、_IO_free_wbackup_area，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_IO_file_close_it
 // 地址：0x41dc0890
 // 组件：libc-2.30.so

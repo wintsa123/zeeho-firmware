@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0xd0 处的操作。
+// 功能：实现 rtnl_neightbl_set_proxy_delay：执行同步、等待或加解锁操作；读写参数对象字段，使用常量 0x2000。
 // 名称：rtnl_neightbl_set_proxy_delay
 // 地址：0x4230c
 // 组件：libnl-route-3.so.200.26.0

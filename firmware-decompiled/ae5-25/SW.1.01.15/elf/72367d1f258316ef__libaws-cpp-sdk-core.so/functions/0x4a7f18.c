@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验所选 PSK 的协议版本、密码套件、ALPN 与服务端名称是否匹配 early data 配置
 // 名称：FUN_004a7f18
 // 地址：0x4a7f18
 // 组件：libaws-cpp-sdk-core.so

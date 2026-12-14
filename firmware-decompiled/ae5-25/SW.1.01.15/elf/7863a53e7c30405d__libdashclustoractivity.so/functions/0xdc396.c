@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PassNumberSeclect UpdateState 中可见请求重绘。
+// 功能：PassNumberSeclect::UpdateState(SeclectState)：更新密码数字选择控件的选中状态；新状态与当前 this+0x18 相同或新状态为 3 且当前为 0 时直接返回，否则保存新状态并调用 QWidget::update 重绘。
 // 名称：UpdateState
 // 地址：0xdc396
 // 组件：libdashclustoractivity.so

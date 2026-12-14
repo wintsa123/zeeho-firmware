@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：记录锁状态到全局状态并重新初始化蓝牙服务。
 // 名称：lockState
 // 地址：0x3914c
 // 组件：libbluetoothmodule.so

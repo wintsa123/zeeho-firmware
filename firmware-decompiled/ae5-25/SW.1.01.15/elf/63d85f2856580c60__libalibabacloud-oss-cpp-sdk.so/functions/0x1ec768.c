@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<AlibabaCloud::OSS::LifecycleRule*>,AlibabaCloud::OSS::L…：复制、移动或整理数据；使用常量 0x001ec77c。
 // 名称：__uninitialized_copy_a<std::move_iterator<AlibabaCloud::OSS::LifecycleRule*>,AlibabaCloud::OSS::LifecycleRule*,AlibabaCloud::OSS::LifecycleRule>
 // 地址：0x1ec768
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：释放 QSharedPointer 控制块：先递减强引用计数并在归零时调用对象删除器，再递减弱引用计数并在归零时释放控制块本身。
 // 名称：FUN_000174f0
 // 地址：0x174f0
 // 组件：libotamodule.so

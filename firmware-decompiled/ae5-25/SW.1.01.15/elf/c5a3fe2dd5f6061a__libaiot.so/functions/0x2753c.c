@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_ssl_get_max_frag_len、mbedtls_ssl_get_record_expansion 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 mbedtls_ssl_get_max_frag_len、FUN_00026730、mbedtls_ssl_get_record_expansion，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002753c
 // 地址：0x2753c
 // 组件：libaiot.so

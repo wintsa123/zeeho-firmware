@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timespec_trunc、capable_wrt_inode_uidgid 的调用。
+// 功能：把 iattr 复制到 inode：更新 uid/gid/mode/size/atime/mtime/ctime，按超级块粒度 timespec_trunc 截断时间，处理 S_ISGID 的组继承与权限清位，最后标记 inode 脏。
 // 名称：setattr_copy
 // 地址：0xc04a3960
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regcache_exit、regmap_debugfs_exit 的调用。
+// 功能：重新初始化 regmap 缓存：退出旧缓存与 debugfs，按新 config 更新格式和默认值字段并重建缓存。
 // 名称：regmap_reinit_cache
 // 地址：0xc058c5c0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、hub_port_reset 的调用。
+// 功能：初始化端口上的 USB 设备：复位端口、协商速率、读取设备描述符、分配设备号并与 hub 端口绑定，失败时重试。
 // 名称：hub_port_init
 // 地址：0xc05bad08
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_rescale_q、av_bprint_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 av_rescale_q、av_bprint_init、av_bprint_finalize、strchr、av_bprintf，使用字符串 "/\\_"，并访问全局量 LAB_002928c2，根据条件分支处理。
 // 名称：FUN_00292804
 // 地址：0x292804
 // 组件：libavcodec.so.56.13.100

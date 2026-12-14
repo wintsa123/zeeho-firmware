@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_set_mark、CRYPTO_lock 的调用。
+// 功能：实现 engine_table_select：查询、读取或获取所需数据；调用 ERR_set_mark、CRYPTO_lock、lh_retrieve、engine_unlocked_init、sk_value，使用字符串 "eng_table.c"，并访问全局量 LAB_001cdb2a，根据条件分支处理。
 // 名称：engine_table_select
 // 地址：0x1cdaec
 // 组件：libECSDK.so

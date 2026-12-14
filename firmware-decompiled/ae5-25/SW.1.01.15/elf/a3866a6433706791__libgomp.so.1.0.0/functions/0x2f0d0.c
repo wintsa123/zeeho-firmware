@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 acc_create 的调用。
+// 功能：实现 acc_present_or_create_array_h_：初始化、分配或创建对象并建立所需关联；调用 acc_create，包含循环遍历，读写参数对象字段。
 // 名称：acc_present_or_create_array_h_
 // 地址：0x2f0d0
 // 组件：libgomp.so.1.0.0

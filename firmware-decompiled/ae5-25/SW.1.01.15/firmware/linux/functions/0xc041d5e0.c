@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：复制父任务结构：mmiocpy 拷贝 0x480 字节到子任务，成功返回 0。
 // 名称：arch_dup_task_struct
 // 地址：0xc041d5e0
 // 组件：Linux

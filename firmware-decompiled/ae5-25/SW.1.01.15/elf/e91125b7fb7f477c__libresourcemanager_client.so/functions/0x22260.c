@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CResourceManager::CResourceManager、__shared_count 的调用。
+// 功能：实现 self：处理相关业务逻辑；调用 resourcemanager::ResourceManager::self、operator_new、CResourceManager::CResourceManager、__shared_count，操作全局量 PTR___Sp_counted_ptr_00038684，根据条件分支处理，返回处理结果。
 // 名称：self
 // 地址：0x22260
 // 组件：libresourcemanager_client.so

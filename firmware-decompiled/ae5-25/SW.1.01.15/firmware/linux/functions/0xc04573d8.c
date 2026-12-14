@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kvfree 的调用。
+// 功能：销毁 pidlist 的延迟工作项：持互斥锁检查标记，不需保留则从 cgroup 链表摘除、kvfree 数据并释放结构。
 // 名称：cgroup_pidlist_destroy_work_fn
 // 地址：0xc04573d8
 // 组件：Linux

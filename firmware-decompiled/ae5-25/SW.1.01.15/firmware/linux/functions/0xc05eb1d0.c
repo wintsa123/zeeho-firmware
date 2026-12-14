@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtol、rtc_set_offset 的调用。
+// 功能：sysfs offset 写回调：用 _kstrtol 解析有符号长整型偏移值，调用 rtc_set_offset 写入 RTC 并返回结果。
 // 名称：offset_store
 // 地址：0xc05eb1d0
 // 组件：Linux

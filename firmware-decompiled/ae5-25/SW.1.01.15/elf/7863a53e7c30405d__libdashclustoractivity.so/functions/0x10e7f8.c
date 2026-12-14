@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem2、autoLightOn 的调用。
+// 功能：FnClickDialog::changeAutoLight：读取 IPC setItem2 的自动大灯开关位，按原值调用 autoLightOn 或 autoLightOff 刷新样式，并把取反后的状态写回 ipc_set_setItem2。
 // 名称：changeAutoLight
 // 地址：0x10e7f8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Home 键长按释放处理：仅输出调试日志。
 // 名称：homeLongRelease
 // 地址：0x41e95df0
 // 组件：libcomviews.so.1.0.0

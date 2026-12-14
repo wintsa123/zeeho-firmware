@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _rtw_camctl_clr_flags：处理相关业务逻辑；读写参数对象字段，使用常量 0x348。
 // 名称：_rtw_camctl_clr_flags
 // 地址：0x3e160
 // 组件：8733bs.ko

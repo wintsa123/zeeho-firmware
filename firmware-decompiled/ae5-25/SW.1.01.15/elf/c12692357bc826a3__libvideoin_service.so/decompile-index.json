@@ -9,7 +9,7 @@
     "external": 86,
     "entries": 385,
     "functions": 299,
-    "unconfirmed": 37,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1000,9 +1000,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19820.c",
-      "sha256": "22b231fe739c18a3e33b96eb152cd347a162dfe455f35d03a964372c6c63436b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1158e232ee3b1bde7300cd1f35ee6e00ce7fa99234f2bbfb2ff2f31f006e82d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"com.sunplus.IVideoIn\"；并访问全局量 DAT_00031208"
     },
     {
       "address": "0x19860",
@@ -1010,9 +1011,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19860.c",
-      "sha256": "e4f684bbe9d90593d0e38014de78c8740756668c9d7bbb198c966d4ce7fb31e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fc3f9919b441c28ffdde4d1e539974ff35f4c28cf0397f053d117f5a568115b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16、__aeabi_atexit；使用字符串 \"com.sunplus.IVideoInCallback\"；并访问全局量 DAT_00031208"
     },
     {
       "address": "0x198a0",
@@ -1020,9 +1022,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x198a0.c",
-      "sha256": "04821512ae5bf32e0406444642b581f8d0632eaf055d9c25493959de6f4d84d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f32721aa44b2d14096eb30c60d311cdb64ce0bcc2a0e1cf1f76fd5f7b00bacb3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_0003121c、LAB_000194a8"
     },
     {
       "address": "0x198d0",
@@ -1138,9 +1141,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::forceTurnOffFront",
       "relative_path": "functions/0x19a34.c",
-      "sha256": "f28bdd52f02427eeb785d20a324388123b1c208a9d73611c00d15a9b467b45f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5117323482537d079ea3ff72011be0b203dad19bea0065bb4c3a781d1cc32ecf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::forceTurnOffFront、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x19a98",
@@ -1159,9 +1163,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::readyToControlUILayer",
       "relative_path": "functions/0x19afe.c",
-      "sha256": "935804e1f2ec12567d93b66939a777128e2e0b8bd954758db1c81baada7b34d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3492aee0b4e40c1e1f1e89d7f26aa600c0329f5155b019fd7ff1d43d71f12bf5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::readyToControlUILayer、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x19b62",
@@ -1250,9 +1255,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::reverseOffToFront",
       "relative_path": "functions/0x19eb4.c",
-      "sha256": "b0e86ee3f3e93c203bfed105a47f1de3eab025ec2496513504a2b9e9d0630842",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c6f4858e4fd7aed5e1390e6b330cde3abb4a1fd8b1f6aa77d44f5553cfc1d850",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::reverseOffToFront、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x19f22",
@@ -1311,9 +1317,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::selectChannel",
       "relative_path": "functions/0x1a158.c",
-      "sha256": "e65627d0bb074a1eb873e195471d826c8cd7f93abc10d9448aeead9ddd3eb549",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c891a61c16119ca55f6e79d12597b5e7f0eb98bfdb2e83dddb6e36fc4e8c9d7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::selectChannel、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1a1d4",
@@ -1322,9 +1329,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::streamOff",
       "relative_path": "functions/0x1a1d4.c",
-      "sha256": "367c9bf3494c1e499d4c733df97deef6ca13e4f165e105d6c1271be79b274490",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c378f89e58728e4e462047a2bd2a5ef8629323ae8a4275753163dc7b0d8fc094",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::streamOff、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1a242",
@@ -1333,9 +1341,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::streamOn",
       "relative_path": "functions/0x1a242.c",
-      "sha256": "4c01b950ca8dc6f8ac0122e0312ade8218240c8572757fbd35aef1e2ee511e5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a13fbd8cda68152d7c883a4b86052fc29432a3dc00ae5b2fcbbdb8133ade43a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::streamOn、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1a2b0",
@@ -1394,9 +1403,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::p2v",
       "relative_path": "functions/0x1a48c.c",
-      "sha256": "78a1529dc8732d9e8ac5952167610314f443f1c558d840901eef59f1279ca451",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21761040da73c2f413253cf44e0d4d3dc3b7979c03a0fa237ff17e0cddd9e0fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::p2v、open64、__android_log_print、getpagesize、mmap64；使用字符串 \"/dev/sp_ipc\"；并访问全局量 DAT_0001dbfe"
     },
     {
       "address": "0x1a504",
@@ -1415,9 +1425,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::takeSnapshot",
       "relative_path": "functions/0x1a6d4.c",
-      "sha256": "d5665d7bc8a89bc6273aefa07fae627b0cd14c0aa0a9a3fbbc1c3504e6c2a066",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "285edac467a83796f85e17f9b9585d1e63598407a382797e243169bfe741abe7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::takeSnapshot、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；使用字符串 \"[%s %d] Already take, can\\'t re-take. \"；并访问全局量 DAT_0001dbfe"
     },
     {
       "address": "0x1a7c0",
@@ -1426,9 +1437,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::free_va",
       "relative_path": "functions/0x1a7c0.c",
-      "sha256": "cecc0f286645608ec9cb5421200af8e9f9583efa896dd45914b0f533f8e2ad21",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6c2ebb49853baf739c8f50881978069a789bcaeea50a8298bd9954e67201dfa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::free_va、getpagesize、munmap、__android_log_print、x；使用字符串 \"[%s:%d] munmap failed! VA=0x%x(0x%x), size=%d…\"；并访问全局量 DAT_0001dbfe"
     },
     {
       "address": "0x1a824",
@@ -1437,9 +1449,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::releaseRALHandle",
       "relative_path": "functions/0x1a824.c",
-      "sha256": "2d7630b8b3cfd41ad92cc099869d95b1b86dfb182e5cb2c58c4504f7a8f2853e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45954305ebd045940f186a10d808e8ae8e8e91f629b8373f007bca71a6d38684",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::releaseRALHandle、__android_log_print、free_va、Buffer、Palette；使用字符串 \"[%s:%d] Flow error!! mBufferCount is %d \"；并访问全局量 DAT_0001dbfe"
     },
     {
       "address": "0x1a9f4",
@@ -1448,9 +1461,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::flush_and_invalidate",
       "relative_path": "functions/0x1a9f4.c",
-      "sha256": "c4a5ee5f6c75642468cfc6d5d3367165200d44295d8eef689966d22208f70883",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eccd23241c46d1291239182fb55cf5c0f3529a7507acb2eed40e4cd7f99c3695",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::flush_and_invalidate、open64、__android_log_print、ioctl、close；使用字符串 \"/dev/cache\"；并访问全局量 DAT_0001dbfe"
     },
     {
       "address": "0x1aab8",
@@ -1469,9 +1483,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::unlockSnapshot",
       "relative_path": "functions/0x1abf0.c",
-      "sha256": "9c52b47d5769ee3958ca5994acc53240ded7b4f57ec7e42c82615e67934ef7f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e88e8792e0f829b6bdf8332ec283f2f8fdf2f720d960ce9938dac940ad65011",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::unlockSnapshot、android::Parcel::Parcel、__android_log_print、flush_and_invalidate、free_va；使用字符串 \"[%s %d] No Mapping yet. \"；并访问全局量 DAT_0001dbfe"
     },
     {
       "address": "0x1acc4",
@@ -1760,9 +1775,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::BpVideoIn::establishCallback",
       "relative_path": "functions/0x1b216.c",
-      "sha256": "ac6e2153bc1a0a3697966e7d0be394e49bbb668d83c9c8f9f3bb0cc90fcbb08e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ccd89611d8eab2a9359a9aa49656ce0e3b5107e1cb9d028314147d125406d56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::BpVideoIn::establishCallback、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1b2ac",
@@ -1781,9 +1797,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::IVideoIn::asInterface",
       "relative_path": "functions/0x1b2c8.c",
-      "sha256": "ea63dccc6c92944c7869f2a58d040829652181c56eefdcb8c04c272d7ff98514",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a7a1a63524dfea4110428494aea4a2bb33ce307619d3f56498c46b78a0ae850",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::IVideoIn::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1b390",
@@ -2112,9 +2129,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::IVideoInCallback::asInterface",
       "relative_path": "functions/0x1bd64.c",
-      "sha256": "0e0f0cef4e1f2294d595e4d339d0d2607ee44ef05891217d9fadcf508722f819",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1579d5141680d6fc10558a0eb5ca44f491f0bee856f97c2819401436b4948d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::IVideoInCallback::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1be94",
@@ -2193,9 +2211,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::releaseRALHandle",
       "relative_path": "functions/0x1bee4.c",
-      "sha256": "498993eb66dc2dde869faa206fae8ef98fe6742d733268bf07a523f9c1e6c7ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1af7a30e75ee7e9d1aeabf19f5903eab58db224e9918cf38be5969adcfadc84",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::releaseRALHandle、__android_log_print；使用字符串 \"VideoInImpl\"；返回处理结果"
     },
     {
       "address": "0x1bf14",
@@ -2224,9 +2243,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::readyToControlUILayer",
       "relative_path": "functions/0x1bf74.c",
-      "sha256": "0ca81aedd763953397de181a2ad6841cbbc4abbfdc3636d3ab72f4093f75cc7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52dc23b872a74aada7f238a980eb78d3e3cbab70e5f1e5f30b4e0128842e9ca3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::readyToControlUILayer、__android_log_print；使用字符串 \"VideoInImpl\"；返回处理结果"
     },
     {
       "address": "0x1bfa4",
@@ -2245,9 +2265,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::streamOn",
       "relative_path": "functions/0x1bfc0.c",
-      "sha256": "1100b913d90f5b9ebb81d58627c1b89b7eb709bca3183df5ec304195a0c433a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a3ce95ff3eadb3ac2059682a797e789b3a6f14ad392606fd8029dad39de9214",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::streamOn、IPC_FunctionCall、__android_log_print；使用字符串 \"[%s:%d] Video streaming on VPP is already tur…\"；并访问全局量 LAB_0001c010"
     },
     {
       "address": "0x1c084",
@@ -2256,9 +2277,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::streamOff",
       "relative_path": "functions/0x1c084.c",
-      "sha256": "c070c6beb57c4160bd91265e6867decfcde7c2afef13648f529f6ce57411c3cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef985664b7ce3244b78df15f6ff98d06fed1d91f443d8aa88fcaffc8bf9e7a1a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::streamOff、IPC_FunctionCall、__android_log_print；使用字符串 \"[%s:%d] Video streaming on VPP is already tur…\"；并访问全局量 LAB_0001c0d4"
     },
     {
       "address": "0x1c144",
@@ -2267,9 +2289,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::selectChannel",
       "relative_path": "functions/0x1c144.c",
-      "sha256": "84132fdc001ebd9dc8e8f3e83ab8fbc7b957ce507b4c077dc7a63c4fc6d42ff5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5caf00a5bda318c99a64cf7bf367576fdbf20cb9334d731ee9a8ff8d742cb90a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::selectChannel、__android_log_print、IPC_FunctionCall；使用字符串 \"VideoInImpl\"；根据条件分支处理"
     },
     {
       "address": "0x1c1dc",
@@ -2318,9 +2341,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::unlockSnapshot",
       "relative_path": "functions/0x1c35c.c",
-      "sha256": "2103a44857bdc97cf6211057bd431946a3468f5f4138c6808ea552742a75f5f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96decd21c9d9dfdef8c2867fbc2ffc207afde57bfd3c51f27aa929c763ba519b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::unlockSnapshot、IPC_FunctionCall、__android_log_print；使用字符串 \"VideoInImpl\"；根据条件分支处理"
     },
     {
       "address": "0x1c3b0",
@@ -2389,9 +2413,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::reverseOffToFront",
       "relative_path": "functions/0x1c5c8.c",
-      "sha256": "a1a50a137917202f5733d85e0ff3d22b18b7685e55c5bae168abbaf64420d192",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f6b7f3432d53cbdbb86fb72dd0d495c200cbb3dc0cc54eabed7391073088b05",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::reverseOffToFront、IPC_FunctionCall、__android_log_print；使用字符串 \"VideoInImpl\"；根据条件分支处理"
     },
     {
       "address": "0x1c620",
@@ -2430,9 +2455,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::forceTurnOffFront",
       "relative_path": "functions/0x1c73c.c",
-      "sha256": "33dc5e82c2991892f3cbb9c3ef2b30dc131c989e2642cb169134c0bb9c4727d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b549d41052a0cd13abbbb234bab70bccd00a19e00f1ebf1c6b947ebb29a898bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::forceTurnOffFront、IPC_FunctionCall、__android_log_print；使用字符串 \"VideoInImpl\"；根据条件分支处理"
     },
     {
       "address": "0x1c790",
@@ -2471,9 +2497,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::takeSnapshot",
       "relative_path": "functions/0x1c864.c",
-      "sha256": "d3411232635e52e32f6c4afcbbe5b317496e990ca451a7e7d0abfd3b70a2ac42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2167116f630d14f04cca72a22e35a1ed87512791a1ad91cd19445dae049b495",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::takeSnapshot、__android_log_print、IPC_FunctionCall；使用字符串 \"VideoInImpl\"；根据条件分支处理"
     },
     {
       "address": "0x1c90c",
@@ -2502,9 +2529,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::InstantReverseCallbackThread::threadLoop",
       "relative_path": "functions/0x1ca24.c",
-      "sha256": "9226d3bb0dec2f6a5136b5c2cfab8871243cc603cd6e5a0bf025a26a1d39bad3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "440a79724bb99cf578dd28416da506d1822c1e96f803de0cae7ee6b38d962be0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::InstantReverseCallbackThread::threadLoop、__android_log_print；使用字符串 \"VideoInImpl\"；并访问全局量 DAT_00031218"
     },
     {
       "address": "0x1ca5c",
@@ -2522,9 +2550,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ca6e.c",
-      "sha256": "811532b3355dc40d159c04adcb89b76bb576f4815399ec5d1460b9a2fbd5cc9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d53abd0dfb63a4a773f26fc57f136d4acf8f54797b3b4bd1a3479eca08af5c5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::incStrong、android::RefBase::decStrong；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1ca9c",
@@ -2743,9 +2772,10 @@
       "mode": "Thumb",
       "qualified_name": "videoin::VideoIn::establishCallback",
       "relative_path": "functions/0x1ceec.c",
-      "sha256": "3d0f84b17a6086c22ff3e1622385a4aa453ee41c77d2bf6e2c6bd58559705853",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "928198f2b7b5e015fb458ab1d5e6024f01b1bd027db26dd0c229355eaee0447c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 videoin::VideoIn::establishCallback、android::RefBase::incStrong、CallbackManager::addClient、sp、__android_log_print；使用字符串 \"VideoInImpl\"；根据条件分支处理"
     },
     {
       "address": "0x1cfe4",
@@ -2874,9 +2904,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,android::sp<android::IInterface>>,std::_Select1st<std::pair<int_const,android::sp<android::IInterface>>>,std::less<int>,std::allocator<std::pair<int_const,android::sp<android::IInterface>>>>::_M_erase",
       "relative_path": "functions/0x1d270.c",
-      "sha256": "b66453e52828714c1ccf0250d9d8de52a24812a9d1600fb8198df51c31cc865a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "648cea6c75c28a23802c0142a4aec67cf4b31f821216c7a27805a6f1f972380f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1d296",
@@ -2885,9 +2916,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,int>,std::_Select1st<std::pair<int_const,int>>,std::less<int>,std::allocator<std::pair<int_const,int>>>::_M_erase",
       "relative_path": "functions/0x1d296.c",
-      "sha256": "6e9678d2ec3d96592b5a25db63194caa93d449111ebec4e0d53bf42f50831ebd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54adade67b3bfe6fe3c2de3cd68c8e1ff3c007e5d9a65525a3c01dc904677ae4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1d2b4",
@@ -2896,9 +2928,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::pair<int,android::sp<android::IInterface>>,std::pair<int,android::sp<android::IInterface>>,std::_Identity<std::pair<int,android::sp<android::IInterface>>>,std::less<std::pair<int,android::sp<android::IInterface>>>,std::allocator<std::pair<int,android::sp<android::IInterface>>>>::_M_erase",
       "relative_path": "functions/0x1d2b4.c",
-      "sha256": "95913221bace19e5d05af0ac2b19f7f51e5db78607ebe3a6f220451301972682",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3cf62a1ea8ac723af10a327777229020852bc245f49ff7c4ab809d3b57f4f9d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sp、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1d2da",
@@ -2916,9 +2949,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d2e8.c",
-      "sha256": "36d8b5973a8de3648aee479cca637b7a549bde32801d0a6e6cfd54802c18c650",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dab08381db9ada2a064dc650c5f186bbe1c7a54153011020d3abeb400918925c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、_M_erase、videoin::VideoIn::findCallbackHandlers、std::_Rb_tree_increment、FUN_0001ca6e；使用字符串 \"VideoInImpl\"；并访问全局量 DAT_0003121c"
     },
     {
       "address": "0x1d460",
@@ -2926,9 +2960,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d460.c",
-      "sha256": "935b76c51addc32f0a4f0996077dc215ecccfb40102d801acc83c8cf60ee7976",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbf1c17e1ef8a27e89285a822d174cc47b854ef0f2e63dd16cc7df9f6b494969",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、_M_erase、videoin::VideoIn::findCallbackHandlers、std::_Rb_tree_increment、FUN_0001ca6e；使用字符串 \"VideoInImpl\"；并访问全局量 DAT_0003121c"
     },
     {
       "address": "0x1d5e4",
@@ -2937,9 +2972,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_M_erase",
       "relative_path": "functions/0x1d5e4.c",
-      "sha256": "294da6de7ea193fa6e1241397a25112fa37d77042679129d4d1d2571b7f6df38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c11e0877784bd33e3e685e96485fe998fca0af51c975c0d9796cf68ba9f99eb4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1d602",
@@ -2948,9 +2984,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>,std::_Select1st<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>,std::less<int>,std::allocator<std::pair<int_const,std::set<int,std::less<int>,std::allocator<int>>>>>::_M_erase",
       "relative_path": "functions/0x1d602.c",
-      "sha256": "5ed2b38680f3e25abaf19b21bff5714a07b91e0cd161a00bcd06bfe081ba9dcb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd2126fb1bf4c9a5d0d001f75d4a3bbddd6be6f7937294692c17494d87c5ce7e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1d738",

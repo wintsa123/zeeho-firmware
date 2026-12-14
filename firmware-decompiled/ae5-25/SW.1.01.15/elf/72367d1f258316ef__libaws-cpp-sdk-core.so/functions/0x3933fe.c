@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock 的调用。
+// 功能：Semaphore::WaitOne：在互斥锁下等待计数大于 0，取得后递减并返回。
 // 名称：WaitOne
 // 地址：0x3933fe
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__kmalloc 的调用。
+// 功能：实现 cfg80211_inform_bss_frame_data：处理相关业务逻辑；调用 memset、warn_slowpath_null、FUN_000162e8、__kmalloc、memcpy，使用字符串 "net/wireless/scan.c"，并访问全局量 LAB_00016c86，根据条件分支处理。
 // 名称：cfg80211_inform_bss_frame_data
 // 地址：0x16b64
 // 组件：cfg80211.ko

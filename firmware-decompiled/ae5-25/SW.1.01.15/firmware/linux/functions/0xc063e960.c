@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_class_hash_alloc 的调用。
+// 功能：初始化 qdisc 类散列表：分配 4 个桶的初始表并清零计数，设置大小 4、掩码 3、元素数 0；分配失败返回 -ENOMEM。
 // 名称：qdisc_class_hash_init
 // 地址：0xc063e960
 // 组件：Linux

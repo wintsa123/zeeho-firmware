@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug::maybeSpace 的调用。
+// 功能：QDebug 输出 QList<QByteArray>：以 (a, b, ...) 格式打印字节数组列表。
 // 名称：operator<<
 // 地址：0x84dd8
 // 组件：libsetupviews.so.1.0.0

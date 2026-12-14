@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error 的调用。
+// 功能：实现 _gfortran_count_2_l：检查条件或比较数据并返回判断结果；调用 FUN_000229a8、_gfortran_runtime_error、FUN_00023b80，使用字符串 "rank of return array incorrect in COUNT intri…"，并访问全局量 LAB_00025e14，根据条件分支处理。
 // 名称：_gfortran_count_2_l
 // 地址：0x25d48
 // 组件：libgfortran.so.5.0.0

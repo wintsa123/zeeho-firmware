@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_alloc_etherdev、rtw_os_ndev_free 的调用。
+// 功能：实现 rtw_init_netdev：初始化、分配或创建对象并建立所需关联；调用 rtw_alloc_etherdev、rtw_os_ndev_free、rtw_alloc_etherdev_with_old_priv，操作全局量 PTR_rtw_ndev_init_0011c1c0，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_init_netdev
 // 地址：0x6abca
 // 组件：8821cs.ko

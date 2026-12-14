@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、mmiocpy 的调用。
+// 功能：向 seq_file 输出无符号十进制数：先写前缀字符串，再对个位数走快速分支，否则调用 num_to_str 按指定进制转换输出，空间不足时置满 count
 // 名称：seq_put_decimal_ull
 // 地址：0xc04a8804
 // 组件：Linux

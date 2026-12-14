@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Model::GetObjectRequest::GetObjectRequest、function 的调用。
+// 功能：实现 GetObjectAsync：查询、读取或获取所需数据；调用 Aws::S3::S3Client::GetObjectAsync、Model::GetObjectRequest::GetObjectRequest、function、shared_ptr、FUN_0028d8de，返回处理结果。
 // 名称：GetObjectAsync
 // 地址：0x255f9e
 // 组件：libaws-cpp-sdk-s3.so

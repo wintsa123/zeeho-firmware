@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：获取 cgroup 引用：检查 cgroup/css 状态，异常时发出告警，再以原子或受保护方式递增 css 引用计数。
 // 名称：cgroup_get
 // 地址：0xc045756c
 // 组件：Linux

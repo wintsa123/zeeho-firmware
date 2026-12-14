@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAction::setEnabled、SUB41 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_418e1720、FUN_418e163e、FUN_418e1628、QAction::setEnabled，操作全局量 LAB_418e1100，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418e10cc
 // 地址：0x418e10cc
 // 组件：libQt5Widgets.so.5.3.2

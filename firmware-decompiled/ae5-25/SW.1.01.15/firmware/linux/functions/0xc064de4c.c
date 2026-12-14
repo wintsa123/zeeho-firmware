@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、mutex_lock 的调用。
+// 功能：注册 xt 表：kmemdup 复制 0x40 字节表模板，持协议族 xt 锁检查重名，分配命名空间表项并调用 xt_replace_table 安装初始规则，失败释放并返回错误指针。
 // 名称：xt_register_table
 // 地址：0xc064de4c
 // 组件：Linux

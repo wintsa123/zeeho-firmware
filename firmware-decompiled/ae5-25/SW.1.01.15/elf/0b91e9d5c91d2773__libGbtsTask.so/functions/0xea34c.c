@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、spp_update_disconnectind_except 的调用。
+// 功能：实现 CsrPanicCb：处理异常、断言或终止执行流程；调用 ap_is_log_enable、get_log_level、__android_log_print、s、spp_update_disconnectind_except，使用字符串 "PANIC: %s (tech %hhu, reason %hu) "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrPanicCb
 // 地址：0xea34c
 // 组件：libGbtsTask.so

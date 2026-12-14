@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/ioports 与 /proc/iomem，供用户查看 I/O 端口与物理内存资源树。
 // 名称：ioresources_init
 // 地址：0xc07e26b2
 // 组件：Linux

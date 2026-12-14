@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、compact 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 QJsonObject::remove、FUN_4158ef62、detach、FUN_4158eec4、compact，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：remove
 // 地址：0x415902f4
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00133604。
+// 功能：实现 getXToken[abi:cxx11]：查询、读取或获取所需数据；调用 CarbitECSDK::NetworkOTA::getXToken_abi_cxx11_、FUN_00133604，返回处理结果。
 // 名称：getXToken[abi:cxx11]
 // 地址：0x13383c
 // 组件：libECSDK.so

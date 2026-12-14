@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ifnum_to_if、_test_and_clear_bit 的调用。
+// 功能：usbfs 释放已占用的接口：校验接口号，清占用位图并调用 usb_driver_release_interface。
 // 名称：releaseintf
 // 地址：0xc05c7308
 // 组件：Linux

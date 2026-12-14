@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把秒级浮点时长转换为整秒长整型时长，返回转换后的 duration 对象。
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,double,std::ratio<1ll,1ll>>
 // 地址：0x3b0da4
 // 组件：libaws-cpp-sdk-core.so

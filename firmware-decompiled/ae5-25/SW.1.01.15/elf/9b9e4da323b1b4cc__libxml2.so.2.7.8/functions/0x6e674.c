@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHasNsProp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlHasNsProp，使用字符串 "http://www.w3.org/XML/1998/namespace"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0006e674
 // 地址：0x6e674
 // 组件：libxml2.so.2.7.8

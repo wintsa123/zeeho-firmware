@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、SpLockButton::isDown 的调用。
+// 功能：SetupNcmTest::clickedNcmOn：记录按钮点击日志并读取 SpLockButton::isDown 输出 ncmon/ncmoff 状态日志。
 // 名称：clickedNcmOn
 // 地址：0x9f084
 // 组件：libsetupviews.so.1.0.0

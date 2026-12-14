@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real、strdup 的调用。
+// 功能：实现 debugserver_client_send_command：设置、写入或发送数据；调用 debug_info_real、strdup、string_concat、free、command_arguments，使用字符串 "debugserver_client_send_command"，并访问全局量 DAT_000285db，根据条件分支处理。
 // 名称：debugserver_client_send_command
 // 地址：0x22c84
 // 组件：libimobiledevice.so

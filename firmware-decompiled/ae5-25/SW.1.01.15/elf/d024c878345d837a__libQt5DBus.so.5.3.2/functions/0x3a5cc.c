@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusError::QDBusError、QDBusError::isValid 的调用。
+// 功能：实现 qDBusReplyFill：处理相关业务逻辑；调用 QDBusError::QDBusError、FUN_00022f08、QDBusError::isValid、std::swap<QVariant::Private>、QVariant::~QVariant，使用字符串 "no signature"，并访问全局量 LAB_0003a78c，根据条件分支处理。
 // 名称：qDBusReplyFill
 // 地址：0x3a5cc
 // 组件：libQt5DBus.so.5.3.2

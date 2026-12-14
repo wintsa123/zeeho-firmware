@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、shared_from_this 的调用。
+// 功能：增加 RefCounted 引用计数：加锁、shared_from_this 取得自身 shared_ptr 并保存到内部 weak/self 引用，解锁。
 // 名称：AcquireRef
 // 地址：0x3ff99c
 // 组件：libaws-cpp-sdk-core.so

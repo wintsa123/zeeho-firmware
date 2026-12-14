@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、TestResult::RecordProperty 的调用。
+// 功能：根据当前是否在运行测试，将 TestProperty 记录到当前测试结果、当前套件结果或 ad-hoc 结果。
 // 名称：RecordProperty
 // 地址：0xb495e
 // 组件：libtesting-resources.so

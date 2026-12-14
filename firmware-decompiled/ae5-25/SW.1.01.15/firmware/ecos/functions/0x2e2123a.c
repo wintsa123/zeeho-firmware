@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e662d6、FUN_ram_02e20486、FUN_ram_02e46ab6、FUN_ram_02d1a5dc，使用字符串 "Error! %s failed due to NULL ts-demux instanc…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02e2123a
 // 地址：0x2e2123a
 // 组件：eCos

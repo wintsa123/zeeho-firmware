@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtobool、lock_device_hotplug_sysfs 的调用。
+// 功能：sysfs online 属性写入：解析 0/1 后持有 hotplug 锁调用 device_offline/device_online。
 // 名称：online_store
 // 地址：0xc05844d0
 // 组件：Linux

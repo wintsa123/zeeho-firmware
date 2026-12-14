@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __divsi3、input_event 的调用。
+// 功能：把 HID usage 事件翻译成 input_event：覆盖普通 usage 映射、电池电量、音量/静音、功能键及重复计数的特殊处理。
 // 名称：hidinput_hid_event
 // 地址：0xc060b4a0
 // 组件：Linux

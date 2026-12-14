@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0036efcc 是否为空。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、fflush、fclose、std::__throw_length_error、std::__cxx11::string::_M_append，使用字符串 "basic_string::append"，并访问全局量 DAT_0036eff0，根据条件分支处理。
 // 名称：FUN_00184124
 // 地址：0x184124
 // 组件：libECSDK.so

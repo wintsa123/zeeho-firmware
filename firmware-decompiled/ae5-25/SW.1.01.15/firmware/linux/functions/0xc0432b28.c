@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 pid 查找进程时的 pid 为 0 分支：从当前线程栈的 thread_info 读取 task 指针并返回，作为查找结果。
 // 名称：find_process_by_pid.part.0
 // 地址：0xc0432b28
 // 组件：Linux

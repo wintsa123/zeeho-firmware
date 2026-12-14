@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtk_get_patch_entry、bw_debug 的调用。
+// 功能：实现 rtk_get_v1_final_fw：查询、读取或获取所需数据；调用 rtk_get_patch_entry、bw_debug、malloc、__errno_location、memcpy，使用字符串 "total_len = 0x%x"，根据条件分支处理，读写参数对象字段。
 // 名称：rtk_get_v1_final_fw
 // 地址：0x187c4
 // 组件：librtkvnd.so

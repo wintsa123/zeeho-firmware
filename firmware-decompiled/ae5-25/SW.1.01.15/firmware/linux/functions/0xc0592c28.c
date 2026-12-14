@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zcomp_strm_free、warn_slowpath_null 的调用。
+// 功能：zcomp 的 CPU 热插拔回调：CPU 下线时释放该 CPU 的压缩流，上线时分配 crypto tfm 与页面并挂入。
 // 名称：__zcomp_cpu_notifier.constprop.0
 // 地址：0xc0592c28
 // 组件：Linux

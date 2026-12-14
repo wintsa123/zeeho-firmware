@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、逐字节比较两段内存的操作。
+// 功能：实现 xmlDictLookup：查询、读取或获取所需数据；调用 strlen、FUN_000b5af8、FUN_000b5acc、FUN_000c3b0c、memcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlDictLookup
 // 地址：0xb610c
 // 组件：libxml2.so.2.9.4

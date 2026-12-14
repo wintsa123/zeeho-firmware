@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的分配路径（usb_alloc_dev），调用 kmem_cache_alloc、usb_get_hcd、device_initialize。
+// 功能：分配并初始化 usb_device：分配结构、初始化 device、设置父子关系与总线编号/设备名、分配端点并取得 HCD 引用。
 // 名称：usb_alloc_dev
 // 地址：0xc05b8dfc
 // 组件：Linux

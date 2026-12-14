@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dmem_load_page、HintPreloadData 的调用。
+// 功能：frontswap load 回调：用 offset/page 调用 dmem_load_page 读取页数据，成功递增 load 计数
 // 名称：gcma_frontswap_load
 // 地址：0xc048fd34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_hash_iter_begin 的调用。
+// 功能：收集加载器哈希表中所有标记为推荐（recommended）的平台信息，组成 array_list 返回。
 // 名称：aws_s3_get_recommended_platforms
 // 地址：0x406f84
 // 组件：libaws-cpp-sdk-core.so

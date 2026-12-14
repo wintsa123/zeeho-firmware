@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_echo_state 的调用。
+// 功能：读取 AEC 残留回声状态：实例就绪时查询核心回声状态并写入输出指针。
 // 名称：WebRtcAec_get_echo_status
 // 地址：0x7f8fc
 // 组件：libbt-ipc.so

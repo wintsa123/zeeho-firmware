@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：按块设备查找超级块：遍历全局链表匹配 s_bdev，down_read 后检查 SB_ACTIVE 与 dying 状态，成功返回持引用超级块，失败重试
 // 名称：get_super.part.0
 // 地址：0xc049434c
 // 组件：Linux

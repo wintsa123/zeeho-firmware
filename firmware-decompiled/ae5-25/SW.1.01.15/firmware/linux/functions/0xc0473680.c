@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、shmem_getpage_gfp_constprop_0 的调用。
+// 功能：按 mapping 读取 shmem 页：校验 mapping 类型后调用 shmem_getpage_gfp 并解锁返回页。
 // 名称：shmem_read_mapping_page_gfp
 // 地址：0xc0473680
 // 组件：Linux

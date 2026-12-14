@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、std::condition_variable::notify_all 的调用。
+// 功能：Semaphore::ReleaseAll：将信号量计数置为等待上限并 notify_all 唤醒全部等待线程。
 // 名称：ReleaseAll
 // 地址：0x39353e
 // 组件：libaws-cpp-sdk-core.so

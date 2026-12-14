@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_wake_function 的调用。
+// 功能：poll 唤醒回调：若唤醒 key 匹配，则构造默认唤醒函数并调用 default_wake_function 唤醒等待的进程，同时把 poll_wqueues 的 triggered 标记置位。
 // 名称：pollwake
 // 地址：0xc049e5f0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、d2i_PBE2PARAM 的调用。
+// 功能：实现 PKCS5_v2_PBE_keyivgen：处理相关业务逻辑；调用 ERR_put_error、d2i_PBE2PARAM、OBJ_obj2nid、OBJ_nid2sn、EVP_get_cipherbyname，使用字符串 "p5_crpt2.c"，根据条件分支处理。
 // 名称：PKCS5_v2_PBE_keyivgen
 // 地址：0x1d5088
 // 组件：libECSDK.so

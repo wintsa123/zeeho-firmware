@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_execute_req_flags、sdev_prefix_printk 的调用。
+// 功能：向设备发送持久预留（PR）命令：构造带 SA 与 scope/type 的 CDB，调用 scsi_execute_req_flags 执行，失败时打印 PR command failed 并在需要时打印 sense 头。
 // 名称：sd_pr_command
 // 地址：0xc05a04e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_npages、fuse_get_req 的调用。
+// 功能：FUSE 直接 IO 传输引擎：按读写方向构造请求，锁定用户页并发送 FUSE_READ/WRITE，处理部分完成、同步/异步模式及 nowrite 区间保护，最终释放请求和页。
 // 名称：fuse_direct_io
 // 地址：0xc04e5874
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、css_next_descendant_pre 的调用。
+// 功能：递归汇总 blkcg 子树的 rwstat：遍历 css 后代查找 blkg，将各字段累加到输出数组并返回指针。
 // 名称：blkg_rwstat_recursive_sum
 // 地址：0xc052a03c
 // 组件：Linux

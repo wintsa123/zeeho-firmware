@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64 的调用。
+// 功能：实现 SerializeUnknownFields：转换、编码或序列化数据；调用 google::protobuf::internal::WireFormat::SerializeUnknownFields、io::CodedOutputStream::WriteVarint32、io::CodedOutputStream::WriteVarint64、io::CodedOutputStream::WriteLittleEndian32、io::CodedOutputStream::WriteLittleEn…
 // 名称：SerializeUnknownFields
 // 地址：0x91f40
 // 组件：libprotobuf.so.8.0.0

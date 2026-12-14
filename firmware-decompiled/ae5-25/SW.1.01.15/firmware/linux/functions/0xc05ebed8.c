@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：计算 I2C 适配器在 mux 树中的深度：沿 parent 链逐级向上统计经过的 I2C 适配器数量，超过 7 层时通过 warn_slowpath_fmt 报告深度超过 lockdep 子类限制。
 // 名称：i2c_adapter_depth
 // 地址：0xc05ebed8
 // 组件：Linux

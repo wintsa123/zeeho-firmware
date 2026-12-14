@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 asn1_get_choice_selector、asn1_get_field_ptr 的调用。
+// 功能：实现 ASN1_item_ex_i2d：处理相关业务逻辑；调用 FUN_001da280、FUN_001da688、asn1_get_choice_selector、asn1_get_field_ptr、asn1_enc_restore，操作全局量 LAB_001da542、LAB_001da3c2，按多分支选择处理路径，包含循环遍历。
 // 名称：ASN1_item_ex_i2d
 // 地址：0x1da34c
 // 组件：libECSDK.so

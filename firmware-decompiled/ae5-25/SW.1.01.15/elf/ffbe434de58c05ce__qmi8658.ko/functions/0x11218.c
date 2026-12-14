@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kmem_cache_alloc 的调用。
+// 功能：实现 qmi8658_i2c_probe：处理相关业务逻辑；调用 printk、kmem_cache_alloc、qmi8658_set_layout、__mutex_init、FUN_00010702，使用字符串 "qmi8658%s L%d %s: start "，并访问全局量 DAT_0001337c，根据条件分支处理。
 // 名称：qmi8658_i2c_probe
 // 地址：0x11218
 // 组件：qmi8658.ko

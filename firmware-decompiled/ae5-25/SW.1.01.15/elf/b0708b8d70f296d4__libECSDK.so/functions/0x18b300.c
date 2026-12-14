@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TokenPos::FindAttrib 的调用。
+// 功能：实现 GetAttribName[abi:cxx11]：查询、读取或获取所需数据；调用 ECSDK_MARKUP::CMarkup::GetAttribName_abi_cxx11_、FUN_00188f14、TokenPos::FindAttrib，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：GetAttribName[abi:cxx11]
 // 地址：0x18b300
 // 组件：libECSDK.so

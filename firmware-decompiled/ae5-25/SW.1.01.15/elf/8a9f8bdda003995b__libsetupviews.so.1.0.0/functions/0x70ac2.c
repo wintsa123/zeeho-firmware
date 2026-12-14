@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::UIManager::getDeskTopRect、spappframework::UIManager::getUIHerarchy 的调用。
+// 功能：creatBongiovi：以 UIManager 桌面矩形和 UI 层级(1) 构造并返回 SetupBongiovi 页面对象。
 // 名称：creatBongiovi
 // 地址：0x70ac2
 // 组件：libsetupviews.so.1.0.0

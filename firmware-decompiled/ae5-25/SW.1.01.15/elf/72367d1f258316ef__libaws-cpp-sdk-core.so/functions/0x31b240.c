@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 cJSON_AS4CPP_ParseWithLengthOpts。
+// 功能：跳过 JSON 文本中的空白控制字符并前移解析偏移，到达结尾时回退一位
 // 名称：FUN_0031b240
 // 地址：0x31b240
 // 组件：libaws-cpp-sdk-core.so

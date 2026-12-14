@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message 对单个 char 的左值输出重载，把该字符写入内部 stringstream。
 // 名称：operator<<
 // 地址：0xbfaec
 // 组件：libtesting-resources.so

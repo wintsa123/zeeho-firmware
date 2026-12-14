@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、FT_Get_PS_Font_Info 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 QFontEngineFT::init、FT_Get_PS_Font_Info、QString::indexOf、FUN_0001b538、lockFace，使用字符串 "symbol"，根据条件分支处理，包含循环遍历。
 // 名称：init
 // 地址：0x1c04c
 // 组件：libqoffscreen.so

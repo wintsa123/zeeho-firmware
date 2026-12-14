@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的解析路径（yaffs_parse_options），调用 __memzero。
+// 功能：解析 YAFFS 挂载选项字符串：按逗号切分 token，识别 inband-tags、tags-ecc-on/off、lazy-loading-on/off、disable-summary 等选项并写入 yaffs_options 结构，未知项返回错误。
 // 名称：yaffs_parse_options
 // 地址：0xc04fadb8
 // 组件：Linux

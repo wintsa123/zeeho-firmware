@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的释放路径（irq_domain_free_irqs_top），调用 irq_set_handler_data、__irq_set_handler、irq_domain_free_irqs_common。
+// 功能：顶层 domain 释放 IRQ 时清理 handler 数据与类型并转交通用释放
 // 名称：irq_domain_free_irqs_top
 // 地址：0xc0441f68
 // 组件：Linux

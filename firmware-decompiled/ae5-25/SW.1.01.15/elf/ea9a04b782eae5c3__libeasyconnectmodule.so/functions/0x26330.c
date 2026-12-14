@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModule::customEvent：处理 UserType 的 SysEvent；事件码 13 取参数 toBool 调 Activate_EasyConnctctrl 切换投屏模式，事件码 14 取参数 toInt，0 调 closeWifiEcService 关闭服务、非 0 调 openWifiEcService 开启服务（需 getActiveState > -3）。
 // 名称：customEvent
 // 地址：0x26330
 // 组件：libeasyconnectmodule.so

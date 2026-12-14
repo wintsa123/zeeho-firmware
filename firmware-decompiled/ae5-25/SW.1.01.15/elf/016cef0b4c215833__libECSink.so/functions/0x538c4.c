@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_buffer_size、_M_get_Tp_allocator 的调用。
+// 功能：实现 _M_destroy_data_aux：清理、释放相关资源或注销对象；调用 _S_buffer_size、_M_get_Tp_allocator、_Destroy<std::shared_ptr<OALWorkItem>*,std::shared_ptr<OALWorkItem>>，根据条件分支处理，包含循环遍历。
 // 名称：_M_destroy_data_aux
 // 地址：0x538c4
 // 组件：libECSink.so

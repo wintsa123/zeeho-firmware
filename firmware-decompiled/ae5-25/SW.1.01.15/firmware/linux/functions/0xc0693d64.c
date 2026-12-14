@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_user_state_lookup_constprop_0、xfrm_state_delete 的调用。
+// 功能：处理删除 SA 请求：查找状态、删除并通知 KM，释放引用。
 // 名称：xfrm_del_sa
 // 地址：0xc0693d64
 // 组件：Linux

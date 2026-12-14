@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_pipe_flags、fd_install 的调用。
+// 功能：创建管道并把两端文件安装到 fd 表：调用 __do_pipe_flags 取得 fd 后通过 fd_install 分别安装读写端，失败返回其错误码。
 // 名称：do_pipe_flags
 // 地址：0xc049832c
 // 组件：Linux

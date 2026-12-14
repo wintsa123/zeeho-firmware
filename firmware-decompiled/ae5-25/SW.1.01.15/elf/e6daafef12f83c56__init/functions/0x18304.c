@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、socket 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、memset、FUN_00017bd8、socket、connect，使用字符串 "/dev/socket/property_service"，并访问全局量 LAB_000183a0，根据条件分支处理。
 // 名称：FUN_00018304
 // 地址：0x18304
 // 组件：init

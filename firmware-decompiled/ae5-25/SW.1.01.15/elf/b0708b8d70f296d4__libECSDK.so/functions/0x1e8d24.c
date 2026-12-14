@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 X509_VERIFY_PARAM_set_purpose：检查条件或比较数据并返回判断结果；操作全局量 LAB_000e447c，返回处理结果。
 // 名称：X509_VERIFY_PARAM_set_purpose
 // 地址：0x1e8d24
 // 组件：libECSDK.so

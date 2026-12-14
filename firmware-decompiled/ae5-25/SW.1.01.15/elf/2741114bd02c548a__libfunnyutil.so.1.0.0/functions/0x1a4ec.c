@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QMutex::unlock 的调用。
+// 功能：实现 listUnlock：执行同步、等待或加解锁操作；调用 QFunnyPlayerSessionPrivate::listUnlock、QMessageLogger::debug、s、QMutex::unlock，使用字符串 "qfunnyplayersession.cpp"，返回处理结果。
 // 名称：listUnlock
 // 地址：0x1a4ec
 // 组件：libfunnyutil.so.1.0.0

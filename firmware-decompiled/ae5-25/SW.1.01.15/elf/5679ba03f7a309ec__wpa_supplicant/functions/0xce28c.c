@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存、移动可重叠的内存区间的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000257a0、FUN_000c9d28、FUN_000c9cf4、FUN_000cbd4c、FUN_00020a34，使用字符串 "BSS/SSID entry for association not valid anym…"，并访问全局量 LAB_000cae44_1，根据条件分支处理。
 // 名称：FUN_000ce28c
 // 地址：0xce28c
 // 组件：wpa_supplicant

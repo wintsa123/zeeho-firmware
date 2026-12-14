@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 list_lru 删除对象：定位 node 加锁，若 item 非空则 list_del_init 并递减 nr_items，链表为空时清 active 标记，返回是否删除。
 // 名称：list_lru_del
 // 地址：0xc0478c88
 // 组件：Linux

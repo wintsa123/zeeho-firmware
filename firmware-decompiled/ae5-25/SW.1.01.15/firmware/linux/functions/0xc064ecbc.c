@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits 的调用。
+// 功能：ECN 匹配的 TCP 辅助函数：从 skb 网络头偏移读取 20 字节 TCP 头，按配置检查 ECE/CWR 标志与 flags 组合（含取反）返回 1/0，失败返回 0。
 // 名称：match_tcp
 // 地址：0xc064ecbc
 // 组件：Linux

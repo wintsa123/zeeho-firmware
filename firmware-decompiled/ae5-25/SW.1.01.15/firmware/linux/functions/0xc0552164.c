@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的轮询路径（tty_poll），调用 tty_paranoia_check、tty_ldisc_ref_wait、tty_ldisc_deref。
+// 功能：tty 文件 poll：paranoia 校验后取 ldisc 引用调用 ldisc->ops->poll，无 ldisc 时返回 0x15d（可读写且挂断/错误）默认掩码
 // 名称：tty_poll
 // 地址：0xc0552164
 // 组件：Linux

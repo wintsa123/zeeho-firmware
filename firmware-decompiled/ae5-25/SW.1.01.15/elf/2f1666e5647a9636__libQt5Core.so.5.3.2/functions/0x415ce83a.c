@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::indexOf、QString::left 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::indexOf、QString::left、FUN_414dabe4、FUN_414f8bc8、FUN_414d7bdc，使用字符串 "inode"，并访问全局量 DAT_416f9388，根据条件分支处理。
 // 名称：FUN_415ce83a
 // 地址：0x415ce83a
 // 组件：libQt5Core.so.5.3.2

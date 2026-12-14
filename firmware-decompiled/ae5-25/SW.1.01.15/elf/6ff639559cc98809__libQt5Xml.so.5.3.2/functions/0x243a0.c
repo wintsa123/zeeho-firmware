@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002a2ee、FUN_0002a35c。
+// 功能：实现 pushContext：设置、写入或发送数据；调用 QXmlNamespaceSupport::pushContext、FUN_0002a2ee、FUN_0002a35c、FUN_0002a0e6，操作全局量 LAB_0002a47e，根据条件分支处理，读写参数对象字段。
 // 名称：pushContext
 // 地址：0x243a0
 // 组件：libQt5Xml.so.5.3.2

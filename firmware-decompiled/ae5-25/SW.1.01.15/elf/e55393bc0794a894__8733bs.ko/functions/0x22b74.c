@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memcmp 的调用。
+// 功能：实现 rtw_set_802_11_ssid：设置、写入或发送数据；调用 printk、_rtw_memcmp、rtw_is_same_ibss、rtw_disassoc_cmd、rtw_indicate_disconnect，使用字符串 "%s%sRTW: set ssid [%s] fw_state=0x%08x "，并访问全局量 LAB_00022d34，根据条件分支处理。
 // 名称：rtw_set_802_11_ssid
 // 地址：0x22b74
 // 组件：8733bs.ko

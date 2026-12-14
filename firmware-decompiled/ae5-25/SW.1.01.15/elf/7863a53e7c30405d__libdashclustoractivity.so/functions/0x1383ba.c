@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。
+// 功能：MotoSet::UpOperator：取当前行并按环绕上移一位（第 0 行时取模型总行数），随后循环按其跳过隐藏行逻辑递增计数，最后 SetSelectRow 选中目标行（反编译中 IsRowHidden 仅传控件参数，跳过判断可能失真）。
 // 名称：UpOperator
 // 地址：0x1383ba
 // 组件：libdashclustoractivity.so

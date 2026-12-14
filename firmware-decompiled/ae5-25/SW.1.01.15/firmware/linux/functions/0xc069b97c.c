@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_finish_output、__local_bh_enable_ip 的调用。
+// 功能：IPv6 输出入口：处理特例/组播/原始包后进入 ip6_finish_output，失败释放 skb。
 // 名称：ip6_output
 // 地址：0xc069b97c
 // 组件：Linux

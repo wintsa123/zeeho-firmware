@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ip_route_output_flow 的调用。
+// 功能：带metadata的隧道发送：解析外层地址族与dev，查路由并设置元数据，必要时pskb_expand_head后调用iptunnel_xmit，失败释放dst。
 // 名称：ip_md_tunnel_xmit
 // 地址：0xc0683d44
 // 组件：Linux

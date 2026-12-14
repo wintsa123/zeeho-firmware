@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::push_back 的调用。
+// 功能：向当前字符串连续 push_back 指定字符共 8 次，生成固定 8 字节的填充/占位字符串。
 // 名称：FUN_003739f4
 // 地址：0x3739f4
 // 组件：libaws-cpp-sdk-core.so

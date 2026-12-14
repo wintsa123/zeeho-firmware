@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::width、__aeabi_ldivmod 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 QImage::width、__aeabi_ldivmod、QImage::height、operator_new、FUN_41b730dc，根据条件分支处理，返回处理结果。
 // 名称：FUN_41b7326e
 // 地址：0x41b7326e
 // 组件：libQt5Gui.so.5.3.2

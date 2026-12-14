@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断当前挂载是否允许访问设备节点：若 mnt_flags 带 MNT_NODEV 或超级块置 SB_I_NODEV 则返回 0，否则返回 1，供 open 时拦截 nodev 挂载上的设备特殊文件。
 // 名称：may_open_dev
 // 地址：0xc049c54c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：实现 AddLengthDelimited[abi:cxx11]：检查条件或比较数据并返回判断结果；调用 google::protobuf::UnknownFieldSet::AddLengthDelimited_abi_cxx11_、operator_new、_M_realloc_insert<google::protobuf::UnknownField_const&>，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：AddLengthDelimited[abi:cxx11]
 // 地址：0x91ab4
 // 组件：libprotobuf.so.8.0.0

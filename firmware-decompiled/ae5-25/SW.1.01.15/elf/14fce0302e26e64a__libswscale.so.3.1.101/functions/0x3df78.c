@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_pix_fmt_name、av_log 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_get_pix_fmt_name、av_log、av_pix_fmt_desc_get、abort，使用字符串 "internal error %s -> %s converter "，并访问全局量 DAT_00045f10，按多分支选择处理路径。
 // 名称：FUN_0003df78
 // 地址：0x3df78
 // 组件：libswscale.so.3.1.101

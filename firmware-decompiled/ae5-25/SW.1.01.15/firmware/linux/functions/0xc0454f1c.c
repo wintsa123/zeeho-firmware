@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy、bsearch 的调用。
+// 功能：按序号遍历模块 kallsyms 符号，输出符号地址、类型、名称和模块名，并用 bsearch 校验地址是否精确匹配。
 // 名称：module_get_kallsym
 // 地址：0xc0454f1c
 // 组件：Linux

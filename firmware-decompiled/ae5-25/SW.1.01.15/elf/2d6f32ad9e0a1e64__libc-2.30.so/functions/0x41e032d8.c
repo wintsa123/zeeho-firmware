@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setrlimit、sysconf 的调用。
+// 功能：实现 ulimit：处理相关业务逻辑；调用 setrlimit、sysconf、coprocessor_movefromRt、getrlimit，使用字符串 "__rlimit_resource"，根据条件分支处理，返回处理结果。
 // 名称：ulimit
 // 地址：0x41e032d8
 // 组件：libc-2.30.so

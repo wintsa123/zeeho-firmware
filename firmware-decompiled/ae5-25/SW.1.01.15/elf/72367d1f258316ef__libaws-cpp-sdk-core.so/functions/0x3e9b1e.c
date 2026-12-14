@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_value_is_object、JsonView 的调用。
+// 功能：把 JsonView 当前节点视为 JSON 对象并返回子视图；节点为空或 aws_json_value_is_object 失败时返回空 JsonView。
 // 名称：AsObject
 // 地址：0x3e9b1e
 // 组件：libaws-cpp-sdk-core.so

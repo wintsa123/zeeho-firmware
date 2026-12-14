@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验 HTTP 字段值：空值视为有效；非空时首尾字符不得为 HTTP 空白，且所有字符都在合法字段值字符表中
 // 名称：aws_strutil_is_http_field_value
 // 地址：0x450c64
 // 组件：libaws-cpp-sdk-core.so

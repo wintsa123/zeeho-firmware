@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSkipBlankChars、xmlParserHandlePEReference 的调用。
+// 功能：实现 xmlParseEncodingDecl：解析输入并执行相应处理流程；调用 xmlSkipBlankChars、xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、FUN_00035ac8，使用字符串 "') { xmlNextChar(param_1); uVar5 = xm…"，并访问全局量 LAB_000384fe，根据条件分支处理。
 // 名称：xmlParseEncodingDecl
 // 地址：0x383ac
 // 组件：libxml2.so.2.9.4

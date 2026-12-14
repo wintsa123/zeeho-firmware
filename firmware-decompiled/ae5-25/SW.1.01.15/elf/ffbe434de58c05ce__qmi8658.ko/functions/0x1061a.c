@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：实现 qmi8658_unlocked_ioctl：处理相关业务逻辑；调用 printk、CARRY4，使用字符串 "qmi8658%s L%d %s: cmd %x "，根据条件分支处理，读写参数对象字段。
 // 名称：qmi8658_unlocked_ioctl
 // 地址：0x1061a
 // 组件：qmi8658.ko

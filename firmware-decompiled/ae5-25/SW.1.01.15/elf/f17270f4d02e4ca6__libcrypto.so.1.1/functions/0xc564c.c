@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_ECParameters、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 d2i_ECParameters、ERR_put_error、EC_KEY_free、EC_KEY_new、OBJ_obj2nid，使用字符串 "crypto/ec/ec_ameth.c"，并访问全局量 LAB_000c5684，根据条件分支处理。
 // 名称：FUN_000c564c
 // 地址：0xc564c
 // 组件：libcrypto.so.1.1

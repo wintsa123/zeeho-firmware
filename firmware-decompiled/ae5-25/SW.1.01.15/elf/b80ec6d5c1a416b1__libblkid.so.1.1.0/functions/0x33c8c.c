@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syscall、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00033c60、memset、syscall、__errno_location、__sched_cpufree，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00033c8c
 // 地址：0x33c8c
 // 组件：libblkid.so.1.1.0

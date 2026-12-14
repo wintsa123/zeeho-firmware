@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_create_dflt、rtnl_is_locked 的调用。
+// 功能：删除 HTB 类：检查类无子类/无引用，为叶子类补建默认 qdisc，qdisc_reset 并归还积压，摘除类哈希项、递减父类子节点计数，从活跃红黑树移除后用 htb_put/htb_destroy_class 释放。
 // 名称：htb_delete
 // 地址：0xc0643a30
 // 组件：Linux

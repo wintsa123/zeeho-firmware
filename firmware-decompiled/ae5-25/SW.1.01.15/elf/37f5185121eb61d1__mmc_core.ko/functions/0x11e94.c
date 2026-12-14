@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mmc_claim_host、mmc_release_host 的调用。
+// 功能：实现 mmc_rescan：处理相关业务逻辑；调用 __mmc_claim_host、mmc_release_host、disableIRQinterrupts、FUN_00010348、mmc_power_up，使用字符串 "use_spi_crc"，并访问全局量 DAT_0001a61c，根据条件分支处理。
 // 名称：mmc_rescan
 // 地址：0x11e94
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断当前内核线程是否被请求暂停：读取 kthread 数据的 KTHREAD_SHOULD_PARK 标志并返回。
 // 名称：kthread_should_park
 // 地址：0xc042f68c
 // 组件：Linux

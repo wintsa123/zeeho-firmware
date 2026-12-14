@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_rules_register、fib_default_rule_add 的调用。
+// 功能：为网络命名空间建立 IPv4 策略路由规则：注册 fib4 规则集并添加三条默认规则（优先级 0、0x7ffe、0x7fff），失败时注销规则集。
 // 名称：fib4_rules_init
 // 地址：0xc07f029c
 // 组件：Linux

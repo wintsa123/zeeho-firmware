@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_reset_rx_rate_distribution 的调用。
+// 功能：实现 phydm_init_debug_setting：输出日志或调试信息；调用 phydm_reset_rx_rate_distribution，读写参数对象字段。
 // 名称：phydm_init_debug_setting
 // 地址：0xcb384
 // 组件：8821cs.ko

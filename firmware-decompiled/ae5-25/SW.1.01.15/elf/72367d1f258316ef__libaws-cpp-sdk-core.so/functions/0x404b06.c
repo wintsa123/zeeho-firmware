@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按游标添加 UUID header：断言 headers 非空，构造 type=9 的 header 描述并拷贝 16 字节 UUID 值，随后 push_back。
 // 名称：aws_event_stream_add_uuid_header_by_cursor
 // 地址：0x404b06
 // 组件：libaws-cpp-sdk-core.so

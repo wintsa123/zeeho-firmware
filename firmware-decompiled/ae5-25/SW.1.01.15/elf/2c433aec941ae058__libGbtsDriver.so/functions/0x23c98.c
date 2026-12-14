@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、waitpid 的调用。
+// 功能：实现 pclose_ext_tmp：处理相关业务逻辑；调用 close、waitpid、__errno_location，操作全局量 DAT_00133130，根据条件分支处理，包含循环遍历。
 // 名称：pclose_ext_tmp
 // 地址：0x23c98
 // 组件：libGbtsDriver.so

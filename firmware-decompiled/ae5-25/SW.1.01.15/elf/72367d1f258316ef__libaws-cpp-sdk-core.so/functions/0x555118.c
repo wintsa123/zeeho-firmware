@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：对数组列表逐元素调用清理函数后销毁列表；入参 param_1、param_2，主要调用 FUN_005546c4、FUN_0055464a、FUN_00554890，返回无返回值。
 // 名称：aws_array_list_deep_clean_up
 // 地址：0x555118
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、__put_user_2 的调用。
+// 功能：导出控制台 unimap 到用户空间：console_lock 下按用户提供的条目上限遍历页表，逐项回写 unipair 与计数。
 // 名称：con_get_unimap
 // 地址：0xc055ea74
 // 组件：Linux

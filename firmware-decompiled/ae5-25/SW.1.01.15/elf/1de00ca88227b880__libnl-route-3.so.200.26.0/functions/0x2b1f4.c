@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_nest_start、nla_put 的调用。
+// 功能：实现 rtnl_ematch_fill_attr：处理相关业务逻辑；调用 FUN_0002a514、nla_nest_start、nla_put、FUN_0002a644、nla_nest_end，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtnl_ematch_fill_attr
 // 地址：0x2b1f4
 // 组件：libnl-route-3.so.200.26.0

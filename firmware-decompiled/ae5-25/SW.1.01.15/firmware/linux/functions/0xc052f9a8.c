@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：动态创建的 kobject 的释放回调，释放其结构与名称内存
 // 名称：dynamic_kobj_release
 // 地址：0xc052f9a8
 // 组件：Linux

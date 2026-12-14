@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sr_do_ioctl 的调用。
+// 功能：光盘通用 packet 命令接口：直接调用 sr_do_ioctl 下发 CDB 并返回结果。
 // 名称：sr_packet
 // 地址：0xc05a3680
 // 组件：Linux

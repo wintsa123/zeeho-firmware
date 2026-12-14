@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sendto、__errno_location 的调用。
+// 功能：实现 nl_sendto：处理相关业务逻辑；调用 sendto、__errno_location、nl_strerror_l、fprintf、d，使用字符串 "DBG<4>%20s:%-4u %s: nl_sendto(%p): sendto() f…"，根据条件分支处理，读写参数对象字段。
 // 名称：nl_sendto
 // 地址：0x1cab4
 // 组件：libnl-3.so.200.26.0

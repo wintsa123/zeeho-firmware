@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::flags、QGraphicsItem::isSelected 的调用。
+// 功能：实现 movableAncestorIsSelected：检查条件或比较数据并返回判断结果；调用 QGraphicsItemPrivate::movableAncestorIsSelected、QGraphicsItem::flags、QGraphicsItem::isSelected、QGraphicsItem::parentItem，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：movableAncestorIsSelected
 // 地址：0x41957cf6
 // 组件：libQt5Widgets.so.5.3.2

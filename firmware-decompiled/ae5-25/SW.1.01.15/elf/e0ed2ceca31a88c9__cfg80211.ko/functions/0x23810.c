@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_ch_switch_notify：处理相关业务逻辑；调用 software_udf、warn_slowpath_null、FUN_000236e0，使用字符串 "net/wireless/nl80211.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_ch_switch_notify
 // 地址：0x23810
 // 组件：cfg80211.ko

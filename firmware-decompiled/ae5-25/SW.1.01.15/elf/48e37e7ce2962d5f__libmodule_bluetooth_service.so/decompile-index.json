@@ -9,7 +9,7 @@
     "external": 393,
     "entries": 610,
     "functions": 217,
-    "unconfirmed": 119,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -668,9 +668,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_startAutoConnectionAddr",
       "relative_path": "functions/0x1f864.c",
-      "sha256": "9fbcbaaa53efba6ae4a61014061284ef492add180d42ec0d87d18099eaeca4dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f721668ce7c8b2f56c0d77b49b904448575f83e3eccb3fcb71067b620e65930",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_startAutoConnectionAddr、__android_log_print、pstBtAddr、BTSrv_startAutoConnectionAddr；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1f8b0",
@@ -679,9 +680,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_setBondedDevice",
       "relative_path": "functions/0x1f8b0.c",
-      "sha256": "18e9c0d5530df11df1e72ba5b13fcdfb33a678220b7e892f620c5f171709e79c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e0c431f32ea2512c4a44a080c3715eaf5ab872788b6449d32651ba7cd3fe8464",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_setBondedDevice、__android_log_print、BTSrv_setBondedDevice；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1f8ec",
@@ -690,9 +692,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_isScoAudioOn",
       "relative_path": "functions/0x1f8ec.c",
-      "sha256": "45f67f06375314726733a539ab2f31efc5a93ea670664bd9cfa31603e0430f8e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e4315eab08b96327eaa2a6c557997fe5ba97a07b5f2175a32fd51fc9d7ef873",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_isScoAudioOn、__android_log_print、BTSrv_isScoAudioOn；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1f920",
@@ -701,9 +704,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_isA2dpInOn",
       "relative_path": "functions/0x1f920.c",
-      "sha256": "3955424df7d1dddd34b07893a28161a3bfe43a8010f0ea371b64729cfe82b927",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2de8659721d7d203764af45f0f33bc20e08f30e22a106d4a6287589b18cf4b9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_isA2dpInOn、__android_log_print、BTSrv_isA2dpInOn；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1f954",
@@ -712,9 +716,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_isA2dpOutOn",
       "relative_path": "functions/0x1f954.c",
-      "sha256": "fcfafdc2078065c4be1745cd9b358c74532789a5066fe9c393491910d92dd4c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8540901654b04b4171e7f9947ea8388efcfae609b6a31d024a6220ca5e38b67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_isA2dpOutOn、__android_log_print、BTSrv_isA2dpOutOn；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1f988",
@@ -723,9 +728,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_setPinReply",
       "relative_path": "functions/0x1f988.c",
-      "sha256": "9daccc84a0e9dad3b3f7c4291036bbb6fac95388ea5166d733f62ea7c2c03a3f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b3f8e200a6eff184b4b9abda77789bd0bb98b0f4729c25f159eed2878b5d8a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_setPinReply、__android_log_print、pstBtAddr、BTSrv_setPinReply；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1f9dc",
@@ -734,9 +740,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_setLocalPin",
       "relative_path": "functions/0x1f9dc.c",
-      "sha256": "50fb7cb1166d5013060e7739953feffa790b4bac774f228f6a90512cd73e1ef7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6e5ce9371f47a66752c310597434ba697454f19cfb8eeceda7b65e7b136ae04",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_setLocalPin、__android_log_print、BTSrv_setLocalPin；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fa10",
@@ -745,9 +752,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_getLocalPin",
       "relative_path": "functions/0x1fa10.c",
-      "sha256": "2d58b5453933cc6c89987f51d22fd3fdfd3356ca1a69f7cf1f7cedd303b4d8e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f624de049ae82885c745848cdc5b0b171a0d59c05d22c9d17e902bd341e59de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_getLocalPin、__android_log_print、BTSrv_getLocalPin；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fa48",
@@ -756,9 +764,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_setPairingConfirmation",
       "relative_path": "functions/0x1fa48.c",
-      "sha256": "2522a32b0e2c2d2e5300afe2028bc622c382707724f7bd9dbff5338989c41ac8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c30330361a10d37996464bf1242b56453059074fa426f060174e705cd84bd2cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_setPairingConfirmation、__android_log_print、pstBtAddr、BTSrv_setPairingConfirmation；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fa9c",
@@ -767,9 +776,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_userReset",
       "relative_path": "functions/0x1fa9c.c",
-      "sha256": "b7d0548d2e6406f6aad1eed2f5da1c36dfe43da118d196e8f7c5126f0da4229a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1d539de6230f1bf6b07c0cab29f401af0b1019f1956ced58747f6ccfa64116d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_userReset、__android_log_print、BTSrv_userReset；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1facc",
@@ -778,9 +788,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_factoryReset",
       "relative_path": "functions/0x1facc.c",
-      "sha256": "1e2161f7bd5ca5b55dcb3a772625ac09e0b21f9c85073ce8fa13cb9eb2dc8b29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "10695bf668b6b79161efa54fcfdea759f8c074f9fb28b25ed8c0f1fe03810a6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_factoryReset、__android_log_print、BTSrv_factoryReset；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fafc",
@@ -789,9 +800,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_setDutMode",
       "relative_path": "functions/0x1fafc.c",
-      "sha256": "88900d10f51b0e5ad054e73768f0a4aa27977f6c665c6a5c9f696b0cbed3edf5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b52cf1c8752c1c5a39b8318235f74712f5f7b029cdf45983a0718a6c1c96b9c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_setDutMode、__android_log_print、BTSrv_setDutMode；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fb30",
@@ -800,9 +812,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_setLocalUuid",
       "relative_path": "functions/0x1fb30.c",
-      "sha256": "6943b8c38da728ea6be100d610ab8f358501de03472393cb4df4a7698c8cfe41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a442122aec424063a46492bebebc00be975331901d007ae17fdcf6c53e239562",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_setLocalUuid、__android_log_print、BTSrv_setLocalUuid；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fb6c",
@@ -811,9 +824,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_getDeviceUuid",
       "relative_path": "functions/0x1fb6c.c",
-      "sha256": "db1ec497ef081d9514fb4ee6910f49a027b1f0826ae803a0a5d7dc274ee46cd1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c7b559ac41d109204266c70859e3942dbb5a4b0ed375d58066e96fa164960d89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_getDeviceUuid、__android_log_print、BTSrv_getDeviceUuid；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fba4",
@@ -822,9 +836,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_getVersion",
       "relative_path": "functions/0x1fba4.c",
-      "sha256": "4c1a4a1183de32b55d45e5d190dfed93be3045b70a930eb8110836fe611124e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8796c56fa84bc056c8f594ba2822c24a3546661fde72b8231f2f58edf60fab33",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_getVersion、__android_log_print、BTSrv_getVersion；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fbdc",
@@ -833,9 +848,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_regSdpRfcommUuid",
       "relative_path": "functions/0x1fbdc.c",
-      "sha256": "01743aa52ef869cda16dc3e8d115195b815825a13b31df3420192863798a82f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14eac5fd04aa2e56aec298f79cb7b01790bed2ab1d0ebb9095ae26bc16c42990",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_regSdpRfcommUuid、__android_log_print、BTSrv_regSdpRfcommUuid；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fc14",
@@ -844,9 +860,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_unregSdpRfcommUuid",
       "relative_path": "functions/0x1fc14.c",
-      "sha256": "4e3d5e6e304b32b9b379410fa0171c5b05d80b3768d812fde294e540f6daced8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4d51f99692ba2a7b1be326dd700eb5876eacc1dac6d7082c38df07b08a5a942",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_unregSdpRfcommUuid、__android_log_print、BTSrv_unregSdpRfcommUuid；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fc4c",
@@ -855,9 +872,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_getLocalOobData",
       "relative_path": "functions/0x1fc4c.c",
-      "sha256": "ec82241b269b765984fdbafe67ba383dce10c1bf5d1cc164147cff784664376d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb7ecf89b0b0690b8ee30f1e002b2b13e72b88cb1495e3640faef841dd66cc56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_getLocalOobData、__android_log_print、BTSrv_getLocalOobData；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fc8c",
@@ -866,9 +884,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_getPhoneCurrentTime",
       "relative_path": "functions/0x1fc8c.c",
-      "sha256": "f646aae49412c599e615ad3cc8fe52c99ea6ffa99abd4572169e597e5ca6e56e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e63cbb53535c32eb42a119cf80d6e11ed29240d0b1ed515e2d6e3794dc02dc2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_getPhoneCurrentTime、__android_log_print、pstBtAddr、BTSrv_GetPhoneCurrentTime；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fcd8",
@@ -877,9 +896,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_setPairMode",
       "relative_path": "functions/0x1fcd8.c",
-      "sha256": "d76a6b267188aceb4be1fff7ba0c79712fb90024b7c04225528f7ad7dbd1f002",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81eb092860741f99ebf6a86d365da5540d167f386afde38e2d7868cdfff63508",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_setPairMode、__android_log_print、BTSrv_setPairMode；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fd10",
@@ -888,9 +908,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_GattregGattUuid",
       "relative_path": "functions/0x1fd10.c",
-      "sha256": "cbe1897027d9fbd7e918ade0d93c28f11bbce9e426b94f89632c49dbe9c321a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eca1f2d8e8dc8e1faa6f56c5f8265a1bcd246629dfaa94c756be2f95e44ab0f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_GattregGattUuid、__android_log_print、BTSrv_GattregGattUuid；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fd4c",
@@ -899,9 +920,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_GattunregGattUuid",
       "relative_path": "functions/0x1fd4c.c",
-      "sha256": "b863f37ab5c51d19dceafe8ef7d9dc7b945a4288e1a0f96020bc4e4ee8b20d2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01fc22c78e868a942c16c16ecae757ba95af88355e57decf13f289a195b83289",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_GattunregGattUuid、__android_log_print、BTSrv_GattunregGattUuid；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fd80",
@@ -910,9 +932,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_GattaddPrimaryService",
       "relative_path": "functions/0x1fd80.c",
-      "sha256": "ef2863e214dfe852ce1f1b49e8a06d2f936b5a5b3fa1a42af52ea5faaa2c425b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a654a7008c6b82970acc60c8f229e716475ff8ea7518e5ccb47112078b2f295e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_GattaddPrimaryService、__android_log_print、BTSrv_GattaddPrimaryService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fdbc",
@@ -921,9 +944,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_GattaddCharacService",
       "relative_path": "functions/0x1fdbc.c",
-      "sha256": "291ac5f9b93823e97b0162b794dc17905c4bc2df9a94f025bba80377c5ac598b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d057be8fdf83c6f179935366030b2d6a762b946925cf578dbe26ce7812802960",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_GattaddCharacService、__android_log_print、BTSrv_GattaddCharacService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fe0c",
@@ -932,9 +956,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_GattaddDescripService",
       "relative_path": "functions/0x1fe0c.c",
-      "sha256": "ad0c7ea1b2f895ffb81c232a542613de8a81a7a8e967ae23f1f3baa8f85c715a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84d2fe4a2ad67a86e616a9abfef1080329937bb7a195ef7fb97609ec0ec2a344",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_GattaddDescripService、__android_log_print、BTSrv_GattaddDescripService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fe5c",
@@ -943,9 +968,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_GattaddAllService",
       "relative_path": "functions/0x1fe5c.c",
-      "sha256": "7642d3b30c3a4afae256dad9260e7b207902cd32ec8798666fd7549b8efe679f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4ae56e54c6e06b4e4c72f3ea0cea3cc6c144416cd1a581920af8e568a116a87",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_GattaddAllService、__android_log_print、BTSrv_GattaddAllService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fe90",
@@ -954,9 +980,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_GattWriteData",
       "relative_path": "functions/0x1fe90.c",
-      "sha256": "8b9773f0c76940130116046968f78b93228bab9eeb5bb7f5f78dfd324bd96cf7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "598f8ba24af203437eb54d897b96069fa16af77b046a05db24b445b50e15db1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_GattWriteData、__android_log_print、BTSrv_GattWriteData；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1fedc",
@@ -965,9 +992,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_GattDisconnect",
       "relative_path": "functions/0x1fedc.c",
-      "sha256": "32b93bddeec56756da64711e5ef06f9302a3e8278558ec18388ed2a7b1f77866",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b296e0c595c333e92ef20021e3d96ddb6f77d72dbf372b41339a00bea3cb83f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_GattDisconnect、__android_log_print、BTSrv_GattDisconnect；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1ff18",
@@ -976,9 +1004,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_GattSetEventMask",
       "relative_path": "functions/0x1ff18.c",
-      "sha256": "ceb62592b92eff5e47e5c835ebd13d69213ec03305d1055e7d3a103e5abb3a99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83d2fa0febff147effb59a3614a9d77e1f29f451d7e27616b21eb923dad22822",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_GattSetEventMask、__android_log_print、BTSrv_GattSetEventMask；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1ff50",
@@ -987,9 +1016,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_isCallProgressing",
       "relative_path": "functions/0x1ff50.c",
-      "sha256": "75652283ca9f2cb90959554ab6928c1af9f3dafdac9b31225d6ae21df6818b47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f22db55e4402e20712fa9366940c90b1bf4945c9dfa452e8666cad7e729b5d4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_isCallProgressing、__android_log_print、BTPhoneMgr_isCallProgressing；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1ff84",
@@ -998,9 +1028,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_isPhonebookDownloading",
       "relative_path": "functions/0x1ff84.c",
-      "sha256": "0e8dab00135207743f743f938c1890b43c4128100817d08e911c0f726a6771dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73ca3b4012ca9138d46845f59fa448fdbbbd55c8007c34a9370effc4d73ed96c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_isPhonebookDownloading、__android_log_print、BTPhoneMgr_isPhonebookDownloading；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1ffb8",
@@ -1009,9 +1040,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_isHistoryDownloading",
       "relative_path": "functions/0x1ffb8.c",
-      "sha256": "238fc492ca14c0c6258842c1d6471404b3d86d114fb86c386f2ecd648a97ab03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bb10934df2ac94530f839ffad3a4cd17bf27cb29430c68b67d34312cb1afb7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_isHistoryDownloading、__android_log_print、BTPhoneMgr_isHistoryDownloading；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x1ffec",
@@ -1020,9 +1052,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_getIncomingCallNum",
       "relative_path": "functions/0x1ffec.c",
-      "sha256": "7be8a297a1e4d9aacb272d2346957a8e908952f726fd02c249a70fca491e4c31",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0451e46b32bcff15357b07d45e9206e75b3db463cc7dd2885ec701c0929ce360",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_getIncomingCallNum、__android_log_print、pstBtAddr、BTPhoneMgr_getIncomingCallNum；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20044",
@@ -1031,9 +1064,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_getOutgoingCallNum",
       "relative_path": "functions/0x20044.c",
-      "sha256": "4f648bee6c52c95c1583179f7c624c62d45b68fa9f3a1cf4a7100627f767aa13",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b721202d30492c0fb56cda1ec7746d0c6349db9313e0dcd6fb09ffb59d6980b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_getOutgoingCallNum、__android_log_print、pstBtAddr、BTPhoneMgr_getOutgoingCallNum；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x2009c",
@@ -1042,9 +1076,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_allowHfpAudio",
       "relative_path": "functions/0x2009c.c",
-      "sha256": "4985bf1c29827a144d3cb3c3a2c26a70f6ec33bd31fa626ecf665b850546bf3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97548ee400dfefeb74d419542eaa42daeeb91a460c46523d0ac57df0928b2fa1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_allowHfpAudio、__android_log_print、BTPhoneMgr_allowHfpAudio；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x200cc",
@@ -1053,9 +1088,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_disallowHfpAudio",
       "relative_path": "functions/0x200cc.c",
-      "sha256": "e93f1af6e55bb6bddce1e94b92a8106364d6a629c415cd8a40848ba16ec83526",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "39afb282d8b56fd325d6086b237bcf7cd1088e3bf7c5d772668802c586af1e8a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_disallowHfpAudio、__android_log_print、BTPhoneMgr_disallowHfpAudio；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x200fc",
@@ -1064,9 +1100,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_clearRingtone",
       "relative_path": "functions/0x200fc.c",
-      "sha256": "c0de8b0807bb543db492f184bebfb54485fcc86656d687a6e9c9a11a94445e20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd774afdd76acb50bfcf3895a6ce8836ed68988f9a339e96732586d56d0d63f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_clearRingtone、__android_log_print、BTPhoneMgr_clearRingtone；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x2012c",
@@ -1075,9 +1112,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate",
       "relative_path": "functions/0x2012c.c",
-      "sha256": "d23b40bf45d67c0622bd029e530061ede2de1e09d280c42db7f91d18824c8d92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9de0fcd5a762a0e3da87e39ff59913993a412607c0b40ad39043775285ef90e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getScoSamplingRate、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_getScoSamplingRate；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20180",
@@ -1086,9 +1124,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getVRStatus",
       "relative_path": "functions/0x20180.c",
-      "sha256": "77d56d73859e092882fa436ab6f594d5f482da55b78cc64927217fcc376280fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12d5aa10cf309d7f9cdea7597cf9343495ad590e12230b3b3e228f5ea5928e80",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getVRStatus、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_getVRStatus；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x201d4",
@@ -1097,9 +1136,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_dial",
       "relative_path": "functions/0x201d4.c",
-      "sha256": "ceec81aad4fd98defb380e709a3e18f9d94d35a6a4595e9911340bf3aba1b297",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f04f34d72199194d84a38cef4a095fbe7c3ce6719b7a894d0b23fbf7c5cbe570",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_dial、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_dial；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20228",
@@ -1108,9 +1148,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_PressDtmf",
       "relative_path": "functions/0x20228.c",
-      "sha256": "1585c1e197625b4766ed895acbf534522bdb0a6420e7c11ec826bb8472a12c84",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64c57823bb70fd04039c33f57c9bf652a57cb743037e9d1b3c65a3f4679512e0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_PressDtmf、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_PressDtmf；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20280",
@@ -1119,9 +1160,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_acceptCall",
       "relative_path": "functions/0x20280.c",
-      "sha256": "4dfe4586e20731eeac72ae188f6c4d5e455591297e1cca674b1327d21b843689",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b530ddcf7d15606279a09698466fc3f01f991f589789a9af5a189654055a610",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_acceptCall、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_acceptCall；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x202d0",
@@ -1130,9 +1172,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_rejectCall",
       "relative_path": "functions/0x202d0.c",
-      "sha256": "4d98ddd8e4284402fd59a145962aadd5b60a52e123d8378855933b6e37d0911a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a27708bcd6634d2f23a795c2670dd60090d4428b1b15e341dbdff85c768842a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_rejectCall、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_rejectCall；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20320",
@@ -1141,9 +1184,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_hangupCall",
       "relative_path": "functions/0x20320.c",
-      "sha256": "ac41fb4ddffd0da74f9f788227818c8ec3c97fba8b25f3990a8315b7c0003be2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2194557b5399dcf00b897a69b7d06a74b38b555f830a7a42e593d5037b5df642",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_hangupCall、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_hangupCall；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20370",
@@ -1152,9 +1196,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_holdCall",
       "relative_path": "functions/0x20370.c",
-      "sha256": "96cc77cd273816d3e1cf6256379a3fee63aa2594ffb9d8890160d3b11e698ed9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00bae3ff12c28e72185d56d9bc2bfb7d79ab9e96dd5bff95a13f196d523ac84e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_holdCall、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_holdCall；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x203c0",
@@ -1163,9 +1208,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition",
       "relative_path": "functions/0x203c0.c",
-      "sha256": "59f6e5caa23dd2865f428a549e4475de87868eb50e4bedaaac3717f7e6b69315",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6889d4d85eb4af467657f1741e4853834395a0bdf7a17367dd580699b75e405",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_activateVoiceRecognition、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_activateVoiceRecognition；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20410",
@@ -1174,9 +1220,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition",
       "relative_path": "functions/0x20410.c",
-      "sha256": "9ed26984e1645bc56a0309ed27a134751b0107e1d65bf916fba83c6a91e0477c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d260d94d7fa94b13d2880229228def46725ac7bfff50adc077ea84524b4a7d0d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_deactivateVoiceRecognition、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_deactivateVoiceRecognition；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20460",
@@ -1185,9 +1232,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_toggleHandsfree",
       "relative_path": "functions/0x20460.c",
-      "sha256": "1445004984b1d453ab96412d6bea66a96b48ad6cd770b66da175a1687661b70c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0eebc56e8e8dc7b56c27a929db57409f9a86684ea48a77b50d692457f21d4642",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_toggleHandsfree、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_toggleHandsfree；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x204b0",
@@ -1196,9 +1244,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getProgressingCall",
       "relative_path": "functions/0x204b0.c",
-      "sha256": "9720d2cc8f6286cfab361072d2a8033ed650be707b5100a7f4e9ad8325980a28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5029de7af10352f3c576e85a502bf261a91b700b80fbec3afbedc548bc2e8b2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getProgressingCall、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_getProgressingCall；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20504",
@@ -1207,9 +1256,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getHoldCall",
       "relative_path": "functions/0x20504.c",
-      "sha256": "198387616939b9551cee74ed9390e773590800be50474c9f0c6366a444c78c20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8d2f314b085e6349b47f0aa932817b80beea56df28569023af89333485f18334",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getHoldCall、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_getHoldCall；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20558",
@@ -1218,9 +1268,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getIncomingCall",
       "relative_path": "functions/0x20558.c",
-      "sha256": "8fca7ba90d0b9e3fd85a2efd5e9a0fa3041dc83a9fb0697cebcbcf0c23f7a9ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8adb56144cf5aad9feb58d0eb05db3e4c20f4b3a27a2254677d6296628a45dc5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getIncomingCall、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_getIncomingCall；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x205ac",
@@ -1229,9 +1280,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getOutgoingCall",
       "relative_path": "functions/0x205ac.c",
-      "sha256": "4ee9c627aa61d59c348fe5d143af0beef81815bd48e80ef3fc26915d6de7c3ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aeeda0d16943f2f5b9c3691fbb5facc0a94234b42942ac4583982369fee8b678",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhone_getOutgoingCall、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhone_getOutgoingCall；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20600",
@@ -1240,9 +1292,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData",
       "relative_path": "functions/0x20600.c",
-      "sha256": "a531a46b7e4d9d58df3b26272416ac333a10861e503443a90106c6e5f6f3bba3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "777dbe26c90ed8e4437f01bf7b89ac2fb4076d784e94a5b4e82246add77d7e77",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhonebook_loadHistoryLogData、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhonebook_loadHistoryLogData；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20668",
@@ -1251,9 +1304,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly",
       "relative_path": "functions/0x20668.c",
-      "sha256": "ce1096578794ed1f56a941707cec5e284f00418d20aef6bfd2eb4f7693761758",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9497817d5ac427846010de2bb097d61dbb801e4f987da67c9dbcd80b55065000",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhonebook_reloadPhonebookDataDirectly；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x206bc",
@@ -1262,9 +1316,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook",
       "relative_path": "functions/0x206bc.c",
-      "sha256": "5410afd78f70924b5d6c1baccd56ec0441d3e25af635524479fbad52e72440c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "287985caffda06b3483ea6d05545c4aed6f48b98ee31657990d5ff77daee2b26",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_BTPhonebook_cancelReloadPhonebook、__android_log_print、pstBtAddr、BTPhoneMgr_BTPhonebook_cancelReloadPhonebook；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x2070c",
@@ -1273,9 +1328,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_allowAudioIn",
       "relative_path": "functions/0x2070c.c",
-      "sha256": "f77a88672dd5f932e0bdd3ddbccbb34a766b7b6b29db0e19346f997b93b9539c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57b02e642c12eb67598b9946692b52c8e55cdf0402f362dc1694f5728dbd6f0d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_allowAudioIn、__android_log_print、BTAudioMgr_allowAudioIn；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x2073c",
@@ -1284,9 +1340,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_disallowAudioIn",
       "relative_path": "functions/0x2073c.c",
-      "sha256": "4733b4a72c2ef4f9b0c30976b77258c473bd1ff70e9903036fd4cbe4de5e0710",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab53f0bdf4165878027c4f0f8b6e55227d495cb5bd808006dab09ed11f032daa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_disallowAudioIn、__android_log_print、BTAudioMgr_disallowAudioIn；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x2076c",
@@ -1295,9 +1352,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_getAudioStatus",
       "relative_path": "functions/0x2076c.c",
-      "sha256": "41def00e32db94bfb99e49fb2eb8c6b988d356c7b9c9729871bc5da11239b634",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c69521babfed4c76645e9167eb0c8428970a066da92fa663f23318a89b117c5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_getAudioStatus、__android_log_print、pstBtAddr、BTAudioMgr_getAudioStatus；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x207c0",
@@ -1306,9 +1364,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_isDeviceAudioOccupied",
       "relative_path": "functions/0x207c0.c",
-      "sha256": "0e1ab148247751b1f348a14ed944dd0f74e7c69391cdfbe350e354fd669c2c53",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "963290386c8191cf72c1e697f2ea124045719fa88c913288752628ea12961ff4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_isDeviceAudioOccupied、__android_log_print、pstBtAddr、BTAudioMgr_isDeviceAudioOccupied；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20814",
@@ -1317,9 +1376,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_getA2dpSampleRate",
       "relative_path": "functions/0x20814.c",
-      "sha256": "9a50cc7b5f3967779ecd0f757160c0a081ed1350ea5ffef4c57c57abb3d2cefa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce3beeb82a6f73efadfdc4cd73a7dfa6b1e0d133c4c191b600a448b09c647e43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_getA2dpSampleRate、__android_log_print、pstBtAddr、BTAudioMgr_getA2dpSampleRate；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20868",
@@ -1328,9 +1388,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported",
       "relative_path": "functions/0x20868.c",
-      "sha256": "f3eec18a1231b42273e7b13b3bfd94029133a97916a926635ed524634a038733",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bae22457a33b150f892d8997d8fdfd1fdde2777d8e897d35566d3f7288afc7da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_isAvrcp14BrowsingChanelSupported、__android_log_print、pstBtAddr、BTAudioMgr_isAvrcp14BrowsingChanelSupported；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x208bc",
@@ -1339,9 +1400,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_getAvrcpVersion",
       "relative_path": "functions/0x208bc.c",
-      "sha256": "a8874fd983570f4ac3ef7f07c11f84de66d484839f6be896f70639d990b55b55",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ae23c74887cf34096fd1bc5aff5b4753bffa1ead8560b9a2316bd8c81f91ab5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_getAvrcpVersion、__android_log_print、pstBtAddr、BTAudioMgr_getAvrcpVersion；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20910",
@@ -1350,9 +1412,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_listPlayerSettingValidValues",
       "relative_path": "functions/0x20910.c",
-      "sha256": "7ea82067b7a7fec8e8095a1a7226b78f502026bc83e28ebfcd77ed5312d4f6c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5382576a0bc05d2fe38068230b29e6593164da01b610e6287686ed9284552450",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_listPlayerSettingValidValues、__android_log_print、pstBtAddr、BTAudioMgr_listPlayerSettingValidValues；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20968",
@@ -1361,9 +1424,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand",
       "relative_path": "functions/0x20968.c",
-      "sha256": "d1e1d1cb5271e081ade8c2fa7625ce54b0cf325183ac352ee4503bf596e20d8e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "807390e4270971d40e02fa341510eda7aa111e22c001f9fba6df60cb3260a9a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_sendAvrcpPassThroughCommand、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_sendAvrcpPassThroughCommand；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x209c4",
@@ -1372,9 +1436,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus",
       "relative_path": "functions/0x209c4.c",
-      "sha256": "1bac6582574395388e23b737aa0ed57929ef70dd6fef1d3d30e8b06eacedf7d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a645c0f0efb992c75e74145783c7c1a1a7ccf8e39ff5cf04534be4f1e6d04775",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_getAvrcpPlayStatus；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20a14",
@@ -1383,9 +1448,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue",
       "relative_path": "functions/0x20a14.c",
-      "sha256": "7ce28b8f0c6b72c294b4bbc0d2c1f0a6520e53ac6a612a7665b4455fb19b510b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68e0c6b61ca91cf4d3b82ff40e5b682b7e0e7854fb1398c460cf15dea3f19410",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_getAvrcpPlayerAppSettingValue；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20a64",
@@ -1394,9 +1460,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue",
       "relative_path": "functions/0x20a64.c",
-      "sha256": "44386c2d1b477742341e37ffc5cba0de24640b1b21b6c83a9b2982fc8a998789",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c606464ac36581a66046899aee35cd0da13dcc3503d88ce022d1b3311f26bf3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20ac0",
@@ -1405,9 +1472,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo",
       "relative_path": "functions/0x20ac0.c",
-      "sha256": "32d1c178c5543caea82eaa317d1e3ef732698db0d0dc148bf7e83a0a0e4187d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f42039c89f7272e224ae5e0b8f436e024f96bab1936658080662632eeea6d7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getAvrcpMusicInfo、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_getAvrcpMusicInfo；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20b10",
@@ -1416,9 +1484,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doNextGroup",
       "relative_path": "functions/0x20b10.c",
-      "sha256": "7eaf25b6511b4a718d0868071c5a556ec41c7e6735d157893956879d3bc17dd2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7fb75fcbd2f61ec75a1245b678faae522320c997bbdf4918c32b37c063b630b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doNextGroup、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_doNextGroup；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20b60",
@@ -1427,9 +1496,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doPreviousGroup",
       "relative_path": "functions/0x20b60.c",
-      "sha256": "67b57a2ed2b1d7b6be8516aa5345f88e3454a96692efc00c18418dcd877010b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f5c3c8191d00f41c14317b2de3a5c53f3007b7961cd609d31af009c97f6598a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doPreviousGroup、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_doPreviousGroup；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20bb0",
@@ -1438,9 +1508,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getPlayerInfo",
       "relative_path": "functions/0x20bb0.c",
-      "sha256": "38d8200fa47f887488453ea735f2437168c19b879e6feeea80b7deac2d2df225",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "349ab9a1bbac7aaaf1ec9cda537a0231bc537266abadbcbd10843156391265a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getPlayerInfo、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_getPlayerInfo；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20c0c",
@@ -1449,9 +1520,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_setCurrentPlayer",
       "relative_path": "functions/0x20c0c.c",
-      "sha256": "3e0ff0d13a90e3e6dee37feb80c069e627e3792493e241d54720f0c494f6ed34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95f37fa3df649a0e067fb345a3a29cccb1484420a70df9bd5e296df8bb74f619",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_setCurrentPlayer、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_setCurrentPlayer；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20c60",
@@ -1460,9 +1532,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doFolderUp",
       "relative_path": "functions/0x20c60.c",
-      "sha256": "9e7533b970b4bc2d52e2cbe6b75bc9d011b774848835a0a297fd86582ccc1455",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "540054799c8f5cb34bfb962cb37e93ffc05acc0d4fa17e4f4ed61b37d63863df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doFolderUp、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_doFolderUp；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20cb4",
@@ -1471,9 +1544,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doFolderDown",
       "relative_path": "functions/0x20cb4.c",
-      "sha256": "b3a92572b02509d989adf149d8ee1f462221b78ec5c13f58072e19ed00d39a96",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b43a18fbce367ebf316095077b084252f37983c4f5f9b2806bc3c0471e67c811",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doFolderDown、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_doFolderDown；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20d18",
@@ -1482,9 +1556,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getFolderInfo",
       "relative_path": "functions/0x20d18.c",
-      "sha256": "3ebd6ffec0b849bf9b6d558b941526ecce40d49058706825389a1941c034895f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30f2189196493c6f2c39fe8794afd27e5d263d54aa819adfd4afe08eab364d41",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getFolderInfo、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_getFolderInfo；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20d74",
@@ -1493,9 +1568,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doPlayMedia",
       "relative_path": "functions/0x20d74.c",
-      "sha256": "8b2ea88686afe3629dfc5576623e2de9440ea7ef78f341cffda41ff873c66664",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd5dbac31fc6947842c671a3632aa26570b33d814e1a0c04a72b6cfe1fdc35e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doPlayMedia、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_doPlayMedia；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20de0",
@@ -1504,9 +1580,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList",
       "relative_path": "functions/0x20de0.c",
-      "sha256": "d4630264a3a0cdfd0581ee60f3a788635e338bfe49ba06551cd5950a8428f8b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b9f58bca3ad45914f33aebed79c893b692e81a007fe38c13296196008a45180",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doAddMediaToNowPlayingList、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_doAddMediaToNowPlayingList；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20e4c",
@@ -1515,9 +1592,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doSearchSong",
       "relative_path": "functions/0x20e4c.c",
-      "sha256": "fab63347b78b79a91b216fc0cfa725ead88d51e1d2ca49c62a084fd2c0a21b16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "124b8d7a2c09f244575ff094c4f59dda01c4464ec3443ffc60ec0013e2f90de7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_doSearchSong、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_doSearchSong；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20ea8",
@@ -1526,9 +1604,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo",
       "relative_path": "functions/0x20ea8.c",
-      "sha256": "61ddbd0ce08a539b9b58cdb5a465023be2320e24320e8f375278d816879fc5f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6eb1a42ad525a53bf311e2f0fadf46019beecb954a36e268f24bd6b4ee0ab7c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_getNowPlayingInfo、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_getNowPlayingInfo；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20f04",
@@ -1537,9 +1616,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume",
       "relative_path": "functions/0x20f04.c",
-      "sha256": "113b73cd7fbdee25a86db8122c0b1afb81c2f322046eaf2428ad9e60dca21577",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cae721c9d72091e98baa338bbb07931e5383f0acc0334b5d326573e0645ca390",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_SendCmd_setAbsoluteVolume、__android_log_print、pstBtAddr、BTAudioMgr_SendCmd_setAbsoluteVolume；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20f58",
@@ -1548,9 +1628,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btAudioMgr_setAVRCPCoverPath",
       "relative_path": "functions/0x20f58.c",
-      "sha256": "db11a41e3617b7ef3cd71061ae8d54e9733694cf54b5877e98f925f26d7ef702",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d148afa88329eb331c46b6227a0d6f47ba2c34974a5db4e52e5e0bb43d4b9a48",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btAudioMgr_setAVRCPCoverPath、__android_log_print、BTAudioMgr_SetAVRCPCoverPath；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20f90",
@@ -1559,9 +1640,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSppMgr_sendData",
       "relative_path": "functions/0x20f90.c",
-      "sha256": "5cf7b862db9d7eff44fa0e7065ee8262aad52863306b719838e10b7022922d1f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bddf14149370570cee0e5c20939541ebed72137f4bd87f2a9da9168504126318",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSppMgr_sendData、__android_log_print、pstBtAddr、BTSppMgr_sendData；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x20fe8",
@@ -1570,9 +1652,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btHidMgr_regDesc",
       "relative_path": "functions/0x20fe8.c",
-      "sha256": "632f7238796458558b0068739622115f328b973fa851cdc2cd7a26fd0d12c9fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d9dead606ff068b4bf3fed8e2bfaf8871def209c6e375ed33dda558c476ebdcc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btHidMgr_regDesc、__android_log_print、BTHidMgr_regDesc；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21028",
@@ -1581,9 +1664,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btHidMgr_regDesc_ex",
       "relative_path": "functions/0x21028.c",
-      "sha256": "c1e72720a892271865736d73b597a2e3d51400362d85713e5c3530e88f84d497",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89b63af21e3eb617e10050430b48b5312a98eb8937e45ffc66f4ab1695368454",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btHidMgr_regDesc_ex、__android_log_print、BTHidMgr_regDesc；使用字符串 \"RG440_BlueTooth\"；并访问全局量 UNK_0002359d"
     },
     {
       "address": "0x2106c",
@@ -1592,9 +1676,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btHidMgr_unregDesc",
       "relative_path": "functions/0x2106c.c",
-      "sha256": "6afd9f28967f090940a2701283d9543e1506bd45b3e8a6b437ccf788552554f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f30feff3231e1af23b1a2fef240daf483b64e3de4457b432e4871a4d7c8f448e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btHidMgr_unregDesc、__android_log_print、BTHidMgr_unregDesc；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x210a0",
@@ -1603,9 +1688,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btHidMgr_sendHidData",
       "relative_path": "functions/0x210a0.c",
-      "sha256": "b77b65e74e30459c1a049f10883f431918f9386c455c6287918353d15ba48ca2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b94a1ffc83d69bfbe25da0cb3f0173bf0de8b2c5cd76f9ce4ede94f2393135b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btHidMgr_sendHidData、__android_log_print、pstBtAddr、BTHidMgr_sendHidData；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x210f8",
@@ -1614,9 +1700,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btRfcommMgr_regService",
       "relative_path": "functions/0x210f8.c",
-      "sha256": "277889ebcd3b47aeb64beeb60fe53964118fcc6e8a75b38f5c8a43c84130b550",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a14117763a5735ded807bc582dd801f337b3c5b7bf51dff386f703a1e52ab9ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btRfcommMgr_regService、__android_log_print、BTRfcommMgr_regService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x2112c",
@@ -1625,9 +1712,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btRfcommMgr_unregService",
       "relative_path": "functions/0x2112c.c",
-      "sha256": "3092a94f2e88b32150b2201986b37705fd35e28a746d2e767f035f519466af83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b91d5397fdbd8e81d630a5ee7694096c961dea5a68a32cc347e9664dc8868e65",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btRfcommMgr_unregService、__android_log_print、BTRfcommMgr_unregService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21160",
@@ -1636,9 +1724,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btRfcommMgr_sendData",
       "relative_path": "functions/0x21160.c",
-      "sha256": "da9e23a65d791dd2caea0384e21cc2af4ae3e2820e4b4e2103454a2f2c1ead84",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d792ec93f2b21d5d8299ed44c673a6db27529ed937a8465a9332ea3a4266b125",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btRfcommMgr_sendData、__android_log_print、pstBtAddr、BTRfcommMgr_sendData；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x211c0",
@@ -1647,9 +1736,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_regGattUuid",
       "relative_path": "functions/0x211c0.c",
-      "sha256": "f5ec7a808c87b28171f01af72bcbab73b7f4e496cd9ab21798331caa2ad861d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd9f9ca4e5f73b8db93e52a7f9a1b17d683fa7e4f5ba5925bd96bf646a7313f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_regGattUuid、__android_log_print、BleGattMgr_regGattUuid；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x211fc",
@@ -1658,9 +1748,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_unregGattUuid",
       "relative_path": "functions/0x211fc.c",
-      "sha256": "1424d2b83f2db850e32e386712ce005eecf296d58cd8ae832cc771eee8daf595",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5ccd454473233d7c348d24cfb6fdd884667147d8b57f8def9540e91443f457e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_unregGattUuid、__android_log_print、BleGattMgr_unregGattUuid；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21230",
@@ -1669,9 +1760,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_StartDiscovery",
       "relative_path": "functions/0x21230.c",
-      "sha256": "8314cdfa4b04cf29b5b778d57512e0bb63aa249ce2a3ff88d0843c1c4a14a1c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95c460481c056a0bfee6163ab5d14671ac8350ac0bfa61766f70f07f4aeb6776",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_StartDiscovery、__android_log_print、BleGattMgr_StartDiscovery；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21264",
@@ -1680,9 +1772,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_CancelDiscovery",
       "relative_path": "functions/0x21264.c",
-      "sha256": "c32440ecec5c28b56e84b5371876e7788fa83eb3581977fd7c66ff7173ca2fb7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbc018b82c5828853d179b583888327fec58734308b674a81772b8ff98fca0ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_CancelDiscovery、__android_log_print、BleGattMgr_CancelDiscovery；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21294",
@@ -1691,9 +1784,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_Connect",
       "relative_path": "functions/0x21294.c",
-      "sha256": "9d75b95a8abc27037cff0ea35d61ba15600d8c43df2b80b487e2b05a00d97b81",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8477fb947dfab6a42b60d7afe6d16d402ecd9b6486d1421df789c9da626da687",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_Connect、__android_log_print、BleGattMgr_Connect；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x212d4",
@@ -1702,9 +1796,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_Disconnect",
       "relative_path": "functions/0x212d4.c",
-      "sha256": "9719ca7a1ed6f47d562028997336d336f5173b6cc7769c7234a09fedaec76e04",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ba88d75765064fb2a0175b555d42ea22e2fda65545dfe0966316b13165e8f8b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_Disconnect、__android_log_print、BleGattMgr_Disconnect；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21310",
@@ -1713,9 +1808,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_getConnectionState",
       "relative_path": "functions/0x21310.c",
-      "sha256": "279790c98f54592ffe4edc63ad72fc006a452d61f7c95552179116c601228489",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b7c23c25d89ffabbfe811168e013cec315dac26ef5c96e32b382681899eafae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_getConnectionState、__android_log_print、BleGattMgr_getConnectionState；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x2134c",
@@ -1724,9 +1820,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_WriteData",
       "relative_path": "functions/0x2134c.c",
-      "sha256": "69df9de6f1cbe6fbb80304abcd64c468f24df74b34400416538fea416767b142",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fff3fc79f7d17059a0a48b53d94052fa36bb8bf267a52c62ac36c902662654d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_WriteData、__android_log_print、BleGattMgr_WriteData；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21398",
@@ -1735,9 +1832,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_addPrimaryService",
       "relative_path": "functions/0x21398.c",
-      "sha256": "b1ff8c67bce77c71b7608609dab996f20841ff6680878f073183c7b8ecf44cc9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "765a596e38d8b057b7539d679dbcf8a76eb273b4715bab5671b08ac98c75639d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_addPrimaryService、__android_log_print、BleGattMgr_addPrimaryService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x213d4",
@@ -1746,9 +1844,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_addCharacService",
       "relative_path": "functions/0x213d4.c",
-      "sha256": "8ae8e594302d9d9b274f8646ece669aa0818ad09da1d3b1c26a24c87f88baaeb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0782d3ba089501c59b0a74d0ab00314b277ca8c9627141ab7e5bc1480fac5467",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_addCharacService、__android_log_print、BleGattMgr_addCharacService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21424",
@@ -1757,9 +1856,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_addDescripService",
       "relative_path": "functions/0x21424.c",
-      "sha256": "6938bba845423ade8b435bf9fc5bf4d57001b8a75c12767f89c0a438ced50bc2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3ab59af6a2bc9e6a33550e785a325ea5aab168c9cada3f95492343e622df86c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_addDescripService、__android_log_print、BleGattMgr_addDescripService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21474",
@@ -1768,9 +1868,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_addAllService",
       "relative_path": "functions/0x21474.c",
-      "sha256": "f1d72aa2f466ef8db49ecfd921f1f86f1187031deebd86a3f1605ec56676dc79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b158ba35cf232b9ac555c81a4ef26a7f35ecf3ec45c2b565535c473fc95ea61",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_addAllService、__android_log_print、BleGattMgr_addAllService；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x214a8",
@@ -1779,9 +1880,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_SetEventMask",
       "relative_path": "functions/0x214a8.c",
-      "sha256": "2f68bf1334892eb15a293d275c6534239d5fd3a9e8cb6ad6316022c4b32b3dfc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96d054bc36d1891693e9aee26bb3f326489ffb97396f9ab2656375af765460c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_SetEventMask、__android_log_print、BleGattMgr_SetEventMask；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x214e0",
@@ -1790,9 +1892,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseData",
       "relative_path": "functions/0x214e0.c",
-      "sha256": "1b471398016aca5d386007ab6145c2917d960db199ff12611c69fa047383edc4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5123c66a0d6a7fbc890f901606432aa6de80b297bf9b977c07f36a7c1f8cd5c5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseData、__android_log_print、BleGattMgr_SetAdvertiseData；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21530",
@@ -1801,9 +1904,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseParam",
       "relative_path": "functions/0x21530.c",
-      "sha256": "665a097e8b208bed3ce54ffc7183b06d05495dc74ab212aa25bc0bfc8fa80dfd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "206654c1d90aa06a2c199c046b9df26d3a4890d98e6fdef8d879f430ce12dc56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseParam、__android_log_print、BleGattMgr_SetAdvertiseParam；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x2156c",
@@ -1812,9 +1916,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseStart",
       "relative_path": "functions/0x2156c.c",
-      "sha256": "6eb4666052aa295eed526d7b8109807e983602474046e78bd8a8a66a7c79eb28",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f26dfcf763c5dd67438f383a1861c91985499ab4f7856e5be2e76160f78c1674",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseStart、__android_log_print、BleGattMgr_SetAdvertiseStart；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x215bc",
@@ -1823,9 +1928,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseStop",
       "relative_path": "functions/0x215bc.c",
-      "sha256": "b3b81177bdf29c8e205be303bd70915ccc37acf6a48723f13fbc893f77b3eda4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c38edf03c7976d9f27f0b28da135da9e30c53be183a55035689011af3d0e645d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGattMgr_SetAdvertiseStop、__android_log_print、BleGattMgr_SetAdvertiseStop；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x215f0",
@@ -1834,9 +1940,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleInit",
       "relative_path": "functions/0x215f0.c",
-      "sha256": "4630771e547964fe02b3d95574113ac162e01a3d20eabd2235a0fba66fd64c2f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fcf3e6eb94e4b334dbb91494e918bc1a0fd1c54815ff1cae0e193e38bc286e93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleInit、__android_log_print、BleInit；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21624",
@@ -1845,9 +1952,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleDeinit",
       "relative_path": "functions/0x21624.c",
-      "sha256": "06f661182c7cb0a1250d74f584c0b0cd8beab697955baa46d4d2a69f3fbb08f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2123db4468e552f1bc59f87f9e820dca1a81881de396457d4c0cf40b186a4bb0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleDeinit、__android_log_print、BleDeinit；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x2165c",
@@ -1856,9 +1964,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleSetParam",
       "relative_path": "functions/0x2165c.c",
-      "sha256": "5abfbb1dc1739ca207211be7aa89eb295c0f12adc2d024d71ea6ba0609abda8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a55f02bb00c9656478c350d35c681bdcf208b84818a890fb3781f163f646ecf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleSetParam、__android_log_print、BleSetParam；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21694",
@@ -1867,9 +1976,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleGetAdvPower",
       "relative_path": "functions/0x21694.c",
-      "sha256": "b5b8ee6e56558944b9169a9235cf7b3ff9b495ca9cbf5c180db98ab6e4439d99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "70f206c8eed8b59950d00dd03f43e503473864baa29d6259d260665457d17aab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleGetAdvPower、__android_log_print、BleGetAdvPower；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x216cc",
@@ -1878,9 +1988,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleStartAdv",
       "relative_path": "functions/0x216cc.c",
-      "sha256": "9c29eb3fa83dab6b0f1eeb2cd964b9441ae45ebe6ad58e87407988ec8977f5a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75699993e690ef762f43ffcc7ca5eb18966a5118086d971246bec8715248f683",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleStartAdv、__android_log_print、BleStartAdv；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21708",
@@ -1889,9 +2000,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::bleStopAdv",
       "relative_path": "functions/0x21708.c",
-      "sha256": "958fb4cd7d2b3010da4273edae81b0b39601f8a9f87d1ab8478fd87ec05463f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c04d77a9a022a32349043643fcb0c24bae9813959f33e1b4399149940fa4bdd1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::bleStopAdv、__android_log_print、BleStopAdv；使用字符串 \"RG440_BlueTooth\"；返回处理结果"
     },
     {
       "address": "0x21740",
@@ -1900,9 +2012,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btSrv_getBtModuleName",
       "relative_path": "functions/0x21740.c",
-      "sha256": "afec5322688193aaf49b3831edab8cdb32f3045c7d8c8d172e5354e280029f7e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22d5a148aab24fa313f1ca7cdc8ef262dc993c54439e7aa79c03169d2b8c1505",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btSrv_getBtModuleName、__android_log_print、abort；使用字符串 \"RG440_BlueTooth\"；根据条件分支处理"
     },
     {
       "address": "0x21788",
@@ -1911,9 +2024,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_getIncomingCallPhone",
       "relative_path": "functions/0x21788.c",
-      "sha256": "83d0ffbf192f98b359a1b0ec3d9365c9a7a9c739424c035f5b085052794d1ecc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e50b3220a62111859868648b9ea3ccee47d227bdb8ee3342ac7c9edf072a5116",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_getIncomingCallPhone、__android_log_print、BTPhoneMgr_getIncomingCallPhone；使用字符串 \"RG440_BlueTooth\"；根据条件分支处理"
     },
     {
       "address": "0x217e0",
@@ -1922,9 +2036,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_getOutgoingCallPhone",
       "relative_path": "functions/0x217e0.c",
-      "sha256": "1f03f027b131b63dac9f85b58080edb4c6a118f1ba3b5f2047a812c84ecc3fb4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0985bd4deae53f6ad7ed720dae31265942c54ac121c5eeefed5a094920b4c5be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_getOutgoingCallPhone、__android_log_print、BTPhoneMgr_getOutgoingCallPhone；使用字符串 \"RG440_BlueTooth\"；根据条件分支处理"
     },
     {
       "address": "0x21838",
@@ -1933,9 +2048,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btPhoneMgr_getProgressCallPhone",
       "relative_path": "functions/0x21838.c",
-      "sha256": "5a3976d83d699214234f5d5e11cfd427ddfe2676cc3dbe5e83771351da6de908",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c95e5709de44ccab5eb19593ce26d1e484fcfe9f472674fde9ab89fcbe41f8f8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btPhoneMgr_getProgressCallPhone、__android_log_print、BTPhoneMgr_getProgressCallPhone；使用字符串 \"RG440_BlueTooth\"；根据条件分支处理"
     },
     {
       "address": "0x21890",
@@ -1944,9 +2060,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btRfcommMgr_connect",
       "relative_path": "functions/0x21890.c",
-      "sha256": "f7b3192fa2088f7c36fc6ac23b2b36668c2ce29bc9902e9a81f7170434b5ddee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18ead973b9bed13d9bdf1218164b6aa82c5876fbf54e6050b7057b56025943b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btRfcommMgr_connect、__android_log_print、BTRfcommMgr_connect、pstBtAddr；使用字符串 \"RG440_BlueTooth\"；根据条件分支处理"
     },
     {
       "address": "0x21928",
@@ -1955,9 +2072,10 @@
       "mode": "Thumb",
       "qualified_name": "spbt::RG440_BlueTooth::btRfcommMgr_disconnect",
       "relative_path": "functions/0x21928.c",
-      "sha256": "fbb228740523cd38f491ba124c050b217af70b35c6c440d14f4cd9abe456d8e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3573bef2b824322b87f0b197543aef14f26cc1494bdba1e53520f884331bda31",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spbt::RG440_BlueTooth::btRfcommMgr_disconnect、__android_log_print、pstBtAddr、BTRfcommMgr_disconnect；使用字符串 \"RG440_BlueTooth\"；根据条件分支处理"
     },
     {
       "address": "0x21da8",
@@ -2056,9 +2174,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>,std::_Select1st<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,android::sp<spbt::BTApplicationDeathRecipient>>>>::_M_erase",
       "relative_path": "functions/0x21ed0.c",
-      "sha256": "1c65f1a99c8013b84bbfbfd58bd72e66c9134269674161d8d265151ac12c458f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "242ec3219e60c74151ab6618a1e45f5cbbe0bc47bf856c46f5ef75e984d8c201",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::decStrong、operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x21f70",

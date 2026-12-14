@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_slist_free_all、curl_msnprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00020e30、FUN_00023ba0、FUN_0003bd58、FUN_00020dc4、FUN_00023bac，使用字符串 "Moving trailers state machine from initialize…"，并访问全局量 LAB_00049732，根据条件分支处理。
 // 名称：FUN_000495ec
 // 地址：0x495ec
 // 组件：libcurl.so

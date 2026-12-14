@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_mq_queue_reinit），调用 warn_slowpath_null、blk_mq_sysfs_unregister、blk_mq_map_swqueue。
+// 功能：队列的 CPU 热插拔重初始化：在持有 sysfs_lock 下注销 sysfs、调用 blk_mq_map_swqueue 重建映射、再重新注册 sysfs。
 // 名称：blk_mq_queue_reinit
 // 地址：0xc0520fa4
 // 组件：Linux

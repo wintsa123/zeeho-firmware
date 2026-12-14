@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_end_request_cur），调用 blk_end_bidi_request。
+// 功能：按当前 bio 的剩余长度结束请求的一部分，并转交 blk_end_bidi_request 处理，返回剩余字节数。
 // 名称：blk_end_request_cur
 // 地址：0xc051bb64
 // 组件：Linux

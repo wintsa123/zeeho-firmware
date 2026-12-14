@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：递归释放 cJSON 节点链：沿 next 遍历，按标志位释放子节点、字符串值与键名，最后释放节点自身，使用全局 free 钩子
 // 名称：cJSON_Delete
 // 地址：0x573a7c
 // 组件：libaws-cpp-sdk-core.so

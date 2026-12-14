@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：用自定义分配器释放字节块：param_1 为空或数据指针为空时返回 0；否则把数据指针和长度交给 FUN_004f89f4 清零释放，并清空槽位。
 // 名称：FUN_004f7fdc
 // 地址：0x4f7fdc
 // 组件：libaws-cpp-sdk-core.so

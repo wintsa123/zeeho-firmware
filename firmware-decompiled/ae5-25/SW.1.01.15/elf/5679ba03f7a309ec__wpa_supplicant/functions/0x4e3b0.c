@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x2dc] == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00053d14、FUN_0001e1d4、FUN_00025888，使用字符串 "P2P: Ignore WPS fail event - P2P provisioning…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0004e3b0
 // 地址：0x4e3b0
 // 组件：wpa_supplicant

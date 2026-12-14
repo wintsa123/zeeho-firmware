@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_acl、current_umask 的调用。
+// 功能：创建 inode 时依据默认 ACL 生成访问 ACL 并调整 mode：清零两个输出参数（*param_4=0,*param_3=0）；若 inode 为符号链接（mode&0xf000==0xa000）或文件系统未启用 POSIX ACL（0x10000 位未置位）直接返回 0；get_acl(inode, ACL_TYPE_DEFAULT=0x4000) 取默认 ACL：为空或 -EOPNOTSUPP 时调用 current_umask() 清除 mode 中 umask 位返回 0；否则 posix_acl_clone 克隆默认 ACL，posix_acl_create_masq 调整 mode 与克隆权限；masq 非 0 时把克隆存入 *param_4；目录（0x4000）把原默认 ACL 存入 *param_3 返回 0，非目录释放原默认 ACL；失败分支释放克隆并返回错误码或 0
 // 名称：posix_acl_create
 // 地址：0xc04c2350
 // 组件：Linux

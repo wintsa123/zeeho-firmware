@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fpos、std::streambuf::gptr 的调用。
+// 功能：事件流缓冲的定位操作：按偏移/方向调整读写位置，处理事件流缓冲的 seek 限制。
 // 名称：seekoff
 // 地址：0x3657b0
 // 组件：libaws-cpp-sdk-core.so

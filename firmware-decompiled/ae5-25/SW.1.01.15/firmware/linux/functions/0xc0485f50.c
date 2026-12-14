@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：判断物理地址是否位于 memblock.memory：用 memblock_search 在 memory region 数组中查找并返回是否命中。
 // 名称：memblock_is_memory
 // 地址：0xc0485f50
 // 组件：Linux

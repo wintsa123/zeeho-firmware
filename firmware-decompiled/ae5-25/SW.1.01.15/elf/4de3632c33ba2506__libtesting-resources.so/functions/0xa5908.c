@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、internal::posix::Abort 的调用。
+// 功能：TestPartResultArray::GetTestPartResult：按索引返回结果，越界时打印错误并 Abort。
 // 名称：GetTestPartResult
 // 地址：0xa5908
 // 组件：libtesting-resources.so

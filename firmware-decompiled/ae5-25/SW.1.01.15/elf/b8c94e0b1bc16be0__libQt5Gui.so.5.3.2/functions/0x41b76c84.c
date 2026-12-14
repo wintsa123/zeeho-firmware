@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isValid 的调用。
+// 功能：实现 fullRectPoints：处理相关业务逻辑；调用 QPageLayout::fullRectPoints、isValid、FUN_41b76a3c，根据条件分支处理，返回处理结果。
 // 名称：fullRectPoints
 // 地址：0x41b76c84
 // 组件：libQt5Gui.so.5.3.2

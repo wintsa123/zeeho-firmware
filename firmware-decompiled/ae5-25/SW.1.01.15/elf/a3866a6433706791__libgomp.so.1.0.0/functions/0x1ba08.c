@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、SBORROW4 的调用。
+// 功能：实现 GOMP_loop_start：初始化、分配或创建对象并建立所需关联；调用 coprocessor_movefromRt、FUN_000253f4、FUN_0002407c、FUN_0001ac1c、SBORROW4，操作全局量 LAB_0001ba80、LAB_0001bbc8，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_loop_start
 // 地址：0x1ba08
 // 组件：libgomp.so.1.0.0

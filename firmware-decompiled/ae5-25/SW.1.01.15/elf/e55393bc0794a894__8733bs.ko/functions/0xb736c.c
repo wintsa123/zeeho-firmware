@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_power_on、rtw_start_drv_threads 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 rtw_hal_power_on、FUN_000b6dc4、FUN_000b7298、rtw_start_drv_threads、printk，使用字符串 "%s%sRTW: ERROR %s: Start threads Failed! "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b736c
 // 地址：0xb736c
 // 组件：8733bs.ko

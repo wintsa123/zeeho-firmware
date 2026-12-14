@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x15c 处的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_0003cd9c、s、FUN_0003148e、FUN_0001c8b2，使用字符串 "mDNS_ActivateNetWake_internal: NetworkInterfa…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_00022238
 // 地址：0x22238
 // 组件：mdnsd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、_M_ptr 的调用。
+// 功能：unique_ptr<Directory, Aws::Deleter>::release：取出内部 Directory* 并把存储指针清空，返回原指针而不释放。
 // 名称：release
 // 地址：0x343b82
 // 组件：libaws-cpp-sdk-core.so

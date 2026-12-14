@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、android::Mutex::lock 的调用。
+// 功能：实现 unborrow：处理相关业务逻辑；调用 resourcemanager::CResourceHolder::unborrow、AutoTrace::AutoTrace、android::Mutex::lock、RMTLogError、android::Parcel::Parcel，使用字符串 "unborrow"，根据条件分支处理，返回处理结果。
 // 名称：unborrow
 // 地址：0x2112c
 // 组件：libresourcemanager_client.so

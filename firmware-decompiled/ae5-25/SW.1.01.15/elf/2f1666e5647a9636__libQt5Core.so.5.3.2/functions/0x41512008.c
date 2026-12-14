@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toUcs4_helper 的调用。
+// 功能：实现 toUcs4：处理相关业务逻辑；调用 QString::toUcs4、FUN_41512630、FUN_415129ec、toUcs4_helper、FUN_415129bc，返回处理结果。
 // 名称：toUcs4
 // 地址：0x41512008
 // 组件：libQt5Core.so.5.3.2

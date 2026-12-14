@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、InventoryConfiguration::Id_abi_cxx11_ 的调用。
+// 功能：实现 payload[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::SetBucketInventoryConfigurationRequest::payload_abi_cxx11_、std::__cxx11::stringstream::stringstream、InventoryConfiguration::Id_abi_cxx11_、InventoryConfiguration::IsEnabled、InventoryConfiguration::Filter，使…
 // 名称：payload[abi:cxx11]
 // 地址：0x20cc24
 // 组件：libalibabacloud-oss-cpp-sdk.so

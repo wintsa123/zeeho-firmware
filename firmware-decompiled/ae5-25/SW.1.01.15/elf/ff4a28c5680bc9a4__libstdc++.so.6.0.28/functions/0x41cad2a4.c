@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、CARRY4 的调用。
+// 功能：实现 seekoff：处理相关业务逻辑；调用 std::strstreambuf::seekoff、VectorShiftRight、CARRY4、SBORROW4，操作全局量 LAB_41cad2e0、LAB_41cad2c6，根据条件分支处理，读写参数对象字段。
 // 名称：seekoff
 // 地址：0x41cad2a4
 // 组件：libstdc++.so.6.0.28

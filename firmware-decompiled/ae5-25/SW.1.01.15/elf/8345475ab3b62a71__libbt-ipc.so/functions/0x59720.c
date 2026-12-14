@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type、memcmp 的调用。
+// 功能：应用指定连接的 ACL 流控参数：若连接存在且 20 字节流规范发生变化则复制到连接记录，并在需要时置位待处理标志 0x200 驱动状态机。
 // 名称：lib_hci_flow_control
 // 地址：0x59720
 // 组件：libbt-ipc.so

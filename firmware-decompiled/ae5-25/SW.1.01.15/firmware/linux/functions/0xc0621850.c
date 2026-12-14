@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：汇总基础统计：若给出 per-CPU 统计区则关闭 BH 后逐 CPU 累加 bytes/packets，否则直接读取 bstats，用 64 位加法输出到 gnet_dump 统计字段。
 // 名称：__gnet_stats_copy_basic
 // 地址：0xc0621850
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_mcount_nc、DirectFBInit 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __gnu_mcount_nc、DirectFBInit、DirectFBError、strcmp、fprintf，使用字符串 "DirectFBInit() failed"，并访问全局量 LAB_00010826，根据条件分支处理。
 // 名称：FUN_00010780
 // 地址：0x10780
 // 组件：dfbg

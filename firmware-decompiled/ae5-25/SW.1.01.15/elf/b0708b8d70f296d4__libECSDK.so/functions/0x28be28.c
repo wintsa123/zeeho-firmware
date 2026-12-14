@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getwc、ungetwc 的调用。
+// 功能：实现 underflow：处理相关业务逻辑；调用 getwc、ungetwc，返回处理结果。
 // 名称：underflow
 // 地址：0x28be28
 // 组件：libECSDK.so

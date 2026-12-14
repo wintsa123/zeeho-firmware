@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 validate_xmit_skb_list、dev_hard_start_xmit 的调用。
+// 功能：在指定发送队列上直接发送 skb 链表：可选调用 validate_xmit_skb_list 校验，处理队列停用/未初始化情形后调用 dev_hard_start_xmit 发包；若发包后仍有剩余则更新 qdisc 统计并 __netif_schedule 重新调度，返回发送结果。
 // 名称：sch_direct_xmit
 // 地址：0xc063da40
 // 组件：Linux

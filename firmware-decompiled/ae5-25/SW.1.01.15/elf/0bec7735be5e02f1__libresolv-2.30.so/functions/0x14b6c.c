@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail，使用字符串 "n < statp->nscount"。
 // 名称：FUN_00014b6c
 // 地址：0x14b6c
 // 组件：libresolv-2.30.so

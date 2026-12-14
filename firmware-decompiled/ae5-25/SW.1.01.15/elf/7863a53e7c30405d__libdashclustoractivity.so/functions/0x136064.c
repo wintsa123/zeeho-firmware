@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RejectCall 的调用。
+// 功能：DialogConnect::slot_headset_rejectcall：当通话状态 this+0x44 处于 1..3 时，以 this+0x90 地址调用 RejectCall 执行拒接。
 // 名称：slot_headset_rejectcall
 // 地址：0x136064
 // 组件：libdashclustoractivity.so

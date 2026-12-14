@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::FirstChild、XMLNode::SetValue 的调用。
+// 功能：清空元素原有文本子节点，若给定非空字符串则新建文本节点并设置其内容，返回首文本子节点。
 // 名称：SetText
 // 地址：0x38830c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_request_sample、avio_rl16 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avpriv_request_sample、avio_rl16、avio_rl32、FUN_0007c6b8、FUN_0007c668，使用字符串 "wav header size < 14"，并访问全局量 LAB_0007c78c，根据条件分支处理。
 // 名称：FUN_0007c720
 // 地址：0x7c720
 // 组件：libavformat.so.56.15.102

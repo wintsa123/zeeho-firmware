@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 round_jiffies_up 的调用。
+// 功能：计算请求的最终超时时刻：将传入超时值与 round_jiffies_up 后的 jiffies+BLK_MAX_TIMEOUT 上界比较并取较小者，防止超时时刻过晚。
 // 名称：blk_rq_timeout
 // 地址：0xc052002c
 // 组件：Linux

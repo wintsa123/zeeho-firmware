@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QTextTable::mergeCells。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b2ddf4、FUN_41b1da8e、FUN_41b274d2、FUN_41b27636、FUN_41b2742e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41b2f1ac
 // 地址：0x41b2f1ac
 // 组件：libQt5Gui.so.5.3.2

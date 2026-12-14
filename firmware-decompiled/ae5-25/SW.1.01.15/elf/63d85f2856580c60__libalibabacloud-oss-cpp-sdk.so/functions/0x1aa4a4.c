@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr、vector 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001aad98、shared_ptr、vector、FUN_001aae92、FUN_001aaebe，操作全局量 PTR_FUN_001aa558_1_00271df4，读写参数对象字段。
 // 名称：FUN_001aa4a4
 // 地址：0x1aa4a4
 // 组件：libalibabacloud-oss-cpp-sdk.so

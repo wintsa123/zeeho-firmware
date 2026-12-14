@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 0x20 按位与的结果是否为零。
+// 功能：实现 ltecoex_reg_read_88xx：查询、读取或获取所需数据；调用 ready，使用字符串 "[ERR]lte ready(R) "，根据条件分支处理，包含循环遍历。
 // 名称：ltecoex_reg_read_88xx
 // 地址：0xbf87e
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 round_jiffies、mod_timer 的调用。
+// 功能：启用网络设备看门狗：仅当 netdev_ops->ndo_tx_timeout 回调存在时，把 watchdog_timeo 缺省设为 500，调用 mod_timer 在 round_jiffies(now+timeout) 触发，并在定时器新挂入时递增设备引用计数。
 // 名称：__netdev_watchdog_up
 // 地址：0xc063dcb0
 // 组件：Linux

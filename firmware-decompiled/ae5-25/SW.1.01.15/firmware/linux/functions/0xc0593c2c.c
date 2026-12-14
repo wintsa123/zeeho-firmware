@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、zs_map_object 的调用。
+// 功能：从指定 slot 还原一页数据：空页或零页填 0，整页未压缩直接拷贝，压缩页调用 zcomp_decompress 解压并记录失败。
 // 名称：zram_decompress_page
 // 地址：0xc0593c2c
 // 组件：Linux

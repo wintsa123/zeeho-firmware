@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：从代理选项创建代理配置：类型为 LEGACY(0) 时记录不支持日志并返回空，否则调用 0x44a178 构建配置
 // 名称：aws_http_proxy_config_new_from_proxy_options
 // 地址：0x44a402
 // 组件：libaws-cpp-sdk-core.so

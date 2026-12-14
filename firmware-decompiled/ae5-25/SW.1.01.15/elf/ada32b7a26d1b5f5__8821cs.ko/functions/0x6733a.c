@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _sha256_init、sha256_process 的调用。
+// 功能：实现 sha256_vector：处理相关业务逻辑；调用 _sha256_init、sha256_process、sha256_done，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sha256_vector
 // 地址：0x6733a
 // 组件：8821cs.ko

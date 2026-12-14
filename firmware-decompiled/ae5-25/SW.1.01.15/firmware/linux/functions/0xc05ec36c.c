@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、i2c_transfer 的调用。
+// 功能：SMBus 传输分发：校验事务类型与块写长度，按适配器能力选择原生 smbus_xfer 或经 i2c_transfer 协议封装，并处理 PEC 校验字节。
 // 名称：i2c_smbus_xfer
 // 地址：0xc05ec36c
 // 组件：Linux

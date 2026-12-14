@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 psVar3 偏移 9 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d8b4be、FUN_ram_02dffd8c、FUN_ram_02d8b4b2，使用字符串 "<Audio Codec>Unsupport, wfmt:%x, AudioCodec:%…"，并访问全局量 PTR_FUN_ram_02dfb476_ram_02ea818c，根据条件分支处理。
 // 名称：FUN_ram_02dffe36
 // 地址：0x2dffe36
 // 组件：eCos

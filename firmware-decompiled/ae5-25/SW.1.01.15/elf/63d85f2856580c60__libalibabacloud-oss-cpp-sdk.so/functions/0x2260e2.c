@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 put_time<char>：设置、写入或发送数据；调用 std::_Put_time<char> std::put_time<char>、std::put_time<char>，返回处理结果。
 // 名称：put_time<char>
 // 地址：0x2260e2
 // 组件：libalibabacloud-oss-cpp-sdk.so

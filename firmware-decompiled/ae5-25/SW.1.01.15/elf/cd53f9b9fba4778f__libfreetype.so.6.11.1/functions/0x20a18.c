@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Glyph_Copy、FT_Stroker_ParseOutline 的调用。
+// 功能：实现 FT_Glyph_Stroke：处理相关业务逻辑；调用 FT_Glyph_Copy、FT_Stroker_ParseOutline、FT_Stroker_GetCounts、FT_Outline_Done、FT_Outline_New，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_Glyph_Stroke
 // 地址：0x20a18
 // 组件：libfreetype.so.6.11.1

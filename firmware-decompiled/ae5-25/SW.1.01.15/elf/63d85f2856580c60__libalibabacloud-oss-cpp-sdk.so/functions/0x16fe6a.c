@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018a950。
+// 功能：实现 GetBucketLogging：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketLogging、FUN_0017cf3a、FUN_0018a950，返回处理结果。
 // 名称：GetBucketLogging
 // 地址：0x16fe6a
 // 组件：libalibabacloud-oss-cpp-sdk.so

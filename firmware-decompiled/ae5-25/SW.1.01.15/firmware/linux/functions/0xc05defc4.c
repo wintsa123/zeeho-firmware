@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hid_parse_report 的调用。
+// 功能：配件 HID 报告描述符解析回调：从配件设备私有数据 +0xef0 取出报告描述符地址与长度，调用 hid_parse_report 解析，返回 0。
 // 名称：acc_hid_parse
 // 地址：0xc05defc4
 // 组件：Linux

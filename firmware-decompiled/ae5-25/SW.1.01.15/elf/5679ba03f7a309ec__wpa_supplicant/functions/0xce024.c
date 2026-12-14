@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 piVar3[0x68] + 8 处的函数指针间接调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00020a34、frequencies、memset、FUN_000cdfd8，使用字符串 "Determining shared radio frequencies (max len…"，并访问全局量 LAB_000ce0c0，根据条件分支处理。
 // 名称：FUN_000ce024
 // 地址：0xce024
 // 组件：wpa_supplicant

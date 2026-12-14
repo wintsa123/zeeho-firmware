@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SystemUpgrade slot_ShowUpdateInfo 中可见请求重绘。
+// 功能：显示更新信息：把 std::string 转 QString 并按 \\n 分行，清空 QPlainTextEdit 后逐行 appendPlainText，滚动到底部并刷新。
 // 名称：slot_ShowUpdateInfo
 // 地址：0x15fac8
 // 组件：libdashclustoractivity.so

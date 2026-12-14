@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sb_end_write 的调用。
+// 功能：mnt_drop_write：释放此前 mnt_want_write 取得的 mount 写计数：mnt_writers 减一并调用 __sb_end_write 释放超级块写权限。
 // 名称：mnt_drop_write
 // 地址：0xc04a51d0
 // 组件：Linux

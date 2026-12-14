@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、_xfer_secondary_pool 的调用。
+// 功能：强制从输入池向 secondary pool 转移数据（xfer_secondary_pool）。
 // 名称：push_to_pool
 // 地址：0xc0568e30
 // 组件：Linux

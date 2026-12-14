@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：请求 960 蓝牙设备的名称、版本与地址。
 // 名称：dashclustorModule_getBtDeviceInfo960
 // 地址：0x2b5e8
 // 组件：libdashclustormodule.so

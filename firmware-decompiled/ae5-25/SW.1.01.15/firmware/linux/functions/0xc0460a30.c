@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：内核 panic 主流程：关闭中断并锁住 panic 自旋，停其他 CPU，打印 panic 消息、栈与寄存器，执行 panic notifier、kmsg_dump、控制台刷新并最终进入挂机循环。
 // 名称：panic
 // 地址：0xc0460a30
 // 组件：Linux

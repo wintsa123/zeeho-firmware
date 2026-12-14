@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、android::Mutex::lock 的调用。
+// 功能：实现 binderDied：处理相关业务逻辑；调用 accessory::MultiProcessNotifierDeathRecipient::binderDied、__android_log_print、android::Mutex::lock、FUN_00023bea、FUN_00023c14，使用字符串 "%s enter"，根据条件分支处理，读写参数对象字段。
 // 名称：binderDied
 // 地址：0x23c40
 // 组件：libservice_framework_1_0.so.0.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00012684、FUN_000124fc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00012684、FUN_000124fc、FUN_000126dc，使用字符串 "attempted to write entries into a file"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000135a8
 // 地址：0x135a8
 // 组件：mount.exfat-fuse

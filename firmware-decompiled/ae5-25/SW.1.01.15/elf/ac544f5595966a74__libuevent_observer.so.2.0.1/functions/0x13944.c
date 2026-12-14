@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Looper::wake、android::Thread::join 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 service_utils::EventLooper::stop、android::Looper::wake、android::Thread::join，返回处理结果。
 // 名称：stop
 // 地址：0x13944
 // 组件：libuevent_observer.so.2.0.1

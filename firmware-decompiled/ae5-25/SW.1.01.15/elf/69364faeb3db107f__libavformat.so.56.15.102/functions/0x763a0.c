@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_parser_init、av_parser_parse2 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_parser_init、av_parser_parse2、av_parser_close、avpriv_set_pts_info，使用字符串 "56"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000763a0
 // 地址：0x763a0
 // 组件：libavformat.so.56.15.102

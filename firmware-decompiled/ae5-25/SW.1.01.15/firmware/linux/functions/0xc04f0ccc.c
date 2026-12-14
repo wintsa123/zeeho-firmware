@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的移除路径（yaffs_remove_obj_from_dir），调用 yaffs_verify_obj_in_dir、yaffs_verify_dir。
+// 功能：从父目录子对象链表摘除 yaffs_obj：先调用 yaffs_verify_obj_in_dir/yaffs_verify_dir 校验，若 dev 注册了删除回调则调用它，然后更新 children 双向链表指针、清空 parent 指针并再次校验目录。
 // 名称：yaffs_remove_obj_from_dir
 // 地址：0xc04f0ccc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_connection_ref、dbus_connection_set_allow_anonymous 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 dbus_connection_ref、dbus_connection_set_allow_anonymous、operator_new、FUN_00025fa2、thunk_FUN_00021e0e，使用字符串 "QDBusServer-"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00026138
 // 地址：0x26138
 // 组件：libQt5DBus.so.5.3.2

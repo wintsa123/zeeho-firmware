@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 anon_vma_prepare、down_write 的调用。
+// 功能：向下扩展栈 VMA：按新地址检查 RLIMIT_STACK 与相邻 VMA 边界，调用 acct_stack_growth 记账并调整 vma->vm_start，更新 mm 计数与 gap，返回错误码。
 // 名称：expand_downwards
 // 地址：0xc047f5c8
 // 组件：Linux

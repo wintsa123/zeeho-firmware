@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_last_error 的调用。
+// 功能：STS 重试任务完成回调：无错误时进入 0x41974c 构建并签名 STS 请求；有错误时记录日志并销毁请求上下文。
 // 名称：FUN_00419198
 // 地址：0x419198
 // 组件：libaws-cpp-sdk-core.so

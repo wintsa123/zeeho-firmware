@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *DAT_000a1b08 + 4 处的函数指针间接调用。
+// 功能：实现 protobuf_ShutdownFile_google_2fprotobuf_2fcompiler_2fplugin_2eproto：清理、释放相关资源或注销对象；调用 google::protobuf::compiler::protobuf_ShutdownFile_google_2fprotobuf_2fcompiler_2fplugin_2eproto，操作全局量 DAT_000a1b08、DAT_000a1b0c，根据条件分支处理，返回处理结果。
 // 名称：protobuf_ShutdownFile_google_2fprotobuf_2fcompiler_2fplugin_2eproto
 // 地址：0x3d9c0
 // 组件：libprotoc.so.8.0.0

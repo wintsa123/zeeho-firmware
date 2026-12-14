@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：释放 unsigned char 数组：按分配头定位长度并交还 Aws 数组分配器
 // 名称：DeleteArray<unsigned_char>
 // 地址：0x32c7c2
 // 组件：libaws-cpp-sdk-core.so

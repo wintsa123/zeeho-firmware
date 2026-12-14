@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x14 处的函数指针间接调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QProxyStyle::event、FUN_418a8644、FUN_4186e0fe，返回处理结果，反编译提示：通过 *piVar1 + 0x14 处的函数指针间接调用。
 // 名称：event
 // 地址：0x418a8b0c
 // 组件：libQt5Widgets.so.5.3.2

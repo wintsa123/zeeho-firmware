@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 char const* 键数组中线性查找与给定 string 常量相等的 C 字符串项，使用 string 相等比较，返回匹配位置或末尾。
 // 名称：__find_if<char_const**,__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>>
 // 地址：0x3c4f6c
 // 组件：libaws-cpp-sdk-core.so

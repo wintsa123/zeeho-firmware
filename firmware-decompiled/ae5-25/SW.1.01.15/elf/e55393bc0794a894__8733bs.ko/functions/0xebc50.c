@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1 与掩码 1 按位与的结果是否为零。
+// 功能：实现 phydm_ones_num_in_bitmap：处理相关业务逻辑；根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：phydm_ones_num_in_bitmap
 // 地址：0xebc50
 // 组件：8733bs.ko

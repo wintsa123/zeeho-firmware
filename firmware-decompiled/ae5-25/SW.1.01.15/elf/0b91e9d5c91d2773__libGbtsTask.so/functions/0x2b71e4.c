@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUtf16StrLen 的调用。
+// 功能：实现 CsrUtf16StringSerLen：处理相关业务逻辑；调用 CsrUtf16StrLen、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrUtf16StringSerLen
 // 地址：0x2b71e4
 // 组件：libGbtsTask.so

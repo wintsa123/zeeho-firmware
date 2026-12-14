@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::SkipWhiteSpace、XMLUtil::StringEqual 的调用。
+// 功能：XMLDocument 的 Identify 实现：根据 XML 节点头/注释/声明/元素等字符串判定节点类型。
 // 名称：Identify
 // 地址：0x386c90
 // 组件：libaws-cpp-sdk-core.so

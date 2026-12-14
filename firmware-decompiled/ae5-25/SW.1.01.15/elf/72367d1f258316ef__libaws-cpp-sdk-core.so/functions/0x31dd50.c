@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock 的调用。
+// 功能：取得重试互斥锁后按给定毫秒时长调用条件变量定时等待，实现重试前退避休眠
 // 名称：RetryRequestSleep
 // 地址：0x31dd50
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：数组列表容量除法辅助：调用 __aeabi_uidiv 以 item_size 换算最大元素数并写回输出；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00547eb6
 // 地址：0x547eb6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_scch_by_cch_offset 的调用。
+// 功能：实现 rtw_get_scch_by_cch_opch：查询、读取或获取所需数据；调用 rtw_get_scch_by_cch_offset，根据条件分支处理。
 // 名称：rtw_get_scch_by_cch_opch
 // 地址：0x451f8
 // 组件：8821cs.ko

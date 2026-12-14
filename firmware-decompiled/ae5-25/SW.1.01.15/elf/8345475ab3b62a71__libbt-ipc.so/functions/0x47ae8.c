@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_state、avrcp_ct_set_busy 的调用。
+// 功能：AVRCP 播放接口：检查 HFP/AVRCP 状态并设置忙标志后调用 avrcp_ct_perform_operation(1)，未连接时触发 A2DP 连接器。
 // 名称：btAPI_AVRCP_CT_Play
 // 地址：0x47ae8
 // 组件：libbt-ipc.so

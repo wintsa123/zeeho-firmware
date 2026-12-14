@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：获取 cgroup 的 kernfs 锁与引用：根据 kernfs 节点定位 cgroup，检查 CSS_ONLINE/CSS_DYING 状态，必要时调用 cgroup_lock_and_drain_offline 等待离线 css 回收，返回可用 cgroup 或错误。
 // 名称：cgroup_kn_lock_live
 // 地址：0xc0458a98
 // 组件：Linux

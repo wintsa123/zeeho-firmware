@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TEST_Transform_Rectangles、direct_debug_at_always 的调用。
+// 功能：实现 TEST_Render_Point：检查条件或比较数据并返回判断结果；调用 TEST_Transform_Rectangles、direct_debug_at_always、s、dfb_gfxcard_fillrectangles，使用字符串 "%s( %p [%u] ) "，并访问全局量 LAB_0001160c，根据条件分支处理。
 // 名称：TEST_Render_Point
 // 地址：0x11438
 // 组件：libiwater_default.so

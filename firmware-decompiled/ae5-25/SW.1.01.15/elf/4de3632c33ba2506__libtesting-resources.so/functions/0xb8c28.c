@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b8cda。
+// 功能：将 std::string 字符迭代器适配为 std::find 辅助接口。
 // 名称：FUN_000b8c28
 // 地址：0xb8c28
 // 组件：libtesting-resources.so

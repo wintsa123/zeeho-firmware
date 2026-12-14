@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetThreadCount、GTestLog::GTestLog 的调用。
+// 功能：NoExecDeathTest::AssumeRole：检测线程数并创建管道、fork 子进程，为父子设置死亡测试读写描述符。
 // 名称：AssumeRole
 // 地址：0xa1790
 // 组件：libtesting-resources.so

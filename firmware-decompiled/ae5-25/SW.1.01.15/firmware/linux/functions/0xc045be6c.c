@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：cpuset 系统的 bind 通知：加 cpuset_mutex 并在关中断状态下将全局 cpuset 更新标志与 CPU 掩码快照写入全局变量，随后解锁。
 // 名称：cpuset_bind
 // 地址：0xc045be6c
 // 组件：Linux

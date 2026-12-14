@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、putHINFO 的调用。
+// 功能：实现 mDNSSendDNSMessage：输出日志或调试信息；调用 LogMsgWithLevel、putHINFO、DNSDigest_SignMessage、mDNSPlatformSendUDP、mDNSPlatformWriteTCP，使用字符串 "mDNSSendDNSMessage: invalid message %p %p %d"，并访问全局量 DAT_002b8a1c，根据条件分支处理。
 // 名称：mDNSSendDNSMessage
 // 地址：0x155768
 // 组件：libECSDK.so

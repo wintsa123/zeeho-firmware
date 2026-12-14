@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_cmp_int、mbedtls_mpi_div_mpi 的调用。
+// 功能：实现 mbedtls_mpi_mod_mpi：处理相关业务逻辑；调用 mbedtls_mpi_cmp_int、mbedtls_mpi_div_mpi、mbedtls_mpi_cmp_mpi、mbedtls_mpi_sub_mpi、mbedtls_mpi_add_mpi，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：mbedtls_mpi_mod_mpi
 // 地址：0x3056c
 // 组件：libaiot.so

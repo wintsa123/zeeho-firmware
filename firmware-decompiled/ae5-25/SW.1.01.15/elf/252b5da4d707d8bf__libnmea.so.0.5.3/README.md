@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 195 · 未确认 77 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 195 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libnmea.so.0.5.3`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · nmea\_property、nmea\_gen\_GPGGA、nmea\_gen\_GPGGA\_CP。以下功能依据静态注释推断。
+共享库 · nmea\_trace、nmea\_trace\_buff、nmea\_error。以下功能依据静态注释推断。
 
-- [0x120c8](functions/0x120c8.c) 返回表达式 &amp;DAT\_000261cc 的值。
-- [0x12178](functions/0x12178.c) 将调用转交给 nmea\_printf。
-- [0x121f0](functions/0x121f0.c) 将调用转交给 nmea\_printf。
+- [0x120d4](functions/0x120d4.c) 实现 nmea\_trace：输出日志或调试信息；调用 nmea\_property、vsnprintf，根据条件分支处理。
+- [0x12110](functions/0x12110.c) 实现 nmea\_trace\_buff：输出日志或调试信息；调用 nmea\_property，根据条件分支处理。
+- [0x12138](functions/0x12138.c) 实现 nmea\_error：输出日志或调试信息；调用 nmea\_property、vsnprintf，根据条件分支处理。
 
 ## 调用线索
 

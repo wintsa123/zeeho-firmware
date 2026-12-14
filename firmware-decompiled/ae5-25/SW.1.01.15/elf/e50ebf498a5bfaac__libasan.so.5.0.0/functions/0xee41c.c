@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、LZCOUNT、FUN_000ed6e4、FUN_000e538c、DataMemoryBarrier，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_00189a01，根据条件分支处理。
 // 名称：FUN_000ee41c
 // 地址：0xee41c
 // 组件：libasan.so.5.0.0

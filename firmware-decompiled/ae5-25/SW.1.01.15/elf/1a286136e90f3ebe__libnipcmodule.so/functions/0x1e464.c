@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：get_ipc_vehData：清零0x70字节返回结构，偏移0xc 置0xFF，再调用 api_logic_getVehData 填充车辆数据。
 // 名称：get_ipc_vehData
 // 地址：0x1e464
 // 组件：libnipcmodule.so

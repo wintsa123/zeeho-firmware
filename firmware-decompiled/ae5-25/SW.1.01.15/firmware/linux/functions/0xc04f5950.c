@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs2_do_endian_hdr_part_0 的调用。
+// 功能：初始化 checkpoint chunk 头：填写魔数 8、序列号、chunk 序号、校验和字段，16 字节头写入缓冲区首部，并按需做端序转换。
 // 名称：yaffs2_checkpt_init_chunk_hdr
 // 地址：0xc04f5950
 // 组件：Linux

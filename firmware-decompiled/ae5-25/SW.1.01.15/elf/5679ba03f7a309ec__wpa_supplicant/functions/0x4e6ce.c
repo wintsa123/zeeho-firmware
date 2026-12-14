@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2da 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004b564、FUN_000204c8、FUN_0004a074、FUN_0004b7e8、FUN_0004a202，使用字符串 "P2P: Missing peer address in invitation comma…"，并访问全局量 LAB_0004e770，根据条件分支处理。
 // 名称：FUN_0004e6ce
 // 地址：0x4e6ce
 // 组件：wpa_supplicant

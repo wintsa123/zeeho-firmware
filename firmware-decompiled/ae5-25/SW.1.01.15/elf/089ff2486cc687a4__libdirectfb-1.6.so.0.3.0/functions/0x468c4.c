@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_get_fusionee_path、direct_messages_info 的调用。
+// 功能：实现 Core_Resource_AddIdentity：设置、写入或发送数据；调用 memset、fusion_get_fusionee_path、direct_messages_info、direct_hash_lookup、direct_calloc，使用字符串 "Core/Resource: Adding ID %lu - \'%s\' "，根据条件分支处理，返回处理结果。
 // 名称：Core_Resource_AddIdentity
 // 地址：0x468c4
 // 组件：libdirectfb-1.6.so.0.3.0

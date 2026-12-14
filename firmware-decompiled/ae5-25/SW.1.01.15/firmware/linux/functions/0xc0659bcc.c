@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc 的调用。
+// 功能：创建本地端口绑定桶：从 net 的 bind_bucket 缓存分配并初始化端口号、网络命名空间归属以及空链表头，随后挂入桶哈希链。
 // 名称：inet_bind_bucket_create
 // 地址：0xc0659bcc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _iqk_rxk2setting_by_toneindex_8821c、odm_write_4byte 的调用。
+// 功能：实现 _iqk_rx_iqk_gain_search_fail_by_toneindex_8821c：查询、读取或获取所需数据；调用 _iqk_rxk2setting_by_toneindex_8821c、odm_write_4byte、_iqk_set_gnt_wl_gnt_bt、_iqk_check_cal_8821c，读写参数对象字段。
 // 名称：_iqk_rx_iqk_gain_search_fail_by_toneindex_8821c
 // 地址：0xfd426
 // 组件：8821cs.ko

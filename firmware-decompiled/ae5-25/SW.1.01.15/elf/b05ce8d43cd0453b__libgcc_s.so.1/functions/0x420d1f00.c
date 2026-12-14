@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、NAN 的调用。
+// 功能：实现 __divdc3：处理相关业务逻辑；调用 ABS、NAN、VectorSignedToFloat，操作全局量 LAB_420d1fac、LAB_420d2094，根据条件分支处理，返回处理结果。
 // 名称：__divdc3
 // 地址：0x420d1f00
 // 组件：libgcc_s.so.1

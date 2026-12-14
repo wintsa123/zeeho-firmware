@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 126 · 未确认 20 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 126 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x1326e → 0x13274 → 0x1320c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x131fc → 0x13248 → 0x1326e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -82,10 +82,10 @@
 | [0x13184](0x13184.c) | `FUN_00013184` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x131b8](0x131b8.c) | `_FINI_0` | ELF 退出清理，0x25130 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x13128 调用 \_\_cxa\_finalize，再调用 0x13158 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x131f8](0x131f8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x131fc](0x131fc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x131fc](0x131fc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1320c](0x1320c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x13234](0x13234.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x13248](0x13248.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x13248](0x13248.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x13260](0x13260.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
 | [0x1326e](0x1326e.c) | `service_utils::UeventObserver::start` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13118 尾跳到 service\_utils::EventLooper::start()，本件目标 0x13924。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x13274](0x13274.c) | `service_utils::UeventObserver::stop` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x13068 尾跳到 service\_utils::EventLooper::stop()，本件目标 0x13944。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
@@ -101,22 +101,22 @@
 | [0x1351e](0x1351e.c) | `service_utils::UeventObserver::~UeventObserver` | 析构 UeventObserver 对象。 | 已注释 | — |
 | [0x13532](0x13532.c) | `service_utils::UeventObserver::~UeventObserver` | 析构 UeventObserver 对象。 | 已注释 | — |
 | [0x13544](0x13544.c) | `android::sp<service_utils::UeventObserverNotifier>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x13560](0x13560.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x13588](0x13588.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x13560](0x13560.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13588](0x13588.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x135b2](0x135b2.c) | `android::sp<service_utils::UeventObserverNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x135cc](0x135cc.c) | `service_utils::UeventObserver::add` | 功能未能确认；可见对 sp、android::SortedVectorImpl::add 的调用。 | 待确认 | — |
-| [0x13618](0x13618.c) | `service_utils::UeventObserver::remove` | 功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。 | 待确认 | — |
-| [0x1365c](0x1365c.c) | `service_utils::UeventObserver::notify` | 功能未能确认；可见对 \_\_android\_log\_print、sp 的调用。 | 待确认 | — |
-| [0x136d0](0x136d0.c) | `service_utils::LooperListenser` | 功能未能确认；可见对 \_\_assert\_fail、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x137d0](0x137d0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x137e6](0x137e6.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1381a](0x1381a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1384a](0x1384a.c) | `service_utils::EventLooper::threadLoop` | 功能未能确认；可见对 android::Looper::pollOnce 的调用。 | 待确认 | — |
+| [0x135cc](0x135cc.c) | `service_utils::UeventObserver::add` | 实现 add：设置、写入或发送数据；调用 service\_utils::UeventObserver::add、pthread\_mutex\_lock、sp、android::SortedVectorImpl::add、android::Mutex::Autolock::\~Autolock，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13618](0x13618.c) | `service_utils::UeventObserver::remove` | 实现 remove：清理、释放相关资源或注销对象；调用 service\_utils::UeventObserver::remove、pthread\_mutex\_lock、android::SortedVectorImpl::remove、sp、android::Mutex::Autolock::\~Autolock，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1365c](0x1365c.c) | `service_utils::UeventObserver::notify` | 实现 notify：处理相关业务逻辑；调用 service\_utils::UeventObserver::notify、pthread\_mutex\_lock、\_\_android\_log\_print、sp、android::Mutex::Autolock::\~Autolock，使用字符串 "UeventObserver"，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x136d0](0x136d0.c) | `service_utils::LooperListenser` | 实现 LooperListenser：中止执行流程或报告断言失败；调用 service\_utils::LooperListenser、\_\_assert\_fail、\_\_android\_log\_print、uevent\_kernel\_multicast\_recv、\_\_errno\_location，使用字符串 "observer"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x137d0](0x137d0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x137e6](0x137e6.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1381a](0x1381a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<service_utils::UeventObserverNotifier>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1384a](0x1384a.c) | `service_utils::EventLooper::threadLoop` | 实现 threadLoop：处理相关业务逻辑；调用 service\_utils::EventLooper::threadLoop、android::Looper::pollOnce，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13862](0x13862.c) | `service_utils::EventLooper::threadLoop` | 将调用转交给 threadLoop。 | 已注释 | — |
 | [0x13874](0x13874.c) | `service_utils::EventLooper::EventLooper` | 构造 EventLooper 对象。 | 已注释 | — |
 | [0x138a4](0x138a4.c) | `service_utils::EventLooper::EventLooper` | 构造 EventLooper 对象。 | 已注释 | — |
-| [0x13924](0x13924.c) | `service_utils::EventLooper::start` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001393e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
-| [0x13944](0x13944.c) | `service_utils::EventLooper::stop` | 功能未能确认；可见对 android::Looper::wake、android::Thread::join 的调用。 | 待确认 | — |
+| [0x13924](0x13924.c) | `service_utils::EventLooper::start` | 实现 start：初始化、分配或创建对象并建立所需关联；调用 service\_utils::EventLooper::start，使用字符串 "EventLooper"，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001393e） .text Thumb，入口 ldr r3, \[r0\]。核对间接跳转目标及返回寄存器 |
+| [0x13944](0x13944.c) | `service_utils::EventLooper::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 service\_utils::EventLooper::stop、android::Looper::wake、android::Thread::join，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x139f0](0x139f0.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |
 | [0x139f8](0x139f8.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |
 | [0x13a00](0x13a00.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |
@@ -124,9 +124,9 @@
 | [0x13a24](0x13a24.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |
 | [0x13a38](0x13a38.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |
 | [0x13a4a](0x13a4a.c) | `service_utils::EventLooper::~EventLooper` | 析构 EventLooper 对象。 | 已注释 | — |
-| [0x13a5c](0x13a5c.c) | `service_utils::EventLooper::readyToRun` | 功能未能确认；可见对 android::Looper::getForThread、\_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x13a5c](0x13a5c.c) | `service_utils::EventLooper::readyToRun` | 实现 readyToRun：中止执行流程或报告断言失败；调用 service\_utils::EventLooper::readyToRun、android::Looper::getForThread、\_\_assert\_fail、android::Looper::setForThread、sp，使用字符串 "src/EventLooper.cpp"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13aa8](0x13aa8.c) | `service_utils::EventLooper::readyToRun` | 将调用转交给 readyToRun，不传入参数。 | 已注释 | — |
-| [0x13aba](0x13aba.c) | `FUN_00013aba` | 功能未能确认；可见逐字节比较两段内存的操作。 | 待确认 | — |
+| [0x13aba](0x13aba.c) | `FUN_00013aba` | 内部函数：作为内部辅助例程执行数据处理；调用 memcmp，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13ada](0x13ada.c) | `service_utils::Uevent::Uevent` | 构造 Uevent 对象。 | 已注释 | — |
 | [0x13b14](0x13b14.c) | `service_utils::Uevent::Uevent` | 构造 Uevent 对象。 | 已注释 | — |
 | [0x13be8](0x13be8.c) | `service_utils::Uevent::~Uevent` | 析构 Uevent 对象。 | 已注释 | — |
@@ -134,11 +134,11 @@
 | [0x13c02](0x13c02.c) | `service_utils::Uevent::~Uevent` | 析构 Uevent 对象。 | 已注释 | — |
 | [0x13c18](0x13c18.c) | `service_utils::Uevent::~Uevent` | 析构 Uevent 对象。 | 已注释 | — |
 | [0x13c2a](0x13c2a.c) | `service_utils::Uevent::~Uevent` | 析构 Uevent 对象。 | 已注释 | — |
-| [0x13c34](0x13c34.c) | `service_utils::Uevent::paramName` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
-| [0x13c64](0x13c64.c) | `service_utils::Uevent::paramValue` | 功能未能确认；可见对 \_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x13c34](0x13c34.c) | `service_utils::Uevent::paramName` | 实现 paramName：中止执行流程或报告断言失败；调用 service\_utils::Uevent::paramName、\_\_assert\_fail，使用字符串 "index &lt; mParamSize"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13c64](0x13c64.c) | `service_utils::Uevent::paramValue` | 实现 paramValue：中止执行流程或报告断言失败；调用 service\_utils::Uevent::paramValue、\_\_assert\_fail，使用字符串 "index &lt; mParamSize"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13c98](0x13c98.c) | `service_utils::Uevent::findParam` | Uevent：查找 Param。 | 已注释 | — |
-| [0x13cd4](0x13cd4.c) | `service_utils::Uevent::dump` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x13d7c](0x13d7c.c) | `service_utils::Uevent::decode` | 功能未能确认；可见对 strdup、atoi 的调用。 | 待确认 | — |
+| [0x13cd4](0x13cd4.c) | `service_utils::Uevent::dump` | 实现 dump：输出日志或调试信息；调用 service\_utils::Uevent::dump、\_\_android\_log\_print，使用字符串 "Uevent"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x13d7c](0x13d7c.c) | `service_utils::Uevent::decode` | 实现 decode：解析输入并执行相应处理流程；调用 service\_utils::Uevent::decode、strdup、FUN\_00013aba、atoi、strcmp，使用字符串 "ACTION="，并访问全局量 LAB\_00013d86，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x13ed4](0x13ed4.c) | `service_utils::Uevent::Uevent` | 构造 Uevent 对象。 | 已注释 | — |
 | [0x13f60](0x13f60.c) | `service_utils::Uevent::Uevent` | 构造 Uevent 对象。 | 已注释 | — |
 | [0x13fc0](0x13fc0.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

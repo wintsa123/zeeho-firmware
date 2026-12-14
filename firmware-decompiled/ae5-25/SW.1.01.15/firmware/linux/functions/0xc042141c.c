@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：ksoftirqd 线程主体：若有挂起软中断则调用 __do_softirq，随后 cond_resched 让出 CPU。
 // 名称：run_ksoftirqd
 // 地址：0xc042141c
 // 组件：Linux

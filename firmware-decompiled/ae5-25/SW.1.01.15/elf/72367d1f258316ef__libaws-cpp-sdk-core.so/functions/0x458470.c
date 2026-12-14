@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_thread_init、aws_default_thread_options 的调用。
+// 功能：启动名为 EvntLoopCleanup 的线程执行事件循环组销毁回调
 // 名称：FUN_00458470
 // 地址：0x458470
 // 组件：libaws-cpp-sdk-core.so

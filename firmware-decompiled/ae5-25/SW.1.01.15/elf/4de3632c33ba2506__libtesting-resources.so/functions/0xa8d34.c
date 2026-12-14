@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CalculateOptimalEdits、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：edit_distance::CreateUnifiedDiff：对两行文本向量计算编辑操作并生成带上下文行的统一 diff 文本。
 // 名称：CreateUnifiedDiff
 // 地址：0xa8d34
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 app_keyEnLong10s 中可见停止定时器。
+// 功能：BaseWidget::app_keyEnLong10s：En 键长按 10 秒回调；输出带时间戳日志 [BaseWidget] ... app_keyEnLong10s keylong10s: 0xc，QTimer::stop() 后调用 MCUCOMModule::mcucom_set_trip1_clean(*(this+0x54)) 清小计里程 1。
 // 名称：app_keyEnLong10s
 // 地址：0xfd960
 // 组件：libdashclustoractivity.so

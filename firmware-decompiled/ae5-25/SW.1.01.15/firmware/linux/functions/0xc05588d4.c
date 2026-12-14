@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_port_tty_get、tty_wakeup 的调用。
+// 功能：唤醒 tty_port 关联 tty 的写等待：tty_port_tty_get 取 tty，调用 tty_wakeup 后释放
 // 名称：tty_port_tty_wakeup
 // 地址：0xc05588d4
 // 组件：Linux

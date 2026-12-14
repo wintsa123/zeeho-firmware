@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetResponseHeaders_abi_cxx11_、Aws::Utils::StringUtils::ToLower_abi_cxx11_ 的调用。
+// 功能：从 AWSError<CoreErrors> 附带的响应头中查找 Date 或 X-Amz-Date，去除首尾空白并解析为 DateTime 返回，供时钟偏差校正。
 // 名称：FUN_003945b4
 // 地址：0x3945b4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 use_count 的调用。
+// 功能：给 weak_ptr<HttpStream> 赋观察目标：use_count 为 0 时保存裸指针并复制 __shared_count 到弱计数。
 // 名称：_M_assign
 // 地址：0x3f953a
 // 组件：libaws-cpp-sdk-core.so

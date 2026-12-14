@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_read_from_buffer 的调用。
+// 功能：读取 simple_transaction 文件：从 file->private_data(0x78) 取出事务结构，若非空则调用 simple_read_from_buffer 读取其 data 区(puVar2+1)及长度 *puVar2，否则返回 0。
 // 名称：simple_transaction_read
 // 地址：0xc04aa50c
 // 组件：Linux

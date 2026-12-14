@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_match_id_part_0、usb_match_dynamic_id 的调用。
+// 功能：USB 总线匹配函数：usb_device_driver 直接按 driver 类型匹配，usb_driver 先查 id_table 再查 dynids 匹配接口。
 // 名称：usb_device_match
 // 地址：0xc05c413c
 // 组件：Linux

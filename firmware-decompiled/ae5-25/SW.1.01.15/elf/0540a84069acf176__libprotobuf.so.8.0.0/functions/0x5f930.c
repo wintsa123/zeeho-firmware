@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、std::__detail::_Prime_rehash_policy::_M_need_rehash 的调用。
+// 功能：实现 AddFieldByNumber：设置、写入或发送数据；调用 google::protobuf::FileDescriptorTables::AddFieldByNumber、operator_new、__aeabi_uidivmod、FUN_0005ed1c、operator_delete，操作全局量 LAB_0005fa12，根据条件分支处理，包含循环遍历。
 // 名称：AddFieldByNumber
 // 地址：0x5f930
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTestImpl::current_test_result、TestResult::AddTestPartResult 的调用。
+// 功能：DefaultGlobalTestPartResultReporter::ReportTestPartResult：把测试结果加入当前 TestResult 并转发给监听器 repeater。
 // 名称：ReportTestPartResult
 // 地址：0xa7c04
 // 组件：libtesting-resources.so

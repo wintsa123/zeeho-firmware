@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Get_Bits1、MPEG2_Flush_Buffer 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 MPEG2_Get_Bits1、MPEG2_Flush_Buffer，包含循环遍历，返回处理结果。
 // 名称：FUN_00012748
 // 地址：0x12748
 // 组件：libidirectfbimageprovider_mpeg2.so

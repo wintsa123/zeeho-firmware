@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_acquire_spin_lock、odm_release_spin_lock 的调用。
+// 功能：实现 halrf_lck_trigger：处理相关业务逻辑；调用 odm_acquire_spin_lock、odm_release_spin_lock、odm_get_current_time、phy_lc_calibrate_8733b、odm_get_progressing_time，使用字符串 "%s%sRTW: [RF] [LCK]LCK progressing_time = %ll…"，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_lck_trigger
 // 地址：0xf0016
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_input_device_description、direct_calloc 的调用。
+// 功能：实现 IDirectFBEventBuffer_AttachInputDevice：处理相关业务逻辑；调用 dfb_input_device_description、direct_calloc、memcpy、dfb_input_attach，操作全局量 LAB_0006eb98_1，根据条件分支处理，读写参数对象字段。
 // 名称：IDirectFBEventBuffer_AttachInputDevice
 // 地址：0x6eeb8
 // 组件：libdirectfb-1.6.so.0.3.0

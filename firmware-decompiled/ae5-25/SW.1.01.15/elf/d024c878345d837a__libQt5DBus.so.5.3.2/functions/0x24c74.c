@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、memcpy 的调用。
+// 功能：实现 qDBusAddSpyHook：设置、写入或发送数据；调用 software_udf、FUN_00024b6a、malloc、memcpy、free，操作全局量 DAT_000590b0，根据条件分支处理，读写参数对象字段。
 // 名称：qDBusAddSpyHook
 // 地址：0x24c74
 // 组件：libQt5DBus.so.5.3.2

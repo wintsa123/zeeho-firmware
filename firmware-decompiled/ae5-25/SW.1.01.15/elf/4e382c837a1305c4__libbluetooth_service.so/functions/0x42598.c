@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__android_log_print 的调用。
+// 功能：实现 btConnectClearAllProfileDenyList：中止执行流程或报告断言失败；调用 spbt::BtDenyListEventHadnlder::btConnectClearAllProfileDenyList、FUN_00042020、memcmp、__android_log_print、abort，使用字符串 "[%s %s:%d] AssertNotNull is not successfully.…"，并访问全局量 DAT_0006ba74，根据条件分支处理。
 // 名称：btConnectClearAllProfileDenyList
 // 地址：0x42598
 // 组件：libbluetooth_service.so

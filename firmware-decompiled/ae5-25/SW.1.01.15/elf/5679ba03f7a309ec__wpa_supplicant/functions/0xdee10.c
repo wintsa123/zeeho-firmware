@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_000daba0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、beacon、FUN_000daba0、FUN_000de5dc、FUN_000dc892，使用字符串 "nl80211: Remove beacon (ifindex=%d)"。
 // 名称：FUN_000dee10
 // 地址：0xdee10
 // 组件：wpa_supplicant

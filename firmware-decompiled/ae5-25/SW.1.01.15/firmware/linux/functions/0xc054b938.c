@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc 的调用。
+// 功能：分配帧缓冲信息结构：按 size 为 0 分配 0x250 字节 fb_info，否则分配 size+0x254 字节并把私有数据区起始（+0x254）记录到 par（+0x244）；把 device 指针存入 +0x224 并返回结构指针，分配失败返回 NULL（__kmalloc 使用含清零标志的 GFP 常量 0x24080c0）。
 // 名称：framebuffer_alloc
 // 地址：0xc054b938
 // 组件：Linux

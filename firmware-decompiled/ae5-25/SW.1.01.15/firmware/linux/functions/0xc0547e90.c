@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 platform_gpio_count、__kmalloc 的调用。
+// 功能：获取 GPIO 描述符数组：用 platform_gpio_count 取得数量并分配 (n+1)*4 字节数组，循环 gpiod_get_index 逐项获取并记录数量，失败调用 gpiod_put_array 回滚。
 // 名称：gpiod_get_array
 // 地址：0xc0547e90
 // 组件：Linux

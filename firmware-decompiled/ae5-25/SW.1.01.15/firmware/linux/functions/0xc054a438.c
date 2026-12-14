@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：帧缓冲统一 ioctl 分发：0x4600 取 FBIOGET_VSCREENINFO（拷贝 fb_info->var 0xa0 字节到用户）；0x4601 FBIOPUT_VSCREENINFO（拷入 var 后在 console_lock 与 fb_info->lock 下发起 fb_set_var）；0x4602 FBIOGET_FSCREENINFO（拷贝 fix 0x44 字节）；0x4604/0x4605 取/设调色板（fb_cmap_to_user/fb_set_user_cmap）；0x4606 FBIOPAN_DISPLAY；0x4611 FBIOBLANK；0x460f/0x4610 取/设控制台到 fb 映射（通知链事件 7/8）；其余命令在锁下转交 fbops->fb_ioctl（+0x40）；用户拷贝失败返回 -EFAULT，fbops 为空返回 -ENODEV，0xc0484608 直接返回 -EINVAL。
 // 名称：do_fb_ioctl
 // 地址：0xc054a438
 // 组件：Linux

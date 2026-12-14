@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：StatusDataInfo::slots_unit_data：从 _tStrInfo_SetIt1 参数拆出单位设置：this+0xac=param_3 低字节、this+0xb0=(param_3>>16) 低字节、this+0xb4=param_2 高字节；打印三个值后调用 checkStatusUpdate 更新状态显示。
 // 名称：slots_unit_data
 // 地址：0x1338c0
 // 组件：libdashclustoractivity.so

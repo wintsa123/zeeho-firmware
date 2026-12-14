@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_set_accept_state、SSL_clear 的调用。
+// 功能：实现 DTLSv1_listen：初始化、分配或创建对象并建立所需关联；调用 SSL_set_accept_state、SSL_clear、ERR_clear_error、SSL_get_rbio、SSL_get_wbio，使用字符串 "ssl/d1_lib.c"，并访问全局量 LAB_00023156，根据条件分支处理。
 // 名称：DTLSv1_listen
 // 地址：0x22e8c
 // 组件：libssl.so.1.1

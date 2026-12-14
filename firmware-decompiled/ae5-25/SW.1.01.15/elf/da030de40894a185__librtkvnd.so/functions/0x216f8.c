@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtk_notify_btoperation_to_wifi、find_connection_by_handle 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_0001f620、rtk_notify_btoperation_to_wifi、find_connection_by_handle、allocate_connection_by_handle、bw_debug，使用字符串 "notify wifi page unsuccess end"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000216f8
 // 地址：0x216f8
 // 组件：librtkvnd.so

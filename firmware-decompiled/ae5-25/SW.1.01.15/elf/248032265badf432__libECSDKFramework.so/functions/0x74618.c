@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、isInt 的调用。
+// 功能：Json::Value::asInt：把整数/无符号/double/布尔转换为 int，范围越界抛 LogicError（LargestInt/LargestUInt/double out of Int range），非数值类型抛 "Value is not convertible to Int."。
 // 名称：asInt
 // 地址：0x74618
 // 组件：libECSDKFramework.so

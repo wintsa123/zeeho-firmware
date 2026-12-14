@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_cmsg、skb_copy_bits 的调用。
+// 功能：为recvmsg填充IPv6特定控制信息：按接收选项输出逐跳/目的/路由扩展头、TCLASS、流量标签与时间戳等cmsg。
 // 名称：ip6_datagram_recv_specific_ctl
 // 地址：0xc06b8fd4
 // 组件：Linux

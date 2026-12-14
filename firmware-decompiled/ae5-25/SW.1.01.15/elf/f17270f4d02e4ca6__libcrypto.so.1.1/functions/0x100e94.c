@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_load_ERR_strings、ERR_load_BN_strings 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_load_ERR_strings、ERR_load_BN_strings、ERR_load_RSA_strings、ERR_load_DH_strings、ERR_load_EVP_strings，根据条件分支处理，返回处理结果。
 // 名称：FUN_00100e94
 // 地址：0x100e94
 // 组件：libcrypto.so.1.1

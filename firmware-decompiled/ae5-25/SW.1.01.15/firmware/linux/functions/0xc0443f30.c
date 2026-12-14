@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 4 处的操作。
+// 功能：把定时器按桶索引挂入时间轮桶链表并更新 base 的 next_expiry
 // 名称：enqueue_timer
 // 地址：0xc0443f30
 // 组件：Linux

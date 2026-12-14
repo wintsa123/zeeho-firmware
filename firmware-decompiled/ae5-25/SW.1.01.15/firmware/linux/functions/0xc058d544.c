@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_read 的调用。
+// 功能：按 field id 读取 regmap_fields 中的字段值，越界返回 -EINVAL。
 // 名称：regmap_fields_read
 // 地址：0xc058d544
 // 组件：Linux

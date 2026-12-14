@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_check_status、CARRY4 的调用。
+// 功能：实现 rtw_hal_turbo_edca：处理相关业务逻辑；调用 rtw_mi_check_status、CARRY4、printk、rtw_hal_set_hwreg，使用字符串 "%s%sRTW: 8812A: EDCA_BE_UL=0x%x EDCA_BE_DL =0…"，并访问全局量 LAB_000a6870，根据条件分支处理。
 // 名称：rtw_hal_turbo_edca
 // 地址：0xa6810
 // 组件：8821cs.ko

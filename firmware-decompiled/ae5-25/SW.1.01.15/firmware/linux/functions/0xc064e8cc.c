@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nfqueue_tg_v1 的调用。
+// 功能：xt NFQUEUE target v2：调用 v1 得到裁决码，若配置中的 bypass 字段非 0 则或上 0x8000（NF_VERDICT_FLAG_QUEUE_BYPASS，无用户态监听时放行）。
 // 名称：nfqueue_tg_v2
 // 地址：0xc064e8cc
 // 组件：Linux

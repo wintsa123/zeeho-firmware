@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：实现 WebRtcSpl_ResetResample48khzTo8khz：清理、释放相关资源或注销对象；调用 memset，读写参数对象字段。
 // 名称：WebRtcSpl_ResetResample48khzTo8khz
 // 地址：0x28dee
 // 组件：libwapm.so

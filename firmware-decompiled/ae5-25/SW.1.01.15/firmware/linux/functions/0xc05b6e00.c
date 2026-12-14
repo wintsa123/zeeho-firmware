@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_cdrom_command 的调用。
+// 功能：读取驱动器机械状态：构造 GET EVENT STATUS 命令并解析槽位/门/托盘状态。
 // 名称：cdrom_read_mech_status
 // 地址：0xc05b6e00
 // 组件：Linux

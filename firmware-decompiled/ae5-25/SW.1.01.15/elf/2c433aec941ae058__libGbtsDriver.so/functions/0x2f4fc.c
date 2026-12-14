@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD5Decode 的调用。
+// 功能：实现 MD5Transform：转换、编码或序列化数据；调用 MD5Decode，读写参数对象字段。
 // 名称：MD5Transform
 // 地址：0x2f4fc
 // 组件：libGbtsDriver.so

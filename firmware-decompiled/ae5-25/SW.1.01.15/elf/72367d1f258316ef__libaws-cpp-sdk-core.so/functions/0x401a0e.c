@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调度任务回调完成处理：调用用户 std::function<TaskStatus> 传入任务状态，随后 Delete<TaskWrapper>(slot allocator)。
 // 名称：FUN_00401a0e
 // 地址：0x401a0e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning 的调用。
+// 功能：实现 get：查询、读取或获取所需数据；调用 QThreadStorageData::get、FUN_414e1770、QMessageLogger::warning、FUN_414e1484、FUN_414e14e4，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，根据条件分支处理，返回处理结果。
 // 名称：get
 // 地址：0x414e0fe4
 // 组件：libQt5Core.so.5.3.2

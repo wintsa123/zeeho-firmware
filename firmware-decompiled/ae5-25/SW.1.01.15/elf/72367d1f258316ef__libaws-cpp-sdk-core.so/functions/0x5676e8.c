@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_iter_is_valid 的调用。
+// 功能：删除迭代器当前条目：断言状态为 READY_FOR_USE，校验迭代器与条目计数，参数决定是否调用键值销毁回调，调用槽删除逻辑并更新迭代器状态与有效性断言。
 // 名称：aws_hash_iter_delete
 // 地址：0x5676e8
 // 组件：libaws-cpp-sdk-core.so

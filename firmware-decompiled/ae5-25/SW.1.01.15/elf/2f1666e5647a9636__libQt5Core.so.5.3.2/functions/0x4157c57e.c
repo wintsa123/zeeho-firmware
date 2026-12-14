@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSocketNotifier::setEnabled、inotify_rm_watch 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QSocketNotifier::setEnabled、FUN_414d5462、FUN_414e7a48、inotify_rm_watch、QHashData::nextNode，操作全局量 PTR_LAB_415da5cc_1_41788b48、PTR_LAB_415da3cc_1_41788a80，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4157c57e
 // 地址：0x4157c57e
 // 组件：libQt5Core.so.5.3.2

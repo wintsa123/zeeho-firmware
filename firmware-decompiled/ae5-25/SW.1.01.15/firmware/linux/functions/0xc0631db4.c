@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neightbl_fill_info_constprop_0、__nlmsg_put 的调用。
+// 功能：转储所有邻居表信息：遍历 neighbour_tables 链表，跳过不可见项，为每张表调用 neightbl_fill_info 生成 netlink 回复。
 // 名称：neightbl_dump_info
 // 地址：0xc0631db4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 host 预分配的命令池辅助内存。
 // 名称：scsi_free_host_cmd_pool
 // 地址：0xc0595260
 // 组件：Linux

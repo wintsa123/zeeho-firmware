@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashLookup、xmlStrdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlHashLookup、FUN_00092240、xmlStrdup、xmlHashAddEntry、__xmlGenericError，使用字符串 "adding types library "，并访问全局量 DAT_000d7bd4，根据条件分支处理。
 // 名称：FUN_000952ac
 // 地址：0x952ac
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置票据解密密钥生命周期
 // 名称：s2n_config_set_ticket_decrypt_key_lifetime
 // 地址：0x499c3c
 // 组件：libaws-cpp-sdk-core.so

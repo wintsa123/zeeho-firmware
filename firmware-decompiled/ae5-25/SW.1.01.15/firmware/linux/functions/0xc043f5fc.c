@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：完成线程化 oneshot IRQ 收尾：清除 RUNTHREAD 标志、递减活动线程计数，并按需解除线程化中断屏蔽
 // 名称：irq_finalize_oneshot.part.0
 // 地址：0xc043f5fc
 // 组件：Linux

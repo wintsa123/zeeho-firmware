@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroy_workqueue、mempool_destroy 的调用。
+// 功能：销毁 bio 对象集：停止并销毁救援工作队列、销毁 mempool，在全局互斥锁下递减同名 slab 缓存引用并在归零时销毁缓存，最后释放 bioset 本身。
 // 名称：bioset_free
 // 地址：0xc05175a4
 // 组件：Linux

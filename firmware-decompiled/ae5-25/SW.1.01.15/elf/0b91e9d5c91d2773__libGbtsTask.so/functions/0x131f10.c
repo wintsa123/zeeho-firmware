@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrUtf8StrNCpyZero 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、s、CsrUtf8StrNCpyZero，使用字符串 "gocgap"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00131f10
 // 地址：0x131f10
 // 组件：libGbtsTask.so

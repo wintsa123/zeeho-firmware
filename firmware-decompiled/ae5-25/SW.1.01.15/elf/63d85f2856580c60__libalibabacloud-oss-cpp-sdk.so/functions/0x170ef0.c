@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GeneratePresignedUrlRequest::GeneratePresignedUrlRequest、GeneratePresignedUrl_abi_cxx11_ 的调用。
+// 功能：实现 GeneratePresignedUrl：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssClient::GeneratePresignedUrl、GeneratePresignedUrlRequest::GeneratePresignedUrlRequest、GeneratePresignedUrl_abi_cxx11_、GeneratePresignedUrlRequest::~GeneratePresignedUrlRequest，返回处理结果。
 // 名称：GeneratePresignedUrl
 // 地址：0x170ef0
 // 组件：libalibabacloud-oss-cpp-sdk.so

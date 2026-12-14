@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：检查任务能否迁移到 CPU cgroup：遍历 cgroup_taskset，若任务为实时策略而目标组 RT 带宽关闭则返回 -EINVAL，否则允许。
 // 名称：cpu_cgroup_can_attach
 // 地址：0xc0432acc
 // 组件：Linux

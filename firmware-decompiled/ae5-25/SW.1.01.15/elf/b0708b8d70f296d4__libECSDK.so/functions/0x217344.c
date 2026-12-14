@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_pop_free、CRYPTO_free_ex_data 的调用。
+// 功能：实现 UI_free：清理、释放相关资源或注销对象；调用 sk_pop_free、CRYPTO_free_ex_data、CRYPTO_free，根据条件分支处理。
 // 名称：UI_free
 // 地址：0x217344
 // 组件：libECSDK.so

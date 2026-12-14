@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、cJSON_AS4CPP_CreateArray 的调用。
+// 功能：Document::WithArray(const string&, Array<Document> const&)：创建数组并逐个 cJSON_Duplicate 复制 Document 节点后添加，最后写入指定键。
 // 名称：WithArray
 // 地址：0x3468f0
 // 组件：libaws-cpp-sdk-core.so

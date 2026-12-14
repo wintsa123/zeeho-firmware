@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、sdio_readb 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 _rtw_memset、sdio_readb、snprintf、dev_err，使用字符串 "0x%02x:\t"，并访问全局量 LAB_0006c4e6，根据条件分支处理。
 // 名称：FUN_0006c37c
 // 地址：0x6c37c
 // 组件：8733bs.ko

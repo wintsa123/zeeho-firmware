@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_xmit_queue_set：设置、写入或发送数据；调用 printk、s、__local_bh_enable_ip，使用字符串 "%s%sRTW: %s(%s): enable queue TX for macid=%d…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_xmit_queue_set
 // 地址：0x58b90
 // 组件：8821cs.ko

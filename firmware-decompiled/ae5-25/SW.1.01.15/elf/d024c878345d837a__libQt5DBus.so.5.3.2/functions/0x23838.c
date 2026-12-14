@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QDBusAbstractInterface::internalConstCall 的调用。
+// 功能：实现 serviceOwner：处理相关业务逻辑；调用 QDBusConnectionInterface::serviceOwner、FUN_0002421c、FUN_00024232、QVariant::QVariant、FUN_000244e2，使用字符串 "GetNameOwner"，根据条件分支处理，读写参数对象字段。
 // 名称：serviceOwner
 // 地址：0x23838
 // 组件：libQt5DBus.so.5.3.2

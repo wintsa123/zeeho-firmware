@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_to_sgvec 的调用。
+// 功能：以偏移 0、长度 skb->len 调用内部实现，把整包 skb 映射到 scatter-gather 表并返回消耗的项数。
 // 名称：skb_to_sgvec
 // 地址：0xc061c46c
 // 组件：Linux

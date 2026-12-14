@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、Utils::Logging::GetLogSystem 的调用。
+// 功能：SDK 关闭主流程：在引用计数为 1 时依次关闭组件注册表、监控、EC2 元数据、网络、HTTP、Crypto、配置与日志并递减计数；计数为 0 时记录未初始化警告
 // 名称：ShutdownAPI
 // 地址：0x316b2c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、strlen 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、strlen、malloc、memcpy、FUN_0001957c，使用字符串 "cache"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000196b8
 // 地址：0x196b8
 // 组件：libmount.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、posix_timer_event 的调用。
+// 功能：POSIX timer 的 hrtimer 回调：周期性定时器向前推进并在到期时发送信号
 // 名称：posix_timer_fn
 // 地址：0xc0446164
 // 组件：Linux

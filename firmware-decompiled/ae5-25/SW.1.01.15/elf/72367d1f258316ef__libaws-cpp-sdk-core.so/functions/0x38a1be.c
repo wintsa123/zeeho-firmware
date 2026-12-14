@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Http::URI::GetPort、Aws::Http::URI::GetScheme 的调用。
+// 功能：判断 URI 是否使用默认端口：80 且 scheme 为 HTTP(0)，或 443 且 scheme 为 HTTPS(1) 时返回真，否则返回假。
 // 名称：FUN_0038a1be
 // 地址：0x38a1be
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str 的调用。
+// 功能：无额外参数的 V4 SignRequest 重载：取服务名和区域 c_str，以默认双重编码开启调用内部签名实现。
 // 名称：SignRequest
 // 地址：0x3a6520
 // 组件：libaws-cpp-sdk-core.so

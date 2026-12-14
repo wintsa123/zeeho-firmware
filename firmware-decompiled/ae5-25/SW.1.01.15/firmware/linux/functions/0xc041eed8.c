@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts 的调用。
+// 功能：输出 /proc/execdomains 内容：seq_puts 打印 "0-0 Linux [kernel]\n" 并返回 0。
 // 名称：execdomains_proc_show
 // 地址：0xc041eed8
 // 组件：Linux

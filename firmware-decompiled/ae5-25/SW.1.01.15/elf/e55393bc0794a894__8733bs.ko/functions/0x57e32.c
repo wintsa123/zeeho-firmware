@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_free_xmit_priv、rtw_mfree_xmit_priv_lock 的调用。
+// 功能：实现 _rtw_free_xmit_priv：清理、释放相关资源或注销对象；调用 rtw_hal_free_xmit_priv、rtw_mfree_xmit_priv_lock、rtw_os_xmit_complete、rtw_os_xmit_resource_free、_rtw_vmfree，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_rtw_free_xmit_priv
 // 地址：0x57e32
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Fill_Buffer 的调用。
+// 功能：实现 MPEG2_Flush_Buffer：复制、移动或整理数据；调用 MPEG2_Fill_Buffer，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：MPEG2_Flush_Buffer
 // 地址：0x11d64
 // 组件：libidirectfbimageprovider_mpeg2.so

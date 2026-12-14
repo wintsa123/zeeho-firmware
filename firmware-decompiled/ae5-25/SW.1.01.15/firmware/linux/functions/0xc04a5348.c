@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_alloc_group_id、cleanup_group_ids 的调用。
+// 功能：为 mount 树补齐传播组 id：沿 mnt_parent 向上找到首个未分组祖先，逐个调用 mnt_alloc_group_id 分配 id；中途失败则用 cleanup_group_ids 回滚已分配的组。
 // 名称：invent_group_ids
 // 地址：0xc04a5348
 // 组件：Linux

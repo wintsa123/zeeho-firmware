@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、aws_fatal_assert 的调用。
+// 功能：减少 RefCounted 引用计数：加锁，断言计数大于 0，交换出自身 shared_ptr 并解锁，返回是否释放最后引用。
 // 名称：ReleaseRef
 // 地址：0x3ffa04
 // 组件：libaws-cpp-sdk-core.so

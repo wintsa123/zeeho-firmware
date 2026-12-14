@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfkey_xfrm_policy2msg_size、__alloc_skb 的调用。
+// 功能：为 xfrm_policy 转 PF_KEY 响应预分配 skb：用 pfkey_xfrm_policy2msg_size 计算消息体长度并额外加16字节 sadb_msg 头，调用 __alloc_skb，分配失败返回-ENOBUFS，成功返回 skb 指针。
 // 名称：pfkey_xfrm_policy2msg_prep
 // 地址：0xc06c4a04
 // 组件：Linux

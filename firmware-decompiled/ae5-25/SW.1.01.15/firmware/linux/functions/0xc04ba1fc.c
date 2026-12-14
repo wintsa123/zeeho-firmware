@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、add_wait_queue_exclusive 的调用。
+// 功能：epoll 的 poll_table 队列回调：为每个需要等待的目标文件分配 eppoll_entry（kmem_cache_alloc DAT_c0800a18），初始化等待项与回调函数，按 epi 标志选择 add_wait_queue_exclusive 或 add_wait_queue 挂到目标 wait queue，同时把该 entry 加入 epitem->pwqlist 链表并递增 nwait；分配失败把 nwait 置 -1 标记
 // 名称：ep_ptable_queue_proc
 // 地址：0xc04ba1fc
 // 组件：Linux

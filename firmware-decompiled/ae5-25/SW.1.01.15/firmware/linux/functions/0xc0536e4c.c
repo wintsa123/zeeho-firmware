@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes、prandom_warmup 的调用。
+// 功能：初始化所有 per-cpu prandom 状态，种子来自 get_random_bytes
 // 名称：prandom_seed_full_state
 // 地址：0xc0536e4c
 // 组件：Linux

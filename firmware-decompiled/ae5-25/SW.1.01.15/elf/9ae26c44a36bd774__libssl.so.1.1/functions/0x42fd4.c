@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_find 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00031490、FUN_00042048、FUN_00050640、FUN_00034a38、OPENSSL_sk_find，使用字符串 "ssl/statem/statem_clnt.c"，并访问全局量 LAB_0004308a，根据条件分支处理。
 // 名称：FUN_00042fd4
 // 地址：0x42fd4
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivW32HiLow 的调用。
+// 功能：实现 WebRtcSpl_LevinsonDurbin：处理相关业务逻辑；调用 FUN_000280aa、WebRtcSpl_DivW32HiLow，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_LevinsonDurbin
 // 地址：0x280f0
 // 组件：libwapm.so

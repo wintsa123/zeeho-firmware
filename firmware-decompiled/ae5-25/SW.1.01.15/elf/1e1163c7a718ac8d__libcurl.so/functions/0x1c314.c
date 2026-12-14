@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setsockopt、connect 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001be30、setsockopt、FUN_00020e30、connect、__errno_location，使用字符串 "Failed to enable TCP Fast Open on fd %d"，并访问全局量 LAB_0001c3a4，根据条件分支处理。
 // 名称：FUN_0001c314
 // 地址：0x1c314
 // 组件：libcurl.so

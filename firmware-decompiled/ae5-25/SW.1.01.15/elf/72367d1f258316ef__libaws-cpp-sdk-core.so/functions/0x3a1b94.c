@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：销毁 SubmitToThread 捕获对象：先经 392a42 析构 tuple/std::function，再释放内存。
 // 名称：FUN_003a1b94
 // 地址：0x3a1b94
 // 组件：libaws-cpp-sdk-core.so

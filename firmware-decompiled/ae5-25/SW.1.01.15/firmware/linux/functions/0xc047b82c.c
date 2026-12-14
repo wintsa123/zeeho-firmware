@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、down_write 的调用。
+// 功能：使文件映射区间失效：按 offset/len 计算 holebegin/holeend（页对齐并按 even_cows 调整），在 i_mmap_rwsem 下遍历 mapping 的 VMA 区间树，逐个 unmap_mapping_range_vma 清除 PTE。
 // 名称：unmap_mapping_range
 // 地址：0xc047b82c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00484bca。
+// 功能：写入重协商扩展的 renegotiated_connection 长度字段（零长度）
 // 名称：FUN_0048eb48
 // 地址：0x48eb48
 // 组件：libaws-cpp-sdk-core.so

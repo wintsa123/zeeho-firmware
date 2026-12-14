@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：Base64 解码：从输入 stuffer 按 4 字符分组读取，用解码表转换并校验非法字符与填充位置，向输出 stuffer 写入 3/2/1 字节；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00518584
 // 地址：0x518584
 // 组件：libaws-cpp-sdk-core.so

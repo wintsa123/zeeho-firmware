@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1c 处的操作。
+// 功能：实现 av_shrink_packet：处理相关业务逻辑；根据条件分支处理，读写参数对象字段。
 // 名称：av_shrink_packet
 // 地址：0x99b4c
 // 组件：libavcodec.so.56.13.100

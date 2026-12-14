@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk 的调用。
+// 功能：销毁邻居项：释放其待发 skb 队列、清理邻居参数与设备/命名空间引用、删除定时器，并释放 neighbour 结构或安排 RCU 回收。
 // 名称：neigh_destroy
 // 地址：0xc06300c8
 // 组件：Linux

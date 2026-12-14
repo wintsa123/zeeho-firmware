@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、CARRY4 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、FUN_0033fa10、CARRY4、FUN_003e7d00、av_free，使用字符串 "Frame should have at least 12 bytes, got %d i…"，并访问全局量 LAB_0010446e，按多分支选择处理路径。
 // 名称：FUN_001041d0
 // 地址：0x1041d0
 // 组件：libavcodec.so.56.13.100

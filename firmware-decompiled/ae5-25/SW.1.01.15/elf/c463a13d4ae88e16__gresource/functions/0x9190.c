@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_resource_lookup_data、g_printerr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_resource_lookup_data、g_printerr、g_bytes_get_data、fwrite、g_bytes_unref，使用字符串 "Can\'t find resource path %s "，根据条件分支处理。
 // 名称：FUN_00009190
 // 地址：0x9190
 // 组件：gresource

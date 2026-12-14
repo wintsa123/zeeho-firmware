@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_MEM_new、BUF_MEM_free 的调用。
+// 功能：实现 PEM_read_bio：查询、读取或获取所需数据；调用 BUF_MEM_new、BUF_MEM_free、ERR_put_error、BIO_gets、strncmp，使用字符串 "pem_lib.c"，并访问全局量 LAB_001e2ac2，根据条件分支处理。
 // 名称：PEM_read_bio
 // 地址：0x1e2918
 // 组件：libECSDK.so

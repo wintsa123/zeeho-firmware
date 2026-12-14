@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mem_open 的调用。
+// 功能：pagemap_open：打开 /proc/pid/pagemap 时调用；proc_mem_open 获取目标进程 mm 并存入 file->private_data(+0x78)，成功返回 0，失败返回错误码。
 // 名称：pagemap_open
 // 地址：0xc04c2aa8
 // 组件：Linux

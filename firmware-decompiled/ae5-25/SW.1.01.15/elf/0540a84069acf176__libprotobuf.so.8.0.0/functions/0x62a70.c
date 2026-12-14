@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 DefaultValueAsString[abi:cxx11]：处理相关业务逻辑；调用 google::protobuf::FieldDescriptor::DefaultValueAsString_abi_cxx11_、internal::LogMessage::LogMessage、has_default_value、internal::LogMessage::~LogMessage、SimpleItoa_abi_cxx11_，使用字符串 "google/protobuf/descriptor.cc…
 // 名称：DefaultValueAsString[abi:cxx11]
 // 地址：0x62a70
 // 组件：libprotobuf.so.8.0.0

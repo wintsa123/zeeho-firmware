@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：实现 equal_range：检查条件或比较数据并返回判断结果；调用 _M_begin、_M_end、_Rb_tree_iterator、std::pair<std::__cxx11::string_const,std::__cxx11::string>>,true>、_S_key，根据条件分支处理，包含循环遍历。
 // 名称：equal_range
 // 地址：0x1d98aa
 // 组件：libalibabacloud-oss-cpp-sdk.so

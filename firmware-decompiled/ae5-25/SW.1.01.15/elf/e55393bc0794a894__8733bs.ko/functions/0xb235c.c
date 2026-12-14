@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8733b_hal_init、rtw_halmac_query_tx_page_num 的调用。
+// 功能：实现 rtl8733bs_init：初始化、分配或创建对象并建立所需关联；调用 rtl8733b_hal_init、rtw_halmac_query_tx_page_num、rtl8733b_mac_verify、rtl8733b_phy_init_haldm、rtw_btcoex_HAL_Initialize，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtl8733bs_init
 // 地址：0xb235c
 // 组件：8733bs.ko

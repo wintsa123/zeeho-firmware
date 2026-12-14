@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::isOpen、QIODevice::peek 的调用。
+// 功能：实现 mimeTypeForData：处理相关业务逻辑；调用 QMimeDatabase::mimeTypeForData、FUN_414de02c、QIODevice::isOpen、FUN_414d5462、FUN_415ca518，根据条件分支处理，返回处理结果。
 // 名称：mimeTypeForData
 // 地址：0x415ca710
 // 组件：libQt5Core.so.5.3.2

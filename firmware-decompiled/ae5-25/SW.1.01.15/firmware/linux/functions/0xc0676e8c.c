@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、icmp_socket_deliver 的调用。
+// 功能：处理 ICMP 重定向：检查并拉取完整 ICMP 头，取出报文中网关地址调用 icmp_socket_deliver 向上层分发，供协议错误处理更新路由。
 // 名称：icmp_redirect
 // 地址：0xc0676e8c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::arg、QtPrivate::QStringList_join 的调用。
+// 功能：实现 errorText：输出日志或调试信息；调用 QCommandLineParser::errorText、FUN_414e779c、FUN_414e7c44、QString::arg、QtPrivate::QStringList_join，使用字符串 "Unknown option \'%1\'."，并访问全局量 DAT_415e0fb8，根据条件分支处理。
 // 名称：errorText
 // 地址：0x414e61d0
 // 组件：libQt5Core.so.5.3.2

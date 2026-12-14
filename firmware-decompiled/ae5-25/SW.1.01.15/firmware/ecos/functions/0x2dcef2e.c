@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 5 写入 param_2 偏移 1 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02dce982，使用字符串 "MFD CMA buffer is not enough! %d "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02dcef2e
 // 地址：0x2dcef2e
 // 组件：eCos

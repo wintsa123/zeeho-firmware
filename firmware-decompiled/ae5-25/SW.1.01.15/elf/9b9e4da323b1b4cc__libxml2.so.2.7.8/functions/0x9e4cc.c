@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterWriteAttribute 的调用。
+// 功能：实现 xmlTextWriterWriteVFormatAttribute：转换、编码或序列化数据；调用 FUN_0009d1c0、xmlTextWriterWriteAttribute，根据条件分支处理。
 // 名称：xmlTextWriterWriteVFormatAttribute
 // 地址：0x9e4cc
 // 组件：libxml2.so.2.7.8

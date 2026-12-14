@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：创建 AES-CTR OpenSSL 实现（支持密钥/IV 或流参数重载）并返回 SymmetricCipher。（参数：Aws::Utils::CryptoBuffer const& const）
 // 名称：CreateImplementation
 // 地址：0x355f30
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、pskb_trim_rcsum_slow 的调用。
+// 功能：按上层协议长度裁剪带校验和的 skb：必要时克隆，用 __pskb_pull_tail 线性化并调整数据长度，通过 csum_partial 重算校验和（pskb_trim_rcsum_slow/skb_pull_rcsum），返回新 skb 指针。
 // 名称：skb_checksum_trimmed
 // 地址：0xc061f948
 // 组件：Linux

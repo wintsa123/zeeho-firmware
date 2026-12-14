@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_isalnum 的调用。
+// 功能：URI 路径字符编码：保留字母数字及 -./_~ 原样，其余字节写成 %XX 三字符并推进缓冲长度
 // 名称：FUN_00571854
 // 地址：0x571854
 // 组件：libaws-cpp-sdk-core.so

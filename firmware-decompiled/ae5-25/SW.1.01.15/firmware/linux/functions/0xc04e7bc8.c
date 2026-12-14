@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、strsep 的调用。
+// 功能：FUSE fill_super：校验挂载标志，逐项解析 fd、rootmode、user_id、group_id、max_read、blksize 等选项，分配/初始化连接与设备，发送 INIT 并建立根 inode 及超级块操作。
 // 名称：fuse_fill_super
 // 地址：0xc04e7bc8
 // 组件：Linux

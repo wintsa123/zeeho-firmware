@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_alloc_xmitframe_ext、rtw_alloc_xmitframe_once 的调用。
+// 功能：实现 _alloc_mgtxmitframe：初始化、分配或创建对象并建立所需关联；调用 rtw_alloc_xmitframe_ext、rtw_alloc_xmitframe_once、printk、s、rtw_alloc_xmitbuf_ext，使用字符串 "%s%sRTW: %s(%s) alloc xmitframe fail, once:%d…"，根据条件分支处理，读写参数对象字段。
 // 名称：_alloc_mgtxmitframe
 // 地址：0x2e7d0
 // 组件：8821cs.ko

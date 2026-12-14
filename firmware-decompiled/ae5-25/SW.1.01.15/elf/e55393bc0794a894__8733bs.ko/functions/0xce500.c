@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_db_2_linear、CARRY4 的调用。
+// 功能：实现 phydm_get_rssi_8814_ofdm：查询、读取或获取所需数据；调用 phydm_db_2_linear、CARRY4、odm_convert_to_db，操作全局量 LAB_000ce5cc、LAB_000ce554，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_get_rssi_8814_ofdm
 // 地址：0xce500
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrv_getScanMode：解析输入并执行相应处理流程；调用 spbt::BpBlueToothImpl::btSrv_getScanMode、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，使用字符串 "IBlueTooth"，根据条件分支处理，返回处理结果。
 // 名称：btSrv_getScanMode
 // 地址：0x3ab2c
 // 组件：libspbluetooth.so

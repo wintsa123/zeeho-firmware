@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取 HFP CLCC 通话状态字符串缓冲区指针（未连接时返回空）。
 // 名称：hfp_sink_get_clcc_str
 // 地址：0x49ab4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、CRYPTO_THREADID_current 的调用。
+// 功能：实现 ERR_get_state：查询、读取或获取所需数据；调用 CRYPTO_lock、CRYPTO_THREADID_current、CRYPTO_THREADID_cpy、CRYPTO_malloc、memset，使用字符串 "err.c"，并访问全局量 DAT_00371218，根据条件分支处理。
 // 名称：ERR_get_state
 // 地址：0x1b7d38
 // 组件：libECSDK.so

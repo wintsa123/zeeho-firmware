@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_bvec、__sb_start_write 的调用。
+// 功能：把一个 bvec 写入 backing file：构造 iov_iter，文件系统写路径加写保护，检查写入完整性并限速记录短写错误。
 // 名称：lo_write_bvec
 // 地址：0xc05918bc
 // 组件：Linux

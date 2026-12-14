@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000a7324、FUN_000a7514。
+// 功能：UnitTestOptions::FilterMatchesTest：解析 --gtest_filter 并判断测试套件名与测试名组合是否匹配。
 // 名称：FilterMatchesTest
 // 地址：0xa7646
 // 组件：libtesting-resources.so

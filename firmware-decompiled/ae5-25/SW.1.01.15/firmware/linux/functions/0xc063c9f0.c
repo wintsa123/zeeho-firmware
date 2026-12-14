@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_rules_ops_constprop_0、nla_parse 的调用。
+// 功能：处理 RTM_NEWRULE：解析并校验属性，分配并填充 fib_rule（地址族、动作、表、优先级、iifname/oifname 设备解析、mark/mask、l3mdev），解析 GOTO 目标规则，NLM_F_EXCL 时做重复规则检查，调用 configure 回调后按优先级插入规则链表、更新引用计数并发送 RTM_NEWRULE 通知。
 // 名称：fib_nl_newrule
 // 地址：0xc063c9f0
 // 组件：Linux

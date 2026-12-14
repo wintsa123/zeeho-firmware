@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_sme_abandon_assoc、HintPreloadData 的调用。
+// 功能：实现 cfg80211_abandon_assoc：处理相关业务逻辑；调用 cfg80211_sme_abandon_assoc、HintPreloadData、ExclusiveAccess、hasExclusiveAccess、warn_slowpath_null，使用字符串 "net/wireless/core.h"，根据条件分支处理，包含循环遍历。
 // 名称：cfg80211_abandon_assoc
 // 地址：0x27b30
 // 组件：cfg80211.ko

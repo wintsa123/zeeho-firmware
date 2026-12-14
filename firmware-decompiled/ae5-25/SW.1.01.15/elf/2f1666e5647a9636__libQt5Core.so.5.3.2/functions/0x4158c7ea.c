@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：实现 __rotate<int*>：处理相关业务逻辑；调用 std::_V2::__rotate<int*>、__copy_move<true,true,std::random_access_iterator_tag>::__copy_m<int>、__aeabi_idivmod、move_backward<int*,int*>，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__rotate<int*>
 // 地址：0x4158c7ea
 // 组件：libQt5Core.so.5.3.2

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 206 · 未确认 132 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 206 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libplist-2.0.so.3.3.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · plist\_to\_xml\_free、plist\_to\_bin\_free、plist\_new\_dict。以下功能依据静态注释推断。
+共享库 · plist\_to\_xml、plist\_from\_xml、plist\_from\_bin。以下功能依据静态注释推断。
 
-- [0x146ac](functions/0x146ac.c) 释放堆内存（free）。
-- [0x16b94](functions/0x16b94.c) 释放堆内存（free）。
-- [0x16ee8](functions/0x16ee8.c) 调用 calloc 分配清零的内存。
+- [0x1463c](functions/0x1463c.c) 实现 plist\_to\_xml：处理相关业务逻辑；调用 FUN\_00013398、FUN\_00011e2c、FUN\_00011eb0、FUN\_00013db8、FUN\_00011e60，使用字符串 "&lt;?xml version="1.0" encoding="UTF-8"?&gt; &lt;!DOCT…"，读写参数对象字段。
+- [0x146b0](functions/0x146b0.c) 实现 plist\_from\_xml：处理相关业务逻辑；调用 FUN\_00013ac0、free、plist\_free、FUN\_00013a60、strncmp，使用字符串 "!DOCTYPE"，并访问全局量 LAB\_000146ca，根据条件分支处理。
+- [0x15f58](functions/0x15f58.c) 实现 plist\_from\_bin：处理相关业务逻辑；调用 memcmp、VectorShiftRight、CARRY4、FUN\_000120a8、FUN\_000153f4，使用字符串 "bplist"，根据条件分支处理，读写参数对象字段。
 
 ## 调用线索
 
-[0x16ee8](functions/0x16ee8.c) → [0x18254](functions/0x18254.c) · [0x118a0](functions/0x118a0.c) → [0x11b94](functions/0x11b94.c) · [0x11c18](functions/0x11c18.c) → [0x11bb8](functions/0x11bb8.c) · [0x11eb0](functions/0x11eb0.c) → [0x11e7c](functions/0x11e7c.c) · [0x1252c](functions/0x1252c.c) → [0x18834](functions/0x18834.c)
+[0x1463c](functions/0x1463c.c) → [0x13398](functions/0x13398.c) · [0x1463c](functions/0x1463c.c) → [0x11e2c](functions/0x11e2c.c) · [0x1463c](functions/0x1463c.c) → [0x11eb0](functions/0x11eb0.c) · [0x1463c](functions/0x1463c.c) → [0x13db8](functions/0x13db8.c) · [0x1463c](functions/0x1463c.c) → [0x11e60](functions/0x11e60.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

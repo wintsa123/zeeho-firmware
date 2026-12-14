@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、HintPreloadData 的调用。
+// 功能：终止一个分片队列：停止定时器，从rhashtable摘除并置FINISHING标志，按需排队work回收。
 // 名称：inet_frag_kill
 // 地址：0xc06810a8
 // 组件：Linux

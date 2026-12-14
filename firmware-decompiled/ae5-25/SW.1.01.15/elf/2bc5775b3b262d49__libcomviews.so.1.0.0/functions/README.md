@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 1,582 · 未确认 313 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 1,582 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
-建议从 0x41e94708 → 0x41e9492e → 0x41e94934 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x41e94708 → 0x41e94868 → 0x41e9492e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -797,8 +797,8 @@
 | [0x41e946e0](0x41e946e0.c) | `<EXTERNAL>::spappframework::ModuleManager::self` | 通过过程链接表转发对 spappframework::ModuleManager::self 的调用。 | 已注释 | — |
 | [0x41e946ec](0x41e946ec.c) | `QRinput_free` | 通过过程链接表转发对 QRinput\_free 的调用。 | 已注释 | — |
 | [0x41e946f8](0x41e946f8.c) | `QList<EntranceInfo_t>::detach_helper_grow` | 通过过程链接表转发对 QList::detach\_helper\_grow 的调用。 | 已注释 | — |
-| [0x41e94708](0x41e94708.c) | `entry` | 功能未能确认；可见对 qInitResources\_dialogimages、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x41e94730](0x41e94730.c) | `_INIT_2` | 功能未能确认；可见对 qInitResources\_res\_qr、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x41e94708](0x41e94708.c) | `entry` | 库初始化入口：注册对话框图片资源，并登记进程退出时的静态对象析构。 | 已确认（静态）、重点复核 | — |
+| [0x41e94730](0x41e94730.c) | `_INIT_2` | 库初始化入口：注册 res\_qr 二维码资源，并登记进程退出时的静态对象析构。 | 已确认（静态）、重点复核 | — |
 | [0x41e94758](0x41e94758.c) | `FUN_41e94758` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x41e9477c](0x41e9477c.c) | `FUN_41e9477c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41e947a8](0x41e947a8.c) | `FUN_41e947a8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -806,29 +806,29 @@
 | [0x41e9481c](0x41e9481c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x41e94820](0x41e94820.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
 | [0x41e94854](0x41e94854.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x41e94868](0x41e94868.c) | `QDebug::operator<<` | 功能未能确认；可见对 strlen、QString::fromUtf8\_helper 的调用。 | 待确认 | — |
+| [0x41e94868](0x41e94868.c) | `QDebug::operator<<` | QDebug 输出 C 字符串：把 const char\* 按 UTF-8 转成 QString 写入文本流并补空格。 | 已确认（静态）、重点复核 | — |
 | [0x41e948b0](0x41e948b0.c) | `BaseView::BaseView` | 构造 BaseView 对象。 | 已注释 | — |
 | [0x41e94928](0x41e94928.c) | `BaseView::keyPressEvent` | BaseView：处理按键按下事件。 | 已注释 | — |
 | [0x41e9492e](0x41e9492e.c) | `BaseView::keyReleaseEvent` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92278 尾跳到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件目标 0x41e97b30。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x41e94934](0x41e94934.c) | `BaseView::nativeEvent` | 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92f5c 尾跳到 BaseControl::nativeEvent(QByteArray const&amp;, void\*, long\*)，本件目标 0x41e987f0。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x41e9493a](0x41e9493a.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
-| [0x41e949a8](0x41e949a8.c) | `BaseView::customEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。 | 待确认 | — |
-| [0x41e94a58](0x41e94a58.c) | `QString::fromUtf8` | 功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。 | 待确认 | — |
+| [0x41e949a8](0x41e949a8.c) | `BaseView::customEvent` | BaseView 自定义事件处理：打印对象名与事件类型后，把事件虚转发给成员对象。 | 已确认（静态）、重点复核 | — |
+| [0x41e94a58](0x41e94a58.c) | `QString::fromUtf8` | QString::fromUtf8：长度参数为 -1 时先求字符串长度，再调用底层 UTF-8 解码构造 QString。 | 已确认（静态）、重点复核 | — |
 | [0x41e94a78](0x41e94a78.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
 | [0x41e94a9a](0x41e94a9a.c) | `QString::operator==` | QString：比较两个值是否相等。 | 已注释 | — |
 | [0x41e94abc](0x41e94abc.c) | `QSpacerItem::QSpacerItem` | 构造 QSpacerItem 对象。 | 已注释 | — |
-| [0x41e94b14](0x41e94b14.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
-| [0x41e94b3c](0x41e94b3c.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x41e94b14](0x41e94b14.c) | `QDebug::operator<<` | QDebug 输出 bool：按取值写入 true/false 字符串并补空格。 | 已确认（静态）、重点复核 | — |
+| [0x41e94b3c](0x41e94b3c.c) | `QDebug::operator<<` | QDebug 输出 QString：加双引号包裹后写入文本流并补空格。 | 已确认（静态）、重点复核 | — |
 | [0x41e94b60](0x41e94b60.c) | `BaseBar::setBarOnLeft` | BaseBar：设置 BarOnLeft。 | 已注释 | — |
 | [0x41e94b8a](0x41e94b8a.c) | `BaseBar::paintEvent` | BaseBar：处理重绘事件。 | 已注释 | — |
 | [0x41e94b8c](0x41e94b8c.c) | `BaseBar::setState` | BaseBar：设置 状态。 | 已注释 | — |
-| [0x41e94c1c](0x41e94c1c.c) | `QBasicAtomicOps<4>::deref<int>` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x41e94c1c](0x41e94c1c.c) | `QBasicAtomicOps<4>::deref<int>` | 原子递减引用计数：独占访问循环中把计数减一写回，返回递减后计数是否非零。 | 已确认（静态）、重点复核 | — |
 | [0x41e94c36](0x41e94c36.c) | `QtPrivate::RefCount::deref` | 原子递减引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
-| [0x41e94c4c](0x41e94c4c.c) | `Ui_ComBar::retranslateUi` | 功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。 | 待确认 | — |
+| [0x41e94c4c](0x41e94c4c.c) | `Ui_ComBar::retranslateUi` | Ui\_ComBar 界面文案重设：设置窗口标题，并为互联按钮按钮 ID 和标签设置翻译文本。 | 已确认（静态）、重点复核 | — |
 | [0x41e94d54](0x41e94d54.c) | `BaseBar::showTimer` | BaseBar：显示 Timer。 | 已注释 | — |
 | [0x41e94db8](0x41e94db8.c) | `BaseBar::showTimerSlot` | BaseBar：显示 TimerSlot。 | 已注释 | — |
 | [0x41e94dbc](0x41e94dbc.c) | `QList<SpDisLabel*>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x41e94dd2](0x41e94dd2.c) | `FUN_41e94dd2` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x41e94dd2](0x41e94dd2.c) | `FUN_41e94dd2` | Qt 共享指针控制块释放：弱计数归零时调用自定义销毁回调，强计数归零时删除控制块内存。 | 已确认（静态）、重点复核 | — |
 | [0x41e94df8](0x41e94df8.c) | `QSharedPointer<InfoModule>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41e94e08](0x41e94e08.c) | `BaseBar::~BaseBar` | 析构 BaseBar 对象。 | 已注释 | — |
 | [0x41e94e50](0x41e94e50.c) | `BaseBar::~BaseBar` | 析构 BaseBar 对象。 | 已注释 | — |
@@ -836,134 +836,134 @@
 | [0x41e94e6c](0x41e94e6c.c) | `BaseBar::~BaseBar` | 析构 BaseBar 对象。 | 已注释 | — |
 | [0x41e94e74](0x41e94e74.c) | `QSharedPointer<spappframework::ModuleManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41e94e84](0x41e94e84.c) | `QSharedPointer<spappframework::Module>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x41e94e94](0x41e94e94.c) | `BaseBar::signalSlotsConnect` | 功能未能确认；可见对 spappframework::ModuleManager::self、QString::QString 的调用。 | 待确认 | — |
+| [0x41e94e94](0x41e94e94.c) | `BaseBar::signalSlotsConnect` | BaseBar 连接 CarPlay 模块信号：取 carplay 模块对象，把其按钮点击信号连到本控件槽，必要时立即转发一次。 | 已确认（静态）、重点复核 | — |
 | [0x41e94f3c](0x41e94f3c.c) | `QSharedPointer<InfoModulePlugin>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x41e94f4c](0x41e94f4c.c) | `qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>` | 功能未能确认；可见对 \_\_dynamic\_cast、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x41e95000](0x41e95000.c) | `QList<SpDisLabel*>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、memcpy 的调用。 | 待确认 | — |
+| [0x41e94f4c](0x41e94f4c.c) | `qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>` | 共享指针动态向下转型：把 Module 共享指针转为 InfoModulePlugin 并处理 QObject 弱引用计数。 | 已确认（静态）、重点复核 | — |
+| [0x41e95000](0x41e95000.c) | `QList<SpDisLabel*>::detach_helper_grow` | QList&lt;SpDisLabel\*&gt; 写时复制扩增：分离共享数据后搬移前后两段指针元素并回收旧数据。 | 已确认（静态）、重点复核 | — |
 | [0x41e95092](0x41e95092.c) | `QList<SpDisLabel*>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x41e950c8](0x41e950c8.c) | `Ui_ComBar::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41e950c8](0x41e950c8.c) | `Ui_ComBar::setupUi` | Ui\_ComBar 界面搭建：创建横向布局、遮罩背景、互联图标按钮、若干状态标签与占位控件，并绑定槽。 | 已确认（静态）、重点复核 | — |
 | [0x41e95ac4](0x41e95ac4.c) | `BaseBar::setDisActivity` | BaseBar：设置 DisActivity。 | 已注释 | — |
-| [0x41e95b40](0x41e95b40.c) | `BaseBar::btnClicked` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e95d58](0x41e95d58.c) | `BaseBar::homeLongPress` | 功能未能确认；可见对 SpIconButton::setStartTimer、SUB41 的调用。 | 待确认 | — |
-| [0x41e95df0](0x41e95df0.c) | `BaseBar::homeLongRelease` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e95e60](0x41e95e60.c) | `BaseBar::maskClicked` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41e95b40](0x41e95b40.c) | `BaseBar::btnClicked` | BaseBar 按钮点击分发：根据按钮 ID 与能力位掩码决定发出互联入口信号或向 BaseControl 发送用户事件。 | 已确认（静态）、重点复核 | — |
+| [0x41e95d58](0x41e95d58.c) | `BaseBar::homeLongPress` | Home 键长按处理：复位按钮定时器并模拟语音助手按键的按下与释放。 | 已确认（静态）、重点复核 | — |
+| [0x41e95df0](0x41e95df0.c) | `BaseBar::homeLongRelease` | Home 键长按释放处理：仅输出调试日志。 | 已确认（静态）、重点复核 | — |
+| [0x41e95e60](0x41e95e60.c) | `BaseBar::maskClicked` | 遮罩点击处理：输出按钮日志与点击坐标参数。 | 已确认（静态）、重点复核 | — |
 | [0x41e95f04](0x41e95f04.c) | `BaseBar::hideCPAABtn` | BaseBar：隐藏 CPAABtn。 | 已注释 | — |
 | [0x41e95f84](0x41e95f84.c) | `BaseBar::setBtSignal` | BaseBar：设置 BtSignal。 | 已注释 | — |
-| [0x41e96120](0x41e96120.c) | `BaseBar::refreshComBar` | 功能未能确认；可见对 QWidget::hide、QColor::setRgb 的调用。 | 待确认 | — |
+| [0x41e96120](0x41e96120.c) | `BaseBar::refreshComBar` | ComBar 状态刷新：按能力位掩码控制遮罩颜色与显示、蓝牙信号图标、CarPlay/AirPlay 和 AA/AL/IM 图标的显隐。 | 已确认（静态）、重点复核 | — |
 | [0x41e966e4](0x41e966e4.c) | `BaseBar::setBarState` | BaseBar：设置 BarState。 | 已注释 | — |
 | [0x41e966f8](0x41e966f8.c) | `BaseBar::BaseBar` | 构造 BaseBar 对象。 | 已注释 | — |
-| [0x41e96cf4](0x41e96cf4.c) | `BaseBar::entryChangedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e96fa4](0x41e96fa4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EventPrivateData,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x41e96fac） .text Thumb，入口 ldr r0, \[r0, #0xc\]。核对间接跳转目标及返回寄存器 |
-| [0x41e96fb0](0x41e96fb0.c) | `QString::toLocal8Bit` | 功能未能确认；可见对 QString::toLocal8Bit\_helper 的调用。 | 待确认 | — |
-| [0x41e96fc4](0x41e96fc4.c) | `QDebug::operator<<` | 功能未能确认；可见对 maybeSpace 的调用。 | 待确认 | — |
+| [0x41e96cf4](0x41e96cf4.c) | `BaseBar::entryChangedSlot` | 互联入口状态变化槽：将各入口（carplay/androidauto/home/autolink/iosmirror/btphone/btMusicMode/btSignal/airplay）转为状态位调用 setState 并刷新 ComBar。 | 已确认（静态）、重点复核 | — |
+| [0x41e96fa4](0x41e96fa4.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<EventPrivateData,QtSharedPointer::NormalDeleter>::deleter` | Qt 共享指针自定义删除器：对控制块保存的对象执行虚析构。 | 已确认（静态）、重点复核 | conditional 跳转目标未完全恢复（0x41e96fac） 原始 ELF Thumb 线性反汇编可达警告点 0x41e96fac，删除器尾部为 ldr r0, \[r0, #0xc\]；cbz r0, #0x41e96fae；ldr r3, \[r0\]；ldr r3, \[r3, #4\]；bx r3；经对象首指针虚表槽间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。 |
+| [0x41e96fb0](0x41e96fb0.c) | `QString::toLocal8Bit` | QString 右值 toLocal8Bit：以当前数据指针和长度调用本地编码转换帮助函数。 | 已确认（静态）、重点复核 | — |
+| [0x41e96fc4](0x41e96fc4.c) | `QDebug::operator<<` | QDebug 输出 int：写入文本流后补空格。 | 已确认（静态）、重点复核 | — |
 | [0x41e96fd8](0x41e96fd8.c) | `BaseControlPrivate::BaseControlPrivate` | 构造 BaseControlPrivate 对象。 | 已注释 | — |
-| [0x41e97000](0x41e97000.c) | `BaseControl::dialogTimeSlot` | 功能未能确认；可见对 QObject::deleteLater 的调用。 | 待确认 | — |
+| [0x41e97000](0x41e97000.c) | `BaseControl::dialogTimeSlot` | BaseControl 对话框超时槽：对三个成员对话框/定时器对象分别延迟删除并清空指针。 | 已确认（静态）、重点复核 | — |
 | [0x41e9702a](0x41e9702a.c) | `BaseControl::dialogClicked` | 将调用转交给 dialogTimeSlot。 | 已注释 | — |
-| [0x41e9702e](0x41e9702e.c) | `BaseControl::topdialogClicked` | 功能未能确认；可见对 dialogTimeSlot 的调用。 | 待确认 | — |
+| [0x41e9702e](0x41e9702e.c) | `BaseControl::topdialogClicked` | 顶层对话框点击处理：点击结果为 false 时清理对话框。 | 已确认（静态）、重点复核 | — |
 | [0x41e97038](0x41e97038.c) | `QSharedPointer<EventPrivateData>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
 | [0x41e9706c](0x41e9706c.c) | `QPointer<QWidget>::QPointer` | 构造 QPointer 对象。 | 已注释 | — |
-| [0x41e97082](0x41e97082.c) | `QBasicAtomicOps<4>::ref<int>` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x41e97082](0x41e97082.c) | `QBasicAtomicOps<4>::ref<int>` | 原子递增引用计数：独占访问循环中把计数加一写回并返回是否非零。 | 已确认（静态）、重点复核 | — |
 | [0x41e9709c](0x41e9709c.c) | `QSharedPointer<EventPrivateData>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
 | [0x41e970ba](0x41e970ba.c) | `QWeakPointer<QObject>::QWeakPointer` | 构造 QWeakPointer 对象。 | 已注释 | — |
 | [0x41e970d0](0x41e970d0.c) | `QtPrivate::RefCount::ref` | 原子递增引用计数，对零值和静态引用标记 -1 单独处理。 | 已注释 | — |
-| [0x41e970e6](0x41e970e6.c) | `FUN_41e970e6` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x41e970e6](0x41e970e6.c) | `FUN_41e970e6` | 批量复制 QString 列表节点：逐元素写入目标数组并递增 QString 数据引用计数。 | 已确认（静态）、重点复核 | — |
 | [0x41e97102](0x41e97102.c) | `QList<QString>::QList` | 构造 QList 对象。 | 已注释 | — |
 | [0x41e97142](0x41e97142.c) | `QSharedPointer<QPixmap>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
-| [0x41e97160](0x41e97160.c) | `QHash<QString,QSharedPointer<QPixmap>>::duplicateNode` | 功能未能确认；可见对 QtPrivate::RefCount::ref、QSharedPointer 的调用。 | 待确认 | — |
+| [0x41e97160](0x41e97160.c) | `QHash<QString,QSharedPointer<QPixmap>>::duplicateNode` | QHash&lt;QString,QSharedPointer&lt;QPixmap&gt;&gt; 节点复制：复制 key 并增引用，拷贝 QSharedPointer 值。 | 已确认（静态）、重点复核 | — |
 | [0x41e97186](0x41e97186.c) | `QWeakPointer<QObject>::~QWeakPointer` | 析构 QWeakPointer 对象。 | 已注释 | — |
 | [0x41e971a0](0x41e971a0.c) | `QString::operator=` | QString：执行赋值操作。 | 已注释 | — |
-| [0x41e971d4](0x41e971d4.c) | `FUN_41e971d4` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x41e971d4](0x41e971d4.c) | `FUN_41e971d4` | 销毁 QList&lt;QString&gt; 数据区：从尾部起逐个析构 QString 后释放列表数据头。 | 已确认（静态）、重点复核 | — |
 | [0x41e97200](0x41e97200.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
 | [0x41e9721a](0x41e9721a.c) | `QList<QString>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x41e97230](0x41e97230.c) | `FUN_41e97230` | 功能未能确认；可见调用方 QHash::deleteNode2。 | 待确认 | — |
+| [0x41e97230](0x41e97230.c) | `FUN_41e97230` | Qt 引用计数控制块释放：弱计数清零时调用销毁回调，强计数清零时释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x41e97256](0x41e97256.c) | `QHash<QString,QSharedPointer<QPixmap>>::deleteNode2` | QHash：删除 Node2。 | 已注释 | — |
 | [0x41e9726e](0x41e9726e.c) | `QSharedPointer<spappframework::ActivityManager>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41e9727e](0x41e9727e.c) | `QSharedPointer<EventPrivateData>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x41e9728e](0x41e9728e.c) | `QList<QString>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x41e9728e](0x41e9728e.c) | `QList<QString>::detach_helper_grow` | QList&lt;QString&gt; 写时复制扩增：分离共享数据，前后两段调用 FUN\_41e970e6 搬移并增加引用。 | 已确认（静态）、重点复核 | — |
 | [0x41e97306](0x41e97306.c) | `QList<QString>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x41e97356](0x41e97356.c) | `QWeakPointer<QObject>::data` | 功能未能确认。 | 待确认 | — |
+| [0x41e97356](0x41e97356.c) | `QWeakPointer<QObject>::data` | QWeakPointer&lt;QObject&gt;::data：控制块存在且强引用非零时返回所持有的 QObject 指针，否则返回空。 | 已确认（静态）、重点复核 | — |
 | [0x41e97364](0x41e97364.c) | `BaseControlPrivate::~BaseControlPrivate` | 析构 BaseControlPrivate 对象。 | 已注释 | — |
 | [0x41e973c0](0x41e973c0.c) | `BaseControlPrivate::checkUIShow` | BaseControlPrivate：检查 UIShow。 | 已注释 | — |
 | [0x41e973d0](0x41e973d0.c) | `QWeakPointer<QObject>::isNull` | QWeakPointer：判断是否为 Null。 | 已注释 | — |
-| [0x41e973e6](0x41e973e6.c) | `BaseControlPrivate::refreshStreamTypeVolumes` | 功能未能确认；可见对 isNull、data 的调用。 | 待确认 | — |
-| [0x41e97412](0x41e97412.c) | `BaseControl::exitSelectSlot` | 功能未能确认；可见对 isNull、data 的调用。 | 待确认 | — |
+| [0x41e973e6](0x41e973e6.c) | `BaseControlPrivate::refreshStreamTypeVolumes` | 刷新音频流类型音量列表：对已创建的 ComListView 更新模型数据并重绘全部条目。 | 已确认（静态）、重点复核 | — |
+| [0x41e97412](0x41e97412.c) | `BaseControl::exitSelectSlot` | 退出设备选择：销毁列表控件并断开/删除选择对话框。 | 已确认（静态）、重点复核 | — |
 | [0x41e9743a](0x41e9743a.c) | `QHash<QString,QSharedPointer<QPixmap>>::findNode` | QHash：查找 Node。 | 已注释 | — |
 | [0x41e97494](0x41e97494.c) | `BaseControl::getBackupPixmap` | BaseControl：读取 BackupPixmap。 | 已注释 | — |
 | [0x41e974e0](0x41e974e0.c) | `QHash<QString,QSharedPointer<QPixmap>>::insert` | QHash：插入元素。 | 已注释 | — |
 | [0x41e975c4](0x41e975c4.c) | `BaseControl::setBackupPixmap` | BaseControl：设置 BackupPixmap。 | 已注释 | — |
-| [0x41e975d2](0x41e975d2.c) | `QScopedPointerDeleter<BaseControlPrivate>::cleanup` | 功能未能确认；可见对 BaseControlPrivate 的调用。 | 待确认 | — |
+| [0x41e975d2](0x41e975d2.c) | `QScopedPointerDeleter<BaseControlPrivate>::cleanup` | QScopedPointerDeleter&lt;BaseControlPrivate&gt;::cleanup：析构并释放 BaseControlPrivate 对象。 | 已确认（静态）、重点复核 | — |
 | [0x41e975ec](0x41e975ec.c) | `BaseControl::~BaseControl` | 析构 BaseControl 对象。 | 已注释 | — |
 | [0x41e97624](0x41e97624.c) | `BaseControl::~BaseControl` | 析构 BaseControl 对象。 | 已注释 | — |
-| [0x41e97638](0x41e97638.c) | `QMapNode<QString,int>::copy` | 功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x41e97638](0x41e97638.c) | `QMapNode<QString,int>::copy` | QMapNode&lt;QString,int&gt; 深拷贝：新建节点复制 key 引用和 int 值，并递归复制左右红黑树子树后回写父指针。 | 已确认（静态）、重点复核 | — |
 | [0x41e976a8](0x41e976a8.c) | `QMap<QString,int>::QMap` | 构造 QMap 对象。 | 已注释 | — |
 | [0x41e976ee](0x41e976ee.c) | `QMapNode<QString,int>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
 | [0x41e9770a](0x41e9770a.c) | `QMap<QString,int>::~QMap` | 析构 QMap 对象。 | 已注释 | — |
-| [0x41e97734](0x41e97734.c) | `BaseControl::refreshStreamTypeVolumesSlot` | 功能未能确认；可见对 QMap、BaseControlPrivate::refreshStreamTypeVolumes 的调用。 | 待确认 | — |
-| [0x41e9775c](0x41e9775c.c) | `QWeakPointer<QObject>::internalSet` | 功能未能确认；可见将 param\_2 写入 this 偏移 4 处的操作。 | 待确认 | — |
-| [0x41e9778a](0x41e9778a.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、internalSet 的调用。 | 待确认 | — |
+| [0x41e97734](0x41e97734.c) | `BaseControl::refreshStreamTypeVolumesSlot` | 音频流类型音量刷新槽：将参数中的 QMap 按值拷贝后转发给 BaseControlPrivate 的刷新逻辑。 | 已确认（静态）、重点复核 | — |
+| [0x41e9775c](0x41e9775c.c) | `QWeakPointer<QObject>::internalSet` | QWeakPointer 内部赋值：新控制块增引用、旧控制块减引用并在归零时释放，然后更新控制块与对象指针。 | 已确认（静态）、重点复核 | — |
+| [0x41e9778a](0x41e9778a.c) | `QWeakPointer<QObject>::assign<QObject>` | QWeakPointer&lt;QObject&gt; 从裸 QObject\* 赋值：获取外部引用计数控制块后调用 internalSet 更新并释放临时对象。 | 已确认（静态）、重点复核 | — |
 | [0x41e977b2](0x41e977b2.c) | `BaseControlPrivate::showReverseView` | BaseControlPrivate：显示 ReverseView。 | 已注释 | — |
 | [0x41e97818](0x41e97818.c) | `BaseControlPrivate::volumeChanged` | 调用 ComVolumeWidget::volumeChanged 处理状态变化。 | 已注释 | — |
 | [0x41e97930](0x41e97930.c) | `BaseControl::volumeChanged` | 从首参数 +8 取出转发对象，保留 r1 至 r3，经 0x41e9252c 尾跳到 BaseControlPrivate::volumeChanged(QString const&amp;, int, bool)，本件目标 0x41e97818。伪代码可能省略透传参数。 | 已确认（静态）、重点复核 | — |
-| [0x41e97938](0x41e97938.c) | `BaseControl::keyASRProcess` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e979c4](0x41e979c4.c) | `BaseControl::KeyPowerProcess` | 功能未能确认；可见对 spappframework::ModuleManager::self、QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x41e97938](0x41e97938.c) | `BaseControl::keyASRProcess` | 模拟语音助手按键：输出按键日志后调用 baseKeyEvent 转发按键值及按下/释放状态。 | 已确认（静态）、重点复核 | — |
+| [0x41e979c4](0x41e979c4.c) | `BaseControl::KeyPowerProcess` | 电源键处理：日志区分 Press/Release；释放时询问 ModuleManager 是否允许关机，允许则执行 system("poweroff -d 3 -f")。 | 已确认（静态）、重点复核 | — |
 | [0x41e97b18](0x41e97b18.c) | `BaseControl::keyPressEvent` | BaseControl：处理按键按下事件。 | 已注释 | — |
-| [0x41e97b30](0x41e97b30.c) | `BaseControl::keyReleaseEvent` | 功能未能确认；可见对 baseKeyEvent、spappframework::ModuleManager::self 的调用。 | 待确认 | — |
+| [0x41e97b30](0x41e97b30.c) | `BaseControl::keyReleaseEvent` | 按键释放事件：电源键(0x1100261)走关机逻辑（ModuleManager 允许时执行 poweroff 命令），其余键转发 baseKeyEvent。 | 已确认（静态）、重点复核 | — |
 | [0x41e97b48](0x41e97b48.c) | `BaseControl::showDeviceSelectDialog` | BaseControl：显示 DeviceSelectDialog。 | 已注释 | — |
 | [0x41e97e40](0x41e97e40.c) | `BaseControl::initConnection` | BaseControl：初始化 Connection。 | 已注释 | — |
 | [0x41e98248](0x41e98248.c) | `BaseControl::BaseControl` | 构造 BaseControl 对象。 | 已注释 | — |
 | [0x41e982b8](0x41e982b8.c) | `BaseControl::getInstance` | BaseControl：读取 Instance。 | 已注释 | — |
-| [0x41e982f0](0x41e982f0.c) | `BaseControl::unsupportedDevicePlugin` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41e982f0](0x41e982f0.c) | `BaseControl::unsupportedDevicePlugin` | 不支持设备提示：构造 ComMessage 弹窗并封装为 Notification 事件投递给通知管理器。 | 已确认（静态）、重点复核 | — |
 | [0x41e984a8](0x41e984a8.c) | `BaseControl::notifyMFiTest` | BaseControl：通知 MFiTest。 | 已注释 | — |
 | [0x41e9864c](0x41e9864c.c) | `BaseControl::notifyUSBIFTest` | BaseControl：通知 USBIFTest。 | 已注释 | — |
-| [0x41e987f0](0x41e987f0.c) | `BaseControl::nativeEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41e987f0](0x41e987f0.c) | `BaseControl::nativeEvent` | nativeEvent 处理：仅识别事件名 "FLIP"，命中时发送首帧刷新完成信号。 | 已确认（静态）、重点复核 | — |
 | [0x41e98880](0x41e98880.c) | `AutoPrint::AutoPrint` | 构造 AutoPrint 对象。 | 已注释 | — |
 | [0x41e989b0](0x41e989b0.c) | `AutoPrint::~AutoPrint` | 析构 AutoPrint 对象。 | 已注释 | — |
-| [0x41e98a8c](0x41e98a8c.c) | `BaseControl::showcarplayconfirmdialogSlot` | 功能未能确认；可见对 AutoPrint::AutoPrint、spappframework::UIManager::getDeskTopRect 的调用。 | 待确认 | — |
+| [0x41e98a8c](0x41e98a8c.c) | `BaseControl::showcarplayconfirmdialogSlot` | 显示 CarPlay 确认对话框：延迟创建/复用 ComDialog 并设置文案按钮，启动超时定时器并连接按钮点击槽。 | 已确认（静态）、重点复核 | — |
 | [0x41e98bd4](0x41e98bd4.c) | `BaseControl::showCPWirelessTimeoutdialogSlot` | BaseControl：显示 CPWirelessTimeoutdialogSlot。 | 已注释 | — |
-| [0x41e98cf8](0x41e98cf8.c) | `BaseControl::ShowCallRequestInfo_btnClickedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e98e28](0x41e98e28.c) | `BaseControl::ShowCallRequestInfo_DialogInVisibleSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e98ec0](0x41e98ec0.c) | `BaseControl::sysStateChangedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e99030](0x41e99030.c) | `BaseControl::reinitializesModuledialog` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e99188](0x41e99188.c) | `BaseControl::ShowCallRequestInfo` | 功能未能确认；可见对 AutoPrint::AutoPrint、QMetaObject::tr 的调用。 | 待确认 | — |
-| [0x41e99228](0x41e99228.c) | `BaseControl::showbtpairedmaxdialogSlot` | 功能未能确认；可见对 AutoPrint::AutoPrint、QMetaObject::tr 的调用。 | 待确认 | — |
+| [0x41e98cf8](0x41e98cf8.c) | `BaseControl::ShowCallRequestInfo_btnClickedSlot` | 来电请求提示框按钮槽：按按钮 ID 分发 OK/取消处理，未知 ID 输出错误日志，最后清理对话框。 | 已确认（静态）、重点复核 | — |
+| [0x41e98e28](0x41e98e28.c) | `BaseControl::ShowCallRequestInfo_DialogInVisibleSlot` | 来电请求提示框不可见时的槽：输出日志并清理对话框。 | 已确认（静态）、重点复核 | — |
+| [0x41e98ec0](0x41e98ec0.c) | `BaseControl::sysStateChangedSlot` | 系统状态变化槽：日志后把模块名转 std::string 与常量比较，匹配则用 ActivityManager 传递开关状态。 | 已确认（静态）、重点复核 | — |
+| [0x41e99030](0x41e99030.c) | `BaseControl::reinitializesModuledialog` | 重建模块对话框：复用/新建 ComDialog(this+0xc) 并更新消息按钮，创建并启动超时定时器连接 dialogTimeSlot。 | 已确认（静态）、重点复核 | — |
+| [0x41e99188](0x41e99188.c) | `BaseControl::ShowCallRequestInfo` | 显示来电请求提示：取翻译文案创建模态对话框并连接按钮点击槽。 | 已确认（静态）、重点复核 | — |
+| [0x41e99228](0x41e99228.c) | `BaseControl::showbtpairedmaxdialogSlot` | 显示蓝牙配对数量超限提示：取翻译文案重建对话框并连接对应按钮槽。 | 已确认（静态）、重点复核 | — |
 | [0x41e992c8](0x41e992c8.c) | `BaseControl::showModuleDialog` | BaseControl：显示 ModuleDialog。 | 已注释 | — |
 | [0x41e99388](0x41e99388.c) | `BaseControl::showPairInfoInfo` | BaseControl：显示 PairInfoInfo。 | 已注释 | — |
 | [0x41e99404](0x41e99404.c) | `BaseControl::showBluetoohVisibledialog` | BaseControl：显示 BluetoohVisibledialog。 | 已注释 | — |
-| [0x41e994e8](0x41e994e8.c) | `BaseControl::reinitializesNonInvasivedialog` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e99640](0x41e99640.c) | `BaseControl::showavailabledialogSlot` | 功能未能确认；可见对 AutoPrint::AutoPrint、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x41e996c0](0x41e996c0.c) | `BaseControl::customEvent` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41e994e8](0x41e994e8.c) | `BaseControl::reinitializesNonInvasivedialog` | 重建非侵入式顶层对话框：复用/新建 TopDialog(this+0x10)，更新消息与按钮显示，启动定时器连接 dialogTimeSlot。 | 已确认（静态）、重点复核 | — |
+| [0x41e99640](0x41e99640.c) | `BaseControl::showavailabledialogSlot` | 显示可用设备提示：以非侵入式顶层对话框展示文案并连接点击槽。 | 已确认（静态）、重点复核 | — |
+| [0x41e996c0](0x41e996c0.c) | `BaseControl::customEvent` | BaseControl 自定义事件分发：按事件类型与 SysEvent 索引驱动蓝牙可见、CarPlay 确认、配对超限、可用设备、CP 无线超时等提示框，并处理视图反转事件。 | 已确认（静态）、重点复核 | — |
 | [0x41e9990c](0x41e9990c.c) | `BaseControl::sendUserEvent` | BaseControl：发送 UserEvent。 | 已注释 | — |
-| [0x41e99c00](0x41e99c00.c) | `BaseControlPrivate::streamTypeVolumeChanged` | 功能未能确认；可见对 isNull、data 的调用。 | 待确认 | — |
+| [0x41e99c00](0x41e99c00.c) | `BaseControlPrivate::streamTypeVolumeChanged` | 音频流类型音量变化处理：若列表已存在则更新模型并刷新，否则新建 ComListView 绑定旋转/退出/按键/刷新信号并发送 setupmodule 事件。 | 已确认（静态）、重点复核 | — |
 | [0x41e99da8](0x41e99da8.c) | `BaseControl::streamTypeVolumeChanged` | 调用 BaseControlPrivate::streamTypeVolumeChanged 处理状态变化。 | 已注释 | — |
-| [0x41e99dd8](0x41e99dd8.c) | `BaseControl::volumeChangedByRotary` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e99f38](0x41e99f38.c) | `BaseControl::exitListSlot` | 功能未能确认；可见对 isNull、internalSet 的调用。 | 待确认 | — |
-| [0x41e9a060](0x41e9a060.c) | `BaseControl::refreshAudioStreamType` | 功能未能确认；可见对 QString::QString、sendUserEvent 的调用。 | 待确认 | — |
-| [0x41e9a0c8](0x41e9a0c8.c) | `BaseControl::confirmCPDialogTimeSlot` | 功能未能确认；可见对 QString::QString、QVariant::QVariant 的调用。 | 待确认 | — |
+| [0x41e99dd8](0x41e99dd8.c) | `BaseControl::volumeChangedByRotary` | 旋钮改变音量处理：把项 QString 与 int 值封装为 EventPrivateData，发送 setupmodule 用户事件(0x17)。 | 已确认（静态）、重点复核 | — |
+| [0x41e99f38](0x41e99f38.c) | `BaseControl::exitListSlot` | 退出音量列表：置空私有列表弱指针并向 ActivityManager 通知列表关闭，必要时发送 setupmodule 用户事件。 | 已确认（静态）、重点复核 | — |
+| [0x41e9a060](0x41e9a060.c) | `BaseControl::refreshAudioStreamType` | 刷新音频流类型：向 setupmodule 模块发送用户事件(0x19)。 | 已确认（静态）、重点复核 | — |
+| [0x41e9a0c8](0x41e9a0c8.c) | `BaseControl::confirmCPDialogTimeSlot` | CarPlay 确认对话框超时槽：发送确认事件后清理对话框。 | 已确认（静态）、重点复核 | — |
 | [0x41e9a138](0x41e9a138.c) | `BaseControl::showBluetoohVisible_btnClickedSlot` | BaseControl：显示 BluetoohVisible\_btnClickedSlot。 | 已注释 | — |
-| [0x41e9a2b0](0x41e9a2b0.c) | `BaseControl::showcarplayconfirm_btnClickedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e9a484](0x41e9a484.c) | `BaseControl::showbtpairedmax_btnClickedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41e9a658](0x41e9a658.c) | `BaseControl::showavailable_dialogClickedSlot` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41e9a2b0](0x41e9a2b0.c) | `BaseControl::showcarplayconfirm_btnClickedSlot` | CarPlay 确认框按钮处理：OK 发送 0x10 事件、取消发送 0x11 事件，未知按钮报错并清理对话框。 | 已确认（静态）、重点复核 | — |
+| [0x41e9a484](0x41e9a484.c) | `BaseControl::showbtpairedmax_btnClickedSlot` | 蓝牙配对超限框按钮处理：OK 发送 0x13 事件、取消发送 0x14 事件，未知按钮报错并清理对话框。 | 已确认（静态）、重点复核 | — |
+| [0x41e9a658](0x41e9a658.c) | `BaseControl::showavailable_dialogClickedSlot` | 可用设备对话框点击处理：确认时发送 0x15 事件，随后清理对话框。 | 已确认（静态）、重点复核 | — |
 | [0x41e9a750](0x41e9a750.c) | `QWidget::setMinimumSize` | QWidget：设置 MinimumSize。 | 已注释 | — |
 | [0x41e9a758](0x41e9a758.c) | `QWidget::setMaximumSize` | QWidget：设置 MaximumSize。 | 已注释 | — |
 | [0x41e9a760](0x41e9a760.c) | `ComVolumeView::getMuteState` | ComVolumeView：读取 MuteState。 | 已注释 | — |
 | [0x41e9a76a](0x41e9a76a.c) | `ComVolumeView::mouseReleaseEvent` | ComVolumeView：处理鼠标释放事件。 | 已注释 | — |
 | [0x41e9a76c](0x41e9a76c.c) | `ComVolumeView::timeOutSlot` | 将调用转交给 QObject::deleteLater，不传入参数。 | 已注释 | — |
-| [0x41e9a770](0x41e9a770.c) | `ComVolumeView::timeReset` | 功能未能确认；可见启动 Qt 定时器的操作。 | 待确认 | — |
+| [0x41e9a770](0x41e9a770.c) | `ComVolumeView::timeReset` | 重置音量界面超时定时器：定时器存在时重新启动。 | 已确认（静态）、重点复核 | — |
 | [0x41e9a77e](0x41e9a77e.c) | `ComVolumeWidget::timeOutSlot` | 将调用转交给 QObject::deleteLater，不传入参数。 | 已注释 | — |
-| [0x41e9a782](0x41e9a782.c) | `ComVolumeWidget::timeReset` | 功能未能确认；可见启动 Qt 定时器的操作。 | 待确认 | — |
+| [0x41e9a782](0x41e9a782.c) | `ComVolumeWidget::timeReset` | 重置音量控件超时定时器：成员定时器存在时重新启动。 | 已确认（静态）、重点复核 | — |
 | [0x41e9a78c](0x41e9a78c.c) | `ComVolumeWidget::updateVolume` | ComVolumeWidget：更新 音量。 | 已注释 | — |
-| [0x41e9a7f8](0x41e9a7f8.c) | `Ui_ComVolumeForm::retranslateUi` | 功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。 | 待确认 | — |
+| [0x41e9a7f8](0x41e9a7f8.c) | `Ui_ComVolumeForm::retranslateUi` | Ui\_ComVolumeForm 界面文案重设：设置窗口标题和音量标签文本。 | 已确认（静态）、重点复核 | — |
 | [0x41e9a86c](0x41e9a86c.c) | `ComVolumeView::saveVolumeVal` | ComVolumeView：保存 VolumeVal。 | 已注释 | — |
 | [0x41e9a8bc](0x41e9a8bc.c) | `QList<SpMaskBackground*>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x41e9a8d2](0x41e9a8d2.c) | `FUN_41e9a8d2` | 功能未能确认；可见调用方 ComVolumeView::ComVolumeView。 | 待确认 | — |
-| [0x41e9a8f8](0x41e9a8f8.c) | `QList<SpMaskBackground*>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、memcpy 的调用。 | 待确认 | — |
+| [0x41e9a8d2](0x41e9a8d2.c) | `FUN_41e9a8d2` | Qt 共享指针控制块释放：弱计数归零调用销毁回调，强计数归零释放控制块内存。 | 已确认（静态）、重点复核 | — |
+| [0x41e9a8f8](0x41e9a8f8.c) | `QList<SpMaskBackground*>::detach_helper_grow` | QList&lt;SpMaskBackground\*&gt; 写时复制扩增：分离共享数据后搬移两段元素并回收旧数据。 | 已确认（静态）、重点复核 | — |
 | [0x41e9a98a](0x41e9a98a.c) | `QList<SpMaskBackground*>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x41e9a9c0](0x41e9a9c0.c) | `Ui_ComVolumeForm::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41e9a9c0](0x41e9a9c0.c) | `Ui_ComVolumeForm::setupUi` | Ui\_ComVolumeForm 界面搭建：创建音量对话框的遮罩、标题、图标、18 段音量条及布局。 | 已确认（静态）、重点复核 | — |
 | [0x41e9b804](0x41e9b804.c) | `ComVolumeView::updateMuteIcon` | ComVolumeView：更新 MuteIcon。 | 已注释 | — |
-| [0x41e9b884](0x41e9b884.c) | `ComVolumeView::muteStateChanged` | 功能未能确认；可见对 updateMuteIcon、QWidget::update 的调用。 | 待确认 | — |
+| [0x41e9b884](0x41e9b884.c) | `ComVolumeView::muteStateChanged` | 静音状态变化处理：状态改变时更新静音图标并重绘音量视图。 | 已确认（静态）、重点复核 | — |
 | [0x41e9b8ac](0x41e9b8ac.c) | `ComVolumeWidget::updateMuteIcon` | ComVolumeWidget：更新 MuteIcon。 | 已注释 | — |
 | [0x41e9b92c](0x41e9b92c.c) | `ComVolumeWidget::ComVolumeWidget` | 构造 ComVolumeWidget 对象。 | 已注释 | — |
-| [0x41e9baf8](0x41e9baf8.c) | `ComVolumeWidget::volumeChanged` | 功能未能确认；可见对 SUB41、updateVolume 的调用。 | 待确认 | — |
+| [0x41e9baf8](0x41e9baf8.c) | `ComVolumeWidget::volumeChanged` | 音量或静音状态变化处理：更新音量值/静音图标，变化时重绘并重置超时定时器。 | 已确认（静态）、重点复核 | — |
 | [0x41e9bb44](0x41e9bb44.c) | `ComVolumeView::~ComVolumeView` | 析构 ComVolumeView 对象。 | 已注释 | — |
 | [0x41e9bbf8](0x41e9bbf8.c) | `ComVolumeView::~ComVolumeView` | 析构 ComVolumeView 对象。 | 已注释 | — |
 | [0x41e9bc00](0x41e9bc00.c) | `ComVolumeView::~ComVolumeView` | 析构 ComVolumeView 对象。 | 已注释 | — |
@@ -972,11 +972,11 @@
 | [0x41e9bd0c](0x41e9bd0c.c) | `ComVolumeView::initVolumeVal` | ComVolumeView：初始化 VolumeVal。 | 已注释 | — |
 | [0x41e9bda0](0x41e9bda0.c) | `ComVolumeView::ComVolumeView` | 构造 ComVolumeView 对象。 | 已注释 | — |
 | [0x41e9c118](0x41e9c118.c) | `ComVolumeView::setMute` | ComVolumeView：设置 Mute。 | 已注释 | — |
-| [0x41e9c1f0](0x41e9c1f0.c) | `ComVolumeView::volumeMute` | 功能未能确认；可见对 getMuteState、setMute 的调用。 | 待确认 | — |
+| [0x41e9c1f0](0x41e9c1f0.c) | `ComVolumeView::volumeMute` | 切换静音：读取当前静音状态后设置相反状态。 | 已确认（静态）、重点复核 | — |
 | [0x41e9c208](0x41e9c208.c) | `ComVolumeView::setSysVolume` | ComVolumeView：设置 SysVolume。 | 已注释 | — |
-| [0x41e9c300](0x41e9c300.c) | `ComVolumeView::volumeUp` | 功能未能确认；可见对 getMuteState、setSysVolume 的调用。 | 待确认 | — |
-| [0x41e9c334](0x41e9c334.c) | `ComVolumeView::volumeDown` | 功能未能确认；可见对 getMuteState、setSysVolume 的调用。 | 待确认 | — |
-| [0x41e9c368](0x41e9c368.c) | `ComVolumeView::systemVolumeChanged` | 功能未能确认；可见对 SUB41、updateVolume 的调用。 | 待确认 | — |
+| [0x41e9c300](0x41e9c300.c) | `ComVolumeView::volumeUp` | 音量增大：未静音时按步长增加音量并限制上限 18(0x12)，已静音时取消静音，随后重置定时器。 | 已确认（静态）、重点复核 | — |
+| [0x41e9c334](0x41e9c334.c) | `ComVolumeView::volumeDown` | 音量减小：未静音时按步长降低音量并钳制下限 0，已静音时取消静音，随后重置定时器。 | 已确认（静态）、重点复核 | — |
+| [0x41e9c368](0x41e9c368.c) | `ComVolumeView::systemVolumeChanged` | 系统音量变化回调：音量值合法且变化时更新界面并保存，越界时输出错误日志。 | 已确认（静态）、重点复核 | — |
 | [0x41e9c408](0x41e9c408.c) | `ComVolumeView::updateVolumeInfo` | ComVolumeView：更新 VolumeInfo。 | 已注释 | — |
 | [0x41e9c4c8](0x41e9c4c8.c) | `ComVolumeWidget::~ComVolumeWidget` | 析构 ComVolumeWidget 对象。 | 已注释 | — |
 | [0x41e9c570](0x41e9c570.c) | `ComVolumeWidget::~ComVolumeWidget` | 析构 ComVolumeWidget 对象。 | 已注释 | — |
@@ -988,33 +988,33 @@
 | [0x41e9c6c8](0x41e9c6c8.c) | `ReverseView::~ReverseView` | 析构 ReverseView 对象。 | 已注释 | — |
 | [0x41e9c6d0](0x41e9c6d0.c) | `ReverseView::~ReverseView` | 析构 ReverseView 对象。 | 已注释 | — |
 | [0x41e9c6e4](0x41e9c6e4.c) | `ReverseView::~ReverseView` | 析构 ReverseView 对象。 | 已注释 | — |
-| [0x41e9c6ec](0x41e9c6ec.c) | `Ui_ComMessageForm::retranslateUi` | 功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。 | 待确认 | — |
-| [0x41e9c760](0x41e9c760.c) | `Ui_ComMessageForm::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41e9c6ec](0x41e9c6ec.c) | `Ui_ComMessageForm::retranslateUi` | Ui\_ComMessageForm 界面文案重设：设置窗口标题和消息标签文本。 | 已确认（静态）、重点复核 | — |
+| [0x41e9c760](0x41e9c760.c) | `Ui_ComMessageForm::setupUi` | Ui\_ComMessageForm 界面搭建：创建消息对话框黑色遮罩、提示图标、白字换行标签与间距控件。 | 已确认（静态）、重点复核 | — |
 | [0x41e9caa4](0x41e9caa4.c) | `ComMessage::ComMessage` | 构造 ComMessage 对象。 | 已注释 | — |
 | [0x41e9cb1c](0x41e9cb1c.c) | `ComMessage::~ComMessage` | 析构 ComMessage 对象。 | 已注释 | — |
 | [0x41e9cb54](0x41e9cb54.c) | `ComMessage::~ComMessage` | 析构 ComMessage 对象。 | 已注释 | — |
 | [0x41e9cb5c](0x41e9cb5c.c) | `ComMessage::~ComMessage` | 析构 ComMessage 对象。 | 已注释 | — |
 | [0x41e9cb70](0x41e9cb70.c) | `ComMessage::~ComMessage` | 析构 ComMessage 对象。 | 已注释 | — |
 | [0x41e9cb78](0x41e9cb78.c) | `ComMessage::setTip` | ComMessage：设置 Tip。 | 已注释 | — |
-| [0x41e9cb9c](0x41e9cb9c.c) | `FUN_41e9cb9c` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x41e9cbba](0x41e9cbba.c) | `FUN_41e9cbba` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x41e9cbec](0x41e9cbec.c) | `qRound` | 功能未能确认；可见对 SUB41、NAN 的调用。 | 待确认 | — |
-| [0x41e9cc30](0x41e9cc30.c) | `QPointF::toPoint` | 功能未能确认；可见对 qRound 的调用。 | 待确认 | — |
-| [0x41e9cc50](0x41e9cc50.c) | `QRect::moveTo` | 功能未能确认；可见将 param\_2 写入 this 偏移 4 处的操作。 | 待确认 | — |
-| [0x41e9cc6c](0x41e9cc6c.c) | `IconGrid::changeToPage` | 功能未能确认；可见对 QRect::moveTo、QWidget::setGeometry 的调用。 | 待确认 | — |
-| [0x41e9cca8](0x41e9cca8.c) | `IconGrid::reSizeBackground` | 功能未能确认；可见对 QWidget::setFixedSize 的调用。 | 待确认 | — |
+| [0x41e9cb9c](0x41e9cb9c.c) | `FUN_41e9cb9c` | 内存区间搬移拷贝：源与目标不同且有正长度时按字节 memcpy。 | 已确认（静态）、重点复核 | — |
+| [0x41e9cbba](0x41e9cbba.c) | `FUN_41e9cbba` | 销毁 QList 数据区：对每个非空指针元素 operator\_delete(...,8) 后释放列表数据头。 | 已确认（静态）、重点复核 | — |
+| [0x41e9cbec](0x41e9cbec.c) | `qRound` | qRound 单精度浮点取整：按舍入模式计算最接近整数。 | 已确认（静态）、重点复核 | — |
+| [0x41e9cc30](0x41e9cc30.c) | `QPointF::toPoint` | QPointF::toPoint：对 x、y 坐标分别 qRound 后写入 QPoint。 | 已确认（静态）、重点复核 | — |
+| [0x41e9cc50](0x41e9cc50.c) | `QRect::moveTo` | QRect::moveTo：移动矩形左上角到指定坐标，同时保持宽高同步平移右下角。 | 已确认（静态）、重点复核 | — |
+| [0x41e9cc6c](0x41e9cc6c.c) | `IconGrid::changeToPage` | IconGrid 翻页：按页号与布局方向计算偏移矩形并移动网格控件几何。 | 已确认（静态）、重点复核 | — |
+| [0x41e9cca8](0x41e9cca8.c) | `IconGrid::reSizeBackground` | IconGrid 调整背景尺寸：页数或单格尺寸变化时重设控件固定尺寸并更新缓存。 | 已确认（静态）、重点复核 | — |
 | [0x41e9cce8](0x41e9cce8.c) | `IconGrid::getCurrentPage` | IconGrid：读取 CurrentPage。 | 已注释 | — |
 | [0x41e9ccec](0x41e9ccec.c) | `IconGrid::setCurrentPage` | IconGrid：设置 CurrentPage。 | 已注释 | — |
 | [0x41e9ccf0](0x41e9ccf0.c) | `IconGrid::getPageCount` | IconGrid：读取 PageCount。 | 已注释 | — |
 | [0x41e9ccf4](0x41e9ccf4.c) | `IconGrid::getScrollV` | IconGrid：读取 ScrollV。 | 已注释 | — |
 | [0x41e9ccfa](0x41e9ccfa.c) | `IconGrid::getMovePos` | IconGrid：读取 MovePos。 | 已注释 | — |
-| [0x41e9cd66](0x41e9cd66.c) | `GridWidget::moveToTop` | 功能未能确认；可见对 IconGrid::getCurrentPage、IconGrid::changeToPage 的调用。 | 待确认 | — |
+| [0x41e9cd66](0x41e9cd66.c) | `GridWidget::moveToTop` | GridWidget 回到首页：当前页非 0 时切换回第 0 页。 | 已确认（静态）、重点复核 | — |
 | [0x41e9cd82](0x41e9cd82.c) | `GridWidget::mousePressEvent` | GridWidget：处理鼠标按下事件。 | 已注释 | — |
-| [0x41e9cdd0](0x41e9cdd0.c) | `GridWidget::mouseMoveEvent` | 功能未能确认；可见对 QPointF::toPoint、QWidget::mapToGlobal 的调用。 | 待确认 | — |
-| [0x41e9ce50](0x41e9ce50.c) | `GridWidget::changePagePoint` | 功能未能确认；可见对 SpIconButton::setIsDown、SUB41 的调用。 | 待确认 | — |
-| [0x41e9ce94](0x41e9ce94.c) | `QList<QString>::contains` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x41e9cdd0](0x41e9cdd0.c) | `GridWidget::mouseMoveEvent` | GridWidget 鼠标拖动处理：根据图标网格命中结果更新被拖控件的全局位置与几何。 | 已确认（静态）、重点复核 | — |
+| [0x41e9ce50](0x41e9ce50.c) | `GridWidget::changePagePoint` | GridWidget 翻页按钮状态更新：将旧页与新页对应图标按钮设为按下/抬起。 | 已确认（静态）、重点复核 | — |
+| [0x41e9ce94](0x41e9ce94.c) | `QList<QString>::contains` | QList&lt;QString&gt;::contains：从尾向前逐项比较是否包含给定字符串。 | 已确认（静态）、重点复核 | — |
 | [0x41e9cec4](0x41e9cec4.c) | `EntranceInfo_t::EntranceInfo_t` | 构造 EntranceInfo\_t 对象。 | 已注释 | — |
-| [0x41e9ceea](0x41e9ceea.c) | `FUN_41e9ceea` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x41e9ceea](0x41e9ceea.c) | `FUN_41e9ceea` | 批量复制 QString 列表节点：逐元素写入目标数组并递增 QString 数据引用计数。 | 已确认（静态）、重点复核 | — |
 | [0x41e9cf06](0x41e9cf06.c) | `QSharedPointer<QList<EntranceInfo_t>>::QSharedPointer` | 构造 QSharedPointer 对象。 | 已注释 | — |
 
 <a id="range-1000"></a>
@@ -1022,58 +1022,58 @@
 | 地址 | 函数名称 | 中文功能 | 解析状态 | 控制流 |
 | --- | --- | --- | --- | --- |
 | [0x41e9cf24](0x41e9cf24.c) | `EntranceInfo_t::~EntranceInfo_t` | 析构 EntranceInfo\_t 对象。 | 已注释 | — |
-| [0x41e9cf3e](0x41e9cf3e.c) | `FUN_41e9cf3e` | 功能未能确认；可见对 EntranceInfo\_t 的调用。 | 待确认 | — |
-| [0x41e9cf62](0x41e9cf62.c) | `FUN_41e9cf62` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x41e9cf84](0x41e9cf84.c) | `IconGrid::itemClickSlot` | 功能未能确认；可见对 QtPrivate::RefCount::ref、itemSelect 的调用。 | 待确认 | — |
-| [0x41e9cfb2](0x41e9cfb2.c) | `FUN_41e9cfb2` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x41e9cf3e](0x41e9cf3e.c) | `FUN_41e9cf3e` | 释放 EntranceInfo\_t 指针数组：反向逐个析构并释放元素内存。 | 已确认（静态）、重点复核 | — |
+| [0x41e9cf62](0x41e9cf62.c) | `FUN_41e9cf62` | 销毁 QList&lt;EntranceInfo\_t&gt; 数据区：释放全部元素后调用 QListData::dispose。 | 已确认（静态）、重点复核 | — |
+| [0x41e9cf84](0x41e9cf84.c) | `IconGrid::itemClickSlot` | IconGrid 图标点击槽：忽略空字符串，否则调用 itemSelect 选中图标。 | 已确认（静态）、重点复核 | — |
+| [0x41e9cfb2](0x41e9cfb2.c) | `FUN_41e9cfb2` | 销毁 QList&lt;QString&gt; 数据区：逐个析构 QString 后调用 QListData::dispose。 | 已确认（静态）、重点复核 | — |
 | [0x41e9cfde](0x41e9cfde.c) | `QList<QString>::removeOne` | QList：移除 One。 | 已注释 | — |
 | [0x41e9d090](0x41e9d090.c) | `QList<QPoint>::~QList` | 析构 QList 对象。 | 已注释 | — |
 | [0x41e9d0a6](0x41e9d0a6.c) | `QList<SpIconButton*>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x41e9d0bc](0x41e9d0bc.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QList<EntranceInfo_t>,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x41e9d0bc](0x41e9d0bc.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<QList<EntranceInfo_t>,QtSharedPointer::NormalDeleter>::deleter` | QSharedPointer&lt;QList&lt;EntranceInfo\_t&gt;&gt; 自定义删除器：递减 QList 引用计数，归零时销毁列表并释放包装。 | 已确认（静态）、重点复核 | — |
 | [0x41e9d0de](0x41e9d0de.c) | `QSharedPointer<QList<EntranceInfo_t>>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41e9d106](0x41e9d106.c) | `QMapData<QString,SpHomeIcon*>::findNode` | QMapData：查找 Node。 | 已注释 | — |
-| [0x41e9d142](0x41e9d142.c) | `IconGrid::reposWidgets` | 功能未能确认；可见对 findNode、QWidget::setGeometry 的调用。 | 待确认 | — |
-| [0x41e9d198](0x41e9d198.c) | `QList<SpIconButton*>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
+| [0x41e9d142](0x41e9d142.c) | `IconGrid::reposWidgets` | 重排入口图标控件：遍历入口名列表，在 QMap&lt;QString,SpHomeIcon\*&gt; 中查找并设置每个部件几何。 | 已确认（静态）、重点复核 | — |
+| [0x41e9d198](0x41e9d198.c) | `QList<SpIconButton*>::detach_helper_grow` | QList&lt;SpIconButton\*&gt; 写时复制扩增：分离共享数据后搬移两段元素指针。 | 已确认（静态）、重点复核 | — |
 | [0x41e9d210](0x41e9d210.c) | `QMapNode<QString,SpHomeIcon*>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
-| [0x41e9d22c](0x41e9d22c.c) | `QMapData<QString,SpHomeIcon*>::destroy` | 功能未能确认；可见对 destroySubTree、QMapDataBase::freeTree 的调用。 | 待确认 | — |
+| [0x41e9d22c](0x41e9d22c.c) | `QMapData<QString,SpHomeIcon*>::destroy` | QMapData&lt;QString,SpHomeIcon\*&gt; 销毁：递归销毁红黑树节点并释放 QMap 数据头。 | 已确认（静态）、重点复核 | — |
 | [0x41e9d24c](0x41e9d24c.c) | `QMap<QString,SpHomeIcon*>::~QMap` | 析构 QMap 对象。 | 已注释 | — |
 | [0x41e9d262](0x41e9d262.c) | `QList<QPoint>::node_copy` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x41e9d2b4](0x41e9d2b4.c) | `QList<QPoint>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x41e9d2b4](0x41e9d2b4.c) | `QList<QPoint>::detach_helper_grow` | QList&lt;QPoint&gt; 写时复制扩增：分离共享数据后搬移两段 QPoint 节点。 | 已确认（静态）、重点复核 | — |
 | [0x41e9d386](0x41e9d386.c) | `QList<QPoint>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x41e9d3f0](0x41e9d3f0.c) | `QMapNode<QString,GridWidget::IconState>::copy` | 功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x41e9d3f0](0x41e9d3f0.c) | `QMapNode<QString,GridWidget::IconState>::copy` | QMapNode&lt;QString,GridWidget::IconState&gt; 深拷贝：复制 key 引用与状态值并递归复制左右子树。 | 已确认（静态）、重点复核 | — |
 | [0x41e9d460](0x41e9d460.c) | `QMap<QString,GridWidget::IconState>::QMap` | 构造 QMap 对象。 | 已注释 | — |
 | [0x41e9d4a6](0x41e9d4a6.c) | `QMapNode<QString,GridWidget::IconState>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
 | [0x41e9d4c2](0x41e9d4c2.c) | `QMap<QString,GridWidget::IconState>::~QMap` | 析构 QMap 对象。 | 已注释 | — |
 | [0x41e9d4ec](0x41e9d4ec.c) | `QList<EntranceInfo_t>::node_copy` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x41e9d542](0x41e9d542.c) | `QList<EntranceInfo_t>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x41e9d542](0x41e9d542.c) | `QList<EntranceInfo_t>::detach_helper_grow` | QList&lt;EntranceInfo\_t&gt; 写时复制扩增：分离共享数据后搬移两段元素。 | 已确认（静态）、重点复核 | — |
 | [0x41e9d604](0x41e9d604.c) | `QList<EntranceInfo_t>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x41e9d66c](0x41e9d66c.c) | `QList<SpIconButton*>::detach_helper` | 功能未能确认；可见对 QListData::detach、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
-| [0x41e9d6b0](0x41e9d6b0.c) | `QMapNode<QString,SpHomeIcon*>::copy` | 功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x41e9d66c](0x41e9d66c.c) | `QList<SpIconButton*>::detach_helper` | QList&lt;SpIconButton\*&gt; 分离共享：分配独立数据并把全部元素指针搬移过去。 | 已确认（静态）、重点复核 | — |
+| [0x41e9d6b0](0x41e9d6b0.c) | `QMapNode<QString,SpHomeIcon*>::copy` | QMapNode&lt;QString,SpHomeIcon\*&gt; 深拷贝：复制 key 引用与控件指针并递归复制左右子树。 | 已确认（静态）、重点复核 | — |
 | [0x41e9d720](0x41e9d720.c) | `IconGrid::~IconGrid` | 析构 IconGrid 对象。 | 已注释 | — |
 | [0x41e9d7c8](0x41e9d7c8.c) | `IconGrid::~IconGrid` | 析构 IconGrid 对象。 | 已注释 | — |
 | [0x41e9d7d0](0x41e9d7d0.c) | `IconGrid::~IconGrid` | 析构 IconGrid 对象。 | 已注释 | — |
 | [0x41e9d7e4](0x41e9d7e4.c) | `IconGrid::~IconGrid` | 析构 IconGrid 对象。 | 已注释 | — |
 | [0x41e9d7ec](0x41e9d7ec.c) | `IconGrid::initPosData` | IconGrid：初始化 PosData。 | 已注释 | — |
-| [0x41e9db38](0x41e9db38.c) | `IconGrid::refreshIconGrid` | 功能未能确认；可见对 \_\_aeabi\_idiv、QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x41e9db38](0x41e9db38.c) | `IconGrid::refreshIconGrid` | IconGrid 刷新图标网格：按可见入口数计算页数、调整背景尺寸、钳制当前页并重排图标。 | 已确认（静态）、重点复核 | — |
 | [0x41e9dc04](0x41e9dc04.c) | `IconGrid::resizeGrid` | IconGrid：调整大小 Grid。 | 已注释 | — |
 | [0x41e9dc50](0x41e9dc50.c) | `IconGrid::setState` | IconGrid：设置 状态。 | 已注释 | — |
-| [0x41e9dd5c](0x41e9dd5c.c) | `IconGrid::changeState` | 功能未能确认；可见对 setState、refreshIconGrid 的调用。 | 待确认 | — |
-| [0x41e9dd74](0x41e9dd74.c) | `IconGrid::changeStates` | 功能未能确认；可见对 QMap、QMapNodeBase::nextNode 的调用。 | 待确认 | — |
+| [0x41e9dd5c](0x41e9dd5c.c) | `IconGrid::changeState` | IconGrid 改变单个图标状态：setState 成功时刷新网格布局。 | 已确认（静态）、重点复核 | — |
+| [0x41e9dd74](0x41e9dd74.c) | `IconGrid::changeStates` | IconGrid 批量改变图标状态：遍历 QMap 逐项 setState，任一变则刷新网格。 | 已确认（静态）、重点复核 | — |
 | [0x41e9de98](0x41e9de98.c) | `IconGrid::getNextPagePos` | IconGrid：读取 NextPagePos。 | 已注释 | — |
-| [0x41e9e044](0x41e9e044.c) | `getEntranceList` | 功能未能确认；可见对 EntranceInfo::getEntranceInfos、EntranceInfo\_t::EntranceInfo\_t 的调用。 | 待确认 | — |
+| [0x41e9e044](0x41e9e044.c) | `getEntranceList` | 获取入口列表：创建共享 QList&lt;EntranceInfo\_t&gt;，拷贝 EntranceInfo::getEntranceInfos() 结果并过滤标志位为 0 的项。 | 已确认（静态）、重点复核 | — |
 | [0x41e9e170](0x41e9e170.c) | `GridWidget::~GridWidget` | 析构 GridWidget 对象。 | 已注释 | — |
 | [0x41e9e208](0x41e9e208.c) | `GridWidget::~GridWidget` | 析构 GridWidget 对象。 | 已注释 | — |
 | [0x41e9e210](0x41e9e210.c) | `GridWidget::~GridWidget` | 析构 GridWidget 对象。 | 已注释 | — |
 | [0x41e9e224](0x41e9e224.c) | `GridWidget::~GridWidget` | 析构 GridWidget 对象。 | 已注释 | — |
-| [0x41e9e22c](0x41e9e22c.c) | `GridWidget::changePage` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41e9e22c](0x41e9e22c.c) | `GridWidget::changePage` | GridWidget 翻页动画：设置动画终值矩形与缓动，启动动画并同步当前页和页面按钮状态。 | 已确认（静态）、重点复核 | — |
 | [0x41e9e380](0x41e9e380.c) | `GridWidget::mouseReleaseEvent` | GridWidget：处理鼠标释放事件。 | 已注释 | — |
 | [0x41e9e3e4](0x41e9e3e4.c) | `IconGrid::initAllWidgets` | IconGrid：初始化 AllWidgets。 | 已注释 | — |
 | [0x41e9e6d0](0x41e9e6d0.c) | `IconGrid::IconGrid` | 构造 IconGrid 对象。 | 已注释 | — |
 | [0x41e9e7a0](0x41e9e7a0.c) | `GridWidget::initPagePoint` | GridWidget：初始化 PagePoint。 | 已注释 | — |
 | [0x41e9eaf0](0x41e9eaf0.c) | `GridWidget::GridWidget` | 构造 GridWidget 对象。 | 已注释 | — |
-| [0x41e9ecb8](0x41e9ecb8.c) | `GridWidget::rePosGridWidget` | 功能未能确认；可见对 QWidget::setGeometry、IconGrid::resizeGrid 的调用。 | 待确认 | — |
-| [0x41e9ecec](0x41e9ecec.c) | `GridWidget::changeState` | 功能未能确认；可见对 IconGrid::changeState、initPagePoint 的调用。 | 待确认 | — |
-| [0x41e9ed06](0x41e9ed06.c) | `GridWidget::changeStates` | 功能未能确认；可见对 IconGrid::changeStates、initPagePoint 的调用。 | 待确认 | — |
+| [0x41e9ecb8](0x41e9ecb8.c) | `GridWidget::rePosGridWidget` | 重定位网格控件：按参数矩形设置几何，重设网格尺寸并重置翻页基准点。 | 已确认（静态）、重点复核 | — |
+| [0x41e9ecec](0x41e9ecec.c) | `GridWidget::changeState` | GridWidget 改变单个图标状态：转发 IconGrid::changeState 成功后重置翻页基准点。 | 已确认（静态）、重点复核 | — |
+| [0x41e9ed06](0x41e9ed06.c) | `GridWidget::changeStates` | GridWidget 批量改变图标状态：转发 IconGrid::changeStates 成功后重置翻页基准点。 | 已确认（静态）、重点复核 | — |
 | [0x41e9ed20](0x41e9ed20.c) | `SPVideoWidget::SPVideoWidget` | 构造 SPVideoWidget 对象。 | 已注释 | — |
 | [0x41e9ed6c](0x41e9ed6c.c) | `SPVideoWidget::~SPVideoWidget` | 析构 SPVideoWidget 对象。 | 已注释 | — |
 | [0x41e9edc0](0x41e9edc0.c) | `SPVideoWidget::~SPVideoWidget` | 析构 SPVideoWidget 对象。 | 已注释 | — |
@@ -1082,36 +1082,36 @@
 | [0x41e9ede4](0x41e9ede4.c) | `SPVideoWidget::mouseReleaseEvent` | SPVideoWidget：处理鼠标释放事件。 | 已注释 | — |
 | [0x41e9ee48](0x41e9ee48.c) | `SPVideoWidget::paintEvent` | SPVideoWidget：处理重绘事件。 | 已注释 | — |
 | [0x41e9eeb2](0x41e9eeb2.c) | `FUN_41e9eeb2` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x41e9eed6](0x41e9eed6.c) | `FUN_41e9eed6` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41e9eef2](0x41e9eef2.c) | `FUN_41e9eef2` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
+| [0x41e9eed6](0x41e9eed6.c) | `FUN_41e9eed6` | 释放 QPixmap 指针数组：反向对非空元素虚调用析构函数。 | 已确认（静态）、重点复核 | — |
+| [0x41e9eef2](0x41e9eef2.c) | `FUN_41e9eef2` | 销毁 QList&lt;QPixmap&gt; 数据区：调用 FUN\_41e9eed6 释放元素后 QListData::dispose。 | 已确认（静态）、重点复核 | — |
 | [0x41e9ef14](0x41e9ef14.c) | `FUN_41e9ef14` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x41e9ef38](0x41e9ef38.c) | `FUN_41e9ef38` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41e9ef54](0x41e9ef54.c) | `FUN_41e9ef54` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
+| [0x41e9ef38](0x41e9ef38.c) | `FUN_41e9ef38` | 释放 QImage 指针数组：反向对非空元素虚调用析构函数。 | 已确认（静态）、重点复核 | — |
+| [0x41e9ef54](0x41e9ef54.c) | `FUN_41e9ef54` | 销毁 QList&lt;QImage&gt; 数据区：调用 FUN\_41e9ef38 释放元素后 QListData::dispose。 | 已确认（静态）、重点复核 | — |
 | [0x41e9ef76](0x41e9ef76.c) | `QModelIndex::isValid` | QModelIndex：判断是否为 Valid。 | 已注释 | — |
-| [0x41e9ef90](0x41e9ef90.c) | `QModelIndex::data` | 功能未能确认；可见将 0x80000000 写入 param\_1 偏移 8 处的操作。 | 待确认 | — |
+| [0x41e9ef90](0x41e9ef90.c) | `QModelIndex::data` | QModelIndex::data：模型为空时返回无效 QVariant，否则虚调用模型 data 接口获取角色数据。 | 已确认（静态）、重点复核 | — |
 | [0x41e9efb2](0x41e9efb2.c) | `SetupDevicesModel::setLightIndex` | SetupDevicesModel：设置 LightIndex。 | 已注释 | — |
 | [0x41e9efc8](0x41e9efc8.c) | `SetupDevicesModel::rowCount` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
-| [0x41e9efcc](0x41e9efcc.c) | `SetupDevicesModel::data` | 功能未能确认；可见对 QModelIndex::isValid、QVariant::QVariant 的调用。 | 待确认 | — |
-| [0x41e9f06c](0x41e9f06c.c) | `SetupDevicesModel::index` | 功能未能确认；可见对 QAbstractListModel::index 的调用。 | 待确认 | — |
+| [0x41e9efcc](0x41e9efcc.c) | `SetupDevicesModel::data` | SetupDevicesModel::data：按角色返回前景色、位图、设备名或选中状态。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f06c](0x41e9f06c.c) | `SetupDevicesModel::index` | SetupDevicesModel::index：委托基类生成列表模型索引并返回行号。 | 已确认（静态）、重点复核 | — |
 | [0x41e9f07e](0x41e9f07e.c) | `SetupDevicesModel::updateRowCount` | SetupDevicesModel：更新 RowCount。 | 已注释 | — |
-| [0x41e9f08a](0x41e9f08a.c) | `ComDialog::setbtnNum` | 功能未能确认；可见对 QWidget::hide、QWidget::show 的调用。 | 待确认 | — |
+| [0x41e9f08a](0x41e9f08a.c) | `ComDialog::setbtnNum` | ComDialog 设置按钮数量：按 0/1/2 显示或隐藏按钮并调整占位控件尺寸。 | 已确认（静态）、重点复核 | — |
 | [0x41e9f0f8](0x41e9f0f8.c) | `ComDialog::setButtonDisable` | ComDialog：设置 ButtonDisable。 | 已注释 | — |
-| [0x41e9f120](0x41e9f120.c) | `ComDialog::okClickedSlot` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41e9f126](0x41e9f126.c) | `ComDialog::cancelClickedSlot` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41e9f12c](0x41e9f12c.c) | `ComDialog::dialogClickedSlot` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41e9f132](0x41e9f132.c) | `ComDialog::backgroundClickedSlot` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x41e9f120](0x41e9f120.c) | `ComDialog::okClickedSlot` | ComDialog 确定按钮槽：以按钮 ID 0 发出按钮点击事件。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f126](0x41e9f126.c) | `ComDialog::cancelClickedSlot` | ComDialog 取消按钮槽：以按钮 ID 1 发出按钮点击事件。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f12c](0x41e9f12c.c) | `ComDialog::dialogClickedSlot` | ComDialog 对话框区域点击槽：上报 click 标志 1。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f132](0x41e9f132.c) | `ComDialog::backgroundClickedSlot` | ComDialog 背景点击槽：上报 click 标志 0。 | 已确认（静态）、重点复核 | — |
 | [0x41e9f138](0x41e9f138.c) | `TopDialog::setMessage` | TopDialog：设置 Message。 | 已注释 | — |
 | [0x41e9f13e](0x41e9f13e.c) | `TopDialog::setBtnShow` | TopDialog：设置 BtnShow。 | 已注释 | — |
 | [0x41e9f19e](0x41e9f19e.c) | `TopDialog::setButtonDisable` | TopDialog：设置 ButtonDisable。 | 已注释 | — |
-| [0x41e9f1c4](0x41e9f1c4.c) | `TopDialog::okClickedSlot` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41e9f1ca](0x41e9f1ca.c) | `TopDialog::cancelClickedSlot` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41e9f1d0](0x41e9f1d0.c) | `TopDialog::dialogClickedSlot` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x41e9f1d6](0x41e9f1d6.c) | `TopDialog::backgroundClickedSlot` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x41e9f1c4](0x41e9f1c4.c) | `TopDialog::okClickedSlot` | TopDialog 确定按钮槽：以按钮标志 1 发出点击事件。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f1ca](0x41e9f1ca.c) | `TopDialog::cancelClickedSlot` | TopDialog 取消按钮槽：以按钮标志 2 发出点击事件。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f1d0](0x41e9f1d0.c) | `TopDialog::dialogClickedSlot` | TopDialog 对话框区域点击槽：上报标志 1。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f1d6](0x41e9f1d6.c) | `TopDialog::backgroundClickedSlot` | TopDialog 背景点击槽：上报标志 0。 | 已确认（静态）、重点复核 | — |
 | [0x41e9f1dc](0x41e9f1dc.c) | `ComLoading::setStartLight` | ComLoading：设置 StartLight。 | 已注释 | — |
 | [0x41e9f208](0x41e9f208.c) | `ComLoading::setProgress` | ComLoading：设置 Progress。 | 已注释 | — |
 | [0x41e9f238](0x41e9f238.c) | `ComLoading::setHideLater` | ComLoading：设置 HideLater。 | 已注释 | — |
 | [0x41e9f240](0x41e9f240.c) | `ComLoading::setAutoLoading` | ComLoading：设置 AutoLoading。 | 已注释 | — |
-| [0x41e9f246](0x41e9f246.c) | `ComLoading::lightSlot` | 功能未能确认；可见对 SpDisLabel::setIcon、SpBackgroundImage::setPixmap 的调用。 | 待确认 | — |
+| [0x41e9f246](0x41e9f246.c) | `ComLoading::lightSlot` | 加载动画逐帧刷新：切换图标与背景图并让帧计数在 1..10 间循环。 | 已确认（静态）、重点复核 | — |
 | [0x41e9f28a](0x41e9f28a.c) | `ComLoading::hideSlot` | ComLoading：隐藏 Slot。 | 已注释 | — |
 | [0x41e9f2a4](0x41e9f2a4.c) | `ComLoading::mousePressEvent` | ComLoading：处理鼠标按下事件。 | 已注释 | — |
 | [0x41e9f2a8](0x41e9f2a8.c) | `ComLoading::mouseMoveEvent` | 将调用转交给 QWidget::mouseMoveEvent。 | 已注释 | — |
@@ -1120,32 +1120,32 @@
 | [0x41e9f2b4](0x41e9f2b4.c) | `ComDeviceModel::ComDeviceModel` | 构造 ComDeviceModel 对象。 | 已注释 | — |
 | [0x41e9f2f4](0x41e9f2f4.c) | `ComDeviceModel::setLightDevice` | ComDeviceModel：设置 LightDevice。 | 已注释 | — |
 | [0x41e9f312](0x41e9f312.c) | `ComDeviceModel::rowCount` | 读取并返回 param\_1 偏移 0xc 处的字段。 | 已注释 | — |
-| [0x41e9f316](0x41e9f316.c) | `ComDeviceModel::index` | 功能未能确认；可见对 QAbstractListModel::index 的调用。 | 待确认 | — |
+| [0x41e9f316](0x41e9f316.c) | `ComDeviceModel::index` | ComDeviceModel::index：委托基类生成列表模型索引并返回行号。 | 已确认（静态）、重点复核 | — |
 | [0x41e9f328](0x41e9f328.c) | `ComListModel::ComListModel` | 构造 ComListModel 对象。 | 已注释 | — |
 | [0x41e9f358](0x41e9f358.c) | `ComListModel::rowCount` | 读取并返回 param\_1 偏移 8 处的字段。 | 已注释 | — |
-| [0x41e9f35c](0x41e9f35c.c) | `ComListModel::data` | 功能未能确认；可见对 QModelIndex::isValid、QImage::operator\_cast\_to\_QVariant 的调用。 | 待确认 | — |
+| [0x41e9f35c](0x41e9f35c.c) | `ComListModel::data` | ComListModel::data：按角色返回图片、字符串或前景色，无效索引返回空 QVariant。 | 已确认（静态）、重点复核 | — |
 | [0x41e9f3d0](0x41e9f3d0.c) | `ComListModel::updateRowCount` | ComListModel：更新 RowCount。 | 已注释 | — |
-| [0x41e9f3d4](0x41e9f3d4.c) | `__gnu_cxx::__to_xstring<std::__cxx11::string,char>` | 功能未能确认；可见对 std::\_\_cxx11::string::\_M\_create、std::\_\_cxx11::string::\_S\_copy\_chars 的调用。 | 待确认 | — |
+| [0x41e9f3d4](0x41e9f3d4.c) | `__gnu_cxx::__to_xstring<std::__cxx11::string,char>` | std::\_\_to\_xstring：用 vsnprintf 类函数格式化到栈缓冲，超长时堆分配构造 std::string。 | 已确认（静态）、重点复核 | — |
 | [0x41e9f43e](0x41e9f43e.c) | `QList<ComDeviceInfo>::at` | QList：按位置访问元素。 | 已注释 | — |
-| [0x41e9f44c](0x41e9f44c.c) | `ComList::getListTitle` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x41e9f45c](0x41e9f45c.c) | `FUN_41e9f45c` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x41e9f478](0x41e9f478.c) | `SetupDevicesModel::getLightStr` | 功能未能确认；可见对 QMetaObject::tr、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x41e9f4cc](0x41e9f4cc.c) | `QHash<QString,int>::duplicateNode` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x41e9f4e8](0x41e9f4e8.c) | `QHash<unsigned_long_long,QString>::duplicateNode` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x41e9f500](0x41e9f500.c) | `FUN_41e9f500` | 功能未能确认；可见调用方 QList::append。 | 待确认 | — |
-| [0x41e9f528](0x41e9f528.c) | `operator<<` | 功能未能确认；可见对 QDebug::maybeSpace 的调用。 | 待确认 | — |
-| [0x41e9f5ac](0x41e9f5ac.c) | `Ui_ComDialogForm::retranslateUi` | 功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。 | 待确认 | — |
-| [0x41e9f620](0x41e9f620.c) | `Ui_ComLoadingForm::retranslateUi` | 功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。 | 待确认 | — |
+| [0x41e9f44c](0x41e9f44c.c) | `ComList::getListTitle` | ComList 获取标题：返回成员标题 QString 并递增引用计数。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f45c](0x41e9f45c.c) | `FUN_41e9f45c` | 批量复制 QString 列表节点：逐元素写入目标并递增 QString 数据引用计数。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f478](0x41e9f478.c) | `SetupDevicesModel::getLightStr` | SetupDevicesModel 获取当前指示灯文案：索引有效时返回列表项，否则返回翻译默认串。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f4cc](0x41e9f4cc.c) | `QHash<QString,int>::duplicateNode` | QHash&lt;QString,int&gt; 节点复制：复制 key 时递增 QString 引用并拷贝整型值。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f4e8](0x41e9f4e8.c) | `QHash<unsigned_long_long,QString>::duplicateNode` | QHash&lt;unsigned long long,QString&gt; 节点复制：复制 64 位 key 并递增 QString 值引用。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f500](0x41e9f500.c) | `FUN_41e9f500` | 拷贝 QSharedPointer 包装：分配 8 字节保存对象指针与控制块，并分别递增强弱引用计数。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f528](0x41e9f528.c) | `operator<<` | QDebug 输出 QString 列表：按 (a, b, ...) 格式逐项打印并临时关闭流选项。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f5ac](0x41e9f5ac.c) | `Ui_ComDialogForm::retranslateUi` | Ui\_ComDialogForm 界面文案重设：设置窗口标题和默认提示文本。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f620](0x41e9f620.c) | `Ui_ComLoadingForm::retranslateUi` | Ui\_ComLoadingForm 界面文案重设：设置窗口标题和加载中文案。 | 已确认（静态）、重点复核 | — |
 | [0x41e9f694](0x41e9f694.c) | `ComDeviceSelect::setLightDevice` | ComDeviceSelect：设置 LightDevice。 | 已注释 | — |
 | [0x41e9f6c0](0x41e9f6c0.c) | `ComList::initView` | ComList：初始化 View。 | 已注释 | — |
-| [0x41e9f834](0x41e9f834.c) | `ComDeviceSelect::itemClicked` | 功能未能确认；可见对 at、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x41e9f878](0x41e9f878.c) | `ComDeviceModel::data` | 功能未能确认；可见对 QModelIndex::isValid、at 的调用。 | 待确认 | — |
-| [0x41e9f9f0](0x41e9f9f0.c) | `FUN_41e9f9f0` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x41e9f834](0x41e9f834.c) | `ComDeviceSelect::itemClicked` | ComDeviceSelect 设备项点击：索引合法时取设备名并发出选择设备信号。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f878](0x41e9f878.c) | `ComDeviceModel::data` | ComDeviceModel::data：按角色返回带 USB/Card 前缀的设备名称、选中状态或前景色。 | 已确认（静态）、重点复核 | — |
+| [0x41e9f9f0](0x41e9f9f0.c) | `FUN_41e9f9f0` | 销毁 QList&lt;QString&gt; 数据区：逐个析构 QString 后调用 QListData::dispose。 | 已确认（静态）、重点复核 | — |
 | [0x41e9fa1c](0x41e9fa1c.c) | `QHash<QString,int>::deleteNode2` | QHash：删除 Node2。 | 已注释 | — |
 | [0x41e9fa22](0x41e9fa22.c) | `QHash<unsigned_long_long,QString>::deleteNode2` | QHash：删除 Node2。 | 已注释 | — |
-| [0x41e9fa28](0x41e9fa28.c) | `FUN_41e9fa28` | 功能未能确认；可见对 QString 的调用。 | 待确认 | — |
-| [0x41e9fa4c](0x41e9fa4c.c) | `FUN_41e9fa4c` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x41e9fa6e](0x41e9fa6e.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SetupDeviceInfo,QtSharedPointer::NormalDeleter>::deleter` | 功能未能确认；可见对 QString 的调用。 | 待确认 | — |
+| [0x41e9fa28](0x41e9fa28.c) | `FUN_41e9fa28` | 释放 QString 指针数组：反向逐个析构并释放元素内存。 | 已确认（静态）、重点复核 | — |
+| [0x41e9fa4c](0x41e9fa4c.c) | `FUN_41e9fa4c` | 销毁 QList&lt;ComDeviceInfo&gt; 数据区：调用 FUN\_41e9fa28 释放元素后 QListData::dispose。 | 已确认（静态）、重点复核 | — |
+| [0x41e9fa6e](0x41e9fa6e.c) | `QtSharedPointer::ExternalRefCountWithCustomDeleter<SetupDeviceInfo,QtSharedPointer::NormalDeleter>::deleter` | QSharedPointer&lt;SetupDeviceInfo&gt; 自定义删除器：析构内嵌 QString 并释放设备信息对象。 | 已确认（静态）、重点复核 | — |
 | [0x41e9fa8c](0x41e9fa8c.c) | `QHash<QString,int>::~QHash` | 析构 QHash 对象。 | 已注释 | — |
 | [0x41e9fabc](0x41e9fabc.c) | `QHash<unsigned_long_long,QString>::~QHash` | 析构 QHash 对象。 | 已注释 | — |
 | [0x41e9faec](0x41e9faec.c) | `SetupDevicesModel::setListData` | SetupDevicesModel：设置 ListData。 | 已注释 | — |
@@ -1160,63 +1160,63 @@
 | [0x41e9fc28](0x41e9fc28.c) | `QList<QImage>::~QList` | 析构 QList 对象。 | 已注释 | — |
 | [0x41e9fc3e](0x41e9fc3e.c) | `QVector<unsigned_int>::~QVector` | 析构 QVector 对象。 | 已注释 | — |
 | [0x41e9fc58](0x41e9fc58.c) | `QPixmap::operator=` | QPixmap：执行赋值操作。 | 已注释 | — |
-| [0x41e9fc92](0x41e9fc92.c) | `FUN_41e9fc92` | 功能未能确认；可见调用方 QSharedPointer::\~QSharedPointer。 | 待确认 | — |
+| [0x41e9fc92](0x41e9fc92.c) | `FUN_41e9fc92` | Qt 共享指针控制块释放：弱计数归零执行销毁回调，强计数归零释放控制块。 | 已确认（静态）、重点复核 | — |
 | [0x41e9fcb8](0x41e9fcb8.c) | `QSharedPointer<SetupDeviceInfo>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
-| [0x41e9fcc8](0x41e9fcc8.c) | `FUN_41e9fcc8` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x41e9fcee](0x41e9fcee.c) | `FUN_41e9fcee` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
+| [0x41e9fcc8](0x41e9fcc8.c) | `FUN_41e9fcc8` | 释放 QSharedPointer&lt;SetupDeviceInfo&gt; 包装数组：递减控制块引用并释放 8 字节包装。 | 已确认（静态）、重点复核 | — |
+| [0x41e9fcee](0x41e9fcee.c) | `FUN_41e9fcee` | 销毁 QList&lt;QSharedPointer&lt;SetupDeviceInfo&gt;&gt; 数据区：释放元素包装后 QListData::dispose。 | 已确认（静态）、重点复核 | — |
 | [0x41e9fd10](0x41e9fd10.c) | `QList<QSharedPointer<SetupDeviceInfo>>::~QList` | 析构 QList 对象。 | 已注释 | — |
 | [0x41e9fd28](0x41e9fd28.c) | `ComDeviceSelect::~ComDeviceSelect` | 析构 ComDeviceSelect 对象。 | 已注释 | — |
 | [0x41e9fd68](0x41e9fd68.c) | `ComDeviceSelect::~ComDeviceSelect` | 析构 ComDeviceSelect 对象。 | 已注释 | — |
 | [0x41e9fd70](0x41e9fd70.c) | `ComDeviceSelect::~ComDeviceSelect` | 析构 ComDeviceSelect 对象。 | 已注释 | — |
 | [0x41e9fd84](0x41e9fd84.c) | `ComDeviceSelect::~ComDeviceSelect` | 析构 ComDeviceSelect 对象。 | 已注释 | — |
 | [0x41e9fd8c](0x41e9fd8c.c) | `SetupDevicesModel::addItem` | SetupDevicesModel：添加 Item。 | 已注释 | — |
-| [0x41e9fdb0](0x41e9fdb0.c) | `QList<QSharedPointer<SetupDeviceInfo>>::node_copy` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x41e9fe18](0x41e9fe18.c) | `QList<QSharedPointer<SetupDeviceInfo>>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x41e9fdb0](0x41e9fdb0.c) | `QList<QSharedPointer<SetupDeviceInfo>>::node_copy` | QList&lt;QSharedPointer&lt;SetupDeviceInfo&gt;&gt; 节点复制：逐元素新建共享指针包装并递增控制块强弱计数。 | 已确认（静态）、重点复核 | — |
+| [0x41e9fe18](0x41e9fe18.c) | `QList<QSharedPointer<SetupDeviceInfo>>::detach_helper_grow` | QList&lt;QSharedPointer&lt;SetupDeviceInfo&gt;&gt; 写时复制扩增：分离共享数据后搬移两段元素。 | 已确认（静态）、重点复核 | — |
 | [0x41e9feda](0x41e9feda.c) | `QList<QSharedPointer<SetupDeviceInfo>>::append` | QList：在末尾追加内容。 | 已注释 | — |
 | [0x41e9ff36](0x41e9ff36.c) | `QList<QImage>::node_copy` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x41e9ff92](0x41e9ff92.c) | `QList<QImage>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x41e9ff92](0x41e9ff92.c) | `QList<QImage>::detach_helper_grow` | QList&lt;QImage&gt; 写时复制扩增：分离共享数据后搬移两段图片节点。 | 已确认（静态）、重点复核 | — |
 | [0x41ea0054](0x41ea0054.c) | `QList<QImage>::append` | QList：在末尾追加内容。 | 已注释 | — |
 | [0x41ea00b0](0x41ea00b0.c) | `QList<QPixmap>::node_copy` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x41ea010c](0x41ea010c.c) | `QList<QPixmap>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x41ea010c](0x41ea010c.c) | `QList<QPixmap>::detach_helper_grow` | QList&lt;QPixmap&gt; 写时复制扩增：分离共享数据后搬移两段位图节点。 | 已确认（静态）、重点复核 | — |
 | [0x41ea01ce](0x41ea01ce.c) | `QList<QPixmap>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x41ea022a](0x41ea022a.c) | `QList<ComDeviceInfo>::node_copy` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x41ea028c](0x41ea028c.c) | `QList<ComDeviceInfo>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、node\_copy 的调用。 | 待确认 | — |
+| [0x41ea022a](0x41ea022a.c) | `QList<ComDeviceInfo>::node_copy` | QList&lt;ComDeviceInfo&gt; 节点复制：逐元素新建节点、拷贝 QString 指针并递增引用计数。 | 已确认（静态）、重点复核 | — |
+| [0x41ea028c](0x41ea028c.c) | `QList<ComDeviceInfo>::detach_helper_grow` | QList&lt;ComDeviceInfo&gt; 写时复制扩增：分离共享数据后搬移两段设备信息节点。 | 已确认（静态）、重点复核 | — |
 | [0x41ea034e](0x41ea034e.c) | `QList<ComDeviceInfo>::append` | QList：在末尾追加内容。 | 已注释 | — |
-| [0x41ea03bc](0x41ea03bc.c) | `QList<ComDeviceInfo>::detach_helper` | 功能未能确认；可见对 QListData::detach、node\_copy 的调用。 | 待确认 | — |
-| [0x41ea0418](0x41ea0418.c) | `ComDeviceModel::refreshModel` | 功能未能确认；可见对 QAbstractItemModel::beginResetModel、at 的调用。 | 待确认 | — |
+| [0x41ea03bc](0x41ea03bc.c) | `QList<ComDeviceInfo>::detach_helper` | QList&lt;ComDeviceInfo&gt; 分离共享：分配独立数据并全量 node\_copy 设备元素。 | 已确认（静态）、重点复核 | — |
+| [0x41ea0418](0x41ea0418.c) | `ComDeviceModel::refreshModel` | ComDeviceModel 刷新模型：重置模型前后对设备列表按某字段做冒泡排序，共享数据时先 detach\_helper。 | 已确认（静态）、重点复核 | — |
 | [0x41ea04a8](0x41ea04a8.c) | `ComDeviceSelect::setDeviceHash` | ComDeviceSelect：设置 DeviceHash。 | 已注释 | — |
 | [0x41ea05ac](0x41ea05ac.c) | `QMapData<QString,QImage>::createNode` | QMapData：创建 Node。 | 已注释 | — |
-| [0x41ea060e](0x41ea060e.c) | `QMapNode<QString,QImage>::copy` | 功能未能确认；可见对 createNode、copy 的调用。 | 待确认 | — |
+| [0x41ea060e](0x41ea060e.c) | `QMapNode<QString,QImage>::copy` | QMapNode&lt;QString,QImage&gt; 深拷贝：新建节点复制 key 与图片，并递归复制左右红黑树子树。 | 已确认（静态）、重点复核 | — |
 | [0x41ea0676](0x41ea0676.c) | `QMap<QString,QImage>::QMap` | 构造 QMap 对象。 | 已注释 | — |
 | [0x41ea06bc](0x41ea06bc.c) | `SetupDevicesModel::SetupDevicesModel` | 构造 SetupDevicesModel 对象。 | 已注释 | — |
 | [0x41ea07a0](0x41ea07a0.c) | `SetupDevicesModel::~SetupDevicesModel` | 析构 SetupDevicesModel 对象。 | 已注释 | — |
 | [0x41ea07d8](0x41ea07d8.c) | `SetupDevicesModel::~SetupDevicesModel` | 析构 SetupDevicesModel 对象。 | 已注释 | — |
-| [0x41ea07ec](0x41ea07ec.c) | `Ui_ComDialogForm::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41ea07ec](0x41ea07ec.c) | `Ui_ComDialogForm::setupUi` | Ui\_ComDialogForm 界面搭建：创建对话框遮罩、消息面板、消息标签与确认/取消图标按钮及其布局。 | 已确认（静态）、重点复核 | — |
 | [0x41ea0f94](0x41ea0f94.c) | `ComDialog::ComDialog` | 构造 ComDialog 对象。 | 已注释 | — |
-| [0x41ea1188](0x41ea1188.c) | `Ui_ComLoadingForm::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41ea1188](0x41ea1188.c) | `Ui_ComLoadingForm::setupUi` | 初始化加载提示界面：设置 1024x600 窗口、遮罩背景与加载图标，并调用 retranslateUi 与 connectSlotsByName。 | 已确认（静态）、重点复核 | — |
 | [0x41ea1768](0x41ea1768.c) | `ComLoading::ComLoading` | 构造 ComLoading 对象。 | 已注释 | — |
-| [0x41ea1ed0](0x41ea1ed0.c) | `Ui_ComDeviceSelectForm::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41ea1ed0](0x41ea1ed0.c) | `Ui_ComDeviceSelectForm::setupUi` | 初始化设备选择界面：1024x600 窗口内含遮罩、USB 标题图标和 SpTableList 设备列表，并设置调色板与红字高亮。 | 已确认（静态）、重点复核 | — |
 | [0x41ea25d8](0x41ea25d8.c) | `SetupDevicesModel::removeItem` | SetupDevicesModel：移除 Item。 | 已注释 | — |
 | [0x41ea271c](0x41ea271c.c) | `ComDialog::~ComDialog` | 析构 ComDialog 对象。 | 已注释 | — |
 | [0x41ea27b4](0x41ea27b4.c) | `ComDialog::~ComDialog` | 析构 ComDialog 对象。 | 已注释 | — |
 | [0x41ea27bc](0x41ea27bc.c) | `ComDialog::~ComDialog` | 析构 ComDialog 对象。 | 已注释 | — |
 | [0x41ea27d0](0x41ea27d0.c) | `ComDialog::~ComDialog` | 析构 ComDialog 对象。 | 已注释 | — |
-| [0x41ea27d8](0x41ea27d8.c) | `ComDialog::uploadLogProgessUpdate` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41ea27d8](0x41ea27d8.c) | `ComDialog::uploadLogProgessUpdate` | 更新日志上传进度文本：进度 0x65 显示失败、0x66 显示完成，其余显示 "upload log...N%"。 | 已确认（静态）、重点复核 | — |
 | [0x41ea2970](0x41ea2970.c) | `ComDialog::setMessage` | ComDialog：设置 Message。 | 已注释 | — |
 | [0x41ea29f4](0x41ea29f4.c) | `TopDialog::~TopDialog` | 析构 TopDialog 对象。 | 已注释 | — |
 | [0x41ea2a80](0x41ea2a80.c) | `TopDialog::~TopDialog` | 析构 TopDialog 对象。 | 已注释 | — |
 | [0x41ea2a88](0x41ea2a88.c) | `TopDialog::~TopDialog` | 析构 TopDialog 对象。 | 已注释 | — |
 | [0x41ea2a9c](0x41ea2a9c.c) | `TopDialog::~TopDialog` | 析构 TopDialog 对象。 | 已注释 | — |
 | [0x41ea2aa4](0x41ea2aa4.c) | `ComDeviceSelect::ComDeviceSelect` | 构造 ComDeviceSelect 对象。 | 已注释 | — |
-| [0x41ea2f28](0x41ea2f28.c) | `ComDeviceSelect::itemClied` | 功能未能确认；可见对 QModelIndex::isValid、QMessageLogger::debug 的调用。 | 待确认 | — |
-| [0x41ea306c](0x41ea306c.c) | `ComDeviceSelect::indexOfDevId` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41ea3140](0x41ea3140.c) | `ComDeviceSelect::curDeviceChanged` | 功能未能确认；可见对 indexOfDevId、SetupDevicesModel::setLightIndex 的调用。 | 待确认 | — |
-| [0x41ea3160](0x41ea3160.c) | `ComDeviceSelect::refreshDeiviceList` | 功能未能确认；可见对 QList、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x41ea2f28](0x41ea2f28.c) | `ComDeviceSelect::itemClied` | 设备列表项被点击：取出该项的 64 位 AA 设备 ID，调用 changeAADeviceConnectState 切换连接状态并关闭选择框。 | 已确认（静态）、重点复核 | — |
+| [0x41ea306c](0x41ea306c.c) | `ComDeviceSelect::indexOfDevId` | 按 64 位设备 ID 在设备列表中线性查找下标，遇到空指针项打印警告，未找到返回 -1。 | 已确认（静态）、重点复核 | — |
+| [0x41ea3140](0x41ea3140.c) | `ComDeviceSelect::curDeviceChanged` | 当前设备变更时按设备 ID 查找索引，更新设备模型高亮项并记录当前索引。 | 已确认（静态）、重点复核 | — |
+| [0x41ea3160](0x41ea3160.c) | `ComDeviceSelect::refreshDeiviceList` | 刷新设备列表：清空旧列表，从 QHash&lt;quint64,QString&gt; 重建 SetupDeviceInfo 列表、匹配当前设备索引，并同步设备模型。 | 已确认（静态）、重点复核 | — |
 | [0x41ea3528](0x41ea3528.c) | `ComList::~ComList` | 析构 ComList 对象。 | 已注释 | — |
 | [0x41ea35c0](0x41ea35c0.c) | `ComList::~ComList` | 析构 ComList 对象。 | 已注释 | — |
 | [0x41ea35c8](0x41ea35c8.c) | `ComList::~ComList` | 析构 ComList 对象。 | 已注释 | — |
 | [0x41ea35dc](0x41ea35dc.c) | `ComList::~ComList` | 析构 ComList 对象。 | 已注释 | — |
-| [0x41ea35e4](0x41ea35e4.c) | `ComList::itemClied` | 功能未能确认；可见对 QModelIndex::isValid、QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x41ea35e4](0x41ea35e4.c) | `ComList::itemClied` | 列表项点击：校验索引后打印调试信息，读取该索引文本并调用 itemClicked 处理。 | 已确认（静态）、重点复核 | — |
 | [0x41ea3704](0x41ea3704.c) | `ComListModel::~ComListModel` | 析构 ComListModel 对象。 | 已注释 | — |
 | [0x41ea37a0](0x41ea37a0.c) | `ComListModel::~ComListModel` | 析构 ComListModel 对象。 | 已注释 | — |
 | [0x41ea37b4](0x41ea37b4.c) | `QMapNode<QString,QImage>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
@@ -1226,21 +1226,21 @@
 | [0x41ea38ca](0x41ea38ca.c) | `ComList::initModel` | ComList：初始化 模型。 | 已注释 | — |
 | [0x41ea38f8](0x41ea38f8.c) | `ComList::ComList` | 构造 ComList 对象。 | 已注释 | — |
 | [0x41ea3964](0x41ea3964.c) | `TopDialog::TopDialog` | 构造 TopDialog 对象。 | 已注释 | — |
-| [0x41ea3ea0](0x41ea3ea0.c) | `Ui_PassWordForm::retranslateUi` | 功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。 | 待确认 | — |
+| [0x41ea3ea0](0x41ea3ea0.c) | `Ui_PassWordForm::retranslateUi` | 重设密码界面文案：窗口标题 "Form"、提示 "Input password" 以及 0-9 数字键文本。 | 已确认（静态）、重点复核 | — |
 | [0x41ea40f4](0x41ea40f4.c) | `ComPassWord::setMessage` | ComPassWord：设置 Message。 | 已注释 | — |
 | [0x41ea40fc](0x41ea40fc.c) | `ComPassWord::~ComPassWord` | 析构 ComPassWord 对象。 | 已注释 | — |
 | [0x41ea413c](0x41ea413c.c) | `ComPassWord::~ComPassWord` | 析构 ComPassWord 对象。 | 已注释 | — |
 | [0x41ea4144](0x41ea4144.c) | `ComPassWord::~ComPassWord` | 析构 ComPassWord 对象。 | 已注释 | — |
 | [0x41ea4158](0x41ea4158.c) | `ComPassWord::~ComPassWord` | 析构 ComPassWord 对象。 | 已注释 | — |
-| [0x41ea4160](0x41ea4160.c) | `Ui_PassWordForm::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41ea4160](0x41ea4160.c) | `Ui_PassWordForm::setupUi` | 构建密码输入界面：遮罩、提示标签、4 个密码圆点、删除按钮与 2x5 数字键盘网格及按键配色。 | 已确认（静态）、重点复核 | — |
 | [0x41ea5138](0x41ea5138.c) | `ComPassWord::ComPassWord` | 构造 ComPassWord 对象。 | 已注释 | — |
-| [0x41ea5498](0x41ea5498.c) | `ComPassWord::delaySendFinished` | 功能未能确认；可见对 QTimer::stop、QMessageLogger::debug 的调用。 | 待确认 | — |
+| [0x41ea5498](0x41ea5498.c) | `ComPassWord::delaySendFinished` | 延迟提交超时：停止定时器并以当前密码调用 inputFinished。 | 已确认（静态）、重点复核 | — |
 | [0x41ea551c](0x41ea551c.c) | `ComPassWord::updateDispaly` | ComPassWord：更新 Dispaly。 | 已注释 | — |
 | [0x41ea5678](0x41ea5678.c) | `ComPassWord::clearInput` | ComPassWord：清除 Input。 | 已注释 | — |
-| [0x41ea5684](0x41ea5684.c) | `ComPassWord::clickNumBtn` | 功能未能确认；可见对 updateDispaly、QObject::sender 的调用。 | 待确认 | — |
-| [0x41ea578c](0x41ea578c.c) | `ComPassWord::clickDeleteBtn` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41ea5828](0x41ea5828.c) | `Ui_ComToastForm::retranslateUi` | 功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。 | 待确认 | — |
-| [0x41ea58cc](0x41ea58cc.c) | `Ui_ComToastForm::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41ea5684](0x41ea5684.c) | `ComPassWord::clickNumBtn` | 数字键点击：未满 4 位时追加一位、更新显示，从发送者 SpDisLabel 取数字累入密码值；满位后启动延时定时器。 | 已确认（静态）、重点复核 | — |
+| [0x41ea578c](0x41ea578c.c) | `ComPassWord::clickDeleteBtn` | 删除键点击：已输入至少一位时位数减一并把密码值除以 10，刷新显示。 | 已确认（静态）、重点复核 | — |
+| [0x41ea5828](0x41ea5828.c) | `Ui_ComToastForm::retranslateUi` | 重设 Toast 提示界面文案：窗口标题 "Form" 及两个标签 "TextLabel"、"No Message"。 | 已确认（静态）、重点复核 | — |
+| [0x41ea58cc](0x41ea58cc.c) | `Ui_ComToastForm::setupUi` | 构建 Toast 提示界面：遮罩容器内嵌圆角半透明面板与标题/内容两个居中、自动换行标签。 | 已确认（静态）、重点复核 | — |
 | [0x41ea5de8](0x41ea5de8.c) | `ComToast::~ComToast` | 析构 ComToast 对象。 | 已注释 | — |
 | [0x41ea5e34](0x41ea5e34.c) | `ComToast::~ComToast` | 析构 ComToast 对象。 | 已注释 | — |
 | [0x41ea5e3c](0x41ea5e3c.c) | `ComToast::~ComToast` | 析构 ComToast 对象。 | 已注释 | — |
@@ -1249,21 +1249,21 @@
 | [0x41ea5e9c](0x41ea5e9c.c) | `ComToast::showsTimeout` | 调用 QTimer::stop 停止 Qt 定时器。 | 已注释 | — |
 | [0x41ea5eb0](0x41ea5eb0.c) | `ComToast::setImage` | ComToast：设置 Image。 | 已注释 | — |
 | [0x41ea5ee8](0x41ea5ee8.c) | `ComToast::ComToast` | 构造 ComToast 对象。 | 已注释 | — |
-| [0x41ea5fcc](0x41ea5fcc.c) | `Ui_ComListViewForm::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41ea5fcc](0x41ea5fcc.c) | `Ui_ComListViewForm::setupUi` | 构建列表视图界面：遮罩背景 + QListView（禁用焦点与编辑）+ 上下弹簧，并设置窗口标题 "Form"。 | 已确认（静态）、重点复核 | — |
 | [0x41ea620c](0x41ea620c.c) | `ComListViewSlider::ComListViewSlider` | 构造 ComListViewSlider 对象。 | 已注释 | — |
 | [0x41ea6238](0x41ea6238.c) | `ComListViewSlider::~ComListViewSlider` | 析构 ComListViewSlider 对象。 | 已注释 | — |
 | [0x41ea6260](0x41ea6260.c) | `ComListViewSlider::~ComListViewSlider` | 析构 ComListViewSlider 对象。 | 已注释 | — |
 | [0x41ea6268](0x41ea6268.c) | `ComListViewSlider::~ComListViewSlider` | 析构 ComListViewSlider 对象。 | 已注释 | — |
 | [0x41ea627c](0x41ea627c.c) | `ComListViewSlider::~ComListViewSlider` | 析构 ComListViewSlider 对象。 | 已注释 | — |
-| [0x41ea6288](0x41ea6288.c) | `ComListViewSlider::xposConvert2Volume` | 功能未能确认；可见对 VectorSignedToFloat、round 的调用。 | 待确认 | — |
-| [0x41ea62b8](0x41ea62b8.c) | `ComListViewSlider::mouseMoveEvent` | 功能未能确认；可见对 qRound、xposConvert2Volume 的调用。 | 待确认 | — |
+| [0x41ea6288](0x41ea6288.c) | `ComListViewSlider::xposConvert2Volume` | 把滑块 X 坐标换算为音量：x\*18/207 后四舍五入。 | 已确认（静态）、重点复核 | — |
+| [0x41ea62b8](0x41ea62b8.c) | `ComListViewSlider::mouseMoveEvent` | 鼠标拖动滑块：取事件 X 坐标换算音量，与当前值不同时更新滑块值。 | 已确认（静态）、重点复核 | — |
 | [0x41ea62e8](0x41ea62e8.c) | `ComListViewItem::ComListViewItem` | 构造 ComListViewItem 对象。 | 已注释 | — |
 | [0x41ea6624](0x41ea6624.c) | `ComListViewItem::~ComListViewItem` | 析构 ComListViewItem 对象。 | 已注释 | — |
 | [0x41ea664c](0x41ea664c.c) | `ComListViewItem::~ComListViewItem` | 析构 ComListViewItem 对象。 | 已注释 | — |
 | [0x41ea6654](0x41ea6654.c) | `ComListViewItem::~ComListViewItem` | 析构 ComListViewItem 对象。 | 已注释 | — |
 | [0x41ea6668](0x41ea6668.c) | `ComListViewItem::~ComListViewItem` | 析构 ComListViewItem 对象。 | 已注释 | — |
-| [0x41ea6670](0x41ea6670.c) | `ComListViewItem::refreshSliderLabel` | 功能未能确认；可见对 QString::QString、QString::arg 的调用。 | 待确认 | — |
-| [0x41ea66d0](0x41ea66d0.c) | `ComListViewItem::refresh` | 功能未能确认；可见对 QAbstractSlider::setValue、QWidget::update 的调用。 | 待确认 | — |
+| [0x41ea6670](0x41ea6670.c) | `ComListViewItem::refreshSliderLabel` | 用 QString("%1") 格式化数值并写入列表项的 QLabel，然后重绘。 | 已确认（静态）、重点复核 | — |
+| [0x41ea66d0](0x41ea66d0.c) | `ComListViewItem::refresh` | 把内部保存的值同步到 QAbstractSlider 并触发控件重绘。 | 已确认（静态）、重点复核 | — |
 | [0x41ea66e4](0x41ea66e4.c) | `ComListView::~ComListView` | 析构 ComListView 对象。 | 已注释 | — |
 | [0x41ea6768](0x41ea6768.c) | `ComListView::~ComListView` | 析构 ComListView 对象。 | 已注释 | — |
 | [0x41ea6770](0x41ea6770.c) | `ComListView::~ComListView` | 析构 ComListView 对象。 | 已注释 | — |
@@ -1272,31 +1272,31 @@
 | [0x41ea6808](0x41ea6808.c) | `ComListView::initListView` | ComListView：初始化 ListView。 | 已注释 | — |
 | [0x41ea6974](0x41ea6974.c) | `ComListView::getCurrentIndexRoleValue` | ComListView：读取 CurrentIndexRoleValue。 | 已注释 | — |
 | [0x41ea69b6](0x41ea69b6.c) | `ComListView::setMuteFlag` | ComListView：设置 MuteFlag。 | 已注释 | — |
-| [0x41ea69ba](0x41ea69ba.c) | `ComListView::timeReset` | 功能未能确认；可见启动 Qt 定时器的操作。 | 待确认 | — |
-| [0x41ea69c4](0x41ea69c4.c) | `ComListView::timeStop` | 功能未能确认；可见停止 Qt 定时器的操作。 | 待确认 | — |
+| [0x41ea69ba](0x41ea69ba.c) | `ComListView::timeReset` | 重置（重启）列表定时器，定时器存在时才启动。 | 已确认（静态）、重点复核 | — |
+| [0x41ea69c4](0x41ea69c4.c) | `ComListView::timeStop` | 停止列表定时器，仅当定时器存在且处于运行状态时生效。 | 已确认（静态）、重点复核 | — |
 | [0x41ea69d4](0x41ea69d4.c) | `ComListView::stopRefreshTimer` | ComListView：停止 RefreshTimer。 | 已注释 | — |
 | [0x41ea69e4](0x41ea69e4.c) | `ComListViewSlider::mousePressEvent` | ComListViewSlider：处理鼠标按下事件。 | 已注释 | — |
 | [0x41ea6a1a](0x41ea6a1a.c) | `ComListView::resetRefreshTimer` | ComListView：重置 RefreshTimer。 | 已注释 | — |
 | [0x41ea6a24](0x41ea6a24.c) | `ComListViewSlider::mouseReleaseEvent` | ComListViewSlider：处理鼠标释放事件。 | 已注释 | — |
-| [0x41ea6a68](0x41ea6a68.c) | `ComListView::refreshItem` | 功能未能确认；可见对 QAbstractItemView::currentIndex、QModelIndex::isValid 的调用。 | 待确认 | — |
-| [0x41ea6afc](0x41ea6afc.c) | `ComListView::timeOutSlot` | 功能未能确认；可见对 exitListSig、SUB41 的调用。 | 待确认 | — |
-| [0x41ea6b16](0x41ea6b16.c) | `ComListView::refreshCurrentIndex` | 功能未能确认；可见对 QAbstractItemView::setCurrentIndex、QWidget::repaint 的调用。 | 待确认 | — |
-| [0x41ea6b36](0x41ea6b36.c) | `ComListView::refreshItemAll` | 功能未能确认；可见对 QStandardItemModel::item、QStandardItemModel::indexFromItem 的调用。 | 待确认 | — |
+| [0x41ea6a68](0x41ea6a68.c) | `ComListView::refreshItem` | 刷新当前选中列表项控件：取当前索引的 0x104 角色值，并让对应 indexWidget 的 ComListViewItem 刷新。 | 已确认（静态）、重点复核 | — |
+| [0x41ea6afc](0x41ea6afc.c) | `ComListView::timeOutSlot` | 列表超时槽：发出 exitListSig、停止刷新定时器并延迟销毁自身。 | 已确认（静态）、重点复核 | — |
+| [0x41ea6b16](0x41ea6b16.c) | `ComListView::refreshCurrentIndex` | 更新当前索引：保存索引到 this+0x1c，设置视图 currentIndex，可选立即重绘。 | 已确认（静态）、重点复核 | — |
+| [0x41ea6b36](0x41ea6b36.c) | `ComListView::refreshItemAll` | 为模型每个条目创建并挂载 ComListViewItem，再恢复或回退设置当前索引。 | 已确认（静态）、重点复核 | — |
 | [0x41ea6c1a](0x41ea6c1a.c) | `ComListView::getNextPrevItemIndex` | ComListView：读取 NextPrevItemIndex。 | 已注释 | — |
-| [0x41ea6ccc](0x41ea6ccc.c) | `ComListView::itemValueChanged` | 功能未能确认；可见对 QStandardItemModel::indexFromItem、QAbstractItemView::currentIndex 的调用。 | 待确认 | — |
+| [0x41ea6ccc](0x41ea6ccc.c) | `ComListView::itemValueChanged` | 列表项值变化：非当前项时切换选中并刷新；解除静音、同步模型当前索引、发出 valueChangeSig 并重置定时器。 | 已确认（静态）、重点复核 | — |
 | [0x41ea6d82](0x41ea6d82.c) | `ComListViewItem::valueChangedSlot` | 调用 ComListView::itemValueChanged 处理状态变化。 | 已注释 | — |
-| [0x41ea6d9e](0x41ea6d9e.c) | `ComListView::itemClicked` | 功能未能确认；可见对 setIndexPress、refreshCurrentIndex 的调用。 | 待确认 | — |
-| [0x41ea6dc4](0x41ea6dc4.c) | `ComListView::keyDispatch` | 功能未能确认；可见对 getCurrentIndexRoleValue、QVariant::toInt 的调用。 | 待确认 | — |
+| [0x41ea6d9e](0x41ea6d9e.c) | `ComListView::itemClicked` | 列表项点击：设置索引按下态、刷新当前索引并重置定时器。 | 已确认（静态）、重点复核 | — |
+| [0x41ea6dc4](0x41ea6dc4.c) | `ComListView::keyDispatch` | 按键分发：处理上/下/左/右等键，改变当前索引并刷新对应项。 | 已确认（静态）、重点复核 | — |
 | [0x41ea6ebc](0x41ea6ebc.c) | `ComListView::keyPressEvent` | ComListView：处理按键按下事件。 | 已注释 | — |
-| [0x41ea6f28](0x41ea6f28.c) | `ComListView::keyReleaseEvent` | 功能未能确认；可见对 keyDispatch、baseKeyEvent 的调用。 | 待确认 | — |
+| [0x41ea6f28](0x41ea6f28.c) | `ComListView::keyReleaseEvent` | 列表按键释放：方向键/确认键交给 keyDispatch，其余按键转发 baseKeyEvent。 | 已确认（静态）、重点复核 | — |
 | [0x41ea6f58](0x41ea6f58.c) | `ComListViewDelegate::ComListViewDelegate` | 构造 ComListViewDelegate 对象。 | 已注释 | — |
 | [0x41ea6f88](0x41ea6f88.c) | `ComListView::initDelegate` | ComListView：初始化 Delegate。 | 已注释 | — |
 | [0x41ea6ffc](0x41ea6ffc.c) | `ComListViewDelegate::~ComListViewDelegate` | 析构 ComListViewDelegate 对象。 | 已注释 | — |
 | [0x41ea701c](0x41ea701c.c) | `ComListViewDelegate::~ComListViewDelegate` | 析构 ComListViewDelegate 对象。 | 已注释 | — |
 | [0x41ea7030](0x41ea7030.c) | `ComListViewDelegate::setIndexPressSlot` | ComListViewDelegate：设置 IndexPressSlot。 | 已注释 | — |
-| [0x41ea704e](0x41ea704e.c) | `ComListViewDelegate::paint` | 功能未能确认；可见对 QModelIndex::isValid、QPainter::save 的调用。 | 待确认 | — |
+| [0x41ea704e](0x41ea704e.c) | `ComListViewDelegate::paint` | 列表项绘制委托：对当前索引项绘制选中背景块与底部分隔线。 | 已确认（静态）、重点复核 | — |
 | [0x41ea712a](0x41ea712a.c) | `QList<QStandardItem*>::~QList` | 析构 QList 对象。 | 已注释 | — |
-| [0x41ea7140](0x41ea7140.c) | `QList<QStandardItem*>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、memcpy 的调用。 | 待确认 | — |
+| [0x41ea7140](0x41ea7140.c) | `QList<QStandardItem*>::detach_helper_grow` | Qt QList&lt;QStandardItem\*&gt; 的 detach 扩容实现：在指定位置插入空槽并搬移前后元素，必要时释放旧共享数据。 | 已确认（静态）、重点复核 | — |
 | [0x41ea71d4](0x41ea71d4.c) | `ComListView::initModel` | ComListView：初始化 模型。 | 已注释 | — |
 | [0x41ea7380](0x41ea7380.c) | `ComListView::ComListView` | 构造 ComListView 对象。 | 已注释 | — |
 | [0x41ea74d4](0x41ea74d4.c) | `ComListView::updateModel` | ComListView：更新 模型。 | 已注释 | — |
@@ -1305,151 +1305,151 @@
 | [0x41ea7560](0x41ea7560.c) | `LogLoadHelper::~LogLoadHelper` | 析构 LogLoadHelper 对象。 | 已注释 | — |
 | [0x41ea7574](0x41ea7574.c) | `LogLoadHelper::getInstance` | LogLoadHelper：读取 Instance。 | 已注释 | — |
 | [0x41ea75ec](0x41ea75ec.c) | `LogLoadHelper::bindView` | 发出 LogLoadHelper 的 bindView 信号。 | 已注释 | — |
-| [0x41ea75f2](0x41ea75f2.c) | `LogLoadHelper::uploadLogProgessUpdate` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41ea75fc](0x41ea75fc.c) | `FUN_41ea75fc` | 功能未能确认；可见调用方 BitStream\_append。 | 待确认 | — |
-| [0x41ea7626](0x41ea7626.c) | `BitStream_new` | 功能未能确认；可见对 malloc 的调用。 | 待确认 | — |
-| [0x41ea7638](0x41ea7638.c) | `BitStream_append` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x41ea76ae](0x41ea76ae.c) | `BitStream_toByte` | 功能未能确认；检查 uVar8 与掩码 7 按位与的结果是否为零。 | 待确认 | — |
-| [0x41ea7728](0x41ea7728.c) | `BitStream_free` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x41ea7740](0x41ea7740.c) | `BitStream_appendNum` | 功能未能确认；可见对 BitStream\_new、BitStream\_append 的调用。 | 待确认 | — |
-| [0x41ea77a2](0x41ea77a2.c) | `BitStream_appendBytes` | 功能未能确认；可见对 BitStream\_new、BitStream\_append 的调用。 | 待确认 | — |
-| [0x41ea780c](0x41ea780c.c) | `FUN_41ea780c` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x41ea7846](0x41ea7846.c) | `FUN_41ea7846` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x41ea78e0](0x41ea78e0.c) | `FUN_41ea78e0` | 功能未能确认；可见对 \_\_aeabi\_idivmod 的调用。 | 待确认 | — |
-| [0x41ea7936](0x41ea7936.c) | `FUN_41ea7936` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x41ea7990](0x41ea7990.c) | `FUN_41ea7990` | 功能未能确认；可见对 \_\_aeabi\_idivmod 的调用。 | 待确认 | — |
-| [0x41ea7a06](0x41ea7a06.c) | `FUN_41ea7a06` | 功能未能确认；可见对 \_\_aeabi\_idivmod 的调用。 | 待确认 | — |
-| [0x41ea7a78](0x41ea7a78.c) | `FUN_41ea7a78` | 功能未能确认；可见对 \_\_aeabi\_idivmod 的调用。 | 待确认 | — |
-| [0x41ea7ad6](0x41ea7ad6.c) | `FUN_41ea7ad6` | 功能未能确认；可见对 \_\_aeabi\_idivmod 的调用。 | 待确认 | — |
-| [0x41ea7b64](0x41ea7b64.c) | `FUN_41ea7b64` | 功能未能确认；检查 \*param\_2 与掩码 1 按位与的结果是否为零。 | 待确认 | — |
-| [0x41ea7bce](0x41ea7bce.c) | `FUN_41ea7bce` | 功能未能确认；可见调用方 Mask\_mask。 | 待确认 | — |
-| [0x41ea7c80](0x41ea7c80.c) | `FUN_41ea7c80` | 功能未能确认；可见对 QRspec\_getFormatInfo 的调用。 | 待确认 | — |
-| [0x41ea7d02](0x41ea7d02.c) | `Mask_makeMask` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
-| [0x41ea7d50](0x41ea7d50.c) | `Mask_mask` | 功能未能确认；可见对 \_\_aeabi\_idiv 的调用。 | 待确认 | — |
-| [0x41ea7e04](0x41ea7e04.c) | `FUN_41ea7e04` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x41ea7e4a](0x41ea7e4a.c) | `FUN_41ea7e4a` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x41ea7e98](0x41ea7e98.c) | `FUN_41ea7e98` | 功能未能确认；可见对 \_\_aeabi\_idivmod 的调用。 | 待确认 | — |
-| [0x41ea7efe](0x41ea7efe.c) | `FUN_41ea7efe` | 功能未能确认；可见对 \_\_aeabi\_idivmod 的调用。 | 待确认 | — |
-| [0x41ea7f50](0x41ea7f50.c) | `FUN_41ea7f50` | 功能未能确认；可见对 MQRspec\_getFormatInfo 的调用。 | 待确认 | — |
-| [0x41ea7f94](0x41ea7f94.c) | `MMask_makeMask` | 功能未能确认；可见对 MQRspec\_getWidth、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x41ea7ff0](0x41ea7ff0.c) | `MMask_mask` | 功能未能确认；可见对 MQRspec\_getWidth 的调用。 | 待确认 | — |
-| [0x41ea80c4](0x41ea80c4.c) | `MQRspec_getDataLengthBit` | 功能未能确认。 | 待确认 | — |
-| [0x41ea80ec](0x41ea80ec.c) | `MQRspec_getDataLength` | 功能未能确认；可见对 MQRspec\_getDataLengthBit 的调用。 | 待确认 | — |
+| [0x41ea75f2](0x41ea75f2.c) | `LogLoadHelper::uploadLogProgessUpdate` | 日志加载助手的进度更新：若持有对话框则按进度码显示失败/完成/百分比文案。 | 已确认（静态）、重点复核 | — |
+| [0x41ea75fc](0x41ea75fc.c) | `FUN_41ea75fc` | 位流缓冲分配：为 BitStream 分配 param\_2 字节新缓冲、释放旧缓冲并更新容量与指针，失败返回 -1。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7626](0x41ea7626.c) | `BitStream_new` | 创建位流对象：分配 8 字节并清零长度与数据指针。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7638](0x41ea7638.c) | `BitStream_append` | 位流拼接：把另一个位流内容追加到目标位流，必要时重新分配并拷贝后释放旧缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x41ea76ae](0x41ea76ae.c) | `BitStream_toByte` | 位流打包：把每 8 个位组装成一个字节，按位序写入新分配缓冲并返回。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7728](0x41ea7728.c) | `BitStream_free` | 释放位流：释放数据缓冲及 BitStream 结构体本身。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7740](0x41ea7740.c) | `BitStream_appendNum` | 按位追加数值：把 param\_3 的低 param\_2 位按高位优先追加到位流。 | 已确认（静态）、重点复核 | — |
+| [0x41ea77a2](0x41ea77a2.c) | `BitStream_appendBytes` | 按字节追加：把 param\_2 个字节拆成位（高位优先）后追加到位流。 | 已确认（静态）、重点复核 | — |
+| [0x41ea780c](0x41ea780c.c) | `FUN_41ea780c` | QR 掩膜生成函数：对未保留单元按 (row+col)%2==0 翻转并统计最低位个数。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7846](0x41ea7846.c) | `FUN_41ea7846` | QR 掩膜生成函数：按行奇偶翻转未保留单元并统计黑位个数。 | 已确认（静态）、重点复核 | — |
+| [0x41ea78e0](0x41ea78e0.c) | `FUN_41ea78e0` | QR 掩膜生成函数：按 (row+col)%3==0 翻转未保留单元并统计。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7936](0x41ea7936.c) | `FUN_41ea7936` | QR 掩膜生成函数：按 (row/2 + col/3)%2==0 翻转未保留单元并统计。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7990](0x41ea7990.c) | `FUN_41ea7990` | QR 掩膜生成函数：按 (row\*col)%2 与 (row\*col)%3 组合条件翻转未保留单元并统计。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7a06](0x41ea7a06.c) | `FUN_41ea7a06` | QR 掩膜生成函数：按 ((row\*col)%2+(row\*col)%3)%2==0 翻转未保留单元并统计。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7a78](0x41ea7a78.c) | `FUN_41ea7a78` | QR 掩膜生成函数：按 ((row+col)%2+(row\*col)%3)%2==0 翻转未保留单元并统计。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7ad6](0x41ea7ad6.c) | `FUN_41ea7ad6` | 掩膜罚分辅助：根据 run 长度数组计算 N1 规则罚分及特定 4:1:1:3:1:1 模式罚分。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7b64](0x41ea7b64.c) | `FUN_41ea7b64` | 统计一行/一列中相同颜色的连续 run 长度并写入 param\_4 数组，返回 run 数。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7bce](0x41ea7bce.c) | `FUN_41ea7bce` | QR 掩膜罚分评估：统计 2x2 同色块与每行/每列 run 罚分并累加（N2/N3 类）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7c80](0x41ea7c80.c) | `FUN_41ea7c80` | 把掩膜号/纠错级别对应的 15 位格式信息写入帧中两处格式信息区，并返回黑位计数。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7d02](0x41ea7d02.c) | `Mask_makeMask` | 生成指定掩膜号的 QR 帧副本：分配缓冲、调用对应掩膜函数并写入格式信息；非法掩膜置 errno=22。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7d50](0x41ea7d50.c) | `Mask_mask` | 自动选择 QR 掩膜：遍历 8 种掩膜计算格式位/罚分，返回罚分最小的帧。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7e04](0x41ea7e04.c) | `FUN_41ea7e04` | 微 QR 掩膜生成函数：按行奇偶翻转未保留单元。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7e4a](0x41ea7e4a.c) | `FUN_41ea7e4a` | 微 QR 掩膜生成函数：按 (row/2 + col/3)%2==0 翻转未保留单元。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7e98](0x41ea7e98.c) | `FUN_41ea7e98` | 微 QR 掩膜生成函数：按 (row\*col)%3 与 row\*col 奇偶组合翻转未保留单元。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7efe](0x41ea7efe.c) | `FUN_41ea7efe` | 微 QR 掩膜生成函数：按 (row+col+(row\*col)%3)%2==0 翻转未保留单元。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7f50](0x41ea7f50.c) | `FUN_41ea7f50` | 把微 QR 格式信息写入帧中两处格式信息区。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7f94](0x41ea7f94.c) | `MMask_makeMask` | 生成指定掩膜号的微 QR 帧副本并写格式信息；非法掩膜置 errno=22。 | 已确认（静态）、重点复核 | — |
+| [0x41ea7ff0](0x41ea7ff0.c) | `MMask_mask` | 自动选择微 QR 掩膜：遍历 4 种掩膜，按边线黑位分布构造评分并保留最优帧。 | 已确认（静态）、重点复核 | — |
+| [0x41ea80c4](0x41ea80c4.c) | `MQRspec_getDataLengthBit` | 计算微 QR 指定版本/纠错级别的数据位长度，表项为 0 时返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x41ea80ec](0x41ea80ec.c) | `MQRspec_getDataLength` | 计算微 QR 数据长度（字节）。 | 已确认（静态）、重点复核 | — |
 | [0x41ea80fe](0x41ea80fe.c) | `MQRspec_getECCLength` | 返回表达式 \*(undefined4 \*)(&amp;DAT\_41eb2334 + (param\_1 \* 5 + param\_2) \* 4) 的值。 | 已注释 | — |
 | [0x41ea8114](0x41ea8114.c) | `MQRspec_getWidth` | 返回表达式 \*(undefined4 \*)(&amp;DAT\_41eb2330 + param\_1 \* 0x14) 的值。 | 已注释 | — |
-| [0x41ea8124](0x41ea8124.c) | `MQRspec_lengthIndicator` | 功能未能确认。 | 待确认 | — |
-| [0x41ea813c](0x41ea813c.c) | `MQRspec_maximumWords` | 功能未能确认；检查条件 param\_1 == 3。 | 待确认 | — |
-| [0x41ea8168](0x41ea8168.c) | `MQRspec_getFormatInfo` | 功能未能确认。 | 待确认 | — |
-| [0x41ea81a4](0x41ea81a4.c) | `MQRspec_newFrame` | 功能未能确认；可见复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x41ea82b4](0x41ea82b4.c) | `MQRspec_clearCache` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x41ea82d4](0x41ea82d4.c) | `FUN_41ea82d4` | 功能未能确认；检查条件 param\_1\[4\] &lt; 0。 | 待确认 | — |
-| [0x41ea836e](0x41ea836e.c) | `FUN_41ea836e` | 功能未能确认；可见调用方 QRcode\_encodeInput。 | 待确认 | — |
-| [0x41ea8392](0x41ea8392.c) | `FUN_41ea8392` | 功能未能确认；可见调用方 QRcode\_encodeInput。 | 待确认 | — |
-| [0x41ea83b6](0x41ea83b6.c) | `QRcode_free` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x41ea83ce](0x41ea83ce.c) | `QRcode_encodeInput` | 功能未能确认；可见对 MQRspec\_getDataLength、MQRspec\_getECCLength 的调用。 | 待确认 | — |
-| [0x41ea8864](0x41ea8864.c) | `FUN_41ea8864` | 功能未能确认；可见对 \_\_errno\_location、QRinput\_new2 的调用。 | 待确认 | — |
-| [0x41ea88c8](0x41ea88c8.c) | `FUN_41ea88c8` | 功能未能确认；可见对 \_\_errno\_location、QRinput\_new2 的调用。 | 待确认 | — |
+| [0x41ea8124](0x41ea8124.c) | `MQRspec_lengthIndicator` | 返回微 QR 指定编码模式/版本的长度指示位数。 | 已确认（静态）、重点复核 | — |
+| [0x41ea813c](0x41ea813c.c) | `MQRspec_maximumWords` | 计算微 QR 指定模式/版本的最大字符数。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8168](0x41ea8168.c) | `MQRspec_getFormatInfo` | 查询微 QR 格式信息位串，参数非法返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x41ea81a4](0x41ea81a4.c) | `MQRspec_newFrame` | 构造微 QR 帧：填 7x7 定位图形与定时线、标记 0xc0/0x84/0x90 保留单元，缓存后返回副本。 | 已确认（静态）、重点复核 | — |
+| [0x41ea82b4](0x41ea82b4.c) | `MQRspec_clearCache` | 清空微 QR 帧缓存：释放 4 个缓存槽并置空。 | 已确认（静态）、重点复核 | — |
+| [0x41ea82d4](0x41ea82d4.c) | `FUN_41ea82d4` | QR 帧填充游标：按 zigzag 顺序在帧中寻找下一个可写数据位，跳过保留单元并处理列边界折返。 | 已确认（静态）、重点复核 | — |
+| [0x41ea836e](0x41ea836e.c) | `FUN_41ea836e` | 释放微 QR 编码中间结构中的数据/ECC/RS 块缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8392](0x41ea8392.c) | `FUN_41ea8392` | 释放普通 QR 编码中间结构中的数据流/RS 块等缓冲。 | 已确认（静态）、重点复核 | — |
+| [0x41ea83b6](0x41ea83b6.c) | `QRcode_free` | 释放 QRcode 结果对象：先释放位图数据再释放结构。 | 已确认（静态）、重点复核 | — |
+| [0x41ea83ce](0x41ea83ce.c) | `QRcode_encodeInput` | QR 编码核心：把 QRinput 位流加 RS 纠错后按 zigzag 填入帧，自动选择掩膜，返回含 version/width/data 的 QRcode，并含微 QR 分支。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8864](0x41ea8864.c) | `FUN_41ea8864` | 内部字符串编码入口：校验版本/纠错与 QR 类型，创建 QRinput，分段后交给编码核心。 | 已确认（静态）、重点复核 | — |
+| [0x41ea88c8](0x41ea88c8.c) | `FUN_41ea88c8` | 内部字节编码入口：创建 QRinput，以 8 位模式追加数据后编码。 | 已确认（静态）、重点复核 | — |
 | [0x41ea891e](0x41ea891e.c) | `QRcode_encodeString` | 将调用转交给 FUN\_41ea8864，不传入参数。 | 已注释 | — |
 | [0x41ea8930](0x41ea8930.c) | `QRcode_encodeStringMQR` | 将调用转交给 FUN\_41ea8864，不传入参数。 | 已注释 | — |
 | [0x41ea8942](0x41ea8942.c) | `QRcode_encodeData` | 将调用转交给 FUN\_41ea88c8。 | 已注释 | — |
-| [0x41ea8956](0x41ea8956.c) | `QRcode_encodeString8bit` | 功能未能确认；可见对 \_\_errno\_location、strlen 的调用。 | 待确认 | — |
+| [0x41ea8956](0x41ea8956.c) | `QRcode_encodeString8bit` | QRcode\_encodeString8bit 公共接口：按 strlen 取长度并以 8 位模式编码字符串。 | 已确认（静态）、重点复核 | — |
 | [0x41ea8986](0x41ea8986.c) | `QRcode_encodeDataMQR` | 将调用转交给 FUN\_41ea88c8。 | 已注释 | — |
-| [0x41ea899a](0x41ea899a.c) | `QRcode_encodeString8bitMQR` | 功能未能确认；可见对 \_\_errno\_location、strlen 的调用。 | 待确认 | — |
-| [0x41ea89ca](0x41ea89ca.c) | `QRcode_List_free` | 功能未能确认；可见对 QRcode\_free 的调用。 | 待确认 | — |
-| [0x41ea89e4](0x41ea89e4.c) | `QRcode_List_size` | 功能未能确认。 | 待确认 | — |
-| [0x41ea89f2](0x41ea89f2.c) | `QRcode_encodeInputStructured` | 功能未能确认；可见对 QRcode\_encodeInput、QRcode\_List\_free 的调用。 | 待确认 | — |
-| [0x41ea8a42](0x41ea8a42.c) | `FUN_41ea8a42` | 功能未能确认；可见对 QRinput\_splitQRinputToStruct、QRcode\_encodeInputStructured 的调用。 | 待确认 | — |
-| [0x41ea8a5e](0x41ea8a5e.c) | `QRcode_encodeDataStructured` | 功能未能确认；可见对 \_\_errno\_location、QRinput\_new2 的调用。 | 待确认 | — |
-| [0x41ea8aa8](0x41ea8aa8.c) | `QRcode_encodeString8bitStructured` | 功能未能确认；可见对 \_\_errno\_location、strlen 的调用。 | 待确认 | — |
-| [0x41ea8ad0](0x41ea8ad0.c) | `QRcode_encodeStringStructured` | 功能未能确认；可见对 \_\_errno\_location、QRinput\_new2 的调用。 | 待确认 | — |
-| [0x41ea8b32](0x41ea8b32.c) | `QRcode_APIVersion` | 功能未能确认。 | 待确认 | — |
+| [0x41ea899a](0x41ea899a.c) | `QRcode_encodeString8bitMQR` | QRcode\_encodeString8bitMQR 公共接口：按 strlen 取长度并走微 QR 分支编码。 | 已确认（静态）、重点复核 | — |
+| [0x41ea89ca](0x41ea89ca.c) | `QRcode_List_free` | 释放结构化二维码链表：逐个释放 QRcode 与链表节点。 | 已确认（静态）、重点复核 | — |
+| [0x41ea89e4](0x41ea89e4.c) | `QRcode_List_size` | 计算结构化二维码链表的长度。 | 已确认（静态）、重点复核 | — |
+| [0x41ea89f2](0x41ea89f2.c) | `QRcode_encodeInputStructured` | 把结构化 QRinput 链表逐段编码为 QRcode 链表，失败时释放已建节点返回 NULL。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8a42](0x41ea8a42.c) | `FUN_41ea8a42` | 结构化编码内部流程：拆分 QRinput 为结构化输入，逐段编码后释放结构。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8a5e](0x41ea8a5e.c) | `QRcode_encodeDataStructured` | 结构化编码字节数据接口：创建 QRinput、追加 8 位数据、拆分并编码为 QRcode 链表。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8aa8](0x41ea8aa8.c) | `QRcode_encodeString8bitStructured` | 结构化编码 8 位字符串接口。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8ad0](0x41ea8ad0.c) | `QRcode_encodeStringStructured` | 结构化编码字符串接口：校验参数后自动分段并拆分为多段 QR。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8b32](0x41ea8b32.c) | `QRcode_APIVersion` | 输出 libqrencode API 版本号（主/次/修订为 3/3/1）。 | 已确认（静态）、重点复核 | — |
 | [0x41ea8b46](0x41ea8b46.c) | `QRcode_APIVersionString` | 返回表达式 &amp;DAT\_41eb24c1 的值。 | 已注释 | — |
-| [0x41ea8b50](0x41ea8b50.c) | `QRcode_clearCache` | 功能未能确认；可见对 QRspec\_clearCache、MQRspec\_clearCache 的调用。 | 待确认 | — |
-| [0x41ea8b64](0x41ea8b64.c) | `FUN_41ea8b64` | 功能未能确认；检查条件 \*param\_1 != 4。 | 待确认 | — |
-| [0x41ea8b86](0x41ea8b86.c) | `FUN_41ea8b86` | 功能未能确认；可见对 BitStream\_free 的调用。 | 待确认 | — |
+| [0x41ea8b50](0x41ea8b50.c) | `QRcode_clearCache` | 清空编码缓存：清普通/微 QR 规格缓存并释放 RS 编码缓存链。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8b64](0x41ea8b64.c) | `FUN_41ea8b64` | 计算 QRinput 链中除 ECI（类型 4）外所有数据块的字节异或校验和。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8b86](0x41ea8b86.c) | `FUN_41ea8b86` | 释放 QRinput 单个数据块：数据缓冲、编码位流与结构体。 | 已确认（静态）、重点复核 | — |
 | [0x41ea8ba4](0x41ea8ba4.c) | `QRinput_isSplittableMode` | 返回表达式 param\_1 &lt; 4 的值。 | 已注释 | — |
-| [0x41ea8bae](0x41ea8bae.c) | `QRinput_new2` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
+| [0x41ea8bae](0x41ea8bae.c) | `QRinput_new2` | 创建 QRinput 对象：校验 version&lt;41 与 level&lt;4，初始化版本/纠错与链表/FNC1 字段。 | 已确认（静态）、重点复核 | — |
 | [0x41ea8be2](0x41ea8be2.c) | `QRinput_new` | 将调用转交给 QRinput\_new2。 | 已注释 | — |
-| [0x41ea8bea](0x41ea8bea.c) | `QRinput_newMQR` | 功能未能确认；可见对 MQRspec\_getECCLength、QRinput\_new2 的调用。 | 待确认 | — |
+| [0x41ea8bea](0x41ea8bea.c) | `QRinput_newMQR` | 创建微 QR 输入对象：校验版本 1-4 与纠错级别有效并置微 QR 标志。 | 已确认（静态）、重点复核 | — |
 | [0x41ea8c18](0x41ea8c18.c) | `QRinput_getVersion` | 读取并返回 param\_1 指向的值。 | 已注释 | — |
-| [0x41ea8c1c](0x41ea8c1c.c) | `QRinput_setVersion` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
+| [0x41ea8c1c](0x41ea8c1c.c) | `QRinput_setVersion` | 设置 QRinput 编码版本（仅普通 QR 且 version&lt;41），非法返回 -1。 | 已确认（静态）、重点复核 | — |
 | [0x41ea8c3a](0x41ea8c3a.c) | `QRinput_getErrorCorrectionLevel` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
-| [0x41ea8c3e](0x41ea8c3e.c) | `QRinput_setErrorCorrectionLevel` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
-| [0x41ea8c5c](0x41ea8c5c.c) | `QRinput_setVersionAndErrorCorrectionLevel` | 功能未能确认；可见对 MQRspec\_getECCLength、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x41ea8c96](0x41ea8c96.c) | `QRinput_free` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x41ea8cb6](0x41ea8cb6.c) | `QRinput_dup` | 功能未能确认；可见对 QRinput\_new2、QRinput\_newMQR 的调用。 | 待确认 | — |
-| [0x41ea8d2e](0x41ea8d2e.c) | `QRinput_estimateBitsModeNum` | 功能未能确认；可见返回表达式 iVar1 + 4。 | 待确认 | — |
-| [0x41ea8d5c](0x41ea8d5c.c) | `QRinput_estimateBitsModeAn` | 功能未能确认。 | 待确认 | — |
+| [0x41ea8c3e](0x41ea8c3e.c) | `QRinput_setErrorCorrectionLevel` | 设置 QRinput 纠错级别（仅非微 QR 且 level&lt;4），非法返回 -1。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8c5c](0x41ea8c5c.c) | `QRinput_setVersionAndErrorCorrectionLevel` | 同时设置版本与纠错级别，按普通 QR 或微 QR 分别校验参数。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8c96](0x41ea8c96.c) | `QRinput_free` | 释放 QRinput 对象：逐个释放链表中数据块后释放主体。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8cb6](0x41ea8cb6.c) | `QRinput_dup` | 深拷贝 QRinput：复制版本/纠错及每个数据块内容到新链表。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8d2e](0x41ea8d2e.c) | `QRinput_estimateBitsModeNum` | 估算数字模式编码位数：每 3 位 10 bit，余 1 位 +4、余 2 位 +7。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8d5c](0x41ea8d5c.c) | `QRinput_estimateBitsModeAn` | 估算字母数字模式编码位数：每 2 字符 11 bit，奇数长度 +6。 | 已确认（静态）、重点复核 | — |
 | [0x41ea8d70](0x41ea8d70.c) | `QRinput_estimateBitsMode8` | 返回表达式 param\_1 &lt;&lt; 3 的值。 | 已注释 | — |
 | [0x41ea8d74](0x41ea8d74.c) | `QRinput_estimateBitsModeKanji` | 返回表达式 (param\_1 / 2) \* 0xd 的值。 | 已注释 | — |
-| [0x41ea8d80](0x41ea8d80.c) | `QRinput_estimateBitsModeECI` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x41ea8da4](0x41ea8da4.c) | `FUN_41ea8da4` | 功能未能确认；可见对 QRinput\_estimateBitsModeNum、QRinput\_estimateBitsModeAn 的调用。 | 待确认 | — |
-| [0x41ea8e28](0x41ea8e28.c) | `QRinput_check` | 功能未能确认；根据 param\_1 分派处理分支。 | 待确认 | — |
-| [0x41ea8ee8](0x41ea8ee8.c) | `FUN_41ea8ee8` | 功能未能确认；可见对 QRinput\_check、memcpy 的调用。 | 待确认 | — |
-| [0x41ea8f3a](0x41ea8f3a.c) | `QRinput_append` | 功能未能确认；可见将 0 写入 iVar1 偏移 0x10 处的操作。 | 待确认 | — |
-| [0x41ea8f64](0x41ea8f64.c) | `QRinput_appendECIheader` | 功能未能确认；可见对 QRinput\_append、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x41ea8fa0](0x41ea8fa0.c) | `FUN_41ea8fa0` | 功能未能确认；可见对 BitStream\_free、QRspec\_maximumWords 的调用。 | 待确认 | — |
-| [0x41ea9434](0x41ea9434.c) | `FUN_41ea9434` | 功能未能确认；可见调用方 QRinput\_getByteStream。 | 待确认 | — |
-| [0x41ea945c](0x41ea945c.c) | `QRinput_getByteStream` | 功能未能确认；可见对 QRspec\_getMinimumVersion、QRinput\_getVersion 的调用。 | 待确认 | — |
-| [0x41ea96fa](0x41ea96fa.c) | `QRinput_Struct_new` | 功能未能确认；可见对 malloc 的调用。 | 待确认 | — |
+| [0x41ea8d80](0x41ea8d80.c) | `QRinput_estimateBitsModeECI` | 估算 ECI 头位数：编号 &lt;0x80 为 12 位、&lt;0x4000 为 20 位、否则 28 位。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8da4](0x41ea8da4.c) | `FUN_41ea8da4` | 估算单个 QRinput 块在当前版本/微 QR 下的总编码位数（含模式与长度指示头）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8e28](0x41ea8e28.c) | `QRinput_check` | 校验输入块数据与模式是否合法（数字/字母数字/8 位/汉字/ECI/FNC1）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8ee8](0x41ea8ee8.c) | `FUN_41ea8ee8` | 创建 QRinput 数据块：校验模式/数据后分配结构并复制内容，失败置 errno 0x16。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8f3a](0x41ea8f3a.c) | `QRinput_append` | 把新数据块追加到 QRinput 链表尾部。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8f64](0x41ea8f64.c) | `QRinput_appendECIheader` | 追加 ECI 头：以模式 5 写入 3 字节（4 字节缓冲）ECI 编号，编号须 &lt;1000000。 | 已确认（静态）、重点复核 | — |
+| [0x41ea8fa0](0x41ea8fa0.c) | `FUN_41ea8fa0` | 把 QRinput 数据块按模式编码到位流；超最大字数时拆成两块递归编码，覆盖数字/字母数字/8 位/汉字/ECI/FNC1 及微 QR 差异。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9434](0x41ea9434.c) | `FUN_41ea9434` | 估算 QRinput 全部块编码后的总位数（逐块调用 FUN\_41ea8fa0 并累加）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea945c](0x41ea945c.c) | `QRinput_getByteStream` | 生成 QRinput 字节流：把各块编码位流、按版本补齐数据长度并加 0xEC/0x11 填充字节，再转成字节数组返回。 | 已确认（静态）、重点复核 | — |
+| [0x41ea96fa](0x41ea96fa.c) | `QRinput_Struct_new` | 创建结构化编码容器（size/parity/head/tail 四字段）并初始化。 | 已确认（静态）、重点复核 | — |
 | [0x41ea9714](0x41ea9714.c) | `QRinput_Struct_setParity` | 将 param\_2 写入 param\_1 偏移 4 处的字段。 | 已注释 | — |
-| [0x41ea9718](0x41ea9718.c) | `QRinput_Struct_appendInput` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
-| [0x41ea9754](0x41ea9754.c) | `QRinput_Struct_free` | 功能未能确认；可见对 QRinput\_free 的调用。 | 待确认 | — |
-| [0x41ea977c](0x41ea977c.c) | `QRinput_Struct_insertStructuredAppendHeaders` | 功能未能确认；可见对 QRinput\_Struct\_setParity、SUB41 的调用。 | 待确认 | — |
-| [0x41ea980a](0x41ea980a.c) | `QRinput_splitQRinputToStruct` | 功能未能确认；可见对 QRinput\_Struct\_new、QRinput\_dup 的调用。 | 待确认 | — |
-| [0x41ea9a18](0x41ea9a18.c) | `QRinput_setFNC1First` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
-| [0x41ea9a34](0x41ea9a34.c) | `QRinput_setFNC1Second` | 功能未能确认；可见对 \_\_errno\_location 的调用。 | 待确认 | — |
-| [0x41ea9a54](0x41ea9a54.c) | `FUN_41ea9a54` | 功能未能确认；可见调用方 QRspec\_newFrame。 | 待确认 | — |
-| [0x41ea9a88](0x41ea9a88.c) | `FUN_41ea9a88` | 功能未能确认；可见调用方 QRspec\_newFrame。 | 待确认 | — |
-| [0x41ea9ab8](0x41ea9ab8.c) | `QRspec_getDataLength` | 功能未能确认。 | 待确认 | — |
+| [0x41ea9718](0x41ea9718.c) | `QRinput_Struct_appendInput` | 向结构化容器尾部追加一个 QRinput 段（要求输入非微 QR），返回新的段数或 -1。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9754](0x41ea9754.c) | `QRinput_Struct_free` | 释放结构化输入容器：释放各段 QRinput 与链表节点。 | 已确认（静态）、重点复核 | — |
+| [0x41ea977c](0x41ea977c.c) | `QRinput_Struct_insertStructuredAppendHeaders` | 为结构化各段插入 Structured Append 头（模式 4、3 字节含段序号/总段数/奇偶校验），超过 16 段报错。 | 已确认（静态）、重点复核 | — |
+| [0x41ea980a](0x41ea980a.c) | `QRinput_splitQRinputToStruct` | 把 QRinput 按容量拆分为多个 QRinput 段组成结构化输入，并插入段头处理段数上限。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9a18](0x41ea9a18.c) | `QRinput_setFNC1First` | 设置 FNC1 第一位置标志（仅普通 QR）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9a34](0x41ea9a34.c) | `QRinput_setFNC1Second` | 设置 FNC1 第二位置标志与参数字节。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9a54](0x41ea9a54.c) | `FUN_41ea9a54` | 在 QR 帧指定位置绘制 5x5 定位/对齐图形（常量模板）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9a88](0x41ea9a88.c) | `FUN_41ea9a88` | 在 QR 帧指定位置绘制 7x7 定位图形（常量模板）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9ab8](0x41ea9ab8.c) | `QRspec_getDataLength` | 返回普通 QR 指定版本/纠错级别的数据码字长度。 | 已确认（静态）、重点复核 | — |
 | [0x41ea9ad8](0x41ea9ad8.c) | `QRspec_getECCLength` | 返回表达式 \*(undefined4 \*)(&amp;DAT\_41eb25a0 + (param\_1 \* 7 + param\_2) \* 4) 的值。 | 已注释 | — |
-| [0x41ea9af0](0x41ea9af0.c) | `QRspec_getMinimumVersion` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x41ea9af0](0x41ea9af0.c) | `QRspec_getMinimumVersion` | 根据所需位数与纠错级别求最小 QR 版本（1-40），放不下返回 -1。 | 已确认（静态）、重点复核 | — |
 | [0x41ea9b20](0x41ea9b20.c) | `QRspec_getWidth` | 返回表达式 \*(undefined4 \*)(&amp;DAT\_41eb2594 + param\_1 \* 0x1c) 的值。 | 已注释 | — |
 | [0x41ea9b34](0x41ea9b34.c) | `QRspec_getRemainder` | 返回表达式 \*(undefined4 \*)(&amp;DAT\_41eb259c + param\_1 \* 0x1c) 的值。 | 已注释 | — |
-| [0x41ea9b48](0x41ea9b48.c) | `QRspec_lengthIndicator` | 功能未能确认；可见对 QRinput\_isSplittableMode 的调用。 | 待确认 | — |
-| [0x41ea9b7c](0x41ea9b7c.c) | `QRspec_maximumWords` | 功能未能确认；可见对 QRinput\_isSplittableMode 的调用。 | 待确认 | — |
-| [0x41ea9bc0](0x41ea9bc0.c) | `QRspec_getEccSpec` | 功能未能确认；可见对 QRspec\_getDataLength、QRspec\_getECCLength 的调用。 | 待确认 | — |
-| [0x41ea9c34](0x41ea9c34.c) | `QRspec_getVersionPattern` | 功能未能确认。 | 待确认 | — |
-| [0x41ea9c50](0x41ea9c50.c) | `QRspec_getFormatInfo` | 功能未能确认；检查条件 param\_1 &lt; 8。 | 待确认 | — |
-| [0x41ea9c70](0x41ea9c70.c) | `QRspec_newFrame` | 功能未能确认；可见对 \_\_aeabi\_idiv、QRspec\_getVersionPattern 的调用。 | 待确认 | — |
-| [0x41ea9ee4](0x41ea9ee4.c) | `QRspec_clearCache` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x41ea9f04](0x41ea9f04.c) | `FUN_41ea9f04` | 功能未能确认；可见调用方 init\_rs。 | 待确认 | — |
+| [0x41ea9b48](0x41ea9b48.c) | `QRspec_lengthIndicator` | 返回普通 QR 指定模式/版本的长度指示位数（仅可拆分模式有效，否则 0）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9b7c](0x41ea9b7c.c) | `QRspec_maximumWords` | 返回普通 QR 指定模式/版本的最大字符数（2^指示位-1，汉字乘 2）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9bc0](0x41ea9bc0.c) | `QRspec_getEccSpec` | 计算普通 QR 指定版本/纠错级别的 RS 分块规格（块数、每块数据/ECC 码字数）。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9c34](0x41ea9c34.c) | `QRspec_getVersionPattern` | 返回 QR 版本 7-40 的 18 位版本信息位串，范围外返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9c50](0x41ea9c50.c) | `QRspec_getFormatInfo` | 返回指定掩膜号/纠错级别的 15 位格式信息，掩膜号≥8 返回 0。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9c70](0x41ea9c70.c) | `QRspec_newFrame` | 构造普通 QR 版本帧：画定位/分隔/定时图形、对齐图形与版本信息，缓存模板后返回副本。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9ee4](0x41ea9ee4.c) | `QRspec_clearCache` | 清空普通 QR 帧缓存：释放 40 个缓存槽并置空。 | 已确认（静态）、重点复核 | — |
+| [0x41ea9f04](0x41ea9f04.c) | `FUN_41ea9f04` | Reed-Solomon 有限域乘法辅助：基于 GF(256) 对数/指数表计算乘积。 | 已确认（静态）、重点复核 | — |
 | [0x41ea9f1e](0x41ea9f1e.c) | `init_rs` | 初始化 rs。 | 已注释 | — |
 | [0x41eaa100](0x41eaa100.c) | `free_rs_char` | 调用 free 释放堆内存。 | 已注释 | — |
-| [0x41eaa120](0x41eaa120.c) | `free_rs_cache` | 功能未能确认；可见对 free\_rs\_char 的调用。 | 待确认 | — |
-| [0x41eaa144](0x41eaa144.c) | `encode_rs_char` | 功能未能确认；可见移动可重叠的内存区间的操作。 | 待确认 | — |
-| [0x41eaa1f0](0x41eaa1f0.c) | `FUN_41eaa1f0` | 功能未能确认；检查条件 param\_2 == 3。 | 待确认 | — |
-| [0x41eaa25c](0x41eaa25c.c) | `FUN_41eaa25c` | 功能未能确认；可见对 QRspec\_lengthIndicator、QRinput\_estimateBitsMode8 的调用。 | 待确认 | — |
-| [0x41eaa328](0x41eaa328.c) | `FUN_41eaa328` | 功能未能确认；可见对 QRspec\_lengthIndicator、QRinput\_estimateBitsModeAn 的调用。 | 待确认 | — |
-| [0x41eaa414](0x41eaa414.c) | `FUN_41eaa414` | 功能未能确认；可见对 QRspec\_lengthIndicator、QRinput\_estimateBitsModeNum 的调用。 | 待确认 | — |
+| [0x41eaa120](0x41eaa120.c) | `free_rs_cache` | 释放 RS 缓存链：逐个 free\_rs\_char 并清空全局头指针。 | 已确认（静态）、重点复核 | — |
+| [0x41eaa144](0x41eaa144.c) | `encode_rs_char` | RS 纠错编码：对数据码字逐字节做生成多项式除法求余，输出 ECC 字节序列。 | 已确认（静态）、重点复核 | — |
+| [0x41eaa1f0](0x41eaa1f0.c) | `FUN_41eaa1f0` | 判断字符串当前位置字符所属编码模式（数字 0/字母数字 1/8 位 2/汉字 3），结束返回 -1。 | 已确认（静态）、重点复核 | — |
+| [0x41eaa25c](0x41eaa25c.c) | `FUN_41eaa25c` | 把连续的 8 位/混合段切分并追加为 8 位编码块，期间比较数字/字母切换收益，返回消耗字节数。 | 已确认（静态）、重点复核 | — |
+| [0x41eaa328](0x41eaa328.c) | `FUN_41eaa328` | 把字母数字段切分：在数字/字母混合处比较切换代价，若末尾出现需 8 位编码字符则转交 FUN\_41eaa25c，否则追加字母数字块并返回长度。 | 已确认（静态）、重点复核 | — |
+| [0x41eaa414](0x41eaa414.c) | `FUN_41eaa414` | 自动分段主循环：逐段判定字符类型并按数字/字母数字/8 位/汉字分别切分后入队 QRinput。 | 已确认（静态）、重点复核 | — |
 | [0x41eaa506](0x41eaa506.c) | `strdup` | 复制字符串并分配存储空间。 | 已注释 | — |
-| [0x41eaa526](0x41eaa526.c) | `Split_splitStringToQRinput` | 功能未能确认；可见对 \_\_errno\_location、strdup 的调用。 | 待确认 | — |
+| [0x41eaa526](0x41eaa526.c) | `Split_splitStringToQRinput` | QR 字符串自动分段入口：校验非空后将字符串按编码模式切分并追加到 QRinput。 | 已确认（静态）、重点复核 | — |
 | [0x41eaa580](0x41eaa580.c) | `BaseView::~BaseView` | 析构 BaseView 对象。 | 已注释 | — |
 | [0x41eaa5b4](0x41eaa5b4.c) | `BaseView::~BaseView` | 析构 BaseView 对象。 | 已注释 | — |
 | [0x41eaa5bc](0x41eaa5bc.c) | `BaseView::~BaseView` | 析构 BaseView 对象。 | 已注释 | — |
 | [0x41eaa5d0](0x41eaa5d0.c) | `BaseView::~BaseView` | 析构 BaseView 对象。 | 已注释 | — |
-| [0x41eaa5d6](0x41eaa5d6.c) | `FUN_41eaa5d6` | 功能未能确认；可见调用方 QrInfo::initEcModule。 | 待确认 | — |
+| [0x41eaa5d6](0x41eaa5d6.c) | `FUN_41eaa5d6` | Qt 共享引用计数销毁助手：原子计数归零时调用回调并释放对象。 | 已确认（静态）、重点复核 | — |
 | [0x41eaa5fc](0x41eaa5fc.c) | `QrInfo::~QrInfo` | 析构 QrInfo 对象。 | 已注释 | — |
 | [0x41eaa694](0x41eaa694.c) | `QrInfo::~QrInfo` | 析构 QrInfo 对象。 | 已注释 | — |
 | [0x41eaa69c](0x41eaa69c.c) | `QrInfo::~QrInfo` | 析构 QrInfo 对象。 | 已注释 | — |
 | [0x41eaa6b0](0x41eaa6b0.c) | `QrInfo::~QrInfo` | 析构 QrInfo 对象。 | 已注释 | — |
 | [0x41eaa6b8](0x41eaa6b8.c) | `QrInfo::initEcModule` | QrInfo：初始化 EcModule。 | 已注释 | — |
-| [0x41eaa898](0x41eaa898.c) | `QrInfo::creatQrUiScene` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41eaa898](0x41eaa898.c) | `QrInfo::creatQrUiScene` | 创建二维码 UI 场景：pQrScene 为空时实例化 QrScene 并设置几何尺寸。 | 已确认（静态）、重点复核 | — |
 | [0x41eaa9c4](0x41eaa9c4.c) | `QrInfo::QrInfo` | 构造 QrInfo 对象。 | 已注释 | — |
 | [0x41eaaac8](0x41eaaac8.c) | `QrInfo::sendGetQRCodeUrlSig` | QrInfo：发送 GetQRCodeUrlSig。 | 已注释 | — |
-| [0x41eaab40](0x41eaab40.c) | `QrInfo::ecGetQRCodeUrl` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
-| [0x41eaac20](0x41eaac20.c) | `QrInfo::getWifiName` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41eaab40](0x41eaab40.c) | `QrInfo::ecGetQRCodeUrl` | 接收并保存 EasyConnect 二维码 URL 到 mUrlStr 字符串成员并打印调试。 | 已确认（静态）、重点复核 | — |
+| [0x41eaac20](0x41eaac20.c) | `QrInfo::getWifiName` | 接收并保存二维码 Wifi 名称到 this+0x2c 字符串成员并打印调试。 | 已确认（静态）、重点复核 | — |
 | [0x41eaad0c](0x41eaad0c.c) | `QrInfo::updateWifiName` | QrInfo：更新 WifiName。 | 已注释 | — |
-| [0x41eaadb4](0x41eaadb4.c) | `QrInfo::getQRCodeUrl` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41eaadb4](0x41eaadb4.c) | `QrInfo::getQRCodeUrl` | 返回保存的二维码 URL 字符串（QString 共享引用拷贝）。 | 已确认（静态）、重点复核 | — |
 | [0x41eaae48](0x41eaae48.c) | `QrInfo::updateQRCode` | QrInfo：更新 QRCode。 | 已注释 | — |
 | [0x41eaaef0](0x41eaaef0.c) | `QrInfo::update_qrCodeInfo` | QrInfo：更新 qrCodeInfo。 | 已注释 | — |
 | [0x41eaafc0](0x41eaafc0.c) | `QrInfo::set_qrScenePosition` | QrInfo：设置 qrScenePosition。 | 已注释 | — |
-| [0x41eab030](0x41eab030.c) | `QrInfo::get_qrInfo` | 功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。 | 待确认 | — |
+| [0x41eab030](0x41eab030.c) | `QrInfo::get_qrInfo` | 打印 get\_qrInfo 调试日志（当前无其他逻辑）。 | 已确认（静态）、重点复核 | — |
 | [0x41eab0a0](0x41eab0a0.c) | `QPalette::setColor` | QPalette：设置 颜色。 | 已注释 | — |
-| [0x41eab0d4](0x41eab0d4.c) | `Ui_ecQrCodeUrlForm_6AQ2::retranslateUi` | 功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。 | 待确认 | — |
+| [0x41eab0d4](0x41eab0d4.c) | `Ui_ecQrCodeUrlForm_6AQ2::retranslateUi` | 重设 EasyConnect 二维码 URL 界面文案：窗口标题 "Form" 及 5 个 QLabel 文本。 | 已确认（静态）、重点复核 | — |
 | [0x41eab1c0](0x41eab1c0.c) | `QrScene::init_ui_font` | QrScene：初始化 ui\_font。 | 已注释 | — |
 | [0x41eab224](0x41eab224.c) | `QrScene::init_ui_bg` | QrScene：初始化 ui\_bg。 | 已注释 | — |
-| [0x41eab298](0x41eab298.c) | `Ui_ecQrCodeUrlForm_6AQ2::setupUi` | 功能未能确认；可见对 QObject::objectName、QString 的调用。 | 待确认 | — |
+| [0x41eab298](0x41eab298.c) | `Ui_ecQrCodeUrlForm_6AQ2::setupUi` | 构建 EasyConnect 二维码 URL 界面：712x392 窗口，含 5 个 QLabel（其中 3 个设置图片）并设几何/字体。 | 已确认（静态）、重点复核 | — |
 | [0x41eab5cc](0x41eab5cc.c) | `QrScene::~QrScene` | 析构 QrScene 对象。 | 已注释 | — |
 | [0x41eab68c](0x41eab68c.c) | `QrScene::~QrScene` | 析构 QrScene 对象。 | 已注释 | — |
 | [0x41eab694](0x41eab694.c) | `QrScene::~QrScene` | 析构 QrScene 对象。 | 已注释 | — |
@@ -1458,19 +1458,19 @@
 | [0x41eab72c](0x41eab72c.c) | `QrScene::update_wifi_name` | QrScene：更新 wifi\_name。 | 已注释 | — |
 | [0x41eab8d8](0x41eab8d8.c) | `QrScene::createQRCode` | QrScene：创建 QRCode。 | 已注释 | — |
 | [0x41eaba80](0x41eaba80.c) | `QrScene::QrScene` | 构造 QrScene 对象。 | 已注释 | — |
-| [0x41eabbcc](0x41eabbcc.c) | `qInitResources_dialogimages` | 功能未能确认；可见对 qRegisterResourceData 的调用。 | 待确认 | — |
-| [0x41eabbf0](0x41eabbf0.c) | `qCleanupResources_dialogimages` | 功能未能确认；可见对 qUnregisterResourceData 的调用。 | 待确认 | — |
-| [0x41eabc14](0x41eabc14.c) | `FUN_41eabc14` | 功能未能确认；可见对 qCleanupResources\_dialogimages 的调用。 | 待确认 | — |
-| [0x41eabc20](0x41eabc20.c) | `qInitResources_res_qr` | 功能未能确认；可见对 qRegisterResourceData 的调用。 | 待确认 | — |
-| [0x41eabc44](0x41eabc44.c) | `qCleanupResources_res_qr` | 功能未能确认；可见对 qUnregisterResourceData 的调用。 | 待确认 | — |
-| [0x41eabc68](0x41eabc68.c) | `FUN_41eabc68` | 功能未能确认；可见对 qCleanupResources\_res\_qr 的调用。 | 待确认 | — |
+| [0x41eabbcc](0x41eabbcc.c) | `qInitResources_dialogimages` | Qt 自动生成资源初始化：注册 dialogimages 资源包。 | 已确认（静态）、重点复核 | — |
+| [0x41eabbf0](0x41eabbf0.c) | `qCleanupResources_dialogimages` | Qt 自动生成资源清理：注销 dialogimages 资源包。 | 已确认（静态）、重点复核 | — |
+| [0x41eabc14](0x41eabc14.c) | `FUN_41eabc14` | 静态析构包装：调用 dialogimages 资源清理函数并透传参数。 | 已确认（静态）、重点复核 | — |
+| [0x41eabc20](0x41eabc20.c) | `qInitResources_res_qr` | Qt 自动生成资源初始化：注册 res\_qr 二维码资源包。 | 已确认（静态）、重点复核 | — |
+| [0x41eabc44](0x41eabc44.c) | `qCleanupResources_res_qr` | Qt 自动生成资源清理：注销 res\_qr 二维码资源包。 | 已确认（静态）、重点复核 | — |
+| [0x41eabc68](0x41eabc68.c) | `FUN_41eabc68` | 静态析构包装：调用 res\_qr 资源清理函数并透传参数。 | 已确认（静态）、重点复核 | — |
 | [0x41eabc78](0x41eabc78.c) | `BaseView::metaObject` | BaseView：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41eabca0](0x41eabca0.c) | `BaseView::qt_metacast` | BaseView：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41eabccc](0x41eabccc.c) | `BaseView::qt_metacall` | BaseView：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41eabcd0](0x41eabcd0.c) | `BaseBar::metaObject` | BaseBar：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41eabcf8](0x41eabcf8.c) | `BaseBar::btnClickedSig` | 发出 BaseBar 的 btnClickedSig 信号。 | 已注释 | — |
 | [0x41eabd20](0x41eabd20.c) | `BaseBar::btnClickedSigToCp` | 发出 BaseBar 的 btnClickedSigToCp 信号。 | 已注释 | — |
-| [0x41eabd40](0x41eabd40.c) | `FUN_41eabd40` | 功能未能确认；可见对 QtPrivate::RefCount::ref、BaseBar::btnClickedSig 的调用。 | 待确认 | — |
+| [0x41eabd40](0x41eabd40.c) | `FUN_41eabd40` | Qt 信号槽分发器（BaseBar）：按连接类型/信号索引把信号转发到 BaseBar 的对应槽函数。 | 已确认（静态）、重点复核 | — |
 | [0x41eabe10](0x41eabe10.c) | `BaseBar::qt_metacast` | BaseBar：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41eabe3c](0x41eabe3c.c) | `BaseBar::qt_metacall` | BaseBar：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41eabe76](0x41eabe76.c) | `PlayControl::getVolumeType` | PlayControl：读取 VolumeType。 | 已注释 | — |
@@ -1496,14 +1496,14 @@
 | [0x41eac438](0x41eac438.c) | `ComVolumeView::setSystemVolume` | ComVolumeView：设置 SystemVolume。 | 已注释 | — |
 | [0x41eac464](0x41eac464.c) | `ComVolumeView::setMuteState` | 发出 ComVolumeView 的 setMuteState 信号。 | 已注释 | — |
 | [0x41eac498](0x41eac498.c) | `ComVolumeView::syncVolumeInfo` | 发出 ComVolumeView 的 syncVolumeInfo 信号。 | 已注释 | — |
-| [0x41eac4c4](0x41eac4c4.c) | `FUN_41eac4c4` | 功能未能确认；可见对 ComVolumeView::setSystemVolume、ComVolumeView::setMuteState 的调用。 | 待确认 | — |
+| [0x41eac4c4](0x41eac4c4.c) | `FUN_41eac4c4` | Qt 信号槽分发器（ComVolumeView）：把音量/静音/同步等信号转发到视图槽函数并做范围校验。 | 已确认（静态）、重点复核 | — |
 | [0x41eac570](0x41eac570.c) | `ComVolumeView::qt_metacast` | ComVolumeView：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41eac59c](0x41eac59c.c) | `ComVolumeWidget::qt_metacast` | ComVolumeWidget：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41eac5c8](0x41eac5c8.c) | `ComVolumeView::qt_metacall` | ComVolumeView：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41eac600](0x41eac600.c) | `ComVolumeWidget::qt_metacall` | ComVolumeWidget：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41eac634](0x41eac634.c) | `GridWidget::metaObject` | GridWidget：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41eac65c](0x41eac65c.c) | `GridWidget::itemSelect` | 发出 GridWidget 的 itemSelect 信号。 | 已注释 | — |
-| [0x41eac684](0x41eac684.c) | `FUN_41eac684` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x41eac684](0x41eac684.c) | `FUN_41eac684` | Qt 信号槽分发器（GridWidget）：把 itemSelect 信号参数（QString）经原子引用计数转发给 GridWidget::itemSelect。 | 已确认（静态）、重点复核 | — |
 | [0x41eac6f0](0x41eac6f0.c) | `GridWidget::qt_metacast` | GridWidget：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41eac71c](0x41eac71c.c) | `GridWidget::qt_metacall` | GridWidget：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41eac754](0x41eac754.c) | `SPVideoWidget::metaObject` | SPVideoWidget：返回 Qt 元对象信息。 | 已注释 | — |
@@ -1512,7 +1512,7 @@
 | [0x41eac810](0x41eac810.c) | `SPVideoWidget::qt_metacall` | SPVideoWidget：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41eac848](0x41eac848.c) | `IconGrid::metaObject` | IconGrid：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41eac870](0x41eac870.c) | `IconGrid::itemSelect` | 发出 IconGrid 的 itemSelect 信号。 | 已注释 | — |
-| [0x41eac898](0x41eac898.c) | `FUN_41eac898` | 功能未能确认；可见对 QtPrivate::RefCount::ref、IconGrid::itemSelect 的调用。 | 待确认 | — |
+| [0x41eac898](0x41eac898.c) | `FUN_41eac898` | Qt 信号槽分发器（IconGrid）：按槽索引把信号转发到 IconGrid::itemSelect 或 itemClickSlot。 | 已确认（静态）、重点复核 | — |
 | [0x41eac910](0x41eac910.c) | `IconGrid::qt_metacast` | IconGrid：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41eac93c](0x41eac93c.c) | `IconGrid::qt_metacall` | IconGrid：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41eac978](0x41eac978.c) | `ReverseView::metaObject` | ReverseView：返回 Qt 元对象信息。 | 已注释 | — |
@@ -1539,11 +1539,11 @@
 | [0x41eacc98](0x41eacc98.c) | `ComDeviceSelect::changeAADeviceConnectState` | 发出 ComDeviceSelect 的 changeAADeviceConnectState 信号。 | 已注释 | — |
 | [0x41eaccc4](0x41eaccc4.c) | `ComList::itemClicked` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x41eaccf0](0x41eaccf0.c) | `FUN_41eaccf0` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
-| [0x41eacd20](0x41eacd20.c) | `FUN_41eacd20` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
+| [0x41eacd20](0x41eacd20.c) | `FUN_41eacd20` | Qt 信号槽分发器（ComDialog）：信号调用转发到 FUN\_41eaccf0，连接回写模式比较 ComDialog 槽函数。 | 已确认（静态）、重点复核 | — |
 | [0x41eacd70](0x41eacd70.c) | `FUN_41eacd70` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
-| [0x41eacda0](0x41eacda0.c) | `FUN_41eacda0` | 功能未能确认；检查条件 param\_2 == 0。 | 待确认 | — |
-| [0x41eacdf0](0x41eacdf0.c) | `FUN_41eacdf0` | 功能未能确认；可见对 SpDisLabel::setIcon、SpBackgroundImage::setPixmap 的调用。 | 待确认 | — |
-| [0x41eace10](0x41eace10.c) | `FUN_41eace10` | 功能未能确认；可见对 QtPrivate::RefCount::ref、ComList::itemClicked 的调用。 | 待确认 | — |
+| [0x41eacda0](0x41eacda0.c) | `FUN_41eacda0` | Qt 信号槽分发器（TopDialog）：信号调用转发到 FUN\_41eacd70，连接回写模式比较 TopDialog 槽函数。 | 已确认（静态）、重点复核 | — |
+| [0x41eacdf0](0x41eacdf0.c) | `FUN_41eacdf0` | 加载动画/定时槽：轮播下一帧加载图标（1-10 循环），停止时停两个定时器并隐藏控件。 | 已确认（静态）、重点复核 | — |
+| [0x41eace10](0x41eace10.c) | `FUN_41eace10` | Qt 信号槽分发器（ComList）：转发 itemClicked(QString,QString) 与 itemClied(QModelIndex) 等调用并处理返回值回写。 | 已确认（静态）、重点复核 | — |
 | [0x41eace98](0x41eace98.c) | `QSharedPointer<QHash<unsigned_long_long,QString>>::~QSharedPointer` | 析构 QSharedPointer 对象。 | 已注释 | — |
 | [0x41eacec0](0x41eacec0.c) | `FUN_41eacec0` | 调用 ComDeviceSelect::curDeviceChanged 处理状态变化。 | 已注释 | — |
 | [0x41eacfe0](0x41eacfe0.c) | `SetupDevicesModel::qt_metacast` | SetupDevicesModel：根据类型名转换 Qt 对象指针。 | 已注释 | — |
@@ -1565,7 +1565,7 @@
 | [0x41ead26c](0x41ead26c.c) | `ComPassWord::metaObject` | ComPassWord：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41ead294](0x41ead294.c) | `ComPassWord::inputFinished` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x41ead2c0](0x41ead2c0.c) | `ComPassWord::exit` | 发出 ComPassWord 的 exit 信号。 | 已注释 | — |
-| [0x41ead2e0](0x41ead2e0.c) | `FUN_41ead2e0` | 功能未能确认；可见对 ComPassWord::inputFinished、QMetaObject::activate 的调用。 | 待确认 | — |
+| [0x41ead2e0](0x41ead2e0.c) | `FUN_41ead2e0` | Qt 信号槽分发器（ComPassWord）：转发 inputFinished/exit/clickNumBtn/clickDeleteBtn/delaySendFinished 等信号到对应槽实现。 | 已确认（静态）、重点复核 | — |
 | [0x41ead360](0x41ead360.c) | `ComPassWord::qt_metacast` | ComPassWord：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41ead38c](0x41ead38c.c) | `ComPassWord::qt_metacall` | ComPassWord：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41ead3d4](0x41ead3d4.c) | `ComToast::metaObject` | ComToast：返回 Qt 元对象信息。 | 已注释 | — |
@@ -1580,7 +1580,7 @@
 | [0x41ead558](0x41ead558.c) | `ComListView::setIndexPress` | ComListView：设置 IndexPress。 | 已注释 | — |
 | [0x41ead590](0x41ead590.c) | `ComListView::valueChangeSig` | 发出 ComListView 的 valueChangeSig 信号。 | 已注释 | — |
 | [0x41ead5c0](0x41ead5c0.c) | `ComListView::exitListSig` | 发出 ComListView 的 exitListSig 信号。 | 已注释 | — |
-| [0x41ead61c](0x41ead61c.c) | `FUN_41ead61c` | 功能未能确认；可见对 ComListView::refreshAudioStreamType、ComListView::baseKeyEvent 的调用。 | 待确认 | — |
+| [0x41ead61c](0x41ead61c.c) | `FUN_41ead61c` | Qt 信号槽分发器（ComListView）：转发 refreshAudioStreamType/baseKeyEvent/setIndexPress/valueChangeSig/exitListSig 等信号到对应槽函数。 | 已确认（静态）、重点复核 | — |
 | [0x41ead72c](0x41ead72c.c) | `ComListViewSlider::qt_metacast` | ComListViewSlider：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41ead758](0x41ead758.c) | `ComListViewSlider::qt_metacall` | ComListViewSlider：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41ead75c](0x41ead75c.c) | `ComListViewItem::qt_metacast` | ComListViewItem：根据类型名转换 Qt 对象指针。 | 已注释 | — |
@@ -1596,7 +1596,7 @@
 | [0x41ead94c](0x41ead94c.c) | `LogLoadHelper::qt_metacall` | LogLoadHelper：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41ead988](0x41ead988.c) | `QrInfo::metaObject` | QrInfo：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x41ead9b0](0x41ead9b0.c) | `QrInfo::getGetQRCodeUrlSig` | 发出 QrInfo 的 getGetQRCodeUrlSig 信号。 | 已注释 | — |
-| [0x41ead9d0](0x41ead9d0.c) | `FUN_41ead9d0` | 功能未能确认；可见对 QrInfo::getGetQRCodeUrlSig、std::\_\_cxx11::string::string 的调用。 | 待确认 | — |
+| [0x41ead9d0](0x41ead9d0.c) | `FUN_41ead9d0` | Qt 信号槽分发器（QrInfo）：转发 getGetQRCodeUrlSig/ecGetQRCodeUrl/sendGetQRCodeUrlSig/getWifiName 等信号。 | 已确认（静态）、重点复核 | — |
 | [0x41eada58](0x41eada58.c) | `QrInfo::qt_metacast` | QrInfo：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x41eada84](0x41eada84.c) | `QrInfo::qt_metacall` | QrInfo：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x41eadac0](0x41eadac0.c) | `QrScene::metaObject` | QrScene：返回 Qt 元对象信息。 | 已注释 | — |

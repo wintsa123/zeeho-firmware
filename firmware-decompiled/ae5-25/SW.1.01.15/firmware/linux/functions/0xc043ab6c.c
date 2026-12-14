@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 rwsem 写锁：清除 owner 并调整写者计数，若有等待者则调用 rwsem_wake 唤醒。
 // 名称：up_write
 // 地址：0xc043ab6c
 // 组件：Linux

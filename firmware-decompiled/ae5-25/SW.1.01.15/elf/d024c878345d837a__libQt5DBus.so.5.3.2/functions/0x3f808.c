@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 error、QDBusMessage::QDBusMessage 的调用。
+// 功能：实现 reply：处理相关业务逻辑；调用 QDBusPendingCall::reply、error、FUN_0002acf8、FUN_00022f08、FUN_00022e74，根据条件分支处理，返回处理结果。
 // 名称：reply
 // 地址：0x3f808
 // 组件：libQt5DBus.so.5.3.2

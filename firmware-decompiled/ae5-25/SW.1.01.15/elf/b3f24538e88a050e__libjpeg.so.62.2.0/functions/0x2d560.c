@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0xfe。
+// 功能：实现 jpeg_set_marker_processor：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x0002d58a。
 // 名称：jpeg_set_marker_processor
 // 地址：0x2d560
 // 组件：libjpeg.so.62.2.0

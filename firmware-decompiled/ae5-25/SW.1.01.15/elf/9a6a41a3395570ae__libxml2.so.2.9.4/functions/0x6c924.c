@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathErr、xmlXPathStringFunction 的调用。
+// 功能：实现 xmlXPathSubstringBeforeFunction：处理相关业务逻辑；调用 xmlXPathErr、xmlXPathStringFunction、valuePop、xmlBufCreate、xmlStrstr，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathSubstringBeforeFunction
 // 地址：0x6c924
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_dup、CRYPTO_malloc 的调用。
+// 功能：实现 policy_data_new：初始化、分配或创建对象并建立所需关联；调用 OBJ_dup、CRYPTO_malloc、sk_new_null、CRYPTO_free、ASN1_OBJECT_free，使用字符串 "pcy_data.c"，根据条件分支处理，读写参数对象字段。
 // 名称：policy_data_new
 // 地址：0x1f0b74
 // 组件：libECSDK.so

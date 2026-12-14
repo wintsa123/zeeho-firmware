@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、HashingUtils::HashString 的调用。
+// 功能：KeyWrapAlgorithmMapper::GetKeyWrapAlgorithmForName：对名称做 HashString，与预置哈希比对返回 0..3（kms、kms+context、AESWrap、AES/GCM），未知名称断言失败。
 // 名称：GetKeyWrapAlgorithmForName
 // 地址：0x3528e4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_path_type、ovl_check_empty_dir 的调用。
+// 功能：删除目录前的空目录检查与上层屏蔽：ovl_check_empty_dir 通过后，对合并目录在 workdir 创建临时目录、复制属性并设置 opaque xattr，再替换/清理原 upper 目录。
 // 名称：ovl_check_empty_and_clear
 // 地址：0xc04ea95c
 // 组件：Linux

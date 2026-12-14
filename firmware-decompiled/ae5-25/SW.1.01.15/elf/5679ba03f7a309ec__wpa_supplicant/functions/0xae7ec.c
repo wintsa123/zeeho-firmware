@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_clear_error、SSL_CTX_check_private_key 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000ad90a、FUN_000ae798、ERR_clear_error、SSL_CTX_check_private_key、FUN_000acb4c，使用字符串 "tls_global_private_key"，并访问全局量 LAB_000ae7f6，根据条件分支处理。
 // 名称：FUN_000ae7ec
 // 地址：0xae7ec
 // 组件：wpa_supplicant

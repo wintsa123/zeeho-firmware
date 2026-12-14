@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _indexOrderOf、VectorImpl::insertAt 的调用。
+// 功能：实现 add：设置、写入或发送数据；调用 android::SortedVectorImpl::add、_indexOrderOf、VectorImpl::insertAt、VectorImpl::replaceAt，根据条件分支处理，返回处理结果。
 // 名称：add
 // 地址：0x1e4fe
 // 组件：libutils.so

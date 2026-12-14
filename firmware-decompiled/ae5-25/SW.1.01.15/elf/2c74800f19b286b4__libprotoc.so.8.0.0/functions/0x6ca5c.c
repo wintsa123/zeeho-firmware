@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrintFieldDescriptorsInDescriptor、SUB41 的调用。
+// 功能：实现 PrintExtensionsInDescriptor：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintExtensionsInDescriptor、std::__cxx11::string::_M_construct<char_const*>、PrintFieldDescriptorsInDescriptor、operator_delete，使用字符串 "extensions"，根据条件分支处理，返回处理结果。
 // 名称：PrintExtensionsInDescriptor
 // 地址：0x6ca5c
 // 组件：libprotoc.so.8.0.0

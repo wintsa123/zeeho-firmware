@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 945 · 未确认 446 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
+正文 945 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
 原件路径 `filesystems/spsdk/qt/lib/libQt5Xml.so.5.3.2`
 
@@ -16,13 +16,13 @@
 
 Qt 框架。以下功能依据静态注释推断。
 
-- [0x1c446](functions/0x1c446.c) 构造 QDomImplementation 对象。
-- [0x1c44c](functions/0x1c44c.c) QDomImplementation：比较两个值是否相等。
-- [0x1c458](functions/0x1c458.c) QDomImplementation：比较两个值是否不同。
+- [0x1c6a4](functions/0x1c6a4.c) 实现 nodeType：处理相关业务逻辑；调用 QDomNode::nodeType，根据条件分支处理，返回处理结果。
+- [0x1c6b2](functions/0x1c6b2.c) 实现 normalize：处理相关业务逻辑；调用 QDomNode::normalize，根据条件分支处理，返回处理结果。
+- [0x1c6fc](functions/0x1c6fc.c) 实现 isAttr：检查条件或比较数据并返回判断结果；调用 QDomNode::isAttr、FUN\_00021bf0，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x1b6f4](functions/0x1b6f4.c) → [0x1c1c8](functions/0x1c1c8.c) · [0x1c24c](functions/0x1c24c.c) → [0x1c1ec](functions/0x1c1ec.c) · [0x1c3f0](functions/0x1c3f0.c) → [0x21b96](functions/0x21b96.c) · [0x1c464](functions/0x1c464.c) → [0x21b1a](functions/0x21b1a.c) · [0x1c59c](functions/0x1c59c.c) → [0x21c22](functions/0x21c22.c)
+[0x1c6fc](functions/0x1c6fc.c) → [0x21bf0](functions/0x21bf0.c) · [0x1b6f4](functions/0x1b6f4.c) → [0x1c1c8](functions/0x1c1c8.c) · [0x1c24c](functions/0x1c24c.c) → [0x1c1ec](functions/0x1c1ec.c) · [0x1c3f0](functions/0x1c3f0.c) → [0x21b96](functions/0x21b96.c) · [0x1c464](functions/0x1c464.c) → [0x21b1a](functions/0x21b1a.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

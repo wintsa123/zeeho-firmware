@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_register、subsys_register_part_0 的调用。
+// 功能：注册系统级子系统：以系统总线为父注册总线，并把子系统根设备挂到 systems 父设备下。
 // 名称：subsys_system_register
 // 地址：0xc058506c
 // 组件：Linux

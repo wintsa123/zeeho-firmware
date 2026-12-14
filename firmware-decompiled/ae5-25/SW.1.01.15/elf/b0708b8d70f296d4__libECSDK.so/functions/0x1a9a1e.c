@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_ldivmod、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a1ea8、FUN_001a1ef0、__aeabi_ldivmod、SBORROW4、FUN_001a9198，使用字符串 "Too old connection (%ld seconds), disconnect …"，并访问全局量 LAB_001a9a40，根据条件分支处理。
 // 名称：FUN_001a9a1e
 // 地址：0x1a9a1e
 // 组件：libECSDK.so

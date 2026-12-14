@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_calloc、memcpy 的调用。
+// 功能：实现 mbedtls_mpi_grow：处理相关业务逻辑；调用 mbedtls_calloc、memcpy、mbedtls_platform_zeroize、mbedtls_free，操作全局量 LAB_0002f6c6，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_mpi_grow
 // 地址：0x2f6b8
 // 组件：libaiot.so

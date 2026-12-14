@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_to_xml、plist_to_bin 的调用。
+// 功能：实现 plist_write_to_filename：设置、写入或发送数据；调用 plist_to_xml、plist_to_bin、buffer_write_to_filename、free，根据条件分支处理，返回处理结果。
 // 名称：plist_write_to_filename
 // 地址：0x18ffc
 // 组件：libimobiledevice.so

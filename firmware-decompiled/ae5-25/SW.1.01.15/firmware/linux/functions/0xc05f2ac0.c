@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在 policy 频率表中查找给定频率的索引，找不到返回 -EINVAL，无频率表返回 -ENOENT。
 // 名称：cpufreq_frequency_table_get_index
 // 地址：0xc05f2ac0
 // 组件：Linux

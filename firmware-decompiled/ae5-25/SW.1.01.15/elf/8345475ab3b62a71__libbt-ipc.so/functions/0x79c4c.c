@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libMessageCancel、csr8x11_dsp_manager_run 的调用。
+// 功能：停止 CSR8x11 DSP 管理器：取消 0x79d05 定时器，若状态为 0x17 则转 0x18 并运行状态机，否则设置停止标志。
 // 名称：csr8x11_dsp_manager_stop
 // 地址：0x79c4c
 // 组件：libbt-ipc.so

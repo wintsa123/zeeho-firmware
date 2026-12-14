@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashCreate 的调用。
+// 功能：实现 xmlSchemaInitTypes：初始化、分配或创建对象并建立所需关联；调用 xmlHashCreate、FUN_00089fe8、FUN_00089f2c、FUN_00089cfc，使用字符串 "anyType"，并访问全局量 DAT_000d7b18，根据条件分支处理。
 // 名称：xmlSchemaInitTypes
 // 地址：0x8a0c4
 // 组件：libxml2.so.2.7.8

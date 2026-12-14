@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapNodeBase::previousNode、ResultIteratorBase::ResultIteratorBase 的调用。
+// 功能：实现 resultAt：处理相关业务逻辑；调用 QtPrivate::ResultStoreBase::resultAt、QMapNodeBase::previousNode、ResultIteratorBase::ResultIteratorBase，操作全局量 LAB_414dcd26、LAB_414dcd32，根据条件分支处理，包含循环遍历。
 // 名称：resultAt
 // 地址：0x414dcd14
 // 组件：libQt5Core.so.5.3.2

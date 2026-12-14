@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、_M_cache 的调用。
+// 功能：实现 _M_extract<false>：查询、读取或获取所需数据；调用 std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::_M_extract<false>、std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>:: _M_extract<false>、use_facet<std::ctype<wchar_t>>、locale::id::_M_id、operato…
 // 名称：_M_extract<false>
 // 地址：0x24dd60
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 avfilter_mul_matrix：处理相关业务逻辑；读写参数对象字段。
 // 名称：avfilter_mul_matrix
 // 地址：0x43700
 // 组件：libavfilter.so.5.2.103

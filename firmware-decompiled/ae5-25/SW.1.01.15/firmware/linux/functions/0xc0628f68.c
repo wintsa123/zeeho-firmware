@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_tstamp_tx、skb_copy_bits 的调用。
+// 功能：dev_queue_xmit 的加速发送变体：接收 skb 与 accel_priv 参数，反编译体呈现与 __dev_queue_xmit 相同的选队、qdisc、校验与驱动发送主流程。
 // 名称：dev_queue_xmit_accel
 // 地址：0xc0628f68
 // 组件：Linux

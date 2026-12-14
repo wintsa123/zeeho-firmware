@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、coprocessor_moveto 的调用。
+// 功能：D-cache 清理汇编片段 skip：跳过非目标层级，达到 max_level 后恢复 CSSELR 并执行屏障
 // 名称：skip
 // 地址：0xc04148b2
 // 组件：Linux

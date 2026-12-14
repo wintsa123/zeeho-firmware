@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init_copy、aws_byte_buf_append_null_terminator 的调用。
+// 功能：IMDS IAM 配置文件响应回调：把响应体解析为 JSON 并调用 FUN_0040a178 填充结果，回调后销毁 JSON 与缓冲。
 // 名称：FUN_0040a488
 // 地址：0x40a488
 // 组件：libaws-cpp-sdk-core.so

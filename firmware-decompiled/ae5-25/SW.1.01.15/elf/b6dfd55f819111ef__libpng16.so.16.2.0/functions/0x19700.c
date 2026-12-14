@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00019274、FUN_00016d46、png_error、encoding，使用字符串 "unexpected encoding (internal error)"，并访问全局量 DAT_00028724，按多分支选择处理路径。
 // 名称：FUN_00019700
 // 地址：0x19700
 // 组件：libpng16.so.16.2.0

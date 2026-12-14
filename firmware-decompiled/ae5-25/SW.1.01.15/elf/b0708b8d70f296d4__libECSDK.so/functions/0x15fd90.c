@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、mDNS_StopQuery_internal 的调用。
+// 功能：实现 mDNS_StopQueryWithRemoves：查询、读取或获取所需数据；调用 mDNS_Lock_、mDNS_StopQuery_internal、DomainNameHashValue、CacheGroupForName、DNSTypeName，使用字符串 "mDNS_StopQueryWithRemoves"，并访问全局量 LAB_0015fe3c，根据条件分支处理。
 // 名称：mDNS_StopQueryWithRemoves
 // 地址：0x15fd90
 // 组件：libECSDK.so

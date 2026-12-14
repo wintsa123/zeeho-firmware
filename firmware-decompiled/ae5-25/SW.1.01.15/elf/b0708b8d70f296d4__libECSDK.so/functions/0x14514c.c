@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECContext::getConfig、ECContext::getCarDescription 的调用。
+// 功能：实现 publishMdns：设置、写入或发送数据；调用 CarbitECSDK::WifiManager::publishMdns、ECContext::getConfig、__gnu_cxx::__to_xstring<std::__cxx11::string,char>、operator_delete、ECContext::getCarDescription，使用字符串 "%u"，并访问全局量 DAT_00000010，根据条件分支处理。
 // 名称：publishMdns
 // 地址：0x14514c
 // 组件：libECSDK.so

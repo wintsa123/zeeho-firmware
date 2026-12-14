@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备端口号 dev_port：注册状态检查通过后以 %d 输出该 16 位字段，否则返回 -EINVAL。
 // 名称：dev_port_show
 // 地址：0xc063afd4
 // 组件：Linux

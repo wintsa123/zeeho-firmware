@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：遍历通用分配池的每个 chunk：持锁依次调用回调 fn(chunk, data)，遍历结束后解锁；chunks 链表为空时直接返回。
 // 名称：gen_pool_for_each_chunk
 // 地址：0xc054010c
 // 组件：Linux

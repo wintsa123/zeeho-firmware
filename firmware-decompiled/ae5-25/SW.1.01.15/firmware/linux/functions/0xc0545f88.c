@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ida_simple_remove、kfree 的调用。
+// 功能：释放 GPIO 设备结构：从全局 gpio_chip 链表摘除节点，调用 ida_simple_remove(0xc0848114, 分配的 ID) 释放编号，依次 kfree 名称串、gpio_desc 数组与芯片私有结构本身。
 // 名称：gpiodevice_release
 // 地址：0xc0545f88
 // 组件：Linux

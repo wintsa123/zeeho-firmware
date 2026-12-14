@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 harfbuzzFace、qHBLoadFace 的调用。
+// 功能：实现 harfbuzzFont：处理相关业务逻辑；调用 QFontEngine::harfbuzzFont、harfbuzzFace、qHBLoadFace、free、malloc，操作全局量 PTR_FUN_41b0d754_1_41becff8，根据条件分支处理，读写参数对象字段。
 // 名称：harfbuzzFont
 // 地址：0x41b0d8e8
 // 组件：libQt5Gui.so.5.3.2

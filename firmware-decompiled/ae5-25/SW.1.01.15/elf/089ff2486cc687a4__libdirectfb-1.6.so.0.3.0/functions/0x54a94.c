@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_reactor_dispatch、dfb_colorhash_invalidate 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 fusion_reactor_dispatch、dfb_colorhash_invalidate、fusion_shfree、CorePalette_Deinit_Dispatch、fusion_object_destroy，操作全局量 DAT_000bddb4，读写参数对象字段。
 // 名称：FUN_00054a94
 // 地址：0x54a94
 // 组件：libdirectfb-1.6.so.0.3.0

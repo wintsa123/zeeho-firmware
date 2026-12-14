@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、getauxval 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e6d48、FUN_000e1310、FUN_000ed6e4、capacity、LZCOUNT，使用字符串 "/proc/%d/task/%d/status"，并访问全局量 DAT_00187970，根据条件分支处理。
 // 名称：FUN_000e3dcc
 // 地址：0xe3dcc
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrSchedMessageGet 的调用。
+// 功能：实现 CsrBtSdDeinit：清理、释放相关资源或注销对象；调用 CsrMessageQueuePop、CsrSchedMessageGet、CsrPmemFree、CsrBtUtilSdcRfcDeinit、CsrCmnListDeinit，使用字符串 "Unknown PRIM In deinit"，并访问全局量 LAB_0018fdee，根据条件分支处理。
 // 名称：CsrBtSdDeinit
 // 地址：0x18fd0c
 // 组件：libGbtsTask.so

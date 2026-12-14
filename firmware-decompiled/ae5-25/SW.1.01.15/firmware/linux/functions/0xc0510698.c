@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_spawn_tfm2、crypto_get_default_null_skcipher 的调用。
+// 功能：ESN 初始化 tfm：由两个 spawn 派生 ahash 与 skcipher 变换对象，获取默认 null skcipher 并填充 tfm 上下文与请求大小，失败路径销毁已创建的 tfm。
 // 名称：crypto_authenc_esn_init_tfm
 // 地址：0xc0510698
 // 组件：Linux

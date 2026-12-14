@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_partial_swap_usage、SBORROW4 的调用。
+// 功能：统计 shmem inode 使用的 swap 页总数。
 // 名称：shmem_swap_usage
 // 地址：0xc0473870
 // 组件：Linux

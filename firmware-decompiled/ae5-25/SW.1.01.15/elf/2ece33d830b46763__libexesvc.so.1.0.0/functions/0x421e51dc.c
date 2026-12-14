@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出整数：写入内部 QTextStream 后调用 maybeSpace 补分隔空格。
 // 名称：operator<<
 // 地址：0x421e51dc
 // 组件：libexesvc.so.1.0.0

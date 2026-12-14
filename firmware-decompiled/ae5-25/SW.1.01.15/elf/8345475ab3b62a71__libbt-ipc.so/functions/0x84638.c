@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_available_write、WebRtcAec_MoveFarReadPtr 的调用。
+// 功能：将远端参考帧分区并变换到频域：按 0x208 长度分块、执行窗函数与 128 点实数变换，写入远端谱环形缓冲。
 // 名称：WebRtcAec_BufferFarendPartition
 // 地址：0x84638
 // 组件：libbt-ipc.so

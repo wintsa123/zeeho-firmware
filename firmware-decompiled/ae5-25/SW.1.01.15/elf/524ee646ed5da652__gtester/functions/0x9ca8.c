@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_io_channel_read_chars、g_test_log_buffer_push 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_io_channel_read_chars、g_test_log_buffer_push、g_test_log_buffer_pop、FUN_0000981c、g_test_log_msg_free，操作全局量 DAT_0001525c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00009ca8
 // 地址：0x9ca8
 // 组件：gtester

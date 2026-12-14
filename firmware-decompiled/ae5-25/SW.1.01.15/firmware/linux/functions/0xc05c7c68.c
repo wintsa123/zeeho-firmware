@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_warn、claimintf 的调用。
+// 功能：usbfs 访问接口前确认占用：设备已注销返回 -ENODEV，接口未被声称时打印警告并自动调用 claimintf。
 // 名称：checkintf
 // 地址：0xc05c7c68
 // 组件：Linux

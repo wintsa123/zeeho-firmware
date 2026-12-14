@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_ASN1_SEQUENCE_ANY、sk_num 的调用。
+// 功能：实现 d2i_AutoPrivateKey：处理相关业务逻辑；调用 d2i_ASN1_SEQUENCE_ANY、sk_num、d2i_PKCS8_PRIV_KEY_INFO、sk_pop_free、ERR_put_error，使用字符串 "d2i_pr.c"，根据条件分支处理，返回处理结果。
 // 名称：d2i_AutoPrivateKey
 // 地址：0x1d96f0
 // 组件：libECSDK.so

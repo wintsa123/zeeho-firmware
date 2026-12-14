@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：等待 host 错误处理结束：在 recovering 状态时睡眠等待，host 删除/离线时返回 -ENODEV，否则返回可继续状态。
 // 名称：scsi_block_when_processing_errors
 // 地址：0xc0596d3c
 // 组件：Linux

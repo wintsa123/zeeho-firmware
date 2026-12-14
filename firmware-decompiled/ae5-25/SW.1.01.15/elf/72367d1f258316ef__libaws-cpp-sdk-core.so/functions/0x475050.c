@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从 stuffer 读取私钥 PEM 并绑定到证书链对象
 // 名称：FUN_00475050
 // 地址：0x475050
 // 组件：libaws-cpp-sdk-core.so

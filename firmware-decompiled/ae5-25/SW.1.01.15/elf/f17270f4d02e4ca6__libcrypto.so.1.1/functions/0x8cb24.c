@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_odd、ERR_put_error 的调用。
+// 功能：实现 BN_mod_exp_mont_consttime：处理相关业务逻辑；调用 BN_is_odd、ERR_put_error、BN_abs_is_word、BN_set_word、BN_CTX_start，使用字符串 "crypto/bn/bn_exp.c"，并访问全局量 LAB_0008cd20，根据条件分支处理。
 // 名称：BN_mod_exp_mont_consttime
 // 地址：0x8cb24
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_future_error、DataMemoryBarrier 的调用。
+// 功能：设置 future 结果：用 call_once 原子执行用户提供的 setter（std::function<unique_ptr<Result>()>），保存结果指针并置位就绪标志。
 // 名称：_M_set_result
 // 地址：0x3fb4c0
 // 组件：libaws-cpp-sdk-core.so

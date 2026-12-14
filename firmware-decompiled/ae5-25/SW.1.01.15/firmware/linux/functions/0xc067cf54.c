@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtm_to_fib_config_constprop_0、fib_table_delete 的调用。
+// 功能：处理RTM_DELROUTE：调用rtm_to_fib_config解析请求后，定位fib表并fib_table_delete删除对应路由。
 // 名称：inet_rtm_delroute
 // 地址：0xc067cf54
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、trie_retrieve 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fwrite、FUN_000111f4、trie_retrieve、fprintf、printf，使用字符串 "query: No key specified. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00011244
 // 地址：0x11244
 // 组件：trietool-0.2

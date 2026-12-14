@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap、unique_ptr 的调用。
+// 功能：执行 future 的 setter：从传入函数类型擦除对象中取结果，保存到状态对象并清除之前异常/置位就绪。
 // 名称：_M_do_set
 // 地址：0x3fb6e4
 // 组件：libaws-cpp-sdk-core.so

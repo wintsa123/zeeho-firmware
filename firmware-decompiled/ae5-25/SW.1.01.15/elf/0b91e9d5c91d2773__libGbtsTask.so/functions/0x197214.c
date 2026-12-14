@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmFreeDownstreamMessageContents、CsrPmemFree 的调用。
+// 功能：实现 CsrBtCmCallbackDelete：清理、释放相关资源或注销对象；调用 CsrBtCmFreeDownstreamMessageContents、CsrPmemFree、dm_free_upstream_primitive、L2CA_FreePrimitive、rfc_free_primitive，操作全局量 LAB_001972c0，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtCmCallbackDelete
 // 地址：0x197214
 // 组件：libGbtsTask.so

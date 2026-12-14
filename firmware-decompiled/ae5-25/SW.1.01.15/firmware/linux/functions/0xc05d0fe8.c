@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mmiocpy 的调用。
+// 功能：configfs 写接口组 compatible ID：去除换行、限制 8 字节，持锁复制到 interface_group 起始处字段。
 // 名称：interf_grp_compatible_id_store
 // 地址：0xc05d0fe8
 // 组件：Linux

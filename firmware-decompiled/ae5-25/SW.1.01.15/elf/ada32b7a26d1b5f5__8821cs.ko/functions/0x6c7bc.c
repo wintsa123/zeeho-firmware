@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sdio_init 的调用。
+// 功能：实现 rtw_resume_process_normal：解析输入并执行相应处理流程；调用 printk、s、sdio_init、ATOMIC_SET、rtw_hal_disable_interrupt，使用字符串 "%s%sRTW: ==> %s(%s) entry.... "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_resume_process_normal
 // 地址：0x6c7bc
 // 组件：8821cs.ko

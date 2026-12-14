@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fget_raw、css_tryget_online_from_dir 的调用。
+// 功能：通过文件描述符获取 cgroup：fget_raw 取 struct file，css_tryget_online_from_dir 取默认子系统的在线 css，确认 cgroup 未死亡后返回并释放 fd，失败返回错误指针。
 // 名称：cgroup_get_from_fd
 // 地址：0xc045b27c
 // 组件：Linux

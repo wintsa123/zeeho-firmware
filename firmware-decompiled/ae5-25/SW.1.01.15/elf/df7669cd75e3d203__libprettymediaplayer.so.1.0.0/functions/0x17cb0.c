@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qstrcmp 的调用。
+// 功能：实现 requestControl：处理相关业务逻辑；调用 QFunnyPlayerService::requestControl、qstrcmp，使用字符串 "org.qt-project.qt.mediaplayercontrol/5.0"，根据条件分支处理，返回处理结果。
 // 名称：requestControl
 // 地址：0x17cb0
 // 组件：libprettymediaplayer.so.1.0.0

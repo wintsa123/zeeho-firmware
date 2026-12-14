@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiod_get_index 的调用。
+// 功能：以索引 0 调用 gpiod_get_index 获取可选 GPIO，-ENOENT 时转为 NULL。
 // 名称：gpiod_get_optional
 // 地址：0xc0547e44
 // 组件：Linux

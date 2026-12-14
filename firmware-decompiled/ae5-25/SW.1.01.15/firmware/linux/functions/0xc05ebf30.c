@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、idr_find_slowpath 的调用。
+// 功能：注销 I2C 适配器：按 IDR 反查确认适配器对象一致后，通知总线驱动移除，遍历并注销适配器下的客户端设备与子设备，清理 class 兼容链接、释放 IDR 槽位并唤醒等待队列。
 // 名称：i2c_del_adapter
 // 地址：0xc05ebf30
 // 组件：Linux

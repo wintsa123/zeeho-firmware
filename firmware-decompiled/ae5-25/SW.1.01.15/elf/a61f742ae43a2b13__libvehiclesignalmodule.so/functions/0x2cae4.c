@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002cad6。
+// 功能：返回 std::vector<unsigned char> 第 param_2 个元素的地址，供 QSequentialIterableImpl::at 回调使用。
 // 名称：atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>
 // 地址：0x2cae4
 // 组件：libvehiclesignalmodule.so

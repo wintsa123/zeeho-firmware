@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：X.509 证书验证器：比较单个 SAN 条目与期望主机名；先检查 param_1、param_2、param_3 是否为空；把结果写入输出参数 *param_2、*param_3；主要调用 block、ASN1_STRING_data、ASN1_STRING_length、strlen；失败返回 -1。
 // 名称：FUN_004ec738
 // 地址：0x4ec738
 // 组件：libaws-cpp-sdk-core.so

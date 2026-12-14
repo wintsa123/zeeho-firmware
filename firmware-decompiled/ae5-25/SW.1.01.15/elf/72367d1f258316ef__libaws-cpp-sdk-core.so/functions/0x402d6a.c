@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_io_library_init、aws_register_error_info 的调用。
+// 功能：初始化 AWS event stream 库：初始化 IO 库并注册错误信息、日志主题描述。
 // 名称：aws_event_stream_library_init
 // 地址：0x402d6a
 // 组件：libaws-cpp-sdk-core.so

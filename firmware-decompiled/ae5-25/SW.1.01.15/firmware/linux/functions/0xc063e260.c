@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：多队列 qdisc 选择发送队列：按 skb->queue_mapping（减 1）映射到设备对应 tx_queue；索引越界时返回首个 tx_queue，映射为 0 时也回退到首队列。
 // 名称：mq_select_queue
 // 地址：0xc063e260
 // 组件：Linux

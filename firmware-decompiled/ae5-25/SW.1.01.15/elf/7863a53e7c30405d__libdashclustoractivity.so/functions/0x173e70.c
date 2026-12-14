@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SetMessageBox FCW_CloseACCmode 中可见启动定时器。
+// 功能：FCW 相关关闭 ACC 模式槽：读取并备份配置，将 uStack_24/local_24 低 16 位清零后 saveSetting 写回 setItem3（保持高半字），并启动 this+0x14 定时器。
 // 名称：FCW_CloseACCmode
 // 地址：0x173e70
 // 组件：libdashclustoractivity.so

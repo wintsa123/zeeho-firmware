@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ValidateFieldOptions、ValidateMessageOptions 的调用。
+// 功能：实现 ValidateMessageOptions：检查条件或比较数据并返回判断结果；调用 google::protobuf::DescriptorBuilder::ValidateMessageOptions、ValidateFieldOptions、ValidateEnumOptions、SBORROW4、FastInt64ToBuffer，使用字符串 "Extension numbers cannot be greater than $0."，根据条件分支处理，包含循环遍历。
 // 名称：ValidateMessageOptions
 // 地址：0x6c290
 // 组件：libprotobuf.so.8.0.0

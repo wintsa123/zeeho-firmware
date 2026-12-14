@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：导出设备 runtime PM 当前状态文字：根据 rpm_status 枚举输出 active、suspended、suspending、resuming 等或 error/unsupported。
 // 名称：rtpm_status_show
 // 地址：0xc05891e8
 // 组件：Linux

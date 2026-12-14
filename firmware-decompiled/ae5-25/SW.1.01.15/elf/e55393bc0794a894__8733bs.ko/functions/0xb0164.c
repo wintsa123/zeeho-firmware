@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Set_MSR、rtw_hal_rcr_check 的调用。
+// 功能：实现 rtl8733b_sethwreg：处理相关业务逻辑；调用 Set_MSR、rtw_hal_rcr_check、rtw_hal_rcr_clear、rtw_iface_disable_tsf_update、printk，使用字符串 "%s%sRTW: %s(%s): hw_port(%d) mode=%d "，按多分支选择处理路径，包含循环遍历。
 // 名称：rtl8733b_sethwreg
 // 地址：0xb0164
 // 组件：8733bs.ko

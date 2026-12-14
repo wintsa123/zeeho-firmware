@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_fp、ERR_put_error 的调用。
+// 功能：实现 NCONF_dump_fp：输出日志或调试信息；调用 BIO_new_fp、ERR_put_error、NCONF_dump_bio、BIO_free，使用字符串 "conf_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：NCONF_dump_fp
 // 地址：0x215d0c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、Aws::Utils::DateTime::WasParseSuccessful 的调用。
+// 功能：将请求信息序列化为调试字符串：有效时间时输出 ttl 的 GMT 表示，再输出 attempt 与可选 max 重试次数；带 ttl 时断言 attempt>1。
 // 名称：operator.cast.to.string
 // 地址：0x3ad8f0
 // 组件：libaws-cpp-sdk-core.so

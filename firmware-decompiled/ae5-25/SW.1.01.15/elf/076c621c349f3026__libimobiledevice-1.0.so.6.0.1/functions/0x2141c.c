@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 mobileactivation_activate_with_session：处理相关业务逻辑；调用 plist_new_dict、plist_new_string、plist_dict_set_item、FUN_000210b4、plist_copy，使用字符串 "HandleActivationInfoWithSessionRequest"，根据条件分支处理，返回处理结果。
 // 名称：mobileactivation_activate_with_session
 // 地址：0x2141c
 // 组件：libimobiledevice-1.0.so.6.0.1

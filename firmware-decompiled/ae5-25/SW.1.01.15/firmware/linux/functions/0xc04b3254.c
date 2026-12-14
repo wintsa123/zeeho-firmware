@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：拆除块设备 holder 链接：mutex 下遍历 holder 链表找到指定 disk 的记录并递减引用，归零时删除两条 sysfs 链接、kobject_put、从链表摘除并 kfree，记录不存在时触发 warn_slowpath
 // 名称：bd_unlink_disk_holder
 // 地址：0xc04b3254
 // 组件：Linux

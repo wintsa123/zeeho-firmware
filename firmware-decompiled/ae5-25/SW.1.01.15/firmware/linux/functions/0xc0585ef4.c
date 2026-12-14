@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0xc 处的函数指针间接调用。
+// 功能：类属性的 sysfs store 包装：取 class 的 store 回调并以 class 对象指针转发写入，缺回调返回 -EIO。
 // 名称：class_attr_store
 // 地址：0xc0585ef4
 // 组件：Linux

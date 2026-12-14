@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：运行 irq_work 链表的内部入口：对给定 llist 取出待处理工作并执行其回调；当前反编译体只剩 software_udf 桩，实际执行逻辑被内联/优化掉。
 // 名称：irq_work_run_list
 // 地址：0xc045e7f0
 // 组件：Linux

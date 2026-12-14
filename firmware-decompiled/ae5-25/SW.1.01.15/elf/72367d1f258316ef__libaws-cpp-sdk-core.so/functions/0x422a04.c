@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_table_init 的调用。
+// 功能：初始化 ALPN 字节串到 HTTP 版本的哈希表：以 5 个桶、字符串哈希/相等/销毁回调建表，失败记录错误日志并返回错误码。
 // 名称：aws_http_alpn_map_init
 // 地址：0x422a04
 // 组件：libaws-cpp-sdk-core.so

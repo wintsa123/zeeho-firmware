@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_TRUST_get_by_id、CRYPTO_malloc 的调用。
+// 功能：实现 X509_TRUST_add：设置、写入或发送数据；调用 X509_TRUST_get_by_id、CRYPTO_malloc、CRYPTO_strdup、ERR_put_error、OPENSSL_sk_new，使用字符串 "crypto/x509/x509_trs.c"，并访问全局量 LAB_0015cd92，根据条件分支处理。
 // 名称：X509_TRUST_add
 // 地址：0x15cc98
 // 组件：libcrypto.so.1.1

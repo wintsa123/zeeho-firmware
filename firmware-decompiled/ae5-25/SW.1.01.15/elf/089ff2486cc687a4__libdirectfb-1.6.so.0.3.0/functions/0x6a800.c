@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc 的调用。
+// 功能：实现 IDirectFBFont_Construct：处理相关业务逻辑；调用 direct_calloc，操作全局量 LAB_000699c0_1、LAB_0006a7d0_1，根据条件分支处理，读写参数对象字段。
 // 名称：IDirectFBFont_Construct
 // 地址：0x6a800
 // 组件：libdirectfb-1.6.so.0.3.0

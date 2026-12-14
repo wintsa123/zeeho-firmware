@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::reserve、std::__cxx11::string::_M_mutate 的调用。
+// 功能：实现 decodeString：解析输入并执行相应处理流程；调用 Json::Reader::decodeString、std::__cxx11::string::reserve、std::__cxx11::string::_M_mutate、FUN_001722a0、addError，使用字符串 "Empty escape sequence in string"，并访问全局量 LAB_00174ea0，按多分支选择处理路径。
 // 名称：decodeString
 // 地址：0x174b34
 // 组件：libECSDK.so

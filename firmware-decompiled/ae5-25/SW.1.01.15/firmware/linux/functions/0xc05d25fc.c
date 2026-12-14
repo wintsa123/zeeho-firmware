@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、check_user_usb_string 的调用。
+// 功能：创建 gadget 配置名字符串组：分配结构并校验名称字符串字符合法，初始化 config_group 后挂入 gadget 的配置字符串链表。
 // 名称：gadget_config_name_strings_make
 // 地址：0xc05d25fc
 // 组件：Linux

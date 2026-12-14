@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLNode::NoChildren 的调用。
+// 功能：判断节点是否有子节点（返回 !NoChildren()）。
 // 名称：HasChildren
 // 地址：0x393a16
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsyslog、wpa_debug_print_timestamp 的调用。
+// 功能：实现 wpa_printf：处理相关业务逻辑；调用 vsyslog、wpa_debug_print_timestamp、vfprintf、fputc、vprintf，操作全局量 DAT_00021c9f、DAT_000342d8，根据条件分支处理。
 // 名称：wpa_printf
 // 地址：0x190cc
 // 组件：libwpa_cli.so

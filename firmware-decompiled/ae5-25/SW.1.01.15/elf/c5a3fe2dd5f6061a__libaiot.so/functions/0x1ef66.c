@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_free、mbedtls_platform_zeroize 的调用。
+// 功能：实现 mbedtls_asn1_free_named_data：清理、释放相关资源或注销对象；调用 mbedtls_free、mbedtls_platform_zeroize，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_asn1_free_named_data
 // 地址：0x1ef66
 // 组件：libaiot.so

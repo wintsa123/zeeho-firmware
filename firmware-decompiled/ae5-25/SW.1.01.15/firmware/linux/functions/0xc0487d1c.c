@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap_info_get、vmalloc_to_page 的调用。
+// 功能：查询 swap entry 的真实引用计数：swap_info_get 后读 swap_map[offset]；若最高位为续计数标志，则沿后续 slot 循环累加（每级 count*63）直到结束，返回计数。
 // 名称：swp_swapcount
 // 地址：0xc0487d1c
 // 组件：Linux

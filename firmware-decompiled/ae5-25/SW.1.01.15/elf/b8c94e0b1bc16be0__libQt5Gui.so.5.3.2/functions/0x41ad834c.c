@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QElapsedTimer::elapsed、tryHandleExtendedShortcutEvent 的调用。
+// 功能：实现 tryHandleExtendedShortcutEvent：解析输入并执行相应处理流程；调用 QWindowSystemInterface::tryHandleExtendedShortcutEvent、QElapsedTimer::elapsed，返回处理结果。
 // 名称：tryHandleExtendedShortcutEvent
 // 地址：0x41ad834c
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_restart_prepare、migrate_to_reboot_cpu 的调用。
+// 功能：执行内核重启：调用准备流程与 CPU 迁移，关闭 syscore 设备，打印并 dump 日志，最终 machine_restart。
 // 名称：kernel_restart
 // 地址：0xc04312d0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、__request_module 的调用。
+// 功能：获取 xfrm 模式实现：按 family/mode 查全局表，未注册时尝试 request_module 加载 'xfrm-mode-%d-%d'。
 // 名称：xfrm_get_mode.part.0
 // 地址：0xc068f990
 // 组件：Linux

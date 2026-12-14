@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的创建路径（kthread_create_on_cpu），调用 kthread_create_on_node。
+// 功能：在指定 CPU 上创建内核线程：调用 kthread_create_on_node 按 CPU 创建并绑定，失败时回退，成功后设置好线程。
 // 名称：kthread_create_on_cpu
 // 地址：0xc042ff7c
 // 组件：Linux

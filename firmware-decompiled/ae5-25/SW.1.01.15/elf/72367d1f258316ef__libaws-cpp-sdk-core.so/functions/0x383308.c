@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、Environment::GetEnv_abi_cxx11_ 的调用。
+// 功能：Defaults::ResolveDefaultModeName 解析 defaults_mode：优先读取 AWS_DEFAULTS_MODE 环境变量，否则使用传入配置值并转小写；auto 时结合移动端标志与环境/区域推断具体模式，最终返回匹配的 defaults 模式名或回退值。
 // 名称：ResolveDefaultModeName
 // 地址：0x383308
 // 组件：libaws-cpp-sdk-core.so

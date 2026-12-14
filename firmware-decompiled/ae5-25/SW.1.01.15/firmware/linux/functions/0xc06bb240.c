@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ip6_route_output_flags 的调用。
+// 功能：IPv6 XFRM路由查找：构造flowi6后ip6_route_output_flags取dst并校验返回。
 // 名称：xfrm6_dst_lookup
 // 地址：0xc06bb240
 // 组件：Linux

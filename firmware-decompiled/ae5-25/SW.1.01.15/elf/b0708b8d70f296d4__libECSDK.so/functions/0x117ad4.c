@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、ABuffer::resize 的调用。
+// 功能：实现 recycleSendBuf：设置、写入或发送数据；调用 CarbitECSDK::PXCService::recycleSendBuf、ecLog、ABuffer::resize，使用字符串 "PXCService"，根据条件分支处理，返回处理结果。
 // 名称：recycleSendBuf
 // 地址：0x117ad4
 // 组件：libECSDK.so

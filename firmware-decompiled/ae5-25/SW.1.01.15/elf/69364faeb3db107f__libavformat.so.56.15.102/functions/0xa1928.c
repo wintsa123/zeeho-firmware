@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、VectorShiftRight 的调用。
+// 功能：实现 avformat_find_stream_info：查询、读取或获取所需数据；调用 avio_seek、VectorShiftRight、av_opt_set、strcmp、av_log，使用字符串 "skip_clear"，并访问全局量 LAB_000a1984，按多分支选择处理路径。
 // 名称：avformat_find_stream_info
 // 地址：0xa1928
 // 组件：libavformat.so.56.15.102

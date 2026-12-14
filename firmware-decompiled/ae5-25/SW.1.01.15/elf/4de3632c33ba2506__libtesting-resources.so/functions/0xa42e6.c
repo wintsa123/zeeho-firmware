@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regexec 的调用。
+// 功能：RE::PartialMatch：若正则有效则用 regexec 做子串匹配。
 // 名称：PartialMatch
 // 地址：0xa42e6
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_fatal_assert 的调用。
+// 功能：增加连接管理器外部引用计数：加锁断言外部引用计数非零后加一，再解锁。
 // 名称：aws_http_connection_manager_acquire
 // 地址：0x426b0c
 // 组件：libaws-cpp-sdk-core.so

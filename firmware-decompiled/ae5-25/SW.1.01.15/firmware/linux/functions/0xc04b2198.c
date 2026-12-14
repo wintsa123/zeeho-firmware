@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 create_page_buffers、LZCOUNT 的调用。
+// 功能：块文件系统整页读：为页创建 buffer_head 并计算块号范围，对未 uptodate 的块加锁后发起异步读，已 uptodate 的块直接完成，必要时 flush_dcache_page
 // 名称：block_read_full_page
 // 地址：0xc04b2198
 // 组件：Linux

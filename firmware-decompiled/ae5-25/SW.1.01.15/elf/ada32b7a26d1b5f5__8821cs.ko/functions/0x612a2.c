@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_odm_adaptivity_ver_msg、rtw_odm_adaptivity_en_msg 的调用。
+// 功能：实现 rtw_odm_adaptivity_config_msg：处理相关业务逻辑；调用 rtw_odm_adaptivity_ver_msg、rtw_odm_adaptivity_en_msg、rtw_odm_adaptivity_mode_msg。
 // 名称：rtw_odm_adaptivity_config_msg
 // 地址：0x612a2
 // 组件：8821cs.ko

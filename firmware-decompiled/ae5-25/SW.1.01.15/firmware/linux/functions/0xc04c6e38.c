@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_alloc_inum、rb_insert_color 的调用。
+// 功能：注册 proc_dir_entry：先 proc_alloc_inum 分配 inode 号，设置 pde->parent（+0x28）；将 pde 作为新节点按名字长度与 memcmp 插入父目录的子项红黑树（+0x2c），节点位置为 pde+0x30；名字重复时 warn_slowpath_fmt("proc_dir_entry '%s/%s' already registered")，关中断 ida_remove 回收号并返回 -EEXIST（-0x11）。
 // 名称：proc_register
 // 地址：0xc04c6e38
 // 组件：Linux

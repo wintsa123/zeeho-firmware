@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_qdisc_get_by_parent 的调用。
+// 功能：实现 rtnl_class_leaf_qdisc：处理相关业务逻辑；调用 rtnl_qdisc_get_by_parent，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtnl_class_leaf_qdisc
 // 地址：0x29458
 // 组件：libnl-route-3.so.200.26.0

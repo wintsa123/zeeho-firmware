@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 L2CA_FreeConfigPtrs、CsrPmemFree 的调用。
+// 功能：实现 L2CAUTO_Free：清理、释放相关资源或注销对象；调用 L2CA_FreeConfigPtrs、CsrPmemFree、__stack_chk_fail，操作全局量 LAB_0027081e、LAB_00270876，根据条件分支处理，包含循环遍历。
 // 名称：L2CAUTO_Free
 // 地址：0x2707dc
 // 组件：libGbtsTask.so

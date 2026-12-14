@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：切换任务的命名空间代理：在 RCU 保护下将 task->nsproxy 指向新结构，并调用 free_nsproxy 释放旧结构引用。
 // 名称：switch_task_namespaces
 // 地址：0xc0430500
 // 组件：Linux

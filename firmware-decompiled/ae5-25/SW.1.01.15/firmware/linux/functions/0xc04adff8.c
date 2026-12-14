@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iterate_supers、iterate_bdevs 的调用。
+// 功能：紧急同步工作函数：通过 iterate_supers 两次遍历执行 sync_inodes_one_sb 与 sync_fs_one_sb 同步各文件系统，再用 iterate_bdevs 对块设备执行 __sync_blockdev(两轮)，打印字符串 "Emergency Sync complete"，最后 kfree 释放工作参数。
 // 名称：do_sync_work
 // 地址：0xc04adff8
 // 组件：Linux

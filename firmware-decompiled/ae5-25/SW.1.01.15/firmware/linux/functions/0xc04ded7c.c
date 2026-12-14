@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的复制路径（fuse_copy_fill），调用 fuse_copy_finish、iov_iter_get_pages、software_udf。
+// 功能：为 fuse 拷贝准备下一页源数据：结束上一段拷贝后，从 iov_iter 获取用户页或分配新页并记录到拷贝状态，推进迭代器。
 // 名称：fuse_copy_fill
 // 地址：0xc04ded7c
 // 组件：Linux

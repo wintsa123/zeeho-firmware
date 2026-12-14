@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_xmit_probe_skb 的调用。
+// 功能：发送 TCP 窗口探测：仅在 ESTABLISHED 状态把 snd_wl1 回退一个序号，再调用 tcp_xmit_probe_skb 发出零窗口探测报文。
 // 名称：tcp_send_window_probe
 // 地址：0xc066a354
 // 组件：Linux

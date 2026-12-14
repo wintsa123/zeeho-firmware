@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtol 的调用。
+// 功能：vidmem debugfs 写回调：用 simple_strtol 解析用户提供的进程号并保存到全局 DAT_c08496f8，返回写入长度。
 // 名称：vidmem_write
 // 地址：0xc056eb44
 // 组件：Linux

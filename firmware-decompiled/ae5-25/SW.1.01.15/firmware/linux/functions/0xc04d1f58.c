@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、ida_remove 的调用。
+// 功能：释放 pty 对应的 devpts 索引：加锁调用 ida_remove 删除序号。
 // 名称：devpts_kill_index
 // 地址：0xc04d1f58
 // 组件：Linux

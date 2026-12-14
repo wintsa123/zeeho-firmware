@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorFloatToSignedFixed、QMessageLogger::debug 的调用。
+// 功能：TcCalibrationCalc::GetNewCal：把 6 个浮点校准值转为 16.16 定点并大端写入输出缓冲区，逐项打印日志后返回缓冲区指针。
 // 名称：GetNewCal
 // 地址：0x81a80
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x57c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846、timeout、FUN_000548e4、u，使用字符串 "Client discoverability remain-awake completed"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00057308
 // 地址：0x57308
 // 组件：wpa_supplicant

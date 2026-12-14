@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 获取扩展按 ID；入参 param_1、param_2，并写入 p1+0x218 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_client_hello_get_session_id_length
 // 地址：0x5308d0
 // 组件：libaws-cpp-sdk-core.so

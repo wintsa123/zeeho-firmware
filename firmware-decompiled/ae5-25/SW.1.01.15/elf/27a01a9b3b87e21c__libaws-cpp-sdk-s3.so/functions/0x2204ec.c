@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetNameForSessionMode[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::Model::SessionModeMapper::GetNameForSessionMode_abi_cxx11_、allocator、std::__cxx11::string::string、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::RetrieveOverflow_abi_cxx11_，…
 // 名称：GetNameForSessionMode[abi:cxx11]
 // 地址：0x2204ec
 // 组件：libaws-cpp-sdk-s3.so

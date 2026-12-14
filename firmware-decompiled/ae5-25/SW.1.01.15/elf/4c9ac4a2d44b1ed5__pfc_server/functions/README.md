@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 38 · 未确认 2 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 38 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x1108c → 0x11156 → 0x11170 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1108c → 0x10d90 → 0x111a4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -42,7 +42,7 @@
 | [0x10d6c](0x10d6c.c) | `<EXTERNAL>::android::ProcessState::self` | 通过过程链接表转发对 android::ProcessState::self 的调用。 | 已注释 | — |
 | [0x10d78](0x10d78.c) | `<EXTERNAL>::operator.delete` | 通过过程链接表转发对 operator.delete 的调用。 | 已注释 | — |
 | [0x10d84](0x10d84.c) | `<EXTERNAL>::operator.new` | 通过过程链接表转发对 operator.new 的调用。 | 已注释 | — |
-| [0x10d90](0x10d90.c) | `FUN_00010d90` | 功能未能确认；可见对 IPC\_CMA\_Initialize、IPC\_RegFunc 的调用。 | 待确认 | — |
+| [0x10d90](0x10d90.c) | `FUN_00010d90` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 IPC\_CMA\_Initialize、IPC\_RegFunc、pthread\_create、\_\_android\_log\_print、perror，使用字符串 "PfcDispServer"，并访问全局量 LAB\_0001114c\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1108c](0x1108c.c) | `entry` | 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。 | 已注释 | — |
 | [0x110bc](0x110bc.c) | `FUN_000110bc` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x110e0](0x110e0.c) | `FUN_000110e0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -52,5 +52,5 @@
 | [0x11156](0x11156.c) | `android::sp<android::IServiceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x11170](0x11170.c) | `android::sp<android::IBinder>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1118a](0x1118a.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x111a4](0x111a4.c) | `FUN_000111a4` | 功能未能确认；可见对 \_DT\_INIT 的调用。 | 待确认 | — |
+| [0x111a4](0x111a4.c) | `FUN_000111a4` | 内部函数：作为内部辅助例程执行数据处理；调用 \_DT\_INIT，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x111e8](0x111e8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存、复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrPmemAlloc、memset、memcpy、memcmp、__stack_chk_fail，操作全局量 LAB_002e272c、LAB_002e274e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_002e26a0
 // 地址：0x2e26a0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：RCU 安全版 hlist 起始节点定位：从 head->first 按 64 位 pos 步进节点，越界返回 NULL（遍历期间由调用者持 RCU 读锁）
 // 名称：seq_hlist_start_rcu
 // 地址：0xc04a7e44
 // 组件：Linux

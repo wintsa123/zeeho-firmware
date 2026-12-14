@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、blocking_notifier_chain_unregister 的调用。
+// 功能：注销设备 PM QoS blocking notifier 回调。
 // 名称：dev_pm_qos_remove_notifier
 // 地址：0xc0589a8c
 // 组件：Linux

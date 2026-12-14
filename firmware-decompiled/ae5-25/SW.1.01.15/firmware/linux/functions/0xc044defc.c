@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、hrtimer_try_to_cancel 的调用。
+// 功能：尝试取消 alarmtimer：关中断并从 timerqueue 摘除，再调用 hrtimer_try_to_cancel 取消底层定时器，返回取消尝试结果。
 // 名称：alarm_try_to_cancel
 // 地址：0xc044defc
 // 组件：Linux

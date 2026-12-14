@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：音量设置页刷新：读取当前通话音量并刷新列表项显示与选中行。
 // 名称：ReInit
 // 地址：0x140c68
 // 组件：libdashclustoractivity.so

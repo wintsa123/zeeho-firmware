@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_layer_alloc、warn_slowpath_null 的调用。
+// 功能：为 IDR 查找或扩展空闲槽位，必要时分配并挂接多层节点
 // 名称：idr_get_empty_slot
 // 地址：0xc052f0b0
 // 组件：Linux

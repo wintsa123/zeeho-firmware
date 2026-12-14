@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：实现 s2n_recv：用连接偏移 +0xc75 的重入标志防止并发调用，调用 FUN_004cb928 接收、FUN_00536ee0 记录结果并在成功后用 FUN_004a61f8 收尾；非空重入或错误返回 -1。
 // 名称：s2n_recv
 // 地址：0x4cbf8c
 // 组件：libaws-cpp-sdk-core.so

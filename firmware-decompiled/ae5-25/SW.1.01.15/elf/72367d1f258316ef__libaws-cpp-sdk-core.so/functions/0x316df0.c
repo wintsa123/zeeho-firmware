@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::mutex::lock。
+// 功能：在平台线程支持检查通过时对互斥量执行 pthread_mutex_lock，否则直接返回 0
 // 名称：FUN_00316df0
 // 地址：0x316df0
 // 组件：libaws-cpp-sdk-core.so

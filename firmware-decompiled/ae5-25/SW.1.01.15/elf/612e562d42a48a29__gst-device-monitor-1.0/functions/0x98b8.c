@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_device_get_caps、gst_caps_get_size 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst_device_get_caps、gst_caps_get_size、gst_device_get_display_name、gst_device_get_device_class、gst_device_get_properties，使用字符串 " Device found: "，并访问全局量 DAT_0000a178，根据条件分支处理。
 // 名称：FUN_000098b8
 // 地址：0x98b8
 // 组件：gst-device-monitor-1.0

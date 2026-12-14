@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、warn_slowpath_null 的调用。
+// 功能：初始化 scatterlist 映射迭代器：设置 sg、剩余长度与访问方向
 // 名称：sg_miter_start
 // 地址：0xc0537ea8
 // 组件：Linux

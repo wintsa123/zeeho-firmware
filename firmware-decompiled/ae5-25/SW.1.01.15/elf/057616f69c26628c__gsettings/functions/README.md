@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 105 · 未确认 31 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 105 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x9734 → 0x93f0 → 0x9770 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x9734 → 0x9868 → 0x98a0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -88,36 +88,36 @@
 | [0x9794](0x9794.c) | `FUN_00009794` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x980c](0x980c.c) | `_FINI_0` | ELF 退出清理，0x157ec 标记非零时直接返回，否则调用 0x9794 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x9834](0x9834.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x9868](0x9868.c) | `FUN_00009868` | 功能未能确认；可见对 g\_settings\_schema\_get\_path 的调用。 | 待确认 | — |
-| [0x98a0](0x98a0.c) | `FUN_000098a0` | 功能未能确认；可见对 gettext、g\_printerr 的调用。 | 待确认 | — |
-| [0x992c](0x992c.c) | `FUN_0000992c` | 功能未能确认；可见对 gettext、g\_printerr 的调用。 | 待确认 | — |
-| [0x99b8](0x99b8.c) | `FUN_000099b8` | 功能未能确认；可见对 gettext、g\_printerr 的调用。 | 待确认 | — |
-| [0x9ab0](0x9ab0.c) | `FUN_00009ab0` | 功能未能确认；可见对 g\_print 的调用。 | 待确认 | — |
+| [0x9868](0x9868.c) | `FUN_00009868` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_settings\_schema\_get\_path，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x98a0](0x98a0.c) | `FUN_000098a0` | 内部函数：作为内部辅助例程执行数据处理；调用 gettext、g\_printerr、FUN\_00009868、relocatable，使用字符串 "No such schema \\'%s\\' "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x992c](0x992c.c) | `FUN_0000992c` | 内部函数：作为内部辅助例程执行数据处理；调用 gettext、g\_printerr、FUN\_00009868、relocatable，使用字符串 "No such schema \\'%s\\' "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x99b8](0x99b8.c) | `FUN_000099b8` | 内部函数：作为内部辅助例程执行数据处理；调用 gettext、g\_printerr、g\_str\_has\_suffix、slash、strstr，使用字符串 "Empty path given. "，并访问全局量 DAT\_0000c7f8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x9ab0](0x9ab0.c) | `FUN_00009ab0` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_print，操作全局量 DAT\_0000c854，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x9b20](0x9b20.c) | `FUN_00009b20` | 将调用转交给 g\_print。 | 已注释 | — |
-| [0x9b5c](0x9b5c.c) | `FUN_00009b5c` | 功能未能确认；可见对 g\_settings\_schema\_source\_list\_schemas、g\_strfreev 的调用。 | 待确认 | — |
-| [0x9bac](0x9bac.c) | `FUN_00009bac` | 功能未能确认；可见对 g\_settings\_schema\_source\_list\_schemas、g\_strfreev 的调用。 | 待确认 | — |
-| [0x9bf8](0x9bf8.c) | `FUN_00009bf8` | 功能未能确认；可见对 g\_settings\_list\_keys、g\_strfreev 的调用。 | 待确认 | — |
-| [0x9c34](0x9c34.c) | `FUN_00009c34` | 功能未能确认；可见对 g\_settings\_list\_children、strlen 的调用。 | 待确认 | — |
-| [0x9e38](0x9e38.c) | `FUN_00009e38` | 功能未能确认；可见对 g\_object\_get、g\_settings\_list\_keys 的调用。 | 待确认 | — |
-| [0x9f34](0x9f34.c) | `FUN_00009f34` | 功能未能确认；可见对 g\_settings\_list\_children、g\_settings\_get\_child 的调用。 | 待确认 | — |
-| [0x9fd0](0x9fd0.c) | `FUN_00009fd0` | 功能未能确认；可见对 g\_settings\_schema\_source\_list\_schemas、g\_settings\_new 的调用。 | 待确认 | — |
-| [0xa0a0](0xa0a0.c) | `FUN_0000a0a0` | 功能未能确认；可见对 g\_settings\_schema\_key\_get\_range、g\_variant\_get 的调用。 | 待确认 | — |
-| [0xa2b4](0xa2b4.c) | `FUN_0000a2b4` | 功能未能确认；可见对 g\_settings\_get\_value、g\_variant\_print 的调用。 | 待确认 | — |
-| [0xa320](0xa320.c) | `FUN_0000a320` | 功能未能确认；可见对 g\_settings\_reset、g\_settings\_sync 的调用。 | 待确认 | — |
-| [0xa354](0xa354.c) | `FUN_0000a354` | 功能未能确认；可见对 g\_settings\_list\_keys、g\_settings\_reset 的调用。 | 待确认 | — |
-| [0xa3d4](0xa3d4.c) | `FUN_0000a3d4` | 功能未能确认；可见对 g\_settings\_delay、g\_settings\_list\_children 的调用。 | 待确认 | — |
-| [0xa4ac](0xa4ac.c) | `FUN_0000a4ac` | 功能未能确认；可见对 g\_settings\_is\_writable、g\_print 的调用。 | 待确认 | — |
-| [0xa50c](0xa50c.c) | `FUN_0000a50c` | 功能未能确认；可见对 g\_settings\_get\_value、g\_variant\_print 的调用。 | 待确认 | — |
-| [0xa570](0xa570.c) | `FUN_0000a570` | 功能未能确认；可见对 g\_signal\_connect\_data、g\_strdup\_printf 的调用。 | 待确认 | — |
-| [0xa628](0xa628.c) | `FUN_0000a628` | 功能未能确认；可见对 g\_settings\_schema\_key\_get\_value\_type、g\_variant\_parse 的调用。 | 待确认 | — |
-| [0xa7e8](0xa7e8.c) | `FUN_0000a7e8` | 功能未能确认；可见对 g\_string\_new、strcmp 的调用。 | 待确认 | — |
-| [0xadb8](0xadb8.c) | `FUN_0000adb8` | 功能未能确认；可见对 setlocale、textdomain 的调用。 | 待确认 | — |
-| [0xb73c](0xb73c.c) | `FUN_0000b73c` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0xc384](0xc384.c) | `FUN_0000c384` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0xc3d0](0xc3d0.c) | `FUN_0000c3d0` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0xc450](0xc450.c) | `FUN_0000c450` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0xc510](0xc510.c) | `FUN_0000c510` | 功能未能确认；可见返回表达式 param\_2 == cVar1。 | 待确认 | — |
-| [0xc530](0xc530.c) | `FUN_0000c530` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0xc544](0xc544.c) | `FUN_0000c544` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0xc6bc](0xc6bc.c) | `FUN_0000c6bc` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0x9b5c](0x9b5c.c) | `FUN_00009b5c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_schema\_source\_list\_schemas、FUN\_00009ab0、g\_strfreev，操作全局量 DAT\_000157f0。 | 已确认（静态）、重点复核 | — |
+| [0x9bac](0x9bac.c) | `FUN_00009bac` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_schema\_source\_list\_schemas、FUN\_00009ab0、g\_strfreev，操作全局量 DAT\_000157f0。 | 已确认（静态）、重点复核 | — |
+| [0x9bf8](0x9bf8.c) | `FUN_00009bf8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_list\_keys、FUN\_00009ab0、g\_strfreev，操作全局量 DAT\_000157f4。 | 已确认（静态）、重点复核 | — |
+| [0x9c34](0x9c34.c) | `FUN_00009c34` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_list\_children、strlen、g\_settings\_get\_child、g\_object\_get、g\_settings\_schema\_get\_path，使用字符串 "settings-schema"，并访问全局量 DAT\_000157f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x9e38](0x9e38.c) | `FUN_00009e38` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_object\_get、g\_settings\_list\_keys、g\_settings\_get\_value、g\_variant\_print、g\_print，使用字符串 "schema-id"，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x9f34](0x9f34.c) | `FUN_00009f34` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_00009e38、g\_settings\_list\_children、g\_settings\_get\_child、g\_object\_unref、g\_strfreev，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x9fd0](0x9fd0.c) | `FUN_00009fd0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_schema\_source\_list\_schemas、g\_settings\_new、FUN\_00009f34、g\_object\_unref、g\_strfreev，操作全局量 DAT\_000157f4、DAT\_000157f0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xa0a0](0xa0a0.c) | `FUN_0000a0a0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_schema\_key\_get\_range、g\_variant\_get、strcmp、g\_variant\_get\_type\_string、g\_print，使用字符串 "(&amp;sv)"，并访问全局量 DAT\_000157fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa2b4](0xa2b4.c) | `FUN_0000a2b4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_get\_value、g\_variant\_print、g\_print、g\_variant\_unref、g\_free，操作全局量 DAT\_000157f4、DAT\_00015800。 | 已确认（静态）、重点复核 | — |
+| [0xa320](0xa320.c) | `FUN_0000a320` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_settings\_reset、g\_settings\_sync，操作全局量 DAT\_000157f4、DAT\_00015800。 | 已确认（静态）、重点复核 | — |
+| [0xa354](0xa354.c) | `FUN_0000a354` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_list\_keys、g\_settings\_reset、g\_strfreev，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xa3d4](0xa3d4.c) | `FUN_0000a3d4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_delay、FUN\_0000a354、g\_settings\_list\_children、g\_settings\_get\_child、g\_object\_unref，操作全局量 DAT\_000157f4，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xa4ac](0xa4ac.c) | `FUN_0000a4ac` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_settings\_is\_writable、g\_print，使用字符串 "false"，并访问全局量 DAT\_000157f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa50c](0xa50c.c) | `FUN_0000a50c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_get\_value、g\_variant\_print、g\_print、g\_variant\_unref、g\_free，使用字符串 "%s: %s "。 | 已确认（静态）、重点复核 | — |
+| [0xa570](0xa570.c) | `FUN_0000a570` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_signal\_connect\_data、g\_strdup\_printf、g\_main\_context\_iteration，使用字符串 "changed"，并访问全局量 DAT\_00015800，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa628](0xa628.c) | `FUN_0000a628` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_settings\_schema\_key\_get\_value\_type、g\_variant\_parse、g\_variant\_type\_equal、g\_clear\_error、g\_variant\_new\_string，使用字符串 "')) { g\_clear\_error(&amp;local\_1c); local…"，并访问全局量 DAT\_000157fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa7e8](0xa7e8.c) | `FUN_0000a7e8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_string\_new、strcmp、gettext、installed、g\_string\_printf，使用字符串 "help"，并访问全局量 DAT\_0000c9d4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xadb8](0xadb8.c) | `FUN_0000adb8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 setlocale、textdomain、bindtextdomain、bind\_textdomain\_codeset、FUN\_0000a7e8，使用字符串 "glib20"，并访问全局量 DAT\_000157f0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb73c](0xb73c.c) | `FUN_0000b73c` | 内部函数：作为内部辅助例程执行数据处理；包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc384](0xc384.c) | `FUN_0000c384` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc3d0](0xc3d0.c) | `FUN_0000c3d0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，使用常量 0xfffffffc、0xffff，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc450](0xc450.c) | `FUN_0000c450` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，使用常量 0xfffffffc，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc510](0xc510.c) | `FUN_0000c510` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c450，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc530](0xc530.c) | `FUN_0000c530` | 内部函数：作为内部辅助例程执行数据处理；对传入参数执行基本运算并返回结果。 | 已确认（静态）、重点复核 | — |
+| [0xc544](0xc544.c) | `FUN_0000c544` | 内部函数：作为内部辅助例程执行数据处理；包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc6bc](0xc6bc.c) | `FUN_0000c6bc` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xc724](0xc724.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

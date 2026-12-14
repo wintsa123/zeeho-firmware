@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_imds_client_acquire 的调用。
+// 功能：创建 IMDS 请求上下文：分配 0x50 字节对象、持有客户端引用、初始化响应缓冲区与路径字符串并保存回调及配置标志。
 // 名称：FUN_004088dc
 // 地址：0x4088dc
 // 组件：libaws-cpp-sdk-core.so

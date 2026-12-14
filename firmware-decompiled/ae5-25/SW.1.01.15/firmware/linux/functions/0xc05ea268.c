@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的读取路径（__rtc_read_alarm），调用 rtc_read_time、mutex_lock_interruptible、mutex_unlock。
+// 功能：读取 RTC 硬件闹钟并补全：先读当前时间，持 ops 互斥锁清零并用 -1 填充闹钟字段后调用驱动 read_alarm 回调；若返回的 rtc_time 非法则重复读取当前时间直到两次一致，再按当前时间补齐缺失的日/时/分/秒/星期字段，缺少必要回调时返回错误。
 // 名称：__rtc_read_alarm
 // 地址：0xc05ea268
 // 组件：Linux

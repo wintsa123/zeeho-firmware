@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、__allocated_ptr 的调用。
+// 功能：实现 __allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<std::mutex,std::allocator<std::mut…：初始化、分配或创建对象并建立所需关联；调用 allocate、__allocated_ptr。
 // 名称：__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<std::mutex,std::allocator<std::mutex>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x2fbebc
 // 组件：libaws-cpp-sdk-s3.so

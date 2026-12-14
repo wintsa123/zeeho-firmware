@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的读取路径（squashfs_read_inode_lookup_table），调用 squashfs_read_table。
+// 功能：读取 SquashFS 的 inode 查找表：计算表长度并分配内存，调用 squashfs_read_table 读取，失败释放并返回错误指针。
 // 名称：squashfs_read_inode_lookup_table
 // 地址：0xc04d2f68
 // 组件：Linux

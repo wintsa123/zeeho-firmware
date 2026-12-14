@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_sha1、strlen 的调用。
+// 功能：HexHmacSha1：用 OpenSSL EVP_sha1 对输入做 HMAC-SHA1，将摘要字节逐个以 %c 写入临时缓冲后再构造 std::string 返回（未做十六进制字符编码）。
 // 名称：HexHmacSha1[abi:cxx11]
 // 地址：0x33cf4
 // 组件：libapis.so.1.0.0

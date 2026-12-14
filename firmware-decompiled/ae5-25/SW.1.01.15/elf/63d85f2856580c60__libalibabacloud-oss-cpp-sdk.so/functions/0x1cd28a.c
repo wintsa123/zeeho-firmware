@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 bVar1 ^ 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001cdd6e，返回处理结果。
 // 名称：FUN_001cd28a
 // 地址：0x1cd28a
 // 组件：libalibabacloud-oss-cpp-sdk.so

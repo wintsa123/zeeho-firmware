@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 piVar1 偏移 0x130 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846、FUN_00020f40、FUN_00020fc0、FUN_00058a40、FUN_000c6728，使用字符串 "SD response long enough to require fragmentat…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000533ac
 // 地址：0x533ac
 // 组件：wpa_supplicant

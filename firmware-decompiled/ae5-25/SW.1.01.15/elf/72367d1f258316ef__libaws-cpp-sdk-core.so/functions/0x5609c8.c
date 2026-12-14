@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_sys_clock_get_ticks、aws_date_time_init_epoch_millis 的调用。
+// 功能：用当前时间初始化日期时间对象：读取系统时钟 ticks，按 1e9→1000 比例换算为毫秒，再调用纪元毫秒初始化接口。
 // 名称：aws_date_time_init_now
 // 地址：0x5609c8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、synchronize_sched 的调用。
+// 功能：关闭 evdev 文件：持锁同步调度、释放输入设备抓取并释放客户端缓冲与结构。
 // 名称：evdev_release
 // 地址：0xc05e7a54
 // 组件：Linux

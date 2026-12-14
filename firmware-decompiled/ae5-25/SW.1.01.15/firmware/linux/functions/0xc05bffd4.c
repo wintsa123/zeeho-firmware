@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_hcd），调用 warn_slowpath_null。
+// 功能：递增 HCD 引用计数并返回该 HCD，空指针时告警。
 // 名称：usb_get_hcd
 // 地址：0xc05bffd4
 // 组件：Linux

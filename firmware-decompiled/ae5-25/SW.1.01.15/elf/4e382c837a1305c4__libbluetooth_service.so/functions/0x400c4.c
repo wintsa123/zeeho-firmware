@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 BTHidCbk：处理相关业务逻辑；调用 spbt::BpBlueToothCallbackImpl::BTHidCbk、android::Parcel::Parcel、IBlueToothCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "[%s:%d] Unknown event type: %d "，并访问全局量 DAT_000516ba，根…
 // 名称：BTHidCbk
 // 地址：0x400c4
 // 组件：libbluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hpack_encode_header_block、aws_logger_get 的调用。
+// 功能：执行 HEADERS/PUSH_PROMISE 的完整编码：首次调用时用 HPACK 编码头块并初始化游标，随后循环调用分帧编码器输出 HEADERS/CONTINUATION 直到全部发完或空间不足，返回是否完成
 // 名称：FUN_0043f240
 // 地址：0x43f240
 // 组件：libaws-cpp-sdk-core.so

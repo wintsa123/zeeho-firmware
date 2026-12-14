@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::fpos<mbstate_t>::operator+：返回把内部位置值加上 long long 偏移后的 fpos 副本。
 // 名称：operator+
 // 地址：0x3518b0
 // 组件：libaws-cpp-sdk-core.so

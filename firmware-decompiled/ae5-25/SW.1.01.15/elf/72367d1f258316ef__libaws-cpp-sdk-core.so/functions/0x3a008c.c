@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a1adc、FUN_003a1af6。
+// 功能：调用器：从捕获区取 tuple<std::function<void()>>，经 3a1af6/3a2af6 解包后由 3a300a→3a304c→392a18 把函数提交到线程执行器。
 // 名称：FUN_003a008c
 // 地址：0x3a008c
 // 组件：libaws-cpp-sdk-core.so

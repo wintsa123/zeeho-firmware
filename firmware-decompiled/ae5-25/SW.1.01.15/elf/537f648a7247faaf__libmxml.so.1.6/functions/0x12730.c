@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _mxml_global、memmove 的调用。
+// 功能：实现 mxmlEntityRemoveCallback：清理、释放相关资源或注销对象；调用 _mxml_global、memmove，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mxmlEntityRemoveCallback
 // 地址：0x12730
 // 组件：libmxml.so.1.6

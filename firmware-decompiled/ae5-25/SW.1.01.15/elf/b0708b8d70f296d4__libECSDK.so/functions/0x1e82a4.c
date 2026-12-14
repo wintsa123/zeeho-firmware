@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 i2d_ECPrivateKey_fp：处理相关业务逻辑；操作全局量 LAB_000e9fb4，返回处理结果。
 // 名称：i2d_ECPrivateKey_fp
 // 地址：0x1e82a4
 // 组件：libECSDK.so

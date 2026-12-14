@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：为 ICMPv6 分配目的项：绑定设备与路由、初始化指标，并执行 XFRM 策略查找。
 // 名称：icmp6_dst_alloc
 // 地址：0xc06a6640
 // 组件：Linux

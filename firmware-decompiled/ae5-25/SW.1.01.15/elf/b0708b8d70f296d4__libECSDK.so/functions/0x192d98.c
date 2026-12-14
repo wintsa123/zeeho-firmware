@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 select、__errno_location 的调用。
+// 功能：实现 recv：查询、读取或获取所需数据；调用 CarbitECSDK::SockUtil::recv、select、__errno_location、strerror、ecLog，使用字符串 "ERROR"，并访问全局量 LAB_00192e2a，根据条件分支处理。
 // 名称：recv
 // 地址：0x192d98
 // 组件：libECSDK.so

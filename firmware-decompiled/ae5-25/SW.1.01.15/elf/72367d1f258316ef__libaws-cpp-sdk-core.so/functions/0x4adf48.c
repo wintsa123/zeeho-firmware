@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按协议版本、连接角色与握手阶段选择状态机实现
 // 名称：FUN_004adf48
 // 地址：0x4adf48
 // 组件：libaws-cpp-sdk-core.so

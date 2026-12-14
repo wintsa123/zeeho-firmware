@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_uri_is_valid、g_dir_open 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst_uri_is_valid、g_dir_open、g_dir_read_name、g_strconcat、g_free，使用字符串 "Couldn\'t convert filename to URI: %s "，并访问全局量 DAT_0000d0b4，根据条件分支处理。
 // 名称：FUN_0000baf4
 // 地址：0xbaf4
 // 组件：gst-discoverer-1.0

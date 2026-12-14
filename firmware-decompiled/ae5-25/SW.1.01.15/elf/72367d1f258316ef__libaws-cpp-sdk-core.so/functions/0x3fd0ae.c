@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：取 tuple<_Result<void>*, Deleter> 第 0 个元素：返回结果指针，用于 unique_ptr release/get。
 // 名称：__get_helper<0u,std::__future_base::_Result<void>*,std::__future_base::_Result_base::_Deleter>
 // 地址：0x3fd0ae
 // 组件：libaws-cpp-sdk-core.so

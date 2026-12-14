@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、android::SortedVectorImpl::SortedVectorImpl 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::RefBase::RefBase、FUN_0001a502、android::SortedVectorImpl::SortedVectorImpl、pthread_mutex_init、FUN_0001e01a，操作全局量 PTR_DAT_0003ecac、PTR_FUN_0001e124_1_0003ecdc，读写参数对象字段。
 // 名称：FUN_0001e174
 // 地址：0x1e174
 // 组件：resourcemanager

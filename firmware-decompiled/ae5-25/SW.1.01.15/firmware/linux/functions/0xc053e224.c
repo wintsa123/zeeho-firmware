@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _parse_integer_fixup_radix、_parse_integer 的调用。
+// 功能：解析完整字符串为 u64：先处理进制前缀，再用 _parse_integer 解析，校验无尾随字符、无溢出，失败返回 -EINVAL/-ERANGE，成功写入结果返回 0。
 // 名称：_kstrtoull
 // 地址：0xc053e224
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、netlink_autobind 的调用。
+// 功能：实现 netlink connect：支持 AF_UNSPEC 断开（清 dst_pid/dst_group）与 sockaddr_nl 连接，校验长度/族/组权限，未绑定时先 netlink_autobind，保存目标 pid 与 dst_group。
 // 名称：netlink_connect
 // 地址：0xc0647a3c
 // 组件：Linux

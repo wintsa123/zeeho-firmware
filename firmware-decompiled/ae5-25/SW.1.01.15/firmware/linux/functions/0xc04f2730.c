@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的获取路径（yaffs_get_obj_name），调用 yaffs_check_obj_details_loaded、__memzero、yaffs_get_temp_buffer。
+// 功能：获取对象名称：需要时从对象头 chunk 读回名称，软删对象返回 "lost+found"，空名用 yaffs_fix_null_name 生成占位名。
 // 名称：yaffs_get_obj_name
 // 地址：0xc04f2730
 // 组件：Linux

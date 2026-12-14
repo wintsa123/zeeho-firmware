@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、clocks_calc_mult_shift 的调用。
+// 功能：注册调度时钟源：校验读时钟回调，用 clocks_calc_mult_shift 计算换算系数并初始化 clock_read_data，启动定时刷新 hrtimer，并按情况打印时钟注册信息与告警。
 // 名称：sched_clock_register
 // 地址：0xc07e4038
 // 组件：Linux

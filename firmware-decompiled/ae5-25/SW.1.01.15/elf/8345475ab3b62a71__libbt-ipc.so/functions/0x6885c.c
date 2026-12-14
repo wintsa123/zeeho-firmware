@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_get_connections、linked_list_iterator_init 的调用。
+// 功能：HFP AT 命令超时回调：在目标连接上下文清除待应答位、清状态，并上报状态 2 的 AT_CMD_ACK 指示（携带超时命令文本）。
 // 名称：FUN_0006885c
 // 地址：0x6885c
 // 组件：libbt-ipc.so

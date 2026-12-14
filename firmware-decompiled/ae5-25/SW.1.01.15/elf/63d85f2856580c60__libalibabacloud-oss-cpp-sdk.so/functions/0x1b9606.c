@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::string、FUN_001bc4d0、FUN_001ba7a4、FUN_001bca78、FUN_001bf6d8，使用字符串 "Missing \'}\' or object member name"，并访问全局量 LAB_001b9a1a，根据条件分支处理。
 // 名称：FUN_001b9606
 // 地址：0x1b9606
 // 组件：libalibabacloud-oss-cpp-sdk.so

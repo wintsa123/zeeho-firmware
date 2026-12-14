@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCryptographicHash::QCryptographicHash、QCryptographicHash::addData 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QCryptographicHash::QCryptographicHash、QCryptographicHash::addData、QCryptographicHash::result、FUN_414d7bbc、QCryptographicHash::reset，操作全局量 DAT_4161f439，根据条件分支处理，包含循环遍历。
 // 名称：FUN_4150530c
 // 地址：0x4150530c
 // 组件：libQt5Core.so.5.3.2

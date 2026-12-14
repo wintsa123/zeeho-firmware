@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __swap_duplicate、add_swap_count_continuation 的调用。
+// 功能：复制 swap entry 引用：调用 __swap_duplicate(entry, 0) 增加 swap_map 计数并返回错误码，供建立额外 PTE/swap 引用。
 // 名称：swap_duplicate
 // 地址：0xc048996c
 // 组件：Linux

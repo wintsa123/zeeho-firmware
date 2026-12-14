@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_rfctl_overlap_radar_detect_ch 的调用。
+// 功能：实现 rtw_rfctl_overlap_radar_detect_ch：处理相关业务逻辑；调用 _rtw_rfctl_overlap_radar_detect_ch，读写参数对象字段。
 // 名称：rtw_rfctl_overlap_radar_detect_ch
 // 地址：0x2c99c
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xa0c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1a41a、FUN_ram_02d1adfc、FUN_ram_02d24430、FUN_ram_02d1c7a0、FUN_ram_02d1a55c，使用字符串 "[ipc]:error %s %d err "，并访问全局量 LAB_ram_02d246a8，根据条件分支处理。
 // 名称：FUN_ram_02d24600
 // 地址：0x2d24600
 // 组件：eCos

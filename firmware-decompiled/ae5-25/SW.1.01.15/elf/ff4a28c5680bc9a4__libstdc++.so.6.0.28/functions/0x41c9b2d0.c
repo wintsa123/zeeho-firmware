@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __do_dyncast：处理相关业务逻辑；调用 __cxxabiv1::__class_type_info::__do_dyncast，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__do_dyncast
 // 地址：0x41c9b2d0
 // 组件：libstdc++.so.6.0.28

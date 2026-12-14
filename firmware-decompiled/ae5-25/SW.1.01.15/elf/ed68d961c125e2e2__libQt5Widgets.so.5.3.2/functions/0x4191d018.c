@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo::QFileInfo、QFileInfo::canonicalFilePath 的调用。
+// 功能：实现 filePath：处理相关业务逻辑；调用 QFileSystemModel::filePath、FUN_4191c99a、FUN_4191c288、FUN_4191be96、FUN_41921c2e，操作全局量 LAB_4191d0bc，根据条件分支处理，返回处理结果。
 // 名称：filePath
 // 地址：0x4191d018
 // 组件：libQt5Widgets.so.5.3.2

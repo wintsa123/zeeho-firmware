@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、ceil 的调用。
+// 功能：实现 _M_next_bkt：处理相关业务逻辑；调用 std::__detail::_Prime_rehash_policy::_M_next_bkt、VectorSignedToFloat、ceil、VectorUnsignedToFloat，操作全局量 DAT_002ec4b4、LAB_0025168c，根据条件分支处理，包含循环遍历。
 // 名称：_M_next_bkt
 // 地址：0x251650
 // 组件：libECSDK.so

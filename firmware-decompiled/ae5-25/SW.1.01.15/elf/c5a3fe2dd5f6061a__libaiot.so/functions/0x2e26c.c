@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 mbedtls_oid_get_numeric_string：查询、读取或获取所需数据；调用 snprintf，使用字符串 "%d.%d"，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_oid_get_numeric_string
 // 地址：0x2e26c
 // 组件：libaiot.so

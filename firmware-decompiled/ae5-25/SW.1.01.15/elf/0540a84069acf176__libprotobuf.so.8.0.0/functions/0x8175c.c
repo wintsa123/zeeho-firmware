@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 GetMetadata：查询、读取或获取所需数据；调用 google::protobuf::DynamicMessage::GetMetadata，返回处理结果。
 // 名称：GetMetadata
 // 地址：0x8175c
 // 组件：libprotobuf.so.8.0.0

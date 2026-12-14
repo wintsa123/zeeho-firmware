@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、LZCOUNT 的调用。
+// 功能：管道 fcntl 处理：识别 F_SETPIPE_SZ(0x407) 请求，校验目标大小与管道当前缓冲区环，检查非特权用户的页配额/上限，必要时用 __kmalloc 与 mmiocpy 新建更大 buffer 环并迁移旧缓冲区，最后调整 pipe 容量；其他命令返回错误。
 // 名称：pipe_fcntl
 // 地址：0xc0498444
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、__android_log_print 的调用。
+// 功能：实现 releaseCallback：清理、释放相关资源或注销对象；调用 spbt::BlueToothServerToApplicationEventHandler::releaseCallback、find、__android_log_print、FUN_000463c4、std::_Rb_tree_rebalance_for_erase，使用字符串 "BlueToothImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：releaseCallback
 // 地址：0x470ac
 // 组件：libbluetooth_service.so

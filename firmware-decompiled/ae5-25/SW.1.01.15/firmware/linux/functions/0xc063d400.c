@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arch_get_platform_mac_address 的调用。
+// 功能：从平台获取以太网 MAC 地址：调用 arch_get_platform_mac_address，无平台地址返回 -ENODEV，否则复制 6 字节到输出缓冲并返回 0。
 // 名称：eth_platform_get_mac_address
 // 地址：0xc063d400
 // 组件：Linux

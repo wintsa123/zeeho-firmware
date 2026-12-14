@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：计算十六进制字符串解码后的字节数：按 (长度+1)/2 计算并做长度加一溢出检测，溢出返回错误码5。
 // 名称：aws_hex_compute_decoded_len
 // 地址：0x561f5e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 UDP /proc 文件：填充序列操作回调 start/next/stop，以只读权限调用 proc_create_data 在 net->proc_net 下创建节点，失败返回 -ENOMEM。
 // 名称：udp_proc_register
 // 地址：0xc06731bc
 // 组件：Linux

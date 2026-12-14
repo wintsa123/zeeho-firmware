@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_ensure_capacity 的调用。
+// 功能：在指定下标设置 array_list 元素：确保容量、memcpy 写入并在越界追加时扩展长度。
 // 名称：FUN_0040c640
 // 地址：0x40c640
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：随机数生成：注册自定义随机读取回调；先检查 param_1、param_2、param_3、param_4 是否为空；返回计算结果或状态码。
 // 名称：s2n_rand_set_callbacks
 // 地址：0x4f8dd4
 // 组件：libaws-cpp-sdk-core.so

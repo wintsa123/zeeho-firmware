@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__skb_flow_dissect 的调用。
+// 功能：获取 skb 的负载偏移：清零 flow_keys 后调用 __skb_flow_dissect 与 __skb_get_poff 计算并返回 payload offset。
 // 名称：skb_get_poff
 // 地址：0xc06237fc
 // 组件：Linux

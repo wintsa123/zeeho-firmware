@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：通用 runtime resume 回调：若驱动 pm 回调提供 runtime_resume 则调用并返回其结果。
 // 名称：pm_generic_runtime_resume
 // 地址：0xc05895e8
 // 组件：Linux

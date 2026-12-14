@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x147c。
+// 功能：把 AGC 线性指数值映射为 0–7 的曲线区间索引。
 // 名称：WebRtcAgc_ExpCurve
 // 地址：0x86d10
 // 组件：libbt-ipc.so

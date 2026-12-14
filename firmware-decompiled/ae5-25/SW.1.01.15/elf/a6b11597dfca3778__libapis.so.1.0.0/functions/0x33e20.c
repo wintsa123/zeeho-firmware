@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement 的调用。
+// 功能：std::_Rb_tree<int,char>::_M_get_insert_unique_pos：按 int 键沿树比较查找唯一插入位置，返回（0,父节点）或（已存在节点,0）。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x33e20
 // 组件：libapis.so.1.0.0

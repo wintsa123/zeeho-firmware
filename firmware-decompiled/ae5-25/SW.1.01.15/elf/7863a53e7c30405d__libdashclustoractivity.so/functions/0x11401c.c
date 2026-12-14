@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 1。
+// 功能：亮度档位查表：把档位钳制在 1–5 后从 lightValueBuf 取对应亮度值。
 // 名称：LightLevel_LightVal
 // 地址：0x11401c
 // 组件：libdashclustoractivity.so

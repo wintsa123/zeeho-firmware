@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：文件页建立映射时递增 page->_mapcount，若从无映射变为有映射则更新 NR_FILE_MAPPED 与 memcg 统计。
 // 名称：page_add_file_rmap
 // 地址：0xc0481ae4
 // 组件：Linux

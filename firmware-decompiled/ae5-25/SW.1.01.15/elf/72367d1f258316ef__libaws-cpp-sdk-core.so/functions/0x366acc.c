@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::GetEventPayload、data 的调用。
+// 功能：从 Message 获取消息头与负载，初始化待编码事件结构并设置总长度等字段。
 // 名称：InitEncodedStruct
 // 地址：0x366acc
 // 组件：libaws-cpp-sdk-core.so

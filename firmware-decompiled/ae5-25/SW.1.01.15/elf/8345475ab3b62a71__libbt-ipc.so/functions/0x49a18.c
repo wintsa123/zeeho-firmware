@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、lib_hfp_hf_general_operations 的调用。
+// 功能：HFP 设置远端增益接口：已连接时通过 general_operations(0xc/0xb) 下发音量/增益值。
 // 名称：btAPI_HFP_SNK_Set_Remote_Gain
 // 地址：0x49a18
 // 组件：libbt-ipc.so

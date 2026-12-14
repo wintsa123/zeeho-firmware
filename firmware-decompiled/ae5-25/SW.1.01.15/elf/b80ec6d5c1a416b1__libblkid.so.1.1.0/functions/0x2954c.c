@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、__fxstat64 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 open64、__fxstat64、close、__errno_location、FUN_00029528，使用字符串 "warning: %s is misaligned"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0002954c
 // 地址：0x2954c
 // 组件：libblkid.so.1.1.0

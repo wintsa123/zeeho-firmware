@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomCDATASection::QDomCDATASection 的调用。
+// 功能：实现 toCDATASection：处理相关业务逻辑；调用 QDomNode::toCDATASection、FUN_00021c00、QDomCDATASection::QDomCDATASection，根据条件分支处理，返回处理结果。
 // 名称：toCDATASection
 // 地址：0x1d760
 // 组件：libQt5Xml.so.5.3.2

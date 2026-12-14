@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Impl_deleter::operator 的调用。
+// 功能：实现 _M_erase_from：清理、释放相关资源或注销对象；调用 std::filesystem::__cxx11::path::_List::_Impl::_M_erase_from、_Impl_deleter::operator、operator_delete，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_erase_from
 // 地址：0x41d2398c
 // 组件：libstdc++.so.6.0.28

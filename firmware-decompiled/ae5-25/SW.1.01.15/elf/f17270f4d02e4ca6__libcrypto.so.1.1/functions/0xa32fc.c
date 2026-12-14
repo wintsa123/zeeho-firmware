@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CRYPTO_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strlen、CRYPTO_malloc、ERR_put_error、EVP_DecodeBlock、CRYPTO_free，使用字符串 "crypto/ct/ct_b64.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a32fc
 // 地址：0xa32fc
 // 组件：libcrypto.so.1.1

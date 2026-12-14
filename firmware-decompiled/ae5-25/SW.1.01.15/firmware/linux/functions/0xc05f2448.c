@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kobject_init_and_add 的调用。
+// 功能：使 CPU 上线并初始化 policy：分配并初始化 policy 与 sysfs、关联 CPU、设置驱动频率表与限制、启动调速器并发送策略上线通知。
 // 名称：cpufreq_online
 // 地址：0xc05f2448
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_00020e90。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_00020e90、FUN_00020f7a、FUN_0007568c、FUN_000754d4，使用字符串 "WPS: Building WPS IE for (Re)Association Requ…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00073f48
 // 地址：0x73f48
 // 组件：wpa_supplicant

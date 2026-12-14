@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateString、cJSON_AS4CPP_Delete 的调用。
+// 功能：在对象中复制字符串创建字符串节点并以给定名称插入
 // 名称：cJSON_AS4CPP_AddStringToObject
 // 地址：0x31c7f0
 // 组件：libaws-cpp-sdk-core.so

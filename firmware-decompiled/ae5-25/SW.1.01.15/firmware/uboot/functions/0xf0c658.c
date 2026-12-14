@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 _DAT_00f828a0 的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00f57fa0、FUN_00f0b0d4、FUN_00f0b11c、FUN_00f19658、FUN_00f0af98，使用字符串 "exit not allowed from main input shell. "，并访问全局量 LAB_00f0c67c，根据条件分支处理。
 // 名称：FUN_00f0c658
 // 地址：0xf0c658
 // 组件：U-Boot

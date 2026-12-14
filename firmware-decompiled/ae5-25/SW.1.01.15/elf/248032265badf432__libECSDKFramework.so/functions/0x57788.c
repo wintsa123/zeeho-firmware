@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报挡位状态事件（type 7），发送 ECGearType 枚举值。
 // 名称：uploadGearStatus
 // 地址：0x57788
 // 组件：libECSDKFramework.so

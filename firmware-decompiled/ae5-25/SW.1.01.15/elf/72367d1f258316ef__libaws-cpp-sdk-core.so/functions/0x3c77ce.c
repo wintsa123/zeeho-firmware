@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 EndpointParameter 区间以移动构造（必要时拷贝）方式搬移到未初始化内存，返回目标尾指针。
 // 名称：__uninitialized_move_if_noexcept_a<Aws::Endpoint::EndpointParameter*,Aws::Endpoint::EndpointParameter*,std::allocator<Aws::Endpoint::EndpointParameter>>
 // 地址：0x3c77ce
 // 组件：libaws-cpp-sdk-core.so

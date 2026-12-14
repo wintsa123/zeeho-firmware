@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_strdup、strlen 的调用。
+// 功能：实现 aiot_mqtt_setopt：处理相关业务逻辑；调用 FUN_00034766、core_strdup、FUN_000347b2、strlen、FUN_00034ad4，操作全局量 LAB_000359ae、LAB_000359f8，按多分支选择处理路径，包含循环遍历。
 // 名称：aiot_mqtt_setopt
 // 地址：0x3592c
 // 组件：libaiot.so

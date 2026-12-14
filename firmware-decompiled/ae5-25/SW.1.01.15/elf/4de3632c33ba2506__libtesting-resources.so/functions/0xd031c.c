@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回 unordered_set<string> 哈希结点值基类中 string 的指针。
 // 名称：_M_valptr
 // 地址：0xd031c
 // 组件：libtesting-resources.so

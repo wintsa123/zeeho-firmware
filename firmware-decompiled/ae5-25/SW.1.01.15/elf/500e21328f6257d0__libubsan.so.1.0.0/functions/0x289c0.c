@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_backtrace_syminfo 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __asan_backtrace_syminfo，操作全局量 LAB_00028bb0_1、DAT_0002895d，读写参数对象字段，返回处理结果。
 // 名称：FUN_000289c0
 // 地址：0x289c0
 // 组件：libubsan.so.1.0.0

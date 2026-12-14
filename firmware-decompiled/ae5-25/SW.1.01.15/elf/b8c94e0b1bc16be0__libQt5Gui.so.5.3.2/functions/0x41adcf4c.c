@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWindow::minimumSize、QWindow::isTopLevel 的调用。
+// 功能：实现 initialGeometry：处理相关业务逻辑；调用 QPlatformWindow::initialGeometry、QWindow::minimumSize、QWindow::isTopLevel、qt_window_private、QWindow::type，操作全局量 LAB_41add116，根据条件分支处理，包含循环遍历。
 // 名称：initialGeometry
 // 地址：0x41adcf4c
 // 组件：libQt5Gui.so.5.3.2

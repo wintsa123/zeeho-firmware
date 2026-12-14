@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：api_logic_tbox_config_list：仅打印 api_logic_tbox_config_list 调试日志，未写入状态（空实现）。
 // 名称：api_logic_tbox_config_list
 // 地址：0x1ff64
 // 组件：libnipcmodule.so

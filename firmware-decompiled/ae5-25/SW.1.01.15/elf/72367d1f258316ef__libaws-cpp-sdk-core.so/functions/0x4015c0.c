@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：_Sp_counted_deleter<aws_tls_ctx*, void(*)(aws_tls_ctx*)>::_M_del：返回保存的 C 删除函数指针，供引用计数归零时调用。
 // 名称：_M_del
 // 地址：0x4015c0
 // 组件：libaws-cpp-sdk-core.so

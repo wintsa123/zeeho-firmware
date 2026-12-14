@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：IPC 对象的通用 get 流程：对 ipc_ids 加写锁，遍历已有对象按 key 匹配；无则按 IPC_CREAT/IPC_EXCL 策略调用创建回调，并检查权限及安全钩子后返回 id。
 // 名称：ipcget
 // 地址：0xc04fb528
 // 组件：Linux

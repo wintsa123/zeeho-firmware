@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_fill_statsinfo_constprop_0、warn_slowpath_null 的调用。
+// 功能：处理 RTM_GETSTATS 转储：解析 ifinfomsg 过滤条件，遍历设备（可按 master/ifindex 过滤），逐个调用 rtnl_fill_statsinfo 生成多条统计消息，返回 skb 列表。
 // 名称：rtnl_stats_dump
 // 地址：0xc0635044
 // 组件：Linux

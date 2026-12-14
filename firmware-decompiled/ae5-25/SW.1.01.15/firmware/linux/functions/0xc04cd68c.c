@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：主动打断 kernfs 节点的活动引用保护：对 node+4 原子减一，若递减结果等于 -0x7fffffff 则 __wake_up 唤醒所属 root 的 deactivate_waitq，让等待删除的线程继续；空指针直接返回。
 // 名称：kernfs_break_active_protection
 // 地址：0xc04cd68c
 // 组件：Linux

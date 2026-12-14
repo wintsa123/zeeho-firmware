@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_credentials_provider_acquire 的调用。
+// 功能：分配 ECS 请求上下文：calloc 0x30，获取 provider 引用、保存用户回调与上下文，并初始化 0x800 字节响应缓冲。
 // 名称：FUN_00415fe4
 // 地址：0x415fe4
 // 组件：libaws-cpp-sdk-core.so

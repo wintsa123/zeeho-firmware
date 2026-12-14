@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __und_fault、disableIRQinterrupts 的调用。
+// 功能：SVC 未定义指令故障续处理：调用 __und_fault 后从异常栈恢复现场返回
 // 名称：__und_svc_fault
 // 地址：0xc0410310
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：判断 GPIO 是否为低有效：校验描述符与芯片后返回 desc->flags 的第 6 位。
 // 名称：gpiod_is_active_low
 // 地址：0xc0547154
 // 组件：Linux

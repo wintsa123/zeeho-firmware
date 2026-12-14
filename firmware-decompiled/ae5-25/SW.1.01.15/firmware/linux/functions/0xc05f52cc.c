@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、down_interruptible 的调用。
+// 功能：向硬件加密队列提交请求：按设备类型选择 AES/HASH 的 TRB ring，获取 TRB 填充源/目标地址、长度、回调与标志，必要时触发硬件处理。
 // 名称：crypto_ctx_queue
 // 地址：0xc05f52cc
 // 组件：Linux

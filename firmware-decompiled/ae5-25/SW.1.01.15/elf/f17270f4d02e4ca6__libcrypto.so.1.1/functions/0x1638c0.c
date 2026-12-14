@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_X509、CRYPTO_malloc 的调用。
+// 功能：实现 i2d_X509_AUX：处理相关业务逻辑；调用 i2d_X509、CRYPTO_malloc、i2d_X509_CERT_AUX、ERR_put_error、CRYPTO_free，使用字符串 "crypto/x509/x_x509.c"，并访问全局量 LAB_001639a6，根据条件分支处理。
 // 名称：i2d_X509_AUX
 // 地址：0x1638c0
 // 组件：libcrypto.so.1.1

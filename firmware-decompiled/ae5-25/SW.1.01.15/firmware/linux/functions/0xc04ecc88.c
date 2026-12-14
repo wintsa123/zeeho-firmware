@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrdup、start_creating 的调用。
+// 功能：创建 debugfs 符号链接：kstrdup 复制链接目标字符串，分配 inode 并设链接模式 0xa1ff、i_link 指向副本，失败时释放副本。
 // 名称：debugfs_create_symlink
 // 地址：0xc04ecc88
 // 组件：Linux

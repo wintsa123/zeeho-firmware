@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、HintPreloadData 的调用。
+// 功能：注册 poll 等待项：优先使用 poll_wqueues 结构内嵌的 inline_entries，满了则按页申请 poll_table_page 挂到链表，随后初始化 poll_table_entry、记录 key 并 add_wait_queue 加入文件 wait queue。
 // 名称：__pollwait
 // 地址：0xc049e62c
 // 组件：Linux

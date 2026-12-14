@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、avio_r8 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_seek、avio_r8、avio_feof、CARRY4、SBORROW4，使用字符串 "Last frame must have been damaged %lld > %lld…"，并访问全局量 LAB_00072c8c，根据条件分支处理。
 // 名称：FUN_00072c64
 // 地址：0x72c64
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_last_error 的调用。
+// 功能：调用 aws_last_error() 获取线程最后错误码，结果为 0 时返回 AWS_ERROR_UNKNOWN（3）。
 // 名称：LastErrorOrUnknown
 // 地址：0x3e7ef2
 // 组件：libaws-cpp-sdk-core.so

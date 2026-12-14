@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end 的调用。
+// 功能：读取运行名队列末尾的活动名；队列为空时返回默认活动名 this+0x1c 的拷贝。
 // 名称：getActivityRunNameQueLast
 // 地址：0x41f9ecb4
 // 组件：libappframework.so.1.0.0

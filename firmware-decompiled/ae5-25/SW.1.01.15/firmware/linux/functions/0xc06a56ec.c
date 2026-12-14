@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_new_table、fib6_get_table 的调用。
+// 功能：根据 fib6_config 创建 IPv6 路由项：校验目的/网关/设备，分配 rt6_info 与 fib 节点、解析 metrics、处理表与路由标志并建立关联。
 // 名称：ip6_route_info_create
 // 地址：0xc06a56ec
 // 组件：Linux

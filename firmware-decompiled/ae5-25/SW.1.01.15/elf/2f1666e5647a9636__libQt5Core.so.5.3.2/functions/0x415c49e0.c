@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractTransition::targetStates、QAbstractTransition::sourceState 的调用。
+// 功能：实现 computeStatesToEnter：处理相关业务逻辑；调用 QStateMachinePrivate::computeStatesToEnter、QAbstractTransition::targetStates、FUN_415c5fe2、QAbstractTransition::sourceState、FUN_415c6766，操作全局量 LAB_415c4b66，根据条件分支处理，包含循环遍历。
 // 名称：computeStatesToEnter
 // 地址：0x415c49e0
 // 组件：libQt5Core.so.5.3.2

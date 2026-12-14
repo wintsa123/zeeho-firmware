@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、driver_get_module 的调用。
+// 功能：实现 download_patch_aic：处理相关业务逻辑；调用 memset、driver_get_log_level、driver_get_module、fprintf、fopen，使用字符串 "[GOC-D] ::driver_get_module_aic %04X::%s"，并访问全局量 DAT_00145b70，根据条件分支处理。
 // 名称：download_patch_aic
 // 地址：0x304cc
 // 组件：libGbtsDriver.so

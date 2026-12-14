@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_initialize、sqlite3_mutex_enter 的调用。
+// 功能：实现 sqlite3_randomness：处理相关业务逻辑；调用 sqlite3_initialize、sqlite3_mutex_enter、sqlite3_mutex_leave、sqlite3_vfs_find，操作全局量 DAT_000992fc、DAT_00099348，根据条件分支处理，包含循环遍历。
 // 名称：sqlite3_randomness
 // 地址：0x3f980
 // 组件：libsqlite3.so.0.8.6

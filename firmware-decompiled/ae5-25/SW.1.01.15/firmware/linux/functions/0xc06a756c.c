@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_dump_end 的调用。
+// 功能：FIB6 dump 完成回调，调用 fib6_dump_end 释放遍历状态。
 // 名称：fib6_dump_done
 // 地址：0xc06a756c
 // 组件：Linux

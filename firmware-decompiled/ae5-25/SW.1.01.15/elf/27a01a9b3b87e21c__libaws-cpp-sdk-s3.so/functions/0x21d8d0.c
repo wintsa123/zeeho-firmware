@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 HandleEventInMessage：输出日志或调试信息；调用 Aws::S3::Model::SelectObjectContentHandler::HandleEventInMessage、allocator、std::__cxx11::string::string、find、std::__cxx11::string::~string，使用字符串 "Unable to generate a proper InitialResponse o…"，按多分支选择处理路径，返回处理结果。
 // 名称：HandleEventInMessage
 // 地址：0x21d8d0
 // 组件：libaws-cpp-sdk-s3.so

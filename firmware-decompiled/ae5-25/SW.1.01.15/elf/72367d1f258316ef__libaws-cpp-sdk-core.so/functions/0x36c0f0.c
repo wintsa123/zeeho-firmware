@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Config::AWSProfileConfigLoader::GetProfiles_abi_cxx11_、allocator 的调用。
+// 功能：读取 InstanceProfile 当前凭据的 Expiration，并与当前时间加提前刷新窗口比较，判断实例元数据凭据是否即将过期。
 // 名称：ExpiresSoon
 // 地址：0x36c0f0
 // 组件：libaws-cpp-sdk-core.so

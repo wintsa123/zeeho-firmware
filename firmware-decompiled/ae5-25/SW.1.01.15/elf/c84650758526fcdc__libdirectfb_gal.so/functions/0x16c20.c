@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gal_mod、VectorSignedToFloat 的调用。
+// 功能：实现 scanConvertTriangle：转换、编码或序列化数据；调用 gal_mod、VectorSignedToFloat、scanConvertEdges，操作全局量 LAB_00016cc2，根据条件分支处理，读写参数对象字段。
 // 名称：scanConvertTriangle
 // 地址：0x16c20
 // 组件：libdirectfb_gal.so

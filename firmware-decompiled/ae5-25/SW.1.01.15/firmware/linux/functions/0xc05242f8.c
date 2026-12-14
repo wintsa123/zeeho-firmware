@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device、get_device 的调用。
+// 功能：分区迭代器取下一项：按 flags 跳过整盘/part0，必要时为 part0 分配结构，命中后 get_device 返回。
 // 名称：disk_part_iter_next
 // 地址：0xc05242f8
 // 组件：Linux

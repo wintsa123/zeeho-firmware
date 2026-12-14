@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupBtView::LoadPlugIn：首次加载蓝牙设置插件 libbtsettingctrl.so：调用 SetupControl::loadFuncPlugin，取插件 BtSettingControl/0.1 接口，连接插件 exit 信号到 exitSlot，失败打印错误日志。
 // 名称：LoadPlugIn
 // 地址：0x7fdb0
 // 组件：libsetupviews.so.1.0.0

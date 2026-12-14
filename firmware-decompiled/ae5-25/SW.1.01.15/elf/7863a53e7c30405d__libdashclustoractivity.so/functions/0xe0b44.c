@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::update 的调用。
+// 功能：ChargeWidget::slot_updateTimeout：充电曲线/刻度动画的定时帧更新；按 this+0xcc 方向状态推进：<0 时递增 this+0xc4，超过列表长度-1 则切到 1；==0 时递增 this+0xc8(200)，达到 12 则切到 -1；>0 时 this+0xc0 加 2，越界则清零 c0/c4/c8 并置 0；最后 QGraphicsItem::update 重绘。
 // 名称：slot_updateTimeout
 // 地址：0xe0b44
 // 组件：libdashclustoractivity.so

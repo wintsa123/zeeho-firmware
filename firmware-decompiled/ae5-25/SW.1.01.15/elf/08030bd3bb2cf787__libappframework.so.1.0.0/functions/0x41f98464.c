@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：QSharedPointer<QTimer> 自定义删除器：对象非空时经虚表槽 +0x10 调用销毁函数。
 // 名称：deleter
 // 地址：0x41f98464
 // 组件：libappframework.so.1.0.0

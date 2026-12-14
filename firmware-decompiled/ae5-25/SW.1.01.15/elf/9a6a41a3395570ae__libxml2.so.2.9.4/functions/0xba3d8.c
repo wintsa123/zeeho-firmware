@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListFront、xmlLinkGetData 的调用。
+// 功能：实现 xmlTextWriterFullEndElement：处理相关业务逻辑；调用 xmlListFront、xmlLinkGetData、xmlTextWriterEndAttribute、FUN_000b9f38、xmlOutputBufferWriteString，使用字符串 " "，并访问全局量 LAB_000ba406，根据条件分支处理。
 // 名称：xmlTextWriterFullEndElement
 // 地址：0xba3d8
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 goep_client_disconnect 的调用。
+// 功能：断开 AVRCP 封面传输远端连接：已连接时调用 goep_client_disconnect。
 // 名称：coverart_disconnect_remote
 // 地址：0x48da8
 // 组件：libbt-ipc.so

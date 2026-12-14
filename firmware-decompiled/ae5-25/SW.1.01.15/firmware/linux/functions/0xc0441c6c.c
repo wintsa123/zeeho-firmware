@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的查找路径（irq_find_mapping），调用 irq_get_irq_data、radix_tree_lookup。
+// 功能：在指定 irq_domain 的 radix tree 中按 hwirq 查找已映射的 virq，未映射返回 0
 // 名称：irq_find_mapping
 // 地址：0xc0441c6c
 // 组件：Linux

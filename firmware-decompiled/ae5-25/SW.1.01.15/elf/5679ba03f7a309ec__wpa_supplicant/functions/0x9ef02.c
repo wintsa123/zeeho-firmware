@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c3126、FUN_000204c8、memcmp、FUN_000c38be、FUN_00078914，使用字符串 "WPS: Could not parse ProbeReq from %02x:%02x:…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009ef02
 // 地址：0x9ef02
 // 组件：wpa_supplicant

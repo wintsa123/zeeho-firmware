@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：用已写正文长度回填握手消息头的 3 字节长度字段
 // 名称：FUN_004ab174
 // 地址：0x4ab174
 // 组件：libaws-cpp-sdk-core.so

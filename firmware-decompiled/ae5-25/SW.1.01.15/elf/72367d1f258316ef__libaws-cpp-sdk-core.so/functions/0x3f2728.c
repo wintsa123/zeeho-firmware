@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_assign 的调用。
+// 功能：basic_string::assign(const basic_string&)：转调 _M_assign 复制另一字符串的内容与长度。
 // 名称：assign
 // 地址：0x3f2728
 // 组件：libaws-cpp-sdk-core.so

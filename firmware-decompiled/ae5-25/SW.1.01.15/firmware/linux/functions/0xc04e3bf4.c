@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的发送路径（fuse_send_readpages），调用 fuse_get_attr_version、fuse_request_send、fuse_readpages_end。
+// 功能：发送批量读页请求：为 readpages 填充 FUSE_READ 请求的 opcode、文件句柄、偏移与长度，记录属性版本后发送，并由完成回调处理页面状态。
 // 名称：fuse_send_readpages
 // 地址：0xc04e3bf4
 // 组件：Linux

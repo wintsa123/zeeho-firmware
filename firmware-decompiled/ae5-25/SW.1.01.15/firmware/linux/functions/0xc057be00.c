@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_WriteRegisterEx、gckOS_Delay 的调用。
+// 功能：复位 GPU：向复位/电源寄存器写入序列、延时并等待状态位，确认 GPU 恢复响应。
 // 名称：_ResetGPU
 // 地址：0xc057be00
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_socket_ioctl 的调用。
+// 功能：实现 BIO_socket_nbio：处理相关业务逻辑；调用 BIO_socket_ioctl，返回处理结果。
 // 名称：BIO_socket_nbio
 // 地址：0x7b64c
 // 组件：libcrypto.so.1.1

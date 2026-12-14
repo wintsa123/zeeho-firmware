@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_online、add_cpu_dev_symlink 的调用。
+// 功能：CPU 设备添加回调：若为引导 CPU 则调用 cpufreq_online，随后为 CPU 设备建立指向 policy 的 sysfs 符号链接。
 // 名称：cpufreq_add_dev
 // 地址：0xc05f28b4
 // 组件：Linux

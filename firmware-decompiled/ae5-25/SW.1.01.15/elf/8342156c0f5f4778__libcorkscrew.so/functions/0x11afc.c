@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 free_map_info_list：清理、释放相关资源或注销对象；调用 free，包含循环遍历。
 // 名称：free_map_info_list
 // 地址：0x11afc
 // 组件：libcorkscrew.so

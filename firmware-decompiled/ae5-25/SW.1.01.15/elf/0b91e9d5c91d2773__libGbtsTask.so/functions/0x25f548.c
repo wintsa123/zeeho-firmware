@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_0047f356 的操作。
+// 功能：实现 dm_acl_policy_manager_init：初始化、分配或创建对象并建立所需关联；调用 block，操作全局量 DAT_0047f356、DAT_0047f354。
 // 名称：dm_acl_policy_manager_init
 // 地址：0x25f548
 // 组件：libGbtsTask.so

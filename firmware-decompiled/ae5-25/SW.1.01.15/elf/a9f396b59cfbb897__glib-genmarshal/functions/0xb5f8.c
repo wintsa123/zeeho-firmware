@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、g_slist_prepend 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memcpy、FUN_0000bbbc、g_slist_prepend、g_slist_reverse、g_scanner_new，使用字符串 "/dev/stdin"，并访问全局量 PTR_s_g_cclosure_marshal_VOID__VOID_0000dc8c，根据条件分支处理。
 // 名称：FUN_0000b5f8
 // 地址：0xb5f8
 // 组件：glib-genmarshal

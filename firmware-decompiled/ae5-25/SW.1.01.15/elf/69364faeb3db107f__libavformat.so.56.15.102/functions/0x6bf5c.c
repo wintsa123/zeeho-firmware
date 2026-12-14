@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_rescale_q、av_rescale 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_rescale_q、av_rescale、avio_seek、FUN_0009e558、SBORROW4，使用字符串 "seeking detected on stream #%d with time base…"，并访问全局量 LAB_0006c06e，根据条件分支处理。
 // 名称：FUN_0006bf5c
 // 地址：0x6bf5c
 // 组件：libavformat.so.56.15.102

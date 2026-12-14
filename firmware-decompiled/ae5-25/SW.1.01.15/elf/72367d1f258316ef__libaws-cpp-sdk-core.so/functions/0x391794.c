@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FlushPutArea、unique_lock 的调用。
+// 功能：overflow：刷新已有 put 区，将给定字符写入缓冲/队列并返回字符值；EOF 时返回 not_eof。
 // 名称：overflow
 // 地址：0x391794
 // 组件：libaws-cpp-sdk-core.so

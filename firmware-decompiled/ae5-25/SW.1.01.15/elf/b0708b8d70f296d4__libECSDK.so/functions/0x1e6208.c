@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：实现 X509_NAME_get_entry：查询、读取或获取所需数据；调用 sk_num、sk_value，根据条件分支处理，返回处理结果。
 // 名称：X509_NAME_get_entry
 // 地址：0x1e6208
 // 组件：libECSDK.so

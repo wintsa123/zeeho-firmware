@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_malloc、deflate 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_malloc、FUN_00025846、FUN_00025254、FUN_0002534a、deflate，使用字符串 "Z_OK on Z_FINISH with output space"，并访问全局量 LAB_00025b08，根据条件分支处理。
 // 名称：FUN_00025ac4
 // 地址：0x25ac4
 // 组件：libpng16.so.16.2.0

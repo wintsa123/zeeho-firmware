@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_register 的调用。
+// 功能：实现 sdio_register_driver：初始化、分配或创建对象并建立所需关联；调用 driver_register，读写参数对象字段。
 // 名称：sdio_register_driver
 // 地址：0x186e0
 // 组件：mmc_core.ko

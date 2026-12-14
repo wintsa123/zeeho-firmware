@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iget5_locked、ovl_fill_inode 的调用。
+// 功能：查找或建立 overlay inode：用 iget5_locked 按真实 inode 匹配，复用未初始化 inode 时调用 ovl_fill_inode 填字段、设置 nlink 并 unlock_new_inode。
 // 名称：ovl_get_inode
 // 地址：0xc04ea5f8
 // 组件：Linux

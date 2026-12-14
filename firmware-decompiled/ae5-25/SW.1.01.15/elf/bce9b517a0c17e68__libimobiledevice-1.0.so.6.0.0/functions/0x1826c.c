@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_shutdown、SSL_get_error 的调用。
+// 功能：实现 idevice_connection_disable_bypass_ssl：清理、释放相关资源或注销对象；调用 SSL_shutdown、SSL_get_error、SSL_free、SSL_CTX_free、free，操作全局量 LAB_0001828c、LAB_0001827c，根据条件分支处理，读写参数对象字段。
 // 名称：idevice_connection_disable_bypass_ssl
 // 地址：0x1826c
 // 组件：libimobiledevice-1.0.so.6.0.0

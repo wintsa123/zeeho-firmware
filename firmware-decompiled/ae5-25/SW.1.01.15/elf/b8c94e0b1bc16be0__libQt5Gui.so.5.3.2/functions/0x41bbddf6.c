@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41bbdcb8、FUN_41bbdd90。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41bbdcb8、FUN_41bbdd90、FUN_41bbdd08，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41bbddf6
 // 地址：0x41bbddf6
 // 组件：libQt5Gui.so.5.3.2

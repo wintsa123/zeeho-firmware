@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、arm_copy_to_user 的调用。
+// 功能：hidraw ioctl：处理 HIDIOCGRAWINFO、FEATURE 读写、报告描述符读取等命令，完成设备信息回填和用户态数据拷贝。
 // 名称：hidraw_ioctl
 // 地址：0xc060cb50
 // 组件：Linux

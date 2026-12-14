@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 callWithArgumentList 的调用。
+// 功能：实现 call：处理相关业务逻辑；调用 QDBusAbstractInterface::call、FUN_0002f052、callWithArgumentList、FUN_000242b0，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：call
 // 地址：0x2ec30
 // 组件：libQt5DBus.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fgets 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000119f4、fopen、fprintf、fgets、strlen，使用字符串 "I cannot open %s for reading "，并访问全局量 LAB_00012176，根据条件分支处理。
 // 名称：FUN_0001213c
 // 地址：0x1213c
 // 组件：fw_printenv

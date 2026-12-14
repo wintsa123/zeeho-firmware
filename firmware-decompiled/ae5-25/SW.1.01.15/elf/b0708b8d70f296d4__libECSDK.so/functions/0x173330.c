@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getLocationLineAndColumn_abi_cxx11_、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 getFormattedErrorMessages[abi:cxx11]：输出日志或调试信息；调用 Json::Reader::getFormattedErrorMessages_abi_cxx11_、getLocationLineAndColumn_abi_cxx11_、std::__cxx11::string::_M_replace、std::__cxx11::string::_M_append、operator_delete，使用字符串 " "，并访问全局量 DAT_002c89d4，根据条件分支处理。
 // 名称：getFormattedErrorMessages[abi:cxx11]
 // 地址：0x173330
 // 组件：libECSDK.so

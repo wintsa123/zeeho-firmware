@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 futex_wait 的调用。
+// 功能：futex_wait 系统调用的 restart_block 回调：恢复原始参数并重新执行 futex_wait，依据原 flags 决定是否传入剩余超时。
 // 名称：futex_wait_restart
 // 地址：0xc0450994
 // 组件：Linux

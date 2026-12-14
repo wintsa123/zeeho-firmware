@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrGeneralWarningWithInfo、CIDME_GetCidcb 的调用。
+// 功能：实现 CH_CompletedPackets：处理相关业务逻辑；调用 CsrGeneralWarningWithInfo、CIDME_GetCidcb、dm_acl_is_ble、dm_amp_reserve_credit、CID_SignalNcpInd，使用字符串 "BLUESTACK_WARNING"，并访问全局量 LAB_0026dd08，按多分支选择处理路径。
 // 名称：CH_CompletedPackets
 // 地址：0x26dc54
 // 组件：libGbtsTask.so

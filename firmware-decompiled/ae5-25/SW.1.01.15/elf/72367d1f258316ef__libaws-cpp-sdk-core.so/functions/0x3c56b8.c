@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：在 string→AWSError<CoreErrors> 红黑树中查找唯一插入位置：从根按字符串键大小比较向下遍历，返回候选父节点与是否已存在重复键的标志，供错误名映射插入。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x3c56b8
 // 组件：libaws-cpp-sdk-core.so

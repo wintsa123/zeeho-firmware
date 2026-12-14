@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_mountpoint 的调用。
+// 功能：unhash_mnt：把 mount 从其挂载点哈希结构中摘除并释放 mountpoint 引用（put_mountpoint），清空 mnt_mountpoint/mnt_parent 关联。
 // 名称：unhash_mnt
 // 地址：0xc04a58c8
 // 组件：Linux

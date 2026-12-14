@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：在未来时间调度任务：断言参数有效并记录日志，保存64位执行时间到任务，初始化队列节点与链表节点；把任务推入优先级队列，若成功则按时间戳在定时链表中顺序找到插入位置并插入，最后置调度标志为1。
 // 名称：aws_task_scheduler_schedule_future
 // 地址：0x56fb78
 // 组件：libaws-cpp-sdk-core.so

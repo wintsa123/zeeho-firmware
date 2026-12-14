@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_gadget_get_string），调用 utf8s_to_utf16s。
+// 功能：根据字符串 ID 在 gadget 字符串表中查找并生成 USB 字符串描述符：ID 0 返回语言 ID 描述符，其他 ID 用 utf8s_to_utf16s 转 UTF-16LE。
 // 名称：usb_gadget_get_string
 // 地址：0xc05ce94c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy 的调用。
+// 功能：实现 sm_handle_configure_local_address_req：解析输入并执行相应处理流程；调用 CsrPmemAlloc、memset、FUN_0026b678、tbdaddr_copy、timer_cancel，使用字符串 "BLUESTACK_PANIC"，并访问全局量 DAT_0047f3a0，按多分支选择处理路径。
 // 名称：sm_handle_configure_local_address_req
 // 地址：0x26b8c4
 // 组件：libGbtsTask.so

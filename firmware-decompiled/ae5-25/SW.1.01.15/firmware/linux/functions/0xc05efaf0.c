@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__watchdog_ping 的调用。
+// 功能：喂狗入口：关中断检查看门狗设备未注销后调用 __watchdog_ping，并恢复中断。
 // 名称：watchdog_ping
 // 地址：0xc05efaf0
 // 组件：Linux

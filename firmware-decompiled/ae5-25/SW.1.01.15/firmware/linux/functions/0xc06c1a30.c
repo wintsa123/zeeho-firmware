@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_add_pack、__fanout_link 的调用。
+// 功能：把packet socket注册到packet_type链：dev_add_pack或__fanout_link加入fanout组。
 // 名称：__register_prot_hook.part.0
 // 地址：0xc06c1a30
 // 组件：Linux

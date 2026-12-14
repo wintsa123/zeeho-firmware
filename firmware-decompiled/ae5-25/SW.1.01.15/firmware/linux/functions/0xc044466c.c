@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：执行定时器回调并检测 preempt_count 泄漏，泄漏时打印警告
 // 名称：call_timer_fn.constprop.0
 // 地址：0xc044466c
 // 组件：Linux

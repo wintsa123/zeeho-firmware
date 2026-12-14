@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0xb8 处的操作。
+// 功能：实现 CsrBtCmFlushCmCacheTimeout：执行同步、等待或加解锁操作；调用 __stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtCmFlushCmCacheTimeout
 // 地址：0x198b94
 // 组件：libGbtsTask.so

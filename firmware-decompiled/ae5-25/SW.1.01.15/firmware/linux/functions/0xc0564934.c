@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：查询串口待发送字节数：返回 xmit 环形缓冲当前占用长度。
 // 名称：uart_chars_in_buffer
 // 地址：0xc0564934
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CID_DisconnectCleanup、CH_Close 的调用。
+// 功能：实现 CID_Destroy：清理、释放相关资源或注销对象；调用 CID_DisconnectCleanup、CH_Close、CH_RemoveCidcb、__stack_chk_fail、CIDME_FreeCidcb，根据条件分支处理，读写参数对象字段。
 // 名称：CID_Destroy
 // 地址：0x26e9c8
 // 组件：libGbtsTask.so

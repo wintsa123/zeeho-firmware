@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00029988。
+// 功能：实现 WebRtcSpl_Resample44khzTo32khz：处理相关业务逻辑；调用 FUN_00029988，操作全局量 DAT_00044cba、DAT_00044ccc，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_Resample44khzTo32khz
 // 地址：0x29c08
 // 组件：libwapm.so

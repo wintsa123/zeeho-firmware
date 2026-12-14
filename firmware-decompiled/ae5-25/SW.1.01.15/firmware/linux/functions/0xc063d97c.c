@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、div64_u64 的调用。
+// 功能：预计算包调度速率配置：清零 psched_ratecfg，选择速率参数与倍率（按给定 rate64/rate 比较），保存 rate_bytes_ps、linklayer 并以 1e9/rate 迭代计算 rate_mult 与 shift（最多 35 次迭代直到 mult 适配 32 位）。
 // 名称：psched_ratecfg_precompute
 // 地址：0xc063d97c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_get_state、btAPI_AVRCP_CT_Play 的调用。
+// 功能：AVRCP 播放/暂停切换接口：按当前播放标志决定调用 Play 或 Pause，并在成功切换后翻转状态。
 // 名称：btAPI_AVRCP_CT_Play_Pause
 // 地址：0x47b84
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x1b0c 处的操作。
+// 功能：实现 swr_close：清理、释放相关资源或注销对象；调用 memset、FUN_00012b08、FUN_00014af0、FUN_00012ad8，读写参数对象字段。
 // 名称：swr_close
 // 地址：0x12c26
 // 组件：libswresample.so.1.1.100

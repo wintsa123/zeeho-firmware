@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、hid_ignore_part_0 的调用。
+// 功能：向 HID 总线添加设备：校验设备参数，命中忽略列表则跳过，设置设备类型与电源管理后 device_add 注册，失败打印错误并清理。
 // 名称：hid_add_device
 // 地址：0xc0606a1c
 // 组件：Linux

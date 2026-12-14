@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilBllGetNofEntriesEx、CsrBtUtilBllGetEntryPtrFromIndexEx 的调用。
+// 功能：实现 CsrBtUtilSdrGetServiceUuidType：查询、读取或获取所需数据；调用 CsrBtUtilBllGetNofEntriesEx、CsrBtUtilBllGetEntryPtrFromIndexEx、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtUtilSdrGetServiceUuidType
 // 地址：0x28c9c0
 // 组件：libGbtsTask.so

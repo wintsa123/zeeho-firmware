@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：__iget：对 inode 引用计数执行原子加一（不做状态检查），用于调用者已确认 inode 存活的场景。
 // 名称：__iget
 // 地址：0xc04a36a0
 // 组件：Linux

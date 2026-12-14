@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、yaffs_check_chunk_bit 的调用。
+// 功能：删除 chunk：更新统计、校验块范围与分配位、更新最老脏块序号，按需向 NAND 写入删除标签；按块状态归还空闲 chunk 计数、清位图并递减有效 chunk 计数，块空时调用 yaffs_block_became_dirty。
 // 名称：yaffs_chunk_del.part.0
 // 地址：0xc04f1f20
 // 组件：Linux

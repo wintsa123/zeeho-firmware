@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 each_symbol_section、module_put 的调用。
+// 功能：查找导出符号所属模块并调用 module_put 释放引用；无法确认所属模块时触发错误中止路径。
 // 名称：__symbol_put
 // 地址：0xc0452ff4
 // 组件：Linux

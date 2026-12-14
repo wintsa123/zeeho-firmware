@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 testing::internal::UniversalPrintArray。
+// 功能：打印以 NUL 结尾的 wchar_t 字符串，缺少终止 NUL 时追加提示。
 // 名称：FUN_000b733c
 // 地址：0xb733c
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Heartbeat_cleanup、RTK_btservice_destroyed 的调用。
+// 功能：实现 userial_vendor_close：清理、释放相关资源或注销对象；调用 Heartbeat_cleanup、RTK_btservice_destroyed、userial_send_close_signal、close、pthread_join，操作全局量 DAT_0003b418、DAT_0003b580，根据条件分支处理。
 // 名称：userial_vendor_close
 // 地址：0x17b50
 // 组件：libbt-vendor.so

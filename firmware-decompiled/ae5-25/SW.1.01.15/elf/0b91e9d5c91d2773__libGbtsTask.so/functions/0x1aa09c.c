@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 returnAclConnectionElement、BKV_Scan32Single 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 BKV_Scan32Single、CsrBtCmL2caConftabExtendedFeatures、BKV_JumpToKey、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001aa09c
 // 地址：0x1aa09c
 // 组件：libGbtsTask.so

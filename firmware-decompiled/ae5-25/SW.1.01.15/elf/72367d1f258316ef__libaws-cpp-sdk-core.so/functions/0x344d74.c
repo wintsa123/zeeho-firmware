@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rb_tree_iterator 的调用。
+// 功能：_Rb_tree_const_iterator 的 _M_const_cast：把 const_iterator 转换为可写 _Rb_tree_iterator，返回包装后的迭代器。
 // 名称：_M_const_cast
 // 地址：0x344d74
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pollInner 的调用。
+// 功能：实现 pollOnce：执行同步、等待或加解锁操作；调用 android::Looper::pollOnce、pollInner，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：pollOnce
 // 地址：0x1f514
 // 组件：libutils.so

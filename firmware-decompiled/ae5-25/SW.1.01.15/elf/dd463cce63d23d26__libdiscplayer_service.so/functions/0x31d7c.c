@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 DVD_Cmd：处理相关业务逻辑；调用 BpDiscPlayer::DVD_Cmd、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：DVD_Cmd
 // 地址：0x31d7c
 // 组件：libdiscplayer_service.so

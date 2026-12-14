@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：检查 PSK 是否具备协商所需身份和密钥材料；先检查 param_1 是否为空；主要调用 CARRY4、FUN_0049b7f0、FUN_004fbab4；返回计算结果或状态码。
 // 名称：FUN_004c52a8
 // 地址：0x4c52a8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fflush、fputs 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 fflush、fputs、vfprintf、isatty、vsyslog，使用字符串 "BUG:"，根据条件分支处理。
 // 名称：FUN_00012684
 // 地址：0x12684
 // 组件：mount.exfat-fuse

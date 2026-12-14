@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2[0x1e] == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00197ec8、FUN_0019a4c8、FUN_00198f5c、FUN_001af598、FUN_001af5a4，使用字符串 "IwESaIwEE7replaceEN9__gnu_cxx17__normal_itera…"，并访问全局量 LAB_0019a63e，根据条件分支处理。
 // 名称：FUN_0019a54c
 // 地址：0x19a54c
 // 组件：libECSDK.so

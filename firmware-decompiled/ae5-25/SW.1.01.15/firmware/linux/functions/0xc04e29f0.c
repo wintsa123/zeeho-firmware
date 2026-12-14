@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的释放路径（fuse_release_nowrite），调用 fuse_set_nowrite_part_0、fuse_flush_writepages。
+// 功能：退出写保护：若 nowrite 计数异常触发断言，否则清零计数并调用 fuse_flush_writepages 把挂起的写回请求刷出。
 // 名称：fuse_release_nowrite
 // 地址：0xc04e29f0
 // 组件：Linux

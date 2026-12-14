@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc04f6ccd 写入 param_1 偏移 0x9c 处的操作。
+// 功能：安装 YAFFS2 tags marshall 驱动回调：在 dev 的回调指针为空时填入写、读、查询块状态与标记坏块函数。
 // 名称：yaffs_tags_marshall_install
 // 地址：0xc04f6d60
 // 组件：Linux

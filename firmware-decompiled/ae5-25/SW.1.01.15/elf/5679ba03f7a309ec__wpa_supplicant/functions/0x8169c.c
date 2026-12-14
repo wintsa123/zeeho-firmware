@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 time、FUN_000204c8、timer、FUN_0008136c、FUN_00020888，使用字符串 "KaY: Participant timer (ifname=%s)"，并访问全局量 LAB_000816e0，根据条件分支处理。
 // 名称：FUN_0008169c
 // 地址：0x8169c
 // 组件：wpa_supplicant

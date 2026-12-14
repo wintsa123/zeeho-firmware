@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRelaxNGFree、xmlRelaxNGFreeValidCtxt 的调用。
+// 功能：实现 xmlTextReaderRelaxNGSetSchema：设置、写入或发送数据；调用 xmlRelaxNGFree、xmlRelaxNGFreeValidCtxt、xmlRelaxNGNewValidCtxt、xmlRelaxNGSetValidErrors、xmlRelaxNGSetValidStructuredErrors，操作全局量 LAB_0008f09e_1、LAB_0008f00c_1，根据条件分支处理，读写参数对象字段。
 // 名称：xmlTextReaderRelaxNGSetSchema
 // 地址：0x91254
 // 组件：libxml2.so.2.7.8

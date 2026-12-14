@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、LZCOUNT 的调用。
+// 功能：用调用者提供的外部缓冲区初始化 kfifo：校验 size 为 2 的幂并记录结构字段、重置 in/out 为 0，参数非法返回 -EINVAL。
 // 名称：__kfifo_init
 // 地址：0xc053b928
 // 组件：Linux

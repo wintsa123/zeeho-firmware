@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在 sequence 计数保护下读取并返回当前 TAI 相对于 UTC 的偏移秒数，供时钟接口叠加闰秒修正。
 // 名称：timekeeping_get_tai_offset
 // 地址：0xc0449e5c
 // 组件：Linux

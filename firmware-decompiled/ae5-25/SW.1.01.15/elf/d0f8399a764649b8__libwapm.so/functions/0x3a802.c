@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcNsx_set_policy_core 的调用。
+// 功能：实现 ConfigureHandle：解析输入并执行相应处理流程；调用 webrtc::NoiseSuppressionImpl::ConfigureHandle、WebRtcNsx_set_policy_core，根据条件分支处理，返回处理结果。
 // 名称：ConfigureHandle
 // 地址：0x3a802
 // 组件：libwapm.so

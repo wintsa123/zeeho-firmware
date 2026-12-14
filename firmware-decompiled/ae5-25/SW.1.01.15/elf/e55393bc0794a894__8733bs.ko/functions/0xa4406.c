@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_odm_init_ic_type、odm_cmn_info_init 的调用。
+// 功能：实现 Init_ODM_ComInfo：初始化、分配或创建对象并建立所需关联；调用 rtw_odm_init_ic_type、odm_cmn_info_init、rtw_odm_update_dfs_region、odm_cmn_info_hook、phydm_adaptivity_info_init，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：Init_ODM_ComInfo
 // 地址：0xa4406
 // 组件：8733bs.ko

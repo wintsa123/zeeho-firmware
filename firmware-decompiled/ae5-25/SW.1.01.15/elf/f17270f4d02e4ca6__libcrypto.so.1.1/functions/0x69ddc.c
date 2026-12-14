@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_NAME_entry_count、X509_NAME_get_entry 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_NAME_entry_count、X509_NAME_get_entry、X509_NAME_ENTRY_set、X509_NAME_ENTRY_get_object、X509_NAME_ENTRY_get_data，使用字符串 " "，并访问全局量 DAT_001b34ac，根据条件分支处理。
 // 名称：FUN_00069ddc
 // 地址：0x69ddc
 // 组件：libcrypto.so.1.1

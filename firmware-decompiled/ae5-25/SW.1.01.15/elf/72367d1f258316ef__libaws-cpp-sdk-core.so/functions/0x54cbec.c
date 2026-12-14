@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：判断端点规则值/表达式类型：读取字段并返回类型枚举；入参 param_1，返回单字节标志/状态。
 // 名称：FUN_0054cbec
 // 地址：0x54cbec
 // 组件：libaws-cpp-sdk-core.so

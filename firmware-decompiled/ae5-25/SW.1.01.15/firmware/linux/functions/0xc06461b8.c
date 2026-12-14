@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、sock_i_ino 的调用。
+// 功能：netlink socket 的 /proc 顺序文件输出：表头打印列名，数据行用 seq_printf 输出 sock 指针、协议号、pid、组播位图、接收/发送内存、dump 状态、锁、丢包与 inode。
 // 名称：netlink_seq_show
 // 地址：0xc06461b8
 // 组件：Linux

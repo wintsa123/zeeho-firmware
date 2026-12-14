@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、free_one_page 的调用。
+// 功能：快速释放单页到 per-cpu 页列表：检查 page 状态与 order，按冷/热参数选择 pcp 列表并更新 count，超过 high 水位时批量归还 buddy。
 // 名称：free_hot_cold_page
 // 地址：0xc04667a8
 // 组件：Linux

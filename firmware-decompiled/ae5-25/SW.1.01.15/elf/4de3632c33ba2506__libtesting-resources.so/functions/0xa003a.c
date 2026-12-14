@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁单个 pair<char const*,string>* 元素（空指针安全）。
 // 名称：_Destroy<std::pair<char_const*,std::__cxx11::string>*>
 // 地址：0xa003a
 // 组件：libtesting-resources.so

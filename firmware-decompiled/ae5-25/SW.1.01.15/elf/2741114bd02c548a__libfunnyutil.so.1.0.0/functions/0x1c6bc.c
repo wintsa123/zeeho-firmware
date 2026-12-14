@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFunnyPlayerSessionPrivate::listLock、QMutex::lock 的调用。
+// 功能：实现 manageActList：处理相关业务逻辑；调用 QFunnyPlayerSession::manageActList、QFunnyPlayerSessionPrivate::listLock、QMutex::lock、QFunnyPlayerSessionPrivate::listUnlock、QMessageLogger::debug，使用字符串 "qfunnyplayersession.cpp"，根据条件分支处理，包含循环遍历。
 // 名称：manageActList
 // 地址：0x1c6bc
 // 组件：libfunnyutil.so.1.0.0

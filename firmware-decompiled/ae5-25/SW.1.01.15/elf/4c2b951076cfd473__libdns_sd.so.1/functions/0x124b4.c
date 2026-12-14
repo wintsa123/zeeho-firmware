@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、DNSServiceRefDeallocate 的调用。
+// 功能：实现 DNSServiceResolve：解析输入并执行相应处理流程；调用 FUN_00011dd4、strlen、FUN_00011568、DNSServiceRefDeallocate、put_uint32，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：DNSServiceResolve
 // 地址：0x124b4
 // 组件：libdns_sd.so.1

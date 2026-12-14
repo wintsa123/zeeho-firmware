@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_ref_down、direct_mutex_lock 的调用。
+// 功能：实现 CoreGraphicsStateClient_Deinit：清理、释放相关资源或注销对象；调用 fusion_ref_down、direct_mutex_lock、std::__detail::_List_node_base::_M_unhook、operator_delete、direct_mutex_unlock，操作全局量 DAT_000c0c00、DAT_000c0c18，根据条件分支处理，包含循环遍历。
 // 名称：CoreGraphicsStateClient_Deinit
 // 地址：0x3c30c
 // 组件：libdirectfb-1.6.so.0.3.0

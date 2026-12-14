@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_INTEGER_to_BN、BN_num_bits 的调用。
+// 功能：实现 i2s_ASN1_INTEGER：处理相关业务逻辑；调用 ASN1_INTEGER_to_BN、BN_num_bits、BN_bn2dec、FUN_00170138、ERR_put_error，使用字符串 "crypto/x509v3/v3_utl.c"，并访问全局量 LAB_001706fa，根据条件分支处理。
 // 名称：i2s_ASN1_INTEGER
 // 地址：0x1706d4
 // 组件：libcrypto.so.1.1

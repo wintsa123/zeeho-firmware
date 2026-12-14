@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_release 的调用。
+// 功能：递减 PKCS#11 库对象引用计数，归零时卸载库并释放资源
 // 名称：aws_pkcs11_lib_release
 // 地址：0x47332e
 // 组件：libaws-cpp-sdk-core.so

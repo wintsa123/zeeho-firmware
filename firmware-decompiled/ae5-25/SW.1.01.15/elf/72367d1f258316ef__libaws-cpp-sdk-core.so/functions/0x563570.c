@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_linked_hash_table_put、aws_linked_hash_table_get_element_count 的调用。
+// 功能：向 FIFO 缓存写入键值：调用链接哈希表 put，失败返回 -1；写入后若条目数超过最大容量，则取最旧节点并删除对应条目，返回删除结果。
 // 名称：FUN_00563570
 // 地址：0x563570
 // 组件：libaws-cpp-sdk-core.so

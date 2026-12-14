@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：流密码记录解密：解密流密码记录并校验 MAC；主要调用 FUN_00482df8、FUN_00514ee0、FUN_0051626a、FUN_00515e98；失败返回 -1。
 // 名称：FUN_004c8940
 // 地址：0x4c8940
 // 组件：libaws-cpp-sdk-core.so

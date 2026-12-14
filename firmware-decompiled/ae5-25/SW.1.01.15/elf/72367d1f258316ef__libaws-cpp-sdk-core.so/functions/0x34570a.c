@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::_Destroy<DirectoryEntry*>（指针区间重载）：遍历并销毁区间元素，内部直接调用元素析构。
 // 名称：_Destroy<Aws::FileSystem::DirectoryEntry*>
 // 地址：0x34570a
 // 组件：libaws-cpp-sdk-core.so

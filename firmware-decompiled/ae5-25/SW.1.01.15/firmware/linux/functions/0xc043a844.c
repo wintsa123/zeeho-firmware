@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：读取某 CPU 的 cpuusage 计数：关中断下根据 cpuacct 的 percpu 指针读取对应 CPU 的值并累加，返回 64 位结果。
 // 名称：cpuacct_cpuusage_read.constprop.0
 // 地址：0xc043a844
 // 组件：Linux

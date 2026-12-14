@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_trylock、speed_show_part_0 的调用。
+// 功能：sysfs 读取物理交换芯片 ID：获取 rtnl 锁失败走 restart_syscall 重试路径；持锁后设备状态小于 2 时返回 -EOPNOTSUPP，否则返回 -EINVAL。
 // 名称：phys_switch_id_show
 // 地址：0xc063b35c
 // 组件：Linux

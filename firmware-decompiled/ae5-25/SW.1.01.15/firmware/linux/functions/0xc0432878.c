@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、sched_change_group 的调用。
+// 功能：CPU cgroup 的 fork 钩子：关中断后调用 sched_change_group 把新任务挂到父任务所在调度组并更新组负载。
 // 名称：cpu_cgroup_fork
 // 地址：0xc0432878
 // 组件：Linux

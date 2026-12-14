@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、scnprintf 的调用。
+// 功能：实现 fill_registers_buffer：处理相关业务逻辑；调用 disableIRQinterrupts、scnprintf、SUSPENDED、FUN_000118b0、DataSynchronizationBarrier，使用字符串 "ohci_hcd"，并访问全局量 LAB_00011fc0，根据条件分支处理。
 // 名称：fill_registers_buffer
 // 地址：0x11bc8
 // 组件：ohci-hcd.ko

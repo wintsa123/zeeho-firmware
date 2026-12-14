@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock、std::__shared_ptr::operator_cast_to_bool 的调用。
+// 功能：客户端连接关闭回调：从回调数据弱引用 lock 出 HttpClientConnection，调用 shutdown std::function(connection,error_code)，随后 Delete<ConnectionCallbackData>。
 // 名称：s_onClientConnectionShutdown
 // 地址：0x3f60ea
 // 组件：libaws-cpp-sdk-core.so

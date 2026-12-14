@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：调用 unlink 删除文件；成功或 errno==ENOENT 视为成功，否则记录错误码并返回假。
 // 名称：RemoveFileIfExists
 // 地址：0x38b4d4
 // 组件：libaws-cpp-sdk-core.so

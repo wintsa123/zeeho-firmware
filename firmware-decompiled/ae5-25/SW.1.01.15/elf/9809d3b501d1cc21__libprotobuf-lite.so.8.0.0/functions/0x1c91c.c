@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 Has：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::ExtensionSet::Has，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：Has
 // 地址：0x1c91c
 // 组件：libprotobuf-lite.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mincore_unmapped_range、mincore_page 的调用。
+// 功能：mincore 的 PTE 遍历回调：逐 PTE 判断有效性，普通页看 PageUptodate/换页项/匿名页判断驻留，文件页走 mincore_page，写入 vec 标志；不在内存的项清零，返回 0。
 // 名称：mincore_pte_range
 // 地址：0xc047cc8c
 // 组件：Linux

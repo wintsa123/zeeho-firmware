@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：StringWheelWidget::items：返回内部字符串列表的拷贝。
 // 名称：items
 // 地址：0x86ef6
 // 组件：libsetupviews.so.1.0.0

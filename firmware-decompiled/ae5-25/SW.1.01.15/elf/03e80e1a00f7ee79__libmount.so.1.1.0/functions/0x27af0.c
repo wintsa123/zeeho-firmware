@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_context_is_parent、__assert_fail 的调用。
+// 功能：实现 mnt_context_wait_for_children：中止执行流程或报告断言失败；调用 mnt_context_is_parent、__assert_fail、__errno_location、getpid、fprintf，使用字符串 "mnt_context_is_parent(cxt)"，并访问全局量 DAT_00058808，根据条件分支处理。
 // 名称：mnt_context_wait_for_children
 // 地址：0x27af0
 // 组件：libmount.so.1.1.0

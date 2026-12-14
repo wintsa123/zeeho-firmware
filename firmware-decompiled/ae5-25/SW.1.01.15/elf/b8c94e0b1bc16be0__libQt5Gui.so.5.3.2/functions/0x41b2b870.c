@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::hasProperty、QTextFormat::property 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTextFormat::hasProperty、QTextFormat::property、QVariant::toString、QVariant::~QVariant、FUN_41b28ef8，使用字符串 "background"，并访问全局量 LAB_41b2b8f0，根据条件分支处理。
 // 名称：FUN_41b2b870
 // 地址：0x41b2b870
 // 组件：libQt5Gui.so.5.3.2

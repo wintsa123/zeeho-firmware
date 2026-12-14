@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __android_log_print、__assert_fail、usb::hotplug_callback_detach、libusb_get_device_descriptor、FUN_000203bc，使用字符串 "UsbDetector"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00020430
 // 地址：0x20430
 // 组件：device_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type 的调用。
+// 功能：把IPv6地址与端口写入sockaddr：遇IPv4映射地址时转换为sockaddr_in。
 // 名称：inet6_csk_addr2sockaddr
 // 地址：0xc06ba6f8
 // 组件：Linux

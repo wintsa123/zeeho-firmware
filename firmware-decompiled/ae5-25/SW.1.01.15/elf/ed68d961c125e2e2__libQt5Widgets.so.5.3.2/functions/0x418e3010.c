@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、QFont::operator_cast_to_QVariant 的调用。
+// 功能：实现 inputMethodQuery：查询、读取或获取所需数据；调用 QLineEdit::inputMethodQuery、FUN_418e36f4、QVariant::QVariant、FUN_4186e0ca、QFont::operator_cast_to_QVariant，操作全局量 LAB_418e3084、LAB_418e302a，根据条件分支处理，读写参数对象字段。
 // 名称：inputMethodQuery
 // 地址：0x418e3010
 // 组件：libQt5Widgets.so.5.3.2

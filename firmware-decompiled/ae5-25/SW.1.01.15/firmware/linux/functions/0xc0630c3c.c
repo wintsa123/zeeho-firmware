@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：启动或重启邻居定时器：设置到期时间并调用 mod_timer；若定时器之前已挂起则打印 NEIGH: BUG, double timer add 告警。
 // 名称：neigh_add_timer
 // 地址：0xc0630c3c
 // 组件：Linux

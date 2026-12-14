@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::substr、std::__cxx11::stoi 的调用。
+// 功能：解析自动连接状态字符串并回调整数值。
 // 名称：responseAutoConnectStatus
 // 地址：0x189b8
 // 组件：libbt936module.so

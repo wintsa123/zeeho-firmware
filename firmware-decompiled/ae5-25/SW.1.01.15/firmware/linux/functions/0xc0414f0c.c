@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：CPU v7 的 proc_fin：清除 CP15 控制寄存器中的 I/C 位以关闭 cache
 // 名称：cpu_v7_proc_fin
 // 地址：0xc0414f0c
 // 组件：Linux

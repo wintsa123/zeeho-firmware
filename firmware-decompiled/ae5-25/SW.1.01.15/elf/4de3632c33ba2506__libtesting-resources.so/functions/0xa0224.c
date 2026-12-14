@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：未初始化复制实现：循环到 last 前，通过 allocator construct 构造 move_iterator 指向的 pair。
 // 名称：__uninit_copy<std::move_iterator<std::pair<char_const*,std::__cxx11::string>*>,std::pair<char_const*,std::__cxx11::string>*>
 // 地址：0xa0224
 // 组件：libtesting-resources.so

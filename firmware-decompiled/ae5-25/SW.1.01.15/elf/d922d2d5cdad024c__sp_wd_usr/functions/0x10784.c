@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getopt、__ctype_b_loc 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 getopt、__ctype_b_loc、fprintf、atoi、abort，使用字符串 "det:T:"，并访问全局量 LAB_000107a8，根据条件分支处理。
 // 名称：FUN_00010784
 // 地址：0x10784
 // 组件：sp_wd_usr

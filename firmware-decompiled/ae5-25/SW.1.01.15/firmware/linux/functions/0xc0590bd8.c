@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_for_each 的调用。
+// 功能：从全局 loop 传输表移除已注册的传输回调类型。
 // 名称：loop_unregister_transfer
 // 地址：0xc0590bd8
 // 组件：Linux

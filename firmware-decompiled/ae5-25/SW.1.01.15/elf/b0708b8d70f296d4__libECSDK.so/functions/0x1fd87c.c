@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
+// 功能：实现 BN_mod_mul_reciprocal：处理相关业务逻辑；调用 BN_CTX_start、BN_CTX_get、BN_sqr、BN_mul、BN_div_recp，操作全局量 LAB_001fd8cc，根据条件分支处理，返回处理结果。
 // 名称：BN_mod_mul_reciprocal
 // 地址：0x1fd87c
 // 组件：libECSDK.so

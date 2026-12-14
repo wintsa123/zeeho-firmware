@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetUnitTestImpl、UnitTestImpl::type_parameterized_test_registry 的调用。
+// 功能：注册类型参数化测试套件：向 UnitTestImpl::type_parameterized_test_registry 登记套件与位置。
 // 名称：RegisterTypeParameterizedTestSuite
 // 地址：0xa66e4
 // 组件：libtesting-resources.so

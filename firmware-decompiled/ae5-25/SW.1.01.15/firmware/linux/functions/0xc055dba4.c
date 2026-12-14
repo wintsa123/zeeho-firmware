@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、do_compute_shiftstate 的调用。
+// 功能：设置 VC 键盘模式：按值 0-4 修改 (&DAT_c084833f)[5*vc] 的 0x70/0x30 模式位，并在模式切换时重算修饰键状态。
 // 名称：vt_do_kdskbmode
 // 地址：0xc055dba4
 // 组件：Linux

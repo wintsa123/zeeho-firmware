@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 left、resize 的调用。
+// 功能：实现 leftJustified：处理相关业务逻辑；调用 QString::leftJustified、left、FUN_414d7bdc、resize、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：leftJustified
 // 地址：0x41510c50
 // 组件：libQt5Core.so.5.3.2

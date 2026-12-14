@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0002a528、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、software_interrupt，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00020828
 // 地址：0x20828
 // 组件：libubsan.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CompletedPart 的调用。
+// 功能：std::_Destroy_aux<false>::__destroy<Aws::S3::Model::CompletedPart*>：对区间内每个 CompletedPart 逐个调用析构函数。
 // 名称：__destroy<Aws::S3::Model::CompletedPart*>
 // 地址：0x37a84
 // 组件：libvehiclesignalmodule.so

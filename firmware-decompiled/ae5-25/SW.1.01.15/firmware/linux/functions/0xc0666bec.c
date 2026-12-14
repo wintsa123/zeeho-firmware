@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：重传 SYN-ACK 的实际发送逻辑：复用请求 sock 的路由与选项，调用 tcp_make_synack 构造并发送报文。
 // 名称：tcp_rtx_synack.part.0
 // 地址：0xc0666bec
 // 组件：Linux

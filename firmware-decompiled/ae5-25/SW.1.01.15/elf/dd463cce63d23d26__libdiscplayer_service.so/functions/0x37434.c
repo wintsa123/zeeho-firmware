@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 DVD_SetValue_InChangePML：设置、写入或发送数据；调用 spdiscplayer::DiscPlayer::DVD_SetValue_InChangePML，操作全局量 LAB_0002992c，返回处理结果。
 // 名称：DVD_SetValue_InChangePML
 // 地址：0x37434
 // 组件：libdiscplayer_service.so

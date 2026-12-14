@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedTimerCancel、CsrBtCmDataRes_struct 的调用。
+// 功能：实现 CsrBtHfHsXStateCmDataIndHandler：处理相关业务逻辑；调用 CsrSchedTimerCancel、CsrBtCmDataRes_struct、CsrBtCmPutMessageDownstream、CsrPmemAlloc、memcpy，使用字符串 "HF[%d] REV:%.*s"，并访问全局量 LAB_00178290，根据条件分支处理。
 // 名称：CsrBtHfHsXStateCmDataIndHandler
 // 地址：0x178138
 // 组件：libGbtsTask.so

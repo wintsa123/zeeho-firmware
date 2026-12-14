@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtUtilSdpRfcInit 的调用。
+// 功能：实现 ObexUtilConnectRequestEx：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、FUN_0015a1d8、CsrBtUtilSdpRfcInit、ap_is_log_enable、get_log_level，使用字符串 "--| %s disconnectResultFunc=%p,connectResultH…"，并访问全局量 LAB_0015fcb8_1，根据条件分支处理。
 // 名称：ObexUtilConnectRequestEx
 // 地址：0x1611f8
 // 组件：libGbtsTask.so

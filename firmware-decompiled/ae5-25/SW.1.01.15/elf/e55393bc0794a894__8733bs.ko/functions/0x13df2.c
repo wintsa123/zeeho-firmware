@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_init_listhead、rtw_end_of_queue_search 的调用。
+// 功能：实现 session_tracker_chk_for_sta：处理相关业务逻辑；调用 _rtw_init_listhead、rtw_end_of_queue_search、_rtw_get_passing_time_ms、rtw_list_insert_tail、__local_bh_enable_ip，操作全局量 LAB_00013e9e，根据条件分支处理，包含循环遍历。
 // 名称：session_tracker_chk_for_sta
 // 地址：0x13df2
 // 组件：8733bs.ko

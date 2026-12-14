@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 print_hex_dump 的调用。
+// 功能：usbfs 调试日志：在 usbmon 未开启时按 URB 的线性缓冲或 SG 列表用 print_hex_dump 打印传输数据（最多 64K）。
 // 名称：snoop_urb_data
 // 地址：0xc05c7ecc
 // 组件：Linux

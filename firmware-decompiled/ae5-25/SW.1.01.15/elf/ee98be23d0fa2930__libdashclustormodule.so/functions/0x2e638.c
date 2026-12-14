@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：返回蓝牙电话状态结构 _sTypeInfo_BtPhone：把 this+0x10 起 0x420 字节拷入返回缓冲并打印关键字段。
 // 名称：get_dashclutorModule_btphoneInfo
 // 地址：0x2e638
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_4 与掩码 0x4000 按位与的结果是否为零。
+// 功能：实现 __int_to_char<wchar_t,unsigned_long>：处理相关业务逻辑；调用 std::__int_to_char<wchar_t, unsigned long>、std::__int_to_char<wchar_t,unsigned_long>，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__int_to_char<wchar_t,unsigned_long>
 // 地址：0x274944
 // 组件：libECSDK.so

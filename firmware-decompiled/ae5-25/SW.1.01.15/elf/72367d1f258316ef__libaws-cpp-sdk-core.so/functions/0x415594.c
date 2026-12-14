@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_invoke_shutdown_callback、aws_mem_release 的调用。
+// 功能：递减默认凭证链内部引用计数，归零时调用关停回调并释放 provider 内存。
 // 名称：FUN_00415594
 // 地址：0x415594
 // 组件：libaws-cpp-sdk-core.so

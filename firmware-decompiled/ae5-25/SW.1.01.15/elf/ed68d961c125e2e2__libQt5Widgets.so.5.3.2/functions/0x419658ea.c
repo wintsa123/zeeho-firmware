@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toPoint、QWidget::move 的调用。
+// 功能：实现 itemChange：处理相关业务逻辑；调用 QGraphicsProxyWidget::itemChange、FUN_4186e0fe、QVariant::toPoint、QWidget::move、QGraphicsItem::isVisible，操作全局量 LAB_419659d0，按多分支选择处理路径，读写参数对象字段。
 // 名称：itemChange
 // 地址：0x419658ea
 // 组件：libQt5Widgets.so.5.3.2

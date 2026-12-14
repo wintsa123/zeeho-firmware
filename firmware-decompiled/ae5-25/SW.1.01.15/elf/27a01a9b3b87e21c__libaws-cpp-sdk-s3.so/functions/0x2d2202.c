@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Malloc 的调用。
+// 功能：实现 NewArray<unsigned_char>：初始化、分配或创建对象并建立所需关联；调用 Aws::NewArray<unsigned char>、Aws::NewArray<unsigned_char>、ShouldConstructArrayMembers<unsigned_char>、ShouldDestroyArrayMembers<unsigned_char>、std::max<unsigned_int>，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：NewArray<unsigned_char>
 // 地址：0x2d2202
 // 组件：libaws-cpp-sdk-s3.so

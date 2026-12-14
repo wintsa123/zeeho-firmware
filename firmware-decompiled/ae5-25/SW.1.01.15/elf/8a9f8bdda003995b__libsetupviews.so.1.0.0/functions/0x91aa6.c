@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<QSharedPointer<_FilterInfo>> 数据块析构：先用 FUN_00091a82 清理元素，再 QListData::dispose。
 // 名称：FUN_00091aa6
 // 地址：0x91aa6
 // 组件：libsetupviews.so.1.0.0

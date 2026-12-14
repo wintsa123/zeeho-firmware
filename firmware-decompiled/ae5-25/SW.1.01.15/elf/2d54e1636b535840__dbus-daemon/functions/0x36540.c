@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getuid、getrlimit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 getuid、getrlimit、__errno_location、FUN_00034e20、FUN_00031f58，使用字符串 "__rlimit_resource"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00036540
 // 地址：0x36540
 // 组件：dbus-daemon

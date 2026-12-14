@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：Aws::MakeShared 为 DefaultAES_CTRFactory 分配对象存储并默认构造实例，返回 shared_ptr<DefaultAES_CTRFactory>。
 // 名称：MakeShared<DefaultAES_CTRFactory>
 // 地址：0x3572da
 // 组件：libaws-cpp-sdk-core.so

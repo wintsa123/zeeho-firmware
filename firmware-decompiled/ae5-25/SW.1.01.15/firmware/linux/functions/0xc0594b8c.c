@@ -1,4 +1,4 @@
-// 功能：功能未能确认；背光的保存路径（backlight_duty_store），调用 simple_strtoul、queue_work_on、hal_pwm_set_duty。
+// 功能：写背光占空比：解析空格分隔的数值，调试开关开启时打印，写入目标占空比并触发渐变工作或直接设置 PWM。
 // 名称：backlight_duty_store
 // 地址：0xc0594b8c
 // 组件：Linux

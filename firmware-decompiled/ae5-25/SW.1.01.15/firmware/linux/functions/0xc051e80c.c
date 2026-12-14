@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、blk_execute_rq_nowait 的调用。
+// 功能：同步执行透传请求：准备 sense buffer 和完成信号，调用 blk_execute_rq_nowait 下发，随后等待完成并返回请求状态，清理 sense 指针。
 // 名称：blk_execute_rq
 // 地址：0xc051e80c
 // 组件：Linux

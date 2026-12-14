@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avfilter_get_video_buffer_ref_from_arrays、avfilter_copy_frame_props 的调用。
+// 功能：实现 avfilter_get_video_buffer_ref_from_frame：查询、读取或获取所需数据；调用 avfilter_get_video_buffer_ref_from_arrays、avfilter_copy_frame_props、avfilter_unref_bufferp，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：avfilter_get_video_buffer_ref_from_frame
 // 地址：0x34980
 // 组件：libavfilter.so.5.2.103

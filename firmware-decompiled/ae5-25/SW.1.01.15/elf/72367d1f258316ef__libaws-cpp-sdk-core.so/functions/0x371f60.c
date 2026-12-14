@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Config::GetCachedConfigProfile、Config::Profile::IsSsoSessionSet 的调用。
+// 功能：SSOBearerTokenProvider 的 WriteAccessTokenFile 实现：把更新后的 SSO 访问令牌、过期时间与关联字段序列化并写回本地缓存文件。
 // 名称：WriteAccessTokenFile
 // 地址：0x371f60
 // 组件：libaws-cpp-sdk-core.so

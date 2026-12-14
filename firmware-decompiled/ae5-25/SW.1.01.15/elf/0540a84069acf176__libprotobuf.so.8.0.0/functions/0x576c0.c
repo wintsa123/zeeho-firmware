@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::VarintSize32Fallback、io::CodedOutputStream::VarintSize64 的调用。
+// 功能：实现 ByteSize：检查条件或比较数据并返回判断结果；调用 google::protobuf::internal::ExtensionSet::Extension::ByteSize、io::CodedOutputStream::VarintSize32Fallback、io::CodedOutputStream::VarintSize64、CARRY4、LogMessage::LogMessage，使用字符串 "google/protobuf/extension_set.cc"，并访问全局量 LAB_0…
 // 名称：ByteSize
 // 地址：0x576c0
 // 组件：libprotobuf.so.8.0.0

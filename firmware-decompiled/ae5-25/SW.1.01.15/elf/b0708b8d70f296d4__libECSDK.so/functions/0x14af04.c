@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getQuestion、GetLLQOptData 的调用。
+// 功能：实现 uDNS_recvLLQResponse：查询、读取或获取所需数据；调用 getQuestion、GetLLQOptData、SameDomainName、DNSTypeName、debugf_，使用字符串 "uDNS_recvLLQResponse found %##s (%s) %d %#a %…"，并访问全局量 LAB_0014af60，根据条件分支处理。
 // 名称：uDNS_recvLLQResponse
 // 地址：0x14af04
 // 组件：libECSDK.so

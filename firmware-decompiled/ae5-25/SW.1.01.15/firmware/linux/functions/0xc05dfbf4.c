@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、usb_ep_free_request 的调用。
+// 功能：释放单个 ADB usb_request：先 kfree 请求的数据缓冲（*param_1），再调用 usb_ep_free_request 把请求归还端点。
 // 名称：adb_request_free.part.0
 // 地址：0xc05dfbf4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_task_mm、__get_task_comm 的调用。
+// 功能：格式化 /proc/pid/status：输出 Name（string_escape_mem 转义）、可选 Umask、State、Tgid/Ngid/Pid/PPid/TracerPid、从 cred 读取的 Uid/Gid 四元组（-1 显示 65534）、FDSize、Groups、task_mem 内存项、Threads、SigQ、阻塞/挂起/忽略/捕获信号位图和 Cred 的 CapInh/Prm/Eff/Bnd/Amb，以及 Speculation_Store_Bypass（arch_prctl_spec_ctrl_get）、Cpus_allowed、cpuset 信息、上下文切换计数；返回 0。
 // 名称：proc_pid_status
 // 地址：0xc04c7f78
 // 组件：Linux

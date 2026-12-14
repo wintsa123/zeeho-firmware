@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XmlDocument、InitDoc 的调用。
+// 功能：构造文档对象、InitDoc 后用给定的字符串内容调用 tinyxml2::XMLDocument::Parse 解析。
 // 名称：CreateFromXmlString
 // 地址：0x39406e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crank_channel_fsm、rfc_channel_destroy 的调用。
+// 功能：实现 rfc_shutdown_session：清理、释放相关资源或注销对象；调用 crank_channel_fsm、rfc_channel_destroy、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rfc_shutdown_session
 // 地址：0x27f820
 // 组件：libGbtsTask.so

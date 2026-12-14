@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLDocument::Error 的调用。
+// 功能：无文档视为成功；有文档时返回 tinyxml2::XMLDocument::Error()==0。
 // 名称：WasParseSuccessful
 // 地址：0x393eb2
 // 组件：libaws-cpp-sdk-core.so

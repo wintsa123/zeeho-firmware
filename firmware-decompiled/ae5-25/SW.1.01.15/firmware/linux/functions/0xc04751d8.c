@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _cond_resched、prepare_to_wait 的调用。
+// 功能：在 bdi 拥塞或需要调度时等待，否则仅 cond_resched 后返回。
 // 名称：wait_iff_congested
 // 地址：0xc04751d8
 // 组件：Linux

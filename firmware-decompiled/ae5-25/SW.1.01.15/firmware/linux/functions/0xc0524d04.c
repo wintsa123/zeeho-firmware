@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_free_devt.part.0），调用 idr_remove、__local_bh_enable_ip。
+// 功能：释放块设备 dev_t 的核心逻辑：关闭本地 BH 后从 ext_devt_idr 中 idr_remove 动态设备号，并减少 nbdev 计数。
 // 名称：blk_free_devt.part.0
 // 地址：0xc0524d04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clnttcp_create、dcgettext 的调用。
+// 功能：实现 pmap_getmaps：处理相关业务逻辑；调用 FUN_41e25724、clnttcp_create、dcgettext、clnt_perror、__close_nocancel，使用字符串 "pmap_getmaps.c: rpc problem"，根据条件分支处理，返回处理结果。
 // 名称：pmap_getmaps
 // 地址：0x41e1f6f4
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put 的调用。
+// 功能：在 skb 中预留并填写 generic netlink 消息头：校验尾部空间或非线性限制，调用 __nlmsg_put 写 nlmsghdr，再写 genlmsghdr 的 cmd、version 与 reserved 字段，返回负载起始指针。
 // 名称：genlmsg_put
 // 地址：0xc06487e0
 // 组件：Linux

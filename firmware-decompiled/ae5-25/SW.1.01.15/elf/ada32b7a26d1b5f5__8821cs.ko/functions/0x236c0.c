@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ie_ex、_rtw_memmove 的调用。
+// 功能：实现 rtw_ies_remove_ie：清理、释放相关资源或注销对象；调用 rtw_get_ie_ex、_rtw_memmove，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_ies_remove_ie
 // 地址：0x236c0
 // 组件：8821cs.ko

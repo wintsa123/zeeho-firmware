@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::WriteVarint32FallbackToArray、io::CodedOutputStream::WriteRawToArray 的调用。
+// 功能：实现 SerializeWithCachedSizesToArray：转换、编码或序列化数据；调用 google::protobuf::MethodDescriptorProto::SerializeWithCachedSizesToArray、io::CodedOutputStream::WriteVarint32FallbackToArray、io::CodedOutputStream::WriteRawToArray、MethodOptions::SerializeWithCachedSizesToAr…
 // 名称：SerializeWithCachedSizesToArray
 // 地址：0x716f0
 // 组件：libprotobuf.so.8.0.0

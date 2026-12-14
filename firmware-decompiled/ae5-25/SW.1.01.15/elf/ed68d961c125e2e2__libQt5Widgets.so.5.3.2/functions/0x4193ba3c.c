@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractButton 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAbstractButton::~QAbstractButton，操作全局量 PTR_LAB_4193635e_1_41a2d414、PTR_LAB_4193ba5c_1_41a2d4f0，读写参数对象字段，返回处理结果。
 // 名称：FUN_4193ba3c
 // 地址：0x4193ba3c
 // 组件：libQt5Widgets.so.5.3.2

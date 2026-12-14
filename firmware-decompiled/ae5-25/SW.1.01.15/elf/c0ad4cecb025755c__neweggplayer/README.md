@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 40 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 40 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/neweggplayer`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x113e0](functions/0x113e0.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11410](functions/0x11410.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11434](functions/0x11434.c) 直接返回，伪代码中未见其他操作。
+- [0x11014](functions/0x11014.c) 实现 \_INIT\_1：初始化、分配或创建对象并建立所需关联；调用 open、dup2、setvbuf、close，使用字符串 "/dev/log\_main"，根据条件分支处理。
+- [0x11058](functions/0x11058.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 block、\_INIT\_1、puts、dispctrl::SPDispControl::GetInstance、\_\_xstat，使用字符串 "please input play file."，并访问全局量 DAT\_003220b0，根据条件分支处理。
 
 ## 调用线索
 
-[0x10e8c](functions/0x10e8c.c) → [0x11410](functions/0x11410.c) · [0x11058](functions/0x11058.c) → [0x11014](functions/0x11014.c) · [0x11058](functions/0x11058.c) → [0x114a0](functions/0x114a0.c) · [0x11484](functions/0x11484.c) → [0x11434](functions/0x11434.c) · [0x11884](functions/0x11884.c) → [0x10e8c](functions/0x10e8c.c)
+[0x11058](functions/0x11058.c) → [0x11014](functions/0x11014.c) · [0x11058](functions/0x11058.c) → [0x114a0](functions/0x114a0.c) · [0x10e8c](functions/0x10e8c.c) → [0x11410](functions/0x11410.c) · [0x11484](functions/0x11484.c) → [0x11434](functions/0x11434.c) · [0x11884](functions/0x11884.c) → [0x10e8c](functions/0x10e8c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

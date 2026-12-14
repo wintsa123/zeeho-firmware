@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_null 的调用。
+// 功能：进程退出时清理其 POSIX timers：遍历 sighand 的 posix timer 链表并释放
 // 名称：exit_itimers
 // 地址：0xc0446a1c
 // 组件：Linux

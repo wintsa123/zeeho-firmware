@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、pskb_trim_rcsum_slow 的调用。
+// 功能：UDP/UDP-Lite IPv4 接收入口：校验报文长度与首部，执行校验和检查，处理 UDP-Lite 覆盖长度与截断，在哈希表中查找套接字并区分单播/多播与封装投递，最终调用 udp_unicast_rcv_skb 或发送 ICMP 端口不可达。
 // 名称：__udp4_lib_rcv
 // 地址：0xc06746d8
 // 组件：Linux

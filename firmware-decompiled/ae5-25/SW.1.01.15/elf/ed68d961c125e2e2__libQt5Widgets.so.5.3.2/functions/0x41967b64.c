@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractScrollArea::viewport、QWidget::setAttribute 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41960af2、FUN_4196007a、QAbstractScrollArea::viewport、QWidget::setAttribute、FUN_41891120，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41967b64
 // 地址：0x41967b64
 // 组件：libQt5Widgets.so.5.3.2

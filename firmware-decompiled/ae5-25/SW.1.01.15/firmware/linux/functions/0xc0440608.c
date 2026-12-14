@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：沿 irq_data 父级取得父芯片并调用其 irq_set_type 回调设置触发类型，父芯片未实现时返回 -ENOSYS
 // 名称：irq_chip_set_type_parent
 // 地址：0xc0440608
 // 组件：Linux

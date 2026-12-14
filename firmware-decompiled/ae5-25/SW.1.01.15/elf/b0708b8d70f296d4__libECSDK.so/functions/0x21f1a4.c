@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_from_montgomery 的调用。
+// 功能：实现 ec_GFp_mont_field_decode：解析输入并执行相应处理流程；调用 ERR_put_error、BN_from_montgomery，使用字符串 "ecp_mont.c"，根据条件分支处理，读写参数对象字段。
 // 名称：ec_GFp_mont_field_decode
 // 地址：0x21f1a4
 // 组件：libECSDK.so

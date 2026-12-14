@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cms_env_asn1_ctrl、EVP_CIPHER_CTX_key_length 的调用。
+// 功能：实现 CMS_RecipientInfo_kari_decrypt：处理相关业务逻辑；调用 cms_env_asn1_ctrl、EVP_CIPHER_CTX_key_length、EVP_PKEY_derive、EVP_CipherInit_ex、EVP_CipherUpdate，使用字符串 "cms_kari.c"，根据条件分支处理，读写参数对象字段。
 // 名称：CMS_RecipientInfo_kari_decrypt
 // 地址：0x21b578
 // 组件：libECSDK.so

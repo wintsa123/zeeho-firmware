@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_channel_bwmode、rtw_hal_set_hwreg 的调用。
+// 功能：实现 pre_tx_negoreq_handler：处理相关业务逻辑；调用 set_channel_bwmode、rtw_hal_set_hwreg、issue_probereq_p2p、mod_timer，读写参数对象字段。
 // 名称：pre_tx_negoreq_handler
 // 地址：0x5c750
 // 组件：8821cs.ko

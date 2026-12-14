@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_rwsem、__memzero 的调用。
+// 功能：初始化 mm_struct：设置计数、链表与锁，初始化 mmap_sem，分配 PGD，并可从当前进程继承 mm 参数，失败释放 mm 缓存。
 // 名称：mm_init.constprop.0
 // 地址：0xc041d350
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：ECSDKFrameworkImpl::getECVersion，首次调用时拼接并缓存 SDK 版本字符串。
 // 名称：getECVersion[abi:cxx11]
 // 地址：0x5e05c
 // 组件：libECSDKFramework.so

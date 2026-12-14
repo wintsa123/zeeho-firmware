@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 FILE_SetTSPLPlaybackInfo：设置、写入或发送数据；调用 spfileplayer::FilePlayer::FILE_SetTSPLPlaybackInfo，操作全局量 LAB_000230f8，返回处理结果。
 // 名称：FILE_SetTSPLPlaybackInfo
 // 地址：0x2d2c2
 // 组件：libfileplayer_service.so

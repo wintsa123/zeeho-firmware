@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、__j0f_finite 的调用。
+// 功能：实现 __jnf_finite：处理相关业务逻辑；调用 ABS、__j0f_finite、__j1f_finite、VectorSignedToFloat、logf32，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__jnf_finite
 // 地址：0x41f3428c
 // 组件：libm-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017548、strchr、coprocessor_movefromRt，使用字符串 " "\\"，并访问全局量 DAT_0001aa5c，根据条件分支处理。
 // 名称：FUN_00017594
 // 地址：0x17594
 // 组件：libresolv-2.30.so

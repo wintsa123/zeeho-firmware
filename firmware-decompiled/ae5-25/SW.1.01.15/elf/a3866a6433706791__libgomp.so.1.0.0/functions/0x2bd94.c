@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、acc_is_present 的调用。
+// 功能：实现 GOACC_enter_exit_data：处理相关业务逻辑；调用 FUN_0002cf8c、coprocessor_movefromRt、FUN_0002b890、FUN_00019fd8、FUN_0002de70，使用字符串 ">>>> GOACC_enter_exit_data UNHANDLED kind 0x%…"，并访问全局量 LAB_0002beb4，根据条件分支处理。
 // 名称：GOACC_enter_exit_data
 // 地址：0x2bd94
 // 组件：libgomp.so.1.0.0

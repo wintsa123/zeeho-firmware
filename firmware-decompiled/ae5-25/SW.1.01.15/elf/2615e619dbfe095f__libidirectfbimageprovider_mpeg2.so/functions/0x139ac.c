@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Get_Bits1、MPEG2_Show_Bits 的调用。
+// 功能：实现 MPEG2_Get_macroblock_type：查询、读取或获取所需数据；调用 MPEG2_Get_Bits1、puts、MPEG2_Show_Bits、MPEG2_Flush_Buffer，使用字符串 "Invalid macroblock_type code"，并访问全局量 DAT_00016659，按多分支选择处理路径。
 // 名称：MPEG2_Get_macroblock_type
 // 地址：0x139ac
 // 组件：libidirectfbimageprovider_mpeg2.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_c_str 的调用。
+// 功能：异步获取实例用户数据（/user-data）。
 // 名称：aws_imds_client_get_user_data
 // 地址：0x40bc84
 // 组件：libaws-cpp-sdk-core.so

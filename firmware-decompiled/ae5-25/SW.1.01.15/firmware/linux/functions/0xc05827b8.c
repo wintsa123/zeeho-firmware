@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_release_group 的调用。
+// 功能：拆解已启动的 component master：调用 master ops 的 unbind、释放 devres 组并清除启动标志。
 // 名称：take_down_master.part.0
 // 地址：0xc05827b8
 // 组件：Linux

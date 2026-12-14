@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 0 < iVar1。
+// 功能：TestResult::HasFatalFailure：判断是否存在致命失败。
 // 名称：HasFatalFailure
 // 地址：0xaae28
 // 组件：libtesting-resources.so

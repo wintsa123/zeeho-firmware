@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getFormatInfo 的调用。
+// 功能：把微 QR 格式信息写入帧中两处格式信息区。
 // 名称：FUN_41ea7f50
 // 地址：0x41ea7f50
 // 组件：libcomviews.so.1.0.0

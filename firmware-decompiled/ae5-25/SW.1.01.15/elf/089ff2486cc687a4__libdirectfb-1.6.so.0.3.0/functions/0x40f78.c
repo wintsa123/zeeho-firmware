@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::ISurface_Real::PreLockBuffer2、DirectFB::ISurface_Requestor::PreLockBuffer2 的调用。
+// 功能：实现 CoreSurface_PreLockBuffer2：执行同步、等待或加解锁操作；调用 DirectFB::ISurface_Real::PreLockBuffer2、DirectFB::ISurface_Requestor::PreLockBuffer2，操作全局量 PTR_SetConfig_000bdb54、PTR_SetConfig_000bdb0c，根据条件分支处理，读写参数对象字段。
 // 名称：CoreSurface_PreLockBuffer2
 // 地址：0x40f78
 // 组件：libdirectfb-1.6.so.0.3.0

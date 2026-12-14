@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__ip_options_echo 的调用。
+// 功能：初始化 IPv4 request_sock：分配并清零请求块，保存监听 sk 与 user 数据，用 __ip_options_echo 复制请求中的 IP 选项，失败时 kfree。
 // 名称：tcp_v4_init_req
 // 地址：0xc066bc44
 // 组件：Linux

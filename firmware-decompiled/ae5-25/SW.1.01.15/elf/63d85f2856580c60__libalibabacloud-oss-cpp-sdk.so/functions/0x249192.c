@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a_1<std::pair<char,char>*,std::pair<char,char>*,std::allocator<std::pair<char,char>>>：处理相关业务逻辑；调用 std::pair<char, char>*, std::allocator<std::pair<char, char> > >、std::pair<char,char>*,std::allocator<std::pair<char,char>>>、__addressof<std::pai…
 // 名称：__relocate_a_1<std::pair<char,char>*,std::pair<char,char>*,std::allocator<std::pair<char,char>>>
 // 地址：0x249192
 // 组件：libalibabacloud-oss-cpp-sdk.so

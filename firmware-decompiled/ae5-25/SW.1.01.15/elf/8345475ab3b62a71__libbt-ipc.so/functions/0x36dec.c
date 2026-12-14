@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：注册电话本回调：参数非空时保存到全局 mBTPhonebookCBK，否则仅记录 null。
 // 名称：BTPhoneMgr_BTPhonebook_regPhonebookCallback
 // 地址：0x36dec
 // 组件：libbt-ipc.so

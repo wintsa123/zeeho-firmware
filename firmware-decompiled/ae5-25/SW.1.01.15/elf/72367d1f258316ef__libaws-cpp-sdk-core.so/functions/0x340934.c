@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConvertTimestampToGmtStruct、strftime 的调用。
+// 功能：DateTime::ToGmtStringWithMs：UTC tm 先按 %Y-%m-%dT%H:%M:%S 格式化，再追加 '.' 与左补零的 3 位毫秒，返回带毫秒的 ISO 风格 GMT 串。
 // 名称：ToGmtStringWithMs[abi:cxx11]
 // 地址：0x340934
 // 组件：libaws-cpp-sdk-core.so

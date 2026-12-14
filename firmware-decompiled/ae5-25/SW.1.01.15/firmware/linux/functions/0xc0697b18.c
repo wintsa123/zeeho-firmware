@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type 的调用。
+// 功能：获取 IPv6 套接字本地/对端地址：判断地址类型，填充 sockaddr_in6 的 addr、port、scope_id。
 // 名称：inet6_getname
 // 地址：0xc0697b18
 // 组件：Linux

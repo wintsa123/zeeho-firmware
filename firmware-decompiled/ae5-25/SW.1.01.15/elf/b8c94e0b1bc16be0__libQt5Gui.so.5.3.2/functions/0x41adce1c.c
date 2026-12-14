@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 window、QWindow::isVisible 的调用。
+// 功能：实现 isExposed：检查条件或比较数据并返回判断结果；调用 QPlatformWindow::isExposed、window、QWindow::isVisible，返回处理结果。
 // 名称：isExposed
 // 地址：0x41adce1c
 // 组件：libQt5Gui.so.5.3.2

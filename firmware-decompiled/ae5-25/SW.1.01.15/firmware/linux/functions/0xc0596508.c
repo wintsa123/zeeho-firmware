@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的退出路径（scsi_exit_hosts），调用 class_unregister、ida_destroy。
+// 功能：SCSI 子系统退出：注销 host class 并销毁 host 编号 IDA。
 // 名称：scsi_exit_hosts
 // 地址：0xc0596508
 // 组件：Linux

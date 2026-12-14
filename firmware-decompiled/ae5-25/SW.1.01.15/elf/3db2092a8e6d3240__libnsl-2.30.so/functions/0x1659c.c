@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__prepare_niscall 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 coprocessor_movefromRt、__prepare_niscall、FUN_00015eb0、__nisbind_destroy、nis_free_directory，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001659c
 // 地址：0x1659c
 // 组件：libnsl-2.30.so

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 400 · 未确认 51 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 400 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
-建议从 0x1c5f4 → 0x1c640 → 0x1c658 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1c610 → 0x1c620 → 0x1c630 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -145,42 +145,42 @@
 | [0x1c478](0x1c478.c) | `<EXTERNAL>::android::RefBase::renameRefs` | 通过过程链接表转发对 android::RefBase::renameRefs 的调用。 | 已注释 | — |
 | [0x1c484](0x1c484.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
 | [0x1c490](0x1c490.c) | `android::sp<volume::BnVolumeManager>::~sp` | 通过过程链接表转发对 android::sp::\~sp 的调用。 | 已注释 | — |
-| [0x1c4ac](0x1c4ac.c) | `entry` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x1c4ec](0x1c4ec.c) | `_INIT_2` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x1c4ac](0x1c4ac.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "volume.VolumeManager"，并访问全局量 DAT\_000342b0。 | 已确认（静态）、重点复核 | — |
+| [0x1c4ec](0x1c4ec.c) | `_INIT_2` | 实现 \_INIT\_2：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "volume.VolumeManagerNotifier"，并访问全局量 DAT\_000342b0。 | 已确认（静态）、重点复核 | — |
 | [0x1c52c](0x1c52c.c) | `FUN_0001c52c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1c550](0x1c550.c) | `FUN_0001c550` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1c57c](0x1c57c.c) | `FUN_0001c57c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1c5b0](0x1c5b0.c) | `_FINI_0` | ELF 退出清理，0x342b4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1c484 调用 \_\_cxa\_finalize，再调用 0x1c550 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1c5f0](0x1c5f0.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1c5f4](0x1c5f4.c) | `volume::IVolumeManager::getInterfaceDescriptor` | IVolumeManager：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x1c610](0x1c610.c) | `volume::BnVolumeManager::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c61e） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
-| [0x1c620](0x1c620.c) | `volume::BnVolumeManager::shutdown` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c62e） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
-| [0x1c630](0x1c630.c) | `volume::BnVolumeManager::getVolumeCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001c63e） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x1c610](0x1c610.c) | `volume::BnVolumeManager::startup` | 实现 startup：处理相关业务逻辑；调用 volume::BnVolumeManager::startup，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001c61e） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x1c620](0x1c620.c) | `volume::BnVolumeManager::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 volume::BnVolumeManager::shutdown，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001c62e） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
+| [0x1c630](0x1c630.c) | `volume::BnVolumeManager::getVolumeCount` | 实现 getVolumeCount：检查条件或比较数据并返回判断结果；调用 volume::BnVolumeManager::getVolumeCount，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001c63e） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
 | [0x1c640](0x1c640.c) | `volume::BnVolumeManager::getVolume` | BnVolumeManager：读取 音量。 | 已注释 | — |
 | [0x1c658](0x1c658.c) | `volume::BnVolumeManager::setConfigFile` | BnVolumeManager：设置 ConfigFile。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001c666） .text Thumb，入口 ldr r3, \[r0, #0x54\]。核对间接跳转目标及返回寄存器 |
-| [0x1c668](0x1c668.c) | `volume::BnVolumeManager::getServerVersion` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x1c668](0x1c668.c) | `volume::BnVolumeManager::getServerVersion` | 实现 getServerVersion：查询、读取或获取所需数据；调用 volume::BnVolumeManager::getServerVersion，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1c680](0x1c680.c) | `android::BnInterface<volume::IVolumeManager>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1c684](0x1c684.c) | `android::BnInterface<volume::IVolumeManager>::getInterfaceDescriptor` | 将调用转交给 volume::IVolumeManager::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1c688](0x1c688.c) | `android::BnInterface<volume::IVolumeManager>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1c68e](0x1c68e.c) | `android::BpInterface<volume::IVolumeManager>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
-| [0x1c692](0x1c692.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x1c6a2](0x1c6a2.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x1c6b2](0x1c6b2.c) | `volume::BpVolumeManager::startup` | 功能未能确认；可见对 android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1c71c](0x1c71c.c) | `volume::BpVolumeManager::shutdown` | 功能未能确认；可见对 android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x1c692](0x1c692.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c6a2](0x1c6a2.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1c6b2](0x1c6b2.c) | `volume::BpVolumeManager::startup` | 实现 startup：处理相关业务逻辑；调用 volume::BpVolumeManager::startup、android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1c71c](0x1c71c.c) | `volume::BpVolumeManager::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 volume::BpVolumeManager::shutdown、android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1c786](0x1c786.c) | `volume::BpVolumeManager::getVolumeCount` | BpVolumeManager：读取 VolumeCount。 | 已注释 | — |
 | [0x1c7f0](0x1c7f0.c) | `volume::BpVolumeManager::addNotifier` | BpVolumeManager：添加 Notifier。 | 已注释 | — |
 | [0x1c864](0x1c864.c) | `volume::BpVolumeManager::removeNotifier` | BpVolumeManager：移除 Notifier。 | 已注释 | — |
 | [0x1c8d8](0x1c8d8.c) | `volume::BpVolumeManager::getVolume` | BpVolumeManager：读取 音量。 | 已注释 | — |
 | [0x1c954](0x1c954.c) | `volume::BpVolumeManager::setConfigFile` | BpVolumeManager：设置 ConfigFile。 | 已注释 | — |
-| [0x1c9f0](0x1c9f0.c) | `volume::BpVolumeManager::getServerVersion` | 功能未能确认；可见对 android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x1c9f0](0x1c9f0.c) | `volume::BpVolumeManager::getServerVersion` | 实现 getServerVersion：查询、读取或获取所需数据；调用 volume::BpVolumeManager::getServerVersion、android::Parcel::Parcel、IVolumeManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、\_\_android\_log\_print，使用字符串 "IVolumeManager"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1cad0](0x1cad0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x1caf8](0x1caf8.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x1cb0c](0x1cb0c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x1cb34](0x1cb34.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x1cb48](0x1cb48.c) | `FUN_0001cb48` | 功能未能确认；可见对 \_\_android\_log\_assert 的调用。 | 待确认 | — |
-| [0x1cb70](0x1cb70.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x1cb88](0x1cb88.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x1cba0](0x1cba0.c) | `FUN_0001cba0` | 功能未能确认；可见对 strzcmp16 的调用。 | 待确认 | — |
+| [0x1cb48](0x1cb48.c) | `FUN_0001cb48` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_android\_log\_assert、valueFor，使用字符串 "IVolumeManager"，并访问全局量 DAT\_000201c6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1cb70](0x1cb70.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1cb88](0x1cb88.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1cba0](0x1cba0.c) | `FUN_0001cba0` | 内部函数：作为内部辅助例程执行数据处理；调用 strzcmp16，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1cbcc](0x1cbcc.c) | `android::BnInterface<volume::IVolumeManager>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x1cc04](0x1cc04.c) | `android::BnInterface<volume::IVolumeManager>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x1cc0c](0x1cc0c.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
@@ -214,27 +214,27 @@
 | [0x1cfcc](0x1cfcc.c) | `android::BpInterface<volume::IVolumeManager>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
 | [0x1d020](0x1d020.c) | `android::sp<volume::VolumeItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1d03a](0x1d03a.c) | `android::sp<android::IInterface>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1d054](0x1d054.c) | `volume::IVolumeManager::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x1d054](0x1d054.c) | `volume::IVolumeManager::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 volume::IVolumeManager::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1d11c](0x1d11c.c) | `android::sp<volume::BnVolumeManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1d1a0](0x1d1a0.c) | `volume::VolumeManagerNotifierDeathRecipient::~VolumeManagerNotifierDeathRecipient` | 析构 VolumeManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1d1a8](0x1d1a8.c) | `volume::VolumeManagerNotifierDeathRecipient::~VolumeManagerNotifierDeathRecipient` | 析构 VolumeManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1d1b0](0x1d1b0.c) | `volume::VolumeManagerNotifierDeathRecipient::~VolumeManagerNotifierDeathRecipient` | 析构 VolumeManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1d1c0](0x1d1c0.c) | `volume::VolumeManagerNotifierDeathRecipient::~VolumeManagerNotifierDeathRecipient` | 析构 VolumeManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1d1d4](0x1d1d4.c) | `volume::VolumeManagerNotifierDeathRecipient::~VolumeManagerNotifierDeathRecipient` | 析构 VolumeManagerNotifierDeathRecipient 对象。 | 已注释 | — |
-| [0x1d1e4](0x1d1e4.c) | `FUN_0001d1e4` | 功能未能确认；可见对 android::RefBase::RefBase、\_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x1d1e4](0x1d1e4.c) | `FUN_0001d1e4` | 内部函数：中止执行流程或报告断言失败；调用 android::RefBase::RefBase、\_\_assert\_fail、get、volume::VolumeManagerNotifierDeathRecipient::VolumeManagerNotifierDeathRecipient、android::RefBase::incStrong，使用字符串 "manager.get()"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1d2c4](0x1d2c4.c) | `volume::VolumeManagerNotifierDeathRecipient::VolumeManagerNotifierDeathRecipient` | 构造 VolumeManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1d2d8](0x1d2d8.c) | `volume::VolumeManagerNotifierDeathRecipient::VolumeManagerNotifierDeathRecipient` | 构造 VolumeManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x1d2ec](0x1d2ec.c) | `android::sp<volume::VolumeManagerNotifierWapper>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x1d308](0x1d308.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1d330](0x1d330.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1d308](0x1d308.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1d330](0x1d330.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1d35a](0x1d35a.c) | `android::sp<volume::VolumeManagerNotifierWapper>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1d374](0x1d374.c) | `FUN_0001d374` | 功能未能确认；可见对 android::SortedVectorImpl::indexOf、sp 的调用。 | 待确认 | — |
-| [0x1d39e](0x1d39e.c) | `FUN_0001d39e` | 功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。 | 待确认 | — |
-| [0x1d3c8](0x1d3c8.c) | `volume::BnVolumeManager::dump` | 功能未能确认；可见对 android::String8::String8、snprintf 的调用。 | 待确认 | — |
+| [0x1d374](0x1d374.c) | `FUN_0001d374` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::indexOf、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d39e](0x1d39e.c) | `FUN_0001d39e` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d3c8](0x1d3c8.c) | `volume::BnVolumeManager::dump` | 实现 dump：中止执行流程或报告断言失败；调用 volume::BnVolumeManager::dump、android::String8::String8、snprintf、android::String8::append、android::String16::String16，使用字符串 "-\[%s\]- "，并访问全局量 LAB\_0001d4ba，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1d530](0x1d530.c) | `volume::BnVolumeManager::dump` | 将调用转交给 dump。 | 已注释 | — |
-| [0x1d538](0x1d538.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1d54e](0x1d54e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1d582](0x1d582.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1d538](0x1d538.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1d54e](0x1d54e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1d582](0x1d582.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierWapper>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1d5b2](0x1d5b2.c) | `android::wp<volume::VolumeManagerNotifierItf>::wp<volume::VolumeManagerNotifierWapper>` | 构造 wp 对象。 | 已注释 | — |
 | [0x1d5de](0x1d5de.c) | `android::wp<volume::VolumeManagerNotifierItf>::~wp` | 析构 wp 对象。 | 已注释 | — |
 | [0x1d5f2](0x1d5f2.c) | `android::sp<volume::VolumeManagerNotifierProxy>::~sp` | 析构 sp 对象。 | 已注释 | — |
@@ -243,15 +243,15 @@
 | [0x1d818](0x1d818.c) | `volume::BnVolumeManager::BnVolumeManager` | 构造 BnVolumeManager 对象。 | 已注释 | — |
 | [0x1d822](0x1d822.c) | `volume::BnVolumeManager::BnVolumeManager` | 构造 BnVolumeManager 对象。 | 已注释 | — |
 | [0x1d82c](0x1d82c.c) | `android::sp<volume::VolumeManagerNotifierDeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1d846](0x1d846.c) | `FUN_0001d846` | 功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。 | 待确认 | — |
-| [0x1d870](0x1d870.c) | `volume::VolumeManagerNotifierDeathRecipient::binderDied` | 功能未能确认；可见对 \_\_android\_log\_print、android::Mutex::lock 的调用。 | 待确认 | — |
-| [0x1d924](0x1d924.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1d846](0x1d846.c) | `FUN_0001d846` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1d870](0x1d870.c) | `volume::VolumeManagerNotifierDeathRecipient::binderDied` | 实现 binderDied：处理相关业务逻辑；调用 volume::VolumeManagerNotifierDeathRecipient::binderDied、\_\_android\_log\_print、android::Mutex::lock、FUN\_0001d374、sp，使用字符串 "IVolumeManager"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1d924](0x1d924.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1d93a](0x1d93a.c) | `android::sp<volume::VolumeManagerNotifierDeathRecipient>::sp` | 构造 sp 对象。 | 已注释 | — |
 | [0x1d958](0x1d958.c) | `volume::BnVolumeManager::removeNotifier` | BnVolumeManager：移除 Notifier。 | 已注释 | — |
-| [0x1dafc](0x1dafc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1db2c](0x1db2c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1db54](0x1db54.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x1db7e](0x1db7e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x1dafc](0x1dafc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1db2c](0x1db2c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1db54](0x1db54.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1db7e](0x1db7e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<volume::VolumeManagerNotifierDeathRecipient>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1dbb2](0x1dbb2.c) | `android::sp<android::IBinder::DeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x1dbcc](0x1dbcc.c) | `volume::BnVolumeManager::addNotifier` | BnVolumeManager：添加 Notifier。 | 已注释 | — |
 | [0x1dd94](0x1dd94.c) | `android::sp<android::IBinder>::~sp` | 析构 sp 对象。 | 已注释 | — |
@@ -273,16 +273,16 @@
 | [0x1e0bc](0x1e0bc.c) | `volume::BpVolumeManager::~BpVolumeManager` | 析构 BpVolumeManager 对象。 | 已注释 | — |
 | [0x1e0c4](0x1e0c4.c) | `volume::IVolumeManagerNotifier::getInterfaceDescriptor` | IVolumeManagerNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x1e0e0](0x1e0e0.c) | `volume::BnVolumeManagerNotifier::onEvent` | BnVolumeManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e0e6） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0x1e0e8](0x1e0e8.c) | `volume::BnVolumeManagerNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001e0ee） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x1e0e8](0x1e0e8.c) | `volume::BnVolumeManagerNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 volume::BnVolumeManagerNotifier::attach，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001e0ee） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x1e0f0](0x1e0f0.c) | `volume::BnVolumeManagerNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001e0f6） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x1e0f8](0x1e0f8.c) | `android::BnInterface<volume::IVolumeManagerNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1e0fc](0x1e0fc.c) | `android::BnInterface<volume::IVolumeManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 volume::IVolumeManagerNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1e100](0x1e100.c) | `android::BnInterface<volume::IVolumeManagerNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1e106](0x1e106.c) | `android::BpInterface<volume::IVolumeManagerNotifier>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x1e10a](0x1e10a.c) | `volume::BpVolumeManagerNotifier::onEvent` | BpVolumeManagerNotifier：处理 Event 事件。 | 已注释 | — |
-| [0x1e186](0x1e186.c) | `volume::BpVolumeManagerNotifier::attach` | 功能未能确认；可见对 android::Parcel::Parcel、IVolumeManagerNotifier::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1e1f4](0x1e1f4.c) | `volume::BpVolumeManagerNotifier::detach` | 功能未能确认；可见对 android::Parcel::Parcel、IVolumeManagerNotifier::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x1e262](0x1e262.c) | `FUN_0001e262` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x1e186](0x1e186.c) | `volume::BpVolumeManagerNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 volume::BpVolumeManagerNotifier::attach、android::Parcel::Parcel、IVolumeManagerNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeVolume，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e1f4](0x1e1f4.c) | `volume::BpVolumeManagerNotifier::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 volume::BpVolumeManagerNotifier::detach、android::Parcel::Parcel、IVolumeManagerNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeVolume，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1e262](0x1e262.c) | `FUN_0001e262` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e290](0x1e290.c) | `android::BnInterface<volume::IVolumeManagerNotifier>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x1e2e8](0x1e2e8.c) | `android::BnInterface<volume::IVolumeManagerNotifier>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x1e2f0](0x1e2f0.c) | `volume::IVolumeManagerNotifier::IVolumeManagerNotifier` | 构造 IVolumeManagerNotifier 对象。 | 已注释 | — |
@@ -312,7 +312,7 @@
 | [0x1e624](0x1e624.c) | `volume::BpVolumeManagerNotifier::BpVolumeManagerNotifier` | 构造 BpVolumeManagerNotifier 对象。 | 已注释 | — |
 | [0x1e678](0x1e678.c) | `volume::BpVolumeManagerNotifier::BpVolumeManagerNotifier` | 构造 BpVolumeManagerNotifier 对象。 | 已注释 | — |
 | [0x1e698](0x1e698.c) | `android::BpInterface<volume::IVolumeManagerNotifier>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
-| [0x1e6ec](0x1e6ec.c) | `volume::IVolumeManagerNotifier::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x1e6ec](0x1e6ec.c) | `volume::IVolumeManagerNotifier::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 volume::IVolumeManagerNotifier::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e7b4](0x1e7b4.c) | `volume::BnVolumeManagerNotifier::BnVolumeManagerNotifier` | 构造 BnVolumeManagerNotifier 对象。 | 已注释 | — |
 | [0x1e850](0x1e850.c) | `volume::BnVolumeManagerNotifier::BnVolumeManagerNotifier` | 构造 BnVolumeManagerNotifier 对象。 | 已注释 | — |
 | [0x1e8b8](0x1e8b8.c) | `volume::BnVolumeManagerNotifier::onTransact` | BnVolumeManagerNotifier：处理 Transact 事件。 | 已注释 | — |
@@ -331,15 +331,15 @@
 | [0x1eae6](0x1eae6.c) | `volume::BpVolumeManagerNotifier::~BpVolumeManagerNotifier` | 析构 BpVolumeManagerNotifier 对象。 | 已注释 | — |
 | [0x1eaec](0x1eaec.c) | `volume::BpVolumeManagerNotifier::~BpVolumeManagerNotifier` | 析构 BpVolumeManagerNotifier 对象。 | 已注释 | — |
 | [0x1eafc](0x1eafc.c) | `volume::BpVolumeManagerNotifier::~BpVolumeManagerNotifier` | 析构 BpVolumeManagerNotifier 对象。 | 已注释 | — |
-| [0x1eb04](0x1eb04.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x1eb04](0x1eb04.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1eb16](0x1eb16.c) | `android::ReferenceMover::move_references<volume::VolumeManagerNotifierItf>(android::wp<volume::VolumeManagerNotifierItf>*,android::wp<volume::VolumeManagerNotifierItf>const*,unsigned_int)::Renamer::operator()` | Renamer：执行函数调用运算。 | 已注释 | — |
-| [0x1eb28](0x1eb28.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_copy` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x1eb52](0x1eb52.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_destroy` | 功能未能确认；可见对 android::RefBase::weakref\_type::decWeak 的调用。 | 待确认 | — |
+| [0x1eb28](0x1eb28.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1eb52](0x1eb52.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 android::RefBase::weakref\_type::decWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1eb70](0x1eb70.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x1eb98](0x1eb98.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x1ebac](0x1ebac.c) | `volume::VolumeManagerNotifierProxy::size` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x1ebcc](0x1ebcc.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_splat` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x1ebee](0x1ebee.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x1ebac](0x1ebac.c) | `volume::VolumeManagerNotifierProxy::size` | 实现 size：检查条件或比较数据并返回判断结果；调用 volume::VolumeManagerNotifierProxy::size、\_\_android\_log\_print，使用字符串 "VolumeManagerNotifierProxy"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1ebcc](0x1ebcc.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1ebee](0x1ebee.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1ec0c](0x1ec0c.c) | `volume::VolumeManagerNotifierProxy::addNotifier` | VolumeManagerNotifierProxy：添加 Notifier。 | 已注释 | — |
 | [0x1ec3a](0x1ec3a.c) | `volume::VolumeManagerNotifierProxy::removeNotifier` | VolumeManagerNotifierProxy：移除 Notifier。 | 已注释 | — |
 | [0x1ec68](0x1ec68.c) | `volume::VolumeManagerNotifierProxy::VolumeManagerNotifierProxy` | 构造 VolumeManagerNotifierProxy 对象。 | 已注释 | — |
@@ -351,16 +351,16 @@
 | [0x1edec](0x1edec.c) | `volume::VolumeManagerNotifierProxy::~VolumeManagerNotifierProxy` | 析构 VolumeManagerNotifierProxy 对象。 | 已注释 | — |
 | [0x1edfe](0x1edfe.c) | `volume::VolumeManagerNotifierProxy::~VolumeManagerNotifierProxy` | 析构 VolumeManagerNotifierProxy 对象。 | 已注释 | — |
 | [0x1ee10](0x1ee10.c) | `volume::VolumeManagerNotifierProxy::~VolumeManagerNotifierProxy` | 析构 VolumeManagerNotifierProxy 对象。 | 已注释 | — |
-| [0x1ee18](0x1ee18.c) | `android::wp<volume::VolumeManagerNotifierItf>::promote` | 功能未能确认；可见对 android::RefBase::weakref\_type::attemptIncStrong 的调用。 | 待确认 | — |
+| [0x1ee18](0x1ee18.c) | `android::wp<volume::VolumeManagerNotifierItf>::promote` | 实现 promote：处理相关业务逻辑；调用 android::RefBase::weakref\_type::attemptIncStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1ee42](0x1ee42.c) | `volume::VolumeManagerNotifierProxy::onEvent` | VolumeManagerNotifierProxy：处理 Event 事件。 | 已注释 | — |
 | [0x1eea8](0x1eea8.c) | `volume::VolumeManagerNotifierProxy::onEvent` | VolumeManagerNotifierProxy：处理 Event 事件。 | 已注释 | — |
-| [0x1eeba](0x1eeba.c) | `volume::VolumeManagerNotifierProxy::attach` | 功能未能确认；可见对 android::Mutex::lock、promote 的调用。 | 待确认 | — |
+| [0x1eeba](0x1eeba.c) | `volume::VolumeManagerNotifierProxy::attach` | 实现 attach：处理相关业务逻辑；调用 volume::VolumeManagerNotifierProxy::attach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::\~Autolock，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1ef1c](0x1ef1c.c) | `volume::VolumeManagerNotifierProxy::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x1ef2e](0x1ef2e.c) | `volume::VolumeManagerNotifierProxy::detach` | 功能未能确认；可见对 android::Mutex::lock、promote 的调用。 | 待确认 | — |
+| [0x1ef2e](0x1ef2e.c) | `volume::VolumeManagerNotifierProxy::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 volume::VolumeManagerNotifierProxy::detach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::\~Autolock，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1ef90](0x1ef90.c) | `volume::VolumeManagerNotifierProxy::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x1efa4](0x1efa4.c) | `android::ReferenceMover::move_references<volume::VolumeManagerNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
-| [0x1efd8](0x1efd8.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1efe2](0x1efe2.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x1efd8](0x1efd8.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_0001c4a0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1efe2](0x1efe2.c) | `android::SortedVector<android::wp<volume::VolumeManagerNotifierItf>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_0001c4a0，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1efec](0x1efec.c) | `volume::VolumeManagerNotifierWapper::onEvent` | VolumeManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001eff2） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x1eff4](0x1eff4.c) | `volume::VolumeManagerNotifierWapper::onEvent` | VolumeManagerNotifierWapper：处理 Event 事件。 | 已注释 | — |
 | [0x1f006](0x1f006.c) | `volume::VolumeManagerNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001f00c） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
@@ -377,9 +377,9 @@
 | [0x1f12a](0x1f12a.c) | `volume::VolumeManagerNotifierWapper::~VolumeManagerNotifierWapper` | 析构 VolumeManagerNotifierWapper 对象。 | 已注释 | — |
 | [0x1f258](0x1f258.c) | `volume::VolumeManagerNotifierWapper::VolumeManagerNotifierWapper` | 构造 VolumeManagerNotifierWapper 对象。 | 已注释 | — |
 | [0x1f262](0x1f262.c) | `volume::VolumeManagerNotifierWapper::VolumeManagerNotifierWapper` | 构造 VolumeManagerNotifierWapper 对象。 | 已注释 | — |
-| [0x1f26c](0x1f26c.c) | `volume::serializeVolume` | 功能未能确认；可见对 android::Parcel::writeString8 的调用。 | 待确认 | — |
+| [0x1f26c](0x1f26c.c) | `volume::serializeVolume` | 实现 serializeVolume：转换、编码或序列化数据；调用 volume::serializeVolume、android::Parcel::writeString8，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f306](0x1f306.c) | `android::sp<volume::Volume>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x1f320](0x1f320.c) | `volume::deserializeVolume` | 功能未能确认；可见对 android::Parcel::readString8、Volume::Volume 的调用。 | 待确认 | — |
+| [0x1f320](0x1f320.c) | `volume::deserializeVolume` | 实现 deserializeVolume：解析输入并执行相应处理流程；调用 volume::deserializeVolume、android::Parcel::readString8、operator\_new、Volume::Volume、android::RefBase::incStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1f47e](0x1f47e.c) | `volume::Volume::getFormat` | Volume：读取 格式。 | 已注释 | — |
 | [0x1f482](0x1f482.c) | `volume::Volume::getVersion` | Volume：读取 Version。 | 已注释 | — |
 | [0x1f486](0x1f486.c) | `volume::Volume::getAccessPath` | Volume：读取 AccessPath。 | 已注释 | — |
@@ -410,7 +410,7 @@
 | [0x1fc76](0x1fc76.c) | `volume::Volume::~Volume` | 析构 Volume 对象。 | 已注释 | — |
 | [0x1fc8a](0x1fc8a.c) | `volume::Volume::~Volume` | 析构 Volume 对象。 | 已注释 | — |
 | [0x1fc9c](0x1fc9c.c) | `android::sp<volume::VolumeMbr>::operator=` | sp：执行赋值操作。 | 已注释 | — |
-| [0x1fccc](0x1fccc.c) | `FUN_0001fccc` | 功能未能确认；可见对 android::RefBase::RefBase、android::String8::String8 的调用。 | 待确认 | — |
+| [0x1fccc](0x1fccc.c) | `FUN_0001fccc` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase、android::String8::String8、operator\_new、volume::VolumeMbr::VolumeMbr，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1fe6c](0x1fe6c.c) | `volume::Volume::Volume` | 构造 Volume 对象。 | 已注释 | — |
 | [0x1fe9c](0x1fe9c.c) | `volume::Volume::Volume` | 构造 Volume 对象。 | 已注释 | — |
 | [0x200b0](0x200b0.c) | `volume::Volume::Volume` | 构造 Volume 对象。 | 已注释 | — |

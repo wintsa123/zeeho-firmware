@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::prepend、detach_helper_grow 的调用。
+// 功能：向 QList<WifiStaInfo> 头部插入一个元素：引用计数小于 2 时用 QListData::prepend 原地插入，否则 detach_helper_grow(this,0,1) 分离后再插入，随后用 FUN_000504e4 拷贝构造元素。
 // 名称：prepend
 // 地址：0x50fc0
 // 组件：libapis.so.1.0.0

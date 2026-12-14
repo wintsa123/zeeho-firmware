@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadTagFallback、ParseAndMergeField 的调用。
+// 功能：实现 ParseAndMergePartial：解析输入并执行相应处理流程；调用 google::protobuf::internal::WireFormat::ParseAndMergePartial、io::CodedInputStream::ReadTagFallback、ParseAndMergeField、Descriptor::FindFieldByNumber、Descriptor::IsExtensionNumber，操作全局量 LAB_000941f4、LAB_000941b0，根据条件分支…
 // 名称：ParseAndMergePartial
 // 地址：0x94148
 // 组件：libprotobuf.so.8.0.0

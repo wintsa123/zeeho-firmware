@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment、erase_abi_cxx11_ 的调用。
+// 功能：实现 btRfcommMgr_unbondCallBackByKey：处理相关业务逻辑；调用 spbt::RfcommFilterEventHandler::btRfcommMgr_unbondCallBackByKey、std::_Rb_tree_increment、erase_abi_cxx11_，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：btRfcommMgr_unbondCallBackByKey
 // 地址：0x41272
 // 组件：libbluetooth_service.so

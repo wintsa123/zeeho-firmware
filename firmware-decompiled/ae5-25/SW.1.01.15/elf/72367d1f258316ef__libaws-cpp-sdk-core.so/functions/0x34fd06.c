@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 4。
+// 功能：bswap<uint>：递归按字节翻转 32 位整数，param_3 作为已处理字节计数到 4，每一步右移 8 位并把当前低字节左移拼入结果。
 // 名称：bswap<unsigned_int>
 // 地址：0x34fd06
 // 组件：libaws-cpp-sdk-core.so

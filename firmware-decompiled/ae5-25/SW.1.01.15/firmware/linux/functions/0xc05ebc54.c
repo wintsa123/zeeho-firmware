@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、bus_for_each_dev 的调用。
+// 功能：遍历所有 I2C 设备：持适配器互斥锁调用 bus_for_each_dev 对每个设备执行回调，最后释放锁。
 // 名称：i2c_for_each_dev
 // 地址：0xc05ebc54
 // 组件：Linux

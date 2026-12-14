@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0033f1d0。
+// 功能：ISO8601 基本格式解析器构造：基类初始化后安装本格式 vtable DAT_0065be10 并清零状态。
 // 名称：FUN_0033feaa
 // 地址：0x33feaa
 // 组件：libaws-cpp-sdk-core.so

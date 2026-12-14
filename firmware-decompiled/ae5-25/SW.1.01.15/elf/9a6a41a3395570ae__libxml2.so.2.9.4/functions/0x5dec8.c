@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar 的调用。
+// 功能：实现 htmlParseCharRef：解析输入并执行相应处理流程；调用 FUN_0005ae40、xmlNextChar、FUN_0005c1d4，使用字符串 "htmlParseCharRef: context error "，并访问全局量 LAB_0005def2，根据条件分支处理。
 // 名称：htmlParseCharRef
 // 地址：0x5dec8
 // 组件：libxml2.so.2.9.4

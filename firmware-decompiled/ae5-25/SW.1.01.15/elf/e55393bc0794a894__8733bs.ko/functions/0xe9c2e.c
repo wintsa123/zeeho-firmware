@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_bb_reg 的调用。
+// 功能：实现 phydm_set_cck_pd_lv_type5：设置、写入或发送数据；调用 printk、odm_get_bb_reg、phydm_write_cck_pd_type5，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，并访问全局量 LAB_000e9c68，根据条件分支处理。
 // 名称：phydm_set_cck_pd_lv_type5
 // 地址：0xe9c2e
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memcpy 的调用。
+// 功能：实现 _rtw_roaming：处理相关业务逻辑；调用 printk、s、_rtw_memcpy、rtw_do_join、rtw_indicate_disconnect，使用字符串 "%s%sRTW: roaming from %s(%02x:%02x:%02x:%02x:…"，根据条件分支处理，包含循环遍历。
 // 名称：_rtw_roaming
 // 地址：0x2a74c
 // 组件：8821cs.ko

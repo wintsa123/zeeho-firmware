@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_f_base64、BIO_new 的调用。
+// 功能：实现 base64Encode：转换、编码或序列化数据；调用 CarbitECSDK::LicenseManager::base64Encode、BIO_f_base64、BIO_new、BIO_set_flags、BIO_s_mem，读写参数对象字段，返回处理结果。
 // 名称：base64Encode
 // 地址：0x12b784
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 ECVariant 类型转换失败异常的文字描述。
 // 名称：what
 // 地址：0x50e40
 // 组件：libECSDKFramework.so

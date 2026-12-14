@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoull 的调用。
+// 功能：把字符串解析为无符号 long（32 位）：调用 _kstrtoull 解析后检查结果不超过 ULONG_MAX，超限返回 -ERANGE。
 // 名称：_kstrtoul
 // 地址：0xc053e274
 // 组件：Linux

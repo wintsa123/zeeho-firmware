@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、RAND_bytes 的调用。
+// 功能：实现 SRP_create_verifier_BN：初始化、分配或创建对象并建立所需关联；调用 BN_CTX_new、RAND_bytes、BN_bin2bn、SRP_Calc_x、BN_new，操作全局量 LAB_0014e196、LAB_0014e1bc，根据条件分支处理，读写参数对象字段。
 // 名称：SRP_create_verifier_BN
 // 地址：0x14e114
 // 组件：libcrypto.so.1.1

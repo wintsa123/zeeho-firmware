@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateArray、cJSON_CreateNumber 的调用。
+// 功能：创建 cJSON 双精度数组：把 double 数组逐项转换为 number 节点并链接。
 // 名称：cJSON_CreateDoubleArray
 // 地址：0x43d5c
 // 组件：libbt-ipc.so

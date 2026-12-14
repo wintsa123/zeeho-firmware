@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x83。
+// 功能：实现 ieee80211_operating_class_to_band：处理相关业务逻辑；操作全局量 LAB_00011d24，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ieee80211_operating_class_to_band
 // 地址：0x11cf8
 // 组件：cfg80211.ko

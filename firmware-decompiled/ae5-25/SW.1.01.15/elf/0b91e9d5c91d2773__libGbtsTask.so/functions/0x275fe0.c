@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrPanic 的调用。
+// 功能：实现 L2CAP_InterfaceHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrPanic、CID_SmAccessCfm、dm_free_upstream_primitive、CsrPmemFree，使用字符串 "BLUESTACK_PANIC"，并访问全局量 LAB_00276098，根据条件分支处理。
 // 名称：L2CAP_InterfaceHandler
 // 地址：0x275fe0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、n_tty_receive_char_special 的调用。
+// 功能：n_tty 批量接收输入：在读锁下按缓冲 room 循环处理字符，逐字符调用带 flag 的接收分支或特殊字符处理，维护流控/计数并返回接收字节数
 // 名称：n_tty_receive_buf_common
 // 地址：0xc0555c8c
 // 组件：Linux

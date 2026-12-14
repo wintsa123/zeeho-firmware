@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logctrl::getInstance、QMessageLogger::debug 的调用。
+// 功能：灯光/Wi-Fi 控制信号槽：记录信号日志并创建对话框（logctrl::createDialog），用 connectImpl 绑定关闭槽。
 // 名称：slots_lamp_wificontrol
 // 地址：0x147cc8
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 calloc、pthread_mutex_init、free、libusb_has_capability、FUN_00012f2c，根据条件分支处理，返回处理结果。
 // 名称：FUN_00012f7c
 // 地址：0x12f7c
 // 组件：libusb-1.0.so.0.1.0

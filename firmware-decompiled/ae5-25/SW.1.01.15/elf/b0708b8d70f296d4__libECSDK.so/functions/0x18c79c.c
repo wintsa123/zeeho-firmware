@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_GetTagName_abi_cxx11_、memcpy 的调用。
+// 功能：实现 x_GetPath[abi:cxx11]：查询、读取或获取所需数据；调用 ECSDK_MARKUP::CMarkup::x_GetPath_abi_cxx11_、x_GetTagName_abi_cxx11_、memcpy、operator_delete、PathPos::ParsePath，使用字符串 "[%d]"，并访问全局量 DAT_002d0464，根据条件分支处理。
 // 名称：x_GetPath[abi:cxx11]
 // 地址：0x18c79c
 // 组件：libECSDK.so

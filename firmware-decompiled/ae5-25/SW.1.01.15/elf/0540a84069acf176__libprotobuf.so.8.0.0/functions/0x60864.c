@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 CopyTo：复制、移动或整理数据；调用 google::protobuf::MethodDescriptor::CopyTo、operator_new、std::__cxx11::string::_M_assign、std::__cxx11::string::_M_replace、std::__cxx11::string::_M_append，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：CopyTo
 // 地址：0x60864
 // 组件：libprotobuf.so.8.0.0

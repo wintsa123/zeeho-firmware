@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_check_mc_rcu、fib_validate_source 的调用。
+// 功能：处理接收报文的路由入站决策：区分本机投递、转发、组播与广播，校验源地址合法性并处理异常路由缓存，最终为 skb 指定输入/输出目的项。
 // 名称：ip_route_input_noref
 // 地址：0xc0650f44
 // 组件：Linux

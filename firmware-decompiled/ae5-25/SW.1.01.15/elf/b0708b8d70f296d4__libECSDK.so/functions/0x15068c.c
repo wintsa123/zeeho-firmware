@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、LogMsgWithLevel 的调用。
+// 功能：实现 uDNS_Tasks：处理相关业务逻辑；调用 FUN_00149f24、GetRRDisplayString_rdb、LogMsgWithLevel、FUN_0014a04c、GetAuthInfoForName_internal，使用字符串 "MarkRRForSending: Resourcerecord %s already m…"，并访问全局量 LAB_001506cc，根据条件分支处理。
 // 名称：uDNS_Tasks
 // 地址：0x15068c
 // 组件：libECSDK.so

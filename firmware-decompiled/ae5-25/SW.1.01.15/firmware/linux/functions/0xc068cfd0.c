@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：xfrm 策略查找包装：调用 xfrm_policy_lookup_bytype，命中时原子递增策略引用。
 // 名称：xfrm_policy_lookup
 // 地址：0xc068cfd0
 // 组件：Linux

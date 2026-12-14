@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：实现 rtw_mstat_update：设置、写入或发送数据；调用 HintPreloadData、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_001c6f40、DAT_001c6f04，根据条件分支处理，包含循环遍历。
 // 名称：rtw_mstat_update
 // 地址：0x67f4a
 // 组件：8821cs.ko

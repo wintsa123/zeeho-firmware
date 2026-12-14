@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：销毁 shared_ptr<Aws::Client::AWSAuthSigner> 数组区间元素，递减签名器引用计数。
 // 名称：_Destroy<std::shared_ptr<Aws::Client::AWSAuthSigner>*>
 // 地址：0x3c3fbe
 // 组件：libaws-cpp-sdk-core.so

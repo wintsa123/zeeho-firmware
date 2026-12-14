@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 GenerateParsingCode：处理相关业务逻辑；调用 google::protobuf::compiler::java::EnumFieldGenerator::GenerateParsingCode、google::protobuf::io::Printer::Print，根据条件分支处理，返回处理结果。
 // 名称：GenerateParsingCode
 // 地址：0x53d40
 // 组件：libprotoc.so.8.0.0

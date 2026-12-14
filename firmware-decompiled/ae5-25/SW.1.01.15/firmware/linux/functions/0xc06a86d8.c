@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_pernet_subsys、kmem_cache_destroy 的调用。
+// 功能：注销 FIB6 GC 的 pernet 子系统并销毁相关路由缓存。
 // 名称：fib6_gc_cleanup
 // 地址：0xc06a86d8
 // 组件：Linux

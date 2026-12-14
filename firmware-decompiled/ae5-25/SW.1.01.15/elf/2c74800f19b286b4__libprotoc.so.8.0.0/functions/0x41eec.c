@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、memcmp 的调用。
+// 功能：实现 _M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string&&>,std::…：处理相关业务逻辑；调用 std::tuple<std::__cxx11::string&&>, std::tuple<> >、std::tuple<std::__cxx11::string&&>,std::tuple<>>、operator_new、_M_get_insert_unique_pos、opera…
 // 名称：_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string&&>,std::tuple<>>
 // 地址：0x41eec
 // 组件：libprotoc.so.8.0.0

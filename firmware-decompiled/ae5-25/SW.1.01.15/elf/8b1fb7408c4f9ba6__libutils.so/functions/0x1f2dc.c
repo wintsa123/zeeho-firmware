@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 systemTime、toMillisecondTimeoutDelay 的调用。
+// 功能：实现 pollInner：执行同步、等待或加解锁操作；调用 android::Looper::pollInner、systemTime、toMillisecondTimeoutDelay、VectorImpl::clear、epoll_wait，使用字符串 "Looper"，并访问全局量 LAB_0001f36a，根据条件分支处理。
 // 名称：pollInner
 // 地址：0x1f2dc
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：小计2平均电耗显示：与小计1同逻辑，结果送到 UI 槽 +0x1d0。
 // 名称：slots_trip2_average_power_consum
 // 地址：0x6fc78
 // 组件：libcfeasyconnect.so

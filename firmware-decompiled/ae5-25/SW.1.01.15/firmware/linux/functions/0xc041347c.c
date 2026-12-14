@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vm_area、unmap_area_sections 的调用。
+// 功能：解除 ioremap 映射：先检查是否在保留区间内，找到 vm_area 后按段映射或 vunmap 释放
 // 名称：__iounmap
 // 地址：0xc041347c
 // 组件：Linux

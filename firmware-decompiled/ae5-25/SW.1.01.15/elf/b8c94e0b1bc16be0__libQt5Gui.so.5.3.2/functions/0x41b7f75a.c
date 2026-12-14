@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b7df06。
+// 功能：实现 clipBoundingRect：处理相关业务逻辑；调用 QRasterPaintEngine::clipBoundingRect、FUN_41b7df06，根据条件分支处理，返回处理结果。
 // 名称：clipBoundingRect
 // 地址：0x41b7f75a
 // 组件：libQt5Gui.so.5.3.2

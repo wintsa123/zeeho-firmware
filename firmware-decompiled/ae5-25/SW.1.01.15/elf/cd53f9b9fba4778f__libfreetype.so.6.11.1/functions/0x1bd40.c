@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_alloc、FT_List_Add 的调用。
+// 功能：实现 FT_New_Size：检查条件或比较数据并返回判断结果；调用 ft_mem_alloc、FT_List_Add、ft_mem_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_New_Size
 // 地址：0x1bd40
 // 组件：libfreetype.so.6.11.1

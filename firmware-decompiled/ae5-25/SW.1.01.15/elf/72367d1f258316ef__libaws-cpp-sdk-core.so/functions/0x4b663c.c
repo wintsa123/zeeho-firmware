@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：密钥交换框架：判断密钥交换算法是否为临时（ephemeral）模式；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_2；返回计算结果或状态码。
 // 名称：FUN_004b663c
 // 地址：0x4b663c
 // 组件：libaws-cpp-sdk-core.so

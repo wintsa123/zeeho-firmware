@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：关闭 AF_PACKET 套接字：在全局锁下从套接字链表摘除，执行 __unregister_prot_hook 与 packet_dev_mc 取消设备多播成员，释放 fanout 与 BPF 程序，用 packet_set_ring 释放收发环并清空 skb 队列，free_percpu 释放计数后 sk_free 套接字。
 // 名称：packet_release
 // 地址：0xc06c3634
 // 组件：Linux

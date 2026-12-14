@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b46b10、FUN_41b46cb8。
+// 功能：实现 scan：解析输入并执行相应处理流程；调用 QCss::Scanner::scan、FUN_41b46b10、FUN_41b46cb8、FUN_41b4d944、FUN_41ad6ade，包含循环遍历，返回处理结果。
 // 名称：scan
 // 地址：0x41b49208
 // 组件：libQt5Gui.so.5.3.2

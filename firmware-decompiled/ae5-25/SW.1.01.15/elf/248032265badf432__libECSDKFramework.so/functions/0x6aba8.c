@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、__aeabi_ldivmod 的调用。
+// 功能：ECUtil::getTickCount，获取单调时钟毫秒时间戳。
 // 名称：getTickCount
 // 地址：0x6aba8
 // 组件：libECSDKFramework.so

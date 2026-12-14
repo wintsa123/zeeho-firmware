@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_init、EVP_MD_block_size 的调用。
+// 功能：实现 PKCS12_key_gen_uni：处理相关业务逻辑；调用 EVP_MD_CTX_init、EVP_MD_block_size、EVP_MD_size、CRYPTO_malloc、__aeabi_idiv，使用字符串 "p12_key.c"，并访问全局量 LAB_001f263a，根据条件分支处理。
 // 名称：PKCS12_key_gen_uni
 // 地址：0x1f24a4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：Json::OurFeatures::all，构造 OurReader 的默认特性集合。
 // 名称：all
 // 地址：0x6bc28
 // 组件：libECSDKFramework.so

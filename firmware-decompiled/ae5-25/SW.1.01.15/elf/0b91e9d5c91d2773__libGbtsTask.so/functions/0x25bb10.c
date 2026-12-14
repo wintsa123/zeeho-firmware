@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy_from_bd_addr 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrPmemAlloc、memset、tbdaddr_copy_from_bd_addr、__stack_chk_fail、sm_handle_advertising_report，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0025bb10
 // 地址：0x25bb10
 // 组件：libGbtsTask.so

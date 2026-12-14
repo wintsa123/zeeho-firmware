@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 targetState：处理相关业务逻辑；调用 QAbstractTransition::targetState，根据条件分支处理，返回处理结果。
 // 名称：targetState
 // 地址：0x415c9908
 // 组件：libQt5Core.so.5.3.2

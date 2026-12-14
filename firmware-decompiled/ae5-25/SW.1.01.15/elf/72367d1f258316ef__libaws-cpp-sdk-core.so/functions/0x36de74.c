@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find、Utils::Logging::GetLogSystem 的调用。
+// 功能：GeneralHTTPCredentialsProvider 的 ShouldCreateGeneralHTTPProvider 实现：检查配置中的 container/HTTP 凭据端点、相对 URI 与认证类别，决定是否创建通用 HTTP 凭据提供器。
 // 名称：ShouldCreateGeneralHTTPProvider
 // 地址：0x36de74
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：检查设备 DMA mask 是否覆盖系统内存：按 device offset 换算 pfn 上限并与内存总量比较
 // 名称：dma_supported
 // 地址：0xc04128d8
 // 组件：Linux

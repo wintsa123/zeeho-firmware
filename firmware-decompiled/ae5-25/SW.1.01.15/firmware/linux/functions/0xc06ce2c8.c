@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：实时互斥锁解锁(rt_mutex_unlock)：先用原子 CAS 尝试把 owner 从当前任务清0，成功(无等待者)直接返回；否则调用 rt_mutex_slowunlock 并 wake_up_q 唤醒被选中的等待任务；若慢路径返回1(有新的 top waiter)，则调用 rt_mutex_adjust_prio 调整当前任务优先级。
 // 名称：rt_mutex_unlock
 // 地址：0xc06ce2c8
 // 组件：Linux

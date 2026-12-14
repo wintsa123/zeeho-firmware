@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 poll、av_read_frame 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0002d71c、poll、av_read_frame、avformat_new_stream、av_free_packet，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0009236c
 // 地址：0x9236c
 // 组件：libavformat.so.56.15.102

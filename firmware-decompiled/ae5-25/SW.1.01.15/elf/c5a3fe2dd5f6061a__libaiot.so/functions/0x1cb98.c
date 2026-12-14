@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _download_deep_copy_task_desc、core_sha256_init 的调用。
+// 功能：实现 aiot_download_setopt：处理相关业务逻辑；调用 _download_deep_copy_task_desc、core_sha256_init、core_sha256_starts、utils_md5_init、utils_md5_starts，操作全局量 LAB_0001cbe6、LAB_0001cbce，按多分支选择处理路径，读写参数对象字段。
 // 名称：aiot_download_setopt
 // 地址：0x1cb98
 // 组件：libaiot.so

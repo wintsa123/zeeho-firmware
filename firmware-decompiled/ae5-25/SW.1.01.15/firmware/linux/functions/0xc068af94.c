@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按策略索引查找策略：遍历哈希桶比较 index，命中后加引用并按需摘除。
 // 名称：xfrm_policy_byid
 // 地址：0xc068af94
 // 组件：Linux

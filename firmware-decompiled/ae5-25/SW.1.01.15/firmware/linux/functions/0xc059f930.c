@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：磁盘解锁原生容量回调：取 sdev 所属主机模板的 unlock_native_capacity 操作（如有）并调用，让驱动在容量被限制时可重新暴露完整容量。
 // 名称：sd_unlock_native_capacity
 // 地址：0xc059f930
 // 组件：Linux

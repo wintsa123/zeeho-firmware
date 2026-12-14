@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、strlen 的调用。
+// 功能：QString 静态初始化辅助：复用传入的共享数据引用并对其引用计数加一，将 C 字符串经 QString::fromUtf8_helper 转成 QString 后 append 到目标对象，用于在 _INIT_1 中批量初始化字符串常量。
 // 名称：entry
 // 地址：0x42128bc8
 // 组件：libsysset.so.1.0.0

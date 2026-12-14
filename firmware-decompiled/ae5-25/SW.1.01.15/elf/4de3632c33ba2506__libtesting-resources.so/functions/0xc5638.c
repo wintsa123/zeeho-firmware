@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、__aeabi_ldivmod 的调用。
+// 功能：__duration_cast_impl 的 __cast：把纳秒 duration 的 count 用 __aeabi_ldivmod 除以 1000000，得到毫秒 duration。
 // 名称：__cast<long_long,std::ratio<1ll,1000000000ll>>
 // 地址：0xc5638
 // 组件：libtesting-resources.so

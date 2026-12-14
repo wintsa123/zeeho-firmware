@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_new_null、ERR_put_error 的调用。
+// 功能：实现 d2i_ASN1_SET：设置、写入或发送数据；调用 sk_new_null、ERR_put_error、ASN1_get_object、ASN1_const_check_infinite_end、asn1_add_error，使用字符串 "a_set.c"，并访问全局量 LAB_00223c92，根据条件分支处理。
 // 名称：d2i_ASN1_SET
 // 地址：0x223b68
 // 组件：libECSDK.so

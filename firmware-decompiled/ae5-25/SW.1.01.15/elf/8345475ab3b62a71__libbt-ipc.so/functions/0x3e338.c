@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、bw_debug 的调用。
+// 功能：ACL 连接状态指示：反转蓝牙地址后通过 mBTSrv_ServiceCBK 上报 ACL 连接(0x114)或断连(0x115)事件。
 // 名称：AT_INDICATE_ACL_STATUS
 // 地址：0x3e338
 // 组件：libbt-ipc.so

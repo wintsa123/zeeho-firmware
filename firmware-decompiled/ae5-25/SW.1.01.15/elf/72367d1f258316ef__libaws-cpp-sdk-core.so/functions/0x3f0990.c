@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：读取 StlAllocator<provider*> const 的 max_size 数值，供 vector 计算容量上限。
 // 名称：_S_max_size<Aws::Crt::StlAllocator<aws_credentials_provider*>const>
 // 地址：0x3f0990
 // 组件：libaws-cpp-sdk-core.so

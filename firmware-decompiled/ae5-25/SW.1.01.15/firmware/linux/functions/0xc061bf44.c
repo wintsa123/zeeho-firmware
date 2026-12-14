@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：把错误报文加入 socket 错误队列并唤醒等待进程，入队前校验接收内存配额并加锁更新队列计数。
 // 名称：sock_queue_err_skb
 // 地址：0xc061bf44
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_bh_page_part_0 的调用。
+// 功能：判断页上给定字节区间内的缓冲是否全部就绪：要求页带 buffer_head 链(否则按页标志返回)，计算 [offset, offset+min(count,PAGE_SIZE-offset)) 区间，遍历 buffer 链只看与该区间重叠的缓冲，检查范围边界对齐，并在重叠缓冲未置 BH_Uptodate 时返回 0，全部已就绪返回 1(无缓冲时返回从页标志取出的状态位)。
 // 名称：block_is_partially_uptodate
 // 地址：0xc04afa44
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；读写参数对象字段，使用常量 0xfffffa14、0xfffffffe、0xffff7fb4。
 // 名称：FUN_0009dcee
 // 地址：0x9dcee
 // 组件：busybox

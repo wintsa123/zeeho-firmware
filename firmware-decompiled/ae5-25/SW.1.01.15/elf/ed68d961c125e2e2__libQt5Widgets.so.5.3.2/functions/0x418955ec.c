@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessible::updateAccessibility、QGuiApplication::inputMethod 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418739be、FUN_41894d36、FUN_41894582、QAccessible::updateAccessibility、FUN_41894bf8，操作全局量 LAB_41895790、PTR_LAB_4188a88a_1_41a2868c，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_418955ec
 // 地址：0x418955ec
 // 组件：libQt5Widgets.so.5.3.2

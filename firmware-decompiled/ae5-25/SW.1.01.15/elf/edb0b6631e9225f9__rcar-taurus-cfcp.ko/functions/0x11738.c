@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：实现 cfcp_wait_ack_add_frame：执行同步、等待或加解锁操作；调用 kmem_cache_alloc、printk、mutex_lock、memcpy、ktime_get，使用字符串 "cfcp_wait_ack_add_frame"，根据条件分支处理，包含循环遍历。
 // 名称：cfcp_wait_ack_add_frame
 // 地址：0x11738
 // 组件：rcar-taurus-cfcp.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keyctl_chown_key_part_0 的调用。
+// 功能：KEYCTL_CHOWN 实现：uid 与 gid 均为 -1 时直接返回 0，否则转调 keyctl_chown_key.part.0 完成找 key、属主/权限校验与 uid/gid、配额归属的修改。
 // 名称：keyctl_chown_key
 // 地址：0xc0501958
 // 组件：Linux

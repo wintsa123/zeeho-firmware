@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 0xbf000001。
+// 功能：shmem 映射地址回退：长度小于 0xbf000001 时委托 current->mm->get_unmapped_area 分配地址，否则返回 -ENOMEM。
 // 名称：shmem_get_unmapped_area
 // 地址：0xc04716fc
 // 组件：Linux

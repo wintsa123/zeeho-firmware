@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGradient::QGradient、QImage::QImage 的调用。
+// 功能：实现 detach：清理、释放相关资源或注销对象；调用 QBrush::detach、operator_new、FUN_41b5fa10、QGradient::QGradient、FUN_41b5e38c，操作全局量 LAB_41b5efae、LAB_41b5f046，根据条件分支处理，读写参数对象字段。
 // 名称：detach
 // 地址：0x41b5ef1a
 // 组件：libQt5Gui.so.5.3.2

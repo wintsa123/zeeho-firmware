@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、ASN1_TIME_check 的调用。
+// 功能：实现 ASN1_TIME_set_string：设置、写入或发送数据；调用 strlen、ASN1_TIME_check、ASN1_STRING_copy，根据条件分支处理，返回处理结果。
 // 名称：ASN1_TIME_set_string
 // 地址：0x20db80
 // 组件：libECSDK.so

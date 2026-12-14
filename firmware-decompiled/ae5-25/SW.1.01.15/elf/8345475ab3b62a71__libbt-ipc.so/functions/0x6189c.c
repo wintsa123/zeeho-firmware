@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_header_size 的调用。
+// 功能：按属性 ID 列表从 SDP 记录中筛选属性，计算过滤后长度并追加到响应缓冲区。
 // 名称：sdp_append_attributes_in_attributeIDList
 // 地址：0x6189c
 // 组件：libbt-ipc.so

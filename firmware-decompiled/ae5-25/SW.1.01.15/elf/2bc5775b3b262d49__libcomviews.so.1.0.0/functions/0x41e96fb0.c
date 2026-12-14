@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toLocal8Bit_helper 的调用。
+// 功能：QString 右值 toLocal8Bit：以当前数据指针和长度调用本地编码转换帮助函数。
 // 名称：toLocal8Bit
 // 地址：0x41e96fb0
 // 组件：libcomviews.so.1.0.0

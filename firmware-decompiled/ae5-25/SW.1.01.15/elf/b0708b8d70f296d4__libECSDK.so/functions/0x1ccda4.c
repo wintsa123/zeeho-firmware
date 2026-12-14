@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ENGINE_set_init_function：初始化、分配或创建对象并建立所需关联；读写参数对象字段，返回处理结果。
 // 名称：ENGINE_set_init_function
 // 地址：0x1ccda4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的同步路径（yaffs_sync_fs），调用 yaffs_bg_gc_urgency、yaffs_gross_lock、yaffs_flush_super。
+// 功能：sync_fs 实现：结合脏标志、挂载选项与 yaffs_bg_gc_urgency 判断刷写需求，需要时持全局锁调用 yaffs_flush_super（可携带 checkpoint），并清除脏标志与一次性 checkpoint 请求。
 // 名称：yaffs_sync_fs
 // 地址：0xc04ef5fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、register_filesystem 的调用。
+// 功能：初始化 tmpfs/shmem：创建 shmem_inode_cache 缓存，注册 shmem 文件系统并用 kern_mount_data 挂载，失败时打印错误并回滚注销文件系统和销毁缓存。
 // 名称：shmem_init
 // 地址：0xc07e54e4
 // 组件：Linux

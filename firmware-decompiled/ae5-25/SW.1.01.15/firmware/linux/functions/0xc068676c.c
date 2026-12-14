@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mmioset 的调用。
+// 功能：IPv4 BEET模式输出：在已封装报文前后插入/移动BEET（IPIP+BEEP）头，设置协议字段并返回。
 // 名称：xfrm4_beet_output
 // 地址：0xc068676c
 // 组件：Linux

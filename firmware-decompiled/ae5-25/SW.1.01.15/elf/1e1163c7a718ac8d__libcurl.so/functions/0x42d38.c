@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[2] == 0。
+// 功能：实现 curl_share_cleanup：清理、释放相关资源或注销对象；调用 FUN_0001d608、FUN_0001d1fc、FUN_0002b574、FUN_000202b0、FUN_0002cb0c，操作全局量 DAT_00075874，根据条件分支处理，包含循环遍历。
 // 名称：curl_share_cleanup
 // 地址：0x42d38
 // 组件：libcurl.so

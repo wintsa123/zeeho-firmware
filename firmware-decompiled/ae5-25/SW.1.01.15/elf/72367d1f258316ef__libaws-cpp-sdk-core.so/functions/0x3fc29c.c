@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __future_base::_State_baseV2::wait 的调用。
+// 功能：等待共享 future<void> 就绪：检查状态指针非空（_S_check）后调用 _State_baseV2::wait。
 // 名称：wait
 // 地址：0x3fc29c
 // 组件：libaws-cpp-sdk-core.so

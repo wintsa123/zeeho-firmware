@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sysfs_get_uname 的调用。
+// 功能：处理 clocksource sysfs 的 override 写操作：复制名称、更新 preferred clocksource 指针并调用 __clocksource_select 重新选择。
 // 名称：sysfs_override_clocksource
 // 地址：0xc044c49c
 // 组件：Linux

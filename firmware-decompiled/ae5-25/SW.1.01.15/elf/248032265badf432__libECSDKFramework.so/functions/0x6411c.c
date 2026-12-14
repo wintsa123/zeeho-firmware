@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKMirrorManagerImpl::pauseMirror，构造暂停镜像事件并投递给框架。
 // 名称：pauseMirror
 // 地址：0x6411c
 // 组件：libECSDKFramework.so

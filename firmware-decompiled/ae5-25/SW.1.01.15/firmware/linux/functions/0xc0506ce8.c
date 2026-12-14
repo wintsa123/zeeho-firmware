@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、nla_put 的调用。
+// 功能：构造 "aead" 类型的 netlink 属性，填入 blocksize、ivsize、maxauthsize 等参数并调用 nla_put 上报给 crypto 用户接口。
 // 名称：crypto_aead_report
 // 地址：0xc0506ce8
 // 组件：Linux

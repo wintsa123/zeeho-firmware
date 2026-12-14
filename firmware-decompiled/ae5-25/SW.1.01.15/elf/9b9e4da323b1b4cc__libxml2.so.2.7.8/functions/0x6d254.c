@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeMutex 的调用。
+// 功能：实现 xmlCleanupGlobals：清理、释放相关资源或注销对象；调用 xmlFreeMutex，操作全局量 DAT_000d7a30，根据条件分支处理。
 // 名称：xmlCleanupGlobals
 // 地址：0x6d254
 // 组件：libxml2.so.2.7.8

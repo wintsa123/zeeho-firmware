@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00216fea。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00216fea、std::move<AlibabaCloud::OSS::Part&>，操作全局量 LAB_00216f56，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00216f12
 // 地址：0x216f12
 // 组件：libalibabacloud-oss-cpp-sdk.so

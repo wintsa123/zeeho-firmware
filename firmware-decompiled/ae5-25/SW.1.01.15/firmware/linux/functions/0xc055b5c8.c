@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、console_unlock 的调用。
+// 功能：切换到指定控制台：console_lock 下检查挂起限制，必要时 vc_allocate 分配，set_console 切换，解锁后 vt_waitactive 等待完成并返回状态。
 // 名称：vt_move_to_console
 // 地址：0xc055b5c8
 // 组件：Linux

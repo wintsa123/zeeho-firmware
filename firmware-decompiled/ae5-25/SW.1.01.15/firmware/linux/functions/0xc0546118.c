@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：把 GPIO 配置为输入：desc 为空返回 NULL；IS_ERR 返回原错误并 printk；desc->chip 为空打印错误返回 -EINVAL；芯片已移除 dev_warn 后返回 0；芯片缺少必要回调（+0x24 或 +0x1c 为空）时 printk 并返回 -EIO；否则调用 chip->direction_input 回调（+0x1c），成功后清除 desc 的 IS_OUT 标志位（bit1）。
 // 名称：gpiod_direction_input
 // 地址：0xc0546118
 // 组件：Linux

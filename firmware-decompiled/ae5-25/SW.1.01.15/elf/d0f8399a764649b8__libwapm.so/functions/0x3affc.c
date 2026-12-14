@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessingComponent::is_component_enabled、AudioBuffer::samples_per_split_channel 的调用。
+// 功能：实现 ProcessCaptureAudio：中止执行流程或报告断言失败；调用 webrtc::VoiceDetectionImpl::ProcessCaptureAudio、ProcessingComponent::is_component_enabled、AudioBuffer::samples_per_split_channel、__assert_fail、samples_per_split_channel，使用字符串 "audio->samples_per_split_channel() <= 160…
 // 名称：ProcessCaptureAudio
 // 地址：0x3affc
 // 组件：libwapm.so

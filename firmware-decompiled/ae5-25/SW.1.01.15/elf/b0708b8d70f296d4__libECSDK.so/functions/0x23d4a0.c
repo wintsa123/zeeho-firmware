@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_compare、strlen 的调用。
+// 功能：实现 do_compare：检查条件或比较数据并返回判断结果；调用 std::string::_S_construct<char_const*>、_M_compare、FUN_0023d44c、strlen，操作全局量 LAB_0023d51c，根据条件分支处理，包含循环遍历。
 // 名称：do_compare
 // 地址：0x23d4a0
 // 组件：libECSDK.so

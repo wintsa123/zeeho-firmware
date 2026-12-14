@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x2400000 写入 param_1 偏移 0x20c 处的操作。
+// 功能：设置队列 DMA bounce 限制：根据设备可寻址内存上限计算 bounce_pfn，并据此置位或清除队列 bounce 标志。
 // 名称：blk_queue_bounce_limit
 // 地址：0xc051d9d4
 // 组件：Linux

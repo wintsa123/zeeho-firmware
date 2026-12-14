@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_append_dynamic、aws_byte_buf_append_byte_dynamic 的调用。
+// 功能：将查询参数按 "name=value" 形式追加到目标缓冲。
 // 名称：FUN_0040d8b0
 // 地址：0x40d8b0
 // 组件：libaws-cpp-sdk-core.so

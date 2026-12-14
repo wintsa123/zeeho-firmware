@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SourceCodeInfo::default_instance、SourceCodeInfo::SourceCodeInfo 的调用。
+// 功能：实现 CopySourceCodeInfoTo：复制、移动或整理数据；调用 google::protobuf::FileDescriptor::CopySourceCodeInfoTo、SourceCodeInfo::default_instance、operator_new、SourceCodeInfo::SourceCodeInfo、SourceCodeInfo::CopyFrom，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：CopySourceCodeInfoTo
 // 地址：0x60678
 // 组件：libprotobuf.so.8.0.0

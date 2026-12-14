@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::api_btPhoneIsCallProgressing、QMessageLogger::debug 的调用。
+// 功能：查询蓝牙电话是否正在通话，记录并返回结果。
 // 名称：dashclutorModule_btPhoneIsCallProgressing
 // 地址：0x29e30
 // 组件：libdashclustormodule.so

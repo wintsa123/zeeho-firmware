@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x1b4 处的操作。
+// 功能：实现 png_set_user_transform_info：转换、编码或序列化数据；调用 FUN_00017596，使用字符串 "info change after png_start_read_image or png…"，根据条件分支处理，读写参数对象字段。
 // 名称：png_set_user_transform_info
 // 地址：0x23528
 // 组件：libpng16.so.16.2.0

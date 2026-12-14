@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_rwsem 的调用。
+// 功能：为 config_item 新建 configfs fragment：kmem_cache_alloc 分配，初始化 frag_sem 与哈希表头。
 // 名称：new_fragment
 // 地址：0xc04d0168
 // 组件：Linux

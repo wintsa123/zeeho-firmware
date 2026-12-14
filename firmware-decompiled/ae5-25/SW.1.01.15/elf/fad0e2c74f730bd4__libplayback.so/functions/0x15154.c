@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 durationChanged：处理相关业务逻辑；调用 playback::ClientPlayer::durationChanged，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：durationChanged
 // 地址：0x15154
 // 组件：libplayback.so

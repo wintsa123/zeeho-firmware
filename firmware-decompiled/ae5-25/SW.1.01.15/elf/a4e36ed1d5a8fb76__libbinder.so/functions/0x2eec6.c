@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、getBuffer 的调用。
+// 功能：实现 popBundle：处理相关业务逻辑；调用 android::BufferedTextOutput::popBundle、Mutex::lock、getBuffer、realloc、Mutex::Autolock::~Autolock，操作全局量 LAB_0002ef08，根据条件分支处理，读写参数对象字段。
 // 名称：popBundle
 // 地址：0x2eec6
 // 组件：libbinder.so

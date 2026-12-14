@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QState::childMode、QState::initialState 的调用。
+// 功能：实现 start：初始化、分配或创建对象并建立所需关联；调用 QStateMachine::start、QState::childMode、QState::initialState、QMetaObject::invokeMethod、QMessageLogger::warning，使用字符串 "QStateMachine::start: No initial state set fo…"，根据条件分支处理，读写参数对象字段。
 // 名称：start
 // 地址：0x415c16c4
 // 组件：libQt5Core.so.5.3.2

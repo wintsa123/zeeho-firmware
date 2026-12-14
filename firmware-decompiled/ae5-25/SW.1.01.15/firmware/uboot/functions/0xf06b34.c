@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f0648c、FUN_00f0694c、FUN_00f06764、FUN_00f06574、FUN_00f19ce4，使用字符串 "%s %s %d Error: input is null pointer "，并访问全局量 DAT_00f97f88，根据条件分支处理。
 // 名称：FUN_00f06b34
 // 地址：0xf06b34
 // 组件：U-Boot

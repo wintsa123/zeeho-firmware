@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、char_const 的调用。
+// 功能：实现 GeneratePresignedUrlWithSSES3：处理相关业务逻辑；调用 Aws::S3::S3Client::GeneratePresignedUrlWithSSES3、map、Model::ServerSideEncryptionMapper::GetNameForServerSideEncryption_abi_cxx11_、char_const、std::__cxx11::string::~string，返回处理结果。
 // 名称：GeneratePresignedUrlWithSSES3
 // 地址：0x28ae30
 // 组件：libaws-cpp-sdk-s3.so

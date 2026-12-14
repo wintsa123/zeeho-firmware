@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的处理路径（yaffs_handle_shadowed_obj），调用 yaffs_find_or_create_by_number、yaffs_add_obj_to_dir。
+// 功能：扫描时处理被遮蔽的对象：若对象号有效且已有存活对象则跳过，否则按对象号查找/创建对象，挂入 unlinked 目录、清空大小时间字段并置 shadowed 标志。
 // 名称：yaffs_handle_shadowed_obj
 // 地址：0xc04f25fc
 // 组件：Linux

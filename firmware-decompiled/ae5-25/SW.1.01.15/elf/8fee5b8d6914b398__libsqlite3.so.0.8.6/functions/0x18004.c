@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_000993d4 的操作。
+// 功能：实现 sqlite3_enable_shared_cache：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_000993d4，返回处理结果。
 // 名称：sqlite3_enable_shared_cache
 // 地址：0x18004
 // 组件：libsqlite3.so.0.8.6

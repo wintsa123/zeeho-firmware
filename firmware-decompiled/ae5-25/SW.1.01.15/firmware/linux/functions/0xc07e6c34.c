@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_option 的调用。
+// 功能：解析 slab_max_order= 启动参数：用 get_option 读取数值，钳制到 0 至 10 后保存为全局 slab 最大 order，并标记已配置。
 // 名称：slab_max_order_setup
 // 地址：0xc07e6c34
 // 组件：Linux

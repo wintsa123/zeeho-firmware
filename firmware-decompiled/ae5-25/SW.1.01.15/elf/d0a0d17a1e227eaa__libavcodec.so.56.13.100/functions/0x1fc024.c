@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、undefined1、CARRY4、VectorShiftRight，操作全局量 DAT_00007a3c、LAB_001fc9f8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001fc024
 // 地址：0x1fc024
 // 组件：libavcodec.so.56.13.100

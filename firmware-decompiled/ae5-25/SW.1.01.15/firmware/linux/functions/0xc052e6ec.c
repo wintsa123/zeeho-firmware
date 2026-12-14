@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：按全局 period 与序号更新单计数器 fprop 的当前周期分数
 // 名称：fprop_reflect_period_single
 // 地址：0xc052e6ec
 // 组件：Linux

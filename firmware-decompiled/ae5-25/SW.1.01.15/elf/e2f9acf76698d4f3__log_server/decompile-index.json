@@ -9,7 +9,7 @@
     "external": 38,
     "entries": 89,
     "functions": 51,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -400,9 +400,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11050.c",
-      "sha256": "4941cb9217d1e60321921915a72783c43fad2743e188853d78ac180f785fae2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7027efc6bdbf2765450ed1136c56795b8fc0123d129d93e222f0b21f7d436a4b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getopt_long、signal、__android_log_print、memset、sigaction；使用字符串 \"hb:d:\"；并访问全局量 DAT_000220b8"
     },
     {
       "address": "0x1149c",
@@ -466,9 +467,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x116d4.c",
-      "sha256": "25e32ddd365980e5cc1d8ba02bb84abfc06f76497181243f35d69e8851d4ad8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86b52e54356234dabb92120e4d25f841d35764190497f6f015b39ab492acaa2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::decStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x116ee",
@@ -506,9 +508,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1173c.c",
-      "sha256": "772223aee22126d45e8c853a03d54132de04157e3f8c248ce6afd513f17fe98d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48959c23f80a4477d7f77daebdfabbd00b6cd5d480e593c372000796cd29064b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11780",

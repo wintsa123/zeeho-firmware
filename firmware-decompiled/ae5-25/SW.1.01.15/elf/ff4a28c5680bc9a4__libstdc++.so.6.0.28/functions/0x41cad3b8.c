@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_2 + 0x10 处的函数指针间接调用。
+// 功能：实现 seekpos：处理相关业务逻辑；调用 std::strstreambuf::seekpos，读写参数对象字段，返回处理结果，反编译提示：通过 *param_2 + 0x10 处的函数指针间接调用。
 // 名称：seekpos
 // 地址：0x41cad3b8
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_cxx::__throw_concurrence_lock_error 的调用。
+// 功能：内部函数：构造异常对象并抛出异常；调用 block、pthread_mutex_lock、__gnu_cxx::__throw_concurrence_lock_error、pthread_mutex_unlock、__cxa_allocate_exception，操作全局量 DAT_0037400c、DAT_00374024，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00234e30
 // 地址：0x234e30
 // 组件：libECSDK.so

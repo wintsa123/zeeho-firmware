@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、seq_printf 的调用。
+// 功能：输出 CPU cgroup 带宽统计：从 css 取 cfs_bandwidth，按 nr_periods、nr_throttled、throttled_time 三项格式化到 seq_file。
 // 名称：cpu_stats_show
 // 地址：0xc0432a58
 // 组件：Linux

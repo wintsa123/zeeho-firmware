@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_local_name、ap_get_default_local_name 的调用。
+// 功能：实现 gap_get_local_name：查询、读取或获取所需数据；调用 read_local_name、ap_get_default_local_name、strcpy、__stack_chk_fail，根据条件分支处理。
 // 名称：gap_get_local_name
 // 地址：0x133c00
 // 组件：libGbtsTask.so

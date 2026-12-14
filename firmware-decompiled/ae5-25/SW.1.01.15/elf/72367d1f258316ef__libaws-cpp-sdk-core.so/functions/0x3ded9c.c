@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：__relocate_a 的逐元素实现：对 Aws::Utils::Threading::ThreadTask 执行 __relocate_object_a（移动构造到目标并销毁源）并返回目标末指针。
 // 名称：__relocate_a_1<Aws::Utils::Threading::ThreadTask*,Aws::Utils::Threading::ThreadTask*>
 // 地址：0x3ded9c
 // 组件：libaws-cpp-sdk-core.so

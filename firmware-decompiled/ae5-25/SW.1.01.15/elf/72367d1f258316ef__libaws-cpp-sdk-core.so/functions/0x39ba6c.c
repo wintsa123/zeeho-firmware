@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSClient::AttemptExhaustively、IsSuccess 的调用。
+// 功能：AWSJsonClient::MakeRequest 核心重载：序列化请求体并记录长度，经 AttemptExhaustively 发送并用 lambda 解析 JSON 响应或生成空 JsonValue 结果。
 // 名称：MakeRequest
 // 地址：0x39ba6c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 proc_set_dynamic_agg_enable：初始化、分配或创建对象并建立所需关联；调用 CARRY4、arm_copy_from_user、sscanf、printk、__memzero，使用字符串 "%d"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_set_dynamic_agg_enable
 // 地址：0x86fec
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、atoi 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0008451a、FUN_000252ba、strstr、atoi、FUN_000204c8，使用字符串 "peapver="，并访问全局量 LAB_00067110，根据条件分支处理。
 // 名称：FUN_00066fe2
 // 地址：0x66fe2
 // 组件：wpa_supplicant

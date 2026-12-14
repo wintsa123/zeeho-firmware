@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdUtilDLTrim、CsrBtSdSendSdMemoryConfigCfm 的调用。
+// 功能：实现 CsrBtSdMemoryConfigReqIdleState：处理相关业务逻辑；调用 CsrBtSdUtilDLTrim、CsrBtSdSendSdMemoryConfigCfm、__stack_chk_fail、CsrBtSdUtilGo2Idle，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtSdMemoryConfigReqIdleState
 // 地址：0x18d568
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo::isDir、QFileInfo::absoluteFilePath 的调用。
+// 功能：实现 mimeTypeForFile：处理相关业务逻辑；调用 QMimeDatabase::mimeTypeForFile、FUN_414de02c、QFileInfo::isDir、FUN_414dabe4、FUN_414f8bc8，使用字符串 "inode/directory"，并访问全局量 LAB_415cadf8，根据条件分支处理。
 // 名称：mimeTypeForFile
 // 地址：0x415cadaa
 // 组件：libQt5Core.so.5.3.2

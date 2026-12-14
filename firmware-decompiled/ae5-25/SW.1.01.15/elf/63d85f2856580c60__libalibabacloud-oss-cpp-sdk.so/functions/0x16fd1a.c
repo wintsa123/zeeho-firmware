@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018a416。
+// 功能：实现 GetBucketAcl：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketAcl、FUN_0017cf3a、FUN_0018a416，返回处理结果。
 // 名称：GetBucketAcl
 // 地址：0x16fd1a
 // 组件：libalibabacloud-oss-cpp-sdk.so

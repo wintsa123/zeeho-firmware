@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_qalloc、ft_mem_qrealloc 的调用。
+// 功能：实现 FT_Bitmap_Copy：复制、移动或整理数据；调用 ft_mem_qalloc、ft_mem_qrealloc、memcpy，操作全局量 LAB_0001da94，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Bitmap_Copy
 // 地址：0x1da54
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBasicTimer::stop、QMimeData::QMimeData 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QBasicTimer::stop、operator_new、QMimeData::QMimeData、FUN_418e15f2、QString::mid，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418e0a34
 // 地址：0x418e0a34
 // 组件：libQt5Widgets.so.5.3.2

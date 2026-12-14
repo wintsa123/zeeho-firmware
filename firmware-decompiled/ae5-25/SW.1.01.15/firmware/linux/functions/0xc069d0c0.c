@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__local_bh_enable_ip 的调用。
+// 功能：检查地址是否落在设备任一 IPv6 前缀内：遍历前缀链表按长度比较。
 // 名称：ipv6_chk_prefix
 // 地址：0xc069d0c0
 // 组件：Linux

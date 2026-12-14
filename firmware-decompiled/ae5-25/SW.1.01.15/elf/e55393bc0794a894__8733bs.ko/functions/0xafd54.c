@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_port、_rtw_write8 的调用。
+// 功能：实现 hw_tsf_reset：清理、释放相关资源或注销对象；调用 rtw_hal_get_port、_rtw_write8、printk、s、Port，使用字符串 "%s%sRTW: ERROR %s(%s) HW Port(%d) invalid "，并访问全局量 DAT_001239e8，根据条件分支处理。
 // 名称：hw_tsf_reset
 // 地址：0xafd54
 // 组件：8733bs.ko

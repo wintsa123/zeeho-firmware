@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：析构 shared_ptr<Aws::Auth::AWSBearerTokenProviderBase> 数组区间的元素，回收共享令牌提供者引用。
 // 名称：_Destroy<std::shared_ptr<Aws::Auth::AWSBearerTokenProviderBase>*>
 // 地址：0x3c3e80
 // 组件：libaws-cpp-sdk-core.so

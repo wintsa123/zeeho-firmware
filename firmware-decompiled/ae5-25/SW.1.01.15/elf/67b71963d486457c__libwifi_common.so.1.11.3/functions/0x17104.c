@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::incStrong 的调用。
+// 功能：实现 itemFactory：处理相关业务逻辑；调用 network::WMServiceProtocol::itemFactory、android::RefBase::incStrong，根据条件分支处理，返回处理结果。
 // 名称：itemFactory
 // 地址：0x17104
 // 组件：libwifi_common.so.1.11.3

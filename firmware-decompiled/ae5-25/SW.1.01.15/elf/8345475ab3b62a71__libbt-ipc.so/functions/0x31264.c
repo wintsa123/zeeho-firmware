@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、bw_debug 的调用。
+// 功能：向 host control FIFO 写入数据，余量不足时记录溢出并清空队列，随后使能发送处理流程。
 // 名称：FUN_00031264
 // 地址：0x31264
 // 组件：libbt-ipc.so

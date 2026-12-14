@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_set_ie 的调用。
+// 功能：实现 rtw_reattach_vht_ies：处理相关业务逻辑；调用 printk、s、rtw_set_ie、rtw_set_vht_ext_cap，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_reattach_vht_ies
 // 地址：0x43a06
 // 组件：8821cs.ko

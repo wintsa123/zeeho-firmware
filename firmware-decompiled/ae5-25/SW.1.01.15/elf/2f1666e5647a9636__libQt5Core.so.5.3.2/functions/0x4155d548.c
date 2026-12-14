@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::numberFlags、QTextStream::setNumberFlags 的调用。
+// 功能：实现 uppercasebase：处理相关业务逻辑；调用 QTextStream::numberFlags、QTextStream::setNumberFlags，返回处理结果。
 // 名称：uppercasebase
 // 地址：0x4155d548
 // 组件：libQt5Core.so.5.3.2

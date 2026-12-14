@@ -1,4 +1,4 @@
-// 功能：功能未能确认；KeyDelegate app_key_press_fn 中可见启动定时器。
+// 功能：KeyDelegate::app_key_press_fn：Fn 键按下处理；清 this[0xbc] 标志，若 this[0x5c] 非 0 启动 this+0x40 的 QTimer，若 this[0x61] 非 0 再启动 this+0x54 的 QTimer。
 // 名称：app_key_press_fn
 // 地址：0xdf9f6
 // 组件：libdashclustoractivity.so

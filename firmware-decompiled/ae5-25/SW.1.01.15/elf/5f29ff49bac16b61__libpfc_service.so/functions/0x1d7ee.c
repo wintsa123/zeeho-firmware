@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor 的调用。
+// 功能：实现 NET_Stop_iperf：清理、释放相关资源或注销对象；调用 BpPlatformControl::NET_Stop_iperf、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：NET_Stop_iperf
 // 地址：0x1d7ee
 // 组件：libpfc_service.so

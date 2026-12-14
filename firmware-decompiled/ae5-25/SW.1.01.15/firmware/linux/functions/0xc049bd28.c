@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kmem_cache_free 的调用。
+// 功能：释放 getname_flags/getname_kernel 返回的 filename：若名字指向 name->iname 则用临时缓冲回收，否则归还外部分配；处理 IS_ERR 与空指针。
 // 名称：putname
 // 地址：0xc049bd28
 // 组件：Linux

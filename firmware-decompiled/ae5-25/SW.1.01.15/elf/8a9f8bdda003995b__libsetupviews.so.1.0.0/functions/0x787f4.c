@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::userType、QVariant::constData 的调用。
+// 功能：QtPrivate::QVariantValueHelper<QStringList>::metaType：把 QVariant 解包为 QStringList；类型不符时尝试 convert 到类型 0xb（QStringList），失败返回空列表。
 // 名称：metaType
 // 地址：0x787f4
 // 组件：libsetupviews.so.1.0.0

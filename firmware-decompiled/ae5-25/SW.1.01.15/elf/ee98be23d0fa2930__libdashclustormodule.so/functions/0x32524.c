@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::btPhoneGetOutgoingCallPhone、BlueToothModule::btPhoneGetOutgoingCallNum 的调用。
+// 功能：api_btPhoneGetOutgoingCallNum，查询当前去电号码并在返回码非零时打印失败日志。
 // 名称：api_btPhoneGetOutgoingCallNum
 // 地址：0x32524
 // 组件：libdashclustormodule.so

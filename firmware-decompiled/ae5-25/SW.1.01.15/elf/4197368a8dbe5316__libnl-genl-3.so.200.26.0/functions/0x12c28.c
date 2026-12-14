@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genl_ctrl_alloc_cache、nl_cache_free 的调用。
+// 功能：实现 genl_mngt_resolve：解析输入并执行相应处理流程；调用 genl_ctrl_alloc_cache、FUN_00012938、nl_cache_free，操作全局量 DAT_000242f8，根据条件分支处理，包含循环遍历。
 // 名称：genl_mngt_resolve
 // 地址：0x12c28
 // 组件：libnl-genl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar3 偏移 0x6d90 处的操作。
+// 功能：实现 posix_memalign：处理相关业务逻辑；调用 FUN_000da268、FUN_000e833c、FUN_000dbd74、FUN_000e88fc、FUN_000dab68，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_0015ea00，根据条件分支处理。
 // 名称：posix_memalign
 // 地址：0xd1974
 // 组件：libasan.so.5.0.0

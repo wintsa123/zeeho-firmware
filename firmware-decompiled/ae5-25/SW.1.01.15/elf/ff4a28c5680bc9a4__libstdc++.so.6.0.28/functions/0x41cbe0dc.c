@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::string、DataMemoryBarrier 的调用。
+// 功能：实现 __collate_transform<char>：转换、编码或序列化数据；调用 block、std::__facet_shims::__collate_transform<char>、std::string::string、DataMemoryBarrier、ExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__collate_transform<char>
 // 地址：0x41cbe0dc
 // 组件：libstdc++.so.6.0.28

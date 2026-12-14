@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *param_2 与掩码 0x200 按位与的结果是否为零。
+// 功能：d_genocide 的回调：跳过当前根 dentry；对子 dentry 若挂着 inode 且已死亡状态则尝试强杀，置 DCACHE_GENOCIDE 位并减引用计数，返回继续/停止遍历。
 // 名称：d_genocide_kill
 // 地址：0xc04a0514
 // 组件：Linux

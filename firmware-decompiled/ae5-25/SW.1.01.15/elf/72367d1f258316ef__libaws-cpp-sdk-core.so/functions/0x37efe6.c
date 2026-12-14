@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、allocator 的调用。
+// 功能：Client 的 IsEndpointDiscoveryEnabled 实现：读取客户端配置/服务请求中的端点发现开关，返回是否启用端点发现。
 // 名称：IsEndpointDiscoveryEnabled
 // 地址：0x37efe6
 // 组件：libaws-cpp-sdk-core.so

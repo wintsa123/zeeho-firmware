@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_vsnprintf、direct_log_printf 的调用。
+// 功能：实现 direct_messages_error：输出日志或调试信息；调用 direct_vsnprintf、direct_log_printf、direct_trace_print_stack，操作全局量 DAT_000221d4。
 // 名称：direct_messages_error
 // 地址：0x19b4c
 // 组件：libdirect-1.6.so.0.3.0

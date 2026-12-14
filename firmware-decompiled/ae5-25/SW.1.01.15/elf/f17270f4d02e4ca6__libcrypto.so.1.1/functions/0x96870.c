@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_copy、BN_is_odd 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 BN_copy、BN_is_odd、BN_add_word、BN_GENCB_call、BN_is_prime_fasttest_ex，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00096870
 // 地址：0x96870
 // 组件：libcrypto.so.1.1

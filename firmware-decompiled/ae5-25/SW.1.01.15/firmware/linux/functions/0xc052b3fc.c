@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：noop 电梯返回请求在 fifo 链表中的后一个请求，若到达链表头则返回 NULL。
 // 名称：noop_latter_request
 // 地址：0xc052b3fc
 // 组件：Linux

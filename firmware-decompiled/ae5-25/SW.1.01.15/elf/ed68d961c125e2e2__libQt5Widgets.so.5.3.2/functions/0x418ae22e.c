@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::startsWith、QHashData::free_helper 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418aa61c、FUN_418aa170、FUN_4186e0ca、FUN_418b57e6、FUN_4186dff2，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 DAT_419a1c68，按多分支选择处理路径。
 // 名称：FUN_418ae22e
 // 地址：0x418ae22e
 // 组件：libQt5Widgets.so.5.3.2

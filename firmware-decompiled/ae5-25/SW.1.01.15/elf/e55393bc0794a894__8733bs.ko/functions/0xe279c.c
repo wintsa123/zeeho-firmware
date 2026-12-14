@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phydm_nhm_cal_nhm_env：处理相关业务逻辑；调用 printk，使用字符串 "%s%sRTW: [PHYDM] cal nhm_env: first_idx=%d, n…"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_nhm_cal_nhm_env
 // 地址：0xe279c
 // 组件：8733bs.ko

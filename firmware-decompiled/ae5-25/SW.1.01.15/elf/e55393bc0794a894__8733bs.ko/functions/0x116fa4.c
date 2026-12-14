@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtc8733b_cfg_init、halbtc8733b_cfg_gnt_debug 的调用。
+// 功能：实现 halbtc8733b_chip_setup：处理相关业务逻辑；调用 halbtc8733b_cfg_init、halbtc8733b_cfg_gnt_debug、halbtc8733b_cfg_rfe_type、halbtc8733b_cfg_coexinfo_hw、halbtc8733b_cfg_wl_tx_power，按多分支选择处理路径。
 // 名称：halbtc8733b_chip_setup
 // 地址：0x116fa4
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtol、UnsignedSaturate 的调用。
+// 功能：sysfs 写 deadline front_merges 参数：解析数值并饱和为 0/1 后写入 deadline_data 的 front_merges 字段。
 // 名称：deadline_front_merges_store
 // 地址：0xc052b4b8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 otaDownloadLoop：处理相关业务逻辑；调用 block、CarbitECSDK::OTAManager::otaDownloadLoop、ecLog、DataMemoryBarrier、std::__throw_system_error，使用字符串 "INFO"，并访问全局量 LAB_0014004e，根据条件分支处理。
 // 名称：otaDownloadLoop
 // 地址：0x13fc74
 // 组件：libECSDK.so

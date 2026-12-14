@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断当前任务的 cpuset 是否正在被重新绑定：将全局 rebind 标记与 current 所属 css 的 cpuset 指针比较。
 // 名称：current_cpuset_is_being_rebound
 // 地址：0xc045d2bc
 // 组件：Linux

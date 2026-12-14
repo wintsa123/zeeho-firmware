@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QHashData::nextNode 的调用。
+// 功能：实现 supportedMimeTypes：处理相关业务逻辑；调用 QImageWriter::supportedMimeTypes、QByteArray::QByteArray、FUN_41afab24、FUN_41adc2cc、FUN_41af9c5c，使用字符串 "image/bmp"，根据条件分支处理，包含循环遍历。
 // 名称：supportedMimeTypes
 // 地址：0x41afa3c0
 // 组件：libQt5Gui.so.5.3.2

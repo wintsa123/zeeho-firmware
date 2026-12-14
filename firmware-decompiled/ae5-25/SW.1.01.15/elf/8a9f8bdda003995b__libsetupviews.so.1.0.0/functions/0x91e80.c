@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode 的调用。
+// 功能：QHash<AudioOutChannel,float>::value：按通道键查找哈希表，命中返回浮点值，未命中返回 0。
 // 名称：value
 // 地址：0x91e80
 // 组件：libsetupviews.so.1.0.0

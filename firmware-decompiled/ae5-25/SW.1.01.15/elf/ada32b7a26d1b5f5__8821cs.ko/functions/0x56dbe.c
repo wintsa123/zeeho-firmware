@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、printk 的调用。
+// 功能：实现 rtw_txframes_sta_ac_pending：处理相关业务逻辑；调用 rtw_get_stainfo、printk、psta、state，使用字符串 "%s%sRTW: %s, pattrib->psta(%p) != psta(%p) "，并访问全局量 LAB_00056e34，根据条件分支处理。
 // 名称：rtw_txframes_sta_ac_pending
 // 地址：0x56dbe
 // 组件：8821cs.ko

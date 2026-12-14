@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32、__aeabi_uidivmod 的调用。
+// 功能：计算随机的基础可达时间：在 [base/2, base*3/2] 范围内用 prandom 生成随机 jiffies 值。
 // 名称：neigh_rand_reach_time.part.0
 // 地址：0xc062fac4
 // 组件：Linux

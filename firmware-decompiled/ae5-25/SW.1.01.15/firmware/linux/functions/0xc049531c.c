@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、kobject_init 的调用。
+// 功能：初始化静态 cdev 结构：清零 0x3c 字节，初始化 list 头，kobject_init 设置 cdev 类型与 ops
 // 名称：cdev_init
 // 地址：0xc049531c
 // 组件：Linux

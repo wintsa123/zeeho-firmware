@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415776a6、FUN_41573670。
+// 功能：实现 currentPath：处理相关业务逻辑；调用 QDir::currentPath、FUN_415776a6、FUN_41573670、FUN_4154ead6，返回处理结果。
 // 名称：currentPath
 // 地址：0x41550e62
 // 组件：libQt5Core.so.5.3.2

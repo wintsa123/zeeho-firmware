@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：同步写回脏 buffer_head：加锁并提交 WRITE 操作，等待 IO 完成后若未 uptodate 返回 -EIO，成功返回提交结果
 // 名称：__sync_dirty_buffer
 // 地址：0xc04b0cd0
 // 组件：Linux

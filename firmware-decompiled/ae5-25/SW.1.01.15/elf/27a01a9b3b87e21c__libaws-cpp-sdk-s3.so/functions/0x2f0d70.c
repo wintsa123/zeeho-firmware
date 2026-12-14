@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<Aws::S3::Model::QueueConfiguration*>,Aws::S3::Model::Qu…：复制、移动或整理数据；使用常量 0x002f0d84。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::S3::Model::QueueConfiguration*>,Aws::S3::Model::QueueConfiguration*,Aws::S3::Model::QueueConfiguration>
 // 地址：0x2f0d70
 // 组件：libaws-cpp-sdk-s3.so

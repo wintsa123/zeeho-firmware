@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 (local_568 & 0x3fffffff) >> 0x1a 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f3546c、FUN_00f083a8、FUN_00f3559c、FUN_00f592ec、FUN_00f19ce4，使用字符串 "MMC: SET_DSR failed "，并访问全局量 DAT_00f5be08，按多分支选择处理路径。
 // 名称：FUN_00f35a28
 // 地址：0xf35a28
 // 组件：U-Boot

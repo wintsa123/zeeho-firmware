@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、__local_bh_enable_ip 的调用。
+// 功能：注册 xfrm 模式处理程序：校验 mode<=4，占槽并通过 try_module_get 保存模块引用。
 // 名称：xfrm_register_mode
 // 地址：0xc068d9fc
 // 组件：Linux

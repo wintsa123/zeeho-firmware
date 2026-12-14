@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_mfree、printk 的调用。
+// 功能：实现 rtw_surveydone_event_callback：处理相关业务逻辑；调用 dbg_rtw_mfree、printk、s、rtw_mi_update_iface_status、__local_bh_enable_ip，使用字符串 "rtw_surveydone_event_callback"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_surveydone_event_callback
 // 地址：0x29320
 // 组件：8821cs.ko

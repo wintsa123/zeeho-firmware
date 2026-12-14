@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：_Rb_tree 的 _M_insert_node：把已分配节点挂到给定位置，并调用 _Rb_tree_insert_and_rebalance 修复红黑树平衡。
 // 名称：_M_insert_node
 // 地址：0x344632
 // 组件：libaws-cpp-sdk-core.so

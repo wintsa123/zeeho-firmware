@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000a46ec、FUN_00035304、VectorSignedToFloat，操作全局量 LAB_0003609e、LAB_000361a2，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00035e34
 // 地址：0x35e34
 // 组件：libfdk-aac.so.2.0.1

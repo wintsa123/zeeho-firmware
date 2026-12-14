@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_invoke_shutdown_callback、aws_mem_release 的调用。
+// 功能：销毁 ECS 凭证提供者：调用关停回调并释放结构内存。
 // 名称：FUN_004169a6
 // 地址：0x4169a6
 // 组件：libaws-cpp-sdk-core.so

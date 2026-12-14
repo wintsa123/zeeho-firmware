@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：WiFi STA 连接完成回调：仅当成功标志为真时记录日志并发出 WiFi 已连接状态（值 2）。
 // 名称：staConnComplete
 // 地址：0x2d9e4
 // 组件：libdashclustormodule.so

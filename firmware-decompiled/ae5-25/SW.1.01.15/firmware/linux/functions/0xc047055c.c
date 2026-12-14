@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：shmem 写结束处理：更新 i_size、清零写入范围外的尾部、flush dcache、标脏并解锁页。
 // 名称：shmem_write_end
 // 地址：0xc047055c
 // 组件：Linux

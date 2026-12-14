@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_release 的调用。
+// 功能：减少连接管理器内部引用计数：对指定类型计数槽减去 n，并对 manager 引用计数循环 release n 次。
 // 名称：FUN_00426030
 // 地址：0x426030
 // 组件：libaws-cpp-sdk-core.so

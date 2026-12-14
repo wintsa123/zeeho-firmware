@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00430104、FUN_00430f98。
+// 功能：状态 7：发送 trailer 区：若消息带 trailer 则把 trailer 字节缓冲写入输出，否则直接写结束 CRLF；写完后进入状态 8
 // 名称：FUN_004316b8
 // 地址：0x4316b8
 // 组件：libaws-cpp-sdk-core.so

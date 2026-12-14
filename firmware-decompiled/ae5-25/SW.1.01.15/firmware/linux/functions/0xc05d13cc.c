@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kstrtou8 的调用。
+// 功能：configfs 写 OS 描述符 b_vendor_code：持 gadget 的 OS 描述符锁解析 u8 并写入 gadget 偏移 0x2b5 字段。
 // 名称：os_desc_b_vendor_code_store
 // 地址：0xc05d13cc
 // 组件：Linux

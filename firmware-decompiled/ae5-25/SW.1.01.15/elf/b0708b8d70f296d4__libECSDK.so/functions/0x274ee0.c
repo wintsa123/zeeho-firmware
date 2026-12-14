@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::wstring::reserve、std::wstring::assign 的调用。
+// 功能：实现 _M_insert<false>：设置、写入或发送数据；调用 std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::_M_insert<false>、std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>:: _M_insert<false>、use_facet<std::ctype<wchar_t>>、operator、std::wstring::reserve…
 // 名称：_M_insert<false>
 // 地址：0x274ee0
 // 组件：libECSDK.so

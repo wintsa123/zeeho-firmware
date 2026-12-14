@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_16 的调用。
+// 功能：生成 16 位 UUID 的服务搜索模式模板（序列包裹 UUID 元素）。
 // 名称：sdp_service_search_pattern_for_uuid16
 // 地址：0x61e24
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、usb_free_all_descriptors 的调用。
+// 功能：NCM 解绑：打印 ncm unbind 日志，清全局控制标志，usb_free_all_descriptors 释放描述符；若通知请求已提交则 usb_ep_dequeue 取消，kfree 通知缓冲、usb_ep_free_request 释放通知请求，清全局指针后 kfree NCM 设备结构。
 // 名称：ncm_unbind
 // 地址：0xc05dcc7c
 // 组件：Linux

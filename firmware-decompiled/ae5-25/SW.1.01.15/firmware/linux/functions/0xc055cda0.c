@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 puts_queue 的调用。
+// 功能：NumLock 处理：若处于应用小键盘模式则输出 ESC O P 序列，否则在非 raw 模式翻转 Num 锁标志位。
 // 名称：fn_num
 // 地址：0xc055cda0
 // 组件：Linux

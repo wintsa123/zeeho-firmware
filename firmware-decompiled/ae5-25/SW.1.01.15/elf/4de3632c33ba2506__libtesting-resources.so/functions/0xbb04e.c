@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Failed 的调用。
+// 功能：判断测试套件是否通过（未失败）。
 // 名称：Passed
 // 地址：0xbb04e
 // 组件：libtesting-resources.so

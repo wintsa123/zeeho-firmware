@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、ABS 的调用。
+// 功能：实现 __log10_finite：输出日志或调试信息；调用 ABS、VectorSignedToFloat、logf64，根据条件分支处理，返回处理结果。
 // 名称：__log10_finite
 // 地址：0x41f23298
 // 组件：libm-2.30.so

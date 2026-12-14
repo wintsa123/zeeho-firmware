@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、iov_iter_bvec 的调用。
+// 功能：loop worker 处理排队请求：按命令类型对 backing file 执行 read/write/discard/write_same/flush，支持直接 IO、加密传输和零填充，最后完成块请求。
 // 名称：loop_queue_work
 // 地址：0xc0591b00
 // 组件：Linux

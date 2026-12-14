@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、HintPreloadData 的调用。
+// 功能：释放 tty 全部缓冲：遍历 data 链 kfree 非内嵌节点，清空空闲 llist 并重置 buffer 状态与工作项
 // 名称：tty_buffer_free_all
 // 地址：0xc05583fc
 // 组件：Linux

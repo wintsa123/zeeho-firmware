@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar5 偏移 0x37c0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d92b7e、FUN_ram_02d8b2fe、FUN_ram_02d97ac0、FUN_ram_02d9ad2e、FUN_ram_02d9a75c，使用字符串 "vc1 destroy fail "，并访问全局量 LAB_ram_02e12746，根据条件分支处理。
 // 名称：FUN_ram_02e124e0
 // 地址：0x2e124e0
 // 组件：eCos

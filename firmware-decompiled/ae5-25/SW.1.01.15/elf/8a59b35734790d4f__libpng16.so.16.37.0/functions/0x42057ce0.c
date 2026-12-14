@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputc、png_longjmp 的调用。
+// 功能：实现 png_error：输出日志或调试信息；调用 fprintf、fputc、png_longjmp，使用字符串 "libpng error: %s"，并访问全局量 LAB_42057d16，根据条件分支处理。
 // 名称：png_error
 // 地址：0x42057ce0
 // 组件：libpng16.so.16.37.0

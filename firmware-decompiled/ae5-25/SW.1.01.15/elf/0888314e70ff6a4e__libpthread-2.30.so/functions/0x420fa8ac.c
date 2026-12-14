@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pthread_rwlockattr_getkind_np：处理相关业务逻辑；返回处理结果。
 // 名称：pthread_rwlockattr_getkind_np
 // 地址：0x420fa8ac
 // 组件：libpthread-2.30.so

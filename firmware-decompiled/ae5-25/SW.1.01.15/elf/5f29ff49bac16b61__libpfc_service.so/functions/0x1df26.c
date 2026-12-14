@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor 的调用。
+// 功能：实现 pfc_check_ecos_timeout：执行同步、等待或加解锁操作；调用 BpPlatformControl::pfc_check_ecos_timeout、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，根据条件分支处理，返回处理结果。
 // 名称：pfc_check_ecos_timeout
 // 地址：0x1df26
 // 组件：libpfc_service.so

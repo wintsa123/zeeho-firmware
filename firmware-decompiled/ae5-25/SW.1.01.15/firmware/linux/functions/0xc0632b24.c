@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_netdevice_many 的调用。
+// 功能：注销链路类型操作：遍历所有 net 命名空间和设备列表，收集使用该 rtnl_link_ops 的设备，调用 ops->dellink 并批量 unregister_netdevice_many。
 // 名称：__rtnl_link_unregister
 // 地址：0xc0632b24
 // 组件：Linux

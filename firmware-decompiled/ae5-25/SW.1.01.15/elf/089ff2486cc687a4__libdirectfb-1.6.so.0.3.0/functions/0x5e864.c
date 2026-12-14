@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at、fusion_shcalloc 的调用。
+// 功能：实现 dfb_windowstack_create：初始化、分配或创建对象并建立所需关联；调用 dfb_layer_at、fusion_shcalloc、direct_messages_warn、dfb_gfxcard_get_capabilities、dfb_wm_init_stack，使用字符串 "dfb_windowstack_create"，并访问全局量 DAT_000c0f04，根据条件分支处理。
 // 名称：dfb_windowstack_create
 // 地址：0x5e864
 // 组件：libdirectfb-1.6.so.0.3.0

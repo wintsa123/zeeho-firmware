@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：位置灯/示宽灯：param_1==0 调用虚表 +0x358，非0调用 +0x354。
 // 名称：slots_lamp_pos_light
 // 地址：0x7139c
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__kmalloc 的调用。
+// 功能：创建 MTD 拼接设备：根据多个源 MTD 计算总大小与最大擦除块，校验类型/flags/OOB/ECC 一致性，生成合并擦除区域表并填充 mtd 结构及读写/擦除操作。
 // 名称：mtd_concat_create
 // 地址：0xc0613b38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_find_slowpath 的调用。
+// 功能：按设备编号查找 sg_device：通过 idr 查询全局 sg 设备表并返回指针。
 // 名称：sg_lookup_dev
 // 地址：0xc05a5230
 // 组件：Linux

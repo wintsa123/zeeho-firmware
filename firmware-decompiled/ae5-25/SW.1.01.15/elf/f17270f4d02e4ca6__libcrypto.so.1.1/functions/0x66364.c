@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ASN1_BIT_STRING_get_bit：查询、读取或获取所需数据；根据条件分支处理，使用常量 0xfffffff9，返回处理结果。
 // 名称：ASN1_BIT_STRING_get_bit
 // 地址：0x66364
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：确保设备存在 inet6_dev（必要时创建），随后补充 IPv6 路由与链路本地组播配置，返回处理结果。
 // 名称：addrconf_add_dev
 // 地址：0xc069f210
 // 组件：Linux

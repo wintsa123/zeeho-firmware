@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、pthread_setcancelstate 的调用。
+// 功能：实现 getaddrinfo_a：处理相关业务逻辑；调用 pthread_mutex_lock、FUN_00010ea4、pthread_mutex_unlock、getpid、FUN_00011134，使用字符串 "The futex facility returned an unexpected err…"，并访问全局量 DAT_000230c8，根据条件分支处理。
 // 名称：getaddrinfo_a
 // 地址：0x113bc
 // 组件：libanl-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、printk 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 _rtw_zmalloc、printk、id、rtw_sctx_init，使用字符串 "%s%sRTW: WARN %s: id(%d) sctx is not NULL!! "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b50a8
 // 地址：0xb50a8
 // 组件：8733bs.ko

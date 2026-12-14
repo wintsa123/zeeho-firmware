@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、BN_num_bits 的调用。
+// 功能：实现 SRP_Calc_x：处理相关业务逻辑；调用 EVP_MD_CTX_new、BN_num_bits、CRYPTO_malloc、EVP_sha1、EVP_DigestInit_ex，使用字符串 "crypto/srp/srp_lib.c"，并访问全局量 LAB_0014d49a，根据条件分支处理。
 // 名称：SRP_Calc_x
 // 地址：0x14d43c
 // 组件：libcrypto.so.1.1

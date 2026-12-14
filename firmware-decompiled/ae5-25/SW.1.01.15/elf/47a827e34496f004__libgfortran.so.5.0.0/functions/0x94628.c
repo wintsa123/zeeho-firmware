@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 300 处的操作。
+// 功能：实现 _gfortran_transfer_derived：处理相关业务逻辑；调用 FUN_00094150，根据条件分支处理，读写参数对象字段。
 // 名称：_gfortran_transfer_derived
 // 地址：0x94628
 // 组件：libgfortran.so.5.0.0

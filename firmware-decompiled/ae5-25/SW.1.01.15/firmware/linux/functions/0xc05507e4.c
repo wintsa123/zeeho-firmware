@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_register_composite），调用 clk_hw_register_composite。
+// 功能：传统 composite 注册接口：调用 clk_hw_register_composite 并返回 clk 句柄
 // 名称：clk_register_composite
 // 地址：0xc05507e4
 // 组件：Linux

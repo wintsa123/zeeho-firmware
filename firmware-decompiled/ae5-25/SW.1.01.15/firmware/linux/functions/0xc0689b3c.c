@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：处理xfrm dst设备down：清理路径中的xfrm dst引用并检查当前dst，暂时停工。
 // 名称：xfrm_dst_ifdown
 // 地址：0xc0689b3c
 // 组件：Linux

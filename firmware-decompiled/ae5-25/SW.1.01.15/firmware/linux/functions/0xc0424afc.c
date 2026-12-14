@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：分配 signal_queue 节点：增加 user_struct sigpending 计数，按进程 sigpending 上限或强行模式分配，失败时回退引用计数。
 // 名称：__sigqueue_alloc
 // 地址：0xc0424afc
 // 组件：Linux

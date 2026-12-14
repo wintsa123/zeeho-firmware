@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、HAL_IsLegalChannel 的调用。
+// 功能：实现 rtl8821c_handle_sw_chnl_and_set_bw：解析输入并执行相应处理流程；调用 printk、HAL_IsLegalChannel、ATOMIC_READ、rtl8821c_switch_chnl_and_set_bw，使用字符串 "%s%sRTW: %s: not switch channel and not set b…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8821c_handle_sw_chnl_and_set_bw
 // 地址：0xb0db0
 // 组件：8821cs.ko

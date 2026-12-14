@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、std::__throw_out_of_range_fmt 的调用。
+// 功能：vector<TestProperty>::_M_range_check：索引 >= size 时调用 __throw_out_of_range_fmt 抛出越界异常。
 // 名称：_M_range_check
 // 地址：0xc682c
 // 组件：libtesting-resources.so

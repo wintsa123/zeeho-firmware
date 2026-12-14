@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、_rtw_txpwr_lmt_get_by_name 的调用。
+// 功能：实现 rtw_txpwr_lmt_get_by_name：查询、读取或获取所需数据；调用 mutex_lock_interruptible、_rtw_txpwr_lmt_get_by_name、mutex_unlock，读写参数对象字段，返回处理结果。
 // 名称：rtw_txpwr_lmt_get_by_name
 // 地址：0x47dd0
 // 组件：8733bs.ko

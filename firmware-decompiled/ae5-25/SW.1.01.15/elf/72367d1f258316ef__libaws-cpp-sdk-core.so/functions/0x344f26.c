@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_S_right 的调用。
+// 功能：_Rb_tree 的 _M_upper_bound：沿树比较，查找首个键大于给定 key 的节点并返回迭代器。
 // 名称：_M_upper_bound
 // 地址：0x344f26
 // 组件：libaws-cpp-sdk-core.so

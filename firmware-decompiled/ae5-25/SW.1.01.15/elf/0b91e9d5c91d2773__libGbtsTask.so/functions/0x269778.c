@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_pairing_failed、sm_acl_from_pairing 的调用。
+// 功能：实现 sm_pdu_from_air_p2：处理相关业务逻辑；调用 sm_pairing_failed、sm_acl_from_pairing、sm_l2cap_pairing_rand、CsrMemDup、sm_aes_generate_confirm_rand_xor_p1，操作全局量 LAB_0026985c，按多分支选择处理路径，读写参数对象字段。
 // 名称：sm_pdu_from_air_p2
 // 地址：0x269778
 // 组件：libGbtsTask.so

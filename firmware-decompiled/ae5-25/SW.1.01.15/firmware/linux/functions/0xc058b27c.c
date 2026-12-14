@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：设置设备自动挂起延迟：关中断写入 delay 并调用 update_autosuspend 调整定时器。
 // 名称：pm_runtime_set_autosuspend_delay
 // 地址：0xc058b27c
 // 组件：Linux

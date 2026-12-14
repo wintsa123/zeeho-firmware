@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：为 std::string→std::string 的唯一键插入查找插入位置：返回含候选节点与是否可插入标志的 pair。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x3d21c4
 // 组件：libaws-cpp-sdk-core.so

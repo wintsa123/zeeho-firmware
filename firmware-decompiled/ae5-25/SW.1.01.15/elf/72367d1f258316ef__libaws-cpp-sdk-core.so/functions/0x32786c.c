@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、load 的调用。
+// 功能：TryAcquire 的等待谓词：已关闭或资源池非空时返回真
 // 名称：operator()
 // 地址：0x32786c
 // 组件：libaws-cpp-sdk-core.so

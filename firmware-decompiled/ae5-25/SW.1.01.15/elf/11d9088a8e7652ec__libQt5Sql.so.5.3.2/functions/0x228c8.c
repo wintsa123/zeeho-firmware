@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlField::isNull、QSqlField::type 的调用。
+// 功能：实现 formatValue：转换、编码或序列化数据；调用 QSqlDriver::formatValue、QSqlField::isNull、FUN_00022d82、QSqlField::type、QVariant::QVariant，使用字符串 "NULL"，并访问全局量 LAB_000228f8，按多分支选择处理路径。
 // 名称：formatValue
 // 地址：0x228c8
 // 组件：libQt5Sql.so.5.3.2

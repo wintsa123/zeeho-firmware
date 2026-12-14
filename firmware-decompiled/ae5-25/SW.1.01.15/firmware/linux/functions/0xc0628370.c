@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：设置设备别名：检查 RTNL 锁，长度超过 255 返回 -EINVAL；长度为 0 时释放旧别名并置空，否则 krealloc 扩容后复制内容并补 NUL，返回别名长度或 -ENOMEM。
 // 名称：dev_set_alias
 // 地址：0xc0628370
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atomic_notifier_call_chain 的调用。
+// 功能：VC 屏幕内容更新后调用 VT notifier 链广播更新事件。
 // 名称：vcs_scr_updated
 // 地址：0xc0563ec4
 // 组件：Linux

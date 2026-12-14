@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：在持有协议表锁并关中断的临界区内调用 __netlink_change_ngroups 调整组数，之后唤醒等待表锁的进程。
 // 名称：netlink_change_ngroups
 // 地址：0xc0648688
 // 组件：Linux

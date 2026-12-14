@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_GetIdentity、fusion_get_fusionee_path 的调用。
+// 功能：实现 Register：初始化、分配或创建对象并建立所需关联；调用 DirectFB::ICore_Real::Register、Core_GetIdentity、memset、fusion_get_fusionee_path、direct_messages_info，使用字符串 "Core/Resource: Adding ID %lu - \'%s\' "，根据条件分支处理，返回处理结果。
 // 名称：Register
 // 地址：0x38240
 // 组件：libdirectfb-1.6.so.0.3.0

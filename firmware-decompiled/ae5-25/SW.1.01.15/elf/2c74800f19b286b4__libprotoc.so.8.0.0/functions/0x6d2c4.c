@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrintNestedEnums 的调用。
+// 功能：实现 PrintAllNestedEnumsInFile：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintAllNestedEnumsInFile、PrintNestedEnums，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：PrintAllNestedEnumsInFile
 // 地址：0x6d2c4
 // 组件：libprotoc.so.8.0.0

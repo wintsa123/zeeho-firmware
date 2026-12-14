@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：RideSet::slot_setItem4_updata：解析 _tStrInfo_SetIt4 更新 BSD 行（(param_2>>8)&0xff）、RCW 行（param_2&0xff）、DAT_0019f09e 行（param_4>>24），并 UpdateSelectRow。
 // 名称：slot_setItem4_updata
 // 地址：0x13bc5c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_remove、btFree 的调用。
+// 功能：从 Blueware 主循环移除指定处理项并释放其节点。
 // 名称：Blueware_RemoveProc
 // 地址：0x53b14
 // 组件：libbt-ipc.so

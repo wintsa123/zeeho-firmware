@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：读取 unsigned long long 型模块参数：用 scnprintf 按十进制格式化 64 位数值到输出缓冲。
 // 名称：param_get_ullong
 // 地址：0xc042eba0
 // 组件：Linux

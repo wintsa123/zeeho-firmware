@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 CanUseEnumValues：检查条件或比较数据并返回判断结果；调用 google::protobuf::compiler::java::EnumGenerator::CanUseEnumValues、memcmp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：CanUseEnumValues
 // 地址：0x52ac0
 // 组件：libprotoc.so.8.0.0

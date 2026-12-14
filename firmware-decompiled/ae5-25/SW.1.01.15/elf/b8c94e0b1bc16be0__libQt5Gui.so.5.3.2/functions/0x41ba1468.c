@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、floorf 的调用。
+// 功能：实现 processCurrentSubpath：解析输入并执行相应处理流程；调用 QDashStroker::processCurrentSubpath、NAN、FUN_41ba0670、floorf、VectorSignedToFloat，操作全局量 LAB_41ba1878、LAB_41ba1840，根据条件分支处理，包含循环遍历。
 // 名称：processCurrentSubpath
 // 地址：0x41ba1468
 // 组件：libQt5Gui.so.5.3.2

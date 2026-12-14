@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetIgnoredParameterizedTestSuites_abi_cxx11_、find 的调用。
+// 功能：InsertSyntheticTestCase：对未忽略的参数化测试套件注册一个合成测试用例，并报告未实例化套件名称。
 // 名称：InsertSyntheticTestCase
 // 地址：0xa64f4
 // 组件：libtesting-resources.so

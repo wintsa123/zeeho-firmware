@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的添加路径（__scsi_add_device），调用 scsi_alloc_target、scsi_autopm_get_target、mutex_lock。
+// 功能：向 host 添加指定 channel/target/lun 设备：创建 target、加扫描锁、必要时等待异步扫描后探测并加入 LUN。
 // 名称：__scsi_add_device
 // 地址：0xc059ca78
 // 组件：Linux

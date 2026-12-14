@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018a790。
+// 功能：实现 GetBucketInfo：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketInfo、FUN_0017cf3a、FUN_0018a790，返回处理结果。
 // 名称：GetBucketInfo
 // 地址：0x16fdfa
 // 组件：libalibabacloud-oss-cpp-sdk.so

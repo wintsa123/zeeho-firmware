@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、disableIRQinterrupts 的调用。
+// 功能：frontswap 读取页：按页的交换项查位图后调用 ops->load 读回页，成功后清位并更新 swap 统计
 // 名称：__frontswap_load
 // 地址：0xc0489cb0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPointF::toPoint 的调用。
+// 功能：TouchCalibration::mouseMoveEvent：把鼠标事件坐标转换为整点，累加到当前触摸点与记录点字段并递增采样计数。
 // 名称：mouseMoveEvent
 // 地址：0x804d4
 // 组件：libsetupviews.so.1.0.0

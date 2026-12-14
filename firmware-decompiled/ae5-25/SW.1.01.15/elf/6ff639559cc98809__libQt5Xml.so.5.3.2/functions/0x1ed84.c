@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomNode::save 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、QDomNode::save，返回处理结果。
 // 名称：operator<<
 // 地址：0x1ed84
 // 组件：libQt5Xml.so.5.3.2

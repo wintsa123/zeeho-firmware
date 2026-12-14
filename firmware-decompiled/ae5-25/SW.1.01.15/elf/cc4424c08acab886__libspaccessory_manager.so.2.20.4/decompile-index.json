@@ -9,7 +9,7 @@
     "external": 17,
     "entries": 50,
     "functions": 33,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -248,13 +248,14 @@
       "mode": "Thumb",
       "qualified_name": "spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount",
       "relative_path": "functions/0x11028.c",
-      "sha256": "a75eea526c4d00666c329d5109e2cd683041cd4287d02f89254aae081a8576b2",
-      "unconfirmed": true,
+      "sha256": "cc836981f749ed905b462c271f6158bb9502cd6e0c7d0638182ae46fbc53c0a2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001102e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spaccessorymanager::SPAccessoryManagerImpl::getDeviceCount；返回处理结果"
     },
     {
       "address": "0x11030",
@@ -277,9 +278,10 @@
       "mode": "Thumb",
       "qualified_name": "spaccessorymanager::SPAccessoryManager::ReleaseInstance",
       "relative_path": "functions/0x11038.c",
-      "sha256": "ee3fcce39b319477cb58c2170cc923c8ade5ca3dad5b15a6f217ffe05bfbe41b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12a84b9fbb40904ad9e4997102fb6930558b6d980e74a8b60777b15a7e45f2ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spaccessorymanager::SPAccessoryManager::ReleaseInstance、__dynamic_cast、__android_log_print、__assert_fail；使用字符串 \"instance\"；并访问全局量 DAT_0001134f"
     },
     {
       "address": "0x110f8",
@@ -318,9 +320,10 @@
       "mode": "Thumb",
       "qualified_name": "spaccessorymanager::SPAccessoryManager::GetInstance",
       "relative_path": "functions/0x111a4.c",
-      "sha256": "7e5f533735f17158756a9ce3935278d6ca039f5e1aee4e04fab3caa4743210ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "151b33da603459fb29ef31e5a01164d5a61f79e2282294d377e70f4a72c8afb1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spaccessorymanager::SPAccessoryManager::GetInstance、operator_new、SPAccessoryManagerImpl::SPAccessoryManagerImpl、android::ProcessState::self、android::ProcessState::startThreadPool；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x111fc",

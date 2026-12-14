@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_file、BIO_new 的调用。
+// 功能：实现 ASN1_d2i_fp：处理相关业务逻辑；调用 BIO_s_file、BIO_new、ERR_put_error、BIO_ctrl、ASN1_d2i_bio，使用字符串 "a_d2i_fp.c"，根据条件分支处理，返回处理结果。
 // 名称：ASN1_d2i_fp
 // 地址：0x20dfc4
 // 组件：libECSDK.so

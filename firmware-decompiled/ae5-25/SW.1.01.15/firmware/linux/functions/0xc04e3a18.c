@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：判断 inode 指定字节区间是否处于写回中：遍历 inode 的 write_files 请求链表，按请求中保存的区间起止做重叠比较。
 // 名称：fuse_range_is_writeback
 // 地址：0xc04e3a18
 // 组件：Linux

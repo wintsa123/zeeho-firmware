@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 fopen、__errno_location、errno2result、fusion_shcalloc、direct_messages_warn，使用字符串 "/etc/fb.modes"，并访问全局量 LAB_0001501c，根据条件分支处理。
 // 名称：FUN_00014fb0
 // 地址：0x14fb0
 // 组件：libdirectfb_fbdev.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：非阻塞尝试获取互斥锁(mutex_trylock)：只有锁计数为1(未锁定且无等待者)时才原子地将其改为0并返回true；其他情况直接返回false，不进入等待队列。
 // 名称：mutex_trylock
 // 地址：0xc06cd7b4
 // 组件：Linux

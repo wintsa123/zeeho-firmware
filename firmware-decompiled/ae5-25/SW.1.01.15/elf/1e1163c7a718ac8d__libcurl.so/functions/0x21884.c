@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_strnequal 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 curl_strnequal、FUN_00020e30、FUN_00021340、failure，使用字符串 "NTLM auth restarted"，并访问全局量 DAT_00058fd8，根据条件分支处理。
 // 名称：FUN_00021884
 // 地址：0x21884
 // 组件：libcurl.so

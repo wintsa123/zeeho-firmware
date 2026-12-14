@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：select 系统调用核心：从用户复制 in/out/ex 三组 fd_set（6 个 bitset，含大小计算），分配 fds_bits 数组（大集合用 vmalloc、小集合用 kmalloc），调用 do_select，再把结果回写用户并释放内存。
 // 名称：core_sys_select
 // 地址：0xc049ee80
 // 组件：Linux

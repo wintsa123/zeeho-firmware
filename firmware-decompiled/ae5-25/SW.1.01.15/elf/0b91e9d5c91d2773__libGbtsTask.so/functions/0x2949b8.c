@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、pthread_mutex_init 的调用。
+// 功能：实现 CsrLogTransportFileOpen：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、pthread_mutex_init、CsrFileOpen、CsrPmemFree、__stack_chk_fail，操作全局量 DAT_0029494d、DAT_002948ed，根据条件分支处理。
 // 名称：CsrLogTransportFileOpen
 // 地址：0x2949b8
 // 组件：libGbtsTask.so

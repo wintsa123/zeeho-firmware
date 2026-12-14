@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、__pthread_mutex_unlock 的调用。
+// 功能：实现 _nss_files_sethostent：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_00012830、__pthread_mutex_unlock，操作全局量 DAT_00027124、DAT_0002713c，返回处理结果。
 // 名称：_nss_files_sethostent
 // 地址：0x12cfc
 // 组件：libnss_files-2.30.so

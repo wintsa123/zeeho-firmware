@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_MulFix 的调用。
+// 功能：实现 FT_Vector_Transform：转换、编码或序列化数据；调用 FT_MulFix，根据条件分支处理，读写参数对象字段。
 // 名称：FT_Vector_Transform
 // 地址：0x19e5c
 // 组件：libfreetype.so.6.11.1

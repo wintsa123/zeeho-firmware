@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMutexLock、__android_log_print 的调用。
+// 功能：实现 CsrBtCmSmUnlockQueue：执行同步、等待或加解锁操作；调用 CsrMutexLock、ap_is_log_enable、get_log_level、__android_log_print、csrBtCmSminprogressStopTimer，使用字符串 "sm process queue not remain any message"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtCmSmUnlockQueue
 // 地址：0x1ae188
 // 组件：libGbtsTask.so

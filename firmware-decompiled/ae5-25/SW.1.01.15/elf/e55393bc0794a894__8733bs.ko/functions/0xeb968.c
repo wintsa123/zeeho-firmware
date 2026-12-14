@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 odm_sign_conversion：转换、编码或序列化数据；根据条件分支处理，返回处理结果。
 // 名称：odm_sign_conversion
 // 地址：0xeb968
 // 组件：8733bs.ko

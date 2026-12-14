@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::wstring::wstring 的调用。
+// 功能：将 wchar_t const* 字符串以带引号转义的宽字符形式打印到输出流。
 // 名称：Print
 // 地址：0xba4c0
 // 组件：libtesting-resources.so

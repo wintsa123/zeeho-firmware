@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、arm_pte_alloc 的调用。
+// 功能：建立早期内核页表映射(__create_mapping)：遍历待映射区域，解析 base 物理地址、长度、虚拟地址与保护属性；对不合法的映射(虚拟地址未对齐段、长度过大、phys/virt 对齐冲突)用 printk 打印错误；按 2MB 段映射计算一级页表项地址，调用 arm_pte_alloc 分配下级页表并写入页表项(维护 protection 位与 AF/AP 属性)，需要时用 coprocessor_moveto 更新 TTBR、DataSynchronizationBarrier 同步并依据架构刷新缓存；用于 paging_init/iotable_init 等早期映射。
 // 名称：__create_mapping
 // 地址：0xc07e0b30
 // 组件：Linux

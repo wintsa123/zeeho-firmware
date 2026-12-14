@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AssertionFailure、AssertionResult::AssertionResult 的调用。
+// 功能：构造带 Message 文本的失败 AssertionResult。
 // 名称：AssertionFailure
 // 地址：0xa05c0
 // 组件：libtesting-resources.so

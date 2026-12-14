@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 software_udf、warn_slowpath_null、mmc_sd_get_cid、mmc_alloc_card、memcmp，使用字符串 "drivers/mmc/core/sd.c"，并访问全局量 LAB_000166b4，按多分支选择处理路径。
 // 名称：FUN_00016564
 // 地址：0x16564
 // 组件：mmc_core.ko

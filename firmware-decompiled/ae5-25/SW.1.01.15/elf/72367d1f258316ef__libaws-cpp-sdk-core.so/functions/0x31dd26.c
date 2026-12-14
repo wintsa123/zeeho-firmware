@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 load 的调用。
+// 功能：读取 HttpClient 对象偏移 +5 的 atomic<bool> 标志并返回其是否等于 1
 // 名称：FUN_0031dd26
 // 地址：0x31dd26
 // 组件：libaws-cpp-sdk-core.so

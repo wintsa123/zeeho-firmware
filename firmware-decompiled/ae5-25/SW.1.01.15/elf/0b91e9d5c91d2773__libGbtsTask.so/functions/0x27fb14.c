@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crank_channel_fsm 的调用。
+// 功能：实现 rfc_dlc_release：清理、释放相关资源或注销对象；调用 crank_channel_fsm、FUN_0027fa34、__stack_chk_fail，根据条件分支处理。
 // 名称：rfc_dlc_release
 // 地址：0x27fb14
 // 组件：libGbtsTask.so

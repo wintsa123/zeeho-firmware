@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_phone_finish_history：通话记录结束槽；按 QList 头尾指针差统计记录条数并转为非空布尔值，经宿主 vtable+0x440 更新界面。
 // 名称：slots_phone_finish_history
 // 地址：0x106874
 // 组件：libdashclustoractivity.so

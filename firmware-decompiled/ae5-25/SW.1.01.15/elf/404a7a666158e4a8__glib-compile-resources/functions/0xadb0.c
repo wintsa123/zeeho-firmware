@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_assertion_message_expr、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_assertion_message_expr、FUN_0000a440、FUN_0000aac8、memcpy、memset，使用字符串 "GLib-GIO"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000adb0
 // 地址：0xadb0
 // 组件：glib-compile-resources

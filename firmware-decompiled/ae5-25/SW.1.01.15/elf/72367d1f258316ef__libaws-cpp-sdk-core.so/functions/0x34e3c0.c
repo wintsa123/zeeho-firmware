@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、mersenne_twister_engine 的调用。
+// 功能：UUID::PseudoRandomUUID：惰性初始化线程局部 mt19937_64 后取两次 64 位输出填充 16 字节，设置版本 4 与变体位并构造返回 UUID。
 // 名称：PseudoRandomUUID
 // 地址：0x34e3c0
 // 组件：libaws-cpp-sdk-core.so

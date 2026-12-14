@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message::operator<<(char const* const&)：向内部 stringstream 输出 C 字符串，空指针输出 "(null)"。
 // 名称：operator<<
 // 地址：0x9e5d4
 // 组件：libtesting-resources.so

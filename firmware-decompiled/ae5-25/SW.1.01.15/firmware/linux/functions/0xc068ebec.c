@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_sk_policy_insert、dst_release 的调用。
+// 功能：处理用户态下发的套接字策略：从用户空间拷贝策略数据、构造 xfrm_policy 并调用 xfrm_sk_policy_insert。
 // 名称：xfrm_user_policy
 // 地址：0xc068ebec
 // 组件：Linux

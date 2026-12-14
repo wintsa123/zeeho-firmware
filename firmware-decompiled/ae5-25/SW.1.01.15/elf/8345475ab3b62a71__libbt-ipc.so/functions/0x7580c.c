@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 H4 传输层操作接口/虚表指针。
 // 名称：hci_get_h4_transport_instance
 // 地址：0x7580c
 // 组件：libbt-ipc.so

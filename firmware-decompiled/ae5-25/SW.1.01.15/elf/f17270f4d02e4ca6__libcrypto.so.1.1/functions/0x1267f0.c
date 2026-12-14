@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_ENCODE_CTX_new、EVP_EncodeInit 的调用。
+// 功能：实现 PEM_write_bio：设置、写入或发送数据；调用 EVP_ENCODE_CTX_new、EVP_EncodeInit、strlen、BIO_write、CRYPTO_malloc，使用字符串 "-----BEGIN"，并访问全局量 LAB_0012692a，根据条件分支处理。
 // 名称：PEM_write_bio
 // 地址：0x1267f0
 // 组件：libcrypto.so.1.1

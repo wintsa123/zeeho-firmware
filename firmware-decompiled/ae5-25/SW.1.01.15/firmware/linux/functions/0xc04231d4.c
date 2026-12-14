@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_next_bit_le、_find_next_zero_bit_le 的调用。
+// 功能：处理大位图 sysctl：读时把位图转为逗号分隔的区间列表输出，写时解析列表并设置对应位，支持大范围位图。
 // 名称：proc_do_large_bitmap
 // 地址：0xc04231d4
 // 组件：Linux

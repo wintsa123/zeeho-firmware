@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、__local_bh_enable_ip 的调用。
+// 功能：IPv6 策略丢包处理：按目的地址类型发送对应 ICMPv6 不可达通告，统计丢包并释放 skb。
 // 名称：ip6_pkt_drop
 // 地址：0xc06a4364
 // 组件：Linux

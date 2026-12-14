@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::random_device::random_device、std::random_device::operator 的调用。
+// 功能：EC2InstanceProfileConfigLoader 的 calculateRetryTime 实现：按 IMDS 凭据提供器的重试间隔/退避规则计算下次拉取时间。
 // 名称：calculateRetryTime
 // 地址：0x382d20
 // 组件：libaws-cpp-sdk-core.so

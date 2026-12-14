@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QString::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0002421c、QString::fromLatin1_helper、QString::append、qDBusGenerateMetaObjectXml、FUN_00022f08，使用字符串 "<!DOCTYPE node PUBLIC "-//freedesktop//DTD D-…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00033bd4
 // 地址：0x33bd4
 // 组件：libQt5DBus.so.5.3.2

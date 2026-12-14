@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415cb96e。
+// 功能：实现 allAncestors：处理相关业务逻辑；调用 QMimeType::allAncestors、FUN_415cb96e，返回处理结果。
 // 名称：allAncestors
 // 地址：0x415cba2a
 // 组件：libQt5Core.so.5.3.2

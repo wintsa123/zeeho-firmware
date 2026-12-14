@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_crt_statistics_http2_channel_reset、aws_hash_table_get_entry_count 的调用。
+// 功能：重置 HTTP/2 连接统计计数器，并在活动流哈希表为空时设置连接的空闲统计标志
 // 名称：FUN_004396e6
 // 地址：0x4396e6
 // 组件：libaws-cpp-sdk-core.so

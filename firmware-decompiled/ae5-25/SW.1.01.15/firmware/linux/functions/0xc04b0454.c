@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __find_get_block、printk 的调用。
+// 功能：带 gfp 的 getblk 核心：先 __find_get_block 尝试命中缓存；未命中时根据块设备逻辑块大小校验请求块大小(非对齐/超范围时 printk 告警并 dump_stack)，按块大小计算页缓存索引并用 pagecache_get_page(gfp|0x800) 取/建页；若页已有 buffer 且块大小不符则 try_to_free_buffers 后重试，否则 alloc_page_buffers 分配并用 init_page_buffers 设置映射，确认目标块落在页内后返回对应 bh；内存紧张时 free_more_memory 后循环重试。
 // 名称：__getblk_gfp
 // 地址：0xc04b0454
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、warn_slowpath_fmt 的调用。
+// 功能：按指定文件时间粒度截断 timespec 的纳秒部分，非法粒度时告警并返回原值
 // 名称：timespec_trunc
 // 地址：0xc0443730
 // 组件：Linux

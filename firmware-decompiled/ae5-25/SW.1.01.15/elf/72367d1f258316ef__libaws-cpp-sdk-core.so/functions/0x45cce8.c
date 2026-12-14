@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_condition_variable_notify_all 的调用。
+// 功能：将主机地址条目标记为已取消并唤醒等待者
 // 名称：FUN_0045cce8
 // 地址：0x45cce8
 // 组件：libaws-cpp-sdk-core.so

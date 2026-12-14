@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPalette 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPalette::~QPalette、operator_delete，根据条件分支处理。
 // 名称：FUN_41adea9a
 // 地址：0x41adea9a
 // 组件：libQt5Gui.so.5.3.2

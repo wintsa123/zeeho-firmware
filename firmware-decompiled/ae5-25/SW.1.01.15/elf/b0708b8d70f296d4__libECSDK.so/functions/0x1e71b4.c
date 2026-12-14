@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、CRYPTO_free 的调用。
+// 功能：实现 X509_LOOKUP_new：查询、读取或获取所需数据；调用 CRYPTO_malloc、CRYPTO_free，使用字符串 "x509_lu.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_LOOKUP_new
 // 地址：0x1e71b4
 // 组件：libECSDK.so

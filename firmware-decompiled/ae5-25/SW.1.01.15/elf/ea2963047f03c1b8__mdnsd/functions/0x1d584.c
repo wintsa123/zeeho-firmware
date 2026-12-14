@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 8 写入 param_2 偏移 4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00034170、FUN_0003cd9c、FUN_0001d4a8、FUN_00019928，使用字符串 "CompleteDeregistration: called for Resource r…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0001d584
 // 地址：0x1d584
 // 组件：mdnsd

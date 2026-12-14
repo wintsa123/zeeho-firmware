@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextWriterWriteVFormatDTDElement 的调用。
+// 功能：实现 xmlTextWriterWriteFormatDTDElement：转换、编码或序列化数据；调用 xmlTextWriterWriteVFormatDTDElement。
 // 名称：xmlTextWriterWriteFormatDTDElement
 // 地址：0x9eeac
 // 组件：libxml2.so.2.7.8

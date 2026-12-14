@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_rfk_handshake、odm_get_current_time 的调用。
+// 功能：实现 halrf_txgapk_trigger：处理相关业务逻辑；调用 halrf_rfk_handshake、odm_get_current_time、halrf_rfk_power_save、halrf_txgapk_8733b、odm_get_progressing_time，使用字符串 "%s%sRTW: [RF] [TGGC]TXGAPK progressing_time =…"，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_txgapk_trigger
 // 地址：0xf0d2a
 // 组件：8733bs.ko

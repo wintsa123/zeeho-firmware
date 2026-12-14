@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModule::pointDispatch：把触点坐标与事件码转发给 EasyConnectModuleImpl::pointDispatch；mImpl 为空时打印 mImpl is NULL 警告。
 // 名称：pointDispatch
 // 地址：0x25fb8
 // 组件：libeasyconnectmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Deflate 的调用。
+// 功能：实现 Flush：复制、移动或整理数据；调用 google::protobuf::io::GzipOutputStream::Flush、Deflate，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Flush
 // 地址：0x94750
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::IsXDigit 的调用。
+// 功能：以带引号并转义的形式打印 char 字符数组，并标记是否发生十六进制转义。
 // 名称：FUN_000b7514
 // 地址：0xb7514
 // 组件：libtesting-resources.so

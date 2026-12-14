@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::AddFloat、operator_new__ 的调用。
+// 功能：实现 AddFloat：构造异常对象并抛出异常；调用 google::protobuf::internal::GeneratedMessageReflection::AddFloat、FUN_00083f14、FUN_00084040、ExtensionSet::AddFloat、__cxa_throw_bad_array_new_length，使用字符串 "AddFloat"，根据条件分支处理，读写参数对象字段。
 // 名称：AddFloat
 // 地址：0x860e4
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415031c2。
+// 功能：实现 bytearrayToUnsLongLong：处理相关业务逻辑；调用 QLocaleData::bytearrayToUnsLongLong、FUN_415031c2，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：bytearrayToUnsLongLong
 // 地址：0x414fd99c
 // 组件：libQt5Core.so.5.3.2

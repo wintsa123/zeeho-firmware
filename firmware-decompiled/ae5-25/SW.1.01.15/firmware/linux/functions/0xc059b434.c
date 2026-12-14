@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：把整数 LUN 编号编码为 8 字节 SCSI LUN 结构。
 // 名称：int_to_scsilun
 // 地址：0xc059b434
 // 组件：Linux

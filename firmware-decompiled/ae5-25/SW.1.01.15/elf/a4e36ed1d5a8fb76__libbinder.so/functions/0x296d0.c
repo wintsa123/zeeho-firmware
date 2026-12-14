@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::Parcel、Parcel::writeFileDescriptor 的调用。
+// 功能：实现 dump：输出日志或调试信息；调用 android::BpBinder::dump、Parcel::Parcel、Parcel::writeFileDescriptor、Parcel::writeInt32、Parcel::writeString16，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：dump
 // 地址：0x296d0
 // 组件：libbinder.so

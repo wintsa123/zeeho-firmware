@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、allocator 的调用。
+// 功能：读取指定名称的环境变量，存在时返回其值，否则返回默认空字符串。
 // 名称：GetEnv[abi:cxx11]
 // 地址：0x38ab24
 // 组件：libaws-cpp-sdk-core.so

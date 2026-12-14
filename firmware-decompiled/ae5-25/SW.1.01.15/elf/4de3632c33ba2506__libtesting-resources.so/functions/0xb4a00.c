@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、listeners 的调用。
+// 功能：当当前进程是死亡测试子进程时调用监听器集合的 SuppressEventForwarding 抑制事件转发。
 // 名称：SuppressTestEventsIfInSubprocess
 // 地址：0xb4a00
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_rescale_q、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_rescale_q、SBORROW4、FUN_00039b88，操作全局量 LAB_0003b7ac，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00038d9c
 // 地址：0x38d9c
 // 组件：libavfilter.so.5.2.103

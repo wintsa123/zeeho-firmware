@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nlmsg_put、copy_to_user_policy 的调用。
+// 功能：把单条策略写入 netlink skb：填头、复制选择器、模板与安全上下文。
 // 名称：dump_one_policy
 // 地址：0xc069316c
 // 组件：Linux

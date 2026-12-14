@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locks_alloc_lock、locks_free_lock 的调用。
+// 功能：分配并初始化一个文件租约：locks_alloc_lock 分配对象，失败返回 -ENOMEM；l_type 须小于 3 否则 locks_free_lock 并返回 -EINVAL；设置 fl_type(+0x24)=param_2、fl_owner(+0x1c) 与 fl_file(+0x3c) 为 param_1、fl_pid(+0x28) 为当前进程、fl_lmops(+0x60)=&DAT_c06d3d54（lease 管理器操作表）、fl_flags(+0x20)=0x20、区间 fl_start=0、fl_end=LLONG_MAX（0/0/0xffffffff/0x7fffffff）、fl_ops=0；返回对象或错误
 // 名称：lease_alloc
 // 地址：0xc04bf010
 // 组件：Linux

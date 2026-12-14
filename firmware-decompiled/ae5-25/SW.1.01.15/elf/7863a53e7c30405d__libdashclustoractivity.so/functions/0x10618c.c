@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件接口 slots_lamp_mcu_motor_self_study 通过 LAB_000a421c 间接转交，实际处理方法待核。
+// 功能：BaseWidget::slots_lamp_mcu_motor_self_study：转向灯 MCU 电机自学习状态槽；将 this、状态 param_1 与故障类别码 0xb 转交共享处理入口 LAB_000a421c。
 // 名称：slots_lamp_mcu_motor_self_study
 // 地址：0x10618c
 // 组件：libdashclustoractivity.so

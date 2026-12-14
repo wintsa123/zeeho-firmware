@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst 的调用。
+// 功能：实现 CsrAmGetEndpointToConfigBySinkType：查询、读取或获取所需数据；调用 CsrCmnListElementGetFirst，包含循环遍历。
 // 名称：CsrAmGetEndpointToConfigBySinkType
 // 地址：0x299190
 // 组件：libGbtsTask.so

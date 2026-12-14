@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_set_promiscuity、dev_set_rx_mode 的调用。
+// 功能：在关 BH 保护下调整设备混合模式计数并刷新接收过滤模式。
 // 名称：dev_set_promiscuity
 // 地址：0xc06294b4
 // 组件：Linux

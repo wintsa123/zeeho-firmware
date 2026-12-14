@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：遮罩点击处理：输出按钮日志与点击坐标参数。
 // 名称：maskClicked
 // 地址：0x41e95e60
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：检查 JSON 键字符串长度是否超限：若当前 size 加新增字符超过 max_size 则抛 length_error，否则直接返回。
 // 名称：_M_check_length
 // 地址：0x3eb830
 // 组件：libaws-cpp-sdk-core.so

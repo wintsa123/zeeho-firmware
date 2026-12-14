@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：向 shmem 页缓存添加页：在 radix 树插入或替换 swap 项，设置 PG_swapbacked 并更新统计。
 // 名称：shmem_add_to_page_cache
 // 地址：0xc0471bb8
 // 组件：Linux

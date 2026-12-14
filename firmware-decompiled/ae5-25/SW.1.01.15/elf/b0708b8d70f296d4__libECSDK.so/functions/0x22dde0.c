@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：实现 CRYPTO_gcm128_encrypt：转换、编码或序列化数据；调用 CARRY4、FUN_0022d1ac、FUN_0022d314，操作全局量 LAB_0022de70、LAB_0022e1fc，根据条件分支处理，包含循环遍历。
 // 名称：CRYPTO_gcm128_encrypt
 // 地址：0x22dde0
 // 组件：libECSDK.so

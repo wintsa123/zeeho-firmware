@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x2d8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02dc53ee、FUN_ram_02d10b6c、FUN_ram_02dc52e0、FUN_ram_02d83210，使用字符串 "[PE] pPlaybackInfo->dCell_E_PTM: %d "，并访问全局量 PTR_FUN_ram_02de8c02_ram_02ea6dd8，根据条件分支处理。
 // 名称：FUN_ram_02dc562e
 // 地址：0x2dc562e
 // 组件：eCos

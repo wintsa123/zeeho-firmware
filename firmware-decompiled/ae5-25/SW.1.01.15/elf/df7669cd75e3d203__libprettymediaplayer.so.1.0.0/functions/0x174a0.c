@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QFunnyPlayerSession::stop 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 QFunnyPlayerControl::stop、QMessageLogger::debug、s、QFunnyPlayerSession::stop、setState，使用字符串 "qfunnyplayercontrol.cpp"，返回处理结果。
 // 名称：stop
 // 地址：0x174a0
 // 组件：libprettymediaplayer.so.1.0.0

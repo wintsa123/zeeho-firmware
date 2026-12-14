@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 1 按位与的结果是否为零。
+// 功能：通过 ONFI SET_FEATURES 命令设置芯片特性寄存器：写地址与数据并检查状态返回错误码。
 // 名称：nand_onfi_set_features
 // 地址：0xc05aee3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sk_dst_check、inet_csk_rebuild_route 的调用。
+// 功能：更新连接套接字路径 MTU：若缓存路由仍有效则直接使用，否则调用 inet_csk_rebuild_route 重建后再更新。
 // 名称：inet_csk_update_pmtu
 // 地址：0xc065b700
 // 组件：Linux

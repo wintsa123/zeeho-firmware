@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __create_ib_request、strlen 的调用。
+// 功能：实现 nis_list：处理相关业务逻辑；调用 malloc、__create_ib_request、strlen、nis_getnames、free，使用字符串 "zotypes"，并访问全局量 LAB_00016e36，按多分支选择处理路径。
 // 名称：nis_list
 // 地址：0x16b4c
 // 组件：libnsl-2.30.so

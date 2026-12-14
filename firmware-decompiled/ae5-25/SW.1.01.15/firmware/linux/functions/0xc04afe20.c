@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mark_buffer_dirty、set_bh_page_part_0 的调用。
+// 功能：把 buffer_head 标记为脏并挂到 inode 的私有缓冲链表：先 mark_buffer_dirty(bh)；取 inode->i_mapping 与 bh 页所属 mapping，检查 mapping->private_data 为空则记录该 mapping，否则若不一致触发 BUG；若 bh->b_assoc_map 为空，则把 b_assoc_buffers(bh+0x2c) 插入 mapping->private_list(0x38 头) 并记录 b_assoc_map。
 // 名称：mark_buffer_dirty_inode
 // 地址：0xc04afe20
 // 组件：Linux

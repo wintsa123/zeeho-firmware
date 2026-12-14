@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back 的调用。
+// 功能：实现 push：设置、写入或发送数据；调用 move<std::__detail::_StateSeq<std::__cxx11::regex_traits<char>>&>、push_back。
 // 名称：push
 // 地址：0x23247a
 // 组件：libalibabacloud-oss-cpp-sdk.so

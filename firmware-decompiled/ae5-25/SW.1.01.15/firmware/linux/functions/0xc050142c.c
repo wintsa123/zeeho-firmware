@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、key_update 的调用。
+// 功能：KEYCTL_UPDATE 实现：校验 payload 长度并用 __kmalloc 分配内核缓冲区，arm_copy_from_user 拷贝用户数据（失败则清零释放），查找带写权限的 key 后调用 key_update 更新并释放引用。
 // 名称：keyctl_update_key
 // 地址：0xc050142c
 // 组件：Linux

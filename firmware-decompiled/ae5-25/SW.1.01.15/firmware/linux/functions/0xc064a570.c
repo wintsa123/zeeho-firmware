@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_logger_find_get、nf_logger_put 的调用。
+// 功能：查找并获取 logger 模块引用：pf=1(INET) 时依次对 IPv4/IPv6 logger 调用自身获取，任一失败回滚；其他协议族槽为空时先 request_module 加载，再 try_module_get，成功返回 0，失败返回 -ENOENT。
 // 名称：nf_logger_find_get
 // 地址：0xc064a570
 // 组件：Linux

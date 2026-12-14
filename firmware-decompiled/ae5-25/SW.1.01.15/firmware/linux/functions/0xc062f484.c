@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prandom_u32、kfree_skb 的调用。
+// 功能：把 skb 放入 proxy neighbour 队列：检查队列长度/时间限制，超限时丢弃并返回错误；否则入队、更新队列计数并在必要时启动定时器。
 // 名称：pneigh_enqueue
 // 地址：0xc062f484
 // 组件：Linux

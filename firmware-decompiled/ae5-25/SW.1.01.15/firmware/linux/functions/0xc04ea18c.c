@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_path_real、ovl_override_creds 的调用。
+// 功能：获取 overlay 文件属性：解析当前应使用的真实路径，在覆盖凭证下调用 vfs_getattr 读取底层属性并还原凭证。
 // 名称：ovl_getattr
 // 地址：0xc04ea18c
 // 组件：Linux

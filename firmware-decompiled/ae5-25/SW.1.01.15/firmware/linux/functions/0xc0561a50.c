@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：释放虚拟控制台：通知注销事件、移除 vcs sysfs 设备、释放 PID/模块引用并清空 vc_cons 槽位。
 // 名称：vc_deallocate
 // 地址：0xc0561a50
 // 组件：Linux

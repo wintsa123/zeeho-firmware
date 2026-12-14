@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：按会话 ID 查找并获取会话：在会话列表锁下遍历链表，匹配 sid（偏移 0x80）后加锁该会话引用并返回，未找到返回 NULL。
 // 名称：crypto_get_session_by_sid
 // 地址：0xc05133f8
 // 组件：Linux

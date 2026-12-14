@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 eq_int_type 的调用。
+// 功能：判断流缓冲位置是否表示 EOF 哨兵
 // 名称：_S_is_eof
 // 地址：0x3349e0
 // 组件：libaws-cpp-sdk-core.so

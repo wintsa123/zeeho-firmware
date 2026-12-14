@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_PUBKEY、ERR_get_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 d2i_PUBKEY、ERR_get_error、ERR_error_string、FUN_000337a0、EVP_PKEY_get0_EC_KEY，使用字符串 "OpenSSL: d2i_PUBKEY() failed: %s"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00075fac
 // 地址：0x75fac
 // 组件：hostapd

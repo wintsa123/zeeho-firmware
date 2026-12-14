@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_alloc_name、printk 的调用。
+// 功能：实现 rtw_init_netdev_name：初始化、分配或创建对象并建立所需关联；调用 dev_alloc_name、printk、netif_carrier_off，使用字符串 "%s%sRTW: ERROR dev_alloc_name, fail! "，根据条件分支处理，返回处理结果。
 // 名称：rtw_init_netdev_name
 // 地址：0x69400
 // 组件：8733bs.ko

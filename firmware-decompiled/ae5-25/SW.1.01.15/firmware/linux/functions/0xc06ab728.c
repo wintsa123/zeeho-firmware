@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ndisc_recv_ns、kfree_skb 的调用。
+// 功能：代理 NDISC 邻居请求的重做处理：重新调用 ndisc_recv_ns 处理并释放 skb。
 // 名称：pndisc_redo
 // 地址：0xc06ab728
 // 组件：Linux

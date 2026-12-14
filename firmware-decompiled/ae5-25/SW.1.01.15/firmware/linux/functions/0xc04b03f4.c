@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、drop_buffers 的调用。
+// 功能：尝试释放页上的全部缓冲头：断言页已锁定，若页处于回写状态直接返回 0；否则调用 drop_buffers 摘除缓冲并清 PG_private，成功且页有 mapping 时 cancel_dirty_page 取消脏页记账；遍历取出的 buffer_head 链逐个 free_buffer_head 释放，返回 drop_buffers 的结果。
 // 名称：try_to_free_buffers
 // 地址：0xc04b03f4
 // 组件：Linux

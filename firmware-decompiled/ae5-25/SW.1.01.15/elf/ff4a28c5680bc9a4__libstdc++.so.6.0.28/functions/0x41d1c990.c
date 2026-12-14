@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_ldivmod、utimensat 的调用。
+// 功能：实现 last_write_time：设置、写入或发送数据；调用 std::filesystem::last_write_time、__aeabi_ldivmod、utimensat、_V2::system_category、__errno_location，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：last_write_time
 // 地址：0x41d1c990
 // 组件：libstdc++.so.6.0.28

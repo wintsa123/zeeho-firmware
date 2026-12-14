@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 static_key_slow_inc、disableIRQinterrupts 的调用。
+// 功能：为指定 CPU 启用上下文跟踪：递增静态键计数，在关中断状态下设置该 CPU 的跟踪状态，状态异常时发出内核告警。
 // 名称：context_tracking_cpu_set
 // 地址：0xc07e4c50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00021d28。
+// 功能：实现 systemId：处理相关业务逻辑；调用 QDomDocumentType::systemId、FUN_00021d28，根据条件分支处理，返回处理结果。
 // 名称：systemId
 // 地址：0x1cf9c
 // 组件：libQt5Xml.so.5.3.2

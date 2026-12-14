@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_passing_time_ms、_rtw_get_current_time 的调用。
+// 功能：实现 rtw_hal_periodic_tsf_update_chk：设置、写入或发送数据；调用 _rtw_get_passing_time_ms、_rtw_get_current_time、_rtw_ms_to_systime、rtw_hal_rcr_set_chk_bssid、mod_timer，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_periodic_tsf_update_chk
 // 地址：0x94486
 // 组件：8733bs.ko

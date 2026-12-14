@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_to_timespec 的调用。
+// 功能：返回 REALTIME_COARSE/MONOTONIC_COARSE 时钟的分辨率（一个 tick）
 // 名称：posix_get_coarse_res
 // 地址：0xc0445e04
 // 组件：Linux

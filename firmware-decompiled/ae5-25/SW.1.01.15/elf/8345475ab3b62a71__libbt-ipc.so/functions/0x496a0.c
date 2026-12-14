@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、lib_hfp_hf_general_operations 的调用。
+// 功能：HFP 三方通话控制接口：按操作码0..3调用 general_operations(0xe) 发送对应 AT 指令，并校验状态与能力位。
 // 名称：btAPI_HFP_SNK_Multi_Call_Control
 // 地址：0x496a0
 // 组件：libbt-ipc.so

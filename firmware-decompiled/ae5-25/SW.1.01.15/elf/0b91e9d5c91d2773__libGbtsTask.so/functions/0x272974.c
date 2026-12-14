@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FLOW_FindLastTransmitted、CH_AbortElement 的调用。
+// 功能：实现 CID_AbortTX：处理异常、断言或终止执行流程；调用 block、FLOW_FindLastTransmitted、CH_AbortElement、CsrMblkDestroy、CsrPmemFree，操作全局量 LAB_0026dbc8、LAB_0026dbee，根据条件分支处理，包含循环遍历。
 // 名称：CID_AbortTX
 // 地址：0x272974
 // 组件：libGbtsTask.so

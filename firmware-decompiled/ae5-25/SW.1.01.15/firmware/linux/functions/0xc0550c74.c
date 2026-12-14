@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_hw_register_gpio_mux），调用 clk_register_gpio。
+// 功能：注册 GPIO mux 时钟 hw：仅当父时钟数为 2 时调用 clk_register_gpio，否则 printk 报错返回 -EINVAL
 // 名称：clk_hw_register_gpio_mux
 // 地址：0xc0550c74
 // 组件：Linux

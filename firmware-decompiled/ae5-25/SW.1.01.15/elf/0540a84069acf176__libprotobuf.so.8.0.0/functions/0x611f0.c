@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、std::__cxx11::string::_M_append 的调用。
+// 功能：实现 AddNotDefinedError：输出日志或调试信息；调用 google::protobuf::DescriptorBuilder::AddNotDefinedError、std::__throw_length_error、std::__cxx11::string::_M_append、AddError、operator_delete，使用字符串 "basic_string::append"，根据条件分支处理，读写参数对象字段。
 // 名称：AddNotDefinedError
 // 地址：0x611f0
 // 组件：libprotobuf.so.8.0.0

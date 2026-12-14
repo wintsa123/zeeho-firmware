@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、_rtw_queue_empty 的调用。
+// 功能：实现 rtw_dequeue_xframe：处理相关业务逻辑；调用 rtw_end_of_queue_search、_rtw_queue_empty、__local_bh_enable_ip，操作全局量 LAB_00058132，根据条件分支处理，包含循环遍历。
 // 名称：rtw_dequeue_xframe
 // 地址：0x58068
 // 组件：8821cs.ko

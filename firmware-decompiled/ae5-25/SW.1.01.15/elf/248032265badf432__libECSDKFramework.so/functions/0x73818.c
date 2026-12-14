@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RuntimeError::RuntimeError 的调用。
+// 功能：Json::throwRuntimeError：以给定消息构造 Json::RuntimeError 异常对象并通过 __cxa_throw 抛出，用于解析/序列化运行期错误。
 // 名称：throwRuntimeError
 // 地址：0x73818
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：实现 nl80211_set_key：设置、写入或发送数据；调用 FUN_00022824、mutex_lock、mutex_unlock，操作全局量 LAB_00022b08、LAB_00022bc8，按多分支选择处理路径，读写参数对象字段。
 // 名称：nl80211_set_key
 // 地址：0x22aa4
 // 组件：cfg80211.ko

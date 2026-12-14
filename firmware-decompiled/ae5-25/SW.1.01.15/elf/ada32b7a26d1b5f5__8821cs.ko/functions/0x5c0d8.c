@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_p2p_ie、rtw_get_p2p_attr_content 的调用。
+// 功能：实现 process_p2p_devdisc_req：解析输入并执行相应处理流程；调用 rtw_get_p2p_ie、memset、rtw_get_p2p_attr_content、_rtw_memcmp、rtw_end_of_queue_search，使用字符串 "%s%sRTW: [%s] "，根据条件分支处理，包含循环遍历。
 // 名称：process_p2p_devdisc_req
 // 地址：0x5c0d8
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：把驱动的动态 ID 链表格式化为 sysfs 文本，含可选的 bInterfaceClass。
 // 名称：usb_show_dynids
 // 地址：0xc05c38b8
 // 组件：Linux

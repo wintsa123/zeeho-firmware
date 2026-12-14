@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcgetattr、logsystem_get_level 的调用。
+// 功能：实现 BtUart_setBaudRate：设置、写入或发送数据；调用 FUN_00010990、tcgetattr、logsystem_get_level、puts、tcflush，使用字符串 "[Bt_Stack][bt_uart]can not get standard input…"，并访问全局量 LAB_00010aac，根据条件分支处理。
 // 名称：BtUart_setBaudRate
 // 地址：0x10a58
 // 组件：libbt_transport.so

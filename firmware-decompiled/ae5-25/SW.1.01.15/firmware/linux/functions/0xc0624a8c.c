@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：收包时间戳开关清理逻辑：通过互斥/原子计数控制时间戳静态键，在不再需要时调用 static_key_disable 关闭 netstamp_needed 分支并在需要时重新启用。
 // 名称：netstamp_clear
 // 地址：0xc0624a8c
 // 组件：Linux

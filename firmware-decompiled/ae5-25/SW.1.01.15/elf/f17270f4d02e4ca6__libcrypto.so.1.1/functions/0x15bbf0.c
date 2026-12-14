@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new_null、X509_OBJECT_new 的调用。
+// 功能：实现 X509_STORE_CTX_get1_crls：设置、写入或发送数据；调用 OPENSSL_sk_new_null、X509_OBJECT_new、X509_STORE_CTX_get_by_subject、X509_OBJECT_free、OPENSSL_sk_free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：X509_STORE_CTX_get1_crls
 // 地址：0x15bbf0
 // 组件：libcrypto.so.1.1

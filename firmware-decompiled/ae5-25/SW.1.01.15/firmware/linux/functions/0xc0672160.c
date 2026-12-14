@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、udp_get_first 的调用。
+// 功能：UDP seq_file 遍历下一项：沿当前套接字链表后继寻找同协议项，到链尾则切到下一桶并调用 udp_get_first。
 // 名称：udp_get_next
 // 地址：0xc0672160
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、kernfs_name_hash 的调用。
+// 功能：在 kernfs 父节点的子节点红黑树中按 (namespace, name hash, name) 查找节点：先校验命名空间是否与该目录的命名空间策略匹配，不匹配时 warn_slowpath_fmt 并返回 NULL；然后遍历 rb 树，比较 node+0x10 hash、node+0xc namelen 和 strcmp 名字，命中返回该节点。
 // 名称：kernfs_find_ns
 // 地址：0xc04ccf10
 // 组件：Linux

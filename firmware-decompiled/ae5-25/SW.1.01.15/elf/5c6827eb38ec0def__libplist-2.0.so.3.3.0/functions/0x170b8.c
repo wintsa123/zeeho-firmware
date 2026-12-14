@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc 的调用。
+// 功能：实现 plist_dict_new_iter：初始化、分配或创建对象并建立所需关联；调用 malloc、FUN_0001832c，根据条件分支处理，读写参数对象字段。
 // 名称：plist_dict_new_iter
 // 地址：0x170b8
 // 组件：libplist-2.0.so.3.3.0

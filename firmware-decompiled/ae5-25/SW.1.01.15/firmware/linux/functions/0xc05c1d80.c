@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_status），调用 kmem_cache_alloc、usb_control_msg。
+// 功能：通过 GET_STATUS 控制传输读取设备、接口或端点的 16 位状态字，写入输出参数。
 // 名称：usb_get_status
 // 地址：0xc05c1d80
 // 组件：Linux

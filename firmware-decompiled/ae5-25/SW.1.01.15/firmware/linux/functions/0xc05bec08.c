@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：为 USB 端点分配流 ID：校验端点/HCD 能力，调用驱动 alloc_streams 回调并记录返回的流数量。
 // 名称：usb_alloc_streams
 // 地址：0xc05bec08
 // 组件：Linux

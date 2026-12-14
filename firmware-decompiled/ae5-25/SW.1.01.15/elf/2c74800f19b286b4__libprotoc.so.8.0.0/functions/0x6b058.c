@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 FixForeignFieldsInExtension：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::FixForeignFieldsInExtension、google::protobuf::internal::LogMessage::LogMessage、is_extension、google::protobuf::internal::LogMessage::~LogMessage、std::__cxx11::string::_…
 // 名称：FixForeignFieldsInExtension
 // 地址：0x6b058
 // 组件：libprotoc.so.8.0.0

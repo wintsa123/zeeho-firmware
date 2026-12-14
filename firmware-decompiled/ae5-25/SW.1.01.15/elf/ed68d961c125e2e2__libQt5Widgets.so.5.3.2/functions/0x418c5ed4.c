@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextCharFormat::QTextCharFormat、QTextFormat::QTextFormat 的调用。
+// 功能：实现 dateTextFormat：转换、编码或序列化数据；调用 QCalendarWidget::dateTextFormat、QTextCharFormat::QTextCharFormat、FUN_418c8374、QTextFormat::QTextFormat、QTextFormat::~QTextFormat，根据条件分支处理，返回处理结果。
 // 名称：dateTextFormat
 // 地址：0x418c5ed4
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_ReplaceItemViaPointer 的调用。
+// 功能：在 cJSON 数组按索引替换元素：负索引返回 0，否则定位子节点并调用 ReplaceItemViaPointer
 // 名称：cJSON_ReplaceItemInArray
 // 地址：0x576268
 // 组件：libaws-cpp-sdk-core.so

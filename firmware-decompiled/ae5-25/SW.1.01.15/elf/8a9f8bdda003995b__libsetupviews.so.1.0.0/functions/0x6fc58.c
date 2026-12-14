@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupPanel::SetupPanel、SetupPage::SetupPage 的调用。
+// 功能：创建 SetupPanelPage 页面：构造 SetupPanel 并以 SetupItemWithIcon 共享指针包装作为 SetupPage 基类初始化参数，最后设置 SetupPanelPage 虚表。
 // 名称：FUN_0006fc58
 // 地址：0x6fc58
 // 组件：libsetupviews.so.1.0.0

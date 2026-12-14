@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error 的调用。
+// 功能：ECSDKFrameContext::getTransportIp，加锁读取当前传输 IP 字符串并返回。
 // 名称：getTransportIp[abi:cxx11]
 // 地址：0x5b860
 // 组件：libECSDKFramework.so

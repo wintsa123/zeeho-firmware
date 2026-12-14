@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：sysfs type 读回调：把 MTD 类型枚举转换为名称（如 nor/nand/ram/rom/absent/unknown）并补换行输出。
 // 名称：mtd_type_show
 // 地址：0xc05a81c0
 // 组件：Linux

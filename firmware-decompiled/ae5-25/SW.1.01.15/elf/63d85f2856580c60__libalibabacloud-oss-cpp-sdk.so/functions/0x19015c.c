@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::VoidResult::VoidResult、VoidResult 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00189188、FUN_0019334c、FUN_001934f2、FUN_00193690、AlibabaCloud::OSS::VoidResult::VoidResult，根据条件分支处理，返回处理结果。
 // 名称：FUN_0019015c
 // 地址：0x19015c
 // 组件：libalibabacloud-oss-cpp-sdk.so

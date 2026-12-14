@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004f789c、FUN_004f3dc8。
+// 功能：分配 s2n_config 并执行最小初始化，失败时释放半成品
 // 名称：s2n_config_new_minimal
 // 地址：0x496000
 // 组件：libaws-cpp-sdk-core.so

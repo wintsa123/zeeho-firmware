@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、consume_skb 的调用。
+// 功能：传统SOCK_PACKET接收处理：克隆skb、构造sockaddr_pkt头，过滤与时间戳后sock_queue_rcv_skb入队。
 // 名称：packet_rcv_spkt
 // 地址：0xc06c0520
 // 组件：Linux

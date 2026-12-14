@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regcache_exit、regmap_debugfs_exit 的调用。
+// 功能：销毁 regmap：退出 regcache、debugfs、range 树并释放 map 结构。
 // 名称：regmap_exit
 // 地址：0xc058c790
 // 组件：Linux

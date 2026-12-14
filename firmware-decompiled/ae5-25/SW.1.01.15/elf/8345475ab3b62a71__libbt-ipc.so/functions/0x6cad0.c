@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_can_send_packet_now、rfcomm_reserve_packet_buffer 的调用。
+// 功能：在 RFCOMM 信道上发送数据：检查可发送性、预留 L2CAP 缓冲、复制负载并封装 UIH 头经 rfcomm_send_prepared 发送。
 // 名称：rfcomm_send
 // 地址：0x6cad0
 // 组件：libbt-ipc.so

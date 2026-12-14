@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_GetFreePos、x_ParseElem 的调用。
+// 功能：实现 x_AddSubDoc：设置、写入或发送数据；调用 ECSDK_MARKUP::CMarkup::x_AddSubDoc、x_GetFreePos、memset、x_ParseElem、ElemStack::PushTagAndCount，使用字符串 "[ECTimerManager]run: end"，并访问全局量 LAB_00192124，根据条件分支处理。
 // 名称：x_AddSubDoc
 // 地址：0x191fb0
 // 组件：libECSDK.so

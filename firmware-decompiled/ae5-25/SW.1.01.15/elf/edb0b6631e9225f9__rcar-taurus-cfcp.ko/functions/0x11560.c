@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mutex_init、__kfifo_alloc 的调用。
+// 功能：实现 cfcp_frame_queue_init：初始化、分配或创建对象并建立所需关联；调用 __mutex_init、__kfifo_alloc、printk、kmem_cache_alloc，使用字符串 "&frame->mutex"，根据条件分支处理，包含循环遍历。
 // 名称：cfcp_frame_queue_init
 // 地址：0x11560
 // 组件：rcar-taurus-cfcp.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 1。
+// 功能：std::__advance<list_iterator<Array<uchar>>, int>：按双向迭代器类别前进/后退指定步数，循环移动节点指针。
 // 名称：__advance<std::_List_iterator<Aws::Utils::Array<unsigned_char>>,int>
 // 地址：0x34b210
 // 组件：libaws-cpp-sdk-core.so

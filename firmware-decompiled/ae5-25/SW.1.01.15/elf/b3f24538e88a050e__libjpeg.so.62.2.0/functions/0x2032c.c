@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x80 处的操作。
+// 功能：实现 jpeg_alloc_quant_table：初始化、分配或创建对象并建立所需关联；读写参数对象字段。
 // 名称：jpeg_alloc_quant_table
 // 地址：0x2032c
 // 组件：libjpeg.so.62.2.0

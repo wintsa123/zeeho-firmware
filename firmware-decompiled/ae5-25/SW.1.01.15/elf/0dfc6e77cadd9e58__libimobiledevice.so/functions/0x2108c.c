@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_receive_plist、debug_info_real 的调用。
+// 功能：实现 house_arrest_get_result：查询、读取或获取所需数据；调用 property_list_service_receive_plist、debug_info_real、plist_free，使用字符串 "house_arrest_get_result"，根据条件分支处理，读写参数对象字段。
 // 名称：house_arrest_get_result
 // 地址：0x2108c
 // 组件：libimobiledevice.so

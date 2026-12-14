@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_skcipher、crypto_unregister_alg 的调用。
+// 功能：批量注册步长 0x140 的 skcipher 算法数组，任一项失败时回滚注销此前已注册的算法。
 // 名称：crypto_register_skciphers
 // 地址：0xc0508440
 // 组件：Linux

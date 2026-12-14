@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_drv_cfg 的调用。
+// 功能：实现 proc_get_drv_cfg：查询、读取或获取所需数据；调用 dump_drv_cfg，返回处理结果。
 // 名称：proc_get_drv_cfg
 // 地址：0x85c92
 // 组件：8733bs.ko

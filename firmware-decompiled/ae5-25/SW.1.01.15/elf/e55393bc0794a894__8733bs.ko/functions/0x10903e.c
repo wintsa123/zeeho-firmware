@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btc_set_gnt_wl_bt_8733b、_dpk_tx_pause_8733b 的调用。
+// 功能：实现 _dpk_mac_bb_setting_8733b：处理相关业务逻辑；调用 btc_set_gnt_wl_bt_8733b、_dpk_tx_pause_8733b、odm_set_bb_reg、_dpk_get_tssi_mode_txagc、printk，使用字符串 "%s%sRTW: [RF] [DPK] MAC/BB setting for DPK mo…"，根据条件分支处理，读写参数对象字段。
 // 名称：_dpk_mac_bb_setting_8733b
 // 地址：0x10903e
 // 组件：8733bs.ko

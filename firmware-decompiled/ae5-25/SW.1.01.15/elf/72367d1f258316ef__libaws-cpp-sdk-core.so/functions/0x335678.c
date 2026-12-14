@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Http::HttpRequest::GetSigningRegion_abi_cxx11_、std::__cxx11::string::empty 的调用。
+// 功能：补充 CSM 最终状态 JSON：写入 Region、FinalHttpStatusCode，并按成功/失败写入异常名及异常消息
 // 名称：FUN_00335678
 // 地址：0x335678
 // 组件：libaws-cpp-sdk-core.so

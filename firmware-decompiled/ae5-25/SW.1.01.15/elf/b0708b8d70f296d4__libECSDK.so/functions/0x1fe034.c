@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_malloc 的调用。
+// 功能：实现 EC_EX_DATA_set_data：设置、写入或发送数据；调用 ERR_put_error、CRYPTO_malloc，使用字符串 "ec_lib.c"，根据条件分支处理，包含循环遍历。
 // 名称：EC_EX_DATA_set_data
 // 地址：0x1fe034
 // 组件：libECSDK.so

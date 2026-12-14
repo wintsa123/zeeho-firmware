@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepareInitList、initAllModules 的调用。
+// 功能：ModuleManagerImpl::autoQueueInit：为 true 时准备列表与模块并创建 QTimer，连接 timeout 到 startupNextModule 后启动定时器异步逐个初始化；为 false 时调用 initialModule 同步初始化。
 // 名称：autoQueueInit
 // 地址：0x41f9cc5c
 // 组件：libappframework.so.1.0.0

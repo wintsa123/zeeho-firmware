@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：MyCluster::changeTheme：打印带时间戳的调试日志；若成员 +0x44 的主题对象尚不存在，则 new DashTheme01 并设置其几何尺寸、写 +0x198=3，返回该主题对象。
 // 名称：changeTheme
 // 地址：0x4a610
 // 组件：libcfeasyconnect.so

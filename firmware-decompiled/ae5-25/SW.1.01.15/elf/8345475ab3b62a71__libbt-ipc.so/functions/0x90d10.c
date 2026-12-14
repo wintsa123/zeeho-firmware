@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 8000。
+// 功能：校验 VAD 支持的采样率及 10/20/30 ms 帧长组合。
 // 名称：WebRtcVad_ValidRateAndFrameLength
 // 地址：0x90d10
 // 组件：libbt-ipc.so

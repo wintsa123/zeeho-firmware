@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：亮度设置模式加操作：处于模式状态时临时把操作码置 1，调用虚函数提交后恢复为 0。
 // 名称：ModeaddOperator
 // 地址：0x140252
 // 组件：libdashclustoractivity.so

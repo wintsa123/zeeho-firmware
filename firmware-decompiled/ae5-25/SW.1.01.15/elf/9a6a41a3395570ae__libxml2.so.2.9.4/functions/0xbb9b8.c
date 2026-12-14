@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListFront、xmlLinkGetData 的调用。
+// 功能：实现 xmlTextWriterEndDocument：处理相关业务逻辑；调用 FUN_000b951c、xmlListFront、xmlLinkGetData、xmlTextWriterEndElement、xmlTextWriterEndPI，使用字符串 "xmlTextWriterEndDocument : invalid writer! "，并访问全局量 LAB_000bb9f6，按多分支选择处理路径。
 // 名称：xmlTextWriterEndDocument
 // 地址：0xbb9b8
 // 组件：libxml2.so.2.9.4

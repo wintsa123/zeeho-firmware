@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、jiffies_to_clock_t 的调用。
+// 功能：输出/proc/net/tcp6：打印表头并遍历IPv6 TCP套接字，以十六进制输出本地/远端地址端口、状态、队列、定时器、uid与inode等。
 // 名称：tcp6_seq_show
 // 地址：0xc06b52fc
 // 组件：Linux

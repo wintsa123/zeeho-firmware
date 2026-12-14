@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：实现 __rotate<__gnu_cxx::__normal_iterator<std::pmr::__pool_resource::_BigBlock*,std::vector<std::pmr:…：处理相关业务逻辑；调用 std::pmr::polymorphic_allocator<std::pmr::__pool_resource::_BigBlock> > > >、std::pmr::polymorphic_allocator<std::pmr::__pool_resource::_BigBloc…
 // 名称：__rotate<__gnu_cxx::__normal_iterator<std::pmr::__pool_resource::_BigBlock*,std::vector<std::pmr::__pool_resource::_BigBlock,std::pmr::polymorphic_allocator<std::pmr::__pool_resource::_BigBlock>>>>
 // 地址：0x41d29c58
 // 组件：libstdc++.so.6.0.28

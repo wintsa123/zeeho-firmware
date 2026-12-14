@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::QTransform、toFillPolygons 的调用。
+// 功能：实现 toFillPolygons：处理相关业务逻辑；调用 QPainterPath::toFillPolygons、QTransform::QTransform，返回处理结果。
 // 名称：toFillPolygons
 // 地址：0x41b92b18
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_bcn_key_err_fix：处理相关业务逻辑；调用 printk，使用字符串 "%s%sRTW: recv_bcn offset = %d is invalid, try…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_bcn_key_err_fix
 // 地址：0x3f932
 // 组件：8821cs.ko

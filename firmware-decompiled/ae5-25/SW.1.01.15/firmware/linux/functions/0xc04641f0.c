@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、remove_element_part_0 的调用。
+// 功能：mempool 反向分配：先加锁从池中按 LIFO 取空闲元素，取不到再调用 alloc 回调并进入等待重试，减少对底层分配器的调用。
 // 名称：mempool_alloc_reverse
 // 地址：0xc04641f0
 // 组件：Linux

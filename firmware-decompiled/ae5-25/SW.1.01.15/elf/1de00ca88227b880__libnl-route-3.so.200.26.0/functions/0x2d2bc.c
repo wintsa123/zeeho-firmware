@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、rtnl_link_info_ops_put 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 fprintf、__assert_fail、rtnl_link_info_ops_put，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002d2bc
 // 地址：0x2d2bc
 // 组件：libnl-route-3.so.200.26.0

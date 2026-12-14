@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_check_status、rtw_mi_busy_traffic_check 的调用。
+// 功能：实现 halbtcoutsrc_IsWifiBusy：检查条件或比较数据并返回判断结果；调用 rtw_mi_check_status、rtw_mi_busy_traffic_check，根据条件分支处理，返回处理结果。
 // 名称：halbtcoutsrc_IsWifiBusy
 // 地址：0xa9be4
 // 组件：8821cs.ko

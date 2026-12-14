@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindElem、PathPos::ParsePath 的调用。
+// 功能：实现 FindChildElem：查询、读取或获取所需数据；调用 ECSDK_MARKUP::CMarkup::FindChildElem、FindElem、PathPos::ParsePath、x_FindElem、x_SetPos，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FindChildElem
 // 地址：0x18b98c
 // 组件：libECSDK.so

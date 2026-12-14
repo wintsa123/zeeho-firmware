@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_del、hid_debug_unregister 的调用。
+// 功能：销毁 hid_device：device_del 移除设备、注销调试、关闭电源管理，释放后 put_device。
 // 名称：hid_destroy_device
 // 地址：0xc0605f28
 // 组件：Linux

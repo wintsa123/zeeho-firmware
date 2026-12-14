@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、_gfortran_generate_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000940dc、CARRY4、FUN_00094850、_gfortran_generate_error、SBORROW4，操作全局量 LAB_000974da、LAB_000975c4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000973d4
 // 地址：0x973d4
 // 组件：libgfortran.so.5.0.0

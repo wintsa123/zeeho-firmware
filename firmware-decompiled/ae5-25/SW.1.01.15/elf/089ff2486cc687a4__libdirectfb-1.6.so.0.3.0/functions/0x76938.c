@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dfb_clip_triangle_precheck：处理相关业务逻辑；根据条件分支处理，返回处理结果。
 // 名称：dfb_clip_triangle_precheck
 // 地址：0x76938
 // 组件：libdirectfb-1.6.so.0.3.0

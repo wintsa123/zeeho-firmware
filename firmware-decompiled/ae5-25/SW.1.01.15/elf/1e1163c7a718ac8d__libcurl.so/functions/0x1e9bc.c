@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_strnequal 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 curl_strnequal、FUN_0001e824、FUN_00020dc4、FUN_00031f60，使用字符串 "identity"，并访问全局量 LAB_0001eb12，根据条件分支处理。
 // 名称：FUN_0001e9bc
 // 地址：0x1e9bc
 // 组件：libcurl.so

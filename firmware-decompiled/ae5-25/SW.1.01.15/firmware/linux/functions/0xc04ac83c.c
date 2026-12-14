@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：page cache pipe_buffer 的 confirm 回调：检查页是否 uptodate，未就绪时加锁页再判断；若页无 mapping(buflist page[1]==0) 返回 -ENODATA(0xffffffc3)；若仍未 uptodate 返回 -EIO(0xfffffffb)；否则解锁并返回 0(或状态位结果)。
 // 名称：page_cache_pipe_buf_confirm
 // 地址：0xc04ac83c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_delete_pair_record 的调用。
+// 功能：实现 userpref_delete_pair_record：清理、释放相关资源或注销对象；调用 usbmuxd_delete_pair_record，根据条件分支处理，返回处理结果。
 // 名称：userpref_delete_pair_record
 // 地址：0x18558
 // 组件：libimobiledevice.so

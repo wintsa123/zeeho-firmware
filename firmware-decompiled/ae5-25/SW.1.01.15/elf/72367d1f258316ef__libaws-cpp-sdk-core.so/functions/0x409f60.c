@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s_get_resource_async_with_imds_token、aws_retry_strategy_acquire_retry_token 的调用。
+// 功能：异步获取 IMDS 资源的公开入口：创建请求上下文，若要求 token 则走 token 缓存流程，否则直接申请重试令牌。
 // 名称：aws_imds_client_get_resource_async
 // 地址：0x409f60
 // 组件：libaws-cpp-sdk-core.so

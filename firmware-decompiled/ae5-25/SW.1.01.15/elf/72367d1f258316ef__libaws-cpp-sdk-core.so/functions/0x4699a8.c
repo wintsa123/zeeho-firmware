@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、s2n_async_pkey_op_get_input_size 的调用。
+// 功能：从 s2n 异步密钥操作提取输入并注册用户密钥处理回调
 // 名称：FUN_004699a8
 // 地址：0x4699a8
 // 组件：libaws-cpp-sdk-core.so

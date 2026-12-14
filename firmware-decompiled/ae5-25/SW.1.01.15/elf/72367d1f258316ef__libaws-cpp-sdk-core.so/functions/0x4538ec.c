@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004537ea、FUN_00452df0。
+// 功能：用新槽位替换当前槽位，更新链指针并销毁旧槽位
 // 名称：aws_channel_slot_replace
 // 地址：0x4538ec
 // 组件：libaws-cpp-sdk-core.so

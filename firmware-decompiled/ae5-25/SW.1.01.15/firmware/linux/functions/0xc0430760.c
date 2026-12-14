@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __srcu_read_lock、notifier_call_chain 的调用。
+// 功能：执行 SRCU 通知链：用 __srcu_read_lock 进入读临界区，调用 notifier_call_chain 执行回调，最后 __srcu_read_unlock 并返回状态。
 // 名称：__srcu_notifier_call_chain
 // 地址：0xc0430760
 // 组件：Linux

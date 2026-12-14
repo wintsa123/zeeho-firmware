@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 GCM 认证标签长度（12/16 字节，取决于配置）。
 // 名称：GetTagLengthBytes
 // 地址：0x38eb28
 // 组件：libaws-cpp-sdk-core.so

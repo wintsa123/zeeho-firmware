@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGridLayoutBox::combine、QMapNodeBase::nextNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41bb24a8、malloc、FUN_41bb5064、FUN_41b7cb26、FUN_41bb50a2，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41bb39c0
 // 地址：0x41bb39c0
 // 组件：libQt5Gui.so.5.3.2

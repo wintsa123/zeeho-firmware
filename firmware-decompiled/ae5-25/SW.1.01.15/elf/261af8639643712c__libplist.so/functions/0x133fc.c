@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptr_array_new、hash_table_new 的调用。
+// 功能：实现 plist_to_bin：处理相关业务逻辑；调用 ptr_array_new、hash_table_new、FUN_000128f0、byte_array_new、byte_array_append，使用字符串 "bplist"，并访问全局量 LAB_000127e2_1，按多分支选择处理路径。
 // 名称：plist_to_bin
 // 地址：0x133fc
 // 组件：libplist.so

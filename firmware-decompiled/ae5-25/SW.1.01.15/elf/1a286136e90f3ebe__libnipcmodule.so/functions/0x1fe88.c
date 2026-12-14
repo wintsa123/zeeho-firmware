@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：api_logic_carsubtypefun：仅打印 carSubType 调试日志，未写入任何状态（空实现）。
 // 名称：api_logic_carsubtypefun
 // 地址：0x1fe88
 // 组件：libnipcmodule.so

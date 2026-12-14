@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _CharMatcher、_M_insert_matcher 的调用。
+// 功能：实现 _M_insert_char_matcher<true,false>：设置、写入或发送数据；调用 std::__cxx11::regex_traits<char> >::_M_insert_char_matcher<true, false>、std::__cxx11::regex_traits<char>>::_M_insert_char_matcher<true,false>、_CharMatcher、std::__detail::_CharMatcher<std::__cxx11::regex_tr…
 // 名称：_M_insert_char_matcher<true,false>
 // 地址：0x237512
 // 组件：libalibabacloud-oss-cpp-sdk.so

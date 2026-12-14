@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_return_if_fail_warning、g_malloc_n 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g_return_if_fail_warning、g_malloc_n、strlen、g_free、g_strdup_printf，使用字符串 "GLib-Genmarshal"，并访问全局量 DAT_0000eb70，根据条件分支处理。
 // 名称：FUN_00009904
 // 地址：0x9904
 // 组件：glib-genmarshal

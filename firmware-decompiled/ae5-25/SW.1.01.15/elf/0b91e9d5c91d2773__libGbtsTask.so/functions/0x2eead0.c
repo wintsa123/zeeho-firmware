@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar4 偏移 4 处的操作。
+// 功能：实现 sbc_init_msbc：初始化、分配或创建对象并建立所需关联；调用 memset、malloc、__stack_chk_fail，操作全局量 LAB_002edf20_1，根据条件分支处理，读写参数对象字段。
 // 名称：sbc_init_msbc
 // 地址：0x2eead0
 // 组件：libGbtsTask.so

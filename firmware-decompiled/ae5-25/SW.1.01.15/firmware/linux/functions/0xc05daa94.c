@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_queue、printk 的调用。
+// 功能：提交 gserial 接收请求：从端口空闲请求链表取请求、设置最大包长并调用 usb_ep_queue 投递到 OUT 端点，队列已满或已提交 16 个即停止，返回已提交数量。
 // 名称：gs_start_rx
 // 地址：0xc05daa94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：推进字节游标：长度不足或为负时清空返回切片，足够时前移数据指针、减少剩余长度并返回已消费切片。
 // 名称：aws_byte_cursor_advance
 // 地址：0x55e36c
 // 组件：libaws-cpp-sdk-core.so

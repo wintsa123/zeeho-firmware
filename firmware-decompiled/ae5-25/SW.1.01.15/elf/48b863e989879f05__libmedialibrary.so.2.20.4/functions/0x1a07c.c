@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl、db_playlist_select 的调用。
+// 功能：实现 selectPlaylist：查询、读取或获取所需数据；调用 media_library::MediaLibDBImpl::selectPlaylist、operator_new、iAP2PlaylistGroupImpl::iAP2PlaylistGroupImpl、db_playlist_select，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：selectPlaylist
 // 地址：0x1a07c
 // 组件：libmedialibrary.so.2.20.4

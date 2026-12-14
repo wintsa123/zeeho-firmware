@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_hwreg、printk 的调用。
+// 功能：实现 rtw_set_lps_lclk：设置、写入或发送数据；调用 rtw_hal_get_hwreg、printk、rtw_hal_set_hwreg、_rtw_get_current_time、rtw_mdelay_os，使用字符串 "%s%sRTW: %s: read rpwm=%02x "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_set_lps_lclk
 // 地址：0x43044
 // 组件：8733bs.ko

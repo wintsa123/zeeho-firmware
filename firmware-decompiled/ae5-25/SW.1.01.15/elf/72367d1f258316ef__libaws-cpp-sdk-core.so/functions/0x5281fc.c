@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_init_crypto 的调用。
+// 功能：s2n 密码套件表初始化；入参 无显式参数，主要调用 OPENSSL_init_crypto、FUN_004b7928、FUN_005174b4、FUN_004f3c00，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005281fc
 // 地址：0x5281fc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、mmap64 的调用。
+// 功能：devmem_main：打开 /dev/mem，映射一页物理地址，按 param_3 决定写入或读取 32 位寄存器并打印寄存器值，最后 munmap/close。
 // 名称：devmem_main
 // 地址：0x8a294
 // 组件：libsetupviews.so.1.0.0

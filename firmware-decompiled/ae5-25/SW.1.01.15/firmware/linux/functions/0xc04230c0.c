@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_proc_dointvec 的调用。
+// 功能：coredump 相关的 int 上下界 sysctl 处理：与 proc_dointvec_minmax 相同的 minmax 转换实现。
 // 名称：proc_dointvec_minmax_coredump
 // 地址：0xc04230c0
 // 组件：Linux

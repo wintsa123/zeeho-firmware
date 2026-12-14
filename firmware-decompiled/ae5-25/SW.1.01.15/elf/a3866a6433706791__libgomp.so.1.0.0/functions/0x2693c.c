@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、omp_get_ancestor_thread_num 的调用。
+// 功能：实现 omp_get_ancestor_thread_num_8_：查询、读取或获取所需数据；调用 SBORROW4、omp_get_ancestor_thread_num，根据条件分支处理。
 // 名称：omp_get_ancestor_thread_num_8_
 // 地址：0x2693c
 // 组件：libgomp.so.1.0.0

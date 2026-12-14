@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的复制路径（usb_copy_descriptors），调用 __kmalloc。
+// 功能：复制一组以 NULL 结尾的 USB 描述符到连续内存：统计总长度，一次分配并把副本指针表与描述符数据装入。
 // 名称：usb_copy_descriptors
 // 地址：0xc05cea54
 // 组件：Linux

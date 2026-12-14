@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a1bfa、FUN_00394b8c。
+// 功能：调用器：取上下文指针并调用 394b8c，用其 Outcome 错误与重试策略执行 ShouldRetry 判定。
 // 名称：FUN_003a01d8
 // 地址：0x3a01d8
 // 组件：libaws-cpp-sdk-core.so

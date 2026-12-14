@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 功能：把 ThreadLocalValueHolderBase* 用 typeid 校验后向下转换为 ThreadLocal<TestPartResultReporterInterface*>::ValueHolder*，失败记录 GTest 日志。
 // 名称：CheckedDowncastToActualType<testing::internal::ThreadLocal<testing::TestPartResultReporterInterface*>::ValueHolder,testing::internal::ThreadLocalValueHolderBase>
 // 地址：0xce27c
 // 组件：libtesting-resources.so

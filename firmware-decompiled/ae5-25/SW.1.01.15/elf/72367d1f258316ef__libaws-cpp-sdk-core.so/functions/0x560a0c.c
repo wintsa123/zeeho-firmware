@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s_get_time_struct 的调用。
+// 功能：以纪元毫秒初始化日期时间对象：把毫秒拆成秒和毫秒余数，填入秒与毫秒字段，并用 gmtime 生成 UTC 及本地分解时间缓存。
 // 名称：aws_date_time_init_epoch_millis
 // 地址：0x560a0c
 // 组件：libaws-cpp-sdk-core.so

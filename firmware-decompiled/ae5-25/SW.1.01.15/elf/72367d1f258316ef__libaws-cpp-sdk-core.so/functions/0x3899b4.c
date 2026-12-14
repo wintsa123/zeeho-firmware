@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Write、PushDeclaration 的调用。
+// 功能：按给定标志输出 XML 声明（含版本/编码）与 BOM 前缀，或直接输出 BOM。
 // 名称：PushHeader
 // 地址：0x3899b4
 // 组件：libaws-cpp-sdk-core.so

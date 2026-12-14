@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListIterate 的调用。
+// 功能：实现 csrTmBlueCoreActivate：处理相关业务逻辑；调用 FUN_002971a4、CsrCmnListIterate，操作全局量 LAB_00297198_1，读写参数对象字段。
 // 名称：csrTmBlueCoreActivate
 // 地址：0x297308
 // 组件：libGbtsTask.so

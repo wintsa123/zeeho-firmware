@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toDateTime 的调用。
+// 功能：实现 minimumDateTime：处理相关业务逻辑；调用 QDateTimeEdit::minimumDateTime、QVariant::toDateTime，返回处理结果。
 // 名称：minimumDateTime
 // 地址：0x418cef92
 // 组件：libQt5Widgets.so.5.3.2

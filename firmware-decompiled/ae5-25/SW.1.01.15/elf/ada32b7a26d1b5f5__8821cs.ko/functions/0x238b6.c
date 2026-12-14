@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_filter_suppport_rateie、rtw_get_ie 的调用。
+// 功能：实现 rtw_update_rate_bymode：设置、写入或发送数据；调用 rtw_filter_suppport_rateie、rtw_get_ie、rtw_ies_remove_ie、rtw_set_supported_rate，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_update_rate_bymode
 // 地址：0x238b6
 // 组件：8821cs.ko

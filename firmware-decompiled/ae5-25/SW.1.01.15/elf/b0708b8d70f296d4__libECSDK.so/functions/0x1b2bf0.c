@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_tolower_loc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a0fd8、__ctype_tolower_loc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_001b2bf0
 // 地址：0x1b2bf0
 // 组件：libECSDK.so

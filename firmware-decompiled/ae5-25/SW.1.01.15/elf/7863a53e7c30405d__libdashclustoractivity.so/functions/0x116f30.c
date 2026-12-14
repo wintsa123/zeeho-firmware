@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Menu::ChangeLanguage：输出调试日志，把语言名字符串交给 Translator::ChangeLanguage 执行翻译切换，随后发出 signal_ChangeLanguage 信号。
 // 名称：ChangeLanguage
 // 地址：0x116f30
 // 组件：libdashclustoractivity.so

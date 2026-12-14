@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_mpt_SwitchRfSetting、rtw_hal_set_chnl_bw 的调用。
+// 功能：实现 hal_mpt_SetChannel：设置、写入或发送数据；调用 hal_mpt_SwitchRfSetting、rtw_hal_set_chnl_bw、hal_mpt_CCKTxPowerAdjust、rtw_btcoex_wifionly_scan_notify，根据条件分支处理，读写参数对象字段。
 // 名称：hal_mpt_SetChannel
 // 地址：0xaaa1c
 // 组件：8733bs.ko

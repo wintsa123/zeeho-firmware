@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThread::QThread、QMutex::QMutex 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QThread::QThread、QMutex::QMutex、FUN_4157852c、sigaction，操作全局量 PTR_LAB_415784c6_1_41787618、DAT_4178d700，读写参数对象字段，返回处理结果。
 // 名称：FUN_41579480
 // 地址：0x41579480
 // 组件：libQt5Core.so.5.3.2

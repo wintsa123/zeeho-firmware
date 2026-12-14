@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的准备路径（usb_os_desc_prepare_interf_dir），调用 kmem_cache_alloc、config_group_init_type_name、config_item_set_name。
+// 功能：为函数接口建立 configfs 的 os_desc 子目录：分配 config_group，命名 os_desc 并挂入接口的 OS 描述符组链表，逐个初始化接口的 extended property 子项。
 // 名称：usb_os_desc_prepare_interf_dir
 // 地址：0xc05d1764
 // 组件：Linux

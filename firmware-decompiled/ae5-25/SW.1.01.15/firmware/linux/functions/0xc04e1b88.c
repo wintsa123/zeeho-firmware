@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_bad_inode、fuse_get_req 的调用。
+// 功能：FUSE 目录读取：构造 READDIR/READDIRPLUS 请求并从守护进程读回目录项缓冲，解析条目、按 nodeid 查找或创建 inode、实例化 dentry 并更新属性与超时，处理白名单 forget，最后把目录项填入用户缓冲并维护文件位置。
 // 名称：fuse_readdir
 // 地址：0xc04e1b88
 // 组件：Linux

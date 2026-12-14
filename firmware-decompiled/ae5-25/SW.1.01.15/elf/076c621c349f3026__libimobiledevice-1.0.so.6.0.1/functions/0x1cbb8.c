@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 instproxy_remove_archive：清理、释放相关资源或注销对象；调用 plist_new_dict、plist_new_string、plist_dict_set_item、plist_copy、FUN_0001c648，使用字符串 "RemoveArchive"，根据条件分支处理。
 // 名称：instproxy_remove_archive
 // 地址：0x1cbb8
 // 组件：libimobiledevice-1.0.so.6.0.1

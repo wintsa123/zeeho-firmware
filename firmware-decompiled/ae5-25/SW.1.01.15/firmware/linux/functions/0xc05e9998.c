@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的注销路径（rtc_device_unregister），调用 mutex_lock、rtc_dev_del_device、rtc_proc_del_device。
+// 功能：注销 RTC 设备：获取 ops 互斥锁，移除 RTC 字符设备节点与 proc 节点，调用 device_del 后释放设备引用。
 // 名称：rtc_device_unregister
 // 地址：0xc05e9998
 // 组件：Linux

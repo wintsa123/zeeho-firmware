@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 _IO_list_unlock：执行同步、等待或加解锁操作；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_41d88d10，操作全局量 DAT_41e62b30、DAT_41e62b2c，根据条件分支处理，包含循环遍历。
 // 名称：_IO_list_unlock
 // 地址：0x41dc2740
 // 组件：libc-2.30.so

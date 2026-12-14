@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCreateURI、xmlFreeURI 的调用。
+// 功能：实现 xmlURIEscape：处理相关业务逻辑；调用 xmlCreateURI、FUN_0004aeac、xmlFreeURI、xmlURIEscapeStr、__xmlGenericError，使用字符串 "/?;:@"，并访问全局量 DAT_000a9e53，根据条件分支处理。
 // 名称：xmlURIEscape
 // 地址：0x4b38c
 // 组件：libxml2.so.2.7.8

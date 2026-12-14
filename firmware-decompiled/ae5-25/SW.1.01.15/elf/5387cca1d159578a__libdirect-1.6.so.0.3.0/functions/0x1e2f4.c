@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_futex、direct_messages_derror 的调用。
+// 功能：实现 direct_futex_wait：执行同步、等待或加解锁操作；调用 direct_futex、direct_messages_derror、FUTEX_WAIT，使用字符串 "Direct/Futex: FUTEX_WAIT (%p, %d) failed! "，并访问全局量 LAB_0001e354，根据条件分支处理。
 // 名称：direct_futex_wait
 // 地址：0x1e2f4
 // 组件：libdirect-1.6.so.0.3.0

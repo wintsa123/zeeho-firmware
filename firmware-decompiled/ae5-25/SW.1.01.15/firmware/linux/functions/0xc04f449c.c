@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_resize_file、yaffs_free_raw_tnode 的调用。
+// 功能：把对象转换为另一种类型：按原类型释放资源（文件截断并释放 tnode、符号链接释放别名字符串、目录把子对象移入 lost+found、硬链接摘链），清零 obj+0x68 的 32 字节区并重建类型相关链表头，写入新类型。
 // 名称：yaffs_retype_obj
 // 地址：0xc04f449c
 // 组件：Linux

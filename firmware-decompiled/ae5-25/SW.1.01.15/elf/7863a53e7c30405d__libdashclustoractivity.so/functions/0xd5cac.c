@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slots_FestivalEggsfinish、QMessageLogger::debug 的调用。
+// 功能：platformtheme::slots_FestivalEggsTimeout：节日彩蛋超时槽，调用 slots_FestivalEggsfinish(this) 结束彩蛋流程并输出调试日志。
 // 名称：slots_FestivalEggsTimeout
 // 地址：0xd5cac
 // 组件：libdashclustoractivity.so

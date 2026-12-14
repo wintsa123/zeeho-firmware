@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00015e20、FUN_00015f04。
+// 功能：实现 staIgnoreNetwork：处理相关业务逻辑；调用 spnetwork::SPWifiManagerImpl::staIgnoreNetwork、FUN_00015e20、FUN_00015f04，使用字符串 "SPWifiManagerImpl"，返回处理结果。
 // 名称：staIgnoreNetwork
 // 地址：0x162c8
 // 组件：libspwifi_manager.so.1.11.3

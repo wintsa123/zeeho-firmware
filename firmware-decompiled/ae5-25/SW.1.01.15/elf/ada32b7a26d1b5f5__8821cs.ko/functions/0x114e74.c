@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_sigaction、printk 的调用。
+// 功能：实现 mp_xmit_packet_thread：处理相关业务逻辑；调用 kernel_sigaction、printk、rtw_alloc_xmitframe、rtw_alloc_xmitbuf、rtw_free_xmitframe，使用字符串 "%s%sRTW: %s:pkTx Start "，并访问全局量 LAB_00114eec，根据条件分支处理。
 // 名称：mp_xmit_packet_thread
 // 地址：0x114e74
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count 的调用。
+// 功能：建立手机连接：以 this+8、this+0xc 为构造参数创建 CmdSocketClient 的 shared_ptr 存入成员，并调用虚表 +0x38 槽的启动连接方法。
 // 名称：connectPhone
 // 地址：0x4fbe4
 // 组件：libapis.so.1.0.0

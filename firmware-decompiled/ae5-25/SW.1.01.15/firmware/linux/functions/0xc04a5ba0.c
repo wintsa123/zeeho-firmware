@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_kern_mount_part_0 的调用。
+// 功能：kern_mount_data：以内核方式挂载指定文件系统类型（通常传 type->name 与 data，flags 为 0），返回 vfsmount 或错误指针；供内建伪文件系统初始化使用。
 // 名称：kern_mount_data
 // 地址：0xc04a5ba0
 // 组件：Linux

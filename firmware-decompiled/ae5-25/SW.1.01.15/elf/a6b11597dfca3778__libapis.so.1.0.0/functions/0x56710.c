@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiStaInfo、QListData::dispose 的调用。
+// 功能：销毁 WifiStaInfo 指针列表：从尾到头对每个非空指针调用 WifiStaInfo 析构再 operator delete，最后释放 QListData 共享块。
 // 名称：FUN_00056710
 // 地址：0x56710
 // 组件：libapis.so.1.0.0

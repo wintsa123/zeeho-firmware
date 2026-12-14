@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 open、__errno_location、errno2result、direct_messages_perror、__fxstat，使用字符串 "Font/DGIFF: Failure during open() of \'%s\'! "，并访问全局量 LAB_00010d26，根据条件分支处理。
 // 名称：FUN_00010c94
 // 地址：0x10c94
 // 组件：libidirectfbfont_dgiff.so

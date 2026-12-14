@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_test_flags 的调用。
+// 功能：实现 BIO_get_retry_BIO：查询、读取或获取所需数据；调用 BIO_test_flags，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：BIO_get_retry_BIO
 // 地址：0x1b66b0
 // 组件：libECSDK.so

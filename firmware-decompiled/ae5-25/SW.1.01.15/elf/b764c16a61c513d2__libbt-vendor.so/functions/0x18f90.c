@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RtbQueueIsEmpty、RtbRemoveNode 的调用。
+// 功能：实现 RtbDequeueHead：处理相关业务逻辑；调用 pthread_mutex_lock、RtbQueueIsEmpty、RtbRemoveNode、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：RtbDequeueHead
 // 地址：0x18f90
 // 组件：libbt-vendor.so

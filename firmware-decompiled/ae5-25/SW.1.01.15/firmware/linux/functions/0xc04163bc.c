@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dlGetFlags 的调用。
+// 功能：chunkmem mmap 回调：在池表中定位映射地址，读取分配标志并设置 VMA 权限后调用 remap_pfn_range
 // 名称：chunkmem_mmap
 // 地址：0xc04163bc
 // 组件：Linux

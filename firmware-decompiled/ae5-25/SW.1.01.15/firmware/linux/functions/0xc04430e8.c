@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、raise_softirq 的调用。
+// 功能：报告 RCU-sched 静默态：更新 per-CPU qs 状态并触发 RCU 软中断
 // 名称：rcu_sched_qs
 // 地址：0xc04430e8
 // 组件：Linux

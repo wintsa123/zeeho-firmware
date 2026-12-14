@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy 的调用。
+// 功能：实现 CsrBtCmSmLeSecurityReq_struct：处理相关业务逻辑；调用 CsrPmemAlloc、tbdaddr_copy、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmSmLeSecurityReq_struct
 // 地址：0x1b05d8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addError、memcpy 的调用。
+// 功能：实现 decodeDouble：解析输入并执行相应处理流程；调用 Json::OurReader::decodeDouble、FUN_001722a0、addError、memcpy、localeconv，使用字符串 "Unable to parse token length"，根据条件分支处理，包含循环遍历。
 // 名称：decodeDouble
 // 地址：0x175ed0
 // 组件：libECSDK.so

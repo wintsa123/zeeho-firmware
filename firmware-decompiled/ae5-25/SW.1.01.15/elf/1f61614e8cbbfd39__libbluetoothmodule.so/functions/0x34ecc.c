@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DeviceListBluetooth connectdevice 中可见建立信号连接。
+// 功能：连接蓝牙设备：检查服务启用，把 6 字节设备地址写入 this+0xc 附近；若当前无其他已连接 profile，则连接状态变化信号到 btTryConnectDeviceSlot 槽并断开其他 profile，否则直接尝试连接。
 // 名称：connectdevice
 // 地址：0x34ecc
 // 组件：libbluetoothmodule.so

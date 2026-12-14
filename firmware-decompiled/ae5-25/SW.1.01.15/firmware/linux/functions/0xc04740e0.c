@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 vma 是否是当前任务栈的 vma。
 // 名称：vma_is_stack_for_current
 // 地址：0xc04740e0
 // 组件：Linux

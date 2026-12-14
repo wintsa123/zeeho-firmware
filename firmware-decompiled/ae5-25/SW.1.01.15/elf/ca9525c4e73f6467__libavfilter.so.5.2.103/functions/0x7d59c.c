@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、LZCOUNT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、LZCOUNT、SBORROW4、SCARRY4，操作全局量 LAB_0007d3a8、LAB_0007d420，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0007d59c
 // 地址：0x7d59c
 // 组件：libavfilter.so.5.2.103

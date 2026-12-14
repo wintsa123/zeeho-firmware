@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrncasecmp、fopen64 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlStrncasecmp、FUN_00050520、fopen64、__xmlIOErr，使用字符串 "file://localhost/"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00050e1c
 // 地址：0x50e1c
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::type、QTransform::mapRect 的调用。
+// 功能：实现 clip：处理相关业务逻辑；调用 QRasterPaintEngine::clip、FUN_41b7defe、FUN_41b7ff1e、QTransform::type、QTransform::mapRect，根据条件分支处理，返回处理结果。
 // 名称：clip
 // 地址：0x41b81c98
 // 组件：libQt5Gui.so.5.3.2

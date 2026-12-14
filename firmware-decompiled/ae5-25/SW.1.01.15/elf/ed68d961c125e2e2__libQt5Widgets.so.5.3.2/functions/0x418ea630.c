@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAction::menu、QWidget::update 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAction::menu、FUN_4186e0fe、FUN_418ec818、FUN_418e91d0、QWidget::update，操作全局量 LAB_418ea65a、LAB_418ea748，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_418ea630
 // 地址：0x418ea630
 // 组件：libQt5Widgets.so.5.3.2

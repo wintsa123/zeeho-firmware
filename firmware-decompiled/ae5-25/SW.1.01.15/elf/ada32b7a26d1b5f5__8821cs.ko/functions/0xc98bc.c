@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pwr_seq_parser_88xx、init_adapter_dynamic_param_88xx 的调用。
+// 功能：实现 mac_pwr_switch_sdio_8821c：处理相关业务逻辑；调用 pwr_seq_parser_88xx、init_adapter_dynamic_param_88xx，使用字符串 "[TRACE]halmac_mac_power_switch_88xx_sdio pwr "，并访问全局量 LAB_000c9a02，根据条件分支处理。
 // 名称：mac_pwr_switch_sdio_8821c
 // 地址：0xc98bc
 // 组件：8821cs.ko

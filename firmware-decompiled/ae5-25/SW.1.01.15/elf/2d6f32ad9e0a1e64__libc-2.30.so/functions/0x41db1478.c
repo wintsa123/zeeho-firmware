@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、FUN_41db3100、strchrnul、ExclusiveAccess、hasExclusiveAccess，使用字符串 "*** %n in writable segment detected *** "，并访问全局量 DAT_41e6467c，按多分支选择处理路径。
 // 名称：FUN_41db1478
 // 地址：0x41db1478
 // 组件：libc-2.30.so

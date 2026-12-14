@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_local_out、__local_bh_enable_ip 的调用。
+// 功能：发送已组装好的 IPv4 skb：调用 ip_local_out，若失败则释放 skb 并返回错误。
 // 名称：ip_send_skb
 // 地址：0xc0657390
 // 组件：Linux

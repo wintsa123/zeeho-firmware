@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、std::_Rb_tree_decrement 的调用。
+// 功能：实现 InsertIfNotPresent<std::map<std::pair<std::__cxx11::string,int>,google::protobuf::FileDescriptorP…：设置、写入或发送数据；调用 std::__cxx11::string::_M_construct<char*>、memcmp、std::_Rb_tree_decrement、operator_new、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_000801e6、L…
 // 名称：InsertIfNotPresent<std::map<std::pair<std::__cxx11::string,int>,google::protobuf::FileDescriptorProto_const*,std::less<std::pair<std::__cxx11::string,int>>,std::allocator<std::pair<std::pair<std::__cxx11::string,int>const,google::protobuf::FileDescriptorProto_const*>>>,std::pair<std::__cxx11::string,int>,google::protobuf::FileDescriptorProto_const*>
 // 地址：0x8014c
 // 组件：libprotobuf.so.8.0.0

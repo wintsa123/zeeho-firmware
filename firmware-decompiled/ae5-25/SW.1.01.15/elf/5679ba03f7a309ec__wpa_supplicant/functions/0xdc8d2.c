@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put_flag、nla_put_u16 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000dc8b0、FUN_000dc892、nla_put_flag、nla_put_u16、FUN_000db4ea，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000dc8d2
 // 地址：0xdc8d2
 // 组件：wpa_supplicant

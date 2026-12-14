@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::QPainterPath、QPainterPath::addPolygon 的调用。
+// 功能：实现 subtracted：处理相关业务逻辑；调用 QPolygonF::subtracted、QPainterPath::QPainterPath、QPainterPath::addPolygon、QPainterPath::subtracted、QMatrix::QMatrix，返回处理结果。
 // 名称：subtracted
 // 地址：0x41b99d2a
 // 组件：libQt5Gui.so.5.3.2

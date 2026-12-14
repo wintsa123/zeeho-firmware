@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime 的调用。
+// 功能：读取 CLOCK_MONOTONIC_RAW（时钟 id=7）时间到 timespec；失败时把 tv_sec/tv_nsec 置为 -1。
 // 名称：FUN_0006386e
 // 地址：0x6386e
 // 组件：libcfeasyconnect.so

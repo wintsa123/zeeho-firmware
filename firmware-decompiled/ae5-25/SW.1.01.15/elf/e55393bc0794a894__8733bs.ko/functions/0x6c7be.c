@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、sdio_writeb 的调用。
+// 功能：实现 _sd_write：设置、写入或发送数据；调用 ATOMIC_READ、sdio_writeb、printk、sdio_memcpy_toio、FAIL，使用字符串 "%s%sRTW: ERROR %s: FAIL!(%d) addr=0x%05x val=…"，根据条件分支处理，包含循环遍历。
 // 名称：_sd_write
 // 地址：0x6c7be
 // 组件：8733bs.ko

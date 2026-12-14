@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_lengthIndicator、QRinput_estimateBitsMode8 的调用。
+// 功能：动态分段：把连续 8bit 数据段与其中可转为数字/字母数字的子串按估算位长做贪心切分，择优追加为对应模式的段，返回消耗字节数。
 // 名称：FUN_0017c040
 // 地址：0x17c040
 // 组件：libdashclustoractivity.so

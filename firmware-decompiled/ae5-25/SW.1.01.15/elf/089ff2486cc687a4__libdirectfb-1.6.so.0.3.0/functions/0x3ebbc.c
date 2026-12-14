@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_get_window、Core_GetIdentity 的调用。
+// 功能：实现 CreateWindow：初始化、分配或创建对象并建立所需关联；调用 DirectFB::ILayerContext_Real::CreateWindow、dfb_core_get_window、Core_GetIdentity、fusion_ref_down、dfb_layer_context_create_window，操作全局量 LAB_0003ebce、LAB_0003ec46，根据条件分支处理，读写参数对象字段。
 // 名称：CreateWindow
 // 地址：0x3ebbc
 // 组件：libdirectfb-1.6.so.0.3.0

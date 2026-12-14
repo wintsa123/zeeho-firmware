@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、software_udf 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41e2f064、CARRY4、software_udf、FUN_41da15b8、FUN_41da2dd0，操作全局量 LAB_41da1e94、LAB_41da1efa，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41da1af4
 // 地址：0x41da1af4
 // 组件：libc-2.30.so

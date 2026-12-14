@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMouseEvent::QMouseEvent、QMouseEvent 的调用。
+// 功能：实现 storeMouseEvent：设置、写入或发送数据；调用 QGraphicsViewPrivate::storeMouseEvent、QMouseEvent::QMouseEvent、QMouseEvent::~QMouseEvent，读写参数对象字段，返回处理结果。
 // 名称：storeMouseEvent
 // 地址：0x4197a8d0
 // 组件：libQt5Widgets.so.5.3.2

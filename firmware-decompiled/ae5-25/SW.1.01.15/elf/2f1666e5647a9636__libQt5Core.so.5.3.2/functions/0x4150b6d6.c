@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::constData 的调用。
+// 功能：实现 weakPointerFromVariant_internal：处理相关业务逻辑；调用 QtSharedPointer::weakPointerFromVariant_internal、QVariant::constData、FUN_414d7b82，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：weakPointerFromVariant_internal
 // 地址：0x4150b6d6
 // 组件：libQt5Core.so.5.3.2

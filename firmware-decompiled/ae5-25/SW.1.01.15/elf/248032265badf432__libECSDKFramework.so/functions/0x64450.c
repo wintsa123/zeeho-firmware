@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc 的调用。
+// 功能：ECVariant::Content<ECMirrorConfig>::clone 克隆函数，深拷贝镜像配置对象。
 // 名称：clone
 // 地址：0x64450
 // 组件：libECSDKFramework.so

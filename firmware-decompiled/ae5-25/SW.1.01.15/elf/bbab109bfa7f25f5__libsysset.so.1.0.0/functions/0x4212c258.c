@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QList<QString> 共享数据的析构函数：按 QListData 的 begin/end 下标从后向前析构每个 QString 元素，然后 QListData::dispose 释放列表数据块；供 0x4212c39c 在旧数据引用归零时调用。
 // 名称：FUN_4212c258
 // 地址：0x4212c258
 // 组件：libsysset.so.1.0.0

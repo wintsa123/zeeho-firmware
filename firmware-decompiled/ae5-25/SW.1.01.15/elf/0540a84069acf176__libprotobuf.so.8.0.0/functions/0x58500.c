@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit 的调用。
+// 功能：实现 ParseFieldWithExtensionInfo：解析输入并执行相应处理流程；调用 google::protobuf::internal::ExtensionSet::ParseFieldWithExtensionInfo、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit、io::CodedInputStream::BytesUntilLimit、io::CodedInputStream::Read…
 // 名称：ParseFieldWithExtensionInfo
 // 地址：0x58500
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule、printk 的调用。
+// 功能：指定 jiffies 超时睡眠(schedule_timeout)：timeout==MAX_SCHEDULE_TIMEOUT(0x7fffffff) 时直接 schedule() 并返回 MAX；timeout<0 时 printk 告警并 dump_stack 后置0；否则禁用中断并在栈上初始化 timer_list，按 timer slack 调整到期时间(__internal_add_timer/trigger_dyntick_cpu 加入定时轮)，然后 schedule()；若定时器已触发则 del_timer 摘除，返回剩余 jiffies(非负)。
 // 名称：schedule_timeout
 // 地址：0xc06ce748
 // 组件：Linux

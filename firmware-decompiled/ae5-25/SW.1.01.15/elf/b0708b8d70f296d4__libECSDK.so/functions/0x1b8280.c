@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_get_state、CRYPTO_free 的调用。
+// 功能：实现 ERR_clear_error：清理、释放相关资源或注销对象；调用 ERR_get_state、CRYPTO_free，根据条件分支处理。
 // 名称：ERR_clear_error
 // 地址：0x1b8280
 // 组件：libECSDK.so

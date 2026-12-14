@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_mi_check_fwstate 的调用。
+// 功能：实现 rtw_phydm_watchdog：处理相关业务逻辑；调用 printk、rtw_mi_check_fwstate、rtw_mi_check_status、odm_cmn_info_update、rtw_btcoex_IsBtDisabled，使用字符串 "%s%sRTW: %s skip due to hw_init_completed == …"，并访问全局量 LAB_000a6276，根据条件分支处理。
 // 名称：rtw_phydm_watchdog
 // 地址：0xa6138
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_retune_hold、warn_slowpath_null 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 mmc_retune_hold、warn_slowpath_null、software_udf、FUN_00010404，使用字符串 "drivers/mmc/core/core.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000104a8
 // 地址：0x104a8
 // 组件：mmc_core.ko

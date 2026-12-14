@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：将模块 notes 属性中保存的二进制内容通过 mmiocpy 复制到读取缓冲区，返回复制的字节数。
 // 名称：module_notes_read
 // 地址：0xc04528fc
 // 组件：Linux

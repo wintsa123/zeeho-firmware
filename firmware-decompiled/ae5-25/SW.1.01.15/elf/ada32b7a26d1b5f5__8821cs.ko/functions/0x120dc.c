@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ssmps_wk_hdl、dbg_rtw_zmalloc 的调用。
+// 功能：实现 rtw_ssmps_wk_cmd：处理相关业务逻辑；调用 rtw_ssmps_wk_hdl、dbg_rtw_zmalloc、dbg_rtw_mfree、_rtw_init_listhead、rtw_enqueue_cmd，使用字符串 "rtw_ssmps_wk_cmd"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ssmps_wk_cmd
 // 地址：0x120dc
 // 组件：8821cs.ko

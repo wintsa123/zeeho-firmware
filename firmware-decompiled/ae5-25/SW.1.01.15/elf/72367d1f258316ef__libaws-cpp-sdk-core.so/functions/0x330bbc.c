@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、Http::CreateHttpRequest 的调用。
+// 功能：构造带 SSO 访问令牌的 GetRoleCredentials 请求，发送并解析 JSON 响应得到角色凭据与过期时间
 // 名称：GetSSOCredentials
 // 地址：0x330bbc
 // 组件：libaws-cpp-sdk-core.so

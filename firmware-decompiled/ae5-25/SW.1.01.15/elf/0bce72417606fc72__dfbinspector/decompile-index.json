@@ -9,7 +9,7 @@
     "external": 24,
     "entries": 59,
     "functions": 35,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -250,9 +250,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109e0.c",
-      "sha256": "32d24a9ba0bab7b3acca2a215999b8b1520369356ac4666b227fce0c7a48f3e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa2c2d9e850e3c82814102ac603b1113c458eab968ed2e0db23d94e7addd2e91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、DirectFBInit、strcmp、direct_messages_error、DirectFBCreate；使用字符串 \"-d\"；根据条件分支处理"
     },
     {
       "address": "0x10ad8",
@@ -278,9 +279,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b30.c",
-      "sha256": "0f15aca5964c2fbfc6ddb5d4be6dc0b8324ed0694a5dfdb9acce0ad19925b3c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21546868cd7bfd501dcd375ca03503552ba3b58f5310509f229cee0290760ed0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __monstartup、__cxa_atexit；操作全局量 DAT_0002208c、DAT_000110c0；根据条件分支处理"
     },
     {
       "address": "0x10b70",
@@ -288,9 +290,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x10b70.c",
-      "sha256": "b81bb3a293326259d7f2cbe893d209d3490bc3b5e6ef514462417c738a5c0efd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f41d4217f0faacf1c330ba08ec5f8fdc991c1d9ef1853d98bafc8c84704d7cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__monstartup、__cxa_atexit；操作全局量 DAT_0002208c、DAT_000110c0；根据条件分支处理"
     },
     {
       "address": "0x10b94",
@@ -336,9 +339,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c00.c",
-      "sha256": "70bdefb71582c5f8aa94ee138c6573ed85eed7cba012c5f4797c32aa337b5791",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5cd3476b482a279f65b79b2ce877507fc4eb06a6e09b369a6534be4918ccb34a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、strlen、mkdir、__errno_location、direct_messages_perror；使用字符串 \"Inspector/Init: Could not create directory \\'…\"；并访问全局量 LAB_00010c70"
     },
     {
       "address": "0x1105c",
@@ -346,9 +350,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1105c.c",
-      "sha256": "88a29d82bccde5400f56fa9bb7ebdd9646b3a876f6de24105d63c74a43cba92a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99ad98fe2d3a79afbac59cee3c83be6e61f2a1139cf21ae3c4cce4584073c1f8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x110b8",

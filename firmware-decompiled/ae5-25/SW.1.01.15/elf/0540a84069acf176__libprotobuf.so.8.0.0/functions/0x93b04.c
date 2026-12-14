@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SerializeFieldWithCachedSizes、SerializeUnknownFields 的调用。
+// 功能：实现 SerializeWithCachedSizes：转换、编码或序列化数据；调用 google::protobuf::internal::WireFormat::SerializeWithCachedSizes、SerializeFieldWithCachedSizes、SerializeUnknownFields、SerializeUnknownMessageSetItems、LogMessage::LogMessage，使用字符串 "google/protobuf/wire_format.cc"，根据…
 // 名称：SerializeWithCachedSizes
 // 地址：0x93b04
 // 组件：libprotobuf.so.8.0.0

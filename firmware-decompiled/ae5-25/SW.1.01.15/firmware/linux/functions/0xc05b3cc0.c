@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SPI 总线的复位路径（spi_nand_reset），调用 wait_spi_idle。
+// 功能：复位 SPI NAND 设备：发送 RESET 命令、清除状态寄存器并等待控制器与设备空闲。
 // 名称：spi_nand_reset
 // 地址：0xc05b3cc0
 // 组件：Linux

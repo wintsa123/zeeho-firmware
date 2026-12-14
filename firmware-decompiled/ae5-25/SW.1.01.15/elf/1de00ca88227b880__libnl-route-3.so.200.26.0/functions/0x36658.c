@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、nla_parse_nested 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __errno_location、fprintf、nla_parse_nested、FUN_00036628、nla_get_u16，使用字符串 "DBG<3>%20s:%-4u %s: Parsing IPVLAN link info "，并访问全局量 DAT_000717fc，根据条件分支处理。
 // 名称：FUN_00036658
 // 地址：0x36658
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_find 的调用。
+// 功能：查找绑定到设备的 regmap：通过 devres_find 遍历设备资源匹配 regmap。
 // 名称：dev_get_regmap
 // 地址：0xc058c858
 // 组件：Linux

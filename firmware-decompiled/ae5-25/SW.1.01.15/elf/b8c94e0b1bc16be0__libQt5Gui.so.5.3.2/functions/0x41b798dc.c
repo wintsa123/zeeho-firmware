@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::endsWith、QString::chop 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41af9558、FUN_41ad6a76、QString::endsWith、FUN_41ad6ade、QString::chop，操作全局量 DAT_41bd180c、DAT_41bd182c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b798dc
 // 地址：0x41b798dc
 // 组件：libQt5Gui.so.5.3.2

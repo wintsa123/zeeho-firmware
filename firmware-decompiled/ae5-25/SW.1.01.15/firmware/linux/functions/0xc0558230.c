@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：把 flip buffer 数据交给线路规程：调用 ops->receive_buf2(flags) 或 receive_buf 回调，无回调时按 room 清理并返回处理字节数
 // 名称：tty_ldisc_receive_buf
 // 地址：0xc0558230
 // 组件：Linux

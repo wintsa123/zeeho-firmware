@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix::GetEnv、posix::FOpen 的调用。
+// 功能：当设置 GTEST_SHARD_STATUS_FILE 时创建或截断该状态文件，失败时输出致命错误并退出进程。
 // 名称：WriteToShardStatusFileIfNeeded
 // 地址：0xb5424
 // 组件：libtesting-resources.so

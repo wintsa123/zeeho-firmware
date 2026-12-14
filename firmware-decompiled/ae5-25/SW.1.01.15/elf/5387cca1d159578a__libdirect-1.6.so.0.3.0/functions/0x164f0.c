@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_strcmp、direct_realloc 的调用。
+// 功能：实现 direct_config_set：设置、写入或发送数据；调用 direct_strcmp、direct_realloc、direct_strdup、direct_messages_error、direct_free，使用字符串 "disable-module"，并访问全局量 LAB_000168b4，根据条件分支处理。
 // 名称：direct_config_set
 // 地址：0x164f0
 // 组件：libdirect-1.6.so.0.3.0

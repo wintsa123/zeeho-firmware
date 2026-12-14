@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mobilesync_receive、plist_array_get_item 的调用。
+// 功能：实现 mobilesync_remap_identifiers：处理相关业务逻辑；调用 mobilesync_receive、plist_array_get_item、plist_get_string_val、strcmp、free，使用字符串 "SDMessageCancelSession"，并访问全局量 LAB_0001e21a，根据条件分支处理。
 // 名称：mobilesync_remap_identifiers
 // 地址：0x1e1f0
 // 组件：libimobiledevice-1.0.so.6.0.0

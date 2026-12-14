@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_pin_fs、down_write 的调用。
+// 功能：对外登记 config_item 依赖：configfs_pin_fs 固定文件系统，写锁下调用 configfs_do_depend_item，失败时释放文件系统 pin。
 // 名称：configfs_depend_item
 // 地址：0xc04cff6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：把 s2n 错误码转换为 S2N_ERR_* 符号名
 // 名称：s2n_strerror_name
 // 地址：0x480150
 // 组件：libaws-cpp-sdk-core.so

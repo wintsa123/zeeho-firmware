@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBslFindIdIndex、CsrBtCmBnepModeChangeReq_struct 的调用。
+// 功能：实现 CsrBtBslXStateCmBnepExtendedDataIndHandler：处理相关业务逻辑；调用 block、CsrBtBslFindIdIndex、CsrBtCmBnepModeChangeReq_struct、CsrBtCmPutMessageDownstream、CsrSchedTimerCancel，操作全局量 DAT_002dc6c0、DAT_001b92d9，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtBslXStateCmBnepExtendedDataIndHandler
 // 地址：0x1ba0d4
 // 组件：libGbtsTask.so

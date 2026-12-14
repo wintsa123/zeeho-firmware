@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：删除指定 FIB nexthop 异常缓存（fnhe）：首次调用用 __do_once_start 与 get_random_bytes 初始化哈希随机种子，按目的地址在异常缓存哈希链中查找匹配 fnhe，调用 fnhe_flush_routes 清空缓存路由，并通过 call_rcu_sched 延迟释放该节点。
 // 名称：ip_del_fnhe
 // 地址：0xc064ff54
 // 组件：Linux

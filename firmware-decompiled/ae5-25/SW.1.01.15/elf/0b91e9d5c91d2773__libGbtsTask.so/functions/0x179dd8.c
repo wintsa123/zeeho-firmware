@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSetCurrentConnIndexFromInstId 的调用。
+// 功能：实现 CsrBtHfActivatedStateCmCancelAcceptConnectCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtHfSetCurrentConnIndexFromInstId、FUN_00179008、__stack_chk_fail，操作全局量 LAB_00179e2c、LAB_00179e62，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtHfActivatedStateCmCancelAcceptConnectCfmHandler
 // 地址：0x179dd8
 // 组件：libGbtsTask.so

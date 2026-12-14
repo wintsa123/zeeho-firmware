@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_is_open、av_freep 的调用。
+// 功能：实现 avcodec_close：清理、释放相关资源或注销对象；调用 avcodec_is_open、FUN_001027a8、FUN_002c1e58、av_freep、av_frame_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：avcodec_close
 // 地址：0x4c0ac
 // 组件：libavcodec.so.56.13.100

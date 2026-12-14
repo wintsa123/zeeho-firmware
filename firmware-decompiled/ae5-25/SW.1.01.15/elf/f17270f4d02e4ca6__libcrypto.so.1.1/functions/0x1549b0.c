@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS7_to_TS_TST_INFO、TS_TST_INFO_free 的调用。
+// 功能：实现 TS_RESP_verify_token：检查条件或比较数据并返回判断结果；调用 PKCS7_to_TS_TST_INFO、FUN_001545f4、TS_TST_INFO_free，根据条件分支处理，返回处理结果。
 // 名称：TS_RESP_verify_token
 // 地址：0x1549b0
 // 组件：libcrypto.so.1.1

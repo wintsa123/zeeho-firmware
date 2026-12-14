@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 curl_strnequal：处理相关业务逻辑；操作全局量 LAB_0004655a、DAT_0005ecb0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：curl_strnequal
 // 地址：0x464fc
 // 组件：libcurl.so

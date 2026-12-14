@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_put_decimal_ull 的调用。
+// 功能：输出单个 vmstat 统计项：名称与计数值。
 // 名称：vmstat_show
 // 地址：0xc04748ec
 // 组件：Linux

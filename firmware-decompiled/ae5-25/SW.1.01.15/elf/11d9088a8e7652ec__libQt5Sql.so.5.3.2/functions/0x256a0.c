@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord、QSqlError 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 free、FUN_00025ef8、QSqlRecord::~QSqlRecord、QSqlError::~QSqlError、QSqlQuery::~QSqlQuery，操作全局量 PTR_FUN_000256a0_1_0003c688，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000256a0
 // 地址：0x256a0
 // 组件：libQt5Sql.so.5.3.2

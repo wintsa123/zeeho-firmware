@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：取红黑树节点值的首字段作为键引用：经 _Select1st 返回 pair<const string,JsonView> 中的 string 成员。
 // 名称：_S_key
 // 地址：0x3eb73e
 // 组件：libaws-cpp-sdk-core.so

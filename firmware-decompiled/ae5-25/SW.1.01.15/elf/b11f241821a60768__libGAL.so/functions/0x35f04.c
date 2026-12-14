@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_GetEnv、dlopen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gcoOS_GetEnv、dlopen、strlen、malloc、free，使用字符串 "LD_LIBRARY_PATH"，并访问全局量 LAB_00035f9e，根据条件分支处理。
 // 名称：FUN_00035f04
 // 地址：0x35f04
 // 组件：libGAL.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBccmdPsKeyCommandBuild、CsrBccmdReq_struct 的调用。
+// 功能：实现 CsrBccmdReadPsValueReqSend：查询、读取或获取所需数据；调用 CsrBccmdPsKeyCommandBuild、CsrBccmdReq_struct、CsrSchedMessagePut。
 // 名称：CsrBccmdReadPsValueReqSend
 // 地址：0x296f90
 // 组件：libGbtsTask.so

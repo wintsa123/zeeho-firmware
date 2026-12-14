@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：_Rb_tree<string, DocumentView>::_S_key：从节点值区取出 pair 首字段，返回 const string 键引用。
 // 名称：_S_key
 // 地址：0x348692
 // 组件：libaws-cpp-sdk-core.so

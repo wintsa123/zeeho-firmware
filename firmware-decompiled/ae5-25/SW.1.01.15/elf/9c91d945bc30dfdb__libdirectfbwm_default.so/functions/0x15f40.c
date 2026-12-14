@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、dfb_layer_region_get_configuration 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 direct_messages_bug、dfb_layer_region_get_configuration、dfb_wm_dispatch_WindowAdd、dfb_wm_dispatch_WindowRestack、fusion_vector_insert，使用字符串 "get_priority"，并访问全局量 DAT_00016f54，根据条件分支处理。
 // 名称：FUN_00015f40
 // 地址：0x15f40
 // 组件：libdirectfbwm_default.so

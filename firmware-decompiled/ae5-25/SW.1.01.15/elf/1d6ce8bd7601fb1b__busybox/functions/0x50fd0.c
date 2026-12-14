@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar2 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00094e7c、FUN_00094fe4、FUN_0004fec8、FUN_000974ac、FUN_00050d7c，使用字符串 "syntax error: unterminated %s"，并访问全局量 DAT_000d9a80，按多分支选择处理路径。
 // 名称：FUN_00050fd0
 // 地址：0x50fd0
 // 组件：busybox

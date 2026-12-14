@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BT936 模块收尾：若控制对象存在且响应线程仍在运行则停止 AT 响应。
 // 名称：final
 // 地址：0x171d8
 // 组件：libbt936module.so

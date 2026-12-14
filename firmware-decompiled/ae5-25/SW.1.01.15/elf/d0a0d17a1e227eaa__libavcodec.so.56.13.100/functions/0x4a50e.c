@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_freep、av_frame_unref 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004a4d8、av_freep、av_frame_unref、FUN_00034d64，操作全局量 DAT_00089778、DAT_0008977c，读写参数对象字段，返回处理结果。
 // 名称：FUN_0004a50e
 // 地址：0x4a50e
 // 组件：libavcodec.so.56.13.100

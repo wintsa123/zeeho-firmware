@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 GetNameForObjectLockRetentionMode[abi:cxx11]：执行同步、等待或加解锁操作；调用 Aws::S3::Model::ObjectLockRetentionModeMapper::GetNameForObjectLockRetentionMode_abi_cxx11_、allocator、std::__cxx11::string::string、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowCo…
 // 名称：GetNameForObjectLockRetentionMode[abi:cxx11]
 // 地址：0x205db0
 // 组件：libaws-cpp-sdk-s3.so

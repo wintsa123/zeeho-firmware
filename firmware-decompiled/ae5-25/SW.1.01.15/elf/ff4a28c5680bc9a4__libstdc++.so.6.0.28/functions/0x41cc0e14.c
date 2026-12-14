@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::wstring::_M_construct<wchar_t*>、std::__facet_shims::__money_put<wchar_t>，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41cc0e14
 // 地址：0x41cc0e14
 // 组件：libstdc++.so.6.0.28

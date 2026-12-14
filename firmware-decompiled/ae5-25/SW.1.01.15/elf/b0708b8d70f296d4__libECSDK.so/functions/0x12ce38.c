@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Reader::Reader、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 decryptLicense：处理相关业务逻辑；调用 CarbitECSDK::LicenseManager::decryptLicense、Json::Reader::Reader、FUN_0012b050、__gnu_cxx::__to_xstring<std::__cxx11::string,char>、std::__cxx11::string::_M_replace，使用字符串 "carbit_license_"，并访问全局量 DAT_00000010，根据条件分支处理。
 // 名称：decryptLicense
 // 地址：0x12ce38
 // 组件：libECSDK.so

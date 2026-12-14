@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：AWSEndpoint 的 SetURI 实现：按给定 URI 设置 AWSEndpoint 的协议、主机、路径和查询信息。
 // 名称：SetURI
 // 地址：0x3836c2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_put 的调用。
+// 功能：在skb中构造MLD报文的IPv6首部：skb_put扩展空间后填写版本、载荷长度、hop limit为1、链路本地源地址与组播目的地址。
 // 名称：ip6_mc_hdr.constprop.0
 // 地址：0xc06b1f04
 // 组件：Linux

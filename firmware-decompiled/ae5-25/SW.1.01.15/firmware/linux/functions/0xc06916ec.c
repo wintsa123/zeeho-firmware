@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 9。
+// 功能：按索引取认证算法描述：遍历 xfrm_algo_auth 表匹配 alg 索引。
 // 名称：xfrm_aalg_get_byidx
 // 地址：0xc06916ec
 // 组件：Linux

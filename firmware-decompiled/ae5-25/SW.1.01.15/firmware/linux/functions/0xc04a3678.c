@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_doulongvec_minmax 的调用。
+// 功能：proc_nr_inodes：通过 proc_doulongvec_minmax 提供 /proc/sys/fs/inode-state 的 inode 统计/阈值读写（nr_inodes、nr_free_inodes、preshrink）。
 // 名称：proc_nr_inodes
 // 地址：0xc04a3678
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fget_light、mutex_lock 的调用。
+// 功能：__fdget_pos：取得 fd 对应文件并尝试加文件位置锁：__fget_light 获得 file（可能仅 RCU 引用），若 file 可共享且需 f_pos_lock 则加锁并返回带标志的引用。
 // 名称：__fdget_pos
 // 地址：0xc04a49e8
 // 组件：Linux

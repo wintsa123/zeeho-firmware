@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 ~BnInterface：清理、释放相关资源或注销对象；调用 block、BnInterface、android::BBinder::~BBinder、spbt::IBlueToothCallback::~IBlueToothCallback，读写参数对象字段，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：~BnInterface
 // 地址：0x390d4
 // 组件：libspbluetooth.so

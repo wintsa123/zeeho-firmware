@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::decStrong、DataMemoryBarrier 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、android::RefBase::decStrong、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 PTR_queryLocalInterface_0002ebd0、PTR_LAB_0001b2aa_1_0002ec48，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001b29c
 // 地址：0x1b29c
 // 组件：libservice_framework_2_0.so.1.0.4

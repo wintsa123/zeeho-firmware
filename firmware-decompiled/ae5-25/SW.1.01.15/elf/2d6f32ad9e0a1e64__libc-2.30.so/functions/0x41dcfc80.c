@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData 的调用。
+// 功能：实现 __aeabi_memcpy：处理相关业务逻辑；调用 HintPreloadData，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：__aeabi_memcpy
 // 地址：0x41dcfc80
 // 组件：libc-2.30.so

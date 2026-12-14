@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d7511a。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02d7511a、FUN_ram_02e6869e，使用字符串 "[CDDA_RIP]Device %s free size:%lld !! "，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02d7bb78
 // 地址：0x2d7bb78
 // 组件：eCos

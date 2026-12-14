@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：更新 SA 的 AE 参数：拷贝 replay 窗口、aevent 配置等字段到 xfrm_state。
 // 名称：xfrm_update_ae_params
 // 地址：0xc0691a68
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSendHfGeneralCfmMsg、CsrCmnListSearchOffsetUint16 的调用。
+// 功能：实现 CsrBtHfXStateHfSetHfIndicatorValueHandler：设置、写入或发送数据；调用 block、CsrBtHfSendHfGeneralCfmMsg、CsrCmnListSearchOffsetUint16、CsrPmemAlloc、memset，使用字符串 "AT+BIEV="，并访问全局量 LAB_0017e71c，根据条件分支处理。
 // 名称：CsrBtHfXStateHfSetHfIndicatorValueHandler
 // 地址：0x17b680
 // 组件：libGbtsTask.so

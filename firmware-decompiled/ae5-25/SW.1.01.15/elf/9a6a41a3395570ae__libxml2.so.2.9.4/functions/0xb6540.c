@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDictLookup、strlen 的调用。
+// 功能：实现 xmlDictQLookup：查询、读取或获取所需数据；调用 xmlDictLookup、strlen、FUN_000b5a10、FUN_000b59bc、FUN_000c3b0c，操作全局量 LAB_000b6600、LAB_000b65e6，根据条件分支处理，包含循环遍历。
 // 名称：xmlDictQLookup
 // 地址：0xb6540
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 3。
+// 功能：将 TestPartResult 类型枚举转换为 "Success"、"Failure\n"、"Skipped\n" 或 "Unknown result type" 文本。
 // 名称：FUN_000ac340
 // 地址：0xac340
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、ERR_put_error 的调用。
+// 功能：实现 ec_GFp_simple_group_check_discriminant：检查条件或比较数据并返回判断结果；调用 BN_CTX_new、ERR_put_error、BN_CTX_start、BN_CTX_get、BN_CTX_end，使用字符串 "ecp_smpl.c"，并访问全局量 LAB_00232916，根据条件分支处理。
 // 名称：ec_GFp_simple_group_check_discriminant
 // 地址：0x23289c
 // 组件：libECSDK.so

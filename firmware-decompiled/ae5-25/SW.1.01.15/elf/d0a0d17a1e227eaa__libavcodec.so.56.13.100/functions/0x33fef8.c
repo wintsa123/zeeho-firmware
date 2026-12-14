@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_log 的调用。
+// 功能：实现 avpriv_color_frame：中止执行流程或报告断言失败；调用 av_pix_fmt_desc_get、av_log、abort、memset，使用字符串 "Assertion %s failed at %s:%d "，并访问全局量 LAB_0033ff5c，根据条件分支处理。
 // 名称：avpriv_color_frame
 // 地址：0x33fef8
 // 组件：libavcodec.so.56.13.100

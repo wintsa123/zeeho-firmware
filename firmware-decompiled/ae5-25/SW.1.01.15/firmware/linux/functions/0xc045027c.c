@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、plist_del 的调用。
+// 功能：从等待队列的 plist 中删除 futex_q，并检查该节点确实处于队列中；未入队时发出 warning。
 // 名称：__unqueue_futex
 // 地址：0xc045027c
 // 组件：Linux

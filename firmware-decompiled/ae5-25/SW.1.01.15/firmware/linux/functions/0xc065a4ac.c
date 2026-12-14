@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 TIME_WAIT 套接字引用计数，减到零时调用 inet_twsk_free 释放。
 // 名称：inet_twsk_put
 // 地址：0xc065a4ac
 // 组件：Linux

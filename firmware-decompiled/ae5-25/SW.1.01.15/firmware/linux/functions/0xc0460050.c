@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernel_text_address、arch_jump_label_transform 的调用。
+// 功能：更新区间内匹配目标地址的 jump_entry：逐个判断条目是否指向目标 static key 与代码地址，调用 arch_jump_label_transform 重写跳转指令。
 // 名称：__jump_label_update
 // 地址：0xc0460050
 // 组件：Linux

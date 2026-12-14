@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 profile_ckfifo_len、profile_ckfifo_out 的调用。
+// 功能：实现 spp_fifo_output：处理相关业务逻辑；调用 profile_ckfifo_len、profile_ckfifo_out、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "spp %d data out fifo err plen(%d) != out_size…"，并访问全局量 DAT_0047f17c，根据条件分支处理。
 // 名称：spp_fifo_output
 // 地址：0x1457a0
 // 组件：libGbtsTask.so

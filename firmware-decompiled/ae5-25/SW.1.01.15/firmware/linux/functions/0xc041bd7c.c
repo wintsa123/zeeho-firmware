@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_f0800018 与掩码 0x4000 按位与的结果是否为零。
+// 功能：VENC/VDACIF 显示模式查询：f0800018 bit14 置位时返回 f080001c bit0，否则返回 0。
 // 名称：psu_display_venc_vdacif_mode
 // 地址：0xc041bd7c
 // 组件：Linux

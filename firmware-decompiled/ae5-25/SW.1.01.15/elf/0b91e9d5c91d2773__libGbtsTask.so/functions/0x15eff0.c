@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 ObexUtilAbortRequestEx：处理异常、断言或终止执行流程；调用 CsrPmemFree、FUN_0015eed8、FUN_0015dae0、__stack_chk_fail，操作全局量 LAB_0015f026、LAB_0015f056，按多分支选择处理路径，读写参数对象字段。
 // 名称：ObexUtilAbortRequestEx
 // 地址：0x15eff0
 // 组件：libGbtsTask.so

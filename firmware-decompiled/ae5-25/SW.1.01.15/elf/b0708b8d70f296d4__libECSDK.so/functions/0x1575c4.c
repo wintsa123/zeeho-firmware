@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD5_Init、MD5_Update 的调用。
+// 功能：实现 DNSDigest_ConstructHMACKeyfromBase64：处理相关业务逻辑；调用 MD5_Init、MD5_Update、MD5_Final、mDNSPlatformMemZero、mDNSPlatformMemCopy，使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，并访问全局量 LAB_001575f6，按多分支选择处理路径。
 // 名称：DNSDigest_ConstructHMACKeyfromBase64
 // 地址：0x1575c4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 start_with、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 start_with、FUN_0001e62c、get_log_level、__android_log_print、Find，使用字符串 "The CMD Is Not Find (%-6s)"，并访问全局量 LAB_00021990，根据条件分支处理。
 // 名称：FUN_00021954
 // 地址：0x21954
 // 组件：gocsdk

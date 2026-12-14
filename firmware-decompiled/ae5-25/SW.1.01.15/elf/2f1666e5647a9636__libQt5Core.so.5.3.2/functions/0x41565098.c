@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::toDisplayString 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_414f557e、FUN_414f54e2、QUrl、FUN_414d7bdc，使用字符串 "QUrl("，读写参数对象字段，返回处理结果。
 // 名称：operator<<
 // 地址：0x41565098
 // 组件：libQt5Core.so.5.3.2

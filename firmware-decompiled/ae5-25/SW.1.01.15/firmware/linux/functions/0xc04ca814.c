@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count_subheaders_part_0 的调用。
+// 功能：递归统计 ctl_table 数组中的子目录/子表数量：遍历每个表项（stride 0x24），若 table->child（+0x10）为空计 1；child 非空但首项 procname 为空计 1，否则递归统计 child 数组；返回所有表项统计之和。
 // 名称：count_subheaders.part.0
 // 地址：0xc04ca814
 // 组件：Linux

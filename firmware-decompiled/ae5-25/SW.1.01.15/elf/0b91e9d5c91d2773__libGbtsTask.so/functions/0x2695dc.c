@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_check_smp_timeout、sm_aes_pack_pairing 的调用。
+// 功能：实现 sm_pdu_from_air_p1：处理相关业务逻辑；调用 sm_check_smp_timeout、sm_aes_pack_pairing、sm_acl_from_pairing、dm_acl_lock、sm_pairing_failed，操作全局量 LAB_00269622、LAB_0026966c，按多分支选择处理路径，读写参数对象字段。
 // 名称：sm_pdu_from_air_p1
 // 地址：0x2695dc
 // 组件：libGbtsTask.so

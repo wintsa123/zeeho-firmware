@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isEnabled、QVariant::QVariant 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QWidget::event、isEnabled、FUN_418739be、QVariant::QVariant、QVariant::~QVariant，使用字符串 "_q_customDpi"，并访问全局量 LAB_41889a2c，按多分支选择处理路径。
 // 名称：event
 // 地址：0x418892f8
 // 组件：libQt5Widgets.so.5.3.2

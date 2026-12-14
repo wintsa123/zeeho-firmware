@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：为 H1 编码器设置当前待编码消息：若当前无消息则保存消息描述和日志上下文并返回 0；已有消息在发时记录日志并抛出错误码 0x26
 // 名称：aws_h1_encoder_start_message
 // 地址：0x4309de
 // 组件：libaws-cpp-sdk-core.so

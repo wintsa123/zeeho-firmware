@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getrusage、HintPreloadData 的调用。
+// 功能：waitid 的 WNOWAIT 路径：拷贝子进程 rusage 与 siginfo 信息到用户空间，释放 task 引用并按需返回结果。
 // 名称：wait_noreap_copyout
 // 地址：0xc041f724
 // 组件：Linux

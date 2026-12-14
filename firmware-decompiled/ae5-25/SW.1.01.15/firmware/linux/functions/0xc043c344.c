@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：格式化 /dev/kmsg 扩展正文：逐字节处理日志文本，把不可打印字符转义为 \xNN 形式写入 escape 缓冲。
 // 名称：msg_print_ext_body
 // 地址：0xc043c344
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 1。
+// 功能：实现 jpeg_quality_scaling：处理相关业务逻辑；调用 FUN_00044690，根据条件分支处理，返回处理结果。
 // 名称：jpeg_quality_scaling
 // 地址：0x2042c
 // 组件：libjpeg.so.62.2.0

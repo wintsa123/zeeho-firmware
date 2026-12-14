@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtl8733b_fill_txdesc_phy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 printk、s、rate、rtl8733b_fill_txdesc_phy，使用字符串 "%s%sRTW: WARN %s(%s): Use HT rate(%s) on band…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b148c
 // 地址：0xb148c
 // 组件：8733bs.ko

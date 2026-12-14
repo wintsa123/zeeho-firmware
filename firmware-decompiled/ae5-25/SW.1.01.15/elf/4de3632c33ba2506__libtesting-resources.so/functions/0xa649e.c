@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CodeLocation、string 的调用。
+// 功能：析构套件记录对象的 CodeLocation 与名称成员并返回原地对象。
 // 名称：FUN_000a649e
 // 地址：0xa649e
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x2632 处的操作。
+// 功能：实现 phydm_rx_statistic_cal：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x25f6、0x2632、0x3fff880。
 // 名称：phydm_rx_statistic_cal
 // 地址：0xcdc4c
 // 组件：8733bs.ko

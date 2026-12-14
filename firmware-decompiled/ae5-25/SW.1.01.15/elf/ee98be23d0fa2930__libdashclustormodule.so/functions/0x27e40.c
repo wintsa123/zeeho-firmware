@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 bool：按真值输出字符串 true 或 false，并补空格。
 // 名称：operator<<
 // 地址：0x27e40
 // 组件：libdashclustormodule.so

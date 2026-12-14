@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtPbGetFolderId、CsrBtPacSetBackFolderCfmSend 的调用。
+// 功能：实现 CsrBtPacSetBackFolderReqHandler：设置、写入或发送数据；调用 CsrBtPbGetFolderId、FUN_00151c28、CsrBtPacSetBackFolderCfmSend、ObexUtilSetPathRequestEx、__stack_chk_fail，操作全局量 DAT_001517c5，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtPacSetBackFolderReqHandler
 // 地址：0x1522bc
 // 组件：libGbtsTask.so

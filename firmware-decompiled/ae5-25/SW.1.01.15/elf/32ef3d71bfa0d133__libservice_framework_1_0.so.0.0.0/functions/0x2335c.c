@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、BnInterface 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase、BnInterface、android::RefBase::incStrong、sp、operator_new，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002335c
 // 地址：0x2335c
 // 组件：libservice_framework_1_0.so.0.0.0

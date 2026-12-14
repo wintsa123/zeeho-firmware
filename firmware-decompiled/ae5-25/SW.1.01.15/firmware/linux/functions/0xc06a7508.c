@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：将 FIB6 遍历器从命名空间遍历链表中摘除。
 // 名称：fib6_walker_unlink.constprop.0
 // 地址：0xc06a7508
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_alloc、av_buffer_create 的调用。
+// 功能：实现 av_buffersrc_add_ref：设置、写入或发送数据；调用 av_frame_alloc、av_buffer_create、avfilter_copy_buf_props、av_pix_fmt_desc_get、av_pix_fmt_count_planes，操作全局量 LAB_0003c7e0_1、LAB_0003cace，根据条件分支处理，包含循环遍历。
 // 名称：av_buffersrc_add_ref
 // 地址：0x3c958
 // 组件：libavfilter.so.5.2.103

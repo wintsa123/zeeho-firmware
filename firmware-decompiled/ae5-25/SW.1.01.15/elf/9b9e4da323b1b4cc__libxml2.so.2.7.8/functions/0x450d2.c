@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[3] != 2。
+// 功能：实现 xmlBufferGrow：处理相关业务逻辑；调用 FUN_00040268，使用字符串 "growing buffer"，并访问全局量 LAB_00045114，根据条件分支处理。
 // 名称：xmlBufferGrow
 // 地址：0x450d2
 // 组件：libxml2.so.2.7.8

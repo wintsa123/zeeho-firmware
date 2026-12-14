@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageSendLater、MessageCancel 的调用。
+// 功能：请求 HFP CLCC 通话列表：发送 AT+CLCC 并安排超时/周期查询，必要时切换通话状态。
 // 名称：hfp_sink_get_clcc
 // 地址：0x4a5b8
 // 组件：libbt-ipc.so

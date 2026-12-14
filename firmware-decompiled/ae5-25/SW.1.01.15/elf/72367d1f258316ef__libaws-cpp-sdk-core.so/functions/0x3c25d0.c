@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取回 unique_ptr<MonotonicCounter,Aws::Deleter<...>> 内的删除器实例。
 // 名称：_M_deleter
 // 地址：0x3c25d0
 // 组件：libaws-cpp-sdk-core.so

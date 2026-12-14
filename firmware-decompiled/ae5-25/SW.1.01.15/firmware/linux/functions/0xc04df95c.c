@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、request_end 的调用。
+// 功能：批量终止链表上的所有请求：逐个置错误 -ENOENT、清除已发送标志、从链表摘除并调用 request_end 完成请求。
 // 名称：end_requests
 // 地址：0xc04df95c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_cipher、ERR_put_error 的调用。
+// 功能：实现 PKCS5_v2_scrypt_keyivgen：处理相关业务逻辑；调用 EVP_CIPHER_CTX_cipher、ERR_put_error、ASN1_TYPE_unpack_sequence、EVP_CIPHER_CTX_key_length、ASN1_INTEGER_get_uint64，使用字符串 "crypto/asn1/p5_scrypt.c"，根据条件分支处理。
 // 名称：PKCS5_v2_scrypt_keyivgen
 // 地址：0x7166c
 // 组件：libcrypto.so.1.1

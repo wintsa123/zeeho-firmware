@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr 的调用。
+// 功能：从 int→std::pair<int const, std::pair<std::string, std::string > > 节点中取出键（int），转发到 _Select1st 值提取器。
 // 名称：_S_key
 // 地址：0x3cebea
 // 组件：libaws-cpp-sdk-core.so

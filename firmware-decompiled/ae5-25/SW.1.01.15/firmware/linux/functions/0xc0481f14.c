@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：释放 anon_vma 引用：refcount 递减至 0 时释放该 anon_vma 对象；若它是子 anon_vma 且根 anon_vma 引用也归零则一并释放 root。
 // 名称：__put_anon_vma
 // 地址：0xc0481f14
 // 组件：Linux

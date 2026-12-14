@@ -9,7 +9,7 @@
     "external": 14,
     "entries": 40,
     "functions": 26,
-    "unconfirmed": 4,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -150,9 +150,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10874.c",
-      "sha256": "aec60539f44a85dc6c1511f556b9517207ca79c39b2f215fa9417c190f7e9392",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a07a123afacd79ad51ad9a508f80bdd6c9e4dedea612b66c8c63530d33f6869",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong、sp；使用字符串 \"LogService\"；并访问全局量 LAB_0001096a"
     },
     {
       "address": "0x109c8",
@@ -216,9 +217,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a88.c",
-      "sha256": "7f1d051ab1123ef43948d9a275f0f6facfb10acdc999ab4ee6ae80ea934adb89",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb4a733f253024e33cdb0f05615d6493beeaa3fb91adddc692feb54b0d44bb2f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、fputs；使用字符串 \"UART_OUTPUT\"；根据条件分支处理"
     },
     {
       "address": "0x10c30",
@@ -236,9 +238,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c4a.c",
-      "sha256": "e1b38161c5006d339ab23de400ee7297451d1394179fea9ad0f613e3ca82957c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbd35a133fff1cf6763a8121291a9199532c50ac940557f7fc977c68ebfe3e08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::RefBase::decStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x10c64",
@@ -256,9 +259,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c80.c",
-      "sha256": "3be0bf0692f92214a65f5e576d0b2770211fe5738456211e9c9ab00ad398e6be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "142892679c5d1c874d71f6e491fad7d762c175f1c2172f33b83fe234dcc7e5fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x10cc4",

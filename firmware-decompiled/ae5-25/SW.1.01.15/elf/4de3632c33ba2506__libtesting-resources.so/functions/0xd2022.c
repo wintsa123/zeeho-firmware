@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 double 区间执行 fill_n：取底层裸指针调用 __fill_n_a，再用 __niter_wrap 返回尾指针。
 // 名称：fill_n<double*,unsigned_int,double>
 // 地址：0xd2022
 // 组件：libtesting-resources.so

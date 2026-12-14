@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSv4AddrIsRFC1918、LogMsgWithLevel 的调用。
+// 功能：实现 natTraversalHandleAddressReply：解析输入并执行相应处理流程；调用 mDNSv4AddrIsRFC1918、LogMsgWithLevel、NAT、RecreateNATMappings，使用字符串 "Double NAT (external NAT gateway address %.4a…"，并访问全局量 LAB_0014a4fe，根据条件分支处理。
 // 名称：natTraversalHandleAddressReply
 // 地址：0x14a498
 // 组件：libECSDK.so

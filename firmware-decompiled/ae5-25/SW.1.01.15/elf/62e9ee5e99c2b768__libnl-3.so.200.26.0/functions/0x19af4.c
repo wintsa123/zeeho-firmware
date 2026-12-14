@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_socket_get_fd、__errno_location 的调用。
+// 功能：实现 nl_cache_mngr_poll：执行同步、等待或加解锁操作；调用 nl_socket_get_fd、__errno_location、fprintf、poll、nl_cache_mngr_data_ready，使用字符串 "DBG<3>%20s:%-4u %s: Cache manager %p, poll() …"，根据条件分支处理，读写参数对象字段。
 // 名称：nl_cache_mngr_poll
 // 地址：0x19af4
 // 组件：libnl-3.so.200.26.0

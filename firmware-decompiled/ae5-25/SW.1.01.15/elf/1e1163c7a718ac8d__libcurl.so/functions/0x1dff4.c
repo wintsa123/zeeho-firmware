@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001debc、FUN_00020dc4、FUN_00049440、FUN_0001d6e8、FUN_00039c60，使用字符串 "Connection time-out"，并访问全局量 LAB_0001e3aa，根据条件分支处理。
 // 名称：FUN_0001dff4
 // 地址：0x1dff4
 // 组件：libcurl.so

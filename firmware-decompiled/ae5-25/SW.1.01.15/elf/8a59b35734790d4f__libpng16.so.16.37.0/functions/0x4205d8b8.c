@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning 的调用。
+// 功能：实现 png_set_background_fixed：设置、写入或发送数据；调用 FUN_4205d740、png_warning，使用字符串 "Application must supply a known background ga…"，根据条件分支处理，读写参数对象字段。
 // 名称：png_set_background_fixed
 // 地址：0x4205d8b8
 // 组件：libpng16.so.16.37.0

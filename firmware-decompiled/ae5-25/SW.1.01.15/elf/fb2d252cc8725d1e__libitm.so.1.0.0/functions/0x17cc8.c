@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、FUN_00015a88、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 DAT_00030280、LAB_00017d3e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00017cc8
 // 地址：0x17cc8
 // 组件：libitm.so.1.0.0

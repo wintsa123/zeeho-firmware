@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、ioremap_wc 的调用。
+// 功能：设备管理版本的 ioremap_wc：建立 write-combine 类型 I/O 映射并注册 devres 资源，失败时清理并返回 -1。
 // 名称：devm_ioremap_wc
 // 地址：0xc053e97c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_remote_device_cod_fromfile、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 get_remote_device_cod_fromfile、snprintf、memset、strcpy、FUN_00023c6c，使用字符串 "%X"，并访问全局量 DAT_0008b6f4，根据条件分支处理。
 // 名称：FUN_00027768
 // 地址：0x27768
 // 组件：gocsdk

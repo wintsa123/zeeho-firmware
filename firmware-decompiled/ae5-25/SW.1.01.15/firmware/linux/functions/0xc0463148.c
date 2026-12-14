@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：generic_file_write_iter 入口：用 inode_lock 串行化写；按是否 O_DIRECT 与文件大小处理写前回写/对齐，调用 __generic_file_write_iter，错误或短写时回滚尺寸，按需 vfs_fsync_range。
 // 名称：generic_file_write_iter
 // 地址：0xc0463148
 // 组件：Linux

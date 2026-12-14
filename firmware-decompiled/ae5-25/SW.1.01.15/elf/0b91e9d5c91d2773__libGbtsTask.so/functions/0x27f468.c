@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq 的调用。
+// 功能：实现 rfc_find_mux_by_bd_addr：查询、读取或获取所需数据；调用 CsrBtBdAddrEq、__stack_chk_fail，操作全局量 LAB_0027f496，根据条件分支处理，包含循环遍历。
 // 名称：rfc_find_mux_by_bd_addr
 // 地址：0x27f468
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string 的调用。
+// 功能：调用 StringUtils::to_string<int> 把整数格式化为字符串后写入 ostream
 // 名称：operator<<
 // 地址：0x322e50
 // 组件：libaws-cpp-sdk-core.so

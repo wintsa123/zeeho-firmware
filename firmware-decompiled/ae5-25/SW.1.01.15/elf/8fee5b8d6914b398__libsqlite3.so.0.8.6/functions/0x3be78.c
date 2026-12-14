@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002cf84、FUN_000355e4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002cf84、FUN_000355e4、FUN_0003ad0c、FUN_000274a4，使用字符串 "DISTINCT aggregates must have exactly one arg…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003be78
 // 地址：0x3be78
 // 组件：libsqlite3.so.0.8.6

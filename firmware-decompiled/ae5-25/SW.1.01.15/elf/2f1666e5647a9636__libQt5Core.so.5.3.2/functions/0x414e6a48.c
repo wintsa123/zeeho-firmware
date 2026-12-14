@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::leftJustified、QString::QString 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::leftJustified、QString::QString、FUN_414e7dc8、FUN_414d7bdc、FUN_414e7680，操作全局量 DAT_415e0fe8、LAB_414e6b38，根据条件分支处理，包含循环遍历。
 // 名称：FUN_414e6a48
 // 地址：0x414e6a48
 // 组件：libQt5Core.so.5.3.2

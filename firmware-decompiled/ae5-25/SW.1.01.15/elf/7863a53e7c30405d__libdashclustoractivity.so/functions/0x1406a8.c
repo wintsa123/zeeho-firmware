@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：亮度设置下操作：下移当前选中亮度等级并应用新背光亮度。
 // 名称：DownOperator
 // 地址：0x1406a8
 // 组件：libdashclustoractivity.so

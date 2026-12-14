@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_is_valid、aws_fatal_assert 的调用。
+// 功能：按键删除哈希表条目：校验表有效，查找键所在槽位，若存在则可选输出对应值、调用内部槽删除逻辑并标记 was_present；不存在则标记未找到并返回相应状态。
 // 名称：aws_hash_table_remove
 // 地址：0x566e98
 // 组件：libaws-cpp-sdk-core.so

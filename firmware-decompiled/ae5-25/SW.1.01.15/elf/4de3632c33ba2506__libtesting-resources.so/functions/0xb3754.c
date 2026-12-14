@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::Message、TestResult::test_property_count 的调用。
+// 功能：遍历测试结果的 TestProperty 列表并将其拼接为带缩进与逗号的 JSON 键值对。
 // 名称：TestPropertiesAsJson
 // 地址：0xb3754
 // 组件：libtesting-resources.so

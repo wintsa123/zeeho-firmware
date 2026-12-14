@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_000556dc 的操作。
+// 功能：实现 gcoOS_SetDebugShaderFileType：输出日志或调试信息；操作全局量 DAT_000556dc，根据条件分支处理。
 // 名称：gcoOS_SetDebugShaderFileType
 // 地址：0x352a4
 // 组件：libGAL.so

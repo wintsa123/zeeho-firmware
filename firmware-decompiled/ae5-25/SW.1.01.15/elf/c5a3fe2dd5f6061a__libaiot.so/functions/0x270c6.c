@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x44 处的操作。
+// 功能：实现 mbedtls_ssl_set_timer_cb：设置、写入或发送数据；调用 FUN_000265c2，读写参数对象字段。
 // 名称：mbedtls_ssl_set_timer_cb
 // 地址：0x270c6
 // 组件：libaiot.so

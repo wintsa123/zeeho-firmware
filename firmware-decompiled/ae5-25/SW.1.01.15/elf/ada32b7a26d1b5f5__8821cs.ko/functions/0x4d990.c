@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、dbg_rtw_mfree 的调用。
+// 功能：实现 rtw_st_ctl_deinit：清理、释放相关资源或注销对象；调用 rtw_end_of_queue_search、dbg_rtw_mfree、__local_bh_enable_ip、_rtw_deinit_queue，使用字符串 "rtw_st_ctl_clear_tracker_q"，包含循环遍历，读写参数对象字段。
 // 名称：rtw_st_ctl_deinit
 // 地址：0x4d990
 // 组件：8821cs.ko

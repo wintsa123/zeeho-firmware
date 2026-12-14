@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_ValidRateAndFrameLength、WebRtcVad_CalcVad48khz 的调用。
+// 功能：执行 VAD 检测：校验采样率和帧长后按 8/16/32/48 kHz 路径判决并归一化为 0/1/-1。
 // 名称：WebRtcVad_Process
 // 地址：0x90d68
 // 组件：libbt-ipc.so

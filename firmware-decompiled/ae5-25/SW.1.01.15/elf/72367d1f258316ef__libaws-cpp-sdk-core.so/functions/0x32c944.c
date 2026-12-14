@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：原地反转字符区间（string 反转实现），交换首尾对应字符
 // 名称：__reverse<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>>
 // 地址：0x32c944
 // 组件：libaws-cpp-sdk-core.so

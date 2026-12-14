@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::IsBtServiceEable、BlueToothModule::btGetBondedDevicelist 的调用。
+// 功能：api_btphone_getPairedList，取回已绑定蓝牙设备列表；param_1==0 时累积到 this+0x4bc 并查找 state==2 的设备缓存其 6 字节地址、调用 connectedSuc，最后发 m_signal_btPairedlist(list,0)；param_1!=0 时直接发 m_signal_btPairedlist(临时列表,1)。
 // 名称：api_btphone_getPairedList
 // 地址：0x32c38
 // 组件：libdashclustormodule.so

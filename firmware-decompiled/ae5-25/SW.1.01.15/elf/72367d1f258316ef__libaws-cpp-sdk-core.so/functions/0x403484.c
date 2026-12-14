@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_stream_compute_headers_required_buffer_len 的调用。
+// 功能：初始化 event stream 消息：计算 headers 长度，aws_byte_buf_init 分配消息缓冲，写 prelude（total_len/headers_len/prelude_crc）并复制 headers 字节。
 // 名称：aws_event_stream_message_init
 // 地址：0x403484
 // 组件：libaws-cpp-sdk-core.so

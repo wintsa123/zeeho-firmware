@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_get_nvm_instance、HAL_Delay_Ms 的调用。
+// 功能：初始化 HAL 全局实例，注册 NVM、BPIO、音频控制对象并调用各自初始化入口。
 // 名称：HAL_Init
 // 地址：0x30f10
 // 组件：libbt-ipc.so

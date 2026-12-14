@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ISSUING_DIST_POINT_new、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ISSUING_DIST_POINT_new、ERR_put_error、ISSUING_DIST_POINT_free、sk_num、sk_value，使用字符串 "v3_crld.c"，并访问全局量 LAB_001edf84，根据条件分支处理。
 // 名称：FUN_001ede4c
 // 地址：0x1ede4c
 // 组件：libECSDK.so

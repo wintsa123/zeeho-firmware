@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mem_open 的调用。
+// 功能：打开 /proc/pid/environ：调用 proc_mem_open 取得目标进程的 mm_struct 并保存到 file->private_data（偏移 0x78），成功返回 0，proc_mem_open 返回错误码时原样返回。
 // 名称：environ_open
 // 地址：0xc04c5c4c
 // 组件：Linux

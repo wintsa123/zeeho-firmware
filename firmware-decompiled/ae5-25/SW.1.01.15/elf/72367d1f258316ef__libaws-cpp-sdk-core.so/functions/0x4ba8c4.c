@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_reset、__tls_get_addr 的调用。
+// 功能：TLS 伪随机函数与密钥派生：擦除 P_hash 上下文中的敏感内容；主要调用 EVP_MD_CTX_reset；返回计算结果或状态码。
 // 名称：FUN_004ba8c4
 // 地址：0x4ba8c4
 // 组件：libaws-cpp-sdk-core.so

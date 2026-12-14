@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：反显光标位置：计算光标所在屏幕单元并切换反显属性，刷新区域并通知 console notifier。
 // 名称：complement_pos
 // 地址：0xc0561720
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GetUnitTestImpl、internal::UnitTestImpl::current_test_result 的调用。
+// 功能：读取当前测试结果并判断该测试是否被标记为跳过。
 // 名称：IsSkipped
 // 地址：0xab528
 // 组件：libtesting-resources.so

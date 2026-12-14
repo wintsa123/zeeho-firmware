@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __iget、iput 的调用。
+// 功能：卸载时清理文件系统上所有 inode 的 fsnotify 状态：遍历超级块 s_inodes 链表，跳过未使用/无 dentry 或已释放的 inode，__iget 取引用后（释放前一个）发送 FS_UNMOUNT 事件并调用 __fsnotify_inode_delete，最后 iput 收尾
 // 名称：fsnotify_unmount_inodes
 // 地址：0xc04b8f48
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dcgettext、fputs 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __dcgettext、fputs，使用字符串 "BOGUS OBJECT "，按多分支选择处理路径。
 // 名称：FUN_00014cec
 // 地址：0x14cec
 // 组件：libnsl-2.30.so

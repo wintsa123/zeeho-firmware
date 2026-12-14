@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_Struct_setParity、SUB41 的调用。
+// 功能：QRinput_Struct_insertStructuredAppendHeaders：为结构化输入各段在段链表头部插入模式 4（结构化追加）3 字节头：{序号,总段数,parity}，超过 16 段返回错误。
 // 名称：QRinput_Struct_insertStructuredAppendHeaders
 // 地址：0x17b560
 // 组件：libdashclustoractivity.so

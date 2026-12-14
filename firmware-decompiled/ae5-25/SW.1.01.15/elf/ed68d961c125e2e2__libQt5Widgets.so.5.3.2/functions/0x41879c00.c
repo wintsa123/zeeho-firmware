@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLayout::adoptLayout 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QLayout::adoptLayout、FUN_41879af2，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41879c00
 // 地址：0x41879c00
 // 组件：libQt5Widgets.so.5.3.2

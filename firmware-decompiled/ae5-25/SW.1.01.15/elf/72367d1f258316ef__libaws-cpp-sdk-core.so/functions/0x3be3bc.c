@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回 unordered_map 节点中 pair<const string, reference_wrapper<const SsoSession>> 的存储地址。
 // 名称：_M_valptr
 // 地址：0x3be3bc
 // 组件：libaws-cpp-sdk-core.so

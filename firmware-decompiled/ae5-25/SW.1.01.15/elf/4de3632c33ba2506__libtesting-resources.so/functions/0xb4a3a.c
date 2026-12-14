@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTestOptions::GetOutputFormat_abi_cxx11_、listeners 的调用。
+// 功能：根据 --gtest_output 的 xml 输出配置向监听器追加 XML 结果打印器。
 // 名称：ConfigureXmlOutput
 // 地址：0xb4a3a
 // 组件：libtesting-resources.so

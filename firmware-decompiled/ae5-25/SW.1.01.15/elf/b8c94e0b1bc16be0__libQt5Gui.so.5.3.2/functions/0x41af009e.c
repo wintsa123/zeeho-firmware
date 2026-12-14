@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::QUrl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、FUN_41ad6a76、FUN_41aefe7e、FUN_41ada9fe、QUrl::QUrl，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41af009e
 // 地址：0x41af009e
 // 组件：libQt5Gui.so.5.3.2

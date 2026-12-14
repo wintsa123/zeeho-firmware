@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sock_cmsg_send、ip_options_get 的调用。
+// 功能：解析 sendmsg 携带的 IP 辅助数据：处理 TOS、TTL、分片、选项、保留路由等控制消息，构造 ip_options 参数供发送使用。
 // 名称：ip_cmsg_send
 // 地址：0xc0657ee4
 // 组件：Linux

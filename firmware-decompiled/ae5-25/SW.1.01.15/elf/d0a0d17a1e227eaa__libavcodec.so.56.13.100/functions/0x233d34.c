@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 av_mallocz、FUN_00232b90、FUN_00232ae8、av_log、T，使用字符串 "JPEG-LS params: %ix%i NEAR=%i MV=%i T(%i,%i,%…"，并访问全局量 LAB_00234236，按多分支选择处理路径。
 // 名称：FUN_00233d34
 // 地址：0x233d34
 // 组件：libavcodec.so.56.13.100

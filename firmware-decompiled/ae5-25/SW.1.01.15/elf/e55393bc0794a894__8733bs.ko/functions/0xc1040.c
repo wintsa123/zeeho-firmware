@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x1b4 处的操作。
+// 功能：实现 pinmux_parser_87xx：处理相关业务逻辑；使用字符串 "[ERR]offset:%X, value:%X, func:%X "，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：pinmux_parser_87xx
 // 地址：0xc1040
 // 组件：8733bs.ko

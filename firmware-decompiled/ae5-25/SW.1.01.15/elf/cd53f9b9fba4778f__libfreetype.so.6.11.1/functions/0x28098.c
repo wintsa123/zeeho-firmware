@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_alloc、ft_mem_realloc 的调用。
+// 功能：实现 TT_New_Context：初始化、分配或创建对象并建立所需关联；调用 ft_mem_alloc、ft_mem_realloc、FUN_0002181c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：TT_New_Context
 // 地址：0x28098
 // 组件：libfreetype.so.6.11.1

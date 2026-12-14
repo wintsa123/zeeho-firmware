@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filePath、QFileInfo::QFileInfo 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 QFileSystemModel::remove、filePath、FUN_41921c3a、QFileInfo::QFileInfo、QFileInfo::isFile，根据条件分支处理，返回处理结果。
 // 名称：remove
 // 地址：0x4191d0e8
 // 组件：libQt5Widgets.so.5.3.2

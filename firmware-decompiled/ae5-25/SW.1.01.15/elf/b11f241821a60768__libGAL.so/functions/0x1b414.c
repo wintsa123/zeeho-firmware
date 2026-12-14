@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_IsFeatureAvailable 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gcoHAL_IsFeatureAvailable，操作全局量 LAB_0001b45e、LAB_0001b7e8，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_0001b414
 // 地址：0x1b414
 // 组件：libGAL.so

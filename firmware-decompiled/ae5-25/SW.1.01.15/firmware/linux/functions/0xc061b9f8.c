@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、warn_slowpath_null 的调用。
+// 功能：从 skb 指定偏移处拷贝 len 字节到线性缓冲区，跨线性区与分片逐段处理，越界时返回 -EFAULT 并告警。
 // 名称：skb_copy_bits
 // 地址：0xc061b9f8
 // 组件：Linux

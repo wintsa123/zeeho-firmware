@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、max_size 的调用。
+// 功能：实现 _M_push_back_aux<std::shared_ptr<OALWorkItem>const&>：设置、写入或发送数据；调用 _M_push_back_aux<std::shared_ptr<OALWorkItem> const&>、size、max_size、std::__throw_length_error、_M_reserve_map_at_back，使用字符串 "cannot create std::deque larger than max_size…"，根据条件分支处理，读写参数对象字段。
 // 名称：_M_push_back_aux<std::shared_ptr<OALWorkItem>const&>
 // 地址：0x58968
 // 组件：libECSink.so

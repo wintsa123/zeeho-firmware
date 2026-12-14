@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：把消息缓冲区归还消息池空闲列表
 // 名称：aws_memory_pool_release
 // 地址：0x461c9a
 // 组件：libaws-cpp-sdk-core.so

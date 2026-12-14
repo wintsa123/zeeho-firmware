@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、context_tracking_recursion_enter 的调用。
+// 功能：进入 context tracking 状态：递归保护通过后比较新旧状态，切到用户态时调用 vtime_user_enter，并更新 per-cpu context 状态及嵌套计数。
 // 名称：__context_tracking_enter
 // 地址：0xc04606dc
 // 组件：Linux

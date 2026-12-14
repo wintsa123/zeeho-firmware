@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：为网络命名空间注册 netfilter 队列处理函数：若槽中已有 handler 则打印警告，随后把 handler 写入 net+0x464。
 // 名称：nf_register_queue_handler
 // 地址：0xc064a618
 // 组件：Linux

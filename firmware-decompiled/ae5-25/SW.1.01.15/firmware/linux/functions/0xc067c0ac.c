@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：设备组播映射解除：调用ip_mc_filter_del把接口上所有组播组从硬件过滤表移除。
 // 名称：ip_mc_unmap
 // 地址：0xc067c0ac
 // 组件：Linux

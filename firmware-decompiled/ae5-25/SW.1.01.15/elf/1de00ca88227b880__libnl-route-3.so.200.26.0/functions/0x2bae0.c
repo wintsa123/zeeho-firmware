@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_ematch_data 的调用。
+// 功能：实现 rtnl_ematch_text_get_from_layer：查询、读取或获取所需数据；调用 rtnl_ematch_data，返回处理结果。
 // 名称：rtnl_ematch_text_get_from_layer
 // 地址：0x2bae0
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitializeCatalog 的调用。
+// 功能：实现 xmlCatalogFreeLocal：清理、释放相关资源或注销对象；调用 xmlInitializeCatalog、FUN_0006a9b4，操作全局量 DAT_000d7248，根据条件分支处理，包含循环遍历。
 // 名称：xmlCatalogFreeLocal
 // 地址：0x6cf80
 // 组件：libxml2.so.2.7.8

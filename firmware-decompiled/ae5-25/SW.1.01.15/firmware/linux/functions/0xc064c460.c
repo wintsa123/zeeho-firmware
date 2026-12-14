@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、hasExclusiveAccess 的调用。
+// 功能：按队列号查找 nfnetlink_log 实例并增加引用：在 16 个哈希桶中按 id（+0x4c）匹配，命中后原子递增引用计数，计数为 0 时返回 NULL，最后开启本地 BH。
 // 名称：instance_lookup_get
 // 地址：0xc064c460
 // 组件：Linux

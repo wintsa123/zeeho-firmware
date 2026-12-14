@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 btPhoneMgr_BTPhone_dial：处理相关业务逻辑；调用 spbt::BpBlueToothImpl::btPhoneMgr_BTPhone_dial、android::Parcel::Parcel、__android_log_print、strlen、IBlueTooth::getInterfaceDescriptor，使用字符串 "[%s:%d] Invalid input parameter to be NULL! "，并访问全局量 LAB_0003fef4，根据条件分支处理。
 // 名称：btPhoneMgr_BTPhone_dial
 // 地址：0x3fec0
 // 组件：libspbluetooth.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 recvmsg、__assert_fail 的调用。
+// 功能：实现 recvfrom_flags：中止执行流程或报告断言失败；调用 recvmsg、memset、__assert_fail，使用字符串 "src/mDNSPosix/mDNSUNP.c"，根据条件分支处理，包含循环遍历。
 // 名称：recvfrom_flags
 // 地址：0x1484d8
 // 组件：libECSDK.so

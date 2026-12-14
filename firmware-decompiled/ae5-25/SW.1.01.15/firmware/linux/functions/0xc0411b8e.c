@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_stack 的调用。
+// 功能：除零错误报告：打印 divide by zero 并转储调用栈
 // 名称：__div0
 // 地址：0xc0411b8e
 // 组件：Linux

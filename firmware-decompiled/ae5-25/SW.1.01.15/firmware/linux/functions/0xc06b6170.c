@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __inet6_lookup_established、HintPreloadData 的调用。
+// 功能：处理IPv6 ICMP错误报文：查已建立套接字或时间等待，转换ICMPv6错误码，处理软错误、PMTU下降、连接重置/端口不可达，更新错误队列并唤醒等待进程。
 // 名称：tcp_v6_err
 // 地址：0xc06b6170
 // 组件：Linux

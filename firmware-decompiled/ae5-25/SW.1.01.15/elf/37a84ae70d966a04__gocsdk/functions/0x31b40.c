@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e62c、get_log_level、strlen、__android_log_print、strtol，使用字符串 "goc_app"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00031b40
 // 地址：0x31b40
 // 组件：gocsdk

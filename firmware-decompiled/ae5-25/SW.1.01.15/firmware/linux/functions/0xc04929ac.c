@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_readv_writev 的调用。
+// 功能：vfs_readv：校验 FMODE_READ 与 FMODE_CAN_READ 后调用 do_readv_writev(读方向)
 // 名称：vfs_readv
 // 地址：0xc04929ac
 // 组件：Linux

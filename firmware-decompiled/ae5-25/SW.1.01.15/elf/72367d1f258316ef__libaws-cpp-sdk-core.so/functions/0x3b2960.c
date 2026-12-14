@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigAndCredentialsCacheManager、Free 的调用。
+// 功能：销毁并释放配置与凭据缓存管理器：非空时调用其析构然后 Free。
 // 名称：Delete<Aws::Config::ConfigAndCredentialsCacheManager>
 // 地址：0x3b2960
 // 组件：libaws-cpp-sdk-core.so

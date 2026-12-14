@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_lock、dfb_window_destroy 的调用。
+// 功能：实现 dfb_window_destroy：清理、释放相关资源或注销对象；调用 dfb_windowstack_lock、fusion_shfree、dfb_window_unbind、dfb_window_set_opacity、dfb_wm_remove_window，操作全局量 LAB_0005e3a8、LAB_0005e3b0，根据条件分支处理，包含循环遍历。
 // 名称：dfb_window_destroy
 // 地址：0x5e31c
 // 组件：libdirectfb-1.6.so.0.3.0

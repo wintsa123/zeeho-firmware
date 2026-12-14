@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectWidget::exitToHome：记录日志后调用 ActivityManager 虚表 +8 的函数，以 "home" 与参数 0 切换到首页。
 // 名称：exitToHome
 // 地址：0x51144
 // 组件：libcfeasyconnect.so

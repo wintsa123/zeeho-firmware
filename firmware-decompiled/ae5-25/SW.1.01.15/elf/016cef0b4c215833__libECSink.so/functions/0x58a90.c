@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_M_deallocate_node 的调用。
+// 功能：实现 _M_pop_front_aux：处理相关业务逻辑；调用 _M_get_Tp_allocator、std::shared_ptr<OALWorkItem>>>:: destroy<std::shared_ptr<OALWorkItem>>、_M_deallocate_node、_M_set_node，读写参数对象字段。
 // 名称：_M_pop_front_aux
 // 地址：0x58a90
 // 组件：libECSink.so

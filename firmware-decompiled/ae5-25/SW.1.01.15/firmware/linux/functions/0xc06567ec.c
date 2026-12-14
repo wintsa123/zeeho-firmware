@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sk_dst_check、ip_route_output_flow 的调用。
+// 功能：TCP 发送主路径：检查 socket 路由缓存，必要时经 ip_route_output_flow 重建并更新 caps，随后压入 IP 头、设置选项/标识/校验和并经 ip_local_out 发出。
 // 名称：ip_queue_xmit
 // 地址：0xc06567ec
 // 组件：Linux

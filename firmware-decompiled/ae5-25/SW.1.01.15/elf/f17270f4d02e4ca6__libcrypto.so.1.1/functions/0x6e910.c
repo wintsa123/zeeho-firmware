@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OPENSSL_sk_find 的调用。
+// 功能：实现 SMIME_read_ASN1：查询、读取或获取所需数据；调用 FUN_0006e320、ERR_put_error、OPENSSL_sk_find、OPENSSL_sk_value、OPENSSL_sk_pop_free，使用字符串 "crypto/asn1/asn_mime.c"，并访问全局量 LAB_0006e2d0_1，根据条件分支处理。
 // 名称：SMIME_read_ASN1
 // 地址：0x6e910
 // 组件：libcrypto.so.1.1

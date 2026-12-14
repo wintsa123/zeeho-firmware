@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：ECDSA 签名与密钥处理：释放 ECDSA 密钥对象并置空指针；先检查 param_1 是否为空；把结果写入输出参数 *param_1；主要调用 EC_KEY_free；返回计算结果或状态码。
 // 名称：FUN_0050bec8
 // 地址：0x50bec8
 // 组件：libaws-cpp-sdk-core.so

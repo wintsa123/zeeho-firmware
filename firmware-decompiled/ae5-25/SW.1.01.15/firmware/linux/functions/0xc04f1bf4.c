@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的检查路径（yaffs_check_obj_details_loaded），调用 yaffs_get_temp_buffer、yaffs_rd_chunk_tags_nand、yaffs_do_endian_oh。
+// 功能：确保对象头细节已加载：若未加载且对象头 chunk 有效，则读取对象头 chunk、进行端序转换、加载属性/名称/符号链接别名，成功后清除未加载标志。
 // 名称：yaffs_check_obj_details_loaded
 // 地址：0xc04f1bf4
 // 组件：Linux

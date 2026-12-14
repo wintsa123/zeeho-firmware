@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 puts 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000466b8、puts，使用字符串 "Could not setup host-based encryption in kern…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000469c0
 // 地址：0x469c0
 // 组件：hostapd

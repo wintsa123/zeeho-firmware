@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_read、SSL_shutdown 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_read、SSL_shutdown、SSL_set_connect_state、SSL_free、SSL_CTX_free，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00052488
 // 地址：0x52488
 // 组件：libcurl.so

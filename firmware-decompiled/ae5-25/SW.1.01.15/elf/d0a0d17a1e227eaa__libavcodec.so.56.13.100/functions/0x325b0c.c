@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avpriv_request_sample 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、avpriv_request_sample、EXPERIMENTAL、invalid、unsupported，使用字符串 "this is not sunras encoded data "，并访问全局量 LAB_00325da6，按多分支选择处理路径。
 // 名称：FUN_00325b0c
 // 地址：0x325b0c
 // 组件：libavcodec.so.56.13.100

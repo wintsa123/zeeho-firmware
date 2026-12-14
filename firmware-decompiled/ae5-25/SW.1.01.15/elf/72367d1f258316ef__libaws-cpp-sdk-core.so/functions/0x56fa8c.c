@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：立即调度任务：断言调度器、任务及 task->fn 有效并记录日志，初始化优先级队列节点与链表节点，清零任务时间戳，把任务节点追加到立即任务链表并置调度标志为1。
 // 名称：aws_task_scheduler_schedule_now
 // 地址：0x56fa8c
 // 组件：libaws-cpp-sdk-core.so

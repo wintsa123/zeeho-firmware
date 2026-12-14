@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、Crc_CalculateCRC32 的调用。
+// 功能：ipc_get_dataFromMCU_setItem3：解析变长 setItem3 数据并算CRC32，更新 Api_VeData 与本对象缓存，CRC 变化时发 m_signal_setItem3。
 // 名称：ipc_get_dataFromMCU_setItem3
 // 地址：0x1b4e8
 // 组件：libnipcmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、i2d_ASN1_INTEGER 的调用。
+// 功能：实现 DSA_size：检查条件或比较数据并返回判断结果；调用 BN_num_bits、i2d_ASN1_INTEGER、ASN1_object_size，根据条件分支处理，返回处理结果。
 // 名称：DSA_size
 // 地址：0x1cbd54
 // 组件：libECSDK.so

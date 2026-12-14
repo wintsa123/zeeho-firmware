@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_h1_chunk_destroy 的调用。
+// 功能：完成并销毁 chunk：先保存 chunk 中 offset 0x10/0x14 的完成回调及上下文，释放 chunk 后以 (param_2,param_3,context) 调用回调
 // 名称：aws_h1_chunk_complete_and_destroy
 // 地址：0x430eb0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::thread::_State::_State 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 std::thread::_State::_State、FUN_002164f2、FUN_00216508，操作全局量 PTR_FUN_00217018_1_002722f4，读写参数对象字段，返回处理结果。
 // 名称：FUN_00216528
 // 地址：0x216528
 // 组件：libalibabacloud-oss-cpp-sdk.so

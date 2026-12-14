@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __divsi3、SBORROW4 的调用。
+// 功能：计算绝对坐标轴的物理分辨率：根据 field 的 logical/physical min/max 与 unit 指数，按 HID 规范换算单位并返回分辨率。
 // 名称：hidinput_calc_abs_res
 // 地址：0xc06071a0
 // 组件：Linux

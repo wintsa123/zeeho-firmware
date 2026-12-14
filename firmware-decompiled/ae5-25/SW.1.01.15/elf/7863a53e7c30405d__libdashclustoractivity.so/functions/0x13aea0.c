@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QSharedPointer 数组区间复制辅助：将 [param_1,param_2) 区间逐元素从源数据指针复制并调用 RefCount::ref 增加引用计数。
 // 名称：FUN_0013aea0
 // 地址：0x13aea0
 // 组件：libdashclustoractivity.so

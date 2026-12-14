@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 35,558 · 未确认 8,621 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 35,558 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libaws-cpp-sdk-core.so`
 
@@ -16,9 +16,9 @@
 
 AWS SDK。以下功能依据静态注释推断。
 
-- [0x312abc](functions/0x312abc.c) 分配对象存储空间。
-- [0x312c38](functions/0x312c38.c) 析构 \_Function\_base 对象。
-- [0x312c80](functions/0x312c80.c) 析构 function 对象。
+- [0x3129bc](functions/0x3129bc.c) 取请求序列化内容，若字符串非空则新建 stringstream 写入并返回其 iostream 共享指针，空串返回空指针
+- [0x312d7c](functions/0x312d7c.c) 预签名请求入口：先调用虚方法 0x90 设置预签名相关请求参数，再调用虚方法 0x18 把请求写入传入 URI
+- [0x312e1c](functions/0x312e1c.c) 保存请求签名完成回调 std::function&lt;void(const HttpRequest&amp;)&gt; 到成员偏移 +0x5c
 
 ## 调用线索
 

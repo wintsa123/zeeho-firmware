@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：根据上层设备的运行状态传播下层设备状态：按上层 operstate/carrier 选择 netif_carrier_on/off 或直接更新 state 字段，并调用 linkwatch_fire_event 触发链路事件。
 // 名称：netif_stacked_transfer_operstate
 // 地址：0xc0626024
 // 组件：Linux

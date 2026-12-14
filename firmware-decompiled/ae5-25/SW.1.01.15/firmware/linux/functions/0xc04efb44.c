@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_get_obj_length 的调用。
+// 功能：用 yaffs_obj 填充 VFS inode：按对象类型校正 mode（符号链接/目录/文件），复制 inode 号、时间戳、大小、uid/gid/rdev、块数与链接数，并按类型安装文件/目录/符号链接操作表或 init_special_inode。
 // 名称：yaffs_fill_inode_from_obj
 // 地址：0xc04efb44
 // 组件：Linux

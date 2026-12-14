@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：带分配器的未初始化拷贝：把源区间（元素 std::shared_ptr<Aws::Client::AWSAuthSigner>，可能是 move_iterator）逐元素用 std::shared_ptr<Aws::Client::AWSAuthSigner> 构造到目标 std::shared_ptr<Aws::Client::AWSAuthSigner>* 指向的存储，返回尾指针。
 // 名称：__uninitialized_copy_a<std::move_iterator<std::shared_ptr<Aws::Client::AWSAuthSigner>*>,std::shared_ptr<Aws::Client::AWSAuthSigner>*,std::shared_ptr<Aws::Client::AWSAuthSigner>>
 // 地址：0x3cb3ba
 // 组件：libaws-cpp-sdk-core.so

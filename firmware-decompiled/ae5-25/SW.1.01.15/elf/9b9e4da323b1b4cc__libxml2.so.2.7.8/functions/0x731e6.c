@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRegExecPushString、strlen 的调用。
+// 功能：实现 xmlRegExecPushString2：设置、写入或发送数据；调用 xmlRegExecPushString、strlen、memcpy、FUN_00071b1c、FUN_00070ee8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlRegExecPushString2
 // 地址：0x731e6
 // 组件：libxml2.so.2.7.8

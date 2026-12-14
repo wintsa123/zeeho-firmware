@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorAdd、VectorSub 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、FUN_000bccb0、VectorAdd、VectorSub、VectorTableLookup，读写参数对象字段。
 // 名称：FUN_000bcde8
 // 地址：0xbcde8
 // 组件：libcrypto.so.1.1

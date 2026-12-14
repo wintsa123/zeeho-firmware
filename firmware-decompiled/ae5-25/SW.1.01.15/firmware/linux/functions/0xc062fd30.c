@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、nla_strcmp 的调用。
+// 功能：处理 RTM_SETNEIGHTBL：解析 netlink 属性，更新指定邻居表的未解析队列长度、GC 间隔、超时/重传/探测阈值等参数，并调用通知与重新计算。
 // 名称：neightbl_set
 // 地址：0xc062fd30
 // 组件：Linux

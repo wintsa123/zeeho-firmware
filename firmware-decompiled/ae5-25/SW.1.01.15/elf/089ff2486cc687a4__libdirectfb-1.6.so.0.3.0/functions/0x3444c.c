@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_input_device_description、IDirectFBEventBuffer_AttachInputDevice 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_input_device_description、IDirectFBEventBuffer_AttachInputDevice，返回处理结果。
 // 名称：FUN_0003444c
 // 地址：0x3444c
 // 组件：libdirectfb-1.6.so.0.3.0

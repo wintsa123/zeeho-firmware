@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 rtw_get_scch_by_cch_offset：查询、读取或获取所需数据；调用 warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_rf.c"，根据条件分支处理，返回处理结果。
 // 名称：rtw_get_scch_by_cch_offset
 // 地址：0x45154
 // 组件：8821cs.ko

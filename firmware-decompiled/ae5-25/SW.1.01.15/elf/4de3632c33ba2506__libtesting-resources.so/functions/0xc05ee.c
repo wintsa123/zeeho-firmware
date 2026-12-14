@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 insert_iterator 的调用。
+// 功能：构造并返回指向 unordered_set<string> 指定位置的 insert_iterator。
 // 名称：inserter<std::unordered_set<std::__cxx11::string,std::hash<std::__cxx11::string>,std::equal_to<std::__cxx11::string>,std::allocator<std::__cxx11::string>>,std::__detail::_Node_iterator<std::__cxx11::string,true,true>>
 // 地址：0xc05ee
 // 组件：libtesting-resources.so

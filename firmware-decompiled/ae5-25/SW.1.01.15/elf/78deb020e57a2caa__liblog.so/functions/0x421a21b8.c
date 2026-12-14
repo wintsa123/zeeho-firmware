@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_log_formatLogLine、write 的调用。
+// 功能：实现 android_log_printLogLine：输出日志或调试信息；调用 android_log_formatLogLine、write、fprintf、partial、__errno_location，使用字符串 "+++ LOG: write partial (%d of %d) "，并访问全局量 LAB_421a2224，根据条件分支处理。
 // 名称：android_log_printLogLine
 // 地址：0x421a21b8
 // 组件：liblog.so

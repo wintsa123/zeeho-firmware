@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：把 worker 挂到指定 worker_pool：加锁设置 worker->pool，将节点加入池的 worker 链表并更新相关计数，供新线程或 rescuer 使用。
 // 名称：worker_attach_to_pool
 // 地址：0xc042aa8c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：skcipher 到 ablkcipher 的 setkey 适配：保存 flags 并调用内部 ablkcipher 的 setkey，回填密钥长度状态位。
 // 名称：skcipher_setkey_ablkcipher
 // 地址：0xc0508014
 // 组件：Linux

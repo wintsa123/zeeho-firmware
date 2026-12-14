@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::ipc_init 的调用。
+// 功能：IpcModulePlugin::startup：模块未创建时返回 -1，否则调用 ipc_init 并返回0。
 // 名称：startup
 // 地址：0x1a142
 // 组件：libnipcmodule.so

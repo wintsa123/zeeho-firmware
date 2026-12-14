@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_normalized_timespec64、SBORROW4 的调用。
+// 功能：根据传入的墙上时间与单调时间重算 wall_to_mono 偏移，归一化并校验偏移字段，随后把差值写入 timekeeper 的 wall_to_mono 与原始时间相关字段。
 // 名称：tk_set_wall_to_mono
 // 地址：0xc04491bc
 // 组件：Linux

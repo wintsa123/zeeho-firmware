@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：清空设备槽：重新获取蓝牙已配对列表，调用 RemoveUnPairedFailed 清理并更新设备列表。
 // 名称：slot_ClearDevice
 // 地址：0x1536c8
 // 组件：libdashclustoractivity.so

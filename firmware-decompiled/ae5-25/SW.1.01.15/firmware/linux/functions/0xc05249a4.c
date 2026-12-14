@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 badblocks_store 的调用。
+// 功能：sysfs badblocks 属性写回调：转调 badblocks_store 处理写入内容。
 // 名称：disk_badblocks_store
 // 地址：0xc05249a4
 // 组件：Linux

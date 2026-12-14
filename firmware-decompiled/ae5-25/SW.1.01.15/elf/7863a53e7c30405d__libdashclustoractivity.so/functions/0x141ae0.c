@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：语言设置右操作：取当前选中语言，调用 VHAL_Languageset 应用并输出调试日志。
 // 名称：RightOperator
 // 地址：0x141ae0
 // 组件：libdashclustoractivity.so

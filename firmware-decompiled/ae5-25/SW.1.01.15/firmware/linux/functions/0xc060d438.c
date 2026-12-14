@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、capable 的调用。
+// 功能：ashmem ioctl：处理 SET/GET_NAME、SET/GET_SIZE、SET/GET_PROTECTION、PIN/UNPIN、PURGE 等命令，维护区间链表与 shmem 后备文件。
 // 名称：ashmem_ioctl
 // 地址：0xc060d438
 // 组件：Linux

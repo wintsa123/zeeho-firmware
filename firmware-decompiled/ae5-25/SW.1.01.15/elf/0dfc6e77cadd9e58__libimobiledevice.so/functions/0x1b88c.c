@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 afc_get_file_info：查询、读取或获取所需数据；调用 FUN_0001aee0、strlen、FUN_0001af10、FUN_0001b044、FUN_0001b41c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：afc_get_file_info
 // 地址：0x1b88c
 // 组件：libimobiledevice.so

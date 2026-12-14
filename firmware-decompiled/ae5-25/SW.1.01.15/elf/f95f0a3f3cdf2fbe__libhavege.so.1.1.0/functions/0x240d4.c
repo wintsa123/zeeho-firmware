@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、ioctl 的调用。
+// 功能：实现 safein：处理相关业务逻辑；调用 __errno_location、ioctl、recv、error_exit，使用字符串 "Unable to read from socket: %d"，并访问全局量 LAB_00024134，根据条件分支处理。
 // 名称：safein
 // 地址：0x240d4
 // 组件：libhavege.so.1.1.0

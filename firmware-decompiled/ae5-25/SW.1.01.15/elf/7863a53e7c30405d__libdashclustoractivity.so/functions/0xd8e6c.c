@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、ConfigWord::isUnableFestival 的调用。
+// 功能：platformtheme::slots_RideEggs(int)：骑行彩蛋索引接收槽；若节日功能被禁用（isUnableFestival 非 0）仅打印 return 日志；否则首次运行时先用 RideEggs_SYSPRO(this,0) 加载已存索引，参数在 1..8 时查重后加入 this+0x588 的 10 槽索引列表并打印 add 日志、调用 RideEggs_SYSPRO(this,1) 保存；最后 slot_checkEggsTimeout。
 // 名称：slots_RideEggs
 // 地址：0xd8e6c
 // 组件：libdashclustoractivity.so

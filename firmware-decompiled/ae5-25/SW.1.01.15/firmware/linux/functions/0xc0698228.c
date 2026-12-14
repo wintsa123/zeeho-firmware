@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、sk_alloc 的调用。
+// 功能：创建 IPv6 套接字：按协议/类型查 inet6_protosw、分配 sock 并初始化，必要时请求协议模块。
 // 名称：inet6_create
 // 地址：0xc0698228
 // 组件：Linux

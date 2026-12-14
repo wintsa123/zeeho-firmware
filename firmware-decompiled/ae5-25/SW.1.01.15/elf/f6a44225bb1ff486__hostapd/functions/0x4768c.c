@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put_flag、nla_nest_start 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nla_put_flag、nla_nest_start、nla_put、nla_put_u32、nla_put_u8，操作全局量 LAB_000476c6，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004768c
 // 地址：0x4768c
 // 组件：hostapd

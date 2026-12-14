@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_init、EVP_PBE_CipherInit 的调用。
+// 功能：实现 PKCS12_pbe_crypt：处理相关业务逻辑；调用 EVP_CIPHER_CTX_init、EVP_PBE_CipherInit、ERR_put_error、EVP_CIPHER_CTX_block_size、CRYPTO_malloc，使用字符串 "p12_decr.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_pbe_crypt
 // 地址：0x1f225c
 // 组件：libECSDK.so

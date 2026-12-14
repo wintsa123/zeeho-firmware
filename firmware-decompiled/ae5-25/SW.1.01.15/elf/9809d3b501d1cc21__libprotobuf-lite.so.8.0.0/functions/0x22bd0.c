@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 pbVar4 + iVar1。
+// 功能：实现 WriteVarint64ToArray：设置、写入或发送数据；调用 google::protobuf::io::CodedOutputStream::WriteVarint64ToArray，操作全局量 LAB_00022c12、LAB_00022c1a，根据条件分支处理，返回处理结果。
 // 名称：WriteVarint64ToArray
 // 地址：0x22bd0
 // 组件：libprotobuf-lite.so.8.0.0

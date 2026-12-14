@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_chip），调用 __irq_get_desc_lock、__irq_put_desc_unlock、irq_mark_irq。
+// 功能：持锁为 IRQ 安装新的 irq_chip，若传入空芯片则标记无芯片并提示
 // 名称：irq_set_chip
 // 地址：0xc0440704
 // 组件：Linux

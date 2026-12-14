@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo::lastModified、QDateTime::toString 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QFileInfo::lastModified、QDateTime::toString、QDateTime::~QDateTime，返回处理结果。
 // 名称：FUN_4194630c
 // 地址：0x4194630c
 // 组件：libQt5Widgets.so.5.3.2

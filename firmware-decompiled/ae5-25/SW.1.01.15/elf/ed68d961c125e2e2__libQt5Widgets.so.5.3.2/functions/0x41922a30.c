@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 qt_accHotKey：处理相关业务逻辑；返回处理结果。
 // 名称：qt_accHotKey
 // 地址：0x41922a30
 // 组件：libQt5Widgets.so.5.3.2

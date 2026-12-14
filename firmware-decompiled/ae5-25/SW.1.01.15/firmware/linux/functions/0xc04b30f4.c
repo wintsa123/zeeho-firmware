@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_start_plug、write_cache_pages 的调用。
+// 功能：块设备 writepages：若 bdev inode 地址空间有 backing_dev_info 则在 blk plug 内调用 write_cache_pages，以 0xc04698a5 作为 writepage 回调写回全部脏页
 // 名称：blkdev_writepages
 // 地址：0xc04b30f4
 // 组件：Linux

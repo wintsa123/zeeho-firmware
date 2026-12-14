@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f19ce4、FUN_00f58d88。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f19ce4、FUN_00f58d88、FUN_00f0a0c4、FUN_00f3504c、FUN_00f003c0，使用字符串 "car iop start.. "，并访问全局量 LAB_00f5eae4_1，根据条件分支处理。
 // 名称：FUN_00f1cacc
 // 地址：0xf1cacc
 // 组件：U-Boot

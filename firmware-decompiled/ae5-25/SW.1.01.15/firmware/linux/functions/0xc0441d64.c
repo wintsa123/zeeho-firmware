@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的释放路径（irq_domain_free_irqs_common），调用 irq_get_irq_data、irq_domain_free_irqs_recursive。
+// 功能：irq_domain 通用释放流程：取得 irq_data、清空映射信息并递归释放子域资源
 // 名称：irq_domain_free_irqs_common
 // 地址：0xc0441d64
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetPrivate::QWidgetPrivate、QMessageDialogOptions::QMessageDialogOptions 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QWidgetPrivate::QWidgetPrivate、operator_new、QMessageDialogOptions::QMessageDialogOptions，操作全局量 PTR_FUN_4191ad94_1_41a2c994、DAT_4191a9dd，读写参数对象字段，返回处理结果。
 // 名称：FUN_4191aae0
 // 地址：0x4191aae0
 // 组件：libQt5Widgets.so.5.3.2

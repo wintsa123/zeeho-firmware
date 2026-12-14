@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BlueToothModule::initial：创建 BlueToothModuleImpl 并保存为 QSharedPointer，初始化电话历史/电话簿/音乐/电话数据，连接槽并启动 1000ms 定时器。
 // 名称：initial
 // 地址：0x2e8e8
 // 组件：libbluetoothmodule.so

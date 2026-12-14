@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QRinput_getByteStream。
+// 功能：估算 QRinput 全部块编码后的总位数（逐块调用 FUN_41ea8fa0 并累加）。
 // 名称：FUN_41ea9434
 // 地址：0x41ea9434
 // 组件：libcomviews.so.1.0.0

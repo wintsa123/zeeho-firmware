@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00188f14。
+// 功能：实现 x_GetSubDoc[abi:cxx11]：查询、读取或获取所需数据；调用 ECSDK_MARKUP::CMarkup::x_GetSubDoc_abi_cxx11_、FUN_00188f14，使用字符串 "[ECTimerManager]run: end"，并访问全局量 LAB_0018c298，根据条件分支处理。
 // 名称：x_GetSubDoc[abi:cxx11]
 // 地址：0x18c214
 // 组件：libECSDK.so

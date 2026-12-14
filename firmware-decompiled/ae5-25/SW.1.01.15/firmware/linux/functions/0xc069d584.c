@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_get_table、fib6_locate 的调用。
+// 功能：在 IPv6 主路由表中按前缀与表标志查找与指定设备匹配的 addrconf 自动前缀路由，命中后递增路由引用计数并返回该 rt6_info。
 // 名称：addrconf_get_prefix_route
 // 地址：0xc069d584
 // 组件：Linux

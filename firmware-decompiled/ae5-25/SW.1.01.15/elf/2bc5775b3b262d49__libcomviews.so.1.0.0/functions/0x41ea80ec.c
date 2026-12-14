@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getDataLengthBit 的调用。
+// 功能：计算微 QR 数据长度（字节）。
 // 名称：MQRspec_getDataLength
 // 地址：0x41ea80ec
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::ToStr、PushText 的调用。
+// 功能：将 long long 文本经 XMLUtil::ToStr 转换后调用 PushText(char const*, false) 以转义文本形式输出。
 // 名称：PushText
 // 地址：0x389d3c
 // 组件：libaws-cpp-sdk-core.so

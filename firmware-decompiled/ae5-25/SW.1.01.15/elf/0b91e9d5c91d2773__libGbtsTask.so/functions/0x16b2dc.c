@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtAvrcpMessagePut 的调用。
+// 功能：实现 CsrBtAvrcpDisconnectIndSend：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、__stack_chk_fail、CsrBtAvrcpMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpDisconnectIndSend
 // 地址：0x16b2dc
 // 组件：libGbtsTask.so

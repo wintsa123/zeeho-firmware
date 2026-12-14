@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_clean_up、aws_mem_release 的调用。
+// 功能：销毁 HTTP 客户端引导对象：若持有连接哈希表则清理，并释放结构内存。
 // 名称：aws_http_client_bootstrap_destroy
 // 地址：0x421b9e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 0x10。
+// 功能：CRC32C 软件实现入口：按数据长度分档选择对应的 CRC32C 查表分组函数计算。
 // 名称：aws_checksums_crc32c_sw
 // 地址：0x558d2c
 // 组件：libaws-cpp-sdk-core.so

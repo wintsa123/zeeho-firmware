@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、find 的调用。
+// 功能：实现 RegisterCallback：初始化、分配或创建对象并建立所需关联；调用 spfileplayer::SPFilePlayerImpl::RegisterCallback、__android_log_print、find、_M_emplace_unique<std::pair<int,SPCallbackBase*>>，使用字符串 "FilePlayerClient"，根据条件分支处理，读写参数对象字段。
 // 名称：RegisterCallback
 // 地址：0x19b84
 // 组件：libspfileplayer.so

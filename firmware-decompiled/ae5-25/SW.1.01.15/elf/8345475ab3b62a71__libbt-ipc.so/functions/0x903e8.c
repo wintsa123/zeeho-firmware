@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x40000000。
+// 功能：整数平方根向下取整：按数值大小分段并用结果增量比较逼近 floor(sqrt)。
 // 名称：WebRtcSpl_SqrtFloor
 // 地址：0x903e8
 // 组件：libbt-ipc.so

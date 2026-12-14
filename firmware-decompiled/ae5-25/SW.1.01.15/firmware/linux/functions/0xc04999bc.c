@@ -1,4 +1,4 @@
-// 功能：功能未能确认；虚拟文件系统的创建路径（vfs_create），调用 inode_permission。
+// 功能：在目录中创建普通文件：may_create 检查（父目录写/执行权限、目标不存在），检查目录 i_op->create，调用 filesystem 的 create 回调，随后 d_instantiate 与 fsnotify_create。
 // 名称：vfs_create
 // 地址：0xc04999bc
 // 组件：Linux

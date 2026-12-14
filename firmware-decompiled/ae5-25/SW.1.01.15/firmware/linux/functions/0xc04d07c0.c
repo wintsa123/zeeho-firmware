@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、up_write 的调用。
+// 功能：注销 config_group：写锁下 configfs_detach_prep 与 configfs_detach_group，删除 dentry，再 unlink_group 从父项摘除。
 // 名称：configfs_unregister_group
 // 地址：0xc04d07c0
 // 组件：Linux

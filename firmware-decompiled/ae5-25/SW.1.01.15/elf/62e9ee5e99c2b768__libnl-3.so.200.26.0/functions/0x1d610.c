@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_send_auto、nlmsg_free 的调用。
+// 功能：实现 nl_send_sync：设置、写入或发送数据；调用 nl_send_auto、nlmsg_free、nl_cb_clone、nl_cb_set、nl_recvmsgs，操作全局量 LAB_0001c758_1，根据条件分支处理，读写参数对象字段。
 // 名称：nl_send_sync
 // 地址：0x1d610
 // 组件：libnl-3.so.200.26.0

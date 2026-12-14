@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_strstart、av_strlcpy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_strstart、av_strlcpy、FUN_00070374、__errno_location、FUN_000704dc，使用字符串 "unix:"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0009bf1c
 // 地址：0x9bf1c
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、OPENSSL_sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_printf、OPENSSL_sk_num、OPENSSL_sk_value、GENERAL_NAME_print、BIO_puts，使用字符串 "%*sFull Name: "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0016b45c
 // 地址：0x16b45c
 // 组件：libcrypto.so.1.1

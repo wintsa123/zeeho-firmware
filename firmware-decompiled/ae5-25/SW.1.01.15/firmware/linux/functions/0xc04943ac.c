@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_super_part_0 的调用。
+// 功能：获取指定块设备对应的活动超级块封装：设备非空时调用 get_super_part_0
 // 名称：get_super
 // 地址：0xc04943ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：seq_file hlist 迭代的 next 回调：pos 递增并处理进位；当前节点为特殊哨兵值 1 时取 head->first，否则取 node->next
 // 名称：seq_hlist_next
 // 地址：0xc04a7e28
 // 组件：Linux

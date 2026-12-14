@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414dac1c。
+// 功能：实现 licensee：处理相关业务逻辑；调用 QLibraryInfo::licensee、FUN_414dac1c，使用字符串 "Open Source"，返回处理结果。
 // 名称：licensee
 // 地址：0x414da522
 // 组件：libQt5Core.so.5.3.2

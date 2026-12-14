@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fxstat、open 的调用。
+// 功能：实现 RAND_keep_random_devices_open：初始化、分配或创建对象并建立所需关联；调用 FUN_00133988、__fxstat、open、close，操作全局量 DAT_001de1f0、DAT_001d3d78，根据条件分支处理，包含循环遍历。
 // 名称：RAND_keep_random_devices_open
 // 地址：0x1331c4
 // 组件：libcrypto.so.1.1

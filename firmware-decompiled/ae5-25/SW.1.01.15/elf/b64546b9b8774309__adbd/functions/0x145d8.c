@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、select 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、select、__errno_location、fcntl、FUN_000145a4，使用字符串 "fdevent_process"，并访问全局量 DAT_000e32f4，根据条件分支处理。
 // 名称：FUN_000145d8
 // 地址：0x145d8
 // 组件：adbd

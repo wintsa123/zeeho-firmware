@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_disassoc_cmd、free_mlme_ap_info 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 rtw_disassoc_cmd、free_mlme_ap_info、rtw_dev_unload、printk、rtw_free_drv_sw，使用字符串 "%s%sRTW: +r871xu_dev_remove, hw_init_complete…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006b570
 // 地址：0x6b570
 // 组件：8733bs.ko

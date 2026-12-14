@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer、QImage 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QTimer::~QTimer、FUN_4186e0e4、QImage::~QImage、QPixmap::~QPixmap、QWidget::~QWidget，操作全局量 PTR_LAB_418dca3c_1_41a2a2f0、PTR_LAB_418dcf98_1_41a2a3c0，读写参数对象字段，返回处理结果。
 // 名称：FUN_418dcf46
 // 地址：0x418dcf46
 // 组件：libQt5Widgets.so.5.3.2

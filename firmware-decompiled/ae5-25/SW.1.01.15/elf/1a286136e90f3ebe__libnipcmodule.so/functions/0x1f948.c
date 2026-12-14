@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1000 写入 param_1 偏移 0x20 处的操作。
+// 功能：api_data_normal：复制源车辆数据到目标结构并写入 normal 模式默认字段（1/1/1、1000、100、0xA2C2A）。
 // 名称：api_data_normal
 // 地址：0x1f948
 // 组件：libnipcmodule.so

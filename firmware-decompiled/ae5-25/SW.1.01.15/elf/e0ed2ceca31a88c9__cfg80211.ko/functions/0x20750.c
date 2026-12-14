@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、genlmsg_put 的调用。
+// 功能：实现 nl80211_tx_mgmt：处理相关业务逻辑；调用 memset、FUN_0001e034、__alloc_skb、genlmsg_put、cfg80211_mlme_mgmt_tx，操作全局量 LAB_00020912、LAB_00020904，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_tx_mgmt
 // 地址：0x20750
 // 组件：cfg80211.ko

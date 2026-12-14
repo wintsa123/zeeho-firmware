@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0x250 处的函数指针间接调用。
+// 功能：不使用纠错的读页回调：先读主区数据，再按 ECC 布局把 OOB 数据读到 oob_poi，返回 0。
 // 名称：nand_read_page_raw_syndrome
 // 地址：0xc05ad360
 // 组件：Linux

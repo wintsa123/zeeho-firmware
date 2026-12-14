@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Autolock::Autolock、shared_ptr 的调用。
+// 功能：实现 run：解析输入并执行相应处理流程；调用 VideoSessionStartWorkItem::run、Autolock::Autolock、std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>::duration<int,void>、std::this_thread::sleep_for<long_long,std::ratio<1ll,1000000ll>>、memset，使用字符串 " [js] xml set width = %d,…
 // 名称：run
 // 地址：0x54972
 // 组件：libECSink.so

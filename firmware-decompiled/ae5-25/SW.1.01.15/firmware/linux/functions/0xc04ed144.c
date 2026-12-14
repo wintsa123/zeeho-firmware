@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：debugfs atomic_t 属性读回调：读取 atomic 当前值并按有符号 32 位符号扩展为 64 位结果返回。
 // 名称：debugfs_atomic_t_get
 // 地址：0xc04ed144
 // 组件：Linux

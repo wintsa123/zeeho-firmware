@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_paired_device、app_delete_paired_device_of_index 的调用。
+// 功能：查询/删除已配对设备列表命令：带参数时按序号、全 F 地址或指定地址删除配对设备并上报绑定结果，无参数时输出 +PLIST 列表与结束标记 +PLIST=E。
 // 名称：cmdQueryDeletePairedList
 // 地址：0x3fde4
 // 组件：libbt-ipc.so

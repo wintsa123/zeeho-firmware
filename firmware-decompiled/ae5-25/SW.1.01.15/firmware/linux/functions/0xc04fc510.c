@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_init_ids 的调用。
+// 功能：初始化消息队列 IPC 命名空间：设置消息队列参数上限并调用 ipc_init_ids 初始化 msg_ids 及其 idr。
 // 名称：msg_init_ns
 // 地址：0xc04fc510
 // 组件：Linux

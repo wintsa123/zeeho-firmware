@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClientBootstrapCallbackData、aws_mem_release 的调用。
+// 功能：释放 ClientBootstrapCallbackData：先析构对象（含其 std::function/promise），再调 aws_mem_release。
 // 名称：Delete<Aws::Crt::Io::ClientBootstrapCallbackData>
 // 地址：0x3fc168
 // 组件：libaws-cpp-sdk-core.so

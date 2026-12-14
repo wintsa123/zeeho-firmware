@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::mutex::unlock。
+// 功能：互斥锁解锁封装：在运行标志为真时调用 pthread_mutex_unlock 并返回其结果。
 // 名称：FUN_0009e26c
 // 地址：0x9e26c
 // 组件：libtesting-resources.so

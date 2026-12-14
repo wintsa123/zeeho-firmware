@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_EncodeInit、strlen 的调用。
+// 功能：实现 PEM_write_bio：设置、写入或发送数据；调用 EVP_EncodeInit、strlen、BIO_write、CRYPTO_malloc、EVP_EncodeUpdate，使用字符串 "-----BEGIN"，并访问全局量 LAB_002b3c7c，根据条件分支处理。
 // 名称：PEM_write_bio
 // 地址：0x1e2370
 // 组件：libECSDK.so

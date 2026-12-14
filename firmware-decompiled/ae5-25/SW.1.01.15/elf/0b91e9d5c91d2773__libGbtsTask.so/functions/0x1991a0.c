@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmRfcFindRfcConnElementFromDeviceAddrState、CsrCmnListSearch 的调用。
+// 功能：实现 CsrBtCmDmUpdateAndClearCachedParamDirect：设置、写入或发送数据；调用 CsrBtCmRfcFindRfcConnElementFromDeviceAddrState、CsrCmnListSearch、CsrBtBdAddrEq、dm_hci_read_clock_offset、dm_clear_param_cache_req，操作全局量 LAB_001991d6、LAB_001991e4，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmDmUpdateAndClearCachedParamDirect
 // 地址：0x1991a0
 // 组件：libGbtsTask.so

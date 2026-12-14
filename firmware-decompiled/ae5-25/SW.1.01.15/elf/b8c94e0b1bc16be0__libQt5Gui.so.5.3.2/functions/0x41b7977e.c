@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPageSize::isValid、QPageSize::name 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、QPageSize::isValid、FUN_41ad6b6c、QPageSize::name、QString::arg，操作全局量 DAT_41bd17e4、DAT_41bd178c，根据条件分支处理，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x41b7977e
 // 组件：libQt5Gui.so.5.3.2

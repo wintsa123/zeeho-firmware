@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar3 偏移 0x6d90 处的操作。
+// 功能：实现 memalign：处理相关业务逻辑；调用 FUN_000da268、FUN_000e833c、FUN_000dbd74、FUN_000e88fc、FUN_000dab68，操作全局量 DAT_001899ba、DAT_0015e9ec，根据条件分支处理，读写参数对象字段。
 // 名称：memalign
 // 地址：0xd15f0
 // 组件：libasan.so.5.0.0

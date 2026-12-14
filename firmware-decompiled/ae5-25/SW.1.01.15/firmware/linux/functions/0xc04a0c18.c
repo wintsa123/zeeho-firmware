@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockref_mark_dead、d_lru_del 的调用。
+// 功能：销毁 dentry 的内部流程：标记 DCACHE_DENTRY_KILLED、移出 LRU、若仍 hashed 则 ___d_drop、无 inode 时 dentry_unlink_inode、清父连接、dentry_free；处理 dentry 使用计数与引用计数。
 // 名称：__dentry_kill
 // 地址：0xc04a0c18
 // 组件：Linux

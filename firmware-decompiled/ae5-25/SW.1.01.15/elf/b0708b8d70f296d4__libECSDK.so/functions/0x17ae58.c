@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str 的调用。
+// 功能：实现 find：查询、读取或获取所需数据；调用 Json::Value::find、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str、throwLogicError、operator_delete，使用字符串 "in Json::Value::find(key, end, found): requir…"，根据条件分支处理，返回处理结果。
 // 名称：find
 // 地址：0x17ae58
 // 组件：libECSDK.so

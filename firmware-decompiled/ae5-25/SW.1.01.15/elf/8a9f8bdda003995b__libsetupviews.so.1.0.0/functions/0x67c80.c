@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：QHash<QStandardItem*,ScaleSetSlider*>::duplicateNode：复制哈希节点的键指针与滑条指针值。
 // 名称：duplicateNode
 // 地址：0x67c80
 // 组件：libsetupviews.so.1.0.0

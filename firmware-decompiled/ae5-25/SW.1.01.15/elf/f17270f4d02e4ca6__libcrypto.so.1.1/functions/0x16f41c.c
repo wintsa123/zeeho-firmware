@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get_subject_name、X509_get_issuer_name 的调用。
+// 功能：实现 X509_check_issued：检查条件或比较数据并返回判断结果；调用 X509_get_subject_name、X509_get_issuer_name、X509_NAME_cmp、FUN_0016ee44、X509_check_akid，根据条件分支处理，返回处理结果。
 // 名称：X509_check_issued
 // 地址：0x16f41c
 // 组件：libcrypto.so.1.1

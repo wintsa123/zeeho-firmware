@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNodeListGetString、xmlStrdup 的调用。
+// 功能：实现 xmlTextReaderValue：处理相关业务逻辑；调用 xmlNodeListGetString、xmlStrdup，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：xmlTextReaderValue
 // 地址：0xa9e70
 // 组件：libxml2.so.2.9.4

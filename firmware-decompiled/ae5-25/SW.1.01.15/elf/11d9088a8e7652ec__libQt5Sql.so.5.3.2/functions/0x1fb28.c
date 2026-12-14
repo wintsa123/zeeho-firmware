@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001f3dc。
+// 功能：实现 userName：处理相关业务逻辑；调用 QSqlDatabase::userName、FUN_0001f3dc，返回处理结果。
 // 名称：userName
 // 地址：0x1fb28
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedTimerCancel、CsrSchedTimerSet 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrSchedTimerCancel、CsrSchedTimerSet、FUN_0015ed1c、__stack_chk_fail，操作全局量 DAT_0015b451，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015f964
 // 地址：0x15f964
 // 组件：libGbtsTask.so

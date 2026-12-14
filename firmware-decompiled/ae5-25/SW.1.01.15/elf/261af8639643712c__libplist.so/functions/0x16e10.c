@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 node_first_child、node_next_sibling 的调用。
+// 功能：实现 node_child_position：处理相关业务逻辑；调用 node_first_child、node_next_sibling，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：node_child_position
 // 地址：0x16e10
 // 组件：libplist.so

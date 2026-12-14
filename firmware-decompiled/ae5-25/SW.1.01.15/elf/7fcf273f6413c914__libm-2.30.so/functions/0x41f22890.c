@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、ABS 的调用。
+// 功能：实现 __lgamma_r_finite：处理相关业务逻辑；调用 ABS、logf64、NAN、floorl、VectorSignedToFloat，操作全局量 LAB_41f22a0e、DAT_41f5e300，按多分支选择处理路径，包含循环遍历。
 // 名称：__lgamma_r_finite
 // 地址：0x41f22890
 // 组件：libm-2.30.so

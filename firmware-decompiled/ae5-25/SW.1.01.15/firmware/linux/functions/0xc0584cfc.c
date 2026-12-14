@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、device_attach 的调用。
+// 功能：总线设备重扫辅助：对尚未绑定驱动的设备加锁后调用 device_attach，返回绑定尝试结果。
 // 名称：bus_rescan_devices_helper
 // 地址：0xc0584cfc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 a2dp_sink_get_state、UPRINT 的调用。
+// 功能：A2DP 状态查询命令：若 A2DP profile 位（theAPP+0xb8 的 0x20）启用则取 a2dp_sink_get_state()，否则为 0，并通过 UPRINT 输出 "命令名=值"。
 // 名称：cmdA2dpQueryStatus
 // 地址：0x39d34
 // 组件：libbt-ipc.so

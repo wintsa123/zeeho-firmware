@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002bce4。
+// 功能：实现 sqlite3_result_error16：输出日志或调试信息；调用 FUN_0002bce4，读写参数对象字段。
 // 名称：sqlite3_result_error16
 // 地址：0x2c200
 // 组件：libsqlite3.so.0.8.6

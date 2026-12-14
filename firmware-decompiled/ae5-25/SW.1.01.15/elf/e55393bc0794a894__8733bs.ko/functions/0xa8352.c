@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_Read1Byte、rtw_mdelay_os 的调用。
+// 功能：实现 halbtcoutsrc_WaitLIndirectReg_Ready：执行同步、等待或加解锁操作；调用 halbtcoutsrc_Read1Byte、rtw_mdelay_os，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：halbtcoutsrc_WaitLIndirectReg_Ready
 // 地址：0xa8352
 // 组件：8733bs.ko

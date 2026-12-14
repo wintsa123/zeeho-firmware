@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::model、QMetaObject::cast 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAbstractItemView::model、QMetaObject::cast、QAbstractItemView::mouseMoveEvent、FUN_418c4a18、FUN_418c80c8，操作全局量 PTR_staticMetaObject_41a293e0，根据条件分支处理。
 // 名称：FUN_418c7804
 // 地址：0x418c7804
 // 组件：libQt5Widgets.so.5.3.2

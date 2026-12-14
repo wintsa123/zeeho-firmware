@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_current_tx_num、phy_get_capable_tx_num 的调用。
+// 功能：实现 phy_get_txpwr_by_rate_total_mbm：查询、读取或获取所需数据；调用 phy_get_current_tx_num、phy_get_capable_tx_num、phy_get_txpwr_by_rate_single_mbm、mb_of_ntx，根据条件分支处理。
 // 名称：phy_get_txpwr_by_rate_total_mbm
 // 地址：0x9efd0
 // 组件：8733bs.ko

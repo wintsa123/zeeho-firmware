@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、strcpy 的调用。
+// 功能：把 PBAP 收到的联系人照片数据追加写入配置目录下的 cover 文件。
 // 名称：pbapc_save_photo
 // 地址：0x4f0d4
 // 组件：libbt-ipc.so

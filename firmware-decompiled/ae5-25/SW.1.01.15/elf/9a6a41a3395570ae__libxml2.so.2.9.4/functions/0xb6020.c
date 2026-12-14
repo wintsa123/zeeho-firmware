@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlInitializeDict、xmlRMutexLock 的调用。
+// 功能：实现 xmlDictFree：清理、释放相关资源或注销对象；调用 __xmlInitializeDict、xmlRMutexLock、xmlRMutexUnlock，操作全局量 DAT_000f7c74、DAT_000f7c78，根据条件分支处理，包含循环遍历。
 // 名称：xmlDictFree
 // 地址：0xb6020
 // 组件：libxml2.so.2.9.4

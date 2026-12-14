@@ -9,7 +9,7 @@
     "external": 18,
     "entries": 44,
     "functions": 26,
-    "unconfirmed": 4,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -227,9 +227,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x8a60.c",
-      "sha256": "1ce38ac731ddd8b0d28f6c4b8cff912ff780d5c76080ddb32e9ce3c8cc2fef54",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f597336f1417b24eb9761d6f83cf19119302369879f5ec981795c3b8de858b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_type_children、g_fprintf、g_type_name、strlen、fputc；使用字符串 \"%s%s \"；并访问全局量 DAT_00011878"
     },
     {
       "address": "0x8cd8",
@@ -237,9 +238,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x8cd8.c",
-      "sha256": "c16ba50ab64a37f1cb39a801e1530eaa145a9ddbb612c533bd4d761b2238e116",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e1eaee1fb084d781ae3bada7caa18daf3c83273feb653dccfd9f8229a65aeef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_fprintf；使用字符串 \"usage: gobject-query <qualifier> [-r <type>] …\"；返回处理结果"
     },
     {
       "address": "0x8dfc",
@@ -247,9 +249,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x8dfc.c",
-      "sha256": "22cc6e8a5ec503b0bc0ed30079c26a1abe7b417f24353aa246e6f6d9732ff303",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5cde488409742be6f3e082404512efb083983fd6ccb53dee0975fece2484a69e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_log_set_always_fatal、g_malloc_n、memcpy、FUN_00008a60、g_type_name；使用字符串 \"-s\"；并访问全局量 DAT_00009460"
     },
     {
       "address": "0x93c8",
@@ -257,9 +260,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x93c8.c",
-      "sha256": "d1fcdba19813e326ac41118e838d9f9188da6cf2954a01efb7de3a32cdce61d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbaa3ad3de87dc894511f114041ea854aa8414d404057225bc26c26a932f4d01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_init；包含循环遍历"
     },
     {
       "address": "0x9430",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取 clk_hw 对应时钟的名称：hw 为空返回 NULL；否则取 hw->core（*hw）并返回 core->name（首字段字符串指针）。
 // 名称：__clk_get_name
 // 地址：0xc054d22c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_is_packet_buffer_reserved、hci_can_send_prepared_acl_packet_now 的调用。
+// 功能：ACL 包发送条件判断：包缓冲未被保留时进一步检查已准备 ACL 包是否可发送。
 // 名称：hci_can_send_acl_packet_now
 // 地址：0x5680c
 // 组件：libbt-ipc.so

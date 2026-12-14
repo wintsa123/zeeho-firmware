@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning 的调用。
+// 功能：实现 png_get_eXIf：查询、读取或获取所需数据；调用 png_warning，使用字符串 "png_get_eXIf does not work; use png_get_eXIf_…"，返回处理结果。
 // 名称：png_get_eXIf
 // 地址：0x42058810
 // 组件：libpng16.so.16.37.0

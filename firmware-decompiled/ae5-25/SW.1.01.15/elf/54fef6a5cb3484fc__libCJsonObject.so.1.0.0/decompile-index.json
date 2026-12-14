@@ -9,7 +9,7 @@
     "external": 37,
     "entries": 237,
     "functions": 200,
-    "unconfirmed": 126,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -557,9 +557,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x139e8.c",
-      "sha256": "84b4aad0b3319b20b48af7b4c3d332d96210171b9614cb8c49237d04b41b8947",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc4c78283829308c203cd636cc0b073c1a9a7366ff3dc31e8760966b4a370711",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_0002a0f8；根据条件分支处理"
     },
     {
       "address": "0x13a10",
@@ -567,9 +568,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a10.c",
-      "sha256": "7cf142a314e320508b0dcad6648fd114d1878e9fbca30983691772a59f380f22",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a8c65dd80db301fde8ac61a619e4024706a528c71e424273ce4514d33fa391b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、memcpy；操作全局量 DAT_0002a0f8；根据条件分支处理"
     },
     {
       "address": "0x13a38",
@@ -577,9 +579,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a38.c",
-      "sha256": "67ad1d46929303e0d006d23110986e03d840b3213a077aa6682403aa80baebed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83dca5ab67603f98e53873ff314a20a2707de34da779c186ca4b0413ca277d9d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x13a84",
@@ -587,9 +590,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a84.c",
-      "sha256": "6e9e7afac6509391825285d0127374c961361cd47fbb26af0ced474451513693",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f0a93f7526455a2a45e75c6118ba1b24fd58c526e74fafd55c0324ab572e1fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __isoc99_sscanf；操作全局量 DAT_0002a104、DAT_0002a0f8；按多分支选择处理路径"
     },
     {
       "address": "0x13ce0",
@@ -597,9 +601,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ce0.c",
-      "sha256": "9a3e7e42c1c2efba036915ef9cd8cce67dfc6b6cd5a72edfdb36c489cd4d7cc8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9baaee3b17f69c5b282125dc2612fab1b592f9636efcc580f4e9b8c549bd90cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strncmp、FUN_00013a84、FUN_000139e8、VectorSignedToFloat、pow；使用字符串 \"null\"；并访问全局量 DAT_0002a104"
     },
     {
       "address": "0x14134",
@@ -607,9 +612,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14134.c",
-      "sha256": "386a7b8c78362be620ec9ef2afed418630338fb95ef916acdc55340e12d92c8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0cf5fdaed9028417d59eb4bb23b7b136ca2959650fd6b81efd4c31704a1ff941",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strchr、sprintf；使用字符串 \"\"\\\\\\b\\f \\r\\t\"；并访问全局量 LAB_00014170"
     },
     {
       "address": "0x14264",
@@ -617,9 +623,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14264.c",
-      "sha256": "44709b9d4493109b6679c9ccd2c8bf316c31f5d85895c2e283a38a3a9939be74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad7a4e471a82bbd847236795bc381a884c0390cf57403fc54c22937b9ce1c18d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __ctype_tolower_loc；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14290",
@@ -627,9 +634,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14290.c",
-      "sha256": "d81a139483ce6e33884a935e5ae4eba884b0b88efef151f3d15b3c246ae2d366",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f9a37dfb2b95a46d57d70d0afbc896c1a7ac18dff5717502c2dab1db3f76fbb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013a10、sprintf、ABS、FUN_00014134、memset；使用字符串 \"%d\"；并访问全局量 LAB_00014498"
     },
     {
       "address": "0x14870",
@@ -646,9 +654,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x148d0.c",
-      "sha256": "26e0d3b7e56e6b81960c1461c02d73f94add669c65bb2e4706d734dd05c24f4a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af6d8a034a1c7740e3c84298186a848a5ec7c3f4ef97a001fa01374a8bd4dc67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_0002a0fc；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1492c",
@@ -656,9 +665,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1492c.c",
-      "sha256": "c54445442f3ac89c1aed451f0a0f7d894df393b00c9c839fd32bfd35ae490f9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4a64e24c9fbc761908243eb79f2f58006714ca49b9eeeb642f2be18e4552f76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8、FUN_00013ce0、FUN_000148d0；操作全局量 DAT_0002a104；根据条件分支处理"
     },
     {
       "address": "0x14970",
@@ -684,9 +694,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14980.c",
-      "sha256": "8af97b123c53d310adcc09a669664c4acb1049495336fcd26934dd88f87cf1db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e863e9a61594a5705b27af7c1ffc284edf7b226e189ff47b3e61921d6a25466",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14994",
@@ -694,9 +705,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14994.c",
-      "sha256": "d0cd226c1e30c076e5997ceb42555942bd525b0dce6716526d21c9f84d1ca077",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ce43b1aaf3f9bc73928b674c1cd96263d3116460b4d76773c12ee9f1c5c8c6e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x149b4",
@@ -704,9 +716,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x149b4.c",
-      "sha256": "c92d11565c500cd4f0052e9b8500c32da89092b13834e56653b91303c23491b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "402097296fdaa8674b04271237a32c399bf9f93a11e39f0bbd0a373d52a5ec30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014264；操作全局量 LAB_000149c8；根据条件分支处理"
     },
     {
       "address": "0x149dc",
@@ -714,9 +727,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x149dc.c",
-      "sha256": "1542755e1e2edf78f081edf2eca540186856b0bbb5158196d077423bdfc16ca8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d711f27af2e4a7016a262c2347d80e45aedfcaafc04aabdd466ded57b8e2986",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x149f4",
@@ -724,9 +738,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x149f4.c",
-      "sha256": "66ef5e6e2478a457770ce2d693dd34ce46583735b70bab928b037ba78d306eaf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be69cfa7eb72c287571a32e307bbab1eebda9c1b970a37285c3f7e0d2c78d7ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14a08",
@@ -734,9 +749,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a08.c",
-      "sha256": "19028d20c997dfc38bef89782c7ee13a513962372f107bd668807c087ff70712",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2470b1430ae308acd0df93e2f1ae6bb684716d3686e7c8cb0004a25ad542385e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013a10；操作全局量 DAT_0002a0fc；根据条件分支处理"
     },
     {
       "address": "0x14a44",
@@ -744,9 +760,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a44.c",
-      "sha256": "0db26cbec8adc2747053abf1867b67a72346622439e804dd4a4bdbd1fa6c968f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f5e5c506fad4260f893b80c5dd825b2f5a7b5c2b1398ef7f07b6b68e3ba40a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013a38；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14a68",
@@ -754,9 +771,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a68.c",
-      "sha256": "e84693783779bcb2aece04ea57e5aac6b200613a979d745a3fcdfdd9cf3420c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "342b8f947722c1ec2277332ce7f8c18f8264ea5005d36b487e854111338c12ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013a38、FUN_00014a08"
     },
     {
       "address": "0x14a80",
@@ -764,9 +782,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a80.c",
-      "sha256": "4330071c3992a139c78fb9b2a922196bc7e36227f994b24687014ebb43d33cb9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34ca8dab949ba0906703a6c6e8d311fe08125274af7a5e90f974923f134cb26b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14ac8",
@@ -774,9 +793,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14ac8.c",
-      "sha256": "3abd5a291d0e6c73aef177698f422224f0a70f9a0cac0d411319046d26397e42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bfa02df2410b6fd785f814e2a83f9a707424c789679391cd9ee7840b1adab52a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014a80、FUN_000148d0"
     },
     {
       "address": "0x14ad4",
@@ -784,9 +804,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14ad4.c",
-      "sha256": "f5c71df3dafa83b5911cc0b02394962652e0b89c5adddcc94b18b7d9ece04cd1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b66db602d1bd9dc740ad39f9b237794659a55eddbb82b22a1c0c64256705f7b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014a80、FUN_00014264；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14b10",
@@ -794,9 +815,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b10.c",
-      "sha256": "a419827995f7abbb64b281438578968f694ab753570cc276e09841a945588484",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "113aea900605fef17a6a748eeab3d88ef3cac5b84d3431a681dd98fe4aaf8430",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014ad4、FUN_000148d0"
     },
     {
       "address": "0x14b1c",
@@ -804,9 +826,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b1c.c",
-      "sha256": "edb3e0e09eeccfcaec8787a7de8d8f90f570fdfcafcb80c276b600e14bafaa0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b979c43f659dc0052dd4cbafd8d7954b876451cad3fd2fe7d185661ad6f67246",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000148d0；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14b6c",
@@ -814,9 +837,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b6c.c",
-      "sha256": "7a3ffd6d784b7d3fffce58eb591ec45b3440f4c515cebca706c718f287e0f54d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4b58d43a0d35b22aa1e24d8b2954590b66950a079d0c41d94b31e19ff562e05",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013a10、FUN_00014b1c、FUN_00014264；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14bb8",
@@ -824,9 +848,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14bb8.c",
-      "sha256": "8030ce3f364d0b22d735146cdc9f798824036519082a6be106b04d9d16eb66c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2cafaf0aa231d93640898fc69199438f757a01c8ffaf18742733f0453b86d75a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14be8",
@@ -834,9 +859,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14be8.c",
-      "sha256": "eda581f0b85bdbba3b9e6a2e46f60070067530526fbd3cd6e22cf3a9a84a04d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e3458ab20d99dba87a75ff553e63142a932c4b0c04f26d71eb5c9724b36deab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14bfc",
@@ -844,9 +870,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14bfc.c",
-      "sha256": "06fda7630bba5c1b9787a8a2d359fe4ee67dcc900e09b3848f4757a1ce9c5fcc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c84f3b4c7a09dff05023a97391d5c76b4f3f1ae96ae04d34de7fba23cf200fb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8、__aeabi_d2lz；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14c28",
@@ -854,9 +881,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c28.c",
-      "sha256": "bfab595073786e4c640626c3da4e18eb955e3589570f26520799133251cabf61",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f661463aa40547c745b88c4915f13530a0ce844a9b8b5f6bfa199c1b22fd6334",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8、__aeabi_ul2d；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14c54",
@@ -864,9 +892,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c54.c",
-      "sha256": "3400836788188a662a52968810e129dfaf9d2efbdd4cc913d782121e6bc5a9f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3912995dbe0a297531bc629647968533c8086b91043518197cd681439b9ecf45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8、FUN_00013a10；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14c70",
@@ -874,9 +903,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c70.c",
-      "sha256": "a598f93a659f8fd75a6e4f57d01aa70743c178da9136d2925061dd81ad989581",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81ae9722dc6c7eb80dae071828d7574cc9416755b89255b22f91408272a737fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14c80",
@@ -884,9 +914,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c80.c",
-      "sha256": "4c5358b7a2d35e791030b9e8cf992bc76ac84f7042e355c5446e379f501c2269",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca58c27e2d65458b7f7c005c66a291900915d2cb58e31f266ce616fd443159a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x14c90",
@@ -894,9 +925,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14c90.c",
-      "sha256": "bffd2d55c58c4afd82f96944524033bc694643f5a850ac6f99713287b6325101",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00b09a590db574bafb51b6b5b108a40000e9ae56dd30ac5be9ecfd220d7ad544",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8、VectorUnsignedToFloat；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14cf8",
@@ -904,9 +936,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14cf8.c",
-      "sha256": "b2370c0aebe2ef686cd9cfb8b6b96d1ebcd1744a4e13f5b1a6b90839f6a860df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49bf820e96dae936e809f4c7a62612725c1f92042123f8df74b8f10800e916dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8、__aeabi_f2lz；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14de0",
@@ -914,9 +947,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14de0.c",
-      "sha256": "a358f6a3cdddef42a7ca8fe6b4b77ba1da2b5efcb23e8b25c5f3bd1694e3cc89",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd2a17c6f9426a27109317101d94a9e7ef6b3b952bf3e0738cc4618b5bdfbaf0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000139e8、FUN_00014c54；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14e30",
@@ -945,9 +979,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddEmptySubObject",
       "relative_path": "functions/0x14edc.c",
-      "sha256": "42cf654b97f7ccd1ed2a654ae878a1a636f2b5730c260d19e83b715aedc4993f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8274a63e92459a3f76126b6804cf3371fde0e6863adfff1856dfe896c918b37a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddEmptySubObject、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014a08；操作全局量 LAB_00014ffe；根据条件分支处理"
     },
     {
       "address": "0x15058",
@@ -956,9 +991,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddEmptySubArray",
       "relative_path": "functions/0x15058.c",
-      "sha256": "eb13142adcc8735d87f31a9f7e1d4a7aa090014943e69f72b17a42134c3ba411",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6deab991a0daadcd828bf4bf24c806ff039e6c418bf8112115f7c58924d0866",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddEmptySubArray、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014c70；操作全局量 LAB_0001517a；根据条件分支处理"
     },
     {
       "address": "0x151d4",
@@ -967,9 +1003,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::ResetTraversing",
       "relative_path": "functions/0x151d4.c",
-      "sha256": "eee746dbcacf671f42774c586cadb9d39fb525d81ba6b9ce37436368b98d222b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81a87ae755d41469c561106cb977f5c05b242ff796856c052052cc909149ce7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::ResetTraversing；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x151e4",
@@ -988,9 +1025,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::operator()[abi:cxx11]",
       "relative_path": "functions/0x15414.c",
-      "sha256": "ac761c0fa07515a25bde2c140a80926d7d5a30748453ec66c1a2fdcb0894109d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eea2823e14b46f24d903efc220ab6213f41e4f8dc39165d57daf72c93f413e55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::operator、abi_cxx11_、FUN_00014994、strlen、std::__cxx11::string::_M_create；使用字符串 \"basic_string::_M_construct null not valid\"；并访问全局量 LAB_00015426"
     },
     {
       "address": "0x15644",
@@ -999,9 +1037,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::IsEmpty",
       "relative_path": "functions/0x15644.c",
-      "sha256": "126bb5a82f7584ca1c3e97410a83bad217b1fb31e5cdbdb24e499925cb3affdc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ff80095eeba14a64bf2f912d456669d9dc1e32b17e279b7998b7cf84ec98ca4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::IsEmpty；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15658",
@@ -1010,9 +1049,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::IsArray",
       "relative_path": "functions/0x15658.c",
-      "sha256": "71cb88e743bad6eadc11290a8fe007bd01581f0745b25c110525cf72690e8891",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb86166e12e571c249109e74ffb20045d506a90510c5c301dcdc923f7d4deb63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::IsArray；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15674",
@@ -1021,9 +1061,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::GetKey",
       "relative_path": "functions/0x15674.c",
-      "sha256": "5468804e694d649ee0b3005ff18c6f54e8950636f7ac895f6cdbe804fd89dca9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a9e18108fbf3863ac3d68bd5bf887cfc4014542dc464ead5bc35c4b69704a5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::GetKey、IsArray、strlen、std::__cxx11::string::_M_replace；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15708",
@@ -1032,9 +1073,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::ToString[abi:cxx11]",
       "relative_path": "functions/0x15708.c",
-      "sha256": "1cd67c001527eb14502e00bbd0990d9b9f5a0f69cce8a8bcaba55e7090d49fe8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3c91a62a952aa3e808682d168daaedac0549b44729f211771bf89b339ebf3db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::ToString_abi_cxx11_、FUN_00014978、strlen、std::__cxx11::string::_M_replace、free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15760",
@@ -1053,9 +1095,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::ToFormattedString[abi:cxx11]",
       "relative_path": "functions/0x157c8.c",
-      "sha256": "8afa10d0482c24d2a10de02ea0ecc712f496ae53e44627fbd98c7f72a86f9fbc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce0772f3ccb60f59767bb6180f8e70b9e4066193744ffa18b3d2f030e84b9613",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::ToFormattedString_abi_cxx11_、FUN_00014970、strlen、std::__cxx11::string::_M_replace、free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15820",
@@ -1064,9 +1107,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::KeyExist",
       "relative_path": "functions/0x15820.c",
-      "sha256": "1d6f8294dd464bc0348c7f24ad579cf966613ae2e8ba32b520588e7221b4c67a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5ba3f8244d8e43d882a586d16ad923d7f969e913574caf18f1feebc671a35cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::KeyExist、FUN_000149b4；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1585c",
@@ -1075,9 +1119,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x1585c.c",
-      "sha256": "e459ceebfc2b2455173b5b378cc4447e5f60ad478d69212ecc94b65a4f7072e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea6520f37afb90525ec024c952536eb60367b19fb7ea759df308971ba3482111",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_000149b4、strlen、std::__cxx11::string::_M_replace；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x158a8",
@@ -1086,9 +1131,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x158a8.c",
-      "sha256": "73b639b9b732e87cd16e2f8dc865319da530c83efbd2588337c7fa8e4926c86f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e0cc1d12c70a8757311d1f89f814b9fa7989e2f28a9d630d4e23f6aa00ca0d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_000149b4；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x158f0",
@@ -1097,9 +1143,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x158f0.c",
-      "sha256": "bd4bb88663be1adc64f7d857126a841b735ea5179f784ed48f0b7fb346b8fe05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15b96cb13830679dc138581b2898f02e04cae757cf93ad055dbcb2610c862d1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_000149b4；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15938",
@@ -1108,9 +1155,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x15938.c",
-      "sha256": "37f743bb913764aa53c8bdb370f4d2486e61e1cbe293697de59761c4f770c9b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42cf36987dfd4f6969386fdeaaf46a082d56ae3bc434cc179a1eb2f904612600",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_000149b4、__aeabi_d2lz；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15988",
@@ -1119,9 +1167,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x15988.c",
-      "sha256": "078b415a2670941f6473e6f2d5d1f9963d4e714adaa2e9d52906f011f2eccc65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "224699d087caef1f485401450dfd963e0c3fe9176b766d01602eebe499b46ff0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_000149b4、__aeabi_d2ulz；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x159d8",
@@ -1130,9 +1179,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x159d8.c",
-      "sha256": "9f7d76070ae4817fe249ce36bd388de4e992c558a75eff13ee052b7f3e0cd287",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e856335a2f7ae6e30d4f18727e2a3fd5a4d5ce89b4295addaefc7aff6aaeafca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_000149b4；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15a14",
@@ -1141,9 +1191,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x15a14.c",
-      "sha256": "20958377f1cb92b7a73ef26c7f9a791c39a062f80febf0e3920f78633fa4e1c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8aec07ed347a588a849812fa5e13e6ea73e9f0bd92c81df176c5bda1bd1beae8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_000149b4；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15a54",
@@ -1152,9 +1203,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x15a54.c",
-      "sha256": "2b23819c6df26c3b21489c97c86603fdcac8638a54af6d5ca9521d153aa6b4e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c23bbb507a57721258cbb27c2b4b6e7ba2498eddc5dd401fd91557a812c02e3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_000149b4；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15a90",
@@ -1163,9 +1215,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::IsNull",
       "relative_path": "functions/0x15a90.c",
-      "sha256": "40d0cdbfe0995acb4816e7fcfc509863cf35b967525d16533a5a1145ddaf0387",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1f95ee7e658e66276537f3c4a0385ca89a05949925903f87a2aa7538b2e5e90",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::IsNull、FUN_000149b4；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15ac4",
@@ -1174,9 +1227,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x15ac4.c",
-      "sha256": "964c2c6d125944c71cf1c0c7fe2ae1fb127e493b900af4a612c1d906b6cec23d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a73298ade3599a7982b186b03f8f001e11cbd962663094179b33e37da293a1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014c54；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15b90",
@@ -1185,9 +1239,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x15b90.c",
-      "sha256": "5750a60f0c344027ae4a4d9f66a51195fedbe30635bcbd745aeff5b6826d833d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "606aaecd2b739e8691bbd47e97048d3c792e0d8f7752c30bed8c0d7411bba888",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014c28；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15c60",
@@ -1196,9 +1251,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x15c60.c",
-      "sha256": "01ba08b3aa7695fe1f825eca79825d3c0facab3a5b3b84ad947071ef7f2c2537",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67cb3232ed3b592b5c1cce11ad4300a07c9ab5426091d80f4a58d986eb459cd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014c28；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15d30",
@@ -1207,9 +1263,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x15d30.c",
-      "sha256": "0403dff7de563ab94ccc67816639c66679ce2089d1e036dc7567f56e9e4340a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83c1d2fa774a617c9e5c3795e61c545e0b7635c20beb2fca502d4f5fe13c5db6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014c28；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15e04",
@@ -1218,9 +1275,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x15e04.c",
-      "sha256": "d4fcef785bc341ffa9668b1ecfdb0518a6cf666aa8c73f55fd07c000404da991",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3567e54ddec6c177534d2c53e7932fb75936612a724d7bf1fc7856e4f86fcfd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014c28；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15ed4",
@@ -1229,9 +1287,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x15ed4.c",
-      "sha256": "09d59163ecb50a5e41ec30e07ff67121802d13d6bf91d0629929d8afdde385f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "694240197bea3815d956dc8844944cad58cbf69449c91a82e1397c7f902abfdb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014be8；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x15fa0",
@@ -1240,9 +1299,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x15fa0.c",
-      "sha256": "3acf75a8f4ddb7189b0d185da2633efcfadf3b1f9ee3dcfdbeb4d391965d3944",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4869719a2bba99964d1952d7b2ba769ebd7aeaea59572ec152b10d3b4a27071b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014bfc；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16074",
@@ -1251,9 +1311,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x16074.c",
-      "sha256": "f893448885557f2686f54c5507beff45a41edd07b8d61fc4925198ffc05c87a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66afb4db1cca937eac055a536879c1628a8ba14e9af7f6a5ce6a0b11514b8661",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014bfc；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16148",
@@ -1262,9 +1323,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddNull",
       "relative_path": "functions/0x16148.c",
-      "sha256": "cfa8bb135e0513c7284a3384edf22a93e38b1476eec83b65d80c9d8d0a379b91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f193b008e755db2f206893a59bf390f63947261eb76052e2f7dd4008f95fb0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddNull、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、FUN_00014bb8；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16200",
@@ -1273,9 +1335,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::GetArraySize",
       "relative_path": "functions/0x16200.c",
-      "sha256": "ac8689bc93dd8f9bb3ec153df78cbaf95a8c8a07532976d9ae381aa737e55fd1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ea0f0007fd09515ad91e98aad388280e8d4206ff43887e1ada23c76cc74b34e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::GetArraySize、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16220",
@@ -1284,9 +1347,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x16220.c",
-      "sha256": "11062ad13a549b15cbf92c44a4c8ee7c29c3fdbca7ec85d6f0690c61db746694",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9939fd4a571766e7da913e25fa07c8c3bcc6324cfa2028cfa17adb3e4cbcb77",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_00014994、strlen、std::__cxx11::string::_M_replace；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16268",
@@ -1295,9 +1359,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x16268.c",
-      "sha256": "5caf6e36ed791bed2124bd27251e9f5f14e61155dfb1cd796bc96a46b66f22a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06dba160170ed9d61fccbcb601a22d930a9d1452eafb859eefdbcbe8374ff999",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_00014994；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x162b0",
@@ -1306,9 +1371,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x162b0.c",
-      "sha256": "2f4f28441c3501380978b80f946528b71cfe5c9fce5e451f0aee41049e0bd028",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27ebd3f93ec5f354403e1677d7d766204c0bf50ca419a37075e82a60434ddfdb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_00014994；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x162f8",
@@ -1317,9 +1383,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x162f8.c",
-      "sha256": "4008b375088a320a000199402787c4786070035eee1f1ee29ecb8599e099a981",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98e2d48bee07eaeba06b85efead07c4cabe83ece8fa865a6252571ce928ad335",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_00014994、__aeabi_d2lz；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16348",
@@ -1328,9 +1395,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x16348.c",
-      "sha256": "e3f204f5029d47b9c3bedc96c210f1d904953b364f5a3a1c69df1bd54272b04d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecc98aca992b4db299fc719e441b5d85f02626426e70ed411af9ccde0bf1e888",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_00014994、__aeabi_d2ulz；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16398",
@@ -1339,9 +1407,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x16398.c",
-      "sha256": "029fb511509e36e2a6fcdab25591f7cc4cd735850f297ff396ff663a68275bad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a73adde78181f252e87ea34a6b6e59f922c8d211ee31e0daf7a73143e9cdb71",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_00014994；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x163d0",
@@ -1350,9 +1419,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x163d0.c",
-      "sha256": "f7a26b2bac63e7acc8e807b3d0351a1413215b0000ba2b8a3375fdf7b2b8074b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b6945123eef7144a47aba8fe27e4fdd9a478b70bfeb248e4be41f210e158d94",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_00014994；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1640c",
@@ -1361,9 +1431,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x1640c.c",
-      "sha256": "788e9a716dd7ef5e8fe7c53d4298b6df67988f76aa9f900d99aa3a8cb8e1cc64",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2513dc42ea7af16286eb3abfa91cac94621ad4d783bdfa7b7d625ab0da37814",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_00014994；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16444",
@@ -1372,9 +1443,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::IsNull",
       "relative_path": "functions/0x16444.c",
-      "sha256": "1a173765b1cb577bf95e0c78f8e79145214d2ea70557d9c7df4f27ba4eefa474",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f2b1d954f26eaf10cbbd5f4d227b040a966b2981d1cffd7e58ce47520899e5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::IsNull、FUN_00014994；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16474",
@@ -1383,9 +1455,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x16474.c",
-      "sha256": "3ead066b56884d1ce077d535d88dbefc3550628ddbb19ac26586496cee2c5535",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a51ffaa1fd306029d1a2cad3df63564ce4525fec5276f4e9fa6d9c5075c11f3c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c54、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16504",
@@ -1394,9 +1467,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x16504.c",
-      "sha256": "34bbbd8e569f55ba3b3489515c223dbd2dae6060bc5f55bf609417a23f0f2ad9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a65decfecdb1cbc4f9658520a0038bce0b74549bcc395505ee725d28da2408e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c28、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1659c",
@@ -1405,9 +1479,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x1659c.c",
-      "sha256": "a4b8535d5c14072ccefd635cc7e601d03d7d098ce8d7a4013a79fe71e62362dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec47842cf264776bc509ed2f961819a947dc0b69924388ac5516c4a810eb6eca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c28、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16630",
@@ -1416,9 +1491,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x16630.c",
-      "sha256": "e80f60e7e832dc971c088e8fbb6a3414488c224ede3acd5b35f52b4c9f808f3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34ab10fa696aeb77fbe63d23e79048c89cad97f6b8dad31b8a1a5caee13677a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c28、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x166cc",
@@ -1427,9 +1503,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x166cc.c",
-      "sha256": "3cdd900c0afc2f419c12febd6708cea718959847d097146460646c29c41ef75e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c7b3d4107d6877f0cfb775d0d3e49184b500763ac780e62f13b89d60a45aa8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c28、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16764",
@@ -1438,9 +1515,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x16764.c",
-      "sha256": "64ec001eae16f6e6a0c0c209150199484f879d87e0eb8554da62578d3f2a61ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de9b58eea0ef407b533ef3ca04004fcbc6a5e77464569c925d80102e3114f7ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014be8、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x167f4",
@@ -1449,9 +1527,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x167f4.c",
-      "sha256": "06a47319c6d0c6484b291594d37c136b80483dfd2167fb61d56d557e15b7717c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "410fb92164cb9cf77f98d9ae804f23e90cf69ca57818e1ead2c1030334458421",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014bfc、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16890",
@@ -1460,9 +1539,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x16890.c",
-      "sha256": "2f5f620ddd32422e12cdf1fc76090ebba2369d43fe9c0a0722418bf4ed7f0925",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c18f2a0c5962625d5ba3e51cb7f0af7e52df2eac29b96c9803d9d3190e13fe13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014bfc、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16928",
@@ -1471,9 +1551,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddNull",
       "relative_path": "functions/0x16928.c",
-      "sha256": "2a1fb7c30ed03f51ef11046c5a2bd3782ab390e7d0c4c7f5ba1155d44d520677",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "699ad5223ab9c4e7463aadc98ed329c746f67377666d0f42bbaa68f608707d5f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddNull、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014bb8、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x169b4",
@@ -1482,9 +1563,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddAsFirst",
       "relative_path": "functions/0x169b4.c",
-      "sha256": "650f0e7144ea34f1d02e7d8fb935a5fbc4b1805f3c619c48af59e8e10876063c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5749f8edd6320df165ac2e1744c0d47ad3dfd1d0155470b9c838a9d7dfb0271",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c54、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16a44",
@@ -1493,9 +1575,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddAsFirst",
       "relative_path": "functions/0x16a44.c",
-      "sha256": "3c5e8ee6b38dc01d0ab9828aaabbd2ccbcee058180a49dddf0a6c69118ff8fe8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e7fd2e68d9bdd510b0f55739a8b2f1972bf43e461e2049c5c630ea3b5961ed74",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c28、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16adc",
@@ -1504,9 +1587,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddAsFirst",
       "relative_path": "functions/0x16adc.c",
-      "sha256": "b0f2bca02478fff5ff78bb08dec23cfed3e8d7ed7e1ac126195f50fdf58a1136",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1867474b8dce603ea1047dad66913b5f0c6791bbb69fe4477cb422a6d1e5e957",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c28、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16b74",
@@ -1515,9 +1599,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddAsFirst",
       "relative_path": "functions/0x16b74.c",
-      "sha256": "86927b4f1360f53e8ae82d96d6a0d2681f48b56940c606f03c0a039754990bd8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20c1207a0c5f8ce791ddd1c9d2f8144ff5c051ab194dd1507024d4cafbfb6bc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c28、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16c10",
@@ -1526,9 +1611,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddAsFirst",
       "relative_path": "functions/0x16c10.c",
-      "sha256": "18891dad26674454e255e8a6c95a6118b50c93c4d24ce0ddf7454cad154e8fc2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "382b801250ad557e5e78402728883255c40089b8fb91bef9d2e4ab67239c9a76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014c28、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16cac",
@@ -1537,9 +1623,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddAsFirst",
       "relative_path": "functions/0x16cac.c",
-      "sha256": "a25d84689140e88bbbfb22acbc4e0620a10f57423d643524b3831e61c0957065",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5c95504850619f618a088334422829aa72f0fb60b1a7949ae01a3edf67a4e79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014be8、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16d3c",
@@ -1548,9 +1635,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddAsFirst",
       "relative_path": "functions/0x16d3c.c",
-      "sha256": "241b27e29cfb5cad604f1082760c6d962925daeac677fec02b0eaf769c706f8b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33d82e163c890629aa05829e8b691f0fb596eea4cc4c893b1af11917a458f0d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014bfc、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16dd8",
@@ -1559,9 +1647,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddAsFirst",
       "relative_path": "functions/0x16dd8.c",
-      "sha256": "163fdb6c5f50056ce16a060fdbd4cc6fbebf3221359940357cde7ba26a59582d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "022ba2966bdbc5d2f63a91072f155d3e0f36424a1d8e031d5b007b225490596c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014bfc、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16e70",
@@ -1570,9 +1659,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddNullAsFirst",
       "relative_path": "functions/0x16e70.c",
-      "sha256": "980871b9bc15929477d66374f8ab15f1145793faec9df6b1f60c04149fa60d8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6e63c2b8b84f5d89bd46ae1afdc2738ec584d06170a2b6a1ee94238334810f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddNullAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、FUN_00014bb8、FUN_00014980；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x16efc",
@@ -1591,9 +1681,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Clear",
       "relative_path": "functions/0x16f04.c",
-      "sha256": "d50b06e047b16d07ef8f2683f0c2b53101bd084f2eaed4c240aaa22c558921b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9942c9934701a89c6c3ccd6f56ca76fe5d96afd07d790e38e7d4d898b1c5d03c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Clear、FUN_000148d0、std::_Rb_tree_increment、_M_erase；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x16fa0",
@@ -1622,9 +1713,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Parse",
       "relative_path": "functions/0x17000.c",
-      "sha256": "10a5745dec081745b132f1f97223b7e5def72ecc65619a853c66f4697987e6a1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0de6f4dd77903abdb14ace084a74779f8381d8e44ea5193c0fb72e5bc1a1aa13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Parse、Clear、FUN_0001492c、std::__cxx11::string::_M_create、FUN_00014870；使用字符串 \"basic_string::append\"；并访问全局量 PTR__CJsonObject_00029ef0"
     },
     {
       "address": "0x17164",
@@ -1673,9 +1765,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x17388.c",
-      "sha256": "ea312895c6171bcbe86e72afd81a38ff714f80c80166a9d4e4ba709a9e7b4374",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06d8ed37aea2dafe6f3d2c9692c51c37b361a98c0fd403a5ea469c5a839fa360",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_000149b4、FUN_00014970、std::__throw_logic_error、strlen；使用字符串 \"basic_string::_M_construct null not valid\"；并访问全局量 LAB_00017432"
     },
     {
       "address": "0x17450",
@@ -1684,9 +1777,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Get",
       "relative_path": "functions/0x17450.c",
-      "sha256": "85ba4a43a55609d69bb970c78416b0c2ff52913b6ca2cce3f6c6ba22ac1b5d05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e030f4ddb8c4dcd4150f80408404d7701665710b8def144c2403ce54b6c3f6c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Get、FUN_00014994、FUN_00014970、std::__throw_logic_error、strlen；使用字符串 \"basic_string::_M_construct null not valid\"；并访问全局量 LAB_000174f6"
     },
     {
       "address": "0x17514",
@@ -1705,9 +1799,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Delete",
       "relative_path": "functions/0x175a8.c",
-      "sha256": "8e962c6c3e8317a7b3bb0ca09147fd4c2d3db3c7d9c2e0209b423584f98b3968",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46da1e983043d8cb2ac4b0fdcbca8bbca4d8529d30d85ad3648088a4539bdf16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Delete、std::__cxx11::string::_M_replace、FUN_00014b10、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1763c",
@@ -1716,9 +1811,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x1763c.c",
-      "sha256": "23911952b46f3c3a060374021e24fd0bbcc185862ef04360bf0bde3f3ddbe3dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abfc240ca0380e374bb30ff7263bf445445bbddd34dfc3803e8a62f6c6ab26ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c54、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x176f0",
@@ -1727,9 +1823,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::ReplaceAdd",
       "relative_path": "functions/0x176f0.c",
-      "sha256": "b3c7827642c1173e31918e4bb6826986df1e00dcc75ecc3549c20f03cdf8e09f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c306dff0b33ce120723a36c6cf7fec48152f6ae7bb67019492ac71fc0385f01b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::ReplaceAdd、Replace、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x17710",
@@ -1738,9 +1835,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x17710.c",
-      "sha256": "b5ced90475bd8a13d39daa915bc9ee9c16dc0e2d1c4357ad53383f9b33344c34",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c79de3639bbc4f696a12b0d5a25ad8add02494f7b4399a4cbce851d72af0704f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c28、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x177cc",
@@ -1749,9 +1847,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x177cc.c",
-      "sha256": "f4c621b36f5ad625a65bda82ca12d2b7c006e3badf54aac20663a354039ff3bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76f830a57e217edff091bd3a5f0493e1692fd802e734029d1f7273d5a87a5f8a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c28、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x17884",
@@ -1760,9 +1859,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x17884.c",
-      "sha256": "880c3aa6452355fb259acdd4b7f72c27153c2d25425929a0bc43b055fef41de9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d8987dbb764d01a8f06bcd46ea6e3915d57a3779e8976a8f5efec65531a003f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c28、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1793c",
@@ -1771,9 +1871,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x1793c.c",
-      "sha256": "8618aeae9a1c930057091f8d2b7565a4e762a2e38af3eaf4eb494cb031caedef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dcbf5b5738cd211441cfdec05dd2607e71ed9106311f76a1521b5edc38c90bd8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c28、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x179f4",
@@ -1782,9 +1883,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x179f4.c",
-      "sha256": "8bc99a7d4920774808a151740be825651e64d54bfb0363180ab509dec6a296da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e0d04dfb8856a49e01997e126a0a3ceabb45c7efcb654d1bef73c7ddb6326cb2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014be8、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x17aa8",
@@ -1793,9 +1895,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x17aa8.c",
-      "sha256": "6051d1ce436a76f1c8671cf1d7f587a6bc30332ee599497d542443e62ffaee7e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0529037b41bc48235cdc50e41d59d2ffdd0913f79e1a19230391347da3a1c0df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014bfc、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x17b60",
@@ -1804,9 +1907,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x17b60.c",
-      "sha256": "e67839f8bc081b7fabcb92b16253403e33d28ef52fe1569c2778d3951264be71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbc3071b4e96c9c699fb114939a1980cf575bcce81010d3d862f5cc431e457ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014bfc、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x17c14",
@@ -1815,9 +1919,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::ReplaceWithNull",
       "relative_path": "functions/0x17c14.c",
-      "sha256": "9e3030701700b01fa38868a96fe5495650e33861af157fa6618cf0cf09303f65",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f364323cc4e66d8f885b33fab239fd298db1eabd20bf06f859782a0c99a589d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::ReplaceWithNull、std::__cxx11::string::_M_replace、FUN_00014bb8、find、_M_erase_aux；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x17cc4",
@@ -1826,9 +1931,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x17cc4.c",
-      "sha256": "b2a9a02dc2a7a1759ec2ba4f04e6995036e7169778b9ec7d1616d711722860eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df60ac215c4946f4d693fe24143d6e8314168a2054b8dd071f484ff5658d85ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4、ToString_abi_cxx11_；使用字符串 \"basic_string::append\"；并访问全局量 LAB_00017f10"
     },
     {
       "address": "0x17f34",
@@ -1837,9 +1943,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x17f34.c",
-      "sha256": "0acee7ecdcfb1947b217b84a2761c18db1fe8c845d8236c014ae03dc1b7d7a74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d37780c2da9c824968eea6bed5ba76b1a23d41b08f9a359a1d01e7f98b069edf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、ToString_abi_cxx11_、FUN_0001492c、operator_delete；使用字符串 \"basic_string::append\"；并访问全局量 LAB_0001813e"
     },
     {
       "address": "0x1815c",
@@ -1848,9 +1955,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::ReplaceAdd",
       "relative_path": "functions/0x1815c.c",
-      "sha256": "83aca8fb4618b35b736b5b0e514a5c32e37fb3fc739e891b27f175c900093aaf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cba50ed5380334f1170a695f8ec06653d6c737f3097c03396e2ad6585201b629",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::ReplaceAdd、Replace、FUN_00014c80、std::__cxx11::string::_M_replace、FUN_000149b4；使用字符串 \"basic_string::append\"；并访问全局量 LAB_00017f10"
     },
     {
       "address": "0x1817c",
@@ -1859,9 +1967,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Delete",
       "relative_path": "functions/0x1817c.c",
-      "sha256": "342b0ea635785dde1ae31a220647320c05d8eaf02af2c38e7aedb6752728aa46",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8d80d359861f2a1d3b1e0c78419f81fb9d1cfb92f87b10e3a1089eace48aacb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Delete、std::__cxx11::string::_M_replace、FUN_00014ac8、std::_Rb_tree_increment、_M_erase_aux；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1823c",
@@ -1870,9 +1979,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x1823c.c",
-      "sha256": "66e4cf2dacc092e0a069abde8d79b8841769471dc1f5f7389bc67abd4268b1ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b20f219804f634bbfdd335785908fcc45418421fc4e4c98efb78cc08ec011ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c54、_M_erase_aux、FUN_00014b1c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x18300",
@@ -1881,9 +1991,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x18300.c",
-      "sha256": "cc6aa7f4d7ead03206f2359831e41c71cbbd4158fe41da7f0b19be437ee0b1a1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "835370b2401415ae1e2085fe009c0a13e8d29e8110eb00e20da52bbe5dc3eeb4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c28、_M_erase_aux、FUN_00014b1c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x183d0",
@@ -1892,9 +2003,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x183d0.c",
-      "sha256": "2e826106cc0f55ef7e5380f880c372710f2ba91bc4b42df1670d969160ef7e79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28aeec9991901bb7faf15fb93536b8cd196159b2ffdf14ce31442feb623ef834",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c28、_M_erase_aux、FUN_00014b1c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x18498",
@@ -1903,9 +2015,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x18498.c",
-      "sha256": "1d7fa3f7acd65e83630cd2d263495bb4675262e57cada4c76595aa78ffcbbd0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fba1ac7c6a3c3da46a6b5dea79d09a70e612c136ef17aeaeb556642c3aaca4f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c28、_M_erase_aux、FUN_00014b1c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x18564",
@@ -1914,9 +2027,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x18564.c",
-      "sha256": "7dd914e5007093478bb064b3fafc3aadffc78c18d3c66216786b0e76f1a20fcd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca6a5ea01bd16ec3f5133a6f93da4fe9e41c823ec75ecd59c5be6207c3722f06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014c28、_M_erase_aux、FUN_00014b1c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1862c",
@@ -1925,9 +2039,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x1862c.c",
-      "sha256": "2f3de511d352bfe533438009daffad38af756d290469da60449f2251553b6783",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d706f3a59ad183653d789009fa3325c8a123de7f0a85af11e511d5ba495ef437",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014be8、_M_erase_aux、FUN_00014b1c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x186f0",
@@ -1936,9 +2051,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x186f0.c",
-      "sha256": "f4ca119eaae9e73e3125f7400a074623d41f59288af10c27b5d8ee14c4fa7057",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99d87608ec71df32e1dd352707f2cdcca1e6e19122a47f993b09e87ed42d4763",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014bfc、_M_erase_aux、FUN_00014b1c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x187b8",
@@ -1947,9 +2063,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x187b8.c",
-      "sha256": "2526ad70212b7cb60882bd52a4ffa4fe5d10af49fafb1e62db6178d7dc902872",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf8d4b9a9e6d17d613abd576941ec4cb72fe60beb47e36f4e08e678e96e3c00d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、FUN_00014bfc、_M_erase_aux、FUN_00014b1c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1887c",
@@ -1958,9 +2075,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::ReplaceWithNull",
       "relative_path": "functions/0x1887c.c",
-      "sha256": "1bd8d1b828500cc91358e50fbe048f74c84660095992fa131f81ecddb8d8563c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d7ef89fc8c461d23d150ac3dec9f42c46b4cdeec97ab4242ba45017986fb39c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::ReplaceWithNull、std::__cxx11::string::_M_replace、FUN_00014bb8、_M_erase_aux、FUN_00014b1c；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x18940",
@@ -1969,9 +2087,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Add",
       "relative_path": "functions/0x18940.c",
-      "sha256": "4b065c1f64bafdb3045d6c56a173e318b52b826399f7b665d9700b589a3745ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e20032e6424ba72a7492bc325db84420bbc5b0cf0a20669c7d076db139134cc6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Add、FUN_00014c70、std::__cxx11::string::_M_replace、ToString_abi_cxx11_、FUN_0001492c；使用字符串 \"basic_string::append\"；并访问全局量 LAB_00018b96"
     },
     {
       "address": "0x18bb4",
@@ -1980,9 +2099,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::AddAsFirst",
       "relative_path": "functions/0x18bb4.c",
-      "sha256": "c565e8fe32872485b106c39d7443b8d9d9f75a34fa2fa0fe9aceeee38f76a947",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc6c08d48000740abdec5916c0f69b4fee615a04d5e3eb06507bfad189d35131",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::AddAsFirst、FUN_00014c70、std::__cxx11::string::_M_replace、ToString_abi_cxx11_、FUN_0001492c；使用字符串 \"basic_string::append\"；并访问全局量 LAB_00018dea"
     },
     {
       "address": "0x18e08",
@@ -1991,9 +2111,10 @@
       "mode": "Thumb",
       "qualified_name": "neb::CJsonObject::Replace",
       "relative_path": "functions/0x18e08.c",
-      "sha256": "7045925db0cefa88ae05751500e1c0ed05f486ae473e6e5c96f558e568a81a6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c6de99d1ae3681e96c11ec02edd3e77aa619687321d1e0d0506cb3ef5368a31",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 neb::CJsonObject::Replace、std::__cxx11::string::_M_replace、ToString_abi_cxx11_、FUN_0001492c、operator_delete；使用字符串 \"basic_string::append\"；并访问全局量 LAB_00019026"
     },
     {
       "address": "0x19044",
@@ -2012,9 +2133,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,neb::CJsonObject*>,std::_Select1st<std::pair<unsigned_int_const,neb::CJsonObject*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,neb::CJsonObject*>>>::_M_erase",
       "relative_path": "functions/0x1911c.c",
-      "sha256": "a75a8dc16d5a8546e52f94710d0b08cfdfb5defc3e595078b0cf2c457971b250",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87baf9471073a240903dcaab9f594a1adc85614e12458f4ae8a5977db8ea382a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1913c",
@@ -2023,9 +2145,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,neb::CJsonObject*>,std::_Select1st<std::pair<std::__cxx11::string_const,neb::CJsonObject*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,neb::CJsonObject*>>>::_M_erase",
       "relative_path": "functions/0x1913c.c",
-      "sha256": "cd29a6628c6209495b78151ac3543ae7923d84f0547cd4a0de596c6a4135f9c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c361bbb58945cf710c0c472c89acde670bc66b873954e826442b2b0178278510",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1916c",
@@ -2044,9 +2167,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,neb::CJsonObject*>,std::_Select1st<std::pair<std::__cxx11::string_const,neb::CJsonObject*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,neb::CJsonObject*>>>::_M_emplace_unique<std::pair<std::__cxx11::string,neb::CJsonObject*>>",
       "relative_path": "functions/0x191d8.c",
-      "sha256": "5597d5fac0de0310e4389384ceb703372eca8f5dae17385925166eb075bb1433",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5bb5545501c2d351a5ab0d6242ff7edf55bf945d0523c753e28f81917f7cd358",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<std::__cxx11::string, neb::CJsonObject*> >、operator_new、std::_Rb_tree_decrement、memcmp、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_000192f4、LAB_000192c8；根据条件分支处理"
     },
     {
       "address": "0x1935c",
@@ -2055,9 +2179,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<unsigned_int,std::pair<unsigned_int_const,neb::CJsonObject*>,std::_Select1st<std::pair<unsigned_int_const,neb::CJsonObject*>>,std::less<unsigned_int>,std::allocator<std::pair<unsigned_int_const,neb::CJsonObject*>>>::_M_emplace_unique<std::pair<unsigned_int,neb::CJsonObject*>>",
       "relative_path": "functions/0x1935c.c",
-      "sha256": "ec9312a825f4d2834b379bd8dbc7cff12b2909a997924fdade674e575a0f1f60",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3638ff135888348d34342f78557d9e6ba35f55782e5b1edcf020e0aea467a088",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<unsigned int, neb::CJsonObject*> >、operator_new、std::_Rb_tree_decrement、operator_delete、std::_Rb_tree_insert_and_rebalance；操作全局量 LAB_000193c4、LAB_000193a0；根据条件分支处理"
     },
     {
       "address": "0x193fc",
@@ -2066,9 +2191,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,neb::CJsonObject*>,std::_Select1st<std::pair<std::__cxx11::string_const,neb::CJsonObject*>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,neb::CJsonObject*>>>::_M_erase_aux",
       "relative_path": "functions/0x193fc.c",
-      "sha256": "8ea8eca0941f4e0285bd4bc864a2660db959ea7ae958b3b70531f52b29dda566",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d0362db62328d3f8880c249bd3553d828155c8b5a36bc3f1af709eab380e57d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Rb_tree_rebalance_for_erase、operator_delete；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19428",

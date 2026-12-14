@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_port、printk 的调用。
+// 功能：实现 _rtl8733b_set_FwPwrMode_cmd：设置、写入或发送数据；调用 rtw_hal_get_port、printk、s、rtw_is_wmmps_mode、rtw_btcoex_IsBtControlLps，使用字符串 "%s%sRTW: %s(%s): HW port id=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：_rtl8733b_set_FwPwrMode_cmd
 // 地址：0xad7ea
 // 组件：8733bs.ko

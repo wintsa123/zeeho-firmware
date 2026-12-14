@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_page_frag_refill、HintPreloadData 的调用。
+// 功能：从用户态迭代器追加数据到 skb 的 page frag：按 sk_page_frag_refill 补充页缓存，逐次拷贝并更新 skb 长度。
 // 名称：skb_append_datato_frags
 // 地址：0xc061c6a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 uninitialized_copy，把 move_iterator/const_iterator 源区间搬到未初始化 testing::TestPartResult 存储并返回尾指针。
 // 名称：__uninitialized_copy_a<std::move_iterator<testing::TestPartResult*>,testing::TestPartResult*,testing::TestPartResult>
 // 地址：0xcda46
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：输出 zram 是否已初始化（disksize 非零为 1，否则 0）。
 // 名称：initstate_show
 // 地址：0xc05936e0
 // 组件：Linux

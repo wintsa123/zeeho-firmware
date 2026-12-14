@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_loop_subscribe_to_io_events 的调用。
+// 功能：启动 socket 接受连接循环并注册接受回调
 // 名称：aws_socket_start_accept
 // 地址：0x46529c
 // 组件：libaws-cpp-sdk-core.so

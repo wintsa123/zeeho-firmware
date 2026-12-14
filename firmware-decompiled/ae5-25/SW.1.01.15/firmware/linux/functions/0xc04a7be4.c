@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、HintPreloadData 的调用。
+// 功能：安装挂载命名空间（setns 用）：校验调用者对目标 userns 及初始 userns 的 CAP_SYS_ADMIN/SYS_CHROOT 权限，要求目标命名空间仅单一引用计数，复制引用后替换 task->nsproxy->mnt_ns；再把 fs->root/pwd 切到新命名空间的根并沿挂载链下探到真实根
 // 名称：mntns_install
 // 地址：0xc04a7be4
 // 组件：Linux

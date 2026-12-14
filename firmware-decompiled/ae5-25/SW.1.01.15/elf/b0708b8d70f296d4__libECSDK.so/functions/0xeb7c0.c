@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit、CarbitECSDK::EClogEnvironment::EClogEnvironment 的调用。
+// 功能：实现 _INIT_4：初始化全局对象并登记析构回调；调用 __aeabi_atexit、FUN_00183c2c、CarbitECSDK::EClogEnvironment::EClogEnvironment、operator_new，操作全局量 DAT_0036efd4、DAT_0036f010。
 // 名称：_INIT_4
 // 地址：0xeb7c0
 // 组件：libECSDK.so

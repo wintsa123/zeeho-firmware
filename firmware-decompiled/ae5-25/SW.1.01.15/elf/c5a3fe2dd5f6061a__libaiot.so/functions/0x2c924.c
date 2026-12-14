@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_4[uVar9] 与掩码 0x80 按位与的结果是否为零。
+// 功能：实现 mbedtls_base64_decode：解析输入并执行相应处理流程；操作全局量 LAB_0002c94a、DAT_0003f6e7，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_base64_decode
 // 地址：0x2c924
 // 组件：libaiot.so

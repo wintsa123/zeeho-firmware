@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取证书链的证书数量并校验索引范围
 // 名称：s2n_cert_chain_get_length
 // 地址：0x477a28
 // 组件：libaws-cpp-sdk-core.so

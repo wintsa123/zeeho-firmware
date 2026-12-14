@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_timer_key、pm_qos_update_target 的调用。
+// 功能：注册 PM QoS 请求：校验约束值范围，init_timer_key 初始化超时定时器，把请求加入结构并调用 pm_qos_update_target 生效。
 // 名称：pm_qos_add_request
 // 地址：0xc043bb2c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_EX_DATA_free_data、CRYPTO_malloc 的调用。
+// 功能：实现 ec_wNAF_precompute_mult：处理相关业务逻辑；调用 EC_EX_DATA_free_data、CRYPTO_malloc、ERR_put_error、EC_GROUP_get0_generator、BN_CTX_end，使用字符串 "ec_mult.c"，并访问全局量 LAB_001ff1d0_1，根据条件分支处理。
 // 名称：ec_wNAF_precompute_mult
 // 地址：0x200160
 // 组件：libECSDK.so

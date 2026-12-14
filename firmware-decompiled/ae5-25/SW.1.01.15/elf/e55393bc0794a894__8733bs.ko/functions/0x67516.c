@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar1 偏移 4 处的操作。
+// 功能：实现 rtw_list_insert_head：设置、写入或发送数据；读写参数对象字段。
 // 名称：rtw_list_insert_head
 // 地址：0x67516
 // 组件：8733bs.ko

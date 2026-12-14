@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_getline、coprocessor_movefromRt 的调用。
+// 功能：实现 __fgets_unlocked_chk：处理相关业务逻辑；调用 _IO_getline、coprocessor_movefromRt、__chk_fail，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__fgets_unlocked_chk
 // 地址：0x41e119e8
 // 组件：libc-2.30.so

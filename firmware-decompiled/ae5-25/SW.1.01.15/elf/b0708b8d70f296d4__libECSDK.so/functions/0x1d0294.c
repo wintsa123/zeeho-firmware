@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_vsnprintf 的调用。
+// 功能：实现 BIO_snprintf：处理相关业务逻辑；调用 BIO_vsnprintf，返回处理结果。
 // 名称：BIO_snprintf
 // 地址：0x1d0294
 // 组件：libECSDK.so

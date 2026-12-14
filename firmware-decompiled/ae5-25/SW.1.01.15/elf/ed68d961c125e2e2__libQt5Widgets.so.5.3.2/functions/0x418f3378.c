@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::locale、QLocale::groupSeparator 的调用。
+// 功能：实现 fixup：处理相关业务逻辑；调用 QDoubleSpinBox::fixup、QWidget::locale、QLocale::groupSeparator、QString::remove、QLocale::~QLocale，返回处理结果。
 // 名称：fixup
 // 地址：0x418f3378
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ECVariant 中罗盘方位类型内容的 type() 实现，返回该类型的运行时类型信息。
 // 名称：type
 // 地址：0x5a548
 // 组件：libECSDKFramework.so

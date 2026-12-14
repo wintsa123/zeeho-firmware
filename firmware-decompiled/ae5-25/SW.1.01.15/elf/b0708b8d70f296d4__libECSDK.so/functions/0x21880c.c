@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PEM_write_bio_ASN1_stream 的调用。
+// 功能：实现 PEM_write_bio_CMS_stream：设置、写入或发送数据；调用 PEM_write_bio_ASN1_stream，使用字符串 "CMS"，返回处理结果。
 // 名称：PEM_write_bio_CMS_stream
 // 地址：0x21880c
 // 组件：libECSDK.so

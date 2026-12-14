@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 avpriv_float_dsp_init：初始化、分配或创建对象并建立所需关联；操作全局量 LAB_0002048c_1、LAB_000204a8_1，读写参数对象字段。
 // 名称：avpriv_float_dsp_init
 // 地址：0x18600
 // 组件：libavutil.so.54.15.100

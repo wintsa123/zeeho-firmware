@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、xmlNodeDumpOutput 的调用。
+// 功能：实现 xmlNodeDump：输出日志或调试信息；调用 xmlInitParser、xmlNodeDumpOutput、FUN_000a29ae，使用字符串 "creating buffer"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNodeDump
 // 地址：0xa4724
 // 组件：libxml2.so.2.7.8

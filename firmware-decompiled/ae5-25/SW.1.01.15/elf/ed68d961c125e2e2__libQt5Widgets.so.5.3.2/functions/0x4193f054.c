@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTreeViewPrivate::layout、QWidget::update 的调用。
+// 功能：实现 expandAll：处理相关业务逻辑；调用 QTreeView::expandAll、FUN_41942d68、FUN_41924ae2、QTreeViewPrivate::layout、QWidget::update，返回处理结果。
 // 名称：expandAll
 // 地址：0x4193f054
 // 组件：libQt5Widgets.so.5.3.2

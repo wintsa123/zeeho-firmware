@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、QListData::dispose 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach、FUN_414dd20a、FUN_414d5546、QListData::dispose，根据条件分支处理。
 // 名称：FUN_414de18a
 // 地址：0x414de18a
 // 组件：libQt5Core.so.5.3.2

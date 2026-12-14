@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 PE_ResumeGoto：处理相关业务逻辑；调用 spfileplayer::SPFilePlayerImpl::PE_ResumeGoto，读写参数对象字段，返回处理结果。
 // 名称：PE_ResumeGoto
 // 地址：0x190f0
 // 组件：libspfileplayer.so

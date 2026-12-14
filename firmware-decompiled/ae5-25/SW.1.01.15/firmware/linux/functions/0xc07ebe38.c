@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_debugfs_initcall 的调用。
+// 功能：regmap 的 initcall 包装：调用 regmap_debugfs_initcall 完成 regmap debugfs 初始化后返回 0。
 // 名称：regmap_initcall
 // 地址：0xc07ebe38
 // 组件：Linux

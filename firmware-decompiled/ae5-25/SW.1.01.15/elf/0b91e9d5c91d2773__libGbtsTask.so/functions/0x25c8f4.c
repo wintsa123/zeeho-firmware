@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、dm_acl_find_by_handle 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrBtBdAddrEq、dm_acl_find_by_handle、dm_hci_handle_and_tbdaddr、tbdaddr_copy_to_bd_addr、FUN_0025b450，操作全局量 DAT_0047f34c、LAB_0025c974，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0025c8f4
 // 地址：0x25c8f4
 // 组件：libGbtsTask.so

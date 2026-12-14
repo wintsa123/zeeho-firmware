@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、inet_fill_ifaddr 的调用。
+// 功能：RTM_GETADDR dump 回调：按设备索引与地址索引遍历各接口的 in_ifaddr 列表，调用 inet_fill_ifaddr 将条目写入 netlink skb，设置 NLM_F_MULTI 标志并保存续传游标。
 // 名称：inet_dump_ifaddr
 // 地址：0xc067805c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、__tls_get_addr 的调用。
+// 功能：实现 pan_disconnect：清理、释放相关资源或注销对象；调用 ap_is_log_enable、get_log_level、__android_log_print、__tls_get_addr、builtin_strncpy，使用字符串 "%s disconnect current connection"，并访问全局量 LAB_00106784，根据条件分支处理。
 // 名称：pan_disconnect
 // 地址：0x106758
 // 组件：libGbtsTask.so

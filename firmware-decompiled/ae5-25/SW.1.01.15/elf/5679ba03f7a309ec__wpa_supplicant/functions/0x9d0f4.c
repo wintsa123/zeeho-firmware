@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000c47a8、FUN_000204c8、FUN_000c5334、FUN_0009c738、FUN_0008812c，使用字符串 "Disable HT capability [DSSS_CCK-40] on 5 GHz …"，并访问全局量 LAB_0009c796_1，根据条件分支处理。
 // 名称：FUN_0009d0f4
 // 地址：0x9d0f4
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_tick_resume、tick_setup_periodic 的调用。
+// 功能：全局 tick 恢复入口：调用当前时钟事件设备的 resume 回调，并按 tick 是否处于单次模式恢复计时。
 // 名称：tick_resume
 // 地址：0xc044ecd8
 // 组件：Linux

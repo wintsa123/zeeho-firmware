@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、_rtw_memcpy 的调用。
+// 功能：实现 _halmac_sdio_reg_write_32：设置、写入或发送数据；调用 dbg_rtw_zmalloc、_rtw_memcpy、rtw_sdio_write_cmd53、printk、dbg_rtw_mfree，使用字符串 "_halmac_sdio_reg_write_32"，根据条件分支处理。
 // 名称：_halmac_sdio_reg_write_32
 // 地址：0xb7024
 // 组件：8821cs.ko

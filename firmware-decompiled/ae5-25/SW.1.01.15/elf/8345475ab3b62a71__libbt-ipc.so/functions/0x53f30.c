@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：返回单向链表尾节点，空链表返回 NULL。
 // 名称：linked_list_get_last_item
 // 地址：0x53f30
 // 组件：libbt-ipc.so

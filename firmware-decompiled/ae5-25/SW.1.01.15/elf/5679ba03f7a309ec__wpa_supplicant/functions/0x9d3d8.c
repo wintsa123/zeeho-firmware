@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0009c954、FUN_00020a34、FUN_0009d0f4、FUN_000204c8、FUN_0009cb64，使用字符串 "ACS-COMPLETED freq=%d channel=%d"，并访问全局量 LAB_0009d412，根据条件分支处理。
 // 名称：FUN_0009d3d8
 // 地址：0x9d3d8
 // 组件：wpa_supplicant

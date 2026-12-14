@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台主题 slots_checkFestivalEggs_timeout 中可见停止定时器。
+// 功能：platformtheme::slots_checkFestivalEggs_timeout：检查节日彩蛋状态；打印日志、停止定时器，引用持有 this+0x5c8 的共享数据后调用 check_FestivalEggs(this,false)；若共享数据由空变为非空且 ConfigWord::isUnableFestival()==0，则置 this[0x303]=1 并 updateSence 刷新场景。
 // 名称：slots_checkFestivalEggs_timeout
 // 地址：0xd8664
 // 组件：libdashclustoractivity.so

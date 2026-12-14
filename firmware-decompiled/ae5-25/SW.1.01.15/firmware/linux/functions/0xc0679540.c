@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、snprintf 的调用。
+// 功能：为网络命名空间/设备注册 IPv4 sysctl 表：复制模板表、设置数据指针与所属通配设备，生成 net/ipv4/conf/<name> 路径并 register_net_sysctl，成功后保存指针并发送 devconf 通知。
 // 名称：__devinet_sysctl_register
 // 地址：0xc0679540
 // 组件：Linux

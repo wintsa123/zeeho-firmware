@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：按 MVA 清理并失效内核 D-cache 区间：以 cache line 为步长循环执行 DCCIMVAC
 // 名称：v7_flush_kern_dcache_area
 // 地址：0xc0414968
 // 组件：Linux

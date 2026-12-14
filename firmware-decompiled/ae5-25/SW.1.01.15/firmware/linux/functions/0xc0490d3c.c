@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dentry_needs_remove_privs、down_write 的调用。
+// 功能：截断文件的底层操作：构造 iattr 并处理 suid/sgid 去除，写锁 inode 后调用 notify_change 提交新大小
 // 名称：do_truncate
 // 地址：0xc0490d3c
 // 组件：Linux

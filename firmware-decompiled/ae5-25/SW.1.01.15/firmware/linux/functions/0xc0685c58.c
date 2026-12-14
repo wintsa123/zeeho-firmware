@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、xfrm_output_resume 的调用。
+// 功能：ESP输出异步完成回调：释放临时缓冲并调用xfrm_output_resume继续输出链。
 // 名称：esp_output_done
 // 地址：0xc0685c58
 // 组件：Linux

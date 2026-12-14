@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_000252ba、FUN_00020888，使用字符串 "TDLS: No supported ht capabilities received"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003da08
 // 地址：0x3da08
 // 组件：wpa_supplicant

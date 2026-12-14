@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：实现 rtw_clr_xmit_block：处理相关业务逻辑；调用 __local_bh_enable_ip，读写参数对象字段。
 // 名称：rtw_clr_xmit_block
 // 地址：0x59868
 // 组件：8733bs.ko

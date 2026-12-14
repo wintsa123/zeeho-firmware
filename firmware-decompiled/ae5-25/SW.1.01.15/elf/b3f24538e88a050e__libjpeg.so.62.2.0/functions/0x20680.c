@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_set_colorspace 的调用。
+// 功能：实现 jpeg_default_colorspace：处理相关业务逻辑；调用 jpeg_set_colorspace，按多分支选择处理路径。
 // 名称：jpeg_default_colorspace
 // 地址：0x20680
 // 组件：libjpeg.so.62.2.0

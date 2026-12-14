@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、qt_defaultDpiX 的调用。
+// 功能：实现 metric：处理相关业务逻辑；调用 QBlittablePlatformPixmap::metric、VectorSignedToFloat、qt_defaultDpiX、qt_defaultDpiY、FUN_41af4d94，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_41aff490，按多分支选择处理路径。
 // 名称：metric
 // 地址：0x41aff44c
 // 组件：libQt5Gui.so.5.3.2

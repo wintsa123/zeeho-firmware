@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x88 处的函数指针间接调用。
+// 功能：擦除 NAND 块：递增擦除统计后调用 dev+0x88 的擦除回调，块号按分区起始偏移 deviceStartBlock 换算。
 // 名称：yaffs_erase_block
 // 地址：0xc04f63d0
 // 组件：Linux

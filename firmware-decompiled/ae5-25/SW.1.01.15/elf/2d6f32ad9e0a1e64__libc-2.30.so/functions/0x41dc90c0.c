@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dcgettext、exit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dcgettext、FUN_41db7a70、exit，使用字符串 "%s "。
 // 名称：FUN_41dc90c0
 // 地址：0x41dc90c0
 // 组件：libc-2.30.so

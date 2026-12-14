@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：从 move_iterator<testing::TestInfo**> 取出底层 testing::TestInfo** 指针并再次调用 __miter_base，返回用于迭代器分派的基础指针。
 // 名称：__miter_base<testing::TestInfo**>
 // 地址：0xd40c4
 // 组件：libtesting-resources.so

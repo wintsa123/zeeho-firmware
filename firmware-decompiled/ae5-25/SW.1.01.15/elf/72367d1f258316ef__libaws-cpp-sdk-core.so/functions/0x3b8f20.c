@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___、_M_get_pointer 的调用。
+// 功能：管理函数指针形式的 std::function 存储：按操作枚举执行取地址、克隆、销毁或类型信息查询。
 // 名称：_M_manager
 // 地址：0x3b8f20
 // 组件：libaws-cpp-sdk-core.so

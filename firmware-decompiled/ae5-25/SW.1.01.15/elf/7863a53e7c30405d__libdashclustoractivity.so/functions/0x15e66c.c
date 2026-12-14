@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级基类视图初始化：记录日志后按传入字符串列表分别调用 SystemUpgrade::InitWidget 与 Upgrade::InitWidget 初始化两套升级界面。
 // 名称：InitWidget
 // 地址：0x15e66c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x1000 写入 param_1 偏移 0xdf0 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00f19ce4、FUN_00f4a5e4、FUN_00f4629c、FUN_00f4fe28、s，使用字符串 "yaffs: yaffs1_scan starts intstartblk %d int…"，并访问全局量 LAB_00f52960，根据条件分支处理。
 // 名称：FUN_00f5249c
 // 地址：0xf5249c
 // 组件：U-Boot

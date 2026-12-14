@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_sys_clock_get_ticks 的调用。
+// 功能：s2n 系统时钟回调，返回 aws_sys_clock_get_ticks 时间
 // 名称：FUN_0046a926
 // 地址：0x46a926
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、QString::QString 的调用。
+// 功能：TcTouchConfig::init：按数据长度分配缓冲区并清零，设置配置/设备路径为 "/media/flash/nvm/touch_conf" 与 "/dev/touch_conf"，并设置两个 QFile 的文件名。
 // 名称：init
 // 地址：0x802d8
 // 组件：libsetupviews.so.1.0.0

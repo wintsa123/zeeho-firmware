@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::HttpResponse::HasClientError 的调用。
+// 功能：判断响应是否应视为错误：HasClientError 为真，或状态码不在 200–299 闭区间即返回真。
 // 名称：DoesResponseGenerateError
 // 地址：0x394130
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000d7bcc。
+// 功能：实现 __asan_report_error：输出日志或调试信息；调用 FUN_000d7bcc。
 // 名称：__asan_report_error
 // 地址：0xd7d14
 // 组件：libasan.so.5.0.0

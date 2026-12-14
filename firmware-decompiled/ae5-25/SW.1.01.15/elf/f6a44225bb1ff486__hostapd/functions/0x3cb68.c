@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 memcmp、FUN_00033bd0、FUN_0003bb0c，使用字符串 "Removing pending RADIUS authentication messag…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003cb68
 // 地址：0x3cb68
 // 组件：hostapd

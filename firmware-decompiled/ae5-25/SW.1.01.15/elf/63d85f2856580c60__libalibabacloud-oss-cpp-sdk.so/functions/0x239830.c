@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a<unsigned_int*,unsigned_int*,std::allocator<unsigned_int>>：处理相关业务逻辑；调用 std::allocator<unsigned int> >、std::__relocate_a<unsigned_int*,unsigned_int*,std::allocator<unsigned_int>>、__niter_base<unsigned_int*>、__relocate_a_1<unsigned_int,unsigned…
 // 名称：__relocate_a<unsigned_int*,unsigned_int*,std::allocator<unsigned_int>>
 // 地址：0x239830
 // 组件：libalibabacloud-oss-cpp-sdk.so

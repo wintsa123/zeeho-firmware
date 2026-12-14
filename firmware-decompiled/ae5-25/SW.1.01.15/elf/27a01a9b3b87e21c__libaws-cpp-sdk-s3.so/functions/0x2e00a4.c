@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
+// 功能：实现 _M_drop_node：处理相关业务逻辑；调用 _M_destroy_node、_M_put_node。
 // 名称：_M_drop_node
 // 地址：0x2e00a4
 // 组件：libaws-cpp-sdk-s3.so

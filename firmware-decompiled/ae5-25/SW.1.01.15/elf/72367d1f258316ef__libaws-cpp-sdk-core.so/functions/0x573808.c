@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsString 的调用。
+// 功能：读取 cJSON 字符串值：仅当节点类型为字符串时返回 value 指针，否则返回空
 // 名称：cJSON_GetStringValue
 // 地址：0x573808
 // 组件：libaws-cpp-sdk-core.so

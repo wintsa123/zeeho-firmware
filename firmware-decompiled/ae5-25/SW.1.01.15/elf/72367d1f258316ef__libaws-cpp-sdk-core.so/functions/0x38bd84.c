@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uname、allocator 的调用。
+// 功能：调用 GetSysCommandOutput 获取 uname 等架构信息，去除空白后返回运行架构字符串。
 // 名称：ComputeOSVersionArch[abi:cxx11]
 // 地址：0x38bd84
 // 组件：libaws-cpp-sdk-core.so

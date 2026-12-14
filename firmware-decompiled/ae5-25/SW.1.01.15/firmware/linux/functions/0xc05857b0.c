@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：从延迟探测链表中移除设备节点。
 // 名称：driver_deferred_probe_del
 // 地址：0xc05857b0
 // 组件：Linux

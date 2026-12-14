@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_irqchip_state），调用 __irq_get_desc_lock、__irq_put_desc_unlock。
+// 功能：沿 irq_data 层级找到支持 irq_set_irqchip_state 回调的芯片，设置控制器侧中断状态
 // 名称：irq_set_irqchip_state
 // 地址：0xc043f058
 // 组件：Linux

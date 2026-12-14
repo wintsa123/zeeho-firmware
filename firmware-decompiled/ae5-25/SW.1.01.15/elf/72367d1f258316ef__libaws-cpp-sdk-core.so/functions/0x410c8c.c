@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string 的调用。
+// 功能：获取 holder 令牌：仅令牌类型（1）且 +0x14 非空时返回其字节游标，否则空游标。
 // 名称：aws_credentials_get_token
 // 地址：0x410c8c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_path_exists 的调用。
+// 功能：查找并返回默认 CA 证书文件路径
 // 名称：aws_determine_default_pki_ca_file
 // 地址：0x4685ec
 // 组件：libaws-cpp-sdk-core.so

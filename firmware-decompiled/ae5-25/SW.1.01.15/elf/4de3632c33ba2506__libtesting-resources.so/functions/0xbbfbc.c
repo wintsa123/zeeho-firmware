@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string 的调用。
+// 功能：在字符串末尾追加换行后调用虚函数 Send 发送。
 // 名称：SendLn
 // 地址：0xbbfbc
 // 组件：libtesting-resources.so

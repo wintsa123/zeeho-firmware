@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_MemSetW16 的调用。
+// 功能：实现 WebRtcSpl_ZerosArrayW16：处理相关业务逻辑；调用 WebRtcSpl_MemSetW16，返回处理结果。
 // 名称：WebRtcSpl_ZerosArrayW16
 // 地址：0x27aa0
 // 组件：libwapm.so

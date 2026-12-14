@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：带 TLS 标志从代理选项创建代理配置：断言选项非空，结合 TLS 信息解析连接类型并调用 0x44a178 构建配置
 // 名称：aws_http_proxy_config_new_from_proxy_options_with_tls_info
 // 地址：0x44a468
 // 组件：libaws-cpp-sdk-core.so

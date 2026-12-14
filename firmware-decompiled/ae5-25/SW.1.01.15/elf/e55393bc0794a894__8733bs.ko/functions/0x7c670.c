@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 printk、strcmp、_rtw_memcpy、rtw_set_key、rtw_get_stainfo，使用字符串 "%s%sRTW: %s "，并访问全局量 LAB_0007cf56，根据条件分支处理。
 // 名称：FUN_0007c670
 // 地址：0x7c670
 // 组件：8733bs.ko

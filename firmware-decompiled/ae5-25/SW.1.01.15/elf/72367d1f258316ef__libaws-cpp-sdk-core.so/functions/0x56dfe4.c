@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：从字节缓冲区复制创建 aws_string：断言分配器和缓冲区有效，使用缓冲区数据指针与已写长度调用数组构造函数创建副本。
 // 名称：aws_string_new_from_buf
 // 地址：0x56dfe4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up、kill_fasync 的调用。
+// 功能：VT notifier 回调：只在 VT_EVENT_SWITCH 时比较切换目标与文件所属 VC，匹配则清除就绪标志、唤醒 poll 等待队列并发送 SIGIO。
 // 名称：vcs_notifier
 // 地址：0xc055be38
 // 组件：Linux

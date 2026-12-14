@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：来电请求提示框不可见时的槽：输出日志并清理对话框。
 // 名称：ShowCallRequestInfo_DialogInVisibleSlot
 // 地址：0x41e98e28
 // 组件：libcomviews.so.1.0.0

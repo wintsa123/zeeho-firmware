@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：屏蔽指定 GIC 中断：向 GIC 分发器中断禁用寄存器区 GICD_ICENABLER（chip_data+0x88 基址 +0x180）的对应字写入 1<<(irq&31)。
 // 名称：gic_mask_irq
 // 地址：0xc05451d8
 // 组件：Linux

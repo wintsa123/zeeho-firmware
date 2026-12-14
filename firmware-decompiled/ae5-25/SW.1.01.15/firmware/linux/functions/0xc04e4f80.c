@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的刷新路径（fuse_flush），调用 is_bad_inode、write_inode_now、down_write。
+// 功能：FUSE 文件 flush：坏 inode 跳过；先 write_inode_now 落盘并检查映射错误，再发送带文件句柄与 lock_owner 的 FUSE_FLUSH（opcode 0x19）请求并归还错误码。
 // 名称：fuse_flush
 // 地址：0xc04e4f80
 // 组件：Linux

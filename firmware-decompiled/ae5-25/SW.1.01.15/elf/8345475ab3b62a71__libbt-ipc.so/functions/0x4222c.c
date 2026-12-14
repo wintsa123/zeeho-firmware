@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、VectorSignedToFloat 的调用。
+// 功能：将 cJSON 节点按类型序列化为文本，支持布尔、数字、字符串、数组和对象的递归格式化输出。
 // 名称：FUN_0004222c
 // 地址：0x4222c
 // 组件：libbt-ipc.so

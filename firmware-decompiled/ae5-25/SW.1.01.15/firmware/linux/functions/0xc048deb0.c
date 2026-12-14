@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zspage_mapping_part_0、warn_slowpath_null 的调用。
+// 功能：释放 zsmalloc 对象槽：定位页对应 zspage 与 class，清对象 bitmap 位并减少 inuse 计数，维护池已用页统计
 // 名称：obj_free
 // 地址：0xc048deb0
 // 组件：Linux

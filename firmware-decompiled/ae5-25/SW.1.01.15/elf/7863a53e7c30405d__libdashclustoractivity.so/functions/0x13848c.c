@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem2 的调用。
+// 功能：MotoSet::VHAL_Motoset：取 IpcModule 单例，先读取 setItem2/3/4 当前报文（get_ipc_setItem2/3/4）；按 param_2 功能名把 param_3 写入对应报文的对应字节字段：DAT_0019ede2/"ABS"/"eTCS"/DAT_0019ee05 走 SetItem4 或 SetItem2 分支，DAT_0019edf8 等走 SetItem3 分支，DAT_0019ee12/25/3b/48/52/5c/69 各写入 SetItem2/3/4 的不同偏移字节；最后调用对应 ipc_set_setItem2/3/4 下发，未匹配则不处理。
 // 名称：VHAL_Motoset
 // 地址：0x13848c
 // 组件：libdashclustoractivity.so

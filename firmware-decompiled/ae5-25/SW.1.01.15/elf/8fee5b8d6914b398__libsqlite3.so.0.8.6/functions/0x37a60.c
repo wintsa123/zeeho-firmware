@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[2] == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000355e4、FUN_0001cfe0、FUN_000379e4、FUN_00037930，使用字符串 "%s %T cannot reference objects in database %s"，并访问全局量 DAT_000842d0，根据条件分支处理。
 // 名称：FUN_00037a60
 // 地址：0x37a60
 // 组件：libsqlite3.so.0.8.6

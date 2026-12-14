@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_pid_make_inode、d_set_d_op 的调用。
+// 功能：实例化 /proc/pid/ns/<类型> 符号链接项：proc_pid_make_inode 创建 inode，mode 设为 0xa1ff（S_IFLNK|0777），把命名空间操作表 param_4 存到 inode 前部扩展字段（inode-8），inode_operations 设为 DAT_c06d6080，d_set_d_op 设置 pid dentry 操作、d_add 挂接后 pid_revalidate。
 // 名称：proc_ns_instantiate
 // 地址：0xc04c9cec
 // 组件：Linux

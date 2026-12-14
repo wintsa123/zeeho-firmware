@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gs_alloc_requests、gs_start_rx 的调用。
+// 功能：启动串口 USB I/O：为 IN/OUT 端点分配请求，启动接收；成功后启动发送并 tty_wakeup，任一步失败释放已分配请求并返回错误码。
 // 名称：gs_start_io
 // 地址：0xc0615278
 // 组件：Linux

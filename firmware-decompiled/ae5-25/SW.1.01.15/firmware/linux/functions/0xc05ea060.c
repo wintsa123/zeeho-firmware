@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的设置路径（rtc_set_alarm），调用 rtc_valid_tm、mutex_lock_interruptible、rtc_timer_remove。
+// 功能：设置 RTC 闹钟接口：校验闹钟时间，持 ops 互斥锁移除原 aie_timer，将新时间转为 ktime 后重新入队，返回结果并解锁。
 // 名称：rtc_set_alarm
 // 地址：0xc05ea060
 // 组件：Linux

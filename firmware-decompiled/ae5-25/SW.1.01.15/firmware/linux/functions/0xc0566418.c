@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：比较两个 uart_port 的 IOC 类型、地址、irq、iobase 等字段判断是否同一端口。
 // 名称：uart_match_port
 // 地址：0xc0566418
 // 组件：Linux

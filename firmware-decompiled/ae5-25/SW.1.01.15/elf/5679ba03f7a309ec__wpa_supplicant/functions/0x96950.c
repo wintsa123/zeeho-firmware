@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 iVar1 偏移 0xa4 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000252ba、FUN_00020fc0、FUN_000204c8，使用字符串 "EAP: Server state machine created"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00096950
 // 地址：0x96950
 // 组件：wpa_supplicant

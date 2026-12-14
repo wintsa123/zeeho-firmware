@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、HintPreloadData 的调用。
+// 功能：stop 类 put_prev_task：把当前 stop 任务的运行时间从 rq 时钟基准累计到 rq 的统计字段及 cpuacct，用于统计 stop 任务耗时。
 // 名称：put_prev_task_stop
 // 地址：0xc0439e74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、audioPrint 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcmp、audioPrint、strtol、strtod、band，使用字符串 "channel"，并访问全局量 LAB_00012a94，根据条件分支处理。
 // 名称：FUN_00012a24
 // 地址：0x12a24
 // 组件：as_pctool_server

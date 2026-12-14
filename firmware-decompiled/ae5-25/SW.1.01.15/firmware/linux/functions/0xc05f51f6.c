@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_wait_entry、prepare_to_wait_event 的调用。
+// 功能：等待加密请求完成：若完成标志尚未置位，则在等待队列上带 100 jiffies 超时循环等待，超时返回 -ETIMEDOUT，成功返回 0。
 // 名称：crypto_ctx_wait
 // 地址：0xc05f51f6
 // 组件：Linux

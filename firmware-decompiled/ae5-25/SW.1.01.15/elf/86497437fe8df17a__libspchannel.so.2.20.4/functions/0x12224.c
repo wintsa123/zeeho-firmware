@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、__android_log_print 的调用。
+// 功能：实现 ReleaseInstance：中止执行流程或报告断言失败；调用 spchannel::SPChannelManager::ReleaseInstance、__dynamic_cast、__android_log_print、__assert_fail，使用字符串 "instance"，根据条件分支处理，返回处理结果。
 // 名称：ReleaseInstance
 // 地址：0x12224
 // 组件：libspchannel.so.2.20.4

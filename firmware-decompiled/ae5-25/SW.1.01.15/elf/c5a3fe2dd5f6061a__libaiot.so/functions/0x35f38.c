@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_log 的调用。
+// 功能：实现 aiot_mqtt_disconnect：清理、释放相关资源或注销对象；调用 FUN_00034766、FUN_0003486c、FUN_00034d38、core_log、FUN_0003478c，使用字符串 "MQTT user calls aiot_mqtt_disconnect api, dis…"，根据条件分支处理，读写参数对象字段。
 // 名称：aiot_mqtt_disconnect
 // 地址：0x35f38
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_strerror、__tls_get_addr 的调用。
+// 功能：返回错误码对应的源码位置字符串
 // 名称：s2n_strerror_source
 // 地址：0x481374
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、seq_printf 的调用。
+// 功能：输出 blkg 的读写统计：遍历 rwstat 各字段输出 "%s %s %llu\n"，并累加计算 Total 后输出 "%s Total %llu\n"。
 // 名称：__blkg_prfill_rwstat
 // 地址：0xc0529d18
 // 组件：Linux

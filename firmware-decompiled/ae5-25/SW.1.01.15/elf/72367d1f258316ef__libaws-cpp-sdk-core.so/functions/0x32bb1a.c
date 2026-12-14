@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将解析得到的远端主机名保存到请求成员 this+0xb4
 // 名称：SetResolvedRemoteHost
 // 地址：0x32bb1a
 // 组件：libaws-cpp-sdk-core.so

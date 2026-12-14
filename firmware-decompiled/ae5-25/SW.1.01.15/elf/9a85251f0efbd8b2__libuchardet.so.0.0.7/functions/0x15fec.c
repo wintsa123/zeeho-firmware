@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_delete、FUN_00012864，操作全局量 PTR_FUN_00015fec_1_00048e10，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00015fec
 // 地址：0x15fec
 // 组件：libuchardet.so.0.0.7

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_create、sysfs_create_group 的调用。
+// 功能：注册传感器类设备：device_create 创建节点、sysfs_create_group 建属性组，并在全局链表头插入该 classdev 节点。
 // 名称：sensors_classdev_register
 // 地址：0xc061383c
 // 组件：Linux

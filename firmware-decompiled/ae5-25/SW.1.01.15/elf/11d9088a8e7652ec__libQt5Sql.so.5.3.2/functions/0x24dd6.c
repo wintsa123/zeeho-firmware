@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 fetchLast：查询、读取或获取所需数据；调用 QSqlCachedResult::fetchLast、QSqlResult::at、__aeabi_idiv，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fetchLast
 // 地址：0x24dd6
 // 组件：libQt5Sql.so.5.3.2

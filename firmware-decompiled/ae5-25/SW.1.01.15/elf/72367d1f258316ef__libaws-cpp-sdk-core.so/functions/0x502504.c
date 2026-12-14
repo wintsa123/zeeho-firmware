@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_new、__tls_get_addr 的调用。
+// 功能：会话密钥管理：为会话密钥分配 EVP_CIPHER_CTX 并清零；先检查 param_1 是否为空；把结果写入输出参数 *param_1；主要调用 EVP_CIPHER_CTX_new；返回计算结果或状态码。
 // 名称：FUN_00502504
 // 地址：0x502504
 // 组件：libaws-cpp-sdk-core.so

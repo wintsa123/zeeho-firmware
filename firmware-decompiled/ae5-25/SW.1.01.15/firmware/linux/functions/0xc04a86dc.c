@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、d_path 的调用。
+// 功能：向 seq_file 输出格式化路径：d_path 解析目标路径到剩余缓冲区，mangle_path 按 param_3 字符集转义，成功则推进 count 并返回写入长度，失败返回 -1 或把 count 设为容量
 // 名称：seq_path
 // 地址：0xc04a86dc
 // 组件：Linux

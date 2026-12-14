@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_puts 的调用。
+// 功能：输出 FAT 挂载选项：seq_printf/seq_puts 打印 uid、gid、fmask、dmask、allow_utime、iocharset、codepage、shortname 等。
 // 名称：fat_show_options
 // 地址：0xc04d9e5c
 // 组件：Linux

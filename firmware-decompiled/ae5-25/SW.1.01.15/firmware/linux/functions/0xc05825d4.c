@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、component_unbind 的调用。
+// 功能：按 master 解绑其全部已绑定 component：从匹配表逆序调用 component_unbind。
 // 名称：component_unbind_all
 // 地址：0xc05825d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、sock_i_uid 的调用。
+// 功能：格式化 /proc/net/raw 每行：打印本地/远端地址端口、状态、收发队列、定时器、uid、inode、引用计数、sk 指针与 drops。
 // 名称：raw_seq_show
 // 地址：0xc0671518
 // 组件：Linux

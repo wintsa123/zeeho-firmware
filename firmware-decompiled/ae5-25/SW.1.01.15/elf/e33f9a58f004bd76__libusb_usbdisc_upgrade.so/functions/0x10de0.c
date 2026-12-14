@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fseek、ftell 的调用。
+// 功能：实现 UsbDisc_fsize：处理相关业务逻辑；调用 fseek、ftell、printf，使用字符串 "%s ,fseek failed "，根据条件分支处理，返回处理结果。
 // 名称：UsbDisc_fsize
 // 地址：0x10de0
 // 组件：libusb_usbdisc_upgrade.so

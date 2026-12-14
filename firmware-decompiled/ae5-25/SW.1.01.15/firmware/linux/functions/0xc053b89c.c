@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 1。
+// 功能：读取 kfifo 的 in/out 索引并用 CONCAT11 拼成记录宽度，计算 in-out 得到当前队列中的有效数据长度。
 // 名称：__kfifo_len_r
 // 地址：0xc053b89c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mutex_lock 的调用。
+// 功能：加锁检查 future 是否已经完成
 // 名称：aws_future_impl_is_done
 // 地址：0x45a448
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：通用 memblock 区间迭代器：从 idx 起遍历 memory 与 reserved 区域（支持 type/flags 限制与排除），扣除与 resv 重叠部分后输出 [start,end) 片段并更新 idx，遍历完把 idx 置为终止值。
 // 名称：__next_mem_range
 // 地址：0xc048536c
 // 组件：Linux

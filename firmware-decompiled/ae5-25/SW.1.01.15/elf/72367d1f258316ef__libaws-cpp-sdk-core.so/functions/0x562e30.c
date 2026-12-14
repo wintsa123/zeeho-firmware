@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
+// 功能：清除当前线程的最后错误码：把 TLS 中的错误码置0。
 // 名称：aws_reset_error
 // 地址：0x562e30
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、printk 的调用。
+// 功能：实现 rtw_halmac_cfg_phy_para：处理相关业务逻辑；调用 _rtw_memset、FUN_000b50a8、FUN_000b5148、FUN_000b4bd2、printk，使用字符串 "%s%sRTW: ERROR %s: Fail to send END of cfg pa…"，按多分支选择处理路径，包含循环遍历。
 // 名称：rtw_halmac_cfg_phy_para
 // 地址：0xb7840
 // 组件：8733bs.ko

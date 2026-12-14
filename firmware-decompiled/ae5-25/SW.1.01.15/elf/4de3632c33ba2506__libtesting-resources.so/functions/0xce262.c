@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：执行 allocator<_Hash_node<string,true>> 的移动赋值（可传播分配器分支）。
 // 名称：__do_alloc_on_move<std::allocator<std::__detail::_Hash_node<std::__cxx11::string,true>>>
 // 地址：0xce262
 // 组件：libtesting-resources.so

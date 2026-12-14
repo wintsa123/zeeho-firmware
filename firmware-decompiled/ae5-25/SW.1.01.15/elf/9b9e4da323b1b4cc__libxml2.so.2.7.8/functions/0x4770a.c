@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlListEmpty 的调用。
+// 功能：实现 xmlListPopBack：处理相关业务逻辑；调用 xmlListEmpty、FUN_00047456，根据条件分支处理。
 // 名称：xmlListPopBack
 // 地址：0x4770a
 // 组件：libxml2.so.2.7.8

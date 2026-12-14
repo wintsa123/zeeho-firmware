@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetPrivate::frameStrut 的调用。
+// 功能：实现 pos：处理相关业务逻辑；调用 QWidget::pos、QWidgetPrivate::frameStrut、FUN_4188a938，根据条件分支处理，返回处理结果。
 // 名称：pos
 // 地址：0x41881a84
 // 组件：libQt5Widgets.so.5.3.2

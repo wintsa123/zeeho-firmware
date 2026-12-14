@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_optstr_get_option 的调用。
+// 功能：实现 mnt_fs_get_option：查询、读取或获取所需数据；调用 mnt_optstr_get_option，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_fs_get_option
 // 地址：0x1af24
 // 组件：libmount.so.1.1.0

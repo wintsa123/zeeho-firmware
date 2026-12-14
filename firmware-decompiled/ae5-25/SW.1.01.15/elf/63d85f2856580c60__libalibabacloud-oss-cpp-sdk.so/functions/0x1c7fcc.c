@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_construct_aux<char_const*>：处理相关业务逻辑；调用 std::__cxx11::string::_M_construct_aux<char const*>、std::__cxx11::string::_M_construct_aux<char_const*>、_M_construct<char_const*>。
 // 名称：_M_construct_aux<char_const*>
 // 地址：0x1c7fcc
 // 组件：libalibabacloud-oss-cpp-sdk.so

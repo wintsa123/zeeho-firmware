@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将内核 kern_ipc_perm 转换为 64 位用户态 ipc64_perm：复制 key、uid、gid、cuid、cgid、mode、seq 等字段并补零。
 // 名称：kernel_to_ipc64_perm
 // 地址：0xc04fb3e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFocusEvent::reason、QWidget::focusInEvent 的调用。
+// 功能：实现 focusInEvent：处理相关业务逻辑；调用 QTextEdit::focusInEvent、QFocusEvent::reason、QWidget::focusInEvent、FUN_418fe74e，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：focusInEvent
 // 地址：0x418fe2fc
 // 组件：libQt5Widgets.so.5.3.2

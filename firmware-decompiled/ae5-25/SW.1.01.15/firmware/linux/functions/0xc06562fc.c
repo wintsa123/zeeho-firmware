@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial_copy_nocheck、CARRY4 的调用。
+// 功能：发送应答报文时使用的 getfrag 回调：把用户数据拷入 skb 片并同时计算校验和，返回复制长度或错误。
 // 名称：ip_reply_glue_bits
 // 地址：0xc06562fc
 // 组件：Linux

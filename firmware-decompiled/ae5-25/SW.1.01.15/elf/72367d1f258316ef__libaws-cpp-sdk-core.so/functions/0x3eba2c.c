@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：allocator_traits<StlAllocator<JsonView>>::destroy：调用该分配器的 destroy 销毁单个 JsonView 对象（仅执行析构，不归还内存）。
 // 名称：_S_destroy<Aws::Crt::StlAllocator<Aws::Crt::JsonView>,Aws::Crt::JsonView>
 // 地址：0x3eba2c
 // 组件：libaws-cpp-sdk-core.so

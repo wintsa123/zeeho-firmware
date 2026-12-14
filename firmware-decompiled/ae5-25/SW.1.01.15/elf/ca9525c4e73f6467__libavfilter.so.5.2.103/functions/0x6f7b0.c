@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_mul_q 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007cd68、av_log、av_mul_q、FUN_0003d390、FUN_0003d618，使用字符串 "Total width %ux%u is too much. "，根据条件分支处理，返回处理结果。
 // 名称：FUN_0006f7b0
 // 地址：0x6f7b0
 // 组件：libavfilter.so.5.2.103

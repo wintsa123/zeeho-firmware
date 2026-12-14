@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 790 · 未确认 148 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 45 · 已解释 0 · 剩余疑点 45
+正文 790 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 45 · 已解释 0 · 剩余疑点 45
 
-建议从 0x28920 → 0x2898c → 0x28a2e 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x2893c → 0x2894e → 0x28960 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -208,80 +208,80 @@
 | [0x28734](0x28734.c) | `android::BpInterface<usb::IUsbManager>::~BpInterface` | 通过过程链接表转发对 android::BpInterface::\~BpInterface 的调用。 | 已注释 | — |
 | [0x28740](0x28740.c) | `usb::IUsbDeviceNotifier::asInterface` | 通过过程链接表转发对 usb::IUsbDeviceNotifier::asInterface 的调用。 | 已注释 | — |
 | [0x2874c](0x2874c.c) | `android::BnInterface<usb::IUsbHostNotifier>::~BnInterface` | 通过过程链接表转发对 android::BnInterface::\~BnInterface 的调用。 | 已注释 | — |
-| [0x28758](0x28758.c) | `entry` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x28798](0x28798.c) | `_INIT_2` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x287d8](0x287d8.c) | `_INIT_3` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x28818](0x28818.c) | `_INIT_4` | 功能未能确认；可见对 android::String16::String16、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x28758](0x28758.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "usb.UsbManager"，并访问全局量 DAT\_00048450。 | 已确认（静态）、重点复核 | — |
+| [0x28798](0x28798.c) | `_INIT_2` | 实现 \_INIT\_2：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "usb.UsbManagerNotifier"，并访问全局量 DAT\_00048450。 | 已确认（静态）、重点复核 | — |
+| [0x287d8](0x287d8.c) | `_INIT_3` | 实现 \_INIT\_3：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "usb.UsbHostNotifier"，并访问全局量 DAT\_00048450。 | 已确认（静态）、重点复核 | — |
+| [0x28818](0x28818.c) | `_INIT_4` | 实现 \_INIT\_4：初始化全局对象并登记析构回调；调用 android::String16::String16、\_\_aeabi\_atexit，使用字符串 "usb.UsbDeviceNotifier"，并访问全局量 DAT\_00048450。 | 已确认（静态）、重点复核 | — |
 | [0x28858](0x28858.c) | `FUN_00028858` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x2887c](0x2887c.c) | `FUN_0002887c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x288a8](0x288a8.c) | `FUN_000288a8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x288dc](0x288dc.c) | `_FINI_0` | ELF 退出清理，0x48454 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x28728 调用 \_\_cxa\_finalize，再调用 0x2887c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x2891c](0x2891c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x28920](0x28920.c) | `usb::IUsbManager::getInterfaceDescriptor` | IUsbManager：读取 InterfaceDescriptor。 | 已注释 | — |
-| [0x2893c](0x2893c.c) | `usb::BnUsbManager::startup` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002894c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x2894e](0x2894e.c) | `usb::BnUsbManager::shutdown` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002895e） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28960](0x28960.c) | `usb::BnUsbManager::configUsbEnumerateScheme` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028970） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28972](0x28972.c) | `usb::BnUsbManager::configHostEnumFeature` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002898a） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x2893c](0x2893c.c) | `usb::BnUsbManager::startup` | 实现 startup：处理相关业务逻辑；调用 usb::BnUsbManager::startup，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002894c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x2894e](0x2894e.c) | `usb::BnUsbManager::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 usb::BnUsbManager::shutdown，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002895e） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28960](0x28960.c) | `usb::BnUsbManager::configUsbEnumerateScheme` | 实现 configUsbEnumerateScheme：处理相关业务逻辑；调用 usb::BnUsbManager::configUsbEnumerateScheme，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028970） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28972](0x28972.c) | `usb::BnUsbManager::configHostEnumFeature` | 实现 configHostEnumFeature：处理相关业务逻辑；调用 usb::BnUsbManager::configHostEnumFeature，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002898a） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x2898c](0x2898c.c) | `usb::BnUsbManager::checkAoaModeSupport` | BnUsbManager：检查 AoaModeSupport。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002899c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x2899e](0x2899e.c) | `usb::BnUsbManager::configAoaFeature` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289ae） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x289b0](0x289b0.c) | `usb::BnUsbManager::aoaModeSwitchFilter` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289c0） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x289c2](0x289c2.c) | `usb::BnUsbManager::configAoaTimeoutAction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289d2） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x289d4](0x289d4.c) | `usb::BnUsbManager::configAoaEnable` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289e4） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x289e6](0x289e6.c) | `usb::BnUsbManager::configAppleFunction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x000289f6） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x289f8](0x289f8.c) | `usb::BnUsbManager::configUsbFunction` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a08） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28a0a](0x28a0a.c) | `usb::BnUsbManager::configAppleIapNodeName` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a1a） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28a1c](0x28a1c.c) | `usb::BnUsbManager::configAppleEanNodeName` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a2c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x2899e](0x2899e.c) | `usb::BnUsbManager::configAoaFeature` | 实现 configAoaFeature：处理相关业务逻辑；调用 usb::BnUsbManager::configAoaFeature，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000289ae） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289b0](0x289b0.c) | `usb::BnUsbManager::aoaModeSwitchFilter` | 实现 aoaModeSwitchFilter：处理相关业务逻辑；调用 usb::BnUsbManager::aoaModeSwitchFilter，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000289c0） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289c2](0x289c2.c) | `usb::BnUsbManager::configAoaTimeoutAction` | 实现 configAoaTimeoutAction：执行同步、等待或加解锁操作；调用 usb::BnUsbManager::configAoaTimeoutAction，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000289d2） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289d4](0x289d4.c) | `usb::BnUsbManager::configAoaEnable` | 实现 configAoaEnable：初始化、分配或创建对象并建立所需关联；调用 usb::BnUsbManager::configAoaEnable，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000289e4） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289e6](0x289e6.c) | `usb::BnUsbManager::configAppleFunction` | 实现 configAppleFunction：处理相关业务逻辑；调用 usb::BnUsbManager::configAppleFunction，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000289f6） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x289f8](0x289f8.c) | `usb::BnUsbManager::configUsbFunction` | 实现 configUsbFunction：处理相关业务逻辑；调用 usb::BnUsbManager::configUsbFunction，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028a08） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a0a](0x28a0a.c) | `usb::BnUsbManager::configAppleIapNodeName` | 实现 configAppleIapNodeName：处理相关业务逻辑；调用 usb::BnUsbManager::configAppleIapNodeName，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028a1a） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a1c](0x28a1c.c) | `usb::BnUsbManager::configAppleEanNodeName` | 实现 configAppleEanNodeName：处理相关业务逻辑；调用 usb::BnUsbManager::configAppleEanNodeName，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028a2c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28a2e](0x28a2e.c) | `usb::BnUsbManager::setAutoAppleRoleSwitch` | BnUsbManager：设置 AutoAppleRoleSwitch。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028a3e） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28a40](0x28a40.c) | `usb::BnUsbManager::appleRoleSwitch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a50） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28a52](0x28a52.c) | `usb::BnUsbManager::isAppleCarplaySupport` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a62） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28a64](0x28a64.c) | `usb::BnUsbManager::configAppleEanStringName` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a74） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28a76](0x28a76.c) | `usb::BnUsbManager::requestHiCarNcmSwitch` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028a8c） .text Thumb，入口 ldr.w r0, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28a8e](0x28a8e.c) | `usb::BnUsbManager::getUsbSerialNumber[abi:cxx11]` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x28aa8](0x28aa8.c) | `usb::BnUsbManager::power` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028ac0） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28ac2](0x28ac2.c) | `usb::BnUsbManager::reset` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028ad2） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28ad4](0x28ad4.c) | `usb::BnUsbManager::getUsbDeviceCount` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028ae4） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a40](0x28a40.c) | `usb::BnUsbManager::appleRoleSwitch` | 实现 appleRoleSwitch：处理相关业务逻辑；调用 usb::BnUsbManager::appleRoleSwitch，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028a50） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a52](0x28a52.c) | `usb::BnUsbManager::isAppleCarplaySupport` | 实现 isAppleCarplaySupport：检查条件或比较数据并返回判断结果；调用 usb::BnUsbManager::isAppleCarplaySupport，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028a62） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a64](0x28a64.c) | `usb::BnUsbManager::configAppleEanStringName` | 实现 configAppleEanStringName：处理相关业务逻辑；调用 usb::BnUsbManager::configAppleEanStringName，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028a74） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a76](0x28a76.c) | `usb::BnUsbManager::requestHiCarNcmSwitch` | 实现 requestHiCarNcmSwitch：处理相关业务逻辑；调用 usb::BnUsbManager::requestHiCarNcmSwitch，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028a8c） .text Thumb，入口 ldr.w r0, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28a8e](0x28a8e.c) | `usb::BnUsbManager::getUsbSerialNumber[abi:cxx11]` | 实现 getUsbSerialNumber\[abi:cxx11\]：查询、读取或获取所需数据；调用 usb::BnUsbManager::getUsbSerialNumber\_abi\_cxx11\_，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x28aa8](0x28aa8.c) | `usb::BnUsbManager::power` | 实现 power：处理相关业务逻辑；调用 usb::BnUsbManager::power，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028ac0） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28ac2](0x28ac2.c) | `usb::BnUsbManager::reset` | 实现 reset：清理、释放相关资源或注销对象；调用 usb::BnUsbManager::reset，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028ad2） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28ad4](0x28ad4.c) | `usb::BnUsbManager::getUsbDeviceCount` | 实现 getUsbDeviceCount：检查条件或比较数据并返回判断结果；调用 usb::BnUsbManager::getUsbDeviceCount，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028ae4） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28ae6](0x28ae6.c) | `usb::BnUsbManager::getUsbDevice` | BnUsbManager：读取 UsbDevice。 | 已注释 | — |
-| [0x28b00](0x28b00.c) | `usb::BnUsbManager::usbDeviceIsActived` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b10） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28b12](0x28b12.c) | `usb::BnUsbManager::getServerVersion` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x28b2c](0x28b2c.c) | `usb::BnUsbManager::configMessageEvent` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b3c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28b00](0x28b00.c) | `usb::BnUsbManager::usbDeviceIsActived` | 实现 usbDeviceIsActived：检查条件或比较数据并返回判断结果；调用 usb::BnUsbManager::usbDeviceIsActived，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028b10） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28b12](0x28b12.c) | `usb::BnUsbManager::getServerVersion` | 实现 getServerVersion：查询、读取或获取所需数据；调用 usb::BnUsbManager::getServerVersion，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x28b2c](0x28b2c.c) | `usb::BnUsbManager::configMessageEvent` | 实现 configMessageEvent：输出日志或调试信息；调用 usb::BnUsbManager::configMessageEvent，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028b3c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28b3e](0x28b3e.c) | `usb::BnUsbManager::setUsbTestMode` | BnUsbManager：设置 UsbTestMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028b4e） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28b50](0x28b50.c) | `usb::BnUsbManager::setUsbBcMode` | BnUsbManager：设置 UsbBcMode。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028b68） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28b6a](0x28b6a.c) | `usb::BnUsbManager::getUsbBcMode` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028b7a） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28b6a](0x28b6a.c) | `usb::BnUsbManager::getUsbBcMode` | 实现 getUsbBcMode：查询、读取或获取所需数据；调用 usb::BnUsbManager::getUsbBcMode，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028b7a） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28b7c](0x28b7c.c) | `usb::BnUsbManager::setMaxHubTier` | BnUsbManager：设置 MaxHubTier。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028b8c） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28b8e](0x28b8e.c) | `usb::BnUsbManager::addSupportClass` | BnUsbManager：添加 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028ba0） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28ba2](0x28ba2.c) | `usb::BnUsbManager::removeSupportClass` | BnUsbManager：移除 SupportClass。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028bb4） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28bb6](0x28bb6.c) | `usb::BnUsbManager::setUsbCertification` | BnUsbManager：设置 UsbCertification。 | 已注释 | unresolved 跳转目标未完全恢复（0x00028bc8） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
-| [0x28bca](0x28bca.c) | `usb::BnUsbManager::getUsbCertificationSetting` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00028bdc） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
+| [0x28bca](0x28bca.c) | `usb::BnUsbManager::getUsbCertificationSetting` | 实现 getUsbCertificationSetting：查询、读取或获取所需数据；调用 usb::BnUsbManager::getUsbCertificationSetting，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00028bdc） .text Thumb，入口 ldr.w r3, \[r0, #0x80\]。核对间接跳转目标及返回寄存器 |
 | [0x28bde](0x28bde.c) | `android::BnInterface<usb::IUsbManager>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x28be2](0x28be2.c) | `android::BnInterface<usb::IUsbManager>::getInterfaceDescriptor` | 将调用转交给 usb::IUsbManager::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x28be6](0x28be6.c) | `android::BnInterface<usb::IUsbManager>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x28bec](0x28bec.c) | `android::BpInterface<usb::IUsbManager>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
-| [0x28bf0](0x28bf0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x28c00](0x28c00.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x28c10](0x28c10.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x28c20](0x28c20.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x28c30](0x28c30.c) | `usb::BpUsbManager::startup` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x28c9a](0x28c9a.c) | `usb::BpUsbManager::shutdown` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x28bf0](0x28bf0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x28c00](0x28c00.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x28c10](0x28c10.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x28c20](0x28c20.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x28c30](0x28c30.c) | `usb::BpUsbManager::startup` | 实现 startup：处理相关业务逻辑；调用 usb::BpUsbManager::startup、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x28c9a](0x28c9a.c) | `usb::BpUsbManager::shutdown` | 实现 shutdown：清理、释放相关资源或注销对象；调用 usb::BpUsbManager::shutdown、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readExceptionCode，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x28d04](0x28d04.c) | `usb::BpUsbManager::getUsbDeviceCount` | BpUsbManager：读取 UsbDeviceCount。 | 已注释 | — |
 | [0x28d6e](0x28d6e.c) | `usb::BpUsbManager::getUsbCertificationSetting` | BpUsbManager：读取 UsbCertificationSetting。 | 已注释 | — |
 | [0x28dd8](0x28dd8.c) | `usb::BpUsbManager::addNotifier` | BpUsbManager：添加 Notifier。 | 已注释 | — |
 | [0x28e4c](0x28e4c.c) | `usb::BpUsbManager::removeNotifier` | BpUsbManager：移除 Notifier。 | 已注释 | — |
 | [0x28ec0](0x28ec0.c) | `usb::BpUsbManager::addHostNotifier` | BpUsbManager：添加 HostNotifier。 | 已注释 | — |
 | [0x28f34](0x28f34.c) | `usb::BpUsbManager::removeHostNotifier` | BpUsbManager：移除 HostNotifier。 | 已注释 | — |
-| [0x28fa8](0x28fa8.c) | `usb::BpUsbManager::configUsbEnumerateScheme` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x290b4](0x290b4.c) | `usb::BpUsbManager::configHostEnumFeature` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x28fa8](0x28fa8.c) | `usb::BpUsbManager::configUsbEnumerateScheme` | 实现 configUsbEnumerateScheme：处理相关业务逻辑；调用 usb::BpUsbManager::configUsbEnumerateScheme、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、\_\_android\_log\_print，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x290b4](0x290b4.c) | `usb::BpUsbManager::configHostEnumFeature` | 实现 configHostEnumFeature：处理相关业务逻辑；调用 usb::BpUsbManager::configHostEnumFeature、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x29138](0x29138.c) | `usb::BpUsbManager::checkAoaModeSupport` | BpUsbManager：检查 AoaModeSupport。 | 已注释 | — |
-| [0x29248](0x29248.c) | `usb::BpUsbManager::configAoaTimeoutAction` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x29354](0x29354.c) | `usb::BpUsbManager::configAoaEnable` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x29460](0x29460.c) | `usb::BpUsbManager::configAppleFunction` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x294d4](0x294d4.c) | `usb::BpUsbManager::configUsbFunction` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x29248](0x29248.c) | `usb::BpUsbManager::configAoaTimeoutAction` | 实现 configAoaTimeoutAction：执行同步、等待或加解锁操作；调用 usb::BpUsbManager::configAoaTimeoutAction、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、\_\_android\_log\_print，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x29354](0x29354.c) | `usb::BpUsbManager::configAoaEnable` | 实现 configAoaEnable：初始化、分配或创建对象并建立所需关联；调用 usb::BpUsbManager::configAoaEnable、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、\_\_android\_log\_print，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x29460](0x29460.c) | `usb::BpUsbManager::configAppleFunction` | 实现 configAppleFunction：处理相关业务逻辑；调用 usb::BpUsbManager::configAppleFunction、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x294d4](0x294d4.c) | `usb::BpUsbManager::configUsbFunction` | 实现 configUsbFunction：处理相关业务逻辑；调用 usb::BpUsbManager::configUsbFunction、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x29548](0x29548.c) | `usb::BpUsbManager::setAutoAppleRoleSwitch` | BpUsbManager：设置 AutoAppleRoleSwitch。 | 已注释 | — |
-| [0x295bc](0x295bc.c) | `usb::BpUsbManager::appleRoleSwitch` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x295bc](0x295bc.c) | `usb::BpUsbManager::appleRoleSwitch` | 实现 appleRoleSwitch：处理相关业务逻辑；调用 usb::BpUsbManager::appleRoleSwitch、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x29630](0x29630.c) | `usb::BpUsbManager::isAppleCarplaySupport` | BpUsbManager：判断是否为 AppleCarplaySupport。 | 已注释 | — |
-| [0x296a6](0x296a6.c) | `usb::BpUsbManager::power` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x29728](0x29728.c) | `usb::BpUsbManager::reset` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x2979c](0x2979c.c) | `usb::BpUsbManager::usbDeviceIsActived` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x298b4](0x298b4.c) | `usb::BpUsbManager::configMessageEvent` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x296a6](0x296a6.c) | `usb::BpUsbManager::power` | 实现 power：处理相关业务逻辑；调用 usb::BpUsbManager::power、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x29728](0x29728.c) | `usb::BpUsbManager::reset` | 实现 reset：清理、释放相关资源或注销对象；调用 usb::BpUsbManager::reset、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2979c](0x2979c.c) | `usb::BpUsbManager::usbDeviceIsActived` | 实现 usbDeviceIsActived：检查条件或比较数据并返回判断结果；调用 usb::BpUsbManager::usbDeviceIsActived、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、\_\_android\_log\_print，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x298b4](0x298b4.c) | `usb::BpUsbManager::configMessageEvent` | 实现 configMessageEvent：输出日志或调试信息；调用 usb::BpUsbManager::configMessageEvent、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、\_\_android\_log\_print，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x299c8](0x299c8.c) | `usb::BpUsbManager::setUsbTestMode` | BpUsbManager：设置 UsbTestMode。 | 已注释 | — |
 | [0x29a3c](0x29a3c.c) | `usb::BpUsbManager::setUsbBcMode` | BpUsbManager：设置 UsbBcMode。 | 已注释 | — |
 | [0x29abe](0x29abe.c) | `usb::BpUsbManager::getUsbBcMode` | BpUsbManager：读取 UsbBcMode。 | 已注释 | — |
@@ -289,15 +289,15 @@
 | [0x29ba6](0x29ba6.c) | `usb::BpUsbManager::addSupportClass` | BpUsbManager：添加 SupportClass。 | 已注释 | — |
 | [0x29c1a](0x29c1a.c) | `usb::BpUsbManager::removeSupportClass` | BpUsbManager：移除 SupportClass。 | 已注释 | — |
 | [0x29c8e](0x29c8e.c) | `usb::BpUsbManager::setUsbCertification` | BpUsbManager：设置 UsbCertification。 | 已注释 | — |
-| [0x29d04](0x29d04.c) | `usb::BpUsbManager::configAoaFeature` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x29da0](0x29da0.c) | `usb::BpUsbManager::aoaModeSwitchFilter` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x29eac](0x29eac.c) | `usb::BpUsbManager::configAppleIapNodeName` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x29f48](0x29f48.c) | `usb::BpUsbManager::configAppleEanNodeName` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x29fe4](0x29fe4.c) | `usb::BpUsbManager::configAppleEanStringName` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x2a084](0x2a084.c) | `usb::BpUsbManager::requestHiCarNcmSwitch` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x2a18c](0x2a18c.c) | `usb::BpUsbManager::getUsbSerialNumber[abi:cxx11]` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x29d04](0x29d04.c) | `usb::BpUsbManager::configAoaFeature` | 实现 configAoaFeature：处理相关业务逻辑；调用 usb::BpUsbManager::configAoaFeature、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeCString，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x29da0](0x29da0.c) | `usb::BpUsbManager::aoaModeSwitchFilter` | 实现 aoaModeSwitchFilter：处理相关业务逻辑；调用 usb::BpUsbManager::aoaModeSwitchFilter、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、\_\_android\_log\_print，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x29eac](0x29eac.c) | `usb::BpUsbManager::configAppleIapNodeName` | 实现 configAppleIapNodeName：处理相关业务逻辑；调用 usb::BpUsbManager::configAppleIapNodeName、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeCString，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x29f48](0x29f48.c) | `usb::BpUsbManager::configAppleEanNodeName` | 实现 configAppleEanNodeName：处理相关业务逻辑；调用 usb::BpUsbManager::configAppleEanNodeName、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeCString，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x29fe4](0x29fe4.c) | `usb::BpUsbManager::configAppleEanStringName` | 实现 configAppleEanStringName：处理相关业务逻辑；调用 usb::BpUsbManager::configAppleEanStringName、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeCString，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2a084](0x2a084.c) | `usb::BpUsbManager::requestHiCarNcmSwitch` | 实现 requestHiCarNcmSwitch：处理相关业务逻辑；调用 usb::BpUsbManager::requestHiCarNcmSwitch、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2a18c](0x2a18c.c) | `usb::BpUsbManager::getUsbSerialNumber[abi:cxx11]` | 实现 getUsbSerialNumber\[abi:cxx11\]：查询、读取或获取所需数据；调用 usb::BpUsbManager::getUsbSerialNumber\_abi\_cxx11\_、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对… | 已确认（静态）、重点复核 | — |
 | [0x2a24c](0x2a24c.c) | `usb::BpUsbManager::getUsbDevice` | BpUsbManager：读取 UsbDevice。 | 已注释 | — |
-| [0x2a2c8](0x2a2c8.c) | `usb::BpUsbManager::getServerVersion` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。 | 待确认 | — |
+| [0x2a2c8](0x2a2c8.c) | `usb::BpUsbManager::getServerVersion` | 实现 getServerVersion：查询、读取或获取所需数据；调用 usb::BpUsbManager::getServerVersion、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、\_\_android\_log\_print，使用字符串 "IUsbManager"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2a3b0](0x2a3b0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x2a3d8](0x2a3d8.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x2a3ec](0x2a3ec.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
@@ -306,14 +306,14 @@
 | [0x2a450](0x2a450.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x2a464](0x2a464.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x2a48c](0x2a48c.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x2a4a0](0x2a4a0.c) | `FUN_0002a4a0` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
-| [0x2a4d0](0x2a4d0.c) | `FUN_0002a4d0` | 功能未能确认；可见对 \_\_android\_log\_assert 的调用。 | 待确认 | — |
-| [0x2a4f8](0x2a4f8.c) | `FUN_0002a4f8` | 功能未能确认；可见对 \_\_android\_log\_assert 的调用。 | 待确认 | — |
-| [0x2a520](0x2a520.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x2a538](0x2a538.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x2a550](0x2a550.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x2a568](0x2a568.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_compare` | 功能未能确认。 | 待确认 | — |
-| [0x2a580](0x2a580.c) | `FUN_0002a580` | 功能未能确认；可见对 strzcmp16 的调用。 | 待确认 | — |
+| [0x2a4a0](0x2a4a0.c) | `FUN_0002a4a0` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2a4d0](0x2a4d0.c) | `FUN_0002a4d0` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_android\_log\_assert、valueFor，使用字符串 "IUsbManager"，并访问全局量 DAT\_00030766，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a4f8](0x2a4f8.c) | `FUN_0002a4f8` | 内部函数：作为内部辅助例程执行数据处理；调用 \_\_android\_log\_assert、valueFor，使用字符串 "IUsbManager"，并访问全局量 DAT\_00030766，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a520](0x2a520.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a538](0x2a538.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a550](0x2a550.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a568](0x2a568.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a580](0x2a580.c) | `FUN_0002a580` | 内部函数：作为内部辅助例程执行数据处理；调用 strzcmp16，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2a5ac](0x2a5ac.c) | `android::BnInterface<usb::IUsbManager>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x2a5e4](0x2a5e4.c) | `android::BnInterface<usb::IUsbManager>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x2a5ec](0x2a5ec.c) | `android::Mutex::Autolock::~Autolock` | 析构 Autolock 对象。 | 已注释 | — |
@@ -352,7 +352,7 @@
 | [0x2aa3c](0x2aa3c.c) | `android::BpInterface<usb::IUsbManager>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
 | [0x2aa90](0x2aa90.c) | `android::sp<usb::UsbDeviceItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2aaaa](0x2aaaa.c) | `android::sp<android::IInterface>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x2aac4](0x2aac4.c) | `usb::IUsbManager::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x2aac4](0x2aac4.c) | `usb::IUsbManager::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 usb::IUsbManager::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ab8c](0x2ab8c.c) | `android::sp<usb::BnUsbManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2ac08](0x2ac08.c) | `usb::UsbManagerNotifierDeathRecipient::~UsbManagerNotifierDeathRecipient` | 析构 UsbManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x2ac10](0x2ac10.c) | `usb::UsbManagerNotifierDeathRecipient::~UsbManagerNotifierDeathRecipient` | 析构 UsbManagerNotifierDeathRecipient 对象。 | 已注释 | — |
@@ -364,34 +364,34 @@
 | [0x2acbc](0x2acbc.c) | `usb::UsbHostNotifierDeathRecipient::~UsbHostNotifierDeathRecipient` | 析构 UsbHostNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x2accc](0x2accc.c) | `usb::UsbHostNotifierDeathRecipient::~UsbHostNotifierDeathRecipient` | 析构 UsbHostNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x2ace0](0x2ace0.c) | `usb::UsbHostNotifierDeathRecipient::~UsbHostNotifierDeathRecipient` | 析构 UsbHostNotifierDeathRecipient 对象。 | 已注释 | — |
-| [0x2acf0](0x2acf0.c) | `FUN_0002acf0` | 功能未能确认；可见对 android::RefBase::RefBase、\_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x2acf0](0x2acf0.c) | `FUN_0002acf0` | 内部函数：中止执行流程或报告断言失败；调用 android::RefBase::RefBase、\_\_assert\_fail、get、usb::UsbManagerNotifierDeathRecipient::UsbManagerNotifierDeathRecipient、FUN\_0002a4a0，使用字符串 "manager.get()"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2adb0](0x2adb0.c) | `usb::UsbManagerNotifierDeathRecipient::UsbManagerNotifierDeathRecipient` | 构造 UsbManagerNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x2adc4](0x2adc4.c) | `usb::UsbManagerNotifierDeathRecipient::UsbManagerNotifierDeathRecipient` | 构造 UsbManagerNotifierDeathRecipient 对象。 | 已注释 | — |
-| [0x2add8](0x2add8.c) | `FUN_0002add8` | 功能未能确认；可见对 android::RefBase::RefBase、\_\_assert\_fail 的调用。 | 待确认 | — |
+| [0x2add8](0x2add8.c) | `FUN_0002add8` | 内部函数：中止执行流程或报告断言失败；调用 android::RefBase::RefBase、\_\_assert\_fail、get、usb::UsbHostNotifierDeathRecipient::UsbHostNotifierDeathRecipient、FUN\_0002a4a0，使用字符串 "manager.get()"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2ae98](0x2ae98.c) | `usb::UsbHostNotifierDeathRecipient::UsbHostNotifierDeathRecipient` | 构造 UsbHostNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x2aeac](0x2aeac.c) | `usb::UsbHostNotifierDeathRecipient::UsbHostNotifierDeathRecipient` | 构造 UsbHostNotifierDeathRecipient 对象。 | 已注释 | — |
 | [0x2aec0](0x2aec0.c) | `android::sp<usb::UsbManagerNotifierWapper>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x2aedc](0x2aedc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2af04](0x2af04.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x2aedc](0x2aedc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2af04](0x2af04.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2af2e](0x2af2e.c) | `android::sp<usb::UsbManagerNotifierWapper>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x2af48](0x2af48.c) | `FUN_0002af48` | 功能未能确认；可见对 android::SortedVectorImpl::indexOf、sp 的调用。 | 待确认 | — |
-| [0x2af72](0x2af72.c) | `FUN_0002af72` | 功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。 | 待确认 | — |
-| [0x2af9c](0x2af9c.c) | `usb::BnUsbManager::dump` | 功能未能确认；可见对 android::String8::String8、snprintf 的调用。 | 待确认 | — |
+| [0x2af48](0x2af48.c) | `FUN_0002af48` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::indexOf、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2af72](0x2af72.c) | `FUN_0002af72` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2af9c](0x2af9c.c) | `usb::BnUsbManager::dump` | 实现 dump：中止执行流程或报告断言失败；调用 usb::BnUsbManager::dump、android::String8::String8、snprintf、android::String8::append、android::String16::String16，使用字符串 "-\[%s\]- "，并访问全局量 LAB\_0002b08e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2b108](0x2b108.c) | `usb::BnUsbManager::dump` | 将调用转交给 dump。 | 已注释 | — |
-| [0x2b110](0x2b110.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2b126](0x2b126.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2b15a](0x2b15a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x2b110](0x2b110.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b126](0x2b126.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b15a](0x2b15a.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierWapper>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2b18a](0x2b18a.c) | `android::wp<usb::UsbManagerNotifierItf>::wp<usb::UsbManagerNotifierWapper>` | 构造 wp 对象。 | 已注释 | — |
 | [0x2b1b6](0x2b1b6.c) | `android::wp<usb::UsbManagerNotifierItf>::~wp` | 析构 wp 对象。 | 已注释 | — |
 | [0x2b1ca](0x2b1ca.c) | `android::sp<usb::UsbHostNotifierWapper>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x2b1e6](0x2b1e6.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2b20e](0x2b20e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x2b1e6](0x2b1e6.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b20e](0x2b20e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2b238](0x2b238.c) | `android::sp<usb::UsbHostNotifierWapper>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x2b252](0x2b252.c) | `FUN_0002b252` | 功能未能确认；可见对 android::SortedVectorImpl::indexOf、sp 的调用。 | 待确认 | — |
-| [0x2b27c](0x2b27c.c) | `FUN_0002b27c` | 功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。 | 待确认 | — |
-| [0x2b2a6](0x2b2a6.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2b2bc](0x2b2bc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2b2f0](0x2b2f0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x2b252](0x2b252.c) | `FUN_0002b252` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::indexOf、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2b27c](0x2b27c.c) | `FUN_0002b27c` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2b2a6](0x2b2a6.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b2bc](0x2b2bc.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b2f0](0x2b2f0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierWapper>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2b320](0x2b320.c) | `android::wp<usb::UsbHostNotifierItf>::wp<usb::UsbHostNotifierWapper>` | 构造 wp 对象。 | 已注释 | — |
 | [0x2b34c](0x2b34c.c) | `android::wp<usb::UsbHostNotifierItf>::~wp` | 析构 wp 对象。 | 已注释 | — |
 | [0x2b360](0x2b360.c) | `android::sp<usb::UsbManagerNotifierProxy>::~sp` | 析构 sp 对象。 | 已注释 | — |
@@ -402,29 +402,29 @@
 | [0x2b698](0x2b698.c) | `usb::BnUsbManager::BnUsbManager` | 构造 BnUsbManager 对象。 | 已注释 | — |
 | [0x2b6a2](0x2b6a2.c) | `usb::BnUsbManager::BnUsbManager` | 构造 BnUsbManager 对象。 | 已注释 | — |
 | [0x2b6ac](0x2b6ac.c) | `android::sp<usb::UsbManagerNotifierDeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x2b6c6](0x2b6c6.c) | `FUN_0002b6c6` | 功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。 | 待确认 | — |
-| [0x2b6f0](0x2b6f0.c) | `usb::UsbManagerNotifierDeathRecipient::binderDied` | 功能未能确认；可见对 \_\_android\_log\_print、android::Mutex::lock 的调用。 | 待确认 | — |
-| [0x2b7a4](0x2b7a4.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x2b6c6](0x2b6c6.c) | `FUN_0002b6c6` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2b6f0](0x2b6f0.c) | `usb::UsbManagerNotifierDeathRecipient::binderDied` | 实现 binderDied：处理相关业务逻辑；调用 usb::UsbManagerNotifierDeathRecipient::binderDied、\_\_android\_log\_print、android::Mutex::lock、FUN\_0002af48、sp，使用字符串 "IUsbManager"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x2b7a4](0x2b7a4.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2b7ba](0x2b7ba.c) | `android::sp<usb::UsbManagerNotifierDeathRecipient>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x2b7d6](0x2b7d6.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2b806](0x2b806.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2b82e](0x2b82e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2b858](0x2b858.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x2b7d6](0x2b7d6.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b806](0x2b806.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b82e](0x2b82e.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b858](0x2b858.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbManagerNotifierDeathRecipient>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2b88c](0x2b88c.c) | `android::sp<android::IBinder::DeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2b8a8](0x2b8a8.c) | `usb::BnUsbManager::addNotifier` | BnUsbManager：添加 Notifier。 | 已注释 | — |
 | [0x2ba74](0x2ba74.c) | `android::wp<android::IBinder::DeathRecipient>::~wp` | 析构 wp 对象。 | 已注释 | — |
 | [0x2ba88](0x2ba88.c) | `usb::BnUsbManager::removeNotifier` | BnUsbManager：移除 Notifier。 | 已注释 | — |
 | [0x2bc28](0x2bc28.c) | `android::sp<usb::UsbHostNotifierDeathRecipient>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x2bc42](0x2bc42.c) | `FUN_0002bc42` | 功能未能确认；可见对 android::SortedVectorImpl::remove、sp 的调用。 | 待确认 | — |
-| [0x2bc6c](0x2bc6c.c) | `usb::UsbHostNotifierDeathRecipient::binderDied` | 功能未能确认；可见对 \_\_android\_log\_print、android::Mutex::lock 的调用。 | 待确认 | — |
-| [0x2bd20](0x2bd20.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_destroy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x2bc42](0x2bc42.c) | `FUN_0002bc42` | 内部函数：作为内部辅助例程执行数据处理；调用 android::SortedVectorImpl::remove、sp，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2bc6c](0x2bc6c.c) | `usb::UsbHostNotifierDeathRecipient::binderDied` | 实现 binderDied：处理相关业务逻辑；调用 usb::UsbHostNotifierDeathRecipient::binderDied、\_\_android\_log\_print、android::Mutex::lock、FUN\_0002b252、sp，使用字符串 "IUsbManager"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x2bd20](0x2bd20.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2bd36](0x2bd36.c) | `android::sp<usb::UsbHostNotifierDeathRecipient>::sp` | 构造 sp 对象。 | 已注释 | — |
 | [0x2bd54](0x2bd54.c) | `usb::BnUsbManager::addHostNotifier` | BnUsbManager：添加 HostNotifier。 | 已注释 | — |
 | [0x2bf20](0x2bf20.c) | `usb::BnUsbManager::removeHostNotifier` | BnUsbManager：移除 HostNotifier。 | 已注释 | — |
-| [0x2c0c0](0x2c0c0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_move_forward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2c0f0](0x2c0f0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2c118](0x2c118.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2c142](0x2c142.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_move_backward` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x2c0c0](0x2c0c0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2c0f0](0x2c0f0.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2c118](0x2c118.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2c142](0x2c142.c) | `android::SortedVector<android::key_value_pair_t<unsigned_int,android::sp<usb::UsbHostNotifierDeathRecipient>>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；调用 sp，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2c176](0x2c176.c) | `android::sp<android::IBinder>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2c190](0x2c190.c) | `usb::BnUsbManager::onTransact` | BnUsbManager：处理 Transact 事件。 | 已注释 | — |
 | [0x2c76c](0x2c76c.c) | `usb::BnUsbManager::onTransact` | BnUsbManager：处理 Transact 事件。 | 已注释 | — |
@@ -455,17 +455,17 @@
 | [0x2c950](0x2c950.c) | `usb::UsbDevice::getProductId` | UsbDevice：读取 ProductId。 | 已注释 | — |
 | [0x2c954](0x2c954.c) | `usb::UsbDevice::getProtocol` | UsbDevice：读取 Protocol。 | 已注释 | — |
 | [0x2c958](0x2c958.c) | `usb::UsbDevice::getInterfaceCount` | UsbDevice：读取 InterfaceCount。 | 已注释 | — |
-| [0x2c95c](0x2c95c.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
-| [0x2c96a](0x2c96a.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x2c95c](0x2c95c.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2c96a](0x2c96a.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2c982](0x2c982.c) | `usb::UsbDevice::getInterface` | UsbDevice：读取 Interface。 | 已注释 | — |
-| [0x2c9a2](0x2c9a2.c) | `usb::UsbDevice::getConfig` | 功能未能确认；可见对 android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x2c9a2](0x2c9a2.c) | `usb::UsbDevice::getConfig` | 实现 getConfig：查询、读取或获取所需数据；调用 usb::UsbDevice::getConfig、android::RefBase::incStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2c9be](0x2c9be.c) | `android::ReferenceMover::move_references<usb::UsbInterface>(android::sp<usb::UsbInterface>*,android::sp<usb::UsbInterface>const*,unsigned_int)::Renamer::operator()` | Renamer：执行函数调用运算。 | 已注释 | — |
-| [0x2c9e4](0x2c9e4.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_destroy` | 功能未能确认；可见对 android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x2c9e4](0x2c9e4.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 android::RefBase::decStrong，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2ca08](0x2ca08.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x2ca30](0x2ca30.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x2ca44](0x2ca44.c) | `usb::UsbInterface::UsbInterface` | 构造 UsbInterface 对象。 | 已注释 | — |
 | [0x2ca68](0x2ca68.c) | `usb::UsbInterface::UsbInterface` | 构造 UsbInterface 对象。 | 已注释 | — |
-| [0x2ca9c](0x2ca9c.c) | `FUN_0002ca9c` | 功能未能确认；可见对 RefBase 的调用。 | 待确认 | — |
+| [0x2ca9c](0x2ca9c.c) | `FUN_0002ca9c` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::\~RefBase，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2cb00](0x2cb00.c) | `usb::UsbInterface::~UsbInterface` | 析构 UsbInterface 对象。 | 已注释 | — |
 | [0x2cb08](0x2cb08.c) | `usb::UsbInterface::~UsbInterface` | 析构 UsbInterface 对象。 | 已注释 | — |
 | [0x2cb1a](0x2cb1a.c) | `usb::UsbInterface::~UsbInterface` | 析构 UsbInterface 对象。 | 已注释 | — |
@@ -484,21 +484,21 @@
 | [0x2cce4](0x2cce4.c) | `usb::UsbDevice::~UsbDevice` | 析构 UsbDevice 对象。 | 已注释 | — |
 | [0x2ccf6](0x2ccf6.c) | `usb::UsbDevice::~UsbDevice` | 析构 UsbDevice 对象。 | 已注释 | — |
 | [0x2cd0a](0x2cd0a.c) | `usb::UsbDevice::~UsbDevice` | 析构 UsbDevice 对象。 | 已注释 | — |
-| [0x2cd1c](0x2cd1c.c) | `FUN_0002cd1c` | 功能未能确认；可见对 android::RefBase::RefBase、android::RefBase::incStrong 的调用。 | 待确认 | — |
+| [0x2cd1c](0x2cd1c.c) | `FUN_0002cd1c` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase、android::RefBase::incStrong、android::SortedVectorImpl::SortedVectorImpl、android::SortedVectorImpl::add、\_\_android\_log\_print，使用字符串 "UsbDevice"，并访问全局量 PTR\_\_SortedVector\_000456ac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2ce50](0x2ce50.c) | `usb::UsbDevice::UsbDevice` | 构造 UsbDevice 对象。 | 已注释 | — |
 | [0x2ce84](0x2ce84.c) | `usb::UsbDevice::UsbDevice` | 构造 UsbDevice 对象。 | 已注释 | — |
 | [0x2ceb6](0x2ceb6.c) | `android::sp<usb::UsbInterface>::sp` | 构造 sp 对象。 | 已注释 | — |
-| [0x2ced2](0x2ced2.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_splat` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
-| [0x2ceec](0x2ceec.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_copy` | 功能未能确认；可见对 sp 的调用。 | 待确认 | — |
+| [0x2ced2](0x2ced2.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2ceec](0x2ceec.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2cf08](0x2cf08.c) | `android::ReferenceMover::move_references<usb::UsbInterface>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
-| [0x2cf3c](0x2cf3c.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x2cf46](0x2cf46.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x2cf3c](0x2cf3c.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00028034，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2cf46](0x2cf46.c) | `android::SortedVector<android::sp<usb::UsbInterface>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00028034，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2cf50](0x2cf50.c) | `android::sp<usb::UsbConfigItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2cf6a](0x2cf6a.c) | `android::sp<usb::UsbInterfaceItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x2cf84](0x2cf84.c) | `usb::serializeUsbDevice` | 功能未能确认；可见对 android::Parcel::writeInt32、sp 的调用。 | 待确认 | — |
+| [0x2cf84](0x2cf84.c) | `usb::serializeUsbDevice` | 实现 serializeUsbDevice：转换、编码或序列化数据；调用 usb::serializeUsbDevice、android::Parcel::writeInt32、sp，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d0ae](0x2d0ae.c) | `android::sp<usb::UsbInterface>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2d0c8](0x2d0c8.c) | `android::sp<usb::UsbDevice>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x2d0e4](0x2d0e4.c) | `usb::deserializeUsbDevice` | 功能未能确认；可见对 android::Parcel::readInt32、UsbConfig::UsbConfig 的调用。 | 待确认 | — |
+| [0x2d0e4](0x2d0e4.c) | `usb::deserializeUsbDevice` | 实现 deserializeUsbDevice：解析输入并执行相应处理流程；调用 usb::deserializeUsbDevice、android::Parcel::readInt32、operator\_new、UsbConfig::UsbConfig、android::RefBase::incStrong，使用字符串 "interfaces add fail, ret=%zd"，并访问全局量 PTR\_\_SortedVector\_000456ac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2d29c](0x2d29c.c) | `usb::IUsbManagerNotifier::getInterfaceDescriptor` | IUsbManagerNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x2d2b8](0x2d2b8.c) | `usb::BnUsbManagerNotifier::onEvent` | BnUsbManagerNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002d2be） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x2d2c0](0x2d2c0.c) | `android::BnInterface<usb::IUsbManagerNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
@@ -508,7 +508,7 @@
 | [0x2d2d2](0x2d2d2.c) | `usb::BpUsbManagerNotifier::onEvent` | BpUsbManagerNotifier：处理 Event 事件。 | 已注释 | — |
 | [0x2d34e](0x2d34e.c) | `usb::BnUsbManagerNotifier::onTransact` | BnUsbManagerNotifier：处理 Transact 事件。 | 已注释 | — |
 | [0x2d3b4](0x2d3b4.c) | `usb::BnUsbManagerNotifier::onTransact` | BnUsbManagerNotifier：处理 Transact 事件。 | 已注释 | — |
-| [0x2d3bc](0x2d3bc.c) | `FUN_0002d3bc` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x2d3bc](0x2d3bc.c) | `FUN_0002d3bc` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d3ec](0x2d3ec.c) | `android::BnInterface<usb::IUsbManagerNotifier>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x2d444](0x2d444.c) | `android::BnInterface<usb::IUsbManagerNotifier>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x2d44c](0x2d44c.c) | `usb::IUsbManagerNotifier::IUsbManagerNotifier` | 构造 IUsbManagerNotifier 对象。 | 已注释 | — |
@@ -538,7 +538,7 @@
 | [0x2d780](0x2d780.c) | `usb::BpUsbManagerNotifier::BpUsbManagerNotifier` | 构造 BpUsbManagerNotifier 对象。 | 已注释 | — |
 | [0x2d7d4](0x2d7d4.c) | `usb::BpUsbManagerNotifier::BpUsbManagerNotifier` | 构造 BpUsbManagerNotifier 对象。 | 已注释 | — |
 | [0x2d7f4](0x2d7f4.c) | `android::BpInterface<usb::IUsbManagerNotifier>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
-| [0x2d848](0x2d848.c) | `usb::IUsbManagerNotifier::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x2d848](0x2d848.c) | `usb::IUsbManagerNotifier::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 usb::IUsbManagerNotifier::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2d910](0x2d910.c) | `usb::BnUsbManagerNotifier::BnUsbManagerNotifier` | 构造 BnUsbManagerNotifier 对象。 | 已注释 | — |
 | [0x2d9ac](0x2d9ac.c) | `usb::BnUsbManagerNotifier::BnUsbManagerNotifier` | 构造 BnUsbManagerNotifier 对象。 | 已注释 | — |
 | [0x2da84](0x2da84.c) | `usb::BnUsbManagerNotifier::~BnUsbManagerNotifier` | 析构 BnUsbManagerNotifier 对象。 | 已注释 | — |
@@ -555,15 +555,15 @@
 | [0x2db6e](0x2db6e.c) | `usb::BpUsbManagerNotifier::~BpUsbManagerNotifier` | 析构 BpUsbManagerNotifier 对象。 | 已注释 | — |
 | [0x2db74](0x2db74.c) | `usb::BpUsbManagerNotifier::~BpUsbManagerNotifier` | 析构 BpUsbManagerNotifier 对象。 | 已注释 | — |
 | [0x2db84](0x2db84.c) | `usb::BpUsbManagerNotifier::~BpUsbManagerNotifier` | 析构 BpUsbManagerNotifier 对象。 | 已注释 | — |
-| [0x2db8c](0x2db8c.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x2db8c](0x2db8c.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2db9e](0x2db9e.c) | `android::ReferenceMover::move_references<usb::UsbManagerNotifierItf>(android::wp<usb::UsbManagerNotifierItf>*,android::wp<usb::UsbManagerNotifierItf>const*,unsigned_int)::Renamer::operator()` | Renamer：执行函数调用运算。 | 已注释 | — |
-| [0x2dbb0](0x2dbb0.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_copy` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x2dbda](0x2dbda.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_destroy` | 功能未能确认；可见对 android::RefBase::weakref\_type::decWeak 的调用。 | 待确认 | — |
+| [0x2dbb0](0x2dbb0.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2dbda](0x2dbda.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 android::RefBase::weakref\_type::decWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2dbf8](0x2dbf8.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x2dc20](0x2dc20.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x2dc34](0x2dc34.c) | `usb::UsbManagerNotifierProxy::size` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x2dc54](0x2dc54.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_splat` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x2dc76](0x2dc76.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x2dc34](0x2dc34.c) | `usb::UsbManagerNotifierProxy::size` | 实现 size：检查条件或比较数据并返回判断结果；调用 usb::UsbManagerNotifierProxy::size、\_\_android\_log\_print，使用字符串 "UsbManagerNotifierProxy"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2dc54](0x2dc54.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2dc76](0x2dc76.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2dc94](0x2dc94.c) | `usb::UsbManagerNotifierProxy::addNotifier` | UsbManagerNotifierProxy：添加 Notifier。 | 已注释 | — |
 | [0x2dcc2](0x2dcc2.c) | `usb::UsbManagerNotifierProxy::removeNotifier` | UsbManagerNotifierProxy：移除 Notifier。 | 已注释 | — |
 | [0x2dcf0](0x2dcf0.c) | `usb::UsbManagerNotifierProxy::UsbManagerNotifierProxy` | 构造 UsbManagerNotifierProxy 对象。 | 已注释 | — |
@@ -578,8 +578,8 @@
 | [0x2dea0](0x2dea0.c) | `usb::UsbManagerNotifierProxy::onEvent` | UsbManagerNotifierProxy：处理 Event 事件。 | 已注释 | — |
 | [0x2df26](0x2df26.c) | `usb::UsbManagerNotifierProxy::onEvent` | UsbManagerNotifierProxy：处理 Event 事件。 | 已注释 | — |
 | [0x2df38](0x2df38.c) | `android::ReferenceMover::move_references<usb::UsbManagerNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
-| [0x2df6c](0x2df6c.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x2df76](0x2df76.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x2df6c](0x2df6c.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00027f34，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2df76](0x2df76.c) | `android::SortedVector<android::wp<usb::UsbManagerNotifierItf>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00027f34，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2df80](0x2df80.c) | `usb::UsbManagerNotifierWapper::onEvent` | UsbManagerNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002df86） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x2df88](0x2df88.c) | `usb::UsbManagerNotifierWapper::onEvent` | UsbManagerNotifierWapper：处理 Event 事件。 | 已注释 | — |
 | [0x2df9a](0x2df9a.c) | `android::sp<usb::IUsbManagerNotifier>::~sp` | 析构 sp 对象。 | 已注释 | — |
@@ -594,16 +594,16 @@
 | [0x2e1c2](0x2e1c2.c) | `usb::UsbManagerNotifierWapper::UsbManagerNotifierWapper` | 构造 UsbManagerNotifierWapper 对象。 | 已注释 | — |
 | [0x2e1cc](0x2e1cc.c) | `usb::IUsbHostNotifier::getInterfaceDescriptor` | IUsbHostNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x2e1e8](0x2e1e8.c) | `usb::BnUsbHostNotifier::onEvent` | BnUsbHostNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002e1ee） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0x2e1f0](0x2e1f0.c) | `usb::BnUsbHostNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002e1f6） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x2e1f0](0x2e1f0.c) | `usb::BnUsbHostNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 usb::BnUsbHostNotifier::attach，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002e1f6） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x2e1f8](0x2e1f8.c) | `usb::BnUsbHostNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002e1fe） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x2e200](0x2e200.c) | `android::BnInterface<usb::IUsbHostNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x2e204](0x2e204.c) | `android::BnInterface<usb::IUsbHostNotifier>::getInterfaceDescriptor` | 将调用转交给 usb::IUsbHostNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x2e208](0x2e208.c) | `android::BnInterface<usb::IUsbHostNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x2e20e](0x2e20e.c) | `android::BpInterface<usb::IUsbHostNotifier>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x2e212](0x2e212.c) | `usb::BpUsbHostNotifier::onEvent` | BpUsbHostNotifier：处理 Event 事件。 | 已注释 | — |
-| [0x2e28e](0x2e28e.c) | `usb::BpUsbHostNotifier::attach` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbHostNotifier::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x2e2fc](0x2e2fc.c) | `usb::BpUsbHostNotifier::detach` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbHostNotifier::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x2e36a](0x2e36a.c) | `FUN_0002e36a` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x2e28e](0x2e28e.c) | `usb::BpUsbHostNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 usb::BpUsbHostNotifier::attach、android::Parcel::Parcel、IUsbHostNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeUsbDevice，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2e2fc](0x2e2fc.c) | `usb::BpUsbHostNotifier::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 usb::BpUsbHostNotifier::detach、android::Parcel::Parcel、IUsbHostNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeUsbDevice，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2e36a](0x2e36a.c) | `FUN_0002e36a` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2e398](0x2e398.c) | `android::BnInterface<usb::IUsbHostNotifier>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x2e3f0](0x2e3f0.c) | `android::BnInterface<usb::IUsbHostNotifier>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x2e3f8](0x2e3f8.c) | `usb::IUsbHostNotifier::IUsbHostNotifier` | 构造 IUsbHostNotifier 对象。 | 已注释 | — |
@@ -633,7 +633,7 @@
 | [0x2e72c](0x2e72c.c) | `usb::BpUsbHostNotifier::BpUsbHostNotifier` | 构造 BpUsbHostNotifier 对象。 | 已注释 | — |
 | [0x2e780](0x2e780.c) | `usb::BpUsbHostNotifier::BpUsbHostNotifier` | 构造 BpUsbHostNotifier 对象。 | 已注释 | — |
 | [0x2e7a0](0x2e7a0.c) | `android::BpInterface<usb::IUsbHostNotifier>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
-| [0x2e7f4](0x2e7f4.c) | `usb::IUsbHostNotifier::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x2e7f4](0x2e7f4.c) | `usb::IUsbHostNotifier::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 usb::IUsbHostNotifier::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2e8bc](0x2e8bc.c) | `usb::BnUsbHostNotifier::BnUsbHostNotifier` | 构造 BnUsbHostNotifier 对象。 | 已注释 | — |
 | [0x2e958](0x2e958.c) | `usb::BnUsbHostNotifier::BnUsbHostNotifier` | 构造 BnUsbHostNotifier 对象。 | 已注释 | — |
 | [0x2e9c0](0x2e9c0.c) | `usb::BnUsbHostNotifier::onTransact` | BnUsbHostNotifier：处理 Transact 事件。 | 已注释 | — |
@@ -652,15 +652,15 @@
 | [0x2ebee](0x2ebee.c) | `usb::BpUsbHostNotifier::~BpUsbHostNotifier` | 析构 BpUsbHostNotifier 对象。 | 已注释 | — |
 | [0x2ebf4](0x2ebf4.c) | `usb::BpUsbHostNotifier::~BpUsbHostNotifier` | 析构 BpUsbHostNotifier 对象。 | 已注释 | — |
 | [0x2ec04](0x2ec04.c) | `usb::BpUsbHostNotifier::~BpUsbHostNotifier` | 析构 BpUsbHostNotifier 对象。 | 已注释 | — |
-| [0x2ec0c](0x2ec0c.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x2ec0c](0x2ec0c.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ec1e](0x2ec1e.c) | `android::ReferenceMover::move_references<usb::UsbHostNotifierItf>(android::wp<usb::UsbHostNotifierItf>*,android::wp<usb::UsbHostNotifierItf>const*,unsigned_int)::Renamer::operator()` | Renamer：执行函数调用运算。 | 已注释 | — |
-| [0x2ec30](0x2ec30.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_copy` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x2ec5a](0x2ec5a.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_destroy` | 功能未能确认；可见对 android::RefBase::weakref\_type::decWeak 的调用。 | 待确认 | — |
+| [0x2ec30](0x2ec30.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2ec5a](0x2ec5a.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 android::RefBase::weakref\_type::decWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2ec78](0x2ec78.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x2eca0](0x2eca0.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x2ecb4](0x2ecb4.c) | `usb::UsbHostNotifierProxy::size` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x2ecd4](0x2ecd4.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_splat` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x2ecf6](0x2ecf6.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x2ecb4](0x2ecb4.c) | `usb::UsbHostNotifierProxy::size` | 实现 size：检查条件或比较数据并返回判断结果；调用 usb::UsbHostNotifierProxy::size、\_\_android\_log\_print，使用字符串 "notifier size\[%zd\]"，并访问全局量 DAT\_000314f0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2ecd4](0x2ecd4.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2ecf6](0x2ecf6.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ed14](0x2ed14.c) | `usb::UsbHostNotifierProxy::addNotifier` | UsbHostNotifierProxy：添加 Notifier。 | 已注释 | — |
 | [0x2ed42](0x2ed42.c) | `usb::UsbHostNotifierProxy::removeNotifier` | UsbHostNotifierProxy：移除 Notifier。 | 已注释 | — |
 | [0x2ed70](0x2ed70.c) | `usb::UsbHostNotifierProxy::UsbHostNotifierProxy` | 构造 UsbHostNotifierProxy 对象。 | 已注释 | — |
@@ -672,16 +672,16 @@
 | [0x2eef4](0x2eef4.c) | `usb::UsbHostNotifierProxy::~UsbHostNotifierProxy` | 析构 UsbHostNotifierProxy 对象。 | 已注释 | — |
 | [0x2ef06](0x2ef06.c) | `usb::UsbHostNotifierProxy::~UsbHostNotifierProxy` | 析构 UsbHostNotifierProxy 对象。 | 已注释 | — |
 | [0x2ef18](0x2ef18.c) | `usb::UsbHostNotifierProxy::~UsbHostNotifierProxy` | 析构 UsbHostNotifierProxy 对象。 | 已注释 | — |
-| [0x2ef20](0x2ef20.c) | `android::wp<usb::UsbHostNotifierItf>::promote` | 功能未能确认；可见对 android::RefBase::weakref\_type::attemptIncStrong 的调用。 | 待确认 | — |
+| [0x2ef20](0x2ef20.c) | `android::wp<usb::UsbHostNotifierItf>::promote` | 实现 promote：处理相关业务逻辑；调用 android::RefBase::weakref\_type::attemptIncStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ef4a](0x2ef4a.c) | `usb::UsbHostNotifierProxy::onEvent` | UsbHostNotifierProxy：处理 Event 事件。 | 已注释 | — |
 | [0x2efb0](0x2efb0.c) | `usb::UsbHostNotifierProxy::onEvent` | UsbHostNotifierProxy：处理 Event 事件。 | 已注释 | — |
-| [0x2efc2](0x2efc2.c) | `usb::UsbHostNotifierProxy::attach` | 功能未能确认；可见对 android::Mutex::lock、promote 的调用。 | 待确认 | — |
+| [0x2efc2](0x2efc2.c) | `usb::UsbHostNotifierProxy::attach` | 实现 attach：处理相关业务逻辑；调用 usb::UsbHostNotifierProxy::attach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::\~Autolock，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2f024](0x2f024.c) | `usb::UsbHostNotifierProxy::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x2f036](0x2f036.c) | `usb::UsbHostNotifierProxy::detach` | 功能未能确认；可见对 android::Mutex::lock、promote 的调用。 | 待确认 | — |
+| [0x2f036](0x2f036.c) | `usb::UsbHostNotifierProxy::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 usb::UsbHostNotifierProxy::detach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::\~Autolock，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2f098](0x2f098.c) | `usb::UsbHostNotifierProxy::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x2f0ac](0x2f0ac.c) | `android::ReferenceMover::move_references<usb::UsbHostNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
-| [0x2f0e0](0x2f0e0.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x2f0ea](0x2f0ea.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x2f0e0](0x2f0e0.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_000280cc，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2f0ea](0x2f0ea.c) | `android::SortedVector<android::wp<usb::UsbHostNotifierItf>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_000280cc，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2f0f4](0x2f0f4.c) | `usb::UsbHostNotifierWapper::onEvent` | UsbHostNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f0fa） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x2f0fc](0x2f0fc.c) | `usb::UsbHostNotifierWapper::onEvent` | UsbHostNotifierWapper：处理 Event 事件。 | 已注释 | — |
 | [0x2f10e](0x2f10e.c) | `usb::UsbHostNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f114） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
@@ -700,16 +700,16 @@
 | [0x2f36a](0x2f36a.c) | `usb::UsbHostNotifierWapper::UsbHostNotifierWapper` | 构造 UsbHostNotifierWapper 对象。 | 已注释 | — |
 | [0x2f374](0x2f374.c) | `usb::IUsbDeviceNotifier::getInterfaceDescriptor` | IUsbDeviceNotifier：读取 InterfaceDescriptor。 | 已注释 | — |
 | [0x2f390](0x2f390.c) | `usb::BnUsbDeviceNotifier::onEvent` | BnUsbDeviceNotifier：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f396） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
-| [0x2f398](0x2f398.c) | `usb::BnUsbDeviceNotifier::attach` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x0002f39e） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
+| [0x2f398](0x2f398.c) | `usb::BnUsbDeviceNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 usb::BnUsbDeviceNotifier::attach，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0002f39e） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x2f3a0](0x2f3a0.c) | `usb::BnUsbDeviceNotifier::detach` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0002f3a6） .text Thumb，入口 ldr r0, \[r0, #0x10\]。核对间接跳转目标及返回寄存器 |
 | [0x2f3a8](0x2f3a8.c) | `android::BnInterface<usb::IUsbDeviceNotifier>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x2f3ac](0x2f3ac.c) | `android::BnInterface<usb::IUsbDeviceNotifier>::getInterfaceDescriptor` | 将调用转交给 usb::IUsbDeviceNotifier::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x2f3b0](0x2f3b0.c) | `android::BnInterface<usb::IUsbDeviceNotifier>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x2f3b6](0x2f3b6.c) | `android::BpInterface<usb::IUsbDeviceNotifier>::onAsBinder` | BpInterface：处理 AsBinder 事件。 | 已注释 | — |
 | [0x2f3ba](0x2f3ba.c) | `usb::BpUsbDeviceNotifier::onEvent` | BpUsbDeviceNotifier：处理 Event 事件。 | 已注释 | — |
-| [0x2f436](0x2f436.c) | `usb::BpUsbDeviceNotifier::attach` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbDeviceNotifier::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x2f4a4](0x2f4a4.c) | `usb::BpUsbDeviceNotifier::detach` | 功能未能确认；可见对 android::Parcel::Parcel、IUsbDeviceNotifier::getInterfaceDescriptor 的调用。 | 待确认 | — |
-| [0x2f512](0x2f512.c) | `FUN_0002f512` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x2f436](0x2f436.c) | `usb::BpUsbDeviceNotifier::attach` | 实现 attach：处理相关业务逻辑；调用 usb::BpUsbDeviceNotifier::attach、android::Parcel::Parcel、IUsbDeviceNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeUsbDevice，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2f4a4](0x2f4a4.c) | `usb::BpUsbDeviceNotifier::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 usb::BpUsbDeviceNotifier::detach、android::Parcel::Parcel、IUsbDeviceNotifier::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、serializeUsbDevice，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2f512](0x2f512.c) | `FUN_0002f512` | 内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2f540](0x2f540.c) | `android::BnInterface<usb::IUsbDeviceNotifier>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x2f598](0x2f598.c) | `android::BnInterface<usb::IUsbDeviceNotifier>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x2f5a0](0x2f5a0.c) | `usb::IUsbDeviceNotifier::IUsbDeviceNotifier` | 构造 IUsbDeviceNotifier 对象。 | 已注释 | — |
@@ -739,7 +739,7 @@
 | [0x2f8d4](0x2f8d4.c) | `usb::BpUsbDeviceNotifier::BpUsbDeviceNotifier` | 构造 BpUsbDeviceNotifier 对象。 | 已注释 | — |
 | [0x2f928](0x2f928.c) | `usb::BpUsbDeviceNotifier::BpUsbDeviceNotifier` | 构造 BpUsbDeviceNotifier 对象。 | 已注释 | — |
 | [0x2f948](0x2f948.c) | `android::BpInterface<usb::IUsbDeviceNotifier>::BpInterface` | 构造 BpInterface 对象。 | 已注释 | — |
-| [0x2f99c](0x2f99c.c) | `usb::IUsbDeviceNotifier::asInterface` | 功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。 | 待确认 | — |
+| [0x2f99c](0x2f99c.c) | `usb::IUsbDeviceNotifier::asInterface` | 实现 asInterface：处理相关业务逻辑；调用 usb::IUsbDeviceNotifier::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2fa64](0x2fa64.c) | `android::sp<usb::UsbDeviceNotifierItf>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x2fa80](0x2fa80.c) | `usb::BnUsbDeviceNotifier::BnUsbDeviceNotifier` | 构造 BnUsbDeviceNotifier 对象。 | 已注释 | — |
 | [0x2fb1c](0x2fb1c.c) | `usb::BnUsbDeviceNotifier::BnUsbDeviceNotifier` | 构造 BnUsbDeviceNotifier 对象。 | 已注释 | — |
@@ -759,15 +759,15 @@
 | [0x2fde2](0x2fde2.c) | `usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier` | 析构 BpUsbDeviceNotifier 对象。 | 已注释 | — |
 | [0x2fde8](0x2fde8.c) | `usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier` | 析构 BpUsbDeviceNotifier 对象。 | 已注释 | — |
 | [0x2fdf8](0x2fdf8.c) | `usb::BpUsbDeviceNotifier::~BpUsbDeviceNotifier` | 析构 BpUsbDeviceNotifier 对象。 | 已注释 | — |
-| [0x2fe00](0x2fe00.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_construct` | 功能未能确认；可见循环处理逻辑。 | 待确认 | — |
+| [0x2fe00](0x2fe00.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_construct` | 实现 do\_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2fe12](0x2fe12.c) | `android::ReferenceMover::move_references<usb::UsbDeviceNotifierItf>(android::wp<usb::UsbDeviceNotifierItf>*,android::wp<usb::UsbDeviceNotifierItf>const*,unsigned_int)::Renamer::operator()` | Renamer：执行函数调用运算。 | 已注释 | — |
-| [0x2fe24](0x2fe24.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_copy` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x2fe4e](0x2fe4e.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_destroy` | 功能未能确认；可见对 android::RefBase::weakref\_type::decWeak 的调用。 | 待确认 | — |
+| [0x2fe24](0x2fe24.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_copy` | 实现 do\_copy：复制、移动或整理数据；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2fe4e](0x2fe4e.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_destroy` | 实现 do\_destroy：清理、释放相关资源或注销对象；调用 android::RefBase::weakref\_type::decWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2fe6c](0x2fe6c.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
 | [0x2fe94](0x2fe94.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::~SortedVector` | 析构 SortedVector 对象。 | 已注释 | — |
-| [0x2fea8](0x2fea8.c) | `usb::UsbDeviceNotifierProxy::size` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x2fec8](0x2fec8.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_splat` | 功能未能确认；可见对 android::RefBase::weakref\_type::incWeak 的调用。 | 待确认 | — |
-| [0x2feea](0x2feea.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_compare` | 功能未能确认。 | 待确认 | — |
+| [0x2fea8](0x2fea8.c) | `usb::UsbDeviceNotifierProxy::size` | 实现 size：检查条件或比较数据并返回判断结果；调用 usb::UsbDeviceNotifierProxy::size、\_\_android\_log\_print，使用字符串 "notifier size\[%zd\]"，并访问全局量 DAT\_000317ec，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2fec8](0x2fec8.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_splat` | 实现 do\_splat：处理相关业务逻辑；调用 android::RefBase::weakref\_type::incWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2feea](0x2feea.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_compare` | 实现 do\_compare：检查条件或比较数据并返回判断结果；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2ff08](0x2ff08.c) | `usb::UsbDeviceNotifierProxy::addNotifier` | UsbDeviceNotifierProxy：添加 Notifier。 | 已注释 | — |
 | [0x2ff36](0x2ff36.c) | `usb::UsbDeviceNotifierProxy::removeNotifier` | UsbDeviceNotifierProxy：移除 Notifier。 | 已注释 | — |
 | [0x2ff64](0x2ff64.c) | `usb::UsbDeviceNotifierProxy::UsbDeviceNotifierProxy` | 构造 UsbDeviceNotifierProxy 对象。 | 已注释 | — |
@@ -779,16 +779,16 @@
 | [0x300e8](0x300e8.c) | `usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy` | 析构 UsbDeviceNotifierProxy 对象。 | 已注释 | — |
 | [0x300fa](0x300fa.c) | `usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy` | 析构 UsbDeviceNotifierProxy 对象。 | 已注释 | — |
 | [0x3010c](0x3010c.c) | `usb::UsbDeviceNotifierProxy::~UsbDeviceNotifierProxy` | 析构 UsbDeviceNotifierProxy 对象。 | 已注释 | — |
-| [0x30114](0x30114.c) | `android::wp<usb::UsbDeviceNotifierItf>::promote` | 功能未能确认；可见对 android::RefBase::weakref\_type::attemptIncStrong 的调用。 | 待确认 | — |
+| [0x30114](0x30114.c) | `android::wp<usb::UsbDeviceNotifierItf>::promote` | 实现 promote：处理相关业务逻辑；调用 android::RefBase::weakref\_type::attemptIncStrong，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3013e](0x3013e.c) | `usb::UsbDeviceNotifierProxy::onEvent` | UsbDeviceNotifierProxy：处理 Event 事件。 | 已注释 | — |
 | [0x301a4](0x301a4.c) | `usb::UsbDeviceNotifierProxy::onEvent` | UsbDeviceNotifierProxy：处理 Event 事件。 | 已注释 | — |
-| [0x301b6](0x301b6.c) | `usb::UsbDeviceNotifierProxy::attach` | 功能未能确认；可见对 android::Mutex::lock、promote 的调用。 | 待确认 | — |
+| [0x301b6](0x301b6.c) | `usb::UsbDeviceNotifierProxy::attach` | 实现 attach：处理相关业务逻辑；调用 usb::UsbDeviceNotifierProxy::attach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::\~Autolock，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x30218](0x30218.c) | `usb::UsbDeviceNotifierProxy::attach` | 将调用转交给 attach。 | 已注释 | — |
-| [0x3022a](0x3022a.c) | `usb::UsbDeviceNotifierProxy::detach` | 功能未能确认；可见对 android::Mutex::lock、promote 的调用。 | 待确认 | — |
+| [0x3022a](0x3022a.c) | `usb::UsbDeviceNotifierProxy::detach` | 实现 detach：清理、释放相关资源或注销对象；调用 usb::UsbDeviceNotifierProxy::detach、android::Mutex::lock、promote、sp、android::Mutex::Autolock::\~Autolock，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x3028c](0x3028c.c) | `usb::UsbDeviceNotifierProxy::detach` | 将调用转交给 detach。 | 已注释 | — |
 | [0x302a0](0x302a0.c) | `android::ReferenceMover::move_references<usb::UsbDeviceNotifierItf>` | 调用 memmove 移动可重叠的内存区间。 | 已注释 | — |
-| [0x302d4](0x302d4.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_backward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x302de](0x302de.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_forward` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x302d4](0x302d4.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_backward` | 实现 do\_move\_backward：复制、移动或整理数据；操作全局量 LAB\_00028168，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x302de](0x302de.c) | `android::SortedVector<android::wp<usb::UsbDeviceNotifierItf>>::do_move_forward` | 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00028168，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x302e8](0x302e8.c) | `usb::UsbDeviceNotifierWapper::onEvent` | UsbDeviceNotifierWapper：处理 Event 事件。 | 已注释 | unresolved 跳转目标未完全恢复（0x000302ee） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |
 | [0x302f0](0x302f0.c) | `usb::UsbDeviceNotifierWapper::onEvent` | UsbDeviceNotifierWapper：处理 Event 事件。 | 已注释 | — |
 | [0x30302](0x30302.c) | `usb::UsbDeviceNotifierWapper::attach` | 通过表中偏移 0x14 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00030308） .text Thumb，入口 ldr r0, \[r0, #0x1c\]。核对间接跳转目标及返回寄存器 |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、ipc_obtain_object_idr 的调用。
+// 功能：semctl 无锁查询：处理 IPC_INFO/SEM_INFO/SEM_STAT/SEM_STAT_ANY，查找集合与权限，把 semid64_ds（含各 semval/sempid/sem_otime）复制回用户态，并统计 semusz/semmni 等全局信息。
 // 名称：semctl_nolock
 // 地址：0xc04fcab0
 // 组件：Linux

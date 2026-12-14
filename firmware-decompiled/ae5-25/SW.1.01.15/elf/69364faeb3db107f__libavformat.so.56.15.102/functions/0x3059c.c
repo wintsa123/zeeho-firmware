@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、av_index_search_timestamp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 SBORROW4、av_index_search_timestamp、av_log、avio_rl32、header，使用字符串 "could not find index entry for frame %lld "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003059c
 // 地址：0x3059c
 // 组件：libavformat.so.56.15.102

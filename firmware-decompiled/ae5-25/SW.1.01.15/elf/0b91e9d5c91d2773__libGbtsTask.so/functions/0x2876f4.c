@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrPmemFree 的调用。
+// 功能：实现 dm_sm_io_capability_request_rsp：处理相关业务逻辑；调用 CsrPmemAlloc、memset、CsrPmemFree、CsrMemDup、tbdaddr_copy，操作全局量 LAB_0028781c、LAB_0028779a，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_io_capability_request_rsp
 // 地址：0x2876f4
 // 组件：libGbtsTask.so

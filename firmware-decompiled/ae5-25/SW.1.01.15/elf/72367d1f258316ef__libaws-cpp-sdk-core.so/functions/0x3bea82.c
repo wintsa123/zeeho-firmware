@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __normal_iterator 的调用。
+// 功能：把指向 EndpointParameter 的迭代器前进 n 个元素（按每项0x3c字节偏移），由原指针加 n*0x3c 构造新迭代器返回。
 // 名称：operator+
 // 地址：0x3bea82
 // 组件：libaws-cpp-sdk-core.so

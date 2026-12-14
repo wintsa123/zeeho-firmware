@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：从 sysfs 输入缓冲区复制 clocksource 名称，做长度限制与 NUL 终止，返回复制到的长度，供 override/unbind 操作复用。
 // 名称：sysfs_get_uname
 // 地址：0xc044c3f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nfqnl_flush 的调用。
+// 功能：处理网络设备事件通知：仅响应 NETDEV_UNREGISTER(2)，取设备 ifindex 后遍历全部 nfqnetlink 实例，调用 nfqnl_flush 以设备比较回调丢弃经由该设备的多条排队报文。
 // 名称：nfqnl_rcv_dev_event
 // 地址：0xc064b894
 // 组件：Linux

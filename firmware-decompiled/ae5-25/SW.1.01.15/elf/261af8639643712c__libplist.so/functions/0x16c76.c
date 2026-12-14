@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 node_list_add 的调用。
+// 功能：实现 node_attach：处理相关业务逻辑；调用 node_list_add，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：node_attach
 // 地址：0x16c76
 // 组件：libplist.so

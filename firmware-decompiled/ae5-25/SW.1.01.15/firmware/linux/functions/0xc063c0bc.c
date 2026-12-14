@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注销 fib 规则操作集：从全局链表摘除，遍历该操作集规则链表调用 unregister 回调并递减引用计数，计数归零时用 call_rcu_sched 延迟释放规则，最后 RCU 延迟释放操作集本身。
 // 名称：fib_rules_unregister
 // 地址：0xc063c0bc
 // 组件：Linux

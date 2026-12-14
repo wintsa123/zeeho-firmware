@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 updateBalanceDefault、getBalanceDataList 的调用。
+// 功能：SetupEqView::nextBalanceModeSlot：Balance 模式序号加 1（超过 4 回绕 0），刷新默认平衡数据并读取当前 fade/balance 两值，组成调用 exeFadeBalanceSetting 并保存平衡模式。
 // 名称：nextBalanceModeSlot
 // 地址：0x79d20
 // 组件：libsetupviews.so.1.0.0

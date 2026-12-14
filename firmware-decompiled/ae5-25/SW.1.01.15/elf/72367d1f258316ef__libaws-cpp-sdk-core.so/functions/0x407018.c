@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_hash_table_find 的调用。
+// 功能：按实例类型查询加载器哈希表，返回对应平台信息条目的字段值，未找到返回 0。
 // 名称：aws_s3_get_platform_info_for_instance_type
 // 地址：0x407018
 // 组件：libaws-cpp-sdk-core.so

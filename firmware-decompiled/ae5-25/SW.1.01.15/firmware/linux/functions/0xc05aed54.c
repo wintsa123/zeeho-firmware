@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 < 2。
+// 功能：小页 NAND 的空闲 OOB 区回调：跳过 2 字节坏块标记后把剩余 OOB 空间作为可用区返回。
 // 名称：nand_ooblayout_free_sp
 // 地址：0xc05aed54
 // 组件：Linux

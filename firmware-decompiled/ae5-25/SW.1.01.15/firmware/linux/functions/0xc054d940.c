@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_notify、__clk_speculate_rates 的调用。
+// 功能：速率变更预演：若 clk_hw_ops->recalc_rate 存在则用硬件重新推算目标速率，向该 core 的 notifier 发送 PRE_RATE_CHANGE 事件（若返回值表示不接受则停止）；把推算速率向下递归传递给所有子时钟完成预检。
 // 名称：__clk_speculate_rates
 // 地址：0xc054d940
 // 组件：Linux

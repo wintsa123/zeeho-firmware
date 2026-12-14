@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：返回std::_Bind 日志同步回调的参数元组第 1 个元素（Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*）的引用，供 std::get<1> 从存储元组中取值。
 // 名称：__get_helper<1u,Aws::Utils::Logging::DefaultLogSystem::LogSynchronizationData*,std::shared_ptr<std::ostream>,char_const*,bool>
 // 地址：0x3e750c
 // 组件：libaws-cpp-sdk-core.so

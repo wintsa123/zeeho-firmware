@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_cond_broadcast、direct_mutex_deinit 的调用。
+// 功能：实现 fusion_ref_destroy：清理、释放相关资源或注销对象；调用 pthread_cond_broadcast、direct_mutex_deinit、pthread_cond_destroy、__errno_location、errno2result，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fusion_ref_destroy
 // 地址：0x15cc8
 // 组件：libfusion-1.6.so.0.3.0

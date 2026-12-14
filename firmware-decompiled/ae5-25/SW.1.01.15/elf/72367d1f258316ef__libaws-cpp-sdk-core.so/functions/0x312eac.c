@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以移动语义把数据接收回调设置到成员 +0x2c
 // 名称：SetDataReceivedEventHandler
 // 地址：0x312eac
 // 组件：libaws-cpp-sdk-core.so

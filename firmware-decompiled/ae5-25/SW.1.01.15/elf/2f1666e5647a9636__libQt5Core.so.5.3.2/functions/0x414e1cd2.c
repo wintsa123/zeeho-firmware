@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getschedparam、pthread_setschedparam 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 pthread_getschedparam、FUN_414e161e、pthread_setschedparam、__errno_location、sched_get_priority_min，使用字符串 "QThread::setPriority: Cannot determine schedu…"，并访问全局量 LAB_414e1d0a，根据条件分支处理。
 // 名称：FUN_414e1cd2
 // 地址：0x414e1cd2
 // 组件：libQt5Core.so.5.3.2

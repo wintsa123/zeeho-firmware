@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_frame_ref 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001cc970、av_pix_fmt_desc_get、av_frame_ref、av_log，使用字符串 "Output frame with POC %d. "，并访问全局量 LAB_001ccf06，根据条件分支处理。
 // 名称：FUN_001cce28
 // 地址：0x1cce28
 // 组件：libavcodec.so.56.13.100

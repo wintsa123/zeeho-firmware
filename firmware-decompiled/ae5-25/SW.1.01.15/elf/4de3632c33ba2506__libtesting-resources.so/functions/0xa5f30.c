@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::posix::GetEnv、strcmp 的调用。
+// 功能：判断 TESTBRIDGE_TEST_RUNNER_FAIL_FAST 是否等于 "1"。
 // 名称：FUN_000a5f30
 // 地址：0xa5f30
 // 组件：libtesting-resources.so

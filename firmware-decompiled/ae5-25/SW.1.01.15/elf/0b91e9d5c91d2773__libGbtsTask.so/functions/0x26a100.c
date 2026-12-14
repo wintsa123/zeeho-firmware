@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_data_sigining_deinit、CsrPmemFree 的调用。
+// 功能：实现 sm_deinit：清理、释放相关资源或注销对象；调用 sm_data_sigining_deinit、__stack_chk_fail、CsrPmemFree，根据条件分支处理，包含循环遍历。
 // 名称：sm_deinit
 // 地址：0x26a100
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrTimeGet、__android_log_print 的调用。
+// 功能：实现 filtersTimerInterrupt：处理相关业务逻辑；调用 CsrTimeGet、ap_is_log_enable、get_log_level、__android_log_print、CsrSchedTimerSet，使用字符串 " Timer too slow compensation: now:%08u las…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：filtersTimerInterrupt
 // 地址：0x118ec0
 // 组件：libGbtsTask.so

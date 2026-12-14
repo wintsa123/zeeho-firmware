@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfcomm_can_send_packet_now、builtin_strncpy 的调用。
+// 功能：在 RFCOMM 可发送时发送 HFP AT 命令：记录带转义换行的命令日志并调用 rfcomm_send 发送原始命令。
 // 名称：hfp_send_at_command
 // 地址：0x67f98
 // 组件：libbt-ipc.so

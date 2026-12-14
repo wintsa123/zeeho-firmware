@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_read_bbreg、rtw_hal_write_bbreg 的调用。
+// 功能：实现 hal_mpt_SetSingleCarrierTx：设置、写入或发送数据；调用 rtw_hal_read_bbreg、rtw_hal_write_bbreg、rtw_msleep_os，操作全局量 LAB_000adf0c、LAB_000ade64，根据条件分支处理，读写参数对象字段。
 // 名称：hal_mpt_SetSingleCarrierTx
 // 地址：0xade3a
 // 组件：8821cs.ko

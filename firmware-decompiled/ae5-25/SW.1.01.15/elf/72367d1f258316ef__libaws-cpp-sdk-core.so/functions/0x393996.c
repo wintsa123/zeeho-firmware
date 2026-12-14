@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLNode::FirstChildElement、XmlNode 的调用。
+// 功能：无参 FirstChild：取 FirstChildElement(nullptr) 包装为 XmlNode。
 // 名称：FirstChild
 // 地址：0x393996
 // 组件：libaws-cpp-sdk-core.so

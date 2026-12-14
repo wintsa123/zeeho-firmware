@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_Print 的调用。
+// 功能：实现 gcoHAL_FrameInfoOps：处理相关业务逻辑；调用 gcoOS_Print、FramInfo，使用字符串 "GAL: FramInfo(%d) underflowed"，并访问全局量 DAT_00055504，根据条件分支处理。
 // 名称：gcoHAL_FrameInfoOps
 // 地址：0x19fe0
 // 组件：libGAL.so

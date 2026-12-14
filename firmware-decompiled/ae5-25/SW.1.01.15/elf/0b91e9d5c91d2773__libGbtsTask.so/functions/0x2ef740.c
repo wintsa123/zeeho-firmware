@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 param_1 偏移 1 处的操作。
+// 功能：实现 sbc_reinit：处理相关业务逻辑；调用 memset、__stack_chk_fail，操作全局量 LAB_002ede54_1、LAB_002edf20_1，根据条件分支处理，读写参数对象字段。
 // 名称：sbc_reinit
 // 地址：0x2ef740
 // 组件：libGbtsTask.so

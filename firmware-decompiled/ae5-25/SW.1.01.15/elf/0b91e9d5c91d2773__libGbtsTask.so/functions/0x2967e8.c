@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDataCreate、CsrHciVendorSpecificCommandReq_struct 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrMblkDataCreate、CsrHciVendorSpecificCommandReq_struct、CsrSchedMessagePut。
 // 名称：FUN_002967e8
 // 地址：0x2967e8
 // 组件：libGbtsTask.so

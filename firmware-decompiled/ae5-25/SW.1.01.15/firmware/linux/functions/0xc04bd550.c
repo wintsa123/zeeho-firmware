@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 import_single_range、import_iovec 的调用。
+// 功能：提交异步写请求：检查文件可写（f_mode 位，否则 -EBADF）；f_op->aio_write 为空返回 -EINVAL；按是否向量 IO 用 import_single_range/import_iovec 导入用户缓冲；rw_verify_area(WRITE) 校验偏移与访问权限；置 kiocb 标志 0x40；若 inode 为块设备调用 __sb_start_write 开始写；调用 f_op->aio_write(kiocb, iov_iter)，返回码 -0x204 及 -0x202..-0x1fe 归一为 -EINTR，-0x211 直接返回，其余交给 aio_complete 记录完成事件；kfree 释放导入缓冲，返回 0
 // 名称：aio_write
 // 地址：0xc04bd550
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_open_dyn_buf、avio_wl32 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_open_dyn_buf、avio_wl32、FUN_0002dd48、av_dict_get、strlen，使用字符串 "Non ASCII keys are not allowed "，并访问全局量 DAT_000b1968，根据条件分支处理。
 // 名称：FUN_00025734
 // 地址：0x25734
 // 组件：libavformat.so.56.15.102

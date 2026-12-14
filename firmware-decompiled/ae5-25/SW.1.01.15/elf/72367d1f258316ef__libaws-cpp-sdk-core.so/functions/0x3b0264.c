@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造事件流 V4 签名器，转发凭据提供器、服务名和区域参数。
 // 名称：MakeShared<Aws::Client::AWSAuthEventStreamV4Signer,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>const&,char_const*,std::__cxx11::string_const&>
 // 地址：0x3b0264
 // 组件：libaws-cpp-sdk-core.so

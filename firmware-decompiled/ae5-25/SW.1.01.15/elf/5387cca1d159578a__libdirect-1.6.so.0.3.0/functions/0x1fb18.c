@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 功能：实现 direct_log_init：初始化、分配或创建对象并建立所需关联；调用 open、__errno_location、errno2result、direct_messages_perror、strlen，使用字符串 "Direct/Log: Could not open \'%s\' for writing…"，并访问全局量 DAT_0001fad1，按多分支选择处理路径。
 // 名称：direct_log_init
 // 地址：0x1fb18
 // 组件：libdirect-1.6.so.0.3.0

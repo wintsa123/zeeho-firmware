@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::stop、count 的调用。
+// 功能：ModuleManagerImpl::startupNextModule：定时器槽；停止定时器并从待初始化列表逐个取模块调用 moduleStartup，成功后重新启动定时器，列表清空则释放定时器。
 // 名称：startupNextModule
 // 地址：0x41f9ce24
 // 组件：libappframework.so.1.0.0

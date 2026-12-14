@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_terminate、__cxxabiv1::__terminate 的调用。
+// 功能：实现 terminate：处理异常、断言或终止执行流程；调用 std::terminate、get_terminate、__cxxabiv1::__terminate，返回处理结果。
 // 名称：terminate
 // 地址：0x235028
 // 组件：libECSDK.so

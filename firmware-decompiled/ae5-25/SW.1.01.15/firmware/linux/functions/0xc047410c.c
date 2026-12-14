@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、do_mmap 的调用。
+// 功能：以 mmap 写锁执行 do_mmap，并在 VM_POPULATE 时调用 __mm_populate。
 // 名称：vm_mmap_pgoff
 // 地址：0xc047410c
 // 组件：Linux

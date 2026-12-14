@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleOption::QStyleOption、QStyleOption::init 的调用。
+// 功能：实现 sizeHint：检查条件或比较数据并返回判断结果；调用 QMenu::sizeHint、FUN_418e91b2、FUN_418d6bc2、QStyleOption::QStyleOption、QStyleOption::init，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：sizeHint
 // 地址：0x418e9222
 // 组件：libQt5Widgets.so.5.3.2

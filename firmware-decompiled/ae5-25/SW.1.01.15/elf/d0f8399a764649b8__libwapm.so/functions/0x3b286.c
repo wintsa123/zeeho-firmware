@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MapItem::MapItem、_M_get_insert_unique_pos 的调用。
+// 功能：实现 Insert：设置、写入或发送数据；调用 webrtc::MapWrapper::Insert、operator_new、MapItem::MapItem、_M_get_insert_unique_pos、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_0003b326、LAB_0003b2fa，根据条件分支处理，包含循环遍历。
 // 名称：Insert
 // 地址：0x3b286
 // 组件：libwapm.so

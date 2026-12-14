@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 phydm_adaptivity_info_init：初始化、分配或创建对象并建立所需关联；按多分支选择处理路径，读写参数对象字段，使用常量 0x219、0x217、0x218。
 // 名称：phydm_adaptivity_info_init
 // 地址：0xdb438
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlTableModel::revertRow 的调用。
+// 功能：实现 revertRow：处理相关业务逻辑；调用 QSqlRelationalTableModel::revertRow、QSqlTableModel::revertRow，返回处理结果。
 // 名称：revertRow
 // 地址：0x28f48
 // 组件：libQt5Sql.so.5.3.2

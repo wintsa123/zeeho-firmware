@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetRoleArn：设置 roleArn 字符串成员。
 // 名称：SetRoleArn
 // 地址：0x3a4a2c
 // 组件：libaws-cpp-sdk-core.so

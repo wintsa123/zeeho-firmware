@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 family、pointSizeF 的调用。
+// 功能：实现 toString：处理相关业务逻辑；调用 QFont::toString、family、pointSizeF、QString::number、pixelSize，返回处理结果。
 // 名称：toString
 // 地址：0x41b0b93e
 // 组件：libQt5Gui.so.5.3.2

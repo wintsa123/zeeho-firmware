@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHeaderView::visualIndex、QHeaderView::logicalIndex 的调用。
+// 功能：实现 columnRanges：处理相关业务逻辑；调用 QTreeViewPrivate::columnRanges、QHeaderView::visualIndex、QHeaderView::logicalIndex、QHeaderView::isSectionHidden、FUN_418dc500，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：columnRanges
 // 地址：0x41940304
 // 组件：libQt5Widgets.so.5.3.2

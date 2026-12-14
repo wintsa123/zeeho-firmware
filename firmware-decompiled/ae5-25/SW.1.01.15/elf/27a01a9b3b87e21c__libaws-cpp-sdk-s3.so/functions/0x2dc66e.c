@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<Aws::S3::DefaultS3ExpressIdentityProvider,std::allocator<Aws::S3::DefaultS3Expres…：初始化、分配或创建对象并建立所需关联；对传入参数执行基本运算并返回结果。
 // 名称：allocate_shared<Aws::S3::DefaultS3ExpressIdentityProvider,std::allocator<Aws::S3::DefaultS3ExpressIdentityProvider>,Aws::S3::S3Client&>
 // 地址：0x2dc66e
 // 组件：libaws-cpp-sdk-s3.so

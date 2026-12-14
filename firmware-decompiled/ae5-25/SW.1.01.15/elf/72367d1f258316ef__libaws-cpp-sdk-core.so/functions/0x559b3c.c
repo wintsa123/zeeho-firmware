@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、fwrite 的调用。
+// 功能：通用 calloc：校验分配器、参数并检查 num*size 溢出，优先使用分配器的 mem_calloc 回调否则申请后清零，失败 abort。
 // 名称：aws_mem_calloc
 // 地址：0x559b3c
 // 组件：libaws-cpp-sdk-core.so

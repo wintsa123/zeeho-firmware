@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、software_udf 的调用。
+// 功能：实现 cfg80211_sme_scan_done：解析输入并执行相应处理流程；调用 mutex_lock、software_udf、FUN_000295f0、cfg80211_put_bss、mutex_unlock，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_sme_scan_done
 // 地址：0x297ec
 // 组件：cfg80211.ko

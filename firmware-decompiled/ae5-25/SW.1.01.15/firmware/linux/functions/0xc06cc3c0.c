@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_kernel_release 的调用。
+// 功能：退出 generic netlink net 命名空间：释放 net+0x9c 的 genl 内核 netlink 套接字并清零。
 // 名称：genl_pernet_exit
 // 地址：0xc06cc3c0
 // 组件：Linux

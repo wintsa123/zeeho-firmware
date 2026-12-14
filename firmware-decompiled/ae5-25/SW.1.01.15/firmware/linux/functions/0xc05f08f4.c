@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：禁用 fast_switch 路径：加锁检查 policy 的 fast_switch 标志，若已启用则清零并递减全局启用计数。
 // 名称：cpufreq_disable_fast_switch
 // 地址：0xc05f08f4
 // 组件：Linux

@@ -9,7 +9,7 @@
     "external": 47,
     "entries": 335,
     "functions": 288,
-    "unconfirmed": 126,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1143,9 +1143,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14d38.c",
-      "sha256": "51a97105000c74afdddf6d7644ca3960c0868b3160c6481eb1ced44c6ea66f16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3fcf73b7e26fdae6911f459a04ef78593f5ed618cd28c84266142b38f5fba942",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、audio_track_pcm_cfg、audio_track_pcm_enable、audio_track_hfp_pcm_create；使用字符串 \"[%s][%s][line is %d] CHECK_ASSERT is not succ…\"；根据条件分支处理"
     },
     {
       "address": "0x14df0",
@@ -1153,9 +1154,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14df0.c",
-      "sha256": "8146d7ce8f9b3a3f1eca315e560ef9442c462a78fda81c6c62f25d584af3d33b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "29fc6a358e537cb45b5421d586054295f0fc550b48eecdecb939ddca6fbeb33c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、audio_track_impl_destory；使用字符串 \"[%s][%s][line is %d] CHECK_ASSERT is not succ…\"；根据条件分支处理"
     },
     {
       "address": "0x14e20",
@@ -1163,9 +1165,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14e20.c",
-      "sha256": "7a4e63e6722186681b53eb5dd47b226065424f0a3fa0d14a2e000fe5dcbaecfd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce31512f8ac9254374648a6cc58feb3d308b3a8347cd09aa44ccd29d7f175d13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire；使用字符串 \"[%s][%s][line is %d] CHECK_ASSERT is not succ…\"；并访问全局量 LAB_000158f0"
     },
     {
       "address": "0x14e50",
@@ -1173,9 +1176,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14e50.c",
-      "sha256": "e2e59aba0576a4f7555a62bc1cfc2f84e2720005475077ff91fcd3f44c9f125c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c52d1c2e7060fc20505a6496047e9ca2d610744d4cfce77d7e44af10bc17cf17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire；使用字符串 \"[%s][%s][line is %d] CHECK_ASSERT is not succ…\"；并访问全局量 LAB_000159dc"
     },
     {
       "address": "0x14e80",
@@ -1183,9 +1187,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14e80.c",
-      "sha256": "a1540aa5bb125913a21835a1e0d04d83141f2de398fcdf50e47846bc6c4482b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "788894fb488d690bf3043ec8aa19e11b07406285042500705aec35d22bfb5021",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire；使用字符串 \"[%s][%s][line is %d] CHECK_ASSERT is not succ…\"；并访问全局量 LAB_00015ac8"
     },
     {
       "address": "0x14eb0",
@@ -1193,9 +1198,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14eb0.c",
-      "sha256": "76b9ccf8462fafaf6e53986eb4d9b7a2655ba425b92c9bf99938a661c7b49dc2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8bbd5107c63ef0aeef96eeb8a5f1fb1585f6aed2552318f75265bb87ac00f12d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire；使用字符串 \"[%s][%s][line is %d] CHECK_ASSERT is not succ…\"；并访问全局量 LAB_00015bc8"
     },
     {
       "address": "0x14ee0",
@@ -1203,9 +1209,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14ee0.c",
-      "sha256": "432468dc1e830bf681371b634d2092566f1d4cc0c7ad181798eadfdebd095590",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "474b8c2bae8a8165dcae6c5744adc76f7f57af18bf3ea18ea91bb0385fa70f6d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、audio_recorder_impl_create_uplink；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；并访问全局量 LAB_00014f5e"
     },
     {
       "address": "0x14f78",
@@ -1213,9 +1220,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14f78.c",
-      "sha256": "e9778578c36c967b59d5bced35eeaf885a2dda89866d7b0bd0313c6bbb9dc414",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be4eaadc145c823e357e1d28bc17cda7068d461fd1882bdb48be458f0519a8e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、audio_recorder_impl_destory；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x14fa8",
@@ -1223,9 +1231,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14fa8.c",
-      "sha256": "132a2abe1b6f8f34a5b0f1c9fc1fa481fe735ab56ffc8cb0dd54225346a64737",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98c9f19436fd33d37e88e0280b244ae68daab8363637ea64343a59229506f8b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；并访问全局量 LAB_000175ec"
     },
     {
       "address": "0x14fd8",
@@ -1233,9 +1242,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14fd8.c",
-      "sha256": "ea3434057155fbf50f4d65a9c1340cc7badb3cda20ab29a5c4406dc939c8f568",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27f46b370dfd0d91620469dd52d076da975de50af03094a153b70c32d8de4783",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；并访问全局量 LAB_000176d8"
     },
     {
       "address": "0x15008",
@@ -1243,9 +1253,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15008.c",
-      "sha256": "15edc12c09d48ce352c035485e4b6cedb9373cfd68b589e00315c783d778c369",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "976733a0b8da79bdba1f9aecd8df7aa61d2cd252115328193a7eefe18d49866c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；并访问全局量 LAB_000177c4"
     },
     {
       "address": "0x15038",
@@ -1253,9 +1264,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15038.c",
-      "sha256": "4e8da0cd3effb0022764e0f6bb699db7606124f9d506961d755fc2887d5e520b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e9ca6c36b376bd36d19f93ab884d3f1b1e99567c5ffd9a88be3341a07e24dc3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort、BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；并访问全局量 LAB_000178c4"
     },
     {
       "address": "0x15068",
@@ -1264,9 +1276,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptor::impl_configurePcmHwInterface",
       "relative_path": "functions/0x15068.c",
-      "sha256": "a653fd836006f7e9f721f0d6abb74e4315b1c5b7c557d50d304bb434e8038ca9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd945ad74bc864edbf26f9744752540ab38c881071691dd8f47a649b9404365c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptor::impl_configurePcmHwInterface、ISettingSourceAdaptee::impl_configurePcmHwInterface；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x15070",
@@ -1275,9 +1288,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptor::impl_getOutPutSource",
       "relative_path": "functions/0x15070.c",
-      "sha256": "61762cbd4268b365283ce190d8e5df93d388557cf6cacb27db89cb0d20d1764a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "885893e38f44052885ff913f98cf75546f45a014f6c27714fca33016431c10bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptor::impl_getOutPutSource、ISettingSourceAdaptee::impl_getOutPutSource；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x15078",
@@ -1286,9 +1300,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptor::impl_getInputDestination",
       "relative_path": "functions/0x15078.c",
-      "sha256": "58c0c84ccb9a557c00d283b95bb605f3bec9ebaffcf2885fa0bd8abd1853855f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "497ae5c9fabd47134ad64dfd88955ed1fe427f121d04c7cfba2d310caa922269",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptor::impl_getInputDestination、ISettingSourceAdaptee::impl_getInputDestination；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x15080",
@@ -1329,9 +1344,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptor::impl_destroy",
       "relative_path": "functions/0x15098.c",
-      "sha256": "5286662b1aad1b9b329fbba82c631e13249d7eaff49c63c2fe60e5ec5ebee871",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "773ac4bdc8f5058ad57105c119f7549411d28625bfcd01b241e373ce07267c11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptor::impl_destroy、ISettingSourceAdaptee::impl_destroy；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x150a0",
@@ -1350,9 +1366,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptor::impl_setMasterVolume",
       "relative_path": "functions/0x150a8.c",
-      "sha256": "54e32572ef7c4103a6b2a715c260b518cdfb2a8ca9a35e96626db76be7053998",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9651938b17bc6b265416d5bda5b6850bad77252c4dbbc207a11617856ad403ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptor::impl_setMasterVolume、ISettingVolumeAdaptee::impl_setMasterVolume；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x150b0",
@@ -1361,9 +1378,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptor::impl_demute",
       "relative_path": "functions/0x150b0.c",
-      "sha256": "a4b3cde35ef1bf8195f27006e366b83cf9e2da6de9881cc53a61b3f16db54526",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fff2596ed385707dc011102c657216e5048d60d84cd25f6fbaa202598dd93f47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptor::impl_demute、ISettingVolumeAdaptee::impl_demute；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x150b8",
@@ -1372,9 +1390,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptor::impl_mute",
       "relative_path": "functions/0x150b8.c",
-      "sha256": "2b169c0c8a6f090c641907d1a254a816eaea9e2085a1a3b3fff0a88e33ca7384",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6f19fa7ad841d2c8ce64afedf43561f5a9cf9929e21ac06f83f03921885b5e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptor::impl_mute、ISettingVolumeAdaptee::impl_mute；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x150c0",
@@ -1383,9 +1402,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptor::impl_setMainAudioDunkingTargetGain",
       "relative_path": "functions/0x150c0.c",
-      "sha256": "e2037fdc150e86a7635318702ac4b9529a2eb1cca297a11b364e448da3c24887",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1743c837bbfca004a0bc3bc7eec549a3e5cc7e3d1cd87d80bde27876b5018fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptor::impl_setMainAudioDunkingTargetGain、ISettingVolumeAdaptee::impl_setMainAudioDunkingTargetGain；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x150c8",
@@ -1394,9 +1414,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptor::impl_setUpLinkGain",
       "relative_path": "functions/0x150c8.c",
-      "sha256": "3af1d08d5b2881fd04738b20be5da8b596f57f33fbc2f5fa2a592b039abd671f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "210398f791463672260ad36559a7cb5593650b273a740c36c9f5d87dc6bbb8c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptor::impl_setUpLinkGain、ISettingVolumeAdaptee::impl_setUpLinkGain；返回处理结果"
     },
     {
       "address": "0x150d0",
@@ -1425,9 +1446,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingAppAdaptor::impl_setUplinkConfig",
       "relative_path": "functions/0x150e0.c",
-      "sha256": "5eb397cc4fec65e3bea0c32451a0cce0bedb780782d51f7408a5495ef332f340",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cce99ef4a759427ccb643e142b9dc2b8805008361b1198beed630b85f6b34c7c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingAppAdaptor::impl_setUplinkConfig、ISettingAppAdaptee::impl_setUplinkConfig；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x150e8",
@@ -1436,9 +1458,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingAppAdaptor::impl_setQualityOfAEC",
       "relative_path": "functions/0x150e8.c",
-      "sha256": "9ee02a134440f790a2bbee5cd8deaeb77c8e99999edb44a8a37fa6d63da4c95c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2e3dc950b05fa9ed3273c83a86245552b4f7965ff90d057ffa6f2340a2d6f3c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingAppAdaptor::impl_setQualityOfAEC、ISettingAppAdaptee::impl_setQualityOfAEC；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x150f0",
@@ -1486,9 +1509,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15220.c",
-      "sha256": "cdf1eb7b686942f736493fd5a538678e91fefb257a0729f14a9b558c9a8008b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a1c88784948fd3a652279ee7a8f1260986fed5dd1eb9042bb4977e5b46d08dc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_0001528c"
     },
     {
       "address": "0x15350",
@@ -1496,9 +1520,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15350.c",
-      "sha256": "4f7c5e80584a7ed2bac50acb8a75622de4a93b78d156f95ca16f3084c591d949",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c143616813f4ade24534daa4e111fcb09c276bca976454a4efa846d117c1e124",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000153bc"
     },
     {
       "address": "0x15480",
@@ -1506,9 +1531,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15480.c",
-      "sha256": "91c0023c07d7b5daa149caa48bfec7a4276b7702de9b71a564d360f19a44a85f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58d2c354912163d9400c6f750c9ef5e032ba20789489bd4a66f1239b2ca37e7c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000154ec"
     },
     {
       "address": "0x155b0",
@@ -1516,9 +1542,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x155b0.c",
-      "sha256": "09fed0baca8c734588efc4221c699eb20870dd86a17960ec0883f915d7b68f4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "152931367a66bdd5c44afe0c90b2b0387fa89d081f1eb4f5a121a0db7fd5f03e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00015684"
     },
     {
       "address": "0x15784",
@@ -1526,9 +1553,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15784.c",
-      "sha256": "713bb3257e96e51763e8f1c66dd8717057db049a9c39a4c74abe294f4ea7c533",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "beda43ed5e9e66c5d3f384f080d1635f1fef6bff27ac6e6300095d8e8cfb9211",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00015802"
     },
     {
       "address": "0x1587c",
@@ -1536,9 +1564,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1587c.c",
-      "sha256": "1fda11875b7852d1271f465643901f4082055a07056d376440d997dc2f6b7af2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f47c880a1a1b15a6259cb5e8e4147bcb53af18fa55c6f245d69ca72365f7a218",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000158f0"
     },
     {
       "address": "0x15968",
@@ -1546,9 +1575,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15968.c",
-      "sha256": "61a205a8b07ca206948d0817f36c2e2a02c8356691caef3c3010800e4bf38399",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf988238354938676230b29bf51fbc8cb7e45f4161901c99fe77a7c5f4221f7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000159dc"
     },
     {
       "address": "0x15a54",
@@ -1556,9 +1586,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15a54.c",
-      "sha256": "6c6d2a3282d4be3c725448813379446bf4bba2b72c154513b6613d8792abd789",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26001d8bf35ba11c5d68a2cce38b9a14cdb867731b2d1d2d8a7f31ba0d736a7d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00015ac8"
     },
     {
       "address": "0x15b40",
@@ -1566,9 +1597,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15b40.c",
-      "sha256": "6d4e03171c34603430fa03abf33190b447378e2b44843b04e42a54998deebbce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3af902f602ca28c9c71106b08db929bae6dc26fc87ac618cefd0dbd5739b3c2c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00015bc8"
     },
     {
       "address": "0x15c40",
@@ -1576,9 +1608,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15c40.c",
-      "sha256": "59515c6bbae2d76c7a3a5e4e37fb854f652c67ce6ec83da717817a25b212de54",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a977b438e3ec3e64819272254f3827593facd9888c614e4f8ff6c799f64e4114",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00015cbe"
     },
     {
       "address": "0x15d38",
@@ -1586,9 +1619,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15d38.c",
-      "sha256": "5cef47316a2aba32be3f7e1c17d88a2924990be37307ecc5a7dbfb4956fb837e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af7406c00881ca9940622faa14e118ee0641dcccf73761b20043d65db1dc1110",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00015dac"
     },
     {
       "address": "0x15e24",
@@ -1596,9 +1630,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15e24.c",
-      "sha256": "75200055d2faf5492779e5a63f5c80d022d7962c436ae4d1d9819c02636e01fd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff055e5558f18609ee225eb7b16664a41da9c446c5d248ade24f66ee5c2949f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00015e98"
     },
     {
       "address": "0x15f10",
@@ -1606,9 +1641,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15f10.c",
-      "sha256": "d4ffbbdbd079848ea5ac2de1407731609aabafa49e6a00b97121652e961f5a05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64765dca07dada8b74744c2da768e13a5f553a0dfeb5e7831784899e7b2b3e46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00015f84"
     },
     {
       "address": "0x15ffc",
@@ -1616,9 +1652,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15ffc.c",
-      "sha256": "a63369c818d13f9cb9497a7c5732453c07874fbab400c004803a5b15997bfca8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b989f5b2588773a72867f3d1ee656af3d7c9e64306c3d2e97cc4568075627478",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dlopen、dlerror、printf、dlsym；使用字符串 \"media/sda1/audio/lib/libffmpegopusdec.so\"；并访问全局量 DAT_0002c31c"
     },
     {
       "address": "0x160a8",
@@ -1626,9 +1663,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x160a8.c",
-      "sha256": "38e4bd09b5fa1fd83de85c740608b66b79ffc095a9d0840f46fd6d433c6b229f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a954d6c0db9e1ba3e3e8352ec8070f535e7f0770531b37c83b0e1751f7757ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、abort；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；并访问全局量 DAT_0002c318"
     },
     {
       "address": "0x160f0",
@@ -1645,9 +1683,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16100.c",
-      "sha256": "4d789e6a5d8b8ee2bea8daf6c770b494909e32d19bd4358f98e4dbc67bf186a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "742628a82f9bc786d09b6ac74955d189215ba9b180333e7bb61995886f0064df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000161be"
     },
     {
       "address": "0x16218",
@@ -1655,9 +1694,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16218.c",
-      "sha256": "e7291abda8140776432ce9cc4c12435ecfbea0635e79d81cfa4ccbd788a9bb6e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d7606a853e386d2c3afd20708ef95fd8f0bffc1495aa7999eec2a4fa86564ea",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016296"
     },
     {
       "address": "0x162e8",
@@ -1665,9 +1705,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x162e8.c",
-      "sha256": "3684d8e1af4e2b9e55ee140cc716b595d00e4930b5f39946ecd5cba705fb2e36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f0e21a0c5b2980229fef9e7bccdf8a6f803d9b5a57cb0051b13603ee3d219d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_0001637e"
     },
     {
       "address": "0x16418",
@@ -1675,9 +1716,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16418.c",
-      "sha256": "594daaa04722d0e84dc3f01f811c241a7a50dbf368caaf7ce6a296f94bf4417f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77aabef1cd1ea765bb6e44046409471d2a630b5ee6b61bfc2c2be89a504b3edf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016488"
     },
     {
       "address": "0x164cc",
@@ -1685,9 +1727,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x164cc.c",
-      "sha256": "0ea07c8726242c0e4dc04d078e7ca05784086ceaaa32e0f4b33e3084bb184b4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf0f6f538d601c71e6ef7904a407a7d83a75b9af3c9870cee45973436c23d954",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016556"
     },
     {
       "address": "0x165ac",
@@ -1695,9 +1738,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x165ac.c",
-      "sha256": "7a4d50581f364b635dddc05e626d602bc8464332dc136c2e34c4337953b7f0f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d992047297ddf02395431172187ebe84f63d40d9795c4284eb9bc3b3466b44e3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016642"
     },
     {
       "address": "0x16698",
@@ -1705,9 +1749,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16698.c",
-      "sha256": "3744ea802e6bd5651f5a836e28703c827af9d556e2b9daba5a0585986f9e3064",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a64c473b635124e25d93cface0f52c475d575517d41ffc168df8075290ca8aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016722"
     },
     {
       "address": "0x16778",
@@ -1715,9 +1760,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16778.c",
-      "sha256": "aa75c623a526b982b2ed50c0f030054aab2c6c10f474e4f7036173f01b78f406",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4f94974a9aef691155b78793f078fc86a0ee7338f443f62f42914dab1b7a37b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016802"
     },
     {
       "address": "0x16858",
@@ -1725,9 +1771,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16858.c",
-      "sha256": "9a5dd293014eaf97ad918bfd134e9bff689b1cddc0f01df47d1ead2933c99a7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7b87cafe50f6f51192f05011b082cd417b4010194fd28e0ad466e1d477fe8d8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000168e2"
     },
     {
       "address": "0x16938",
@@ -1735,9 +1782,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16938.c",
-      "sha256": "2b58748b645e50c4e3f9a6044c836096397437d4c6629911da734d3deac71fd6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e3634ba435291c02ed5bbb05d31154e4e504827390be538b7698d80bd797636",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000169d2"
     },
     {
       "address": "0x16a30",
@@ -1745,9 +1793,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16a30.c",
-      "sha256": "e4fd9fcd07beb9bee5bb06c1a954b96ade32f8be26b12aea2c3302546cfaf50e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "af75dbe4eaa2bfa4e6e5c1c36ba1a5feba45c2c56eef8e6564d352d5250ecee4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016ac8"
     },
     {
       "address": "0x16b28",
@@ -1755,9 +1804,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16b28.c",
-      "sha256": "3d689186b411b93a079c47f547488f0a9da31f2c7cafe1073a043a4f69104831",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47b0469e6d7bd0fed29ea49f791bf93436c6f016af7001d97e6f91391eb8eaa1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016bc0"
     },
     {
       "address": "0x16c20",
@@ -1765,9 +1815,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16c20.c",
-      "sha256": "0f10762d5cc4e0fa9e92e3aa4b58a7cfc146aadd0d8bf386eea7ab6c8d375176",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2b075fa7af57558c12749794f58e8fd68bb9c9e1eee265dec3b03f21838b3c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016cae"
     },
     {
       "address": "0x16d08",
@@ -1775,9 +1826,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16d08.c",
-      "sha256": "13187bda5b4c97a71b4b515165dea3fc95ae6482f7130522e40c7031f97fadbf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7764a1ad7a5251bdae336d5ecb65b30d0baefe8ced934ed56bf577efdc9f3772",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016d96"
     },
     {
       "address": "0x16df0",
@@ -1785,9 +1837,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16df0.c",
-      "sha256": "06d9fe41aedf1d8b074c3e4e69c5768e04c4d152aae4b904d3f749429eab9c33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f27e88df6ef70ad6f23a9da0029459f06dfe560560f2996fcd5d53cfd5de70a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016e96"
     },
     {
       "address": "0x16ef0",
@@ -1795,9 +1848,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16ef0.c",
-      "sha256": "736867c82f2469f559b57783f1a3d1ff1dade96df40470f5ce946b3e148bbed8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45276dd8e5d7edc59ae022fa2a99b1c6928f9a4838f981b9ca996d68cadc439c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00016f60"
     },
     {
       "address": "0x16fa4",
@@ -1805,9 +1859,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16fa4.c",
-      "sha256": "9f0052edbc9038cbb2956f035f496347140014d9a4d53894803d0d61e466275e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41e3b0373a5aa8eb28480bbfa2977a3c383d85e591bf50205b38eea89ea94813",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00017036"
     },
     {
       "address": "0x170cc",
@@ -1815,9 +1870,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x170cc.c",
-      "sha256": "ca6f25f6e1e0afa6a7005a1777603b6ea0fb4efd6785998e81635ce809bfc101",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "660ab42db06ed0fb9baba833049cce994d8acfdfa52b1157ee84bfb0c89a5de1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_0001713a"
     },
     {
       "address": "0x1717c",
@@ -1825,9 +1881,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1717c.c",
-      "sha256": "1770126a0f3a7fe8d1dbb087bd93a099fea9d19e33f2057a5b111bc72298b810",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67d6d398cdbdd78dddf1fdc3cb93bd8a214427a978c8ffb6e9a3c92bf55e5378",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000171e8"
     },
     {
       "address": "0x172ac",
@@ -1835,9 +1892,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x172ac.c",
-      "sha256": "5296b6f09bd72b9eceabd0a9e110dc0c7f50233f7c3bd61961c3e6dc5ef9e26f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33514b23cd8264d46d321f4502f1dc6266d4fdfb2614c4293777d998d82da634",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00017380"
     },
     {
       "address": "0x17480",
@@ -1845,9 +1903,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17480.c",
-      "sha256": "86a447c125b59a72012b3e20e9ef1c4107c40840bfc690944116b5e17de1c731",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44e14febe0f6b718f3a34681097abbebb0b41d171ff571e7c445d83be1c54ed7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000174fc"
     },
     {
       "address": "0x17578",
@@ -1855,9 +1914,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17578.c",
-      "sha256": "23d1855fdaa863349e624d4e783b31232e1979e5b307c5c8cad46d5c911e4ef7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ade405671f53132cf5a4cc096a7a79b2eb5589f8037a3d13c3a5cfac20ff79f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000175ec"
     },
     {
       "address": "0x17664",
@@ -1865,9 +1925,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17664.c",
-      "sha256": "3c26e362860d7fe4fc45a8af8373e8d8c6ec47f125fa692c756df576dd924661",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d16ed76f822734e54d99e99c016b397b50d6a5bd4b41f1589e266a4d95821d18",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000176d8"
     },
     {
       "address": "0x17750",
@@ -1875,9 +1936,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17750.c",
-      "sha256": "6ff0b38c193e16b0c33eb2c0321f6c96d8b65c1f559ac888af0c714f037c525c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2142436cbce6c1cf6dd307f58536d0edfb0729858e40ca6da29a29dc3759fade",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000177c4"
     },
     {
       "address": "0x1783c",
@@ -1885,9 +1947,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1783c.c",
-      "sha256": "e258a363a3ac8429820e97b7a03e13af77022b3ab991a0c527d268176e80129b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3ee4fd4c2addc97f64657f75ae32f4a64396292ac87adc4c82318061b354b38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000178c4"
     },
     {
       "address": "0x1793c",
@@ -1895,9 +1958,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1793c.c",
-      "sha256": "c2e2929bf7e09c5da898b6e8b55860b4406364862922b7a16ed08a3132311699",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d354400a8362a804fd6f877431e7856c5e8b7f761d1c81a366def258acff166b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_000179ba"
     },
     {
       "address": "0x17a34",
@@ -1905,9 +1969,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17a34.c",
-      "sha256": "60736cdb3bdeb816c8d13ebef89b3010819b7bba7bc6832a0591aef0910595c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "013fffdfaf3838e7d033000a08af4fd18b8407482fc4fe4f05468f085e533776",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00017aa8"
     },
     {
       "address": "0x17b20",
@@ -1915,9 +1980,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17b20.c",
-      "sha256": "5c7fa2d3371f2a454df7049243b3470fa1a3a36262cc34dceb87585fbbdf6cea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "339a9b5b8a378f9edb4729737931ad631d1f9f168d266406e9972c857bf781bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00017b94"
     },
     {
       "address": "0x17c0c",
@@ -1925,9 +1991,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17c0c.c",
-      "sha256": "201655fa320a3a7193ab9c004d01055cdc34406d2bafb3d576efa976860b188c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ca8839dff68997e21240e6f95dba0f121e3dbde6fc98a656f9038be39a34038",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、__cxa_guard_acquire、sem_init、printf；使用字符串 \"[%s][line is %d] AssertEqual is not successfu…\"；并访问全局量 LAB_00017c80"
     },
     {
       "address": "0x17cf8",
@@ -1935,9 +2002,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17cf8.c",
-      "sha256": "0238a25ad8f2d2d81e0c28659d708b36b226472dcf79976a93bcd2e2d653bc2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba8ac83b6cd5109e01555356b64828dbee040a334996245be17f0fa2077ed585",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_Malloc；操作全局量 DAT_0002c320；根据条件分支处理"
     },
     {
       "address": "0x17d34",
@@ -1945,9 +2013,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17d34.c",
-      "sha256": "a9d60e8ca344164818488b270087fd33c9b01fbac37a6787dc63baccee6eecb2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec4e5277e830f9be7c1630bf39fa9672907639ef793f1ed9bac34d97e6d34862",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_Free；操作全局量 DAT_0002c320；根据条件分支处理"
     },
     {
       "address": "0x17d4c",
@@ -1955,9 +2024,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17d4c.c",
-      "sha256": "a0edaec949092668e31986320609fcd7ebf5ccc2892e38976dee372255195e87",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0791f8dfa3917dad5fb695b5f3e7f6cadfa16836703ee31f05828ab7c7a5eb55",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts、VectorSignedToFloat、sqrtf、NAN；使用字符串 \"[Bt_Stack][btaud_mplc]call MSBC_PLC_Init firs…\"；并访问全局量 DAT_0002c320"
     },
     {
       "address": "0x1804c",
@@ -1965,9 +2035,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1804c.c",
-      "sha256": "d4ef11ab42a5d3b5154b4b537224bfe4083562c7c550d20d3b3f6213a0f7a53a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b36423d2c07f9800a6c3dbdd52b80f5bff4dc5cf25d4b20c0d10ba97538ea349",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 logsystem_get_level、puts、VectorSignedToFloat；使用字符串 \"[Bt_Stack][btaud_mplc]call MSBC_PLC_Init firs…\"；并访问全局量 DAT_0002c320"
     },
     {
       "address": "0x18124",
@@ -1975,9 +2046,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18124.c",
-      "sha256": "621065364cf37fe749657e55351d9d1193b34fd4d226934bf22ced5e6ac3783b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b1364b0e5e53a8a282572457493e05beb608ed96cbab8c9f1ad4f4373c6007d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_MutexLock、logsystem_get_level、printf；使用字符串 \"[Bt_Stack][btaud_cplc]in %s, why HfuPlc_Mutex…\"；根据条件分支处理"
     },
     {
       "address": "0x18164",
@@ -1985,9 +2057,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18164.c",
-      "sha256": "5aa751bff8b233883ef050ef5b18c742347cda7263bee4297e0139ee2227d2a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd1845beb04b9ff28e4cb92c55cd007a9a8af077f46e2efed63f5b9ed4b0f066",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_MutexUnlock、logsystem_get_level、printf；使用字符串 \"[Bt_Stack][btaud_cplc]in %s, why HfuPlc_Mutex…\"；根据条件分支处理"
     },
     {
       "address": "0x181a4",
@@ -1995,9 +2068,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x181a4.c",
-      "sha256": "6a9a4a9d96060cc98f3196379bdf28328b8e99c209a7ae467751c7274c5bbb91",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d5a49d6cecac02a534686655898faa3949a1039acac228a852a6d6e1b950746",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；使用常量 0xffff"
     },
     {
       "address": "0x181ce",
@@ -2005,9 +2079,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x181ce.c",
-      "sha256": "30b0dd7ba2bfce1f8790ee8295af7c214a1e1320a0f97e3bd945886bee9a068d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2488ebf352052a68b9943bdf3604694b72cd5a5801afa2d02a28d5a8650711e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x181e4",
@@ -2015,9 +2090,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x181e4.c",
-      "sha256": "bd179f051ba0eae1689bade914376adbe23478b6f41920691bf76612e80f3e1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae2efbc121bffdd7449b0fca7188ea8a815d8a1067dc96975d357580e403c4d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x181fa",
@@ -2025,9 +2101,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x181fa.c",
-      "sha256": "748d3f9b66770f939c243fa9b54e0ca22275b2d8ef1dda7076255f04b92a1d78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "469ca393d303847c8e914634ec916773c5242541c19464f5f869b7ea909c3af7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x18210",
@@ -2035,9 +2112,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18210.c",
-      "sha256": "add563204d7623b88720f751aee0aa85f8da325a2e894d7c153229085e590ecb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c5a5483b600b056e59c7bd77ed7c207efa587f472b27ece948c973e1c9d6e2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x18226",
@@ -2045,9 +2123,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18226.c",
-      "sha256": "b5c752a956862da5ab6925c2a4a33aa1fcb5069506bf381d1dcb751f0fdbf648",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3b8d7d48dab3d79431c0898d7364974f5eaed94366e02ae42930192f3a8e231",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x18238",
@@ -2055,9 +2134,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18238.c",
-      "sha256": "6360571151e8cf72407707f6083efda6ef78aa42b351760432c1dbec5bdd1c2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bafdadb93fbbd5ba07342c006bdade89eb53da70bc67fc4ed3d0fd0dcd4d2821",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_MutexCreate、FUN_00018124、zeros、FUN_00018164、logsystem_get_level；使用字符串 \"HfuPlc_Mutex\"；根据条件分支处理"
     },
     {
       "address": "0x182c0",
@@ -2065,9 +2145,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x182c0.c",
-      "sha256": "7117870f30ced71ba443a97de884be816ec3bcd63e8458ed537855133812ae18",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67d103fa8c3b8c283a276e642d56a9e10f07cb4cb7835b4f1be2042511160c2c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00018124、zeros、FUN_00018164、BT_GL_MutexDelete、logsystem_get_level；使用字符串 \"[Bt_Stack][btaud_cplc]hfuPlc Mutex deleted fa…\"；根据条件分支处理"
     },
     {
       "address": "0x18338",
@@ -2075,9 +2156,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18338.c",
-      "sha256": "24f0cf0ed2a4182f52454dda571eb554675ff14c03dd397cb80d9580dda0c80b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19b51a0a0861a64113e253633b3d296b7845a85ae1aeea48268485ccfb903438",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 copys"
     },
     {
       "address": "0x18378",
@@ -2085,9 +2167,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18378.c",
-      "sha256": "2aefd92faf000d860d6e3edebe09fe1b4340f7ab0dd74cb3e7257f97a45eee1e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22a9ed2a69a65eb20b103639be8c8c42ebc8d206f32e764446f3a7f0b86325b8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fix_sqrt、FUN_00019680；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x184dc",
@@ -2095,9 +2178,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x184dc.c",
-      "sha256": "3af8bc9db2f78b4c763cab57c1c6a0aecec922a3aafd09abed4ebd0bc70f838f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f9e4dead7e2f94a147a98a5f434722401ae1c4eda9b4322bcaa725af64a0f9c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 convertfs；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1854c",
@@ -2105,9 +2189,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1854c.c",
-      "sha256": "7271d241cfc26bcf41248e5b1b49fb23ab521d8dffe5363cd3d5f6e5b96ccb4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "324bb03a689cc3ca706d7108077309932debd39bfbaf79226fcc718438f9f0a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x18590",
@@ -2115,9 +2200,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18590.c",
-      "sha256": "235025b581797e29f73808ef28a909ba729a13cbb33771702bd12d0d5df76ec8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6ba4c175f831b369ae8e822bcc6febb74b8233a5a406a1a7c961721fd90598c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00019680；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x18600",
@@ -2125,9 +2211,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18600.c",
-      "sha256": "1ec8085651feb8e0556fde1af0cc1fd2787664b2c5d4d0d6ce0dfe176b786672",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21e1f55d1817ed79a3bf49ca81f73b6e6621e5d220f5202557300528e944b79f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00019680；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x18670",
@@ -2135,9 +2222,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18670.c",
-      "sha256": "f4887b1cf8e0ee8ceb5302097b86d23097440ac452d695b3356c5e33bfaf17c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d260ea8e33d93119ae4a0803015afb7944880b041f1e8742770bc599144ce9f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 convertsf、findpitch、copyf、Foverlapadd、convertfs；操作全局量 LAB_0001871e；根据条件分支处理"
     },
     {
       "address": "0x18824",
@@ -2145,9 +2233,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18824.c",
-      "sha256": "d65e1ca871f1e9444bdad61d87c99357977e8f3473f8d600afaa1d5965f06577",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "341e7a372ceb08b4c04e94fa5b51b91cff9949b1a39991597ae4e389f5fbb8cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00019680；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x188bc",
@@ -2155,9 +2244,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x188bc.c",
-      "sha256": "9e2e115a2d4c4dd7bc991329fb167ede49a9afd7e91c86b986ed06e1de738cd9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eefb54bf189b103d988539a3b4240216f136db7c5800f427c17bc9ebd552dc18",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、getfespeech、overlapaddatend、savespeech；根据条件分支处理"
     },
     {
       "address": "0x18924",
@@ -2165,9 +2255,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18924.c",
-      "sha256": "5aa97a19eab6c8ff2315d2e03b191bd68ff8fb389b70a9befdb9e937417a64d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "732f5167e11d9ff86e2d7498bcd6930b725fbed09bdd89c7512a607e62460dac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00018124、BT_GL_Malloc、BT_GL_Free、FUN_00018164；操作全局量 DAT_0002c328、DAT_0002c32c；根据条件分支处理"
     },
     {
       "address": "0x18970",
@@ -2175,9 +2266,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18970.c",
-      "sha256": "18c1c3cc2810f00fb14ddd55ea57c18b8c3092152ebdafe348b0cafe6d4dd54d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bba0c067a48744152539f11911a456619d98ba7819a4379197777b38f84b1a8a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BT_GL_Free；操作全局量 DAT_0002c328；根据条件分支处理"
     },
     {
       "address": "0x18988",
@@ -2185,9 +2277,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18988.c",
-      "sha256": "ccdb78e2eb0d742451e403a3b4596d0d2c18b337c6c50e5b505ca1e694cac425",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b684024046f15ce133256d44d9fb75d3058b3edf0ea8d6892dc7d3f05d60392",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00018124、memset、memcpy、addtohistory、dofe；操作全局量 DAT_0002c328、DAT_0002c32c；根据条件分支处理"
     },
     {
       "address": "0x189e8",
@@ -2225,9 +2318,10 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioRecorderAdapter::create",
       "relative_path": "functions/0x18a50.c",
-      "sha256": "ce29a214a4c56a1a57abeb143f693019254a73f2cf1f2cb1745b15be08f355b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83655407eb51c8e6398b2ef44ab3a8705bc306fb804b20c77993aa2312c61bd4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioRecorderAdapter::create、operator_new、ISettingSourceAdaptee::impl_getInputDestination、printf、strcmp；使用字符串 \"uplink\"；根据条件分支处理"
     },
     {
       "address": "0x18b2c",
@@ -2236,9 +2330,10 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioRecorderAdapter::destroy",
       "relative_path": "functions/0x18b2c.c",
-      "sha256": "d39f13a36af00dddc46146e63f629e23c636d6b6b10b2aee96fb2567cad4535e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d63704dc6201fc83e71339d35d6009e5baae593cf67b72bffab133e3a20b8a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioRecorderAdapter::destroy、operator_new、ISettingSourceAdaptee::impl_getInputDestination、printf、strcmp；使用字符串 \"uplink\"；根据条件分支处理"
     },
     {
       "address": "0x18c14",
@@ -2261,13 +2356,14 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioRecorderAdapter::start",
       "relative_path": "functions/0x18c1c.c",
-      "sha256": "88a7334a8335c8e23fce609817a9952ec037b951b0b288e49527a5be3a81c63b",
-      "unconfirmed": true,
+      "sha256": "feb270549fe411608add3b607a53006c62e67f15986efa624fdf0d53bea051bd",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00018c28）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioRecorderAdapter::start；返回处理结果"
     },
     {
       "address": "0x18c2c",
@@ -2276,13 +2372,14 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioRecorderAdapter::stop",
       "relative_path": "functions/0x18c2c.c",
-      "sha256": "26d4ad9bff7c80b65c7fb6bb7db2957130da3c46516c1e3dee3b8ebeb617d7a3",
-      "unconfirmed": true,
+      "sha256": "8771e0d46f88eb5a50947eaa3461978f1c0f97baacbdb76a4390a8540b051512",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00018c38）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioRecorderAdapter::stop；返回处理结果"
     },
     {
       "address": "0x18c3c",
@@ -2291,13 +2388,14 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioRecorderAdapter::read",
       "relative_path": "functions/0x18c3c.c",
-      "sha256": "9f6a18fdaf595a790266f1c4b49a128e3bea3784785854740d0145175d2b2bc2",
-      "unconfirmed": true,
+      "sha256": "46b03c203d708331906d6584313b02aa6ea8d7df40b800e99687914009806fbf",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00018c4e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioRecorderAdapter::read、printf、abort；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x18c74",
@@ -2372,13 +2470,14 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioRecorderAncient::clear",
       "relative_path": "functions/0x18c98.c",
-      "sha256": "4fdf6c4171d4a53445da083cd2bd21cfdda5019631a7899348c755e0b502f82b",
-      "unconfirmed": true,
+      "sha256": "ba00eebd92a0c56e538eb8b3cdd3b4e5046aec845c5b2629754315cae460b326",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00018c9e）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioRecorderAncient::clear；返回处理结果"
     },
     {
       "address": "0x18ca0",
@@ -2485,9 +2584,10 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioRecorderAncient::create",
       "relative_path": "functions/0x18ce0.c",
-      "sha256": "46da0ead5d6fdc8bf9ab5fbb3c7ab17911560b4cfb495f39a06305ed029894de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c8abb045bc9995f907e1dd18556487d64ec2415699ffc24284caee4be6a1ffaf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioRecorderAncient::create、printf、abort、audio::SPAudioRecord::create；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；并访问全局量 UNK_0001a678"
     },
     {
       "address": "0x18de8",
@@ -2496,9 +2596,10 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioRecorderAncient::destroy",
       "relative_path": "functions/0x18de8.c",
-      "sha256": "952b1ee94677633c73d94a434526a38684e49aded8bfec9e11e0768d662f5ac8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb6aa1deb8120d299e851b97402a22ddbe7270861657d4043fc16eb07f610dae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioRecorderAncient::destroy；操作全局量 LAB_00014958；返回处理结果"
     },
     {
       "address": "0x18df0",
@@ -2527,13 +2628,14 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioPlayerAncient::clear",
       "relative_path": "functions/0x18e04.c",
-      "sha256": "fd44c71fb7913276146669a6657d8fb8449224eb0533717af5048e674c949b81",
-      "unconfirmed": true,
+      "sha256": "2d89c6b7499914f6e88dd23dc29b1d6b100b7d9a80575a72da8a273021ab4baf",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00018e0a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #4]。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioPlayerAncient::clear；返回处理结果"
     },
     {
       "address": "0x18e0c",
@@ -2640,9 +2742,10 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioPlayerAncient::create",
       "relative_path": "functions/0x18e4c.c",
-      "sha256": "222c5451c75d710e701d14730f9766cf1638306288aff09b59af0e738610b47c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38777f7e04518cef9beb7d7155c476fd8f2b3dd24d816dd30acbcf028287d4d8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioPlayerAncient::create、printf、abort、access、audio::SPAudioTrack::create；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；并访问全局量 UNK_0001a7ac"
     },
     {
       "address": "0x18fb8",
@@ -2651,9 +2754,10 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioPlayerAncient::destroy",
       "relative_path": "functions/0x18fb8.c",
-      "sha256": "eb604aea114dc56f1bcc4c218b849bce10f19698c5b73a149a5e78267351487b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0758a41cf6691bd600855d3f4e9aec93c654443cd586d04332264c47e08d2a06",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioPlayerAncient::destroy；操作全局量 LAB_00014a7c；返回处理结果"
     },
     {
       "address": "0x18fc0",
@@ -2692,13 +2796,14 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioPlayerAdapter::create",
       "relative_path": "functions/0x19014.c",
-      "sha256": "3b637bd964d152f2fe20c2e6b44fc5109138aff7fe7c1344b2eb9eae98d2e957",
-      "unconfirmed": true,
+      "sha256": "eafac8bf1cf130abe5e9a0d720d458851312e7b292f5ce2dab6ad2315b58f41e",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001906a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioPlayerAdapter::create、printf、abort、strcmp；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x190e0",
@@ -2707,9 +2812,10 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioPlayerAdapter::destroy",
       "relative_path": "functions/0x190e0.c",
-      "sha256": "c6e8041b231b21c9528170ba9258e83fb7593eeed6def9be7f685a0c15367bef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79f2569b33cff66945881d1be7fca1cf0006a202397c49a466bfc8102f23a971",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioPlayerAdapter::destroy；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x190f4",
@@ -2732,13 +2838,14 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioPlayerAdapter::start",
       "relative_path": "functions/0x190fc.c",
-      "sha256": "41c43366bfd23a0da49840e96f2963e8684d9a9cc5e4c90f14c5a7436b9e1ad5",
-      "unconfirmed": true,
+      "sha256": "f81fb1441ee591e20ed1df59676c7d1a5a2952873dd66bdd274a58d366dcdcf9",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00019108）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioPlayerAdapter::start；返回处理结果"
     },
     {
       "address": "0x1910c",
@@ -2747,13 +2854,14 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioPlayerAdapter::stop",
       "relative_path": "functions/0x1910c.c",
-      "sha256": "fffd490312103943a4d749fe2f9b147a9890437b2fb0da74d81119bca9dd11a8",
-      "unconfirmed": true,
+      "sha256": "1d9d857727e94432f8e0d090cd4a71c07d7e4170fe0ecf1e59563a4ba94e0872",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00019118）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 mov r3, r0。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioPlayerAdapter::stop；返回处理结果"
     },
     {
       "address": "0x1911c",
@@ -2762,9 +2870,10 @@
       "mode": "Thumb",
       "qualified_name": "ImplAudioPlayerAdapter::write",
       "relative_path": "functions/0x1911c.c",
-      "sha256": "eaca4a4eeefb7ecb793bd133f18a9e489f685f506a0e664f57042385061bafcc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6baf1813de49d7d641d69582b5865bee4fddd39a2ed97d4947b1f6f98ee196a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ImplAudioPlayerAdapter::write、operator_new、ISettingSourceAdaptee::impl_getOutPutSource、printf、abort；使用字符串 \"main\"；并访问全局量 LAB_00019164"
     },
     {
       "address": "0x19210",
@@ -2839,9 +2948,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptee::impl_destroy",
       "relative_path": "functions/0x19234.c",
-      "sha256": "1de201fda1843083e8db31c5f7606cb689e4eb3fb2fea31796822b2444a421d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26f8700c96722216eaa683d832ffc066c8fa9d5a0aa567170f1f0d3fe178afa4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptee::impl_destroy；操作全局量 LAB_00014aa4；返回处理结果"
     },
     {
       "address": "0x1923c",
@@ -2850,9 +2960,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptee::impl_setMasterVolume",
       "relative_path": "functions/0x1923c.c",
-      "sha256": "d74517e026cf5739b37dc918cbf19907d7b3571625f04972a92266f8acd1421d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "786e846879ba5e872f2b924fb7e2056a05b3cc864c7df8b90ebd1766396a65fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptee::impl_setMasterVolume、impl_createVolume、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x19284",
@@ -2861,9 +2972,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptee::impl_setUpLinkGain",
       "relative_path": "functions/0x19284.c",
-      "sha256": "9c1d19507635eb2bbd17d0e43332ca2f437ddc31dd57a0d3c3524f1404c641e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c257656628454bdf5c3401a77013f856d91afd2a0f9a5dd59f00607e2a1d55f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptee::impl_setUpLinkGain、impl_createVolume、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x192d8",
@@ -2872,9 +2984,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptee::impl_setMainAudioDunkingTargetGain",
       "relative_path": "functions/0x192d8.c",
-      "sha256": "c135b81fb657d307ba71c870bc4b5526b0173931ed1f1bcf00e9396362f8b20e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7bceec941a13f427a4344b197392d79589ee107b646d89c024febe0e7cf30e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptee::impl_setMainAudioDunkingTargetGain、impl_createVolume、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x19320",
@@ -2883,9 +2996,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptee::impl_mute",
       "relative_path": "functions/0x19320.c",
-      "sha256": "5bbe6fa0e68354be9005a3f9e2b53eab3f9417a44ad6e3f82e64b84129a45e2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb04dbc0ab3defc729481bd66b6acc59517fe1509b64a099f39623141e4ab677",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptee::impl_mute、impl_createVolume、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x19368",
@@ -2894,9 +3008,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingVolumeAdaptee::impl_demute",
       "relative_path": "functions/0x19368.c",
-      "sha256": "a9602a2874ea871725ce5a2852728f682499ce81ce573d08fe111bc575cc82b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c72f9c59609e02be0b2c2e5eaf80f604486bbd07033a047d751ae50120df17d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingVolumeAdaptee::impl_demute、impl_createVolume、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x193b0",
@@ -2915,9 +3030,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingAppAdaptee::impl_destroy",
       "relative_path": "functions/0x193b4.c",
-      "sha256": "bc0c3f8966ee3a0ddcda476e60389ee5d1c0b5b7bcc710d2b7d62be38784b56e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ec33d5b991ec03af3d019effc436bdaa95cbdb88803ef5f3681813a9960d3b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingAppAdaptee::impl_destroy；操作全局量 LAB_00014c0c；返回处理结果"
     },
     {
       "address": "0x193bc",
@@ -2926,9 +3042,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingAppAdaptee::impl_setUplinkConfig",
       "relative_path": "functions/0x193bc.c",
-      "sha256": "8775bfc962f8d8c8abd5c99a2f06035852542a106c77b145575873bcd084a6d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96ebf7c9aad89bda9099a4b5a9031ff0a4bcfd6ce878e5089cfb46f44410aabd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingAppAdaptee::impl_setUplinkConfig、impl_createApp、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x19450",
@@ -2937,9 +3054,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingAppAdaptee::impl_setQualityOfAEC",
       "relative_path": "functions/0x19450.c",
-      "sha256": "c707d47ab231ece3160c72a0a039b3a47636056d7bf7c10d99887e27ab2f680b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ff620b09c112dabcafbee21000bfe64971185337f44660309822ab150f56300",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingAppAdaptee::impl_setQualityOfAEC、impl_createApp、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x194bc",
@@ -2958,9 +3076,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptee::impl_destroy",
       "relative_path": "functions/0x194c0.c",
-      "sha256": "c3ffd0efe0d581fa32a9938cc8fecd919e4a0cb79184f138c1195ab03cebfc63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f8e8cb74aecde77ac68e43a07553847cff44d4902c0e9d9df2221cbbce056bc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptee::impl_destroy；操作全局量 LAB_00014a34；返回处理结果"
     },
     {
       "address": "0x194c8",
@@ -2969,9 +3088,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptee::impl_configurePcmHwInterface",
       "relative_path": "functions/0x194c8.c",
-      "sha256": "e61255f45724326ed04e46ca4b2d795a48f26ee2d9f2336356b68f51a6dec485",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb0baa580e29c89ae283bddd60a7dbee9851ff4616f4a8881ce4b759fec544bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptee::impl_configurePcmHwInterface、impl_createSource、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x19510",
@@ -2980,9 +3100,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptee::impl_enablePcmHwInterface",
       "relative_path": "functions/0x19510.c",
-      "sha256": "f9f9bcef4d97fea4ee6ffde390845c0684e99252e1dc54f02b8587ef62b92864",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bbfa9c3bff10a2473960c53f887ae7b5e69b3815c218a6d111e49c956a94b128",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptee::impl_enablePcmHwInterface、impl_createSource、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x19558",
@@ -2991,9 +3112,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptee::impl_setOutPutSource",
       "relative_path": "functions/0x19558.c",
-      "sha256": "cf4fa8a4b1d3818938c47ed21abb1207807335b9c3eadb706e224a6c41b2dc29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2f30b64d9f753dd4d946ceb34fcf451cc2bfde59eb4441ce778d47a96db2133f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptee::impl_setOutPutSource、impl_createSource、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x195a4",
@@ -3002,9 +3124,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptee::impl_setInputDestination",
       "relative_path": "functions/0x195a4.c",
-      "sha256": "0227d61d5f4c84aac04dc80740f8f85c1cff442ed192ddb3fbe3740f3450017c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f54ef46a6e3cc8645ed93d43d38c6c24646bc325be14b6602d004772ff186faf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptee::impl_setInputDestination、impl_createSource、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x195f0",
@@ -3013,9 +3136,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptee::impl_getInputDestination",
       "relative_path": "functions/0x195f0.c",
-      "sha256": "453f9ce20a0903ee8e6243ead498542886cf85a8808b7313b18ebaecd3895c6f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4263a6cdf7619bfd0b1a3473b721bd8b7f758d04304a967648d1c5e8e7de4a17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptee::impl_getInputDestination、impl_createSource、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x19638",
@@ -3024,9 +3148,10 @@
       "mode": "Thumb",
       "qualified_name": "ISettingSourceAdaptee::impl_getOutPutSource",
       "relative_path": "functions/0x19638.c",
-      "sha256": "83089fe353dd45c6803e8a59aa3f172c4bde8a327487a4d55355b06dc24fa369",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a178b37c1e5170c38c31a05911ef9fd6acdbe217cb730ff18f037326d963cf50",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ISettingSourceAdaptee::impl_getOutPutSource、impl_createSource、printf、abort、impl_destroy；使用字符串 \"[%s][%s][line is %d] CHECK_API is not success…\"；根据条件分支处理"
     },
     {
       "address": "0x19680",
@@ -3034,13 +3159,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19680.c",
-      "sha256": "5e5605a8c8195cbceb79ccc2da998f5ab06341b157a64e7e223bf3449c150afb",
-      "unconfirmed": true,
+      "sha256": "ba9efd3ed6054c327753de94c63dfe41a697997a92003c51cd6c7803ff27c9a3",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000196c0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_000196c8；根据条件分支处理"
     },
     {
       "address": "0x1993c",

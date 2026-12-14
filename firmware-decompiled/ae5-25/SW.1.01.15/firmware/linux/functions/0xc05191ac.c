@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_rqhash_add 的调用。
+// 功能：请求扇区变化后重新定位哈希项：若请求已在哈希链中则摘除并清空链接，清除哈希标志后调用 elv_rqhash_add 按新扇区重新入桶。
 // 名称：elv_rqhash_reposition
 // 地址：0xc05191ac
 // 组件：Linux

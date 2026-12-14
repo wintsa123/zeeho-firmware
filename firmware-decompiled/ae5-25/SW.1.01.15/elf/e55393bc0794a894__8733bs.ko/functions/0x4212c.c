@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_dbg_rx_iperf_udp_data_chk：处理相关业务逻辑；调用 printk、iperf_out_of_order_cnt、cur_iperf_seq、last_iperf_seq、iperf_err_cnt，使用字符串 "%s%sRTW: %s : iperf_out_of_order_cnt(%u), cur…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_dbg_rx_iperf_udp_data_chk
 // 地址：0x4212c
 // 组件：8733bs.ko

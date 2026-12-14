@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、realloc 的调用。
+// 功能：实现 qUncompress：处理相关业务逻辑；调用 QMessageLogger::warning、realloc、uncompress、free，使用字符串 "qUncompress: Data is null"，并访问全局量 LAB_414e2cce，按多分支选择处理路径。
 // 名称：qUncompress
 // 地址：0x414e2c0c
 // 组件：libQt5Core.so.5.3.2

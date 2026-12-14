@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询 VC 当前键盘模式：从 (&DAT_c084833f)[5*vc] 的 0x70 位取模式值，经表 DAT_c06ed30c 映射为 K_RAW/K_XLATE 等常量。
 // 名称：vt_do_kdgkbmode
 // 地址：0xc055e498
 // 组件：Linux

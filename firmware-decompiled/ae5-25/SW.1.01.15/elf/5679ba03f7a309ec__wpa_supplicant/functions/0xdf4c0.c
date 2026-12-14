@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、AP、FUN_000dd68c、FUN_000db6b0、FUN_000dd4ac，使用字符串 "nl80211: Setup AP(%s) - device_ap_sme=%d use_…"，并访问全局量 DAT_0015b9c0，根据条件分支处理。
 // 名称：FUN_000df4c0
 // 地址：0xdf4c0
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSCredentials::AWSCredentials 的调用。
+// 功能：实现 GetAWSCredentials：查询、读取或获取所需数据；调用 Aws::Auth::SimpleAWSCredentialsProvider::GetAWSCredentials、AWSCredentials::AWSCredentials，返回处理结果。
 // 名称：GetAWSCredentials
 // 地址：0x2b2404
 // 组件：libaws-cpp-sdk-s3.so

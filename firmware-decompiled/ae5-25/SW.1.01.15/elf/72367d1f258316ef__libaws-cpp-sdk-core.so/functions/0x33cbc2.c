@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 htons、inet_pton 的调用。
+// 功能：构造 IPv4 sockaddr_in：清零 16 字节结构，填 AF_INET、htons(port) 并用 inet_pton 填入 IPv4 地址。
 // 名称：FUN_0033cbc2
 // 地址：0x33cbc2
 // 组件：libaws-cpp-sdk-core.so

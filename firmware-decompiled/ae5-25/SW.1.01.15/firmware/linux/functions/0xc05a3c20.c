@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、cdrom_release 的调用。
+// 功能：释放光盘块设备：持锁调用 cdrom_release 并 scsi_cd_put 减少引用。
 // 名称：sr_block_release
 // 地址：0xc05a3c20
 // 组件：Linux

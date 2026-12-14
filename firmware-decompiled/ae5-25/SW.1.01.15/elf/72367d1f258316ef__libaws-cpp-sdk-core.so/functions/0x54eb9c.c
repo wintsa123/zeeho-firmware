@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、s_endpoints_resolved_endpoint_new 的调用。
+// 功能：执行端点规则求值：遍历规则、判断条件并生成 URL/头部结果；入参 param_1、param_2、param_3，主要调用 FUN_0054c7b4、FUN_0054c208、FUN_0054cd9c、FUN_0054c980，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_rule_engine_resolve
 // 地址：0x54eb9c
 // 组件：libaws-cpp-sdk-core.so

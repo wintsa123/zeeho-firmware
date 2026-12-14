@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractAnimation::start、QMessageLogger::debug 的调用。
+// 功能：platformtheme::Animation_Pend_init：挡位退场动画启动入口，启动 this+0x524 的 QAbstractAnimation 并输出日志。
 // 名称：Animation_Pend_init
 // 地址：0xd50d0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::arg 的调用。
+// 功能：ScaleSetSlider::refreshLabel：用格式串 "%1" 把整数格式化为文本并设置到 this+0x1c 的 QLabel。
 // 名称：refreshLabel
 // 地址：0x67fa4
 // 组件：libsetupviews.so.1.0.0

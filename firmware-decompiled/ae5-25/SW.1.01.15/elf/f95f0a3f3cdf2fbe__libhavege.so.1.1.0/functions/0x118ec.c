@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 havege_status、snprintf 的调用。
+// 功能：实现 havege_status_dump：输出日志或调试信息；调用 havege_status、snprintf、dK、VectorUnsignedToFloat、tests，使用字符串 "ver: %s; arch: %s; vend: %s; build: (%s); col…"，并访问全局量 LAB_00011926，按多分支选择处理路径。
 // 名称：havege_status_dump
 // 地址：0x118ec
 // 组件：libhavege.so.1.1.0

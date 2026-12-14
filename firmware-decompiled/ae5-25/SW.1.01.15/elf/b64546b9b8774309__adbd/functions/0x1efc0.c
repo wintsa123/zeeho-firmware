@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据、分配清零的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、fwrite、EOCD、comment、len，使用字符串 "Length is %zd -- too small "，并访问全局量 LAB_0001f196，根据条件分支处理。
 // 名称：FUN_0001efc0
 // 地址：0x1efc0
 // 组件：adbd

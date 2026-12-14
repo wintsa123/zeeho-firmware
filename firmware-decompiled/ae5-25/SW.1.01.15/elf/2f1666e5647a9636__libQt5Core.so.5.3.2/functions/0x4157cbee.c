@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 operator.cast.to.QModelIndex&：处理相关业务逻辑；调用 QPersistentModelIndex::operator_cast_to_QModelIndex_，操作全局量 DAT_41685728，根据条件分支处理。
 // 名称：operator.cast.to.QModelIndex&
 // 地址：0x4157cbee
 // 组件：libQt5Core.so.5.3.2

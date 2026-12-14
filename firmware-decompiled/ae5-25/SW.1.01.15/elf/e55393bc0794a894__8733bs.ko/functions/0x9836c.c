@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 hal_largest_bw：处理相关业务逻辑；调用 warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8733bs/hal/hal_com.c"，并访问全局量 LAB_000983a4，根据条件分支处理。
 // 名称：hal_largest_bw
 // 地址：0x9836c
 // 组件：8733bs.ko

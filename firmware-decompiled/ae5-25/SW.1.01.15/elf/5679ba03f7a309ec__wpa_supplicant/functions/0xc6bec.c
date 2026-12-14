@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020a34、FUN_000c7c1c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_000c7c1c、FUN_000257a0、FUN_000c68fc，使用字符串 "GAS-QUERY-DONE addr=%02x:%02x:%02x:%02x:%02x:…"，并访问全局量 DAT_0014b8e0，根据条件分支处理。
 // 名称：FUN_000c6bec
 // 地址：0xc6bec
 // 组件：wpa_supplicant

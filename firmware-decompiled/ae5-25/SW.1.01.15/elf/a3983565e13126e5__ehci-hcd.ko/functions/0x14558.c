@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ehci_setup 的调用。
+// 功能：实现 ehci_platform_reset：清理、释放相关资源或注销对象；调用 ehci_setup、FUN_000101e4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ehci_platform_reset
 // 地址：0x14558
 // 组件：ehci-hcd.ko

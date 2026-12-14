@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSubstituteEntitiesDefaultValue 的调用。
+// 功能：实现 xmlSubstituteEntitiesDefault：处理相关业务逻辑；调用 __xmlSubstituteEntitiesDefaultValue，返回处理结果。
 // 名称：xmlSubstituteEntitiesDefault
 // 地址：0x32580
 // 组件：libxml2.so.2.7.8

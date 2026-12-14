@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、printk 的调用。
+// 功能：向 netfilter 日志缓冲区追加格式化文本：缓冲区上限 0x3fb，空间足够则 vsnprintf 追加并更新长度返回 0；不足时截断为上限并仅首次 printk 提示溢出，返回 -1。
 // 名称：nf_log_buf_add
 // 地址：0xc064a240
 // 组件：Linux

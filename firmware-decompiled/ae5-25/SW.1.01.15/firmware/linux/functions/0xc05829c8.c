@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mutex_lock 的调用。
+// 功能：注册 component：分配 component、挂入全局链表，并尝试启动所有尚未启动的 master，失败时回滚。
 // 名称：component_add
 // 地址：0xc05829c8
 // 组件：Linux

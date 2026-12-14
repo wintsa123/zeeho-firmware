@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、lib_hid_device_report_can_send 的调用。
+// 功能：处理 HID 键盘输入报告：将字符/消费键码转换为 HID 报告并通过中断通道发送，受发送忙状态与重试消息控制。
 // 名称：hid_kbd_data_process
 // 地址：0x52594
 // 组件：libbt-ipc.so

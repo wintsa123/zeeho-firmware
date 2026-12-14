@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QMutex::lock 的调用。
+// 功能：实现 waitMessageDone：输出日志或调试信息；调用 QFunnyPlayerSession::waitMessageDone、QMessageLogger::debug、s、QMutex::lock、QMutex::unlock，使用字符串 "qfunnyplayersession.cpp"，返回处理结果。
 // 名称：waitMessageDone
 // 地址：0x1b450
 // 组件：libfunnyutil.so.1.0.0

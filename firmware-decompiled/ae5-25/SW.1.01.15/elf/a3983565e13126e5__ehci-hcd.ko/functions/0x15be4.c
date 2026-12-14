@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、kfree 的调用。
+// 功能：实现 ehci_endpoint_disable：清理、释放相关资源或注销对象；调用 disableIRQinterrupts、FUN_00010a98、kfree、FUN_00015030、FUN_00014bb8，使用字符串 "drivers/usb/host/ehci-hcd.c"，并访问全局量 LAB_00015cf8，按多分支选择处理路径。
 // 名称：ehci_endpoint_disable
 // 地址：0x15be4
 // 组件：ehci-hcd.ko

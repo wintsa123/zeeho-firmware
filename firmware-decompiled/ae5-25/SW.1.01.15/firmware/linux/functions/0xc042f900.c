@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、HintPreloadData 的调用。
+// 功能：内核线程启动桩：初始化完成量并通知创建者，等待主函数与参数就绪后调用线程函数，结束时 do_exit 并释放参数。
 // 名称：kthread
 // 地址：0xc042f900
 // 组件：Linux

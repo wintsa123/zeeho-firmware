@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：查询指定连接的链路类型：LE 连接返回 2、ACL 返回 1、SCO 返回 0、连接建立中返回 3，无连接返回 0。
 // 名称：gap_get_connection_type
 // 地址：0x579f8
 // 组件：libbt-ipc.so

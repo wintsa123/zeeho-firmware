@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、FUN_0008b934、FUN_000986b4，操作全局量 LAB_0008f208、LAB_0008f1ca，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0008f134
 // 地址：0x8f134
 // 组件：busybox

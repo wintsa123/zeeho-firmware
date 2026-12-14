@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 n_tty_receive_char_flagged、start_tty 的调用。
+// 功能：处理 LNEXT 后的下一个字符：清除 LNEXT 标志，对该字符绕过特殊处理并支持 IUCLC/ECHOCTL 等大小写与回显转换
 // 名称：n_tty_receive_char_lnext
 // 地址：0xc05552c8
 // 组件：Linux

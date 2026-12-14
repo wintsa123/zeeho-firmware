@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QtPrivate::QStringList_contains 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b324c0、FUN_41ae827e、QString::fromLatin1_helper、QtPrivate::QStringList_contains、FUN_41ad6ade，使用字符串 "screen"，并访问全局量 LAB_41b3266e，根据条件分支处理。
 // 名称：FUN_41b32610
 // 地址：0x41b32610
 // 组件：libQt5Gui.so.5.3.2

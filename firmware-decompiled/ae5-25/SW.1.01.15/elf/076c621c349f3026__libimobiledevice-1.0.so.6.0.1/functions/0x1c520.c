@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 instproxy_command_get_name、property_list_service_receive_plist_with_timeout 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 instproxy_command_get_name、pthread_mutex_lock、property_list_service_receive_plist_with_timeout、pthread_mutex_unlock、instproxy_status_get_error，使用字符串 "Complete"，并访问全局量 DAT_00025968，根据条件分支处理。
 // 名称：FUN_0001c520
 // 地址：0x1c520
 // 组件：libimobiledevice-1.0.so.6.0.1

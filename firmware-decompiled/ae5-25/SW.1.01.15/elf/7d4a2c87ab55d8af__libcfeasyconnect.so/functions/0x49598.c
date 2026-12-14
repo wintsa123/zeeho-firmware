@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<spappframework::ImplicitRule>::node_copy：为区间内每个节点新建 0x18 字节元素对象并复制其共享数据指针及字段。
 // 名称：node_copy
 // 地址：0x49598
 // 组件：libcfeasyconnect.so

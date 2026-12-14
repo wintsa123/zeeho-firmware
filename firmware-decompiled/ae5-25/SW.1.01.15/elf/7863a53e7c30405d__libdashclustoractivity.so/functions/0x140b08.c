@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、Api_BtPhone::getChannelVolume 的调用。
+// 功能：读取蓝牙电话通话音量：通道名匹配 phone/media 后调用 Api_BtPhone::getChannelVolume，否则返回 0。
 // 名称：GetCurrentVolume
 // 地址：0x140b08
 // 组件：libdashclustoractivity.so

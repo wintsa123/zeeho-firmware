@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_CsrQueueMsgStore、CsrAbcspBgintSend 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 driver_CsrQueueMsgStore、CsrAbcspBgintSend。
 // 名称：FUN_000326f8
 // 地址：0x326f8
 // 组件：libGbtsDriver.so

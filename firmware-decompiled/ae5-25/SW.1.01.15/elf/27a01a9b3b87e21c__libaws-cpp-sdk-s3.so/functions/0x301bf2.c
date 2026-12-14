@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<Aws::S3::Model::NoncurrentVersionTransition,Aws::S3::Model::NoncurrentVersion…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::NoncurrentVersionTransition> >、std::allocator<Aws::S3::Model::NoncurrentVersionTransition>>、move<Aws::S3::Model:…
 // 名称：__relocate_object_a<Aws::S3::Model::NoncurrentVersionTransition,Aws::S3::Model::NoncurrentVersionTransition,std::allocator<Aws::S3::Model::NoncurrentVersionTransition>>
 // 地址：0x301bf2
 // 组件：libaws-cpp-sdk-s3.so

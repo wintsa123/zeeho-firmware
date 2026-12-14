@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的刷新路径（tty_buffer_flush），调用 mutex_lock、tty_buffer_free、mutex_unlock。
+// 功能：清空 tty flip buffer：持 buf 锁并独占，遍历释放排队中的 buffer，重置 head/tail，并调用线路规程 flush_buffer 回调
 // 名称：tty_buffer_flush
 // 地址：0xc0558458
 // 组件：Linux

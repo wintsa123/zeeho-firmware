@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：读取分配的引用计数：按地址查链表返回节点 refcnt，未找到返回 -1
 // 名称：dlGetRefcnt
 // 地址：0xc0415d98
 // 组件：Linux

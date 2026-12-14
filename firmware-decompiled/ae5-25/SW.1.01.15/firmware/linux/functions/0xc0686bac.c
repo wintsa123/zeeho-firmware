@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：XFRM传输模式输入：把IP头移到内层（memmove），保存长度供xfrm解封装后恢复。
 // 名称：xfrm4_transport_input
 // 地址：0xc0686bac
 // 组件：Linux

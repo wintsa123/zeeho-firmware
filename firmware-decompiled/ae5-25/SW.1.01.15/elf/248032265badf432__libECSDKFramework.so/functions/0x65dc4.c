@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKToolKitImpl::initialize，保存工具包监听器并启动事件线程。
 // 名称：initialize
 // 地址：0x65dc4
 // 组件：libECSDKFramework.so

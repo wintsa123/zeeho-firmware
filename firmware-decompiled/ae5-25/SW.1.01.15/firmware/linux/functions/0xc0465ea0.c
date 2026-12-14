@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：初始化静态 per-cpu pageset：清零结构、初始化各 migrate type 的空闲链表头、设备用计数与 batch 初始值。
 // 名称：setup_pageset.constprop.0
 // 地址：0xc0465ea0
 // 组件：Linux

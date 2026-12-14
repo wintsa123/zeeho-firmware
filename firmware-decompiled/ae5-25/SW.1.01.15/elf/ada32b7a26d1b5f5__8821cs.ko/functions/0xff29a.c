@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、odm_read_4byte 的调用。
+// 功能：实现 _dpk_disable_bb_dynamic_pwr_threshold：清理、释放相关资源或注销对象；调用 odm_set_bb_reg、odm_read_4byte、printk，使用字符串 "%s%sRTW: [RF] [DPK] set 0x1c74 = 0x%x "，根据条件分支处理，读写参数对象字段。
 // 名称：_dpk_disable_bb_dynamic_pwr_threshold
 // 地址：0xff29a
 // 组件：8821cs.ko

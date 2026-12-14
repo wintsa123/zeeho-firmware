@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __irq_get_desc_lock、__irq_put_desc_unlock 的调用。
+// 功能：持锁读取中断描述符 per-CPU 使能状态的 bit0，返回该中断当前是否在 per-CPU 路径启用
 // 名称：irq_percpu_is_enabled
 // 地址：0xc043efe4
 // 组件：Linux

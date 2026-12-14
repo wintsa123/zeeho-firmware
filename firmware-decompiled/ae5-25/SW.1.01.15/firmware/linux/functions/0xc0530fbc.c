@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：向优先级有序 plist 插入节点：按 prio 降序放置并维护同优先级轮转顺序
 // 名称：plist_add
 // 地址：0xc0530fbc
 // 组件：Linux

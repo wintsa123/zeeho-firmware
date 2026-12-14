@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：校验连接端口对给定 socket 域是否合法
 // 名称：aws_socket_validate_port_for_connect
 // 地址：0x46c798
 // 组件：libaws-cpp-sdk-core.so

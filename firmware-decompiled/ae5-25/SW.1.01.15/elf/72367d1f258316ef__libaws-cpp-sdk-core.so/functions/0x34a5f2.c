@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crypto::Sha1::Sha1、Crypto::Sha1::Calculate 的调用。
+// 功能：HashingUtils::CalculateSHA1(std::iostream&)：构造 Sha1 对象，从输入流读取数据计算 SHA-1 摘要并返回结果数组。
 // 名称：CalculateSHA1
 // 地址：0x34a5f2
 // 组件：libaws-cpp-sdk-core.so

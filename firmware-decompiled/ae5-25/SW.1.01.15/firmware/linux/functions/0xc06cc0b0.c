@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、strlcpy 的调用。
+// 功能：分配并填充 clock lookup 项：用 kmem_cache_alloc 从 clk 缓存取对象，保存 dev 指针；若给定 con_id 则用 strlcpy 拷贝至对象内 0x10 大小缓冲并设置 con_id 指针；若给定 dev_id 格式串则用 vscnprintf 格式化到对象内 0x14 大小缓冲并设置 dev_id 指针；返回新对象或NULL。
 // 名称：vclkdev_alloc
 // 地址：0xc06cc0b0
 // 组件：Linux

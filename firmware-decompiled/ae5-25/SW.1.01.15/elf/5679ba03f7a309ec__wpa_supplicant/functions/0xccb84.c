@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x2d8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001fc60、FUN_00020a34，使用字符串 "CTRL-EVENT-SSID-REENABLED id=%d ssid="%s""，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000ccb84
 // 地址：0xccb84
 // 组件：wpa_supplicant

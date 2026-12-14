@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_make_request_checks、software_udf 的调用。
+// 功能：通用 bio 提交主入口：把 bio 放入当前任务 bio_list 模拟递归，逐层取出并调用 queue 的 make_request_fn；失败时按错误类型结束 bio，同时处理提交期间新产生的子 bio。
 // 名称：generic_make_request
 // 地址：0xc051b30c
 // 组件：Linux

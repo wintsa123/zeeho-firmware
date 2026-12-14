@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__put_user_4 的调用。
+// 功能：实现 SOL_NETLINK 的 getsockopt：按 optname 返回 NETLINK_GROUPS 各状态位、LISTEN_ALL_NSID、RX_RING、组数、PKTINFO、接收缓冲与丢包等选项，并写回用户态。
 // 名称：netlink_getsockopt
 // 地址：0xc0645cbc
 // 组件：Linux

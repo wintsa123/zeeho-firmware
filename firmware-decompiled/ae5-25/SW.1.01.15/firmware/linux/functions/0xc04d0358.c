@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：通知 client 丢弃 config_item：存在 drop_item 回调时调用它，否则直接 config_item_put 释放引用。
 // 名称：client_drop_item
 // 地址：0xc04d0358
 // 组件：Linux

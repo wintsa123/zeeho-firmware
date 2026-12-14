@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Qt 元类型转换器：把 std::vector<unsigned char> 适配为 QSequentialIterableImpl，填入数据指针、类型号与迭代函数表并返回1。
 // 名称：convert
 // 地址：0x18428
 // 组件：libnipcmodule.so

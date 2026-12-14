@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_v6_send_response_constprop_0 的调用。
+// 功能：向TCPv6请求块对应的客户端发送ACK：整理请求信息后调用tcp_v6_send_response。
 // 名称：tcp_v6_reqsk_send_ack
 // 地址：0xc06b67e0
 // 组件：Linux

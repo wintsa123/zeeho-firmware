@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 deserialization：中止执行流程或报告断言失败；调用 service_framework::IPCUIntArray::deserialization、malloc、__assert_fail，使用字符串 "value!=NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：deserialization
 // 地址：0x169d8
 // 组件：libservice_framework_2_0.so.1.0.4

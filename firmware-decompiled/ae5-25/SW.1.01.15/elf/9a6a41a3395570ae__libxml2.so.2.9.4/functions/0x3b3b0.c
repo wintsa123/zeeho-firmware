@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup、xmlNextChar 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00037af0、FUN_00036bac、xmlStrndup、FUN_00035ac8、xmlNextChar，使用字符串 "AttValue length too long "，并访问全局量 LAB_0003b94a，根据条件分支处理。
 // 名称：FUN_0003b3b0
 // 地址：0x3b3b0
 // 组件：libxml2.so.2.9.4

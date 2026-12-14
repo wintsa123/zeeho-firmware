@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 a->type 分派处理分支。
+// 功能：实现 GENERAL_NAME_get0_value：查询、读取或获取所需数据；按多分支选择处理路径，返回处理结果。
 // 名称：GENERAL_NAME_get0_value
 // 地址：0x16c2a0
 // 组件：libcrypto.so.1.1

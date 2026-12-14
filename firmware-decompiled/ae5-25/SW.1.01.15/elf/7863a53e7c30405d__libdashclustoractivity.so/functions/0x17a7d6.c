@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRcode_encodeInput、QRcode_List_free 的调用。
+// 功能：QRcode_encodeInputStructured：遍历结构化追加输入链表中的每个 QRinput，分别调用 QRcode_encodeInput 生成 QRcode 并串成结果链表；任一失败释放全部返回 NULL。
 // 名称：QRcode_encodeInputStructured
 // 地址：0x17a7d6
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toList、QVariant::type 的调用。
+// 功能：实现 brushValues：处理相关业务逻辑；调用 QCss::Declaration::brushValues、QVariant::toList、FUN_41b4caa6、QVariant::type、FUN_41b25742，操作全局量 LAB_41b4c442、LAB_41b4c590，根据条件分支处理，包含循环遍历。
 // 名称：brushValues
 // 地址：0x41b4c3dc
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、__tls_get_addr 的调用。
+// 功能：哈希抽象层：创建 EVP 摘要上下文；主要调用 EVP_MD_CTX_new；失败返回 -1。
 // 名称：FUN_005107be
 // 地址：0x5107be
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS12_pbe_crypt、ERR_put_error 的调用。
+// 功能：实现 PKCS12_item_decrypt_d2i：处理相关业务逻辑；调用 PKCS12_pbe_crypt、ERR_put_error、ASN1_item_d2i、OPENSSL_cleanse、CRYPTO_free，使用字符串 "crypto/pkcs12/p12_decr.c"，根据条件分支处理。
 // 名称：PKCS12_item_decrypt_d2i
 // 地址：0x12a6e0
 // 组件：libcrypto.so.1.1

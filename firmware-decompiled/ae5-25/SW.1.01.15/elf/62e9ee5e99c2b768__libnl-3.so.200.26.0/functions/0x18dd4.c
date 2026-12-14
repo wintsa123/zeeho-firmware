@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：实现 nl_cache_include_v2：处理相关业务逻辑；调用 FUN_00018af0、__errno_location、fprintf，使用字符串 "DBG<3>%20s:%-4u %s: Object %p does not seem t…"，根据条件分支处理，包含循环遍历。
 // 名称：nl_cache_include_v2
 // 地址：0x18dd4
 // 组件：libnl-3.so.200.26.0

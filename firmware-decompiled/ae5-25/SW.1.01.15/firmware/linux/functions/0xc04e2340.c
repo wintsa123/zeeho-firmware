@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__memzero 的调用。
+// 功能：FUSE 实现 link：构造 FUSE_LINK 请求（旧 inode、新父目录与名字），成功后为新 dentry 建立 inode 项、递增目标 inode 的 nlink 并更新父目录 ctime，失败时排队 forget。
 // 名称：fuse_link
 // 地址：0xc04e2340
 // 组件：Linux

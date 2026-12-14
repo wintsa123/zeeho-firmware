@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_printk 的调用。
+// 功能：严重级别设备日志封装：以 KERN_CRIT 级别调用 __netdev_printk 输出设备严重错误消息。
 // 名称：netdev_crit
 // 地址：0xc062681c
 // 组件：Linux

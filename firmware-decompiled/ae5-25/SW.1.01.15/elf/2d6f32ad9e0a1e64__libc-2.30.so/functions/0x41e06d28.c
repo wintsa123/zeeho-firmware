@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 hdestroy_r：处理相关业务逻辑；调用 coprocessor_movefromRt、free，根据条件分支处理。
 // 名称：hdestroy_r
 // 地址：0x41e06d28
 // 组件：libc-2.30.so

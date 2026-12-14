@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_async_complete_part_0 的调用。
+// 功能：等待 regmap 异步写完成的外部入口，转调 part.0。
 // 名称：regmap_async_complete
 // 地址：0xc058d37c
 // 组件：Linux

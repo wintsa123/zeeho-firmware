@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched 的调用。
+// 功能：处理 netlink 通知事件：收到 NETLINK_URELEASE 时遍历全部实例，找到 peer_portid 等于事件中 portid 的 nfqnetlink 实例并调用 call_rcu_sched/销毁流程清理。
 // 名称：nfqnl_rcv_nl_event
 // 地址：0xc064b4fc
 // 组件：Linux

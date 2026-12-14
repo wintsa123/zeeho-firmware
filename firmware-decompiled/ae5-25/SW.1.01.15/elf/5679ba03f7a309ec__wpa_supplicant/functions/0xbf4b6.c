@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、getsockopt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strncmp、getsockopt、ioctl、FUN_000204c8，使用字符串 "PONG "，根据条件分支处理。
 // 名称：FUN_000bf4b6
 // 地址：0xbf4b6
 // 组件：wpa_supplicant

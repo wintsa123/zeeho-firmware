@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Environment::GetEnv_abi_cxx11_ 的调用。
+// 功能：ClientConfiguration 的 LoadConfigFromEnvOrProfile 实现：从环境变量和共享配置文件读取区域、超时、代理、重试、端点等客户端配置并覆盖现有字段。
 // 名称：LoadConfigFromEnvOrProfile
 // 地址：0x37d8fc
 // 组件：libaws-cpp-sdk-core.so

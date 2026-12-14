@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_directory_exists、aws_default_allocator 的调用。
+// 功能：删除目录：先用 aws_directory_exists 判断存在性，需要递归时调用 aws_directory_traverse 配删除回调清空内容，再调用 rmdir 删除目录本身并翻译 errno；目录不存在或子项已不存在时返回成功。
 // 名称：aws_directory_delete
 // 地址：0x56b348
 // 组件：libaws-cpp-sdk-core.so

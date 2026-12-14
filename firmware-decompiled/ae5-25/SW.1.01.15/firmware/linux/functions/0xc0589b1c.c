@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、dev_pm_qos_add_request 的调用。
+// 功能：暴露设备 QoS flags sysfs：分配并添加 flags 请求，创建 sysfs 属性，失败时撤销并释放。
 // 名称：dev_pm_qos_expose_flags
 // 地址：0xc0589b1c
 // 组件：Linux

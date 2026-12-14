@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_write、BN_is_zero 的调用。
+// 功能：实现 BN_print：输出日志或调试信息；调用 BIO_write、BN_is_zero，使用字符串 "0123456789ABCDEF"，并访问全局量 DAT_00174520，根据条件分支处理。
 // 名称：BN_print
 // 地址：0x94be8
 // 组件：libcrypto.so.1.1

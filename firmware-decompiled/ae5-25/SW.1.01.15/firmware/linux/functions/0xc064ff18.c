@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：把未缓存路由加入当前 CPU 的 uncached_list：开启本地 BH 后用 list_add 把 rt+0x70 挂到 per-CPU 链表头 DAT_c0834680，便于后续统一清理。
 // 名称：rt_add_uncached_list
 // 地址：0xc064ff18
 // 组件：Linux

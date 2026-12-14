@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、HintPreloadData 的调用。
+// 功能：cleancache 文件系统失效回调：校验池号范围，关中断后 dmem_invalidate_pool 清空池，成功递增计数，越界打印告警
 // 名称：gcma_cleancache_invalidate_fs
 // 地址：0xc048ff94
 // 组件：Linux

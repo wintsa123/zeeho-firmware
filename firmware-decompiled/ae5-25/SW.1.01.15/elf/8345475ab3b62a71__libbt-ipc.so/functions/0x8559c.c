@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、WebRtcAgc_ProcessVad 的调用。
+// 功能：执行数字 AGC 处理：在 8/16/32 kHz 下处理近端和远端帧，更新 VAD/增益状态并输出压缩后的语音。
 // 名称：WebRtcAgc_ProcessDigital
 // 地址：0x8559c
 // 组件：libbt-ipc.so

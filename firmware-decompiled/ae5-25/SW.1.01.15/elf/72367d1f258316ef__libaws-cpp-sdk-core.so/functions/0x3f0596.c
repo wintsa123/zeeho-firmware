@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算两个 provider 指针迭代器间距：返回元素个数差。
 // 名称：operator-
 // 地址：0x3f0596
 // 组件：libaws-cpp-sdk-core.so

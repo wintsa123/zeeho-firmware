@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：对 vector<TestEventListener*> 区间执行 std::for_each，逐个调用给定回调。
 // 名称：ForEach<std::vector<testing::TestEventListener*,std::allocator<testing::TestEventListener*>>,void(*)(testing::TestEventListener*)>
 // 地址：0xc2670
 // 组件：libtesting-resources.so

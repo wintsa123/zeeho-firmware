@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_v 的调用。
+// 功能：哈希表拷贝构造函数内使用的节点分配 lambda：针对一项 pair<const string,string> 调用 _M_allocate_node 完成节点内存分配与元素构造。
 // 名称：operator()
 // 地址：0x3bedc8
 // 组件：libaws-cpp-sdk-core.so

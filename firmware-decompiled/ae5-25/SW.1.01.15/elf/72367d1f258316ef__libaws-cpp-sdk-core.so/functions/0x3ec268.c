@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：StlAllocator<Rb_node<JsonEntry>>::allocate：断言 allocator 有效后按 n*sizeof(node) 调用 aws_mem_acquire 申请 JSON map 节点内存。
 // 名称：allocate
 // 地址：0x3ec268
 // 组件：libaws-cpp-sdk-core.so

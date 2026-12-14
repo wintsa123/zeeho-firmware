@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetSlot、aws_channel_acquire_message_from_pool 的调用。
+// 功能：从通道消息池申请消息：调用 GetSlot 取得 slot，再调用 aws_channel_acquire_message_from_pool(msg_type,size)。
 // 名称：AcquireMessageFromPool
 // 地址：0x401884
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、_Rb_tree 的调用。
+// 功能：TransferHandle::GetMetadata：在互斥锁保护下返回元数据 std::map 的副本。
 // 名称：GetMetadata[abi:cxx11]
 // 地址：0x37648
 // 组件：libvehiclesignalmodule.so

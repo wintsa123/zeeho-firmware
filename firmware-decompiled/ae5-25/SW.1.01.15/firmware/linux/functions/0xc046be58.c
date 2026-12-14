@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：将可回收页轮转到 LRU 尾部，处理 PG_lru/PG_dirty 检查后经 pagevec_lru_move_fn 执行。
 // 名称：rotate_reclaimable_page
 // 地址：0xc046be58
 // 组件：Linux

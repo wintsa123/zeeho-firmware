@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 SwapElements：复制、移动或整理数据；调用 google::protobuf::internal::ExtensionSet::SwapElements、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage，使用字符串 "google/protobuf/extension_set.cc"，并访问全局量 LAB_00056c18，按多分支选择处理路径。
 // 名称：SwapElements
 // 地址：0x56bb0
 // 组件：libprotobuf.so.8.0.0

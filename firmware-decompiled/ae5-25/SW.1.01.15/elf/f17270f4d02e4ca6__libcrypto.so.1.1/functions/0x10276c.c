@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_get_data、EVP_MD_CTX_md 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_get_data、EVP_MD_CTX_md、EVP_MD_size、EVP_DigestUpdate、EVP_DigestFinal_ex，根据条件分支处理，返回处理结果。
 // 名称：FUN_0010276c
 // 地址：0x10276c
 // 组件：libcrypto.so.1.1

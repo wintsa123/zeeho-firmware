@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、_rtw_write16 的调用。
+// 功能：实现 rtw_wx_write32：设置、写入或发送数据；调用 sscanf、_rtw_write16、printk、_rtw_write32、_rtw_write8，使用字符串 "%d,%x,%x"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_wx_write32
 // 地址：0x73cdc
 // 组件：8733bs.ko

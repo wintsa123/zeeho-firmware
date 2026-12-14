@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 131 · 未确认 46 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 17 · 已解释 0 · 剩余疑点 17
+正文 131 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 17 · 已解释 0 · 剩余疑点 17
 
 原件路径 `filesystems/spsdk/lib/libplayback.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~ClientMetaData、setUrl。以下功能依据静态注释推断。
+共享库 · type、bitrate、programNum。以下功能依据静态注释推断。
 
-- [0x131a0](functions/0x131a0.c) 析构 ClientMetaData 对象。
-- [0x131d8](functions/0x131d8.c) 析构 ClientMetaData 对象。
-- [0x131ec](functions/0x131ec.c) ClientMetaData：设置 Url。
+- [0x132fc](functions/0x132fc.c) 实现 type：处理相关业务逻辑；调用 playback::ClientMetaData::type、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt，使用字符串 "&lt;4&gt;\[-lplayback\]\[%s %s %s %d\] BUG:"，根据条件分支处理，返回处理结果。
+- [0x133c0](functions/0x133c0.c) 实现 bitrate：处理相关业务逻辑；调用 playback::ClientMetaData::bitrate、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt，使用字符串 "&lt;4&gt;\[-lplayback\]\[%s %s %s %d\] BUG:"，根据条件分支处理，返回处理结果。
+- [0x13484](functions/0x13484.c) 实现 programNum：处理相关业务逻辑；调用 playback::ClientMetaData::programNum、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt，使用字符串 "&lt;4&gt;\[-lplayback\]\[%s %s %s %d\] BUG:"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

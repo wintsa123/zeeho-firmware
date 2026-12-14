@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、exit 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_init、FUN_0003a7c0、exit，使用字符串 "<4>[%s %s %s %d] BUG:"，并访问全局量 DAT_00057e2c，根据条件分支处理。
 // 名称：FUN_0003665c
 // 地址：0x3665c
 // 组件：as_server

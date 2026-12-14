@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_PKEY_get_default_digest_nid：查询、读取或获取所需数据；根据条件分支处理，使用常量 0x001d3b76，返回处理结果，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：EVP_PKEY_get_default_digest_nid
 // 地址：0x1d3b60
 // 组件：libECSDK.so

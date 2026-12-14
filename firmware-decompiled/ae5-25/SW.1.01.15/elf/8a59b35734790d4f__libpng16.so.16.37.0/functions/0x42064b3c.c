@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_cHRM_XYZ_fixed 的调用。
+// 功能：实现 png_set_cHRM_XYZ：设置、写入或发送数据；调用 FUN_4205643c、png_set_cHRM_XYZ_fixed，使用字符串 "cHRM Red X"。
 // 名称：png_set_cHRM_XYZ
 // 地址：0x42064b3c
 // 组件：libpng16.so.16.37.0

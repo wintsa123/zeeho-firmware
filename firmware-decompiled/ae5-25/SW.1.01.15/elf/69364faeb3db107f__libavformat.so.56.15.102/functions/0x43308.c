@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ffurl_close、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ffurl_close、av_log、FUN_000431bc、av_rescale_q、av_compare_mod，使用字符串 "No longer receiving playlist %d "，并访问全局量 LAB_00043370，根据条件分支处理。
 // 名称：FUN_00043308
 // 地址：0x43308
 // 组件：libavformat.so.56.15.102

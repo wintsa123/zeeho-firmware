@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar3 偏移 0x1c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000bf468、FUN_000204c8、message、FUN_000bfbe8、FUN_000bf9cc，使用字符串 "CTRL: Had to throttle %u global event message…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000bfdb0
 // 地址：0xbfdb0
 // 组件：wpa_supplicant

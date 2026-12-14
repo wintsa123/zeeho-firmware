@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TokenPos::FindAttrib、CMarkup::UnescapeText_abi_cxx11_ 的调用。
+// 功能：实现 AttribPredicateMatch：检查条件或比较数据并返回判断结果；调用 ECSDK_MARKUP::PathPos::AttribPredicateMatch、TokenPos::FindAttrib、CMarkup::UnescapeText_abi_cxx11_、memcmp、operator_delete，操作全局量 DAT_002ca5a0、LAB_0018a8e8，根据条件分支处理，包含循环遍历。
 // 名称：AttribPredicateMatch
 // 地址：0x18a83c
 // 组件：libECSDK.so

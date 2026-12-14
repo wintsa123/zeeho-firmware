@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的插入路径（blk_insert_flush），调用 __blk_end_bidi_request、blk_mq_end_request、software_udf。
+// 功能：把带 PREFLUSH/FUA 的请求接入 flush 状态机：分析请求标志决定直接下发数据、仅下发 flush 或同时下发 flush 与数据，初始化序列并在无等待时调用 flush_data_end_io。
 // 名称：blk_insert_flush
 // 地址：0xc051d76c
 // 组件：Linux

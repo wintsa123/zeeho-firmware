@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit 的调用。
+// 功能：实现 _INIT_4：初始化全局对象并登记析构回调；调用 FUN_41b9ff94、__aeabi_atexit，操作全局量 DAT_41bfadd0、DAT_41bf7cf4。
 // 名称：_INIT_4
 // 地址：0x41acd484
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 SetColor：设置、写入或发送数据；调用 DirectFB::IWindow_Real::SetColor，操作全局量 LAB_00030114，返回处理结果。
 // 名称：SetColor
 // 地址：0x441f4
 // 组件：libdirectfb-1.6.so.0.3.0

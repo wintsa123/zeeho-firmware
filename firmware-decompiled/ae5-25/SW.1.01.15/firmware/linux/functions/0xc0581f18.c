@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：向连接器队列注册回调：分配回调节点、填充名称/ID/回调函数并查重后插入链表。
 // 名称：cn_queue_add_callback
 // 地址：0xc0581f18
 // 组件：Linux

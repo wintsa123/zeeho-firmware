@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_exchange_device、tick_setup_device_constprop_0 的调用。
+// 功能：安装新的 tick 设备：与当前设备交换，初始化 tick 设备，并在支持单次模式时通知 oneshot 用户。
 // 名称：tick_install_replacement
 // 地址：0xc044ec10
 // 组件：Linux

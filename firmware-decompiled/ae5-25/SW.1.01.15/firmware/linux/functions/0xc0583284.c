@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、kstrdup 的调用。
+// 功能：重命名设备：更新 kobject 名称，并同步修改 class 下的 sysfs 符号链接。
 // 名称：device_rename
 // 地址：0xc0583284
 // 组件：Linux

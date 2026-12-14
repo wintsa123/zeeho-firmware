@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：更新 IPC 对象权限：把用户传入 ipc64_perm 的 uid/gid/mode 写回 kern_ipc_perm。
 // 名称：ipc_update_perm
 // 地址：0xc04fb624
 // 组件：Linux

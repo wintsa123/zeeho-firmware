@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewHighBeamLight：若远光灯图形项存在，再打印日志并将其加入场景。
 // 名称：NewHighBeamLight
 // 地址：0x4ddac
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、usb_string_sub 的调用。
+// 功能：读取 USB 字符串描述符并转换为 UTF-8：缓存设备语言 ID，用 usb_string_sub 读取后经 utf16s_to_utf8s 转换并以 NUL 结尾，返回长度。
 // 名称：usb_string
 // 地址：0xc05c25b4
 // 组件：Linux

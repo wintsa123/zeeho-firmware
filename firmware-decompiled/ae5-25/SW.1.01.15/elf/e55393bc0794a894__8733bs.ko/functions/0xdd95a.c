@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、printk 的调用。
+// 功能：实现 phydm_radar_detect_dm_check：检查条件或比较数据并返回判断结果；调用 odm_get_bb_reg、printk、phydm_radar_detect_reset、phydm_dfs_rpt_distinguish、phydm_dfs_hist_log，使用字符串 "%s%sRTW: [PHYDM] 0xf54[%08x] 0xf58[%08x] 0xf5…"，并访问全局量 LAB_000de462，根据条件分支处理。
 // 名称：phydm_radar_detect_dm_check
 // 地址：0xdd95a
 // 组件：8733bs.ko

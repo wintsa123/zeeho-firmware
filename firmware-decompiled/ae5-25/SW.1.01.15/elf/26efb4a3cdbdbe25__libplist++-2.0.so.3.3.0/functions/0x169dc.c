@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_bool_val 的调用。
+// 功能：实现 GetValue：查询、读取或获取所需数据；调用 PList::Boolean::GetValue、plist_get_bool_val，返回处理结果。
 // 名称：GetValue
 // 地址：0x169dc
 // 组件：libplist++-2.0.so.3.3.0

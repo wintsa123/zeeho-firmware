@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：使用 _Alloc_node 深拷贝 string→Profile 红黑树：复制每个节点并设置左右子树、最左/最右节点及节点计数，返回新树根。
 // 名称：_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Config::Profile>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Config::Profile>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Config::Profile>>>::_Alloc_node>
 // 地址：0x3c73a6
 // 组件：libaws-cpp-sdk-core.so

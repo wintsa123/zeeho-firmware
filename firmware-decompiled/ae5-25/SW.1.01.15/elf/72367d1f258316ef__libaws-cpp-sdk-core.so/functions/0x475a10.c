@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：遍历证书链提取 subjectAltName 名称并加入名称集合
 // 名称：FUN_00475a10
 // 地址：0x475a10
 // 组件：libaws-cpp-sdk-core.so

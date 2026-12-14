@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy 的调用。
+// 功能：实现 rtw_init_registrypriv_dev_network：初始化、分配或创建对象并建立所需关联；调用 _rtw_memcpy，读写参数对象字段。
 // 名称：rtw_init_registrypriv_dev_network
 // 地址：0x2923c
 // 组件：8821cs.ko

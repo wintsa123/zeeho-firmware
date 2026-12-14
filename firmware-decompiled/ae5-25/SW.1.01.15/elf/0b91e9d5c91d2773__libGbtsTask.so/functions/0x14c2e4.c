@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtCml2caDisconnectReq_struct 的调用。
+// 功能：实现 CsrBtHiddDeactivateHandler：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrBtCml2caDisconnectReq_struct、CsrBtCmSdsUnRegisterExtReqSend，使用字符串 "BtHiddDeactivateHandler cid:0x%x,state:0x%x"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：CsrBtHiddDeactivateHandler
 // 地址：0x14c2e4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiod_to_irq、devm_request_threaded_irq 的调用。
+// 功能：实现 mmc_gpiod_request_cd_irq：处理相关业务逻辑；调用 gpiod_to_irq、devm_request_threaded_irq，操作全局量 LAB_00019a90，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_gpiod_request_cd_irq
 // 地址：0x19a2c
 // 组件：mmc_core.ko

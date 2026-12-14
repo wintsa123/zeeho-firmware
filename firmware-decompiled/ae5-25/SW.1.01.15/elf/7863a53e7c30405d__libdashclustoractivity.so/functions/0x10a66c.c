@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem4、CustomKeyFunctionSet 的调用。
+// 功能：BaseWidget::button_click_CustomR：右自定义键单击；读取 IPC setItem4 功能码并以 param_2=false 交给 CustomKeyFunctionSet 处理，随后输出调试日志。
 // 名称：button_click_CustomR
 // 地址：0x10a66c
 // 组件：libdashclustoractivity.so

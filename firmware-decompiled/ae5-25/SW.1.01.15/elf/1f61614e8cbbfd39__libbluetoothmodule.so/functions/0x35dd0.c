@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、AutoPrint::point 的调用。
+// 功能：去电状态处理：传入模块非空时清零号码缓冲并调用 btPhoneGetOutgoingCallNum 获取去电号码，成功后以状态 0x103 更新号码与状态。
 // 名称：handle
 // 地址：0x35dd0
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配清零的内存的操作。
+// 功能：实现 GOMP_PLUGIN_malloc_cleared：初始化、分配或创建对象并建立所需关联；调用 calloc、FUN_00019fd8，使用字符串 "Out of memory allocating %lu bytes"，根据条件分支处理。
 // 名称：GOMP_PLUGIN_malloc_cleared
 // 地址：0x2b824
 // 组件：libgomp.so.1.0.0

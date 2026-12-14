@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_value 的调用。
+// 功能：实现 EVP_PKEY_asn1_get0：查询、读取或获取所需数据；调用 sk_value，操作全局量 DAT_00362a24、DAT_00372c1c，根据条件分支处理，返回处理结果。
 // 名称：EVP_PKEY_asn1_get0
 // 地址：0x1e02c4
 // 组件：libECSDK.so

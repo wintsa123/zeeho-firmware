@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：对 assoc_array 执行垃圾回收/重建：遍历叶对象调用回调，重建压缩后的节点树并应用编辑，释放旧子树；内存不足返回 -ENOMEM。
 // 名称：assoc_array_gc
 // 地址：0xc053f8c4
 // 组件：Linux

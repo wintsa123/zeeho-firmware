@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_completion、printk 的调用。
+// 功能：提交一次对称解密或 AEAD 解密请求：校验输入长度满足 AEAD 认证标签长度，填充请求描述符并调用底层 decrypt 回调，异步时等待完成并返回状态。
 // 名称：cryptodev_cipher_decrypt
 // 地址：0xc0514aac
 // 组件：Linux

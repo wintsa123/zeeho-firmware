@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__ 的调用。
+// 功能：TcCalibrationCalc::init：保存 x/y 比例因子，按点数 param_1 分配固定/触摸坐标数组 (4 个 float 数组)，并初始化 2x3 仿射矩阵为单位阵。
 // 名称：init
 // 地址：0x801e0
 // 组件：libsetupviews.so.1.0.0

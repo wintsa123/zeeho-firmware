@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_strdup、CRYPTO_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_strdup、FUN_000a5134、CRYPTO_malloc、OPENSSL_sk_push、CRYPTO_free，使用字符串 "crypto/asn1/asn_mime.c"，并访问全局量 LAB_0006e210，根据条件分支处理。
 // 名称：FUN_0006e1a4
 // 地址：0x6e1a4
 // 组件：libcrypto.so.1.1

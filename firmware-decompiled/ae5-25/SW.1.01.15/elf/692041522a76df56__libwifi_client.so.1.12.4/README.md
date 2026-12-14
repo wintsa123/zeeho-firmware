@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 213 · 未确认 14 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 213 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libwifi_client.so.1.12.4`
 
@@ -16,9 +16,9 @@
 
 无线网络。以下功能依据静态注释推断。
 
-- [0x161dc](functions/0x161dc.c) 析构 sp 对象。
-- [0x162a4](functions/0x162a4.c) 析构 ServiceItem 对象。
-- [0x162ac](functions/0x162ac.c) 析构 ServiceItem 对象。
+- [0x161d0](functions/0x161d0.c) 实现 servicename：处理相关业务逻辑；调用 network::WifiServiceInfo::servicename，使用字符串 "wifi.accessory.manager"，返回处理结果。
+- [0x161f6](functions/0x161f6.c) 实现 protocol：处理相关业务逻辑；调用 network::WifiServiceInfo::protocol、android::RefBase::incStrong，根据条件分支处理，返回处理结果。
+- [0x175cc](functions/0x175cc.c) 实现 self：处理相关业务逻辑；调用 network::WifiManager::self、operator\_new、WifiManager、android::RefBase::incStrong、android::RefBase::decStrong，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

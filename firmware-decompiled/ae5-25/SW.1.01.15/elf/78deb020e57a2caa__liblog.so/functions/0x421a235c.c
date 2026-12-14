@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 munmap 的调用。
+// 功能：实现 android_closeEventTagMap：清理、释放相关资源或注销对象；调用 munmap、free，根据条件分支处理。
 // 名称：android_closeEventTagMap
 // 地址：0x421a235c
 // 组件：liblog.so

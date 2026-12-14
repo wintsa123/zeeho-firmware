@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：向 seq_file 追加填充：若目标宽度宽于已写内容，用 seq_printf 输出空格补齐；参数 param_2 非 0 时再追加一个分隔字符
 // 名称：seq_pad
 // 地址：0xc04a8b2c
 // 组件：Linux

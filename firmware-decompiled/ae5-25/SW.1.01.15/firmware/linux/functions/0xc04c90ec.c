@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock 的调用。
+// 功能：控制台列表的 seq_start 回调：调用 console_lock 获取控制台锁后从 console_drivers 链表（_DAT_c0839cb4）头开始计数遍历，按读取位置 param_2 跳过相应数量的控制台。
 // 名称：c_start
 // 地址：0xc04c90ec
 // 组件：Linux

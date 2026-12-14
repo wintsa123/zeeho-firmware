@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：把 bio 关联到当前任务的 io_context 和块 cgroup：检查未关联后递增 io_context 与 css 的引用计数，并从当前任务获取 blkcg 写入 bio，缺 io_context 时返回 -ENOENT。
 // 名称：bio_associate_current
 // 地址：0xc0516c98
 // 组件：Linux

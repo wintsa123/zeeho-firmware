@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 SetRepeatedInt32：设置、写入或发送数据；调用 google::protobuf::internal::GeneratedMessageReflection::SetRepeatedInt32、FUN_00083f14、FUN_00084040、LogMessage::LogMessage、end，使用字符串 "SetRepeatedInt32"，并访问全局量 LAB_00055e58，根据条件分支处理。
 // 名称：SetRepeatedInt32
 // 地址：0x856e0
 // 组件：libprotobuf.so.8.0.0

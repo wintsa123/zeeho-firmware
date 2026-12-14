@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mutex_lock 的调用。
+// 功能：注册 cpufreq 通知器：按通知器类型分别注册到 SRCU 链或阻塞通知链，并校验注册前提。
 // 名称：cpufreq_register_notifier
 // 地址：0xc05f1368
 // 组件：Linux

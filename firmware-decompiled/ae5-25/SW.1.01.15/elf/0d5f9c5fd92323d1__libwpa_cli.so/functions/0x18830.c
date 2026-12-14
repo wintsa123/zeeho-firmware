@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_printf、eloop_init 的调用。
+// 功能：实现 wpa_cli_attach：处理相关业务逻辑；调用 wpa_printf、eloop_init、pthread_create、__errno_location、strerror，使用字符串 "Invalid parameter, Attach wpa_cli fail!"，并访问全局量 DAT_00033264，根据条件分支处理。
 // 名称：wpa_cli_attach
 // 地址：0x18830
 // 组件：libwpa_cli.so

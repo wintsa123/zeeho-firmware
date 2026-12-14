@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：调整已有 VMA 的起止/文件偏移/anon_vma 的核心（vma_adjust）：处理与前/后 VMA 的合并拆分、anon_vma 迁移合并、更新 vm_start/vm_end/vm_pgoff、mm 计数及区间树/红黑树节点，失败返回错误。
 // 名称：__vma_adjust
 // 地址：0xc047e31c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、xfrm_hash_alloc 的调用。
+// 功能：扩容策略哈希表：锁内分配新桶、重排策略链表、同步后释放旧表。
 // 名称：xfrm_hash_resize
 // 地址：0xc068b958
 // 组件：Linux

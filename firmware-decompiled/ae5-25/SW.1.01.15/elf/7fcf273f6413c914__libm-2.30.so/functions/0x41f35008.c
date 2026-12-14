@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、VectorSignedToFloat 的调用。
+// 功能：实现 powf32：处理相关业务逻辑；调用 ABS、FUN_41f4025c、FUN_41f40280、VectorSignedToFloat、FUN_41f40250，操作全局量 LAB_41f35036、LAB_41f3521e，根据条件分支处理，返回处理结果。
 // 名称：powf32
 // 地址：0x41f35008
 // 组件：libm-2.30.so

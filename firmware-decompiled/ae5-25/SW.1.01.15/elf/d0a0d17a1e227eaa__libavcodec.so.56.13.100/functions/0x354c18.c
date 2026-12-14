@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_003607f8、FUN_0035c164、av_log、FUN_0034d300、FUN_0035ca10，使用字符串 "Overriding invalid mquant %d "，并访问全局量 LAB_00354e4e，按多分支选择处理路径。
 // 名称：FUN_00354c18
 // 地址：0x354c18
 // 组件：libavcodec.so.56.13.100

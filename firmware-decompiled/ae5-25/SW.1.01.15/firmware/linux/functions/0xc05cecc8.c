@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：composite 断开处理：清除激活标志，遍历配置内全部函数调用其断开/解绑回调，清空配置指针并调用 gadget 驱动的 disconnect 回调。
 // 名称：composite_disconnect
 // 地址：0xc05cecc8
 // 组件：Linux

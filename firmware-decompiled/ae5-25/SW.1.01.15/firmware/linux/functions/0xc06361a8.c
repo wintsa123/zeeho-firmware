@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtmsg_ifinfo_build_skb、nlmsg_notify 的调用。
+// 功能：接口通知的构造与发送：调用 rtmsg_ifinfo_build_skb 生成 skb，再用 nlmsg_notify 广播；失败释放。
 // 名称：rtmsg_ifinfo.part.0
 // 地址：0xc06361a8
 // 组件：Linux

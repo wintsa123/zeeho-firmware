@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：减少 inode 占用字节统计：按 512 字节粒度更新 i_blocks 与 i_bytes，并做借位处理
 // 名称：inode_sub_bytes
 // 地址：0xc0495614
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMap、QString 的调用。
+// 功能：模块静态初始化入口：构造 15 项语言键值对 QMap（Chinese/English/Romana/Estonian 等）存入全局 DAT_000d06f8，并在退出时注册 QMap 析构。
 // 名称：entry
 // 地址：0x486d0
 // 组件：libcfeasyconnect.so

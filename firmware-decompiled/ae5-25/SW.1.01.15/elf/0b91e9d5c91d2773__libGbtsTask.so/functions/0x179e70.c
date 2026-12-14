@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSetCurrentConnIndexFromInstId、CsrBtCmDisconnectReq_struct 的调用。
+// 功能：实现 CsrBtHfActivatedStateCmConnectAcceptCfmHandler：初始化、分配或创建对象并建立所需关联；调用 CsrBtHfSetCurrentConnIndexFromInstId、CsrBtCmDisconnectReq_struct、CsrBtCmPutMessageDownstream、CsrBtCmLogicalChannelTypeReq_struct、CsrBtCmMsgTransport，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfActivatedStateCmConnectAcceptCfmHandler
 // 地址：0x179e70
 // 组件：libGbtsTask.so

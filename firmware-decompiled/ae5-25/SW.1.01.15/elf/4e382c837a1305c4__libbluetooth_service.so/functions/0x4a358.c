@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btSrv_getScanMode：解析输入并执行相应处理流程；调用 spbt::BpBlueTooth::btSrv_getScanMode、__android_log_print，使用字符串 "IBlueTooth"，返回处理结果。
 // 名称：btSrv_getScanMode
 // 地址：0x4a358
 // 组件：libbluetooth_service.so

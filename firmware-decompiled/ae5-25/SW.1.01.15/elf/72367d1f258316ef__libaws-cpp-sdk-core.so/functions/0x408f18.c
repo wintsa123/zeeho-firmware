@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_byte_cursor_from_buf 的调用。
+// 功能：处理 IMDS token 响应：400 时按需重试，200 时裁剪并缓存 token 后继续请求资源，其他状态按回退配置选择 v1 或报错。
 // 名称：FUN_00408f18
 // 地址：0x408f18
 // 组件：libaws-cpp-sdk-core.so

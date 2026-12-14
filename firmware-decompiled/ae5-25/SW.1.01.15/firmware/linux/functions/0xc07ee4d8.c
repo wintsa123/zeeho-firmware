@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、register_qdisc 的调用。
+// 功能：初始化包调度子系统：注册 pernet 子系统、默认 qdisc 及 rtnetlink 调度器消息处理器。
 // 名称：pktsched_init
 // 地址：0xc07ee4d8
 // 组件：Linux

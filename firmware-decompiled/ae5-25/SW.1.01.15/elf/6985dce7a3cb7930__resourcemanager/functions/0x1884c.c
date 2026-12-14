@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::String8::String8 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_000145a8、android::Mutex::lock、FUN_000194b8、android::String8::String8、FUN_0001dc18，使用字符串 "SResourceManager"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001884c
 // 地址：0x1884c
 // 组件：resourcemanager

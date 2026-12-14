@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：释放页缓存页的引用：处理复合页尾页与 LRU 统计，必要时从 LRU 删除并回收页。
 // 名称：__page_cache_release
 // 地址：0xc046b384
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::condition_variable::wait 的调用。
+// 功能：异步事件消费线程主循环：等待并取出事件，调用 AEvent 虚函数分派后继续处理。
 // 名称：processEvent
 // 地址：0x3f664
 // 组件：libECSDKFramework.so

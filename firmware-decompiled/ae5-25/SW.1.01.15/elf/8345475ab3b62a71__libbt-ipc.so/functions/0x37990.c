@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：返回上级文件夹的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BTAudioMgr_SendCmd_doFolderUp
 // 地址：0x37990
 // 组件：libbt-ipc.so

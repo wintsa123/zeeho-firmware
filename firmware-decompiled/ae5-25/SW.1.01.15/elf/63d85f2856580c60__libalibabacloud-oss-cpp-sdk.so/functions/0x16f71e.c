@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetBucketRefererRequest::SetBucketRefererRequest、SetBucketRefererRequest 的调用。
+// 功能：实现 SetBucketReferer：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssClient::SetBucketReferer、FUN_0017cf3a、SetBucketRefererRequest::SetBucketRefererRequest、FUN_001897f2、SetBucketRefererRequest::~SetBucketRefererRequest，读写参数对象字段，返回处理结果。
 // 名称：SetBucketReferer
 // 地址：0x16f71e
 // 组件：libalibabacloud-oss-cpp-sdk.so

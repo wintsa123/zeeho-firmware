@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、_M_erase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、android::RefBase::RefBase、FUN_000129f8、_M_erase、spdiscplayer::DiscPlayer::CleanUpDiStructure，读写参数对象字段。
 // 名称：FUN_00012d10
 // 地址：0x12d10
 // 组件：discplayer_server

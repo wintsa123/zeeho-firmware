@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 UnregisterCallback：清理、释放相关资源或注销对象；调用 spbt::SPBlueToothImpl::UnregisterCallback、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、std::_Rb_tree_increment、erase_abi_cxx11_，使用字符串 "UnregisterCallback"，并访问全局量 LAB_00037fd0，根据条件分支处理。
 // 名称：UnregisterCallback
 // 地址：0x37f7c
 // 组件：libspbluetooth.so

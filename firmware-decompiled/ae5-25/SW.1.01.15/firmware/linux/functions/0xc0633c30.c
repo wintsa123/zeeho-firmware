@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、nla_strlcpy 的调用。
+// 功能：处理单设备 RTM_GETLINK 查询：解析属性、按 ifindex 或 ifname 查找设备并按 kind 过滤，估算大小分配 skb，调用 rtnl_fill_ifinfo 填充后 netlink_unicast 回复。
 // 名称：rtnl_getlink
 // 地址：0xc0633c30
 // 组件：Linux

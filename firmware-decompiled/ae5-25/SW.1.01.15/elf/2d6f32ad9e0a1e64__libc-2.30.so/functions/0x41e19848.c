@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __libc_alloca_cutoff、memcpy 的调用。
+// 功能：实现 setipv4sourcefilter：处理相关业务逻辑；调用 __libc_alloca_cutoff、malloc、memcpy、setsockopt、free，根据条件分支处理，返回处理结果。
 // 名称：setipv4sourcefilter
 // 地址：0x41e19848
 // 组件：libc-2.30.so

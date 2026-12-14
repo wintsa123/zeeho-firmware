@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：新建 OpenSSL 默认 SHA256 HMAC 实现，复制密钥并绑定 EVP 摘要上下文；入参 param_1、param_2，主要调用 aws_mem_acquire、FUN_00547bac、aws_mem_release、EVP_sha256，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_sha256_hmac_default_new
 // 地址：0x547c10
 // 组件：libaws-cpp-sdk-core.so

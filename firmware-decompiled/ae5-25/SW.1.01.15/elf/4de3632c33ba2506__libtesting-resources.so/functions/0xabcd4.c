@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：返回测试套件内测试信息列表的元素总数。
 // 名称：total_test_count
 // 地址：0xabcd4
 // 组件：libtesting-resources.so

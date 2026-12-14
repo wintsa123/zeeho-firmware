@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 itemAt、QBitArray::setBit 的调用。
+// 功能：实现 fillRowData：处理相关业务逻辑；调用 QGridLayoutEngine::fillRowData、itemAt、FUN_41bb2222、FUN_41bb2246、FUN_41bb226e，操作全局量 LAB_41bb41c8、LAB_41bb4530，根据条件分支处理，包含循环遍历。
 // 名称：fillRowData
 // 地址：0x41bb4050
 // 组件：libQt5Gui.so.5.3.2

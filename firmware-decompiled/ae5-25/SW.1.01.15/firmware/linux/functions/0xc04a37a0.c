@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_inode 的调用。
+// 功能：分配无超级块关联的临时 inode（供 anon_inode 等使用）：alloc_inode 分配并初始化父类字段，但不设置 sb/inode hash 关系。
 // 名称：new_inode_pseudo
 // 地址：0xc04a37a0
 // 组件：Linux

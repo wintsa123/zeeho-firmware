@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：socket 内存记账与限额检查：按字节换算页数，增加协议内存计数和 sk_forward_alloc，比较 sk_rcvbuf/sk_sndbuf 与系统阈值，触发内存压力回调并返回是否允许继续分配。
 // 名称：__sk_mem_schedule
 // 地址：0xc0618004
 // 组件：Linux

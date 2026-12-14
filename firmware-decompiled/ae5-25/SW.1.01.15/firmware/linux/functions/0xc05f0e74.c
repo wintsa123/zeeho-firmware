@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、blocking_notifier_call_chain 的调用。
+// 功能：释放 cpufreq policy：从全局链表摘除，发送 POLICY_EXIT 通知，销毁 kobject 并等待引用归零后释放内存。
 // 名称：cpufreq_policy_free
 // 地址：0xc05f0e74
 // 组件：Linux

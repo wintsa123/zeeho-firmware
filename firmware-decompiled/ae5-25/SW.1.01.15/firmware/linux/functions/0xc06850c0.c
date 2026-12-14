@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、kmem_cache_alloc 的调用。
+// 功能：输出当前可用TCP拥塞控制算法列表的sysctl只读项。
 // 名称：proc_tcp_available_congestion_control
 // 地址：0xc06850c0
 // 组件：Linux

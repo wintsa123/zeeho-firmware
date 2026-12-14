@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_GetRegionStart 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _Unwind_GetRegionStart、FUN_420d98cc、FUN_420d97a4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_420d98ec
 // 地址：0x420d98ec
 // 组件：libgcc_s.so.1

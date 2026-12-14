@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref、QString 的调用。
+// 功能：释放 Qt 共享指针托管的 QStringList：递减引用计数，归零时逐项析构 QString 并释放 QList 数据，最后删除对象。
 // 名称：deleter
 // 地址：0x2cde0
 // 组件：libvehiclesignalmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vprintk、seq_vprintf 的调用。
+// 功能：打印辅助包装：传入 seq_file 时调用 seq_vprintf 写入序列文件，传入空指针时改用 vprintk 输出到内核日志，便于同一显示函数供 sysrq 复用。
 // 名称：SEQ_printf
 // 地址：0xc044c664
 // 组件：Linux

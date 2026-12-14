@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free、BIO_write 的调用。
+// 功能：实现 BIO_vprintf：处理相关业务逻辑；调用 FUN_00079e20、CRYPTO_free、BIO_write，根据条件分支处理，返回处理结果。
 // 名称：BIO_vprintf
 // 地址：0x7b18c
 // 组件：libcrypto.so.1.1

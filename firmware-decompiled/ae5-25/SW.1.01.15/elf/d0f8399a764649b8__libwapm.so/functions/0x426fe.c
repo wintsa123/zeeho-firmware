@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcpy 的调用。
+// 功能：实现 CreateFileName：初始化、分配或创建对象并建立所需关联；调用 webrtc::TraceImpl::CreateFileName、strlen、memcpy、sprintf，使用字符串 "_%lu%s"，并访问全局量 LAB_0004271c，根据条件分支处理。
 // 名称：CreateFileName
 // 地址：0x426fe
 // 组件：libwapm.so

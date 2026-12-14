@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_ecc_calc、yaffs_do_endian_u32 的调用。
+// 功能：YAFFS1 写 chunk 标签：构造 16 字节 OOB（对象号、chunkId、序列号、状态字节、溢出字节），对数据计算 ECC 写入 spare 并按需做端序转换，最后调用写 OOB 回调。
 // 名称：yaffs_tags_compat_wr
 // 地址：0xc04f66fc
 // 组件：Linux

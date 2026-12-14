@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_alloc、dst_release 的调用。
+// 功能：为指定输出路由构造黑洞目的项：复制原 rtable 参数并返回指向黑洞口函数的 dst，避免流量真正发出。
 // 名称：ipv4_blackhole_route
 // 地址：0xc065259c
 // 组件：Linux

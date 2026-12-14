@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::QIODevice、QObject::connect 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QIODevice::QIODevice、QObject::connect、QMetaObject::Connection::~Connection、QIODevice::open，使用字符串 "2readyRead()"，并访问全局量 PTR_metaObject_41786fd4，读写参数对象字段。
 // 名称：FUN_4155a482
 // 地址：0x4155a482
 // 组件：libQt5Core.so.5.3.2

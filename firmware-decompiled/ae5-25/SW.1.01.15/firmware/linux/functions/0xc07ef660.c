@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_pernet_subsys、panic 的调用。
+// 功能：初始化 TCP metrics 子系统：注册 pernet 子系统并注册 tcp_metrics generic netlink 族，失败时触发 panic。
 // 名称：tcp_metrics_init
 // 地址：0xc07ef660
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：已废弃的本地地址获取接口：打印 "not support anymore...btGetLocalAddress()" 提示并返回 0。
 // 名称：btGetLocalAddr
 // 地址：0x2f1c0
 // 组件：libbluetoothmodule.so

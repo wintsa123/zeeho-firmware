@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 167 · 未确认 46 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 167 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/gfxdrivers/libdirectfb_gal.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · checkConvert\_valid\_rectangle、checkConvert\_valid\_line。以下功能依据静态注释推断。
+共享库 · directfb\_gal\_dtor、directfb\_gal\_ctor、galStretchBlitDstNoAlpha。以下功能依据静态注释推断。
 
-- [0x16e94](functions/0x16e94.c) 检查 Convert\_valid\_rectangle。
-- [0x17060](functions/0x17060.c) 检查 Convert\_valid\_line。
-- [0x12560](functions/0x12560.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x12518](functions/0x12518.c) 实现 directfb\_gal\_dtor：处理相关业务逻辑；操作全局量 LAB\_0001224c、UNK\_00019424。
+- [0x12534](functions/0x12534.c) 实现 directfb\_gal\_ctor：处理相关业务逻辑；操作全局量 LAB\_00012470、UNK\_00019424。
+- [0x1269c](functions/0x1269c.c) 实现 galStretchBlitDstNoAlpha：处理相关业务逻辑；调用 gco2D\_SetColorSource、gco2D\_SetTarget、gco2D\_DisableAlphaBlend、gco2D\_BatchBlit、gco2D\_EnableAlphaBlend，使用字符串 "galStretchBlitDstNoAlpha"，并访问全局量 LAB\_000126d8，根据条件分支处理。
 
 ## 调用线索
 

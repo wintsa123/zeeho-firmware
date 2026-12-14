@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x90 处的函数指针间接调用。
+// 功能：实现 underlinePosition：处理相关业务逻辑；调用 QFontEngineMulti::underlinePosition、FUN_41b0f908，返回处理结果，反编译提示：通过 *piVar1 + 0x90 处的函数指针间接调用。
 // 名称：underlinePosition
 // 地址：0x41b0d378
 // 组件：libQt5Gui.so.5.3.2

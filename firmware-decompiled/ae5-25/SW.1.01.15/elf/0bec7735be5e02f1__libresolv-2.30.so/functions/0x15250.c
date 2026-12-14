@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dn_expand、ns_samename 的调用。
+// 功能：实现 __res_nameinquery：处理相关业务逻辑；调用 __dn_expand、ns_samename，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：__res_nameinquery
 // 地址：0x15250
 // 组件：libresolv-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_cond_broadcast 的调用。
+// 功能：实现 Set：设置、写入或发送数据；调用 webrtc::EventPosix::Set、pthread_mutex_lock、pthread_cond_broadcast、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Set
 // 地址：0x42fc2
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_rl32、avio_r8 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_rl32、avio_r8、avio_rb16、av_log、avio_rb32，使用字符串 "File contains no frames ??? "，并访问全局量 LAB_00038ff0，根据条件分支处理。
 // 名称：FUN_00038d70
 // 地址：0x38d70
 // 组件：libavformat.so.56.15.102

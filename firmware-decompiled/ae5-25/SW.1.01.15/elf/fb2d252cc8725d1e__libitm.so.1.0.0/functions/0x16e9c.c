@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 _ITM_addUserUndoAction：设置、写入或发送数据；调用 coprocessor_movefromRt、FUN_00016ee4，根据条件分支处理，读写参数对象字段。
 // 名称：_ITM_addUserUndoAction
 // 地址：0x16e9c
 // 组件：libitm.so.1.0.0

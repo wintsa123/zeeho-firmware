@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、__xmlSimpleError 的调用。
+// 功能：实现 xmlBufNodeDump：输出日志或调试信息；调用 xmlInitParser、__xmlSimpleError、xmlBufUse、xmlBufGetAllocationScheme、xmlBufSetAllocationScheme，使用字符串 "creating buffer"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlBufNodeDump
 // 地址：0xc196c
 // 组件：libxml2.so.2.9.4

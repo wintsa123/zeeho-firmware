@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sqlite3_snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000355e4、FUN_00024128、strlen、FUN_0001dae8、FUN_0002e494，使用字符串 "AUTOINCREMENT not allowed on WITHOUT ROWID ta…"，并访问全局量 DAT_0009a104，根据条件分支处理。
 // 名称：FUN_000706fc
 // 地址：0x706fc
 // 组件：libsqlite3.so.0.8.6

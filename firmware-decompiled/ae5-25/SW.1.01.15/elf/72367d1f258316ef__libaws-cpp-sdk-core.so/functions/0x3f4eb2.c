@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回哈希节点内键值对的 const 地址：_Hash_node_value_base::_M_valptr 计算 aligned_buffer 的 value 指针。
 // 名称：_M_valptr
 // 地址：0x3f4eb2
 // 组件：libaws-cpp-sdk-core.so

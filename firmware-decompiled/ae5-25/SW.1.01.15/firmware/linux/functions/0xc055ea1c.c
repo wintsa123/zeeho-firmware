@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 con_free_unimap 的调用。
+// 功能：将源控制台 unimap 复制给目标控制台：先释放目标旧表，再按引用共享源 unimap 描述。
 // 名称：con_copy_unimap
 // 地址：0xc055ea1c
 // 组件：Linux

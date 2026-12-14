@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_rf_reg、odm_get_rf_reg 的调用。
+// 功能：实现 _txgapk_clear_gain_table_8733b：清理、释放相关资源或注销对象；调用 odm_set_rf_reg、odm_get_rf_reg、printk，使用字符串 "%s%sRTW: [RF] [TXGAPK][Track] idx=0x%2x, ori …"，根据条件分支处理，包含循环遍历。
 // 名称：_txgapk_clear_gain_table_8733b
 // 地址：0x10bf74
 // 组件：8733bs.ko

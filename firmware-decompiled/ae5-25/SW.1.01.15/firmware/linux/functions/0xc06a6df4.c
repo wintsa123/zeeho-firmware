@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rt6_fill_node_constprop_0 的调用。
+// 功能：FIB6 遍历回调用 rt6_fill_node 将一条路由写入 netlink 响应，缓冲不足时标记继续。
 // 名称：rt6_dump_route
 // 地址：0xc06a6df4
 // 组件：Linux

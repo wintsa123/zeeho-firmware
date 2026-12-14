@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 CreateImageProvider：初始化、分配或创建对象并建立所需关联；调用 DirectFB::ICore_Real::CreateImageProvider、direct_calloc、direct_messages_warn、IDirectFBDataBuffer_Client_Construct、ImageProviderDispatch_Create，使用字符串 "CreateImageProvider"，根据条件分支处理，读写参数对象字段。
 // 名称：CreateImageProvider
 // 地址：0x38268
 // 组件：libdirectfb-1.6.so.0.3.0

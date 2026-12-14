@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、pthread_once 的调用。
+// 功能：随机数生成：通过 pthread_once 初始化全局 DRBG 状态池；主要调用 pthread_once、pthread_setspecific；返回计算结果或状态码。
 // 名称：FUN_004f93b0
 // 地址：0x4f93b0
 // 组件：libaws-cpp-sdk-core.so

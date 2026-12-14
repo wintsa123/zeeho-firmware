@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetTextControl::textCursor、QTextCursor::charFormat 的调用。
+// 功能：实现 fontItalic：处理相关业务逻辑；调用 QTextEdit::fontItalic、QWidgetTextControl::textCursor、QTextCursor::charFormat、QTextFormat::boolProperty、QTextFormat::~QTextFormat，返回处理结果。
 // 名称：fontItalic
 // 地址：0x418fcb30
 // 组件：libQt5Widgets.so.5.3.2

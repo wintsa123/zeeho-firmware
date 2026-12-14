@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_probe_get_devno、blkid_devno_to_wholedisk 的调用。
+// 功能：实现 blkid_probe_get_wholedisk_devno：查询、读取或获取所需数据；调用 blkid_probe_get_devno、blkid_devno_to_wholedisk，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：blkid_probe_get_wholedisk_devno
 // 地址：0x1a854
 // 组件：libblkid.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_malloc0、dbus_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbus_malloc0、FUN_4202d4dc、FUN_4202d6d0、FUN_4201d2c8、FUN_4201d2f0，使用字符串 "org_freedesktop_general"，根据条件分支处理，返回处理结果。
 // 名称：FUN_4201693c
 // 地址：0x4201693c
 // 组件：libdbus-1.so.3.8.12

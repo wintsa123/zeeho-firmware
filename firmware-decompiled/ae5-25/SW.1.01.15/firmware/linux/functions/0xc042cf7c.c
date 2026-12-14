@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、apply_wqattrs_prepare 的调用。
+// 功能：持锁应用工作队列属性：先 prepare 新属性，再 commit 挂入，失败时 cleanup 释放临时对象并返回错误码，同时检查队列是否处于不可更改状态。
 // 名称：apply_workqueue_attrs_locked
 // 地址：0xc042cf7c
 // 组件：Linux

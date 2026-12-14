@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_clean_up 的调用。
+// 功能：清理 URI：内部字节缓冲非空时调用 aws_byte_buf_clean_up，随后把 100 字节 URI 结构清零
 // 名称：aws_uri_clean_up
 // 地址：0x571118
 // 组件：libaws-cpp-sdk-core.so

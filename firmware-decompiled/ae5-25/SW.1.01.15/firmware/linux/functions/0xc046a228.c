@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_start_plug、write_cache_pages 的调用。
+// 功能：通用地址空间写回：对拥有 writepages 回调的 mapping 启动 blk plug 后经 write_cache_pages 写脏页。
 // 名称：generic_writepages
 // 地址：0xc046a228
 // 组件：Linux

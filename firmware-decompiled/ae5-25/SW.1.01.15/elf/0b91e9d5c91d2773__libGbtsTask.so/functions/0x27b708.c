@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_find、att_conn_rm 的调用。
+// 功能：实现 att_unregister_req：清理、释放相关资源或注销对象；调用 block、att_conn_find、att_conn_rm、att_attr_remove、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：att_unregister_req
 // 地址：0x27b708
 // 组件：libGbtsTask.so

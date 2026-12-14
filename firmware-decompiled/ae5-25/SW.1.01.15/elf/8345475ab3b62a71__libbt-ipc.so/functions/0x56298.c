@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：释放 HCI 连接记录：如连接句柄为0xff则发出 ACL 连接变化事件，取消关联消息并移除链表节点。
 // 名称：FUN_00056298
 // 地址：0x56298
 // 组件：libbt-ipc.so

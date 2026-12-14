@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_image_check_size 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、av_image_check_size、FUN_00223db8、SBORROW4、FUN_00267380，使用字符串 "Invalid slice count: %d. "，并访问全局量 LAB_002f878a，根据条件分支处理。
 // 名称：FUN_002f8744
 // 地址：0x2f8744
 // 组件：libavcodec.so.56.13.100

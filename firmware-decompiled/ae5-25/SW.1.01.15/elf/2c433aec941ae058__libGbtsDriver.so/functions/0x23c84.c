@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 freecmd：处理相关业务逻辑；调用 free，根据条件分支处理。
 // 名称：freecmd
 // 地址：0x23c84
 // 组件：libGbtsDriver.so

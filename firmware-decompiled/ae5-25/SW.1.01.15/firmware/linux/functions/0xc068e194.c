@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：按协议/地址族刷新 SA 表：遍历哈希桶删除匹配状态并上报 KM。
 // 名称：xfrm_state_flush
 // 地址：0xc068e194
 // 组件：Linux

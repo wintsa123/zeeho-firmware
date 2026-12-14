@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_init_packet、avio_skip 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_init_packet、avio_skip、avio_rl32、avio_rb32、avio_seek，使用字符串 "title"，并访问全局量 LAB_000a7808，根据条件分支处理。
 // 名称：FUN_000a765c
 // 地址：0xa765c
 // 组件：libavformat.so.56.15.102

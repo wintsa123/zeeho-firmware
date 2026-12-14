@@ -9,7 +9,7 @@
     "external": 62,
     "entries": 454,
     "functions": 392,
-    "unconfirmed": 84,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1958,9 +1958,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::HaltingState::processMessage",
       "relative_path": "functions/0x18a96.c",
-      "sha256": "25aaccb2473995b9224323f1a816caabe4c6751df36b0e7ef74e436ea208ba3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5434dd69cedc519dbfd272f3de0d85618a6981f4fa1a63f330efe7d0071fd96f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::HaltingState::processMessage；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x18aa4",
@@ -2038,9 +2039,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18ada.c",
-      "sha256": "8cb20d16422ae7a343c4d00078496dcfdf4416970df7044b02f27f2dd56b06a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd78fee6098f7e2ebaae2e81c139fbf2593738cf05aaefd69c3813272ec4d92e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::atomic::add；根据条件分支处理"
     },
     {
       "address": "0x18ae4",
@@ -2048,9 +2050,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18ae4.c",
-      "sha256": "d017eae6dc51624e6cb0e2b2ac12c499765d9256b06f2125f02ac7ae6a22f75d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f357c419749e951f5101ad61f6c1a44a84ebb5839f1e003a96fe4057e36e8e46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::atomic::add、operator_delete；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18b16",
@@ -2058,9 +2061,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18b16.c",
-      "sha256": "648556f086b52aa85087d92ba11ed39d9cd70652e3ba2bf663a8c9459a95b33d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c2e9426d9c20f629a5601130e30411826cd316b1dba2c89be813a0fd18f60c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::atomic::add；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18b22",
@@ -2068,9 +2072,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18b22.c",
-      "sha256": "6b743cfe5ad2dc4fe2f9281602166c8e12fcec343ed0413ad54337f948e2ea86",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a114e3ceb7af519e62ab02a773261b61e3020638f802233674a76a513835dbd9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理"
     },
     {
       "address": "0x18b2a",
@@ -2078,9 +2083,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18b2a.c",
-      "sha256": "1be85bb6565ea8697c042bade47761df103a96bb1b4d3a434b640c0e37480863",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "39ab3b7afc1b51c71a12fa1f5a9007d099ca61c8f7626f126f363c23b645bb13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理"
     },
     {
       "address": "0x18b32",
@@ -2088,9 +2094,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18b32.c",
-      "sha256": "8ba8347ce6dac2f4bbdc4502503ccaaac464d54db3185dffd0dd615c6f979701",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "78dc4c3dd989f5f2084652fe344099e4d29427255f30c928a579861f2165d839",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18b78",
@@ -2099,9 +2106,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::QuittingState::getName[abi:cxx11]",
       "relative_path": "functions/0x18b78.c",
-      "sha256": "c9e60cd32049fdd83d9d5b1b81714de85f5d6f3eb03b67ee7b62478aedc708e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00715635fd134092fa812e76ccf2794660f4160becb2e5cd2e023988b89271ad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::QuittingState::getName_abi_cxx11_、FUN_00018b32；使用字符串 \"QuittingState\"；返回处理结果"
     },
     {
       "address": "0x18b8c",
@@ -2110,9 +2118,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::HaltingState::getName[abi:cxx11]",
       "relative_path": "functions/0x18b8c.c",
-      "sha256": "f1e49d714b066bf2531088e1126cb49e087dd67e745a408b4b4c99f9380599d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f552f8458abef27664b7080f3255a59964ebe468bbe6cd74abd93a729d42fefb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::HaltingState::getName_abi_cxx11_、FUN_00018b32；使用字符串 \"HaltingState\"；返回处理结果"
     },
     {
       "address": "0x18ba0",
@@ -2121,9 +2130,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::reference_count::dec",
       "relative_path": "functions/0x18ba0.c",
-      "sha256": "5ca41a5e2b5284eb4491124d435a21df5544f8c9509aa63e90a688ea8767355f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6770d290ee54969605ac5051518c5ae03486c1530cbdfcd8af9542780febfee9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::reference_count::dec、atomic::add；返回处理结果"
     },
     {
       "address": "0x18bb8",
@@ -2192,9 +2202,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::unhandledMessage",
       "relative_path": "functions/0x18ca8.c",
-      "sha256": "ffc3662d87dc3cb94e73712f04b7a5ec62a08b2e1f38fdc343fafb702e809e14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c268f524975e5ff6de62f4f34e2da5388166d4bad72255298a903091998122d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::unhandledMessage、AutoTrace::AutoTrace、AutoTrace::~AutoTrace；使用字符串 \"StateMachine\"；返回处理结果"
     },
     {
       "address": "0x18cd0",
@@ -2203,9 +2214,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::haltedProcessMessage",
       "relative_path": "functions/0x18cd0.c",
-      "sha256": "a7ee231c24e555acfcf85d55b409082378ad4f8362199f26286844c65e1ccfea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "185264d0c580406fd61a127f106b4ec9ccd3f489c14190f5a6c53627259ed201",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::haltedProcessMessage、AutoTrace::AutoTrace、AutoTrace::~AutoTrace；使用字符串 \"StateMachine\"；返回处理结果"
     },
     {
       "address": "0x18cf8",
@@ -2224,9 +2236,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::invokeEnterMethods",
       "relative_path": "functions/0x18d18.c",
-      "sha256": "6c5d90ecbade0e4145a2f2b366e1eaa96105887167199168dc86ad20f48aecaa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f75c3d0c8a59d7c729e103056fa41d26c11d6cbeb910487cef65af6b63d8ce8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::invokeEnterMethods、AutoTrace::AutoTrace、AutoTrace::~AutoTrace；使用字符串 \"SmHandler\"；包含循环遍历"
     },
     {
       "address": "0x18d80",
@@ -2235,9 +2248,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::obtainMessage",
       "relative_path": "functions/0x18d80.c",
-      "sha256": "2608b1701eb6a22fa1e89967882e17792d0445cfb2e4b05059e862065c22452e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52f1719cbeb9c222ea19408682109a2f35b113ec7edd547f4f26ef91a148c16c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::obtainMessage、__dynamic_cast、Handler::obtainMessage、__assert_fail；使用字符串 \"smHandler!=NULL\"；根据条件分支处理"
     },
     {
       "address": "0x18de4",
@@ -2316,9 +2330,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::getCurrentState",
       "relative_path": "functions/0x19078.c",
-      "sha256": "89a91abe2d01b6ea67d15345c0acb4ae09a2d7cc80ba8e4bcc61d565d2a437c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e1ce07f14a1b7c0f2dd11372142ccbac937c36a05c2f6a1f5531a3468231fbc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::getCurrentState、AutoTrace::AutoTrace、shared_ptr、AutoTrace::~AutoTrace；使用字符串 \"SmHandler\"；返回处理结果"
     },
     {
       "address": "0x190c8",
@@ -2327,9 +2342,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::getCurrentState",
       "relative_path": "functions/0x190c8.c",
-      "sha256": "8f62e51b63b0dda697f95e1dbae770b3114cfbc03cab7b737710ab8bc78abdc1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "733c51360ab36b83da43f9e3df4055bba84de7a04c5a646fa5971b5a7f5d31e0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::getCurrentState、AutoTrace::AutoTrace、__dynamic_cast、SmHandler::getCurrentState、AutoTrace::~AutoTrace；使用字符串 \"StateMachine\"；并访问全局量 LAB_00019112"
     },
     {
       "address": "0x1913c",
@@ -2358,9 +2374,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::base>::putRef",
       "relative_path": "functions/0x19170.c",
-      "sha256": "7f1f77b91fd2b4315e2b23cb48f257cd64da131a497525aceb9e9ca30f214bbe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32c6aaffe6f441f6b3ab30fce6d518ae4149e52d90b858f64ace517011ffd995",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 reference_count::dec、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x191a6",
@@ -2369,9 +2386,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::weak_ptr<HierarchicalStateMachine::base>::promote",
       "relative_path": "functions/0x191a6.c",
-      "sha256": "45ede9c35a849925a339a7d84bb04bc3386c891d89c20ff450cb106569e1efde",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2dd407bc4c228df13c17957c1672538e7eb431b45cb6d5eef8600ce6ff111c23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atomic::add；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x191d8",
@@ -2400,9 +2418,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>::putRef",
       "relative_path": "functions/0x19264.c",
-      "sha256": "a0fd36a7c78ff5f9e447ea2e5cfe530fc286bae658cde55baae9db0a98508736",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17246bfbe13f8a507a4492e7a2d85841648cff3457c9a8b96b336e36deafeafc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 reference_count::dec、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1929a",
@@ -2421,9 +2440,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::LogRec::update",
       "relative_path": "functions/0x192b4.c",
-      "sha256": "cf98c7dcce73486e8ca7187170b03dbd45f68cb80e8c7f59ace8adec4b580287",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9382b173fbce8cc3b9675a2e3517cc27d7788bc15b61d8c95ce63c3e4bd0e459",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::LogRec::update、std::__cxx11::string::_M_assign；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x192f8",
@@ -2432,9 +2452,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::transitionTo",
       "relative_path": "functions/0x192f8.c",
-      "sha256": "b5d0643b6cda3f09fec577ef01762584b14d1b984415b816fc2f517203785852",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37d3860ba8a0a66e7423ce168baa17ea3285b0ea657330ac0f72a9642f737be2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::transitionTo、AutoTrace::AutoTrace、AutoTrace::~AutoTrace；使用字符串 \"SmHandler\"；返回处理结果"
     },
     {
       "address": "0x19338",
@@ -2443,9 +2464,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::transitionTo",
       "relative_path": "functions/0x19338.c",
-      "sha256": "62a6b921756898319e7650307e47dd46c032f29521541379500a0753cce94962",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13fdaf57db083c0720bb29d208507bfa09e8d2fe9645c9ecfab8ab4f7ed970d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::transitionTo、AutoTrace::AutoTrace、__dynamic_cast、SmHandler::transitionTo、AutoTrace::~AutoTrace；使用字符串 \"StateMachine\"；根据条件分支处理"
     },
     {
       "address": "0x193a4",
@@ -2464,9 +2486,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::transitionToHaltingState",
       "relative_path": "functions/0x1943c.c",
-      "sha256": "91421863e90df2b9efa750504b151b18638b4bb22d50ac85e086bd1c81a0fa1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d3303e832a047aa0918106af88d4c1b54e9f8bb1e33cf3b284d12b35e23b399",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::transitionToHaltingState、AutoTrace::AutoTrace、__dynamic_cast、AutoTrace::~AutoTrace；使用字符串 \"StateMachine\"；根据条件分支处理"
     },
     {
       "address": "0x194d0",
@@ -2515,9 +2538,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::invokeExitMethods",
       "relative_path": "functions/0x19598.c",
-      "sha256": "e84264921d8fb9272e9b7ca0213f85b3719f9489eb5181a501c6eded21270242",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d985bd3d44468545408037a02eb4319528556ab3eb91f6f7d03ffd540bb0c706",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::invokeExitMethods、AutoTrace::AutoTrace、__assert_fail、shared_ptr、putRef；使用字符串 \"SmHandler\"；根据条件分支处理"
     },
     {
       "address": "0x1965c",
@@ -2556,9 +2580,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler>::putRef",
       "relative_path": "functions/0x19824.c",
-      "sha256": "91d15faf0a270438b7ad1b278817053f8ef65158cabf1739955d0331a30ddf76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6686a8d5bd88e6e445d549808e5476afcb6dd23809503a5a8843f96897a03883",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 reference_count::dec、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1985a",
@@ -2567,9 +2592,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>::putRef",
       "relative_path": "functions/0x1985a.c",
-      "sha256": "91420ef281cb9b1dc632b06082e23236ba272798b03ac5564111d78d5ca252b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5e30334a341c23737105da98fbd4c51bfef9b50352fbd99084e173f228204a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 reference_count::dec、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x198a0",
@@ -2598,9 +2624,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::moveTempStateStackToStateStack",
       "relative_path": "functions/0x198d0.c",
-      "sha256": "251473e8bd3e8be654bf456577f201d09d7f4d2f81536bef844dab031fe319d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0317897370983b7d897c74ac51701ab7957a6654511de2742ccf610cf06a905b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::moveTempStateStackToStateStack、AutoTrace::AutoTrace、AutoTrace::~AutoTrace；使用字符串 \"SmHandler\"；包含循环遍历"
     },
     {
       "address": "0x19940",
@@ -2609,9 +2636,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::Looper>::putRef",
       "relative_path": "functions/0x19940.c",
-      "sha256": "7dbd749ca7149917d3b44a81b532e463714bdd514eecd0566dd5567ab8e528b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ad7a1cc187de4f1e95eac59094bb99e5fc8dc7c9b3940556d6d43b1e4f919c5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 reference_count::dec、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19976",
@@ -2630,9 +2658,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::processMsg",
       "relative_path": "functions/0x199a0.c",
-      "sha256": "437ee6fecd47aa69f9fd499e78a61e66ca04df1c4a09ad951324b3824fac5fdc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff77030e362331ee7e5f7a416cdf1de4cd9b281ba7d9cc509753707ee402dbc9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::processMsg、AutoTrace::AutoTrace、shared_ptr、promote、putRef；使用字符串 \"SmHandler\"；并访问全局量 LAB_00019a84"
     },
     {
       "address": "0x19ab8",
@@ -2641,9 +2670,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::setupTempStateStackWithStatesToEnter",
       "relative_path": "functions/0x19ab8.c",
-      "sha256": "08025d925f338d086fd151b51ef88f0ff99b7def408b7e62c7b377cce290db37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34c66e23b0f8c010c071a2684e3d05b3e28c10dfcd5ceb0f94accdc9e2ba0177",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::setupTempStateStackWithStatesToEnter、AutoTrace::AutoTrace、find、__assert_fail、end；使用字符串 \"SmHandler\"；并访问全局量 LAB_00019b6a"
     },
     {
       "address": "0x19bac",
@@ -2652,9 +2682,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::setupInitialStateStack",
       "relative_path": "functions/0x19bac.c",
-      "sha256": "fff6d29ec1afc978437dff2a344d378b321c4582c44039c494593fae0c8a1669",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3f6a22893422066f1801da61d2323b3888bca910325934bc206239549e75cfb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::setupInitialStateStack、AutoTrace::AutoTrace、find、__assert_fail、end；使用字符串 \"SmHandler\"；根据条件分支处理"
     },
     {
       "address": "0x19c60",
@@ -2663,9 +2694,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>,std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>,std::_Select1st<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>,std::less<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>>,std::allocator<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>>::_M_insert_unique<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>",
       "relative_path": "functions/0x19c60.c",
-      "sha256": "d7e0b24d2010fd064e79b90f1b7b6561d7f67660fdd760d1c80ff37fb45afa76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7210fae81bc27a92cabd3f1f2a2caec9cb4e6585e7a435f4c4cd0bc456bf146",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo> > >、HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>、std::_Rb_tree_decrement、operator_new、shared_ptr；操作全局量 LAB_00019c9c、LAB_00019caa；根据条件分支处理"
     },
     {
       "address": "0x19d2c",
@@ -2704,9 +2736,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>,std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>,std::_Select1st<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>,std::less<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>>,std::allocator<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>>::_M_erase",
       "relative_path": "functions/0x19fc4.c",
-      "sha256": "aeadf40bd5d2056cfd403619ea3ac7f976122bcf5682e458270a7692b08e5c5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54c56710f8fef26c661d1b9038496fc31ba11f045fa0b97d2c90c7ef2bbf8a20",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pair、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x19fea",
@@ -2715,9 +2748,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::LogRec*>",
       "relative_path": "functions/0x19fea.c",
-      "sha256": "cb22b895d42b248dec3936d0c0076a252c2b2cd9bf1884b1b2679955741ea698",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc58fc46c027d160a99a3932aa6a87586221de4899b1431b9f0742caa3a5c2e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::LogRec*>、HierarchicalStateMachine::LogRec::~LogRec；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1a000",
@@ -2766,9 +2800,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<std::__cxx11::string*>",
       "relative_path": "functions/0x1a194.c",
-      "sha256": "30547c155f1e85c64605f2b13f4249608d649048446ce2552ed5cc1f6d6a654f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "baadde5d07fd5095363805fbc9ef60cef10ad39fa806d3f7fce0863414346f8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy_aux<false>::__destroy<std::__cxx11::string*>、std::__cxx11::string::_M_dispose；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1a1aa",
@@ -2847,9 +2882,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::quit",
       "relative_path": "functions/0x1a4c8.c",
-      "sha256": "881ddc62cb11eb876f937d007cc3a2ab8e0901968988efa702fce2c85d64cd2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56440cfcf72414c4d501a091231e1bad5edadfb82a287e4c73e17daaccd88de5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::quit、AutoTrace::AutoTrace、FUN_00018b16、Handler::obtainMessage、Handler::sendMessage；使用字符串 \"SmHandler\"；返回处理结果"
     },
     {
       "address": "0x1a540",
@@ -2858,9 +2894,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::quit",
       "relative_path": "functions/0x1a540.c",
-      "sha256": "21a739829e903ce4484b9aa28b3a2a3389d1ec74f15c81add449f6f13d14fbcf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "88ea9640ef203f1a5259326d5f0803be91ce5bd447d6635cfb1c94d3b868f5ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::quit、AutoTrace::AutoTrace、__dynamic_cast、SmHandler::quit、AutoTrace::~AutoTrace；使用字符串 \"StateMachine\"；根据条件分支处理"
     },
     {
       "address": "0x1a5a8",
@@ -2869,9 +2906,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::quitNow",
       "relative_path": "functions/0x1a5a8.c",
-      "sha256": "5c9b2c3b466fe3e9cf525b4cb99ce9dea7d6ffa77f36237f1fc27072d14aad0a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e45d27c375acd25418ef8070ac046bbb15be6ff3d15c63fbcf30f4982f629404",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::quitNow、AutoTrace::AutoTrace、FUN_00018b16、Handler::obtainMessage、Handler::sendMessageAtFrontOfQueue；使用字符串 \"SmHandler\"；返回处理结果"
     },
     {
       "address": "0x1a620",
@@ -2880,9 +2918,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::quitNow",
       "relative_path": "functions/0x1a620.c",
-      "sha256": "89fd858d35b4eebc7ffb0301e25584bf4e3fe84d8bca743e8967961c47fb1417",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8c2f749b456a90f96aa98c5721443f02a4f55550ddcd7487a3b212debdc37b68",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::quitNow、AutoTrace::AutoTrace、__dynamic_cast、SmHandler::quitNow、AutoTrace::~AutoTrace；使用字符串 \"StateMachine\"；根据条件分支处理"
     },
     {
       "address": "0x1a688",
@@ -2891,9 +2930,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>",
       "relative_path": "functions/0x1a688.c",
-      "sha256": "91ba4dc5d495febc74875533e24cddee8ea616da18c060abb698f2afe97366c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec3f8a5893a8381489215a9e9aec5441d47a420c422bb12ea898608f3e291555",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<std::__cxx11::string > > >, std::__cxx11::string*>、std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>、std::__cxx11::string::string；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1a6c0",
@@ -2922,9 +2962,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>",
       "relative_path": "functions/0x1a890.c",
-      "sha256": "a336914a90310b80936834d62f26a433fa8db10284a5678bb8514b4c4de9ec37",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3236cee2db0dd17d9379ac5dd217f2645285b9d7a337f5976559489b9dec3920",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>、putRef；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1a8a6",
@@ -2953,9 +2994,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::Message*>",
       "relative_path": "functions/0x1a8d4.c",
-      "sha256": "6349644f4672d032ff82c0c33ae86b508e7f22db3fefc41808344a4981ae85c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40f83098fe258a7d1a36c2e64c550ee78f45c1e2ed06ade3dad49e69573a9ad3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::Message*>、HierarchicalStateMachine::Message::~Message；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1a8ea",
@@ -2974,9 +3016,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::cleanupAfterQuitting",
       "relative_path": "functions/0x1a900.c",
-      "sha256": "aaef383e66ee1f4bde54e4c34fb74a35df3cff6a207a4562a654184142b8e8b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0929b70bae783b09612553d4a465a06e7b78f217607f1b47ef7318b5753f672c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::cleanupAfterQuitting、AutoTrace::AutoTrace、atomic::add、Looper::requestStop、clear；使用字符串 \"SmHandler\"；根据条件分支处理"
     },
     {
       "address": "0x1a9cc",
@@ -3045,9 +3088,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<HierarchicalStateMachine::LogRec_const*,HierarchicalStateMachine::LogRec*>",
       "relative_path": "functions/0x1adf8.c",
-      "sha256": "71980c731d1059de75ddacf904442a8ec592a4aa92b4d664a4949c1bf5343c05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19798653a450da76a2ae05dad07f0b504fdeac1232614e3e75f75be1b3c10b61",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::LogRec::LogRec；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1ae30",
@@ -3066,9 +3110,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::LogRecords::add",
       "relative_path": "functions/0x1af08.c",
-      "sha256": "23da00ef9b2b3473e4ba49e4632e955a74dd8b4a61af9ded295566ce8c61b51f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2832d9c6cea469ab8edaa51a9aec8fb58b56eb88e5582f98d81105381187d5fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::LogRecords::add、LogRec::LogRec、_M_realloc_insert<HierarchicalStateMachine::LogRec_const&>、std::__cxx11::string::_M_assign、LogRec::~LogRec；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1afe0",
@@ -3087,9 +3132,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::performTransitions",
       "relative_path": "functions/0x1b0cc.c",
-      "sha256": "971bb06087db69cdc2194f23487bdef4f7629effb2c5eeba1092abfd02b8d438",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c389464b9185fae968d8126c9558aa8f0ad2a63c5abf9f387ff1ccd0906b7b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::performTransitions、AutoTrace::AutoTrace、shared_ptr、promote、putRef；使用字符串 \"SmHandler\"；根据条件分支处理"
     },
     {
       "address": "0x1b2bc",
@@ -3108,9 +3154,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>const*,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>",
       "relative_path": "functions/0x1b3f8.c",
-      "sha256": "6214082288516371aa7dcc5f1c7f87f9d37b9738ad93c14657fa6fd7c0660134",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cfae91a2bc20fd98a417a579fb376492f9838423f39703b4ee6ab19d34642c9b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>*>、shared_ptr；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1b430",
@@ -3139,9 +3186,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::SmHandler::completeConstruction",
       "relative_path": "functions/0x1b52c.c",
-      "sha256": "ea7dcae1e4680e612879462c571e2fac5473030e348f21206ccb5c3708006209",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "594a491e8c75790048c499a7f1641d91f1213538065149f417fb80e4f6f3e9d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::SmHandler::completeConstruction、AutoTrace::AutoTrace、std::_Rb_tree_increment、operator_new、shared_ptr；使用字符串 \"SmHandler\"；并访问全局量 LAB_0001b5a2"
     },
     {
       "address": "0x1b6ac",
@@ -3150,9 +3198,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::start",
       "relative_path": "functions/0x1b6ac.c",
-      "sha256": "894e85d69f4401df7a6678eba25bf0d0ca5b2460d06dbdc67ed413c753c54cdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab6bbbffce2520e8397c788764bc8689e288475b66628e34dca98a32643fc41d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::start、AutoTrace::AutoTrace、__dynamic_cast、SmHandler::completeConstruction、AutoTrace::~AutoTrace；使用字符串 \"StateMachine\"；根据条件分支处理"
     },
     {
       "address": "0x1b714",
@@ -3161,9 +3210,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<HierarchicalStateMachine::Message_const*,HierarchicalStateMachine::Message*>",
       "relative_path": "functions/0x1b714.c",
-      "sha256": "954bc3a54c94175894761ca3d57152d117cbd967feb9862f2ab5cd36fa71008a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a4bd5edcc99f3b342236b842efdb310e68a6369b02df8076b7e2f21a63d9bfa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Message::Message；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1b74c",
@@ -3182,9 +3232,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::StateMachine::deferMessage",
       "relative_path": "functions/0x1b82c.c",
-      "sha256": "8414e5a0b247b87af08f14471748035715130082b11cbf6823386a50334d55f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82268db75933d1c9500b056ba7b69b12613e31dca9cabc9ff88f3fff367de0fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::StateMachine::deferMessage、AutoTrace::AutoTrace、__dynamic_cast、_M_realloc_insert<HierarchicalStateMachine::Message_const&>、Message::Message；使用字符串 \"StateMachine\"；根据条件分支处理"
     },
     {
       "address": "0x1b8e0",
@@ -3193,9 +3244,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::atomic::add",
       "relative_path": "functions/0x1b8e0.c",
-      "sha256": "7d24ca12b79a47eaac96efeaad3f1a167c726992f0cae9f19eebf674bc3f7701",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df2f03d2f42d803595f6c6670f4d4f03903ab327c47f31724ccd0dbd8f13823f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::atomic::add、ExclusiveAccess、hasExclusiveAccess；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1b8f6",
@@ -3204,9 +3256,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::atomic::add",
       "relative_path": "functions/0x1b8f6.c",
-      "sha256": "8793608b0b4b9cb22cedca5b2ad7650cba0038ab5085fff350229efdeee3d256",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ae06f239a8344940084abeb81405d598455ddea7a7a84bb0468a0683dfa6131",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::atomic::add、ExclusiveAccess、hasExclusiveAccess；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1b920",
@@ -3214,9 +3267,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b920.c",
-      "sha256": "981f264869983afcb92262aba190d2813af8d244c3ed64d950792512e994d1cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2fa1db9aa5701e18d02f06a2e02d6475ed008457712a8e7fb834102056f5436d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::atomic::add、operator_delete；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1b952",
@@ -3224,9 +3278,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b952.c",
-      "sha256": "031c8be1cf07b7444d3fc08e923c98117baeae99c12c352075556e117eb4e5b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d57d08e721644a0b614f0b700f21b20b8e24097b57aaa5a5af9b91d3131893d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::atomic::add；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1b960",
@@ -3245,9 +3300,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Handler::obtainMessage",
       "relative_path": "functions/0x1b9b0.c",
-      "sha256": "f37833509e30c45fa061171b24ee27899514cb222dca77e25854f9df432ac597",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "075e332c422972d152d660708f3384fd85acb3c29630d461ea45fe7fb90cf2f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Handler::obtainMessage、Message::Message、FUN_0001b952、Message::setTarget、FUN_0001b920；返回处理结果"
     },
     {
       "address": "0x1b9f2",
@@ -3256,9 +3312,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Handler::obtainMessage",
       "relative_path": "functions/0x1b9f2.c",
-      "sha256": "0275ca7da508b631ad509736ae759a12ba05fd8100a3983029ef9150cf38cda8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46e879dffb7ee29189c5039d3ee46d18a7d2ee08bf9585529bf3f1eeb9cdce43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Handler::obtainMessage、Message::Message、FUN_0001b952、Message::setTarget、FUN_0001b920；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1ba34",
@@ -3287,9 +3344,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::weak_ptr<HierarchicalStateMachine::Looper>::promote",
       "relative_path": "functions/0x1ba78.c",
-      "sha256": "476db3eac3d5fb7425cf35e1b9592c8364f5194ec36696213855ffeb331ed737",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e0749f18f0196c054bf347be92c5ac0f3753aed0b531d9df0db057fd18f9256c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atomic::add；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1baa8",
@@ -3347,9 +3405,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1bc34.c",
-      "sha256": "055380de8ee06550b1bab1864a2e966a0710aadbe23610e35bb320b48e5d8735",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "074b15a1c1bfe0523b70093bfeb559c6532b843bef54e071fd778e1681928c1a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::atomic::add、operator_delete；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1bc70",
@@ -3357,9 +3416,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1bc70.c",
-      "sha256": "00b966de5fb6a88232f5ecaaefa78ce3005d3faba2116f43b3ee5572f709da27",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab2c7e29fce33a645e4d805252cc5b7c4fa67c83a7e247275d74ba25fe8af80f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::AutoTrace::AutoTrace、HierarchicalStateMachine::AutoTrace::~AutoTrace；使用字符串 \"LooperThread\"；读写参数对象字段"
     },
     {
       "address": "0x1bca0",
@@ -3368,9 +3428,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Looper::GetNowUs",
       "relative_path": "functions/0x1bca0.c",
-      "sha256": "8241bd92c79e0a50bbf99ab366e1c4253c236e0d99be126d04a0aa857dbcbc51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91c640ae620633fd25ca552add5704c5f9d1f4a83622801eaedaa84e827fa373",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Looper::GetNowUs、gettimeofday；返回处理结果"
     },
     {
       "address": "0x1bcc4",
@@ -3389,9 +3450,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Looper::start",
       "relative_path": "functions/0x1bd04.c",
-      "sha256": "0bcc7028473a33cff085498d27da01e1c9e19ca1d52aecacf74b260ea125d918",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "74a079d7616b1bb027c4e033ccbcc51e26b654ba11a4a68b558ca243f5c33352",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Looper::start、AutoTrace::AutoTrace、Autolock::Autolock、Thread::start、Autolock::~Autolock；使用字符串 \"Looper\"；根据条件分支处理"
     },
     {
       "address": "0x1bd5c",
@@ -3400,9 +3462,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Looper::stop",
       "relative_path": "functions/0x1bd5c.c",
-      "sha256": "452b2aa4e71261261977832c3b7cf8f9c4da6ca95151890498c02d20f820102d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13234763531f87b8d622f4a58f4193d5b09ba7bdcf4e8474d5be9c22cc0e40f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Looper::stop、AutoTrace::AutoTrace、FUN_0001bc70、pthread_cond_signal、Thread::join；使用字符串 \"Looper\"；根据条件分支处理"
     },
     {
       "address": "0x1bddc",
@@ -3411,9 +3474,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Looper::requestStop",
       "relative_path": "functions/0x1bddc.c",
-      "sha256": "7354daff4740edd9e59e52bbc0b869bb7f23697a0c0f0659ff4bc173fbe7f721",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bcd9ff96d0e355fee9f8bd8adf4a6611b437b21495382134689283d5f631ac10",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Looper::requestStop、AutoTrace::AutoTrace、FUN_0001bc70、AutoTrace::~AutoTrace；使用字符串 \"Looper\"；根据条件分支处理"
     },
     {
       "address": "0x1be1c",
@@ -3432,9 +3496,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::Looper::LooperThread>::putRef",
       "relative_path": "functions/0x1be3e.c",
-      "sha256": "4551cb1187b3639a5ad7a3cf33f266efbc7bb3954ddb21cce18f38d44ca1996c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14e5280c889ea3881bed0b88745fc2a05e3c11b8526fa8eb3d2faa28a74d4d90",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atomic::add、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1be7e",
@@ -3443,9 +3508,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__cxx11::_List_base<HierarchicalStateMachine::Looper::Event,std::allocator<HierarchicalStateMachine::Looper::Event>>::_M_clear",
       "relative_path": "functions/0x1be7e.c",
-      "sha256": "ed8829e9a1fe033e8fd02879134a9d430b31e18bd6f510fb0e9861240ea8df27",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d63fc310f8e729650946a7fe48eeb21dcdbbc73275a6ff25cb1b15b7d66c7f2f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Message::~Message、operator_delete；包含循环遍历"
     },
     {
       "address": "0x1bea0",
@@ -3494,9 +3560,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Looper::loop",
       "relative_path": "functions/0x1c0b8.c",
-      "sha256": "a4ffd9e4ab10fc8c80dc937cd8324277b40f959f9b996adfa1676f14214dd14c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a32b4ef2722c29b849e7b24cb19de1892677a6d634aa1ce8e087048922fc880",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Looper::loop、AutoTrace::AutoTrace、Message::Message、Autolock::Autolock、__android_log_print；使用字符串 \"Looper\"；并访问全局量 DAT_0001d71c"
     },
     {
       "address": "0x1c2ec",
@@ -3505,9 +3572,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Looper::LooperThread::run",
       "relative_path": "functions/0x1c2ec.c",
-      "sha256": "380b1058c80e58600f019244a126e95d14ff8c56123f138d4770f4809b0ffee4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b631ae4e559bdb226c44897e377d6d53293adf4122afaf5fa02491eefc0fb111",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Looper::LooperThread::run、AutoTrace::AutoTrace、loop、AutoTrace::~AutoTrace；使用字符串 \"LooperThread\"；根据条件分支处理"
     },
     {
       "address": "0x1c334",
@@ -3526,9 +3594,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Looper::post",
       "relative_path": "functions/0x1c42c.c",
-      "sha256": "0dbd0a634541f877377a42c243f289fda769d4ebd17547e96893601b329a327b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "88b6170427e904033d93fec526b79010f07d947e0a694e31092969f282e75dfb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Looper::post、AutoTrace::AutoTrace、Autolock::Autolock、Message::Message、GetNowUs；使用字符串 \"Looper\"；根据条件分支处理"
     },
     {
       "address": "0x1c4fc",
@@ -3537,9 +3606,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Looper::postAtFrontOfQueue",
       "relative_path": "functions/0x1c4fc.c",
-      "sha256": "048e1a3acae8baf3d75ef5933b95b8666deb77e9b88cad0256739155817fc5b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b61f021d3673a9724697a7453abddf49da8cdef978e7c4f7f65c09f8e8c2303",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Looper::postAtFrontOfQueue、AutoTrace::AutoTrace、Autolock::Autolock、Message::Message、GetNowUs；使用字符串 \"Looper\"；根据条件分支处理"
     },
     {
       "address": "0x1c5b4",
@@ -3547,9 +3617,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c5b4.c",
-      "sha256": "11e6a1c3d7898ef7c00054982980e4b9d7307967d9c6ad1f26761a20a7359d16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3eaad8db0b1f97f75e7dd4256ce56c0241482d0007c642cc0e7cc1045988e590",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::atomic::add、operator_delete；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1c5e6",
@@ -3678,9 +3749,10 @@
       "mode": "Thumb",
       "qualified_name": "Semaphore::down",
       "relative_path": "functions/0x1c76c.c",
-      "sha256": "414c3c8a40bf0b2c394ff647bfb288d76de182ee72a4fed308dee78214ad9894",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b487a100337fab7482a9949ae68dc5ed0d88c0ea3d2081680d22dd2dafbd175f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 Semaphore::down、sem_wait；返回处理结果"
     },
     {
       "address": "0x1c77a",
@@ -3689,9 +3761,10 @@
       "mode": "Thumb",
       "qualified_name": "Semaphore::up",
       "relative_path": "functions/0x1c77a.c",
-      "sha256": "764ba18ce43451f4ea5c4246041f31e0aad4058c1acd87c9f7f97af11fc0bf6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e3af39ff2f696444578e6d79ff62cf1cabab6616fbeabc9bbee81d6549113f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 Semaphore::up、sem_post；返回处理结果"
     },
     {
       "address": "0x1c788",
@@ -3700,9 +3773,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Thread::callback",
       "relative_path": "functions/0x1c788.c",
-      "sha256": "4e4bda9f088183b2668d19d84e74829a356fc06707f6597dbb179c71e12cda85",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b1df3cd18c8faa78a1036d426d53111ca49626d109c72e58fa2bca3f8d3febe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Thread::callback；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1c794",
@@ -3741,9 +3815,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::Thread::join",
       "relative_path": "functions/0x1c810.c",
-      "sha256": "28a070d7d9d198144863c60192a321ca688337340b9e27ce4f6be14526c9f1ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b66539f34319c0224ce146f5e2c744bb89ba9b0fadbf45782fe9ffa61993fd78",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::Thread::join、pthread_join；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1c82e",
@@ -3812,9 +3887,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::WorkQueueImpl::shutdown",
       "relative_path": "functions/0x1c888.c",
-      "sha256": "42ebe14ec2f7b31fbe0a1ce75565b81e0992fa00d30f6024d40a927d411036e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "369f1205d79d415547de68d0cf79709ee36fdbb3c2f20b21ee986b10a771e31a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::WorkQueueImpl::shutdown、Semaphore::up、Thread::join、operator_delete__；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1c8f4",
@@ -3823,9 +3899,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::WorkQueue::start",
       "relative_path": "functions/0x1c8f4.c",
-      "sha256": "eb35b44d7f88eaa0a189d75d6ef88419d1bdfb63946de6d077cbfd9c09dff3dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed4aef1dac0a59c91fb64fe584379e98f6a2f766e1e83146f3444102f2245c77",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::WorkQueue::start、operator_new__、Thread::start；操作全局量 PTR__WorkQueueThread_0002eed4；根据条件分支处理"
     },
     {
       "address": "0x1c96c",
@@ -3866,9 +3943,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>::putRef",
       "relative_path": "functions/0x1c9d0.c",
-      "sha256": "a971e1be115226ccccdc0a0bd9ba0d85684e7ff87b42be1f4fec469b3a15e913",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18da3a564ddd0153481807f25807108a506889980ceae0a3ba63460ea5db58a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atomic::add、operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1ca10",
@@ -3897,9 +3975,10 @@
       "mode": "Thumb",
       "qualified_name": "std::operator-",
       "relative_path": "functions/0x1cab8.c",
-      "sha256": "823cda3ef6666a8157daa8eb4e1248a821846206431fdad9c06157a4eefddbdb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20334c39b7a9e4566dacbc0a8198c54cd3cbc3d15e6f9b7109ff3f2d47d1019d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::TEMPNAMEPLACEHOLDERVALUE；读写参数对象字段"
     },
     {
       "address": "0x1cadc",
@@ -3908,9 +3987,10 @@
       "mode": "Thumb",
       "qualified_name": "std::deque<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>,std::allocator<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>>>::_M_push_back_aux<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>const&>",
       "relative_path": "functions/0x1cadc.c",
-      "sha256": "ee1546855edbeebfa064e519531e7888bb76c67a363c5a19b812831797d6fee3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "986be1b7e65a2bf0f27d5739ad5a72e05e3612a1acbdf4ec55135dbb41a9d805",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem> const&>、HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>const&>、std::__throw_length_error、max_size、memmove；使用字符串 \"cannot create std::deque larger than max_size…\"；并访问全局量 LAB_0001cb50"
     },
     {
       "address": "0x1cbf0",
@@ -3919,9 +3999,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::WorkQueue::queueWork",
       "relative_path": "functions/0x1cbf0.c",
-      "sha256": "4329b04ac59244c5471bc4b9aaa75ff860784194eaf83e2a07d4196daa74188c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f7a6b71eca3ca2c7a0a25afb4e1e3e15db080751bc1b574a3e266d92ef1da27",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::WorkQueue::queueWork、Autolock::Autolock、HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>const&>、atomic::add、Autolock::~Autolock；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1cc4a",
@@ -3930,9 +4011,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::WorkQueueImpl::WorkQueueThread::run",
       "relative_path": "functions/0x1cc4a.c",
-      "sha256": "2cba3cc7f18b8a6e0ec63d412aad707f3d45192a9b0f2638b08184a1384a2da3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25d9a9fcbbe6323638963d9ad3f02544ec8d3cbbe7a3e612a8a08ba7a2c392b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::WorkQueueImpl::WorkQueueThread::run、Semaphore::down、Autolock::Autolock、shared_ptr、putRef；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1cd1e",
@@ -3941,9 +4023,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>*>",
       "relative_path": "functions/0x1cd1e.c",
-      "sha256": "e88ca14f7e99c3c892954db30a09e0d8c1aa6654aa9b6edcdc08395c44214226",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c309dad8e8fcc7db70289bbbff4882b0fb9b75ab25d59be67d6a3a64d8fb8645",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>*>、putRef；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1cd34",
@@ -3962,9 +4045,10 @@
       "mode": "Thumb",
       "qualified_name": "HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkQueueImpl>::putRef",
       "relative_path": "functions/0x1cdb4.c",
-      "sha256": "3b53d72809612d7b5b0cc3340fd2459d3420e2eb86f71bf12592897c9e640a08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0895cb1866a308ce5f1d0e95878b8a27dd7bfe311880b97a3081a8fde0253f59",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 atomic::add、operator_delete、__android_log_print、Mutex::~Mutex、Semaphore::~Semaphore；使用字符串 \"Workqueue went out of scope without calling s…\"；并访问全局量 DAT_0001d71c"
     },
     {
       "address": "0x1ce28",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_free 的调用。
+// 功能：实现 EVP_PKEY_meth_free：清理、释放相关资源或注销对象；调用 CRYPTO_free，根据条件分支处理。
 // 名称：EVP_PKEY_meth_free
 // 地址：0x1d52c8
 // 组件：libECSDK.so

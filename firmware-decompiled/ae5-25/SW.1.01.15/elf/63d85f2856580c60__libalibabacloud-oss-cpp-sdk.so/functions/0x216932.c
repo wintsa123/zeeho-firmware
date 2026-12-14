@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00216a6c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00216a6c、std::allocator<AlibabaCloud::OSS::Part>>>>，根据条件分支处理。
 // 名称：FUN_00216932
 // 地址：0x216932
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestSuite::test_to_run_count、std::__cxx11::string::c_str 的调用。
+// 功能：Pretty 打印器处理测试套件开始：输出该套件将运行的测试数量标题。
 // 名称：OnTestCaseStart
 // 地址：0xaca50
 // 组件：libtesting-resources.so

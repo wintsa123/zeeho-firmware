@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DescriptorPool::Tables::AllocateString、std::__cxx11::string::_M_replace_aux 的调用。
+// 功能：实现 BuildEnum：处理相关业务逻辑；调用 google::protobuf::DescriptorBuilder::BuildEnum、DescriptorPool::Tables::AllocateString、std::__cxx11::string::_M_replace_aux、std::__cxx11::string::_M_append、ValidateSymbolName，使用字符串 "Enums must contain at least one value."，根据条件分支处理，包含…
 // 名称：BuildEnum
 // 地址：0x66a18
 // 组件：libprotobuf.so.8.0.0

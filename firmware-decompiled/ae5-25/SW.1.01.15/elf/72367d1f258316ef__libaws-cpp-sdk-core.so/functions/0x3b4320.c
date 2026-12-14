@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnsureCapacity 的调用。
+// 功能：向 const char* 指针动态数组追加一个指针元素，必要时扩容并递增长度。
 // 名称：Push
 // 地址：0x3b4320
 // 组件：libaws-cpp-sdk-core.so

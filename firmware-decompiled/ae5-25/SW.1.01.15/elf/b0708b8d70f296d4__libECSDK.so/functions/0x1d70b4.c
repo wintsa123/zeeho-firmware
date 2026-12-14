@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_type_new、ASN1_get_object 的调用。
+// 功能：实现 d2i_ASN1_UINTEGER：处理相关业务逻辑；调用 ASN1_STRING_type_new、ASN1_get_object、ERR_put_error、CRYPTO_malloc、memcpy，使用字符串 "a_int.c"，并访问全局量 LAB_001d7174，根据条件分支处理。
 // 名称：d2i_ASN1_UINTEGER
 // 地址：0x1d70b4
 // 组件：libECSDK.so

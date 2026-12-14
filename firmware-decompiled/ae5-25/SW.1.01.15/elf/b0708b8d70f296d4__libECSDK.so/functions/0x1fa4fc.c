@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SHA512_Init、SHA512_Update 的调用。
+// 功能：实现 SHA512：处理相关业务逻辑；调用 SHA512_Init、SHA512_Update、SHA512_Final、OPENSSL_cleanse，操作全局量 DAT_00372ccc，根据条件分支处理，返回处理结果。
 // 名称：SHA512
 // 地址：0x1fa4fc
 // 组件：libECSDK.so

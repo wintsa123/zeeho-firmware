@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：构造并返回指向 EndpointParameter vector 的 const reference_wrapper。
 // 名称：cref<std::vector<Aws::Endpoint::EndpointParameter,std::allocator<Aws::Endpoint::EndpointParameter>>>
 // 地址：0x3b31c4
 // 组件：libaws-cpp-sdk-core.so

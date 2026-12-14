@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_input_detach、direct_free 的调用。
+// 功能：实现 IDirectFBEventBuffer_DetachInputDevice：清理、释放相关资源或注销对象；调用 dfb_input_detach、direct_free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：IDirectFBEventBuffer_DetachInputDevice
 // 地址：0x6ef28
 // 组件：libdirectfb-1.6.so.0.3.0

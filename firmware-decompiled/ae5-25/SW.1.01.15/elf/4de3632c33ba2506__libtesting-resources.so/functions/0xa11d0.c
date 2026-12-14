@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spawned、Message::Message 的调用。
+// 功能：DeathTestImpl::Passed：比对死亡测试结果（退出/信号/日志正则/是否失败）并生成通过或失败的断言结果与报告文本。
 // 名称：Passed
 // 地址：0xa11d0
 // 组件：libtesting-resources.so

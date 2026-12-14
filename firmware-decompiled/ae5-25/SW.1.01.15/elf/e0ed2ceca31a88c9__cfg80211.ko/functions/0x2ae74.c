@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、cfg80211_chandef_dfs_required 的调用。
+// 功能：实现 cfg80211_get_chan_state：查询、读取或获取所需数据；调用 warn_slowpath_null、cfg80211_chandef_dfs_required，使用字符串 "net/wireless/chan.c"，按多分支选择处理路径，读写参数对象字段。
 // 名称：cfg80211_get_chan_state
 // 地址：0x2ae74
 // 组件：cfg80211.ko

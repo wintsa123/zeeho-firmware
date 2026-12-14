@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_acl_idle_timeout_change 的调用。
+// 功能：实现 dm_sm_hci_enc_complete：处理相关业务逻辑；调用 dm_acl_find_by_handle、dm_acl_idle_timeout_change、FUN_00264bc4、dm_acl_find_physical_transport_by_flags、CsrPmemAlloc，操作全局量 LAB_00267968、DAT_0047f392，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_hci_enc_complete
 // 地址：0x267918
 // 组件：libGbtsTask.so

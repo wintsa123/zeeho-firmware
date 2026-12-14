@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：获取 OOB 布局中的 ECC 区域：校验设备与参数，清空 region 后调用 mtd->ooblayout 的 ecc 回调，缺少布局或回调时返回 -EOPNOTSUPP。
 // 名称：mtd_ooblayout_ecc
 // 地址：0xc05a8268
 // 组件：Linux

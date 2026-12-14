@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、scsi_execute_req_flags 的调用。
+// 功能：发送 MODE SENSE(6/10) 读取设备页面/缓存参数，处理 ILLEGAL REQUEST 重试并解析 mode header。
 // 名称：scsi_mode_sense
 // 地址：0xc0598e10
 // 组件：Linux

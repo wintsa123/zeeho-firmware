@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：记录 EE 电话地址：打印日志后把传入 BtAddr 的 4+2 字节写入 this+200 与 this+0xcc。
 // 名称：btEcSendAddress
 // 地址：0x30eec
 // 组件：libbluetoothmodule.so

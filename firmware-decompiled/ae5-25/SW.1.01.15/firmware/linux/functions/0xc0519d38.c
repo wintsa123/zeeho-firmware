@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_run_queue_async），调用 mod_delayed_work_on。
+// 功能：异步唤醒队列：队列未死亡且未停止时，把 delay_work 以 0 延迟或立即方式排入工作队列，不阻塞当前执行流。
 // 名称：blk_run_queue_async
 // 地址：0xc0519d38
 // 组件：Linux

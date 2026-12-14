@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、send_sig 的调用。
+// 功能：inode_newsize_ok 的慢路径：检查新大小是否超过 RLIMIT_FSIZE（超限向当前进程发送 SIGXFSZ 并返回 -EFBIG）以及 sb->s_maxbytes，返回 -EFBIG/0。
 // 名称：inode_newsize_ok.part.0
 // 地址：0xc04a3cdc
 // 组件：Linux

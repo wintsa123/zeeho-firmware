@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 width：处理相关业务逻辑；调用 QFontMetrics::width，操作全局量 LAB_41aca560，返回处理结果。
 // 名称：width
 // 地址：0x41b128a0
 // 组件：libQt5Gui.so.5.3.2

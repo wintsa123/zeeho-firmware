@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase、std::__cxx11::string::_M_dispose 的调用。
+// 功能：销毁 std::less<string> 比较器的 std::_Rb_tree<string,pair<string,string>> 节点：释放子树、析构节点内两个 string 并删除节点。
 // 名称：_M_erase
 // 地址：0x3100c
 // 组件：libvehiclesignalmodule.so

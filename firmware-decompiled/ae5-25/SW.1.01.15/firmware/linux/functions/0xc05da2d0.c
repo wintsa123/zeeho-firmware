@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x150 处的操作。
+// 功能：USB 以太网设备修改 MTU：仅接受 15+1 到 15+0x3c26 范围（即 16~15414）的 MTU，保存到 net_device 偏移 0x150，越界返回 -EINVAL。
 // 名称：ueth_change_mtu
 // 地址：0xc05da2d0
 // 组件：Linux

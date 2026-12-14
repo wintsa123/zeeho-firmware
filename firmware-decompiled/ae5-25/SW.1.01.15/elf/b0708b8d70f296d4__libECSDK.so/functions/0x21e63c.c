@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_GF2m_poly2arr、ERR_put_error 的调用。
+// 功能：实现 BN_GF2m_mod：处理相关业务逻辑；调用 BN_GF2m_poly2arr、ERR_put_error、BN_GF2m_mod_arr，使用字符串 "bn_gf2m.c"，根据条件分支处理，返回处理结果。
 // 名称：BN_GF2m_mod
 // 地址：0x21e63c
 // 组件：libECSDK.so

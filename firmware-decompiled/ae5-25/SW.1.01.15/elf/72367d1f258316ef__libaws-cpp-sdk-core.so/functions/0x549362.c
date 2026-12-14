@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_advance、aws_byte_cursor_from_array 的调用。
+// 功能：AWS s 解析 cursor；入参 param_1、param_2、param_3，主要调用 FUN_005489e6、aws_byte_cursor_advance、FUN_00548214、FUN_00547e18，并更新 p1+0x24 指针对应字段，返回状态码（0 成功、-1 失败等）。
 // 名称：s_parse_cursor
 // 地址：0x549362
 // 组件：libaws-cpp-sdk-core.so

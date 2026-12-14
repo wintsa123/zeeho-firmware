@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、netlink_rcv_skb 的调用。
+// 功能：xfrm netlink 消息接收：持 mutex 调 netlink_rcv_skb 分发用户请求。
 // 名称：xfrm_netlink_rcv
 // 地址：0xc06919a0
 // 组件：Linux

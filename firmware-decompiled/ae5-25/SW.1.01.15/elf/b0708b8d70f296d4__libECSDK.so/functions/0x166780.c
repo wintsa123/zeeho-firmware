@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、ConstructServiceName 的调用。
+// 功能：实现 mDNS_ActivateNetWake_internal：处理相关业务逻辑；调用 LogMsgWithLevel、s、ConstructServiceName、mDNS_StartQuery_internal，使用字符串 "mDNS_ActivateNetWake_internal: NetworkInterfa…"，并访问全局量 DAT_002c2bb0，根据条件分支处理。
 // 名称：mDNS_ActivateNetWake_internal
 // 地址：0x166780
 // 组件：libECSDK.so

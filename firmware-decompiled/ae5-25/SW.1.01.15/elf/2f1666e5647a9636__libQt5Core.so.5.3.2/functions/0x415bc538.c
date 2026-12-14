@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 codecForHtml 的调用。
+// 功能：实现 codecForHtml：处理相关业务逻辑；调用 QTextCodec::codecForHtml、FUN_415bc9a8，使用字符串 "ISO-8859-1"，返回处理结果。
 // 名称：codecForHtml
 // 地址：0x415bc538
 // 组件：libQt5Core.so.5.3.2

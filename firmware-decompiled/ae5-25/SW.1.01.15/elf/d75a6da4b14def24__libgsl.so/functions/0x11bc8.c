@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 GL_QueueGetUsedList：查询、读取或获取所需数据；调用 printf、s，使用字符串 "[gsl][gsl]Err-%s(),line=%d: The queueId is in…"，根据条件分支处理，读写参数对象字段。
 // 名称：GL_QueueGetUsedList
 // 地址：0x11bc8
 // 组件：libgsl.so

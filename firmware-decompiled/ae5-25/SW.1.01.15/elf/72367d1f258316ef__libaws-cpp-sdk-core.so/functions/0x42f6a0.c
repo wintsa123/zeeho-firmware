@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：判断链表是否为空：断言 list 非空后比较 head.next 是否等于表头哨兵地址（param_1+8）
 // 名称：FUN_0042f6a0
 // 地址：0x42f6a0
 // 组件：libaws-cpp-sdk-core.so

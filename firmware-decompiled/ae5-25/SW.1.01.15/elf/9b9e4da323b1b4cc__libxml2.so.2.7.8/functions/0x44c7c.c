@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSearchNsByHref、xmlSetNsProp 的调用。
+// 功能：实现 xmlNodeSetSpacePreserve：设置、写入或发送数据；调用 xmlSearchNsByHref、xmlSetNsProp，使用字符串 "http://www.w3.org/XML/1998/namespace"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNodeSetSpacePreserve
 // 地址：0x44c7c
 // 组件：libxml2.so.2.7.8

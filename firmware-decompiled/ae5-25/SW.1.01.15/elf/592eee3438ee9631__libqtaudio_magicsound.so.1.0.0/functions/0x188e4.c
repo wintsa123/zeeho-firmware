@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 availableDevices、first 的调用。
+// 功能：实现 defaultInputDevice：处理相关业务逻辑；调用 QMagicsoundAudioDeviceInfo::defaultInputDevice、availableDevices、first、QtPrivate::RefCount::ref、QList，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：defaultInputDevice
 // 地址：0x188e4
 // 组件：libqtaudio_magicsound.so.1.0.0

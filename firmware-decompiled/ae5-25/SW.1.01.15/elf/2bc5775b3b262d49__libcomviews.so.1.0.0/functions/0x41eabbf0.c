@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qUnregisterResourceData 的调用。
+// 功能：Qt 自动生成资源清理：注销 dialogimages 资源包。
 // 名称：qCleanupResources_dialogimages
 // 地址：0x41eabbf0
 // 组件：libcomviews.so.1.0.0

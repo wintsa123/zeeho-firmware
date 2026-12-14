@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、nmea_trace_buff 的调用。
+// 功能：实现 nmea_parse_GPGSA：中止执行流程或报告断言失败；调用 __assert_fail、memset、nmea_trace_buff、nmea_scanf、nmea_error，使用字符串 "buff && pack"，根据条件分支处理，读写参数对象字段。
 // 名称：nmea_parse_GPGSA
 // 地址：0x13dac
 // 组件：libnmea.so.0.5.3

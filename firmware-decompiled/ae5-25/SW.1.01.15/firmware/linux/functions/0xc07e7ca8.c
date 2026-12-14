@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_large_system_hash 的调用。
+// 功能：早期初始化 inode 哈希表：用 alloc_large_system_hash 分配 Inode-cache 哈希桶数组。
 // 名称：inode_init_early
 // 地址：0xc07e7ca8
 // 组件：Linux

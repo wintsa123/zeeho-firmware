@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_percpu、kfree 的调用。
+// 功能：释放 cpuacct cgroup：free_percpu 释放 cpuusage 与统计项的 percpu 数据并 kfree 结构体。
 // 名称：cpuacct_css_free
 // 地址：0xc043a7c8
 // 组件：Linux

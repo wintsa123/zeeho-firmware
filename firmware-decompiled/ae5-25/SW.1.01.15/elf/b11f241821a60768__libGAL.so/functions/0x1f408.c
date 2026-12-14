@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gcoHAL_QueryChipMinorFeatures：查询、读取或获取所需数据；调用 gcoOS_DebugStatus2Name、FUN_0002e8a4，操作全局量 DAT_00055528，根据条件分支处理，读写参数对象字段。
 // 名称：gcoHAL_QueryChipMinorFeatures
 // 地址：0x1f408
 // 组件：libGAL.so

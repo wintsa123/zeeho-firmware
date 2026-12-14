@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PlatformControlPrivate::softWareReset()：调用内部对象虚函数（vtable+0x48）执行软件复位，返回非 0 时打印 "software reset fialed. ret:" 错误日志。
 // 名称：softWareReset
 // 地址：0x3fb24
 // 组件：libapis.so.1.0.0

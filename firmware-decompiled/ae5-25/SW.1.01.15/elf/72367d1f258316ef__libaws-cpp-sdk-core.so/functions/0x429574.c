@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：取链表最后一个节点指针：校验链表后读取 tail.prev（param_1+0xc）并确认读取稳定
 // 名称：FUN_00429574
 // 地址：0x429574
 // 组件：libaws-cpp-sdk-core.so

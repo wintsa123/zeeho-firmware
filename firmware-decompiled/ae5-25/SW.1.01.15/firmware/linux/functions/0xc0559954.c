@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 show_state_filter、show_workqueue_state 的调用。
+// 功能：SysRq-t 处理：输出所有任务状态和 workqueue 状态
 // 名称：sysrq_handle_showstate
 // 地址：0xc0559954
 // 组件：Linux

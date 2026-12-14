@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_policy_check、__skb_checksum_complete 的调用。
+// 功能：UDP 接收入队前处理：执行 xfrm 策略检查与 UDP-Lite 长度校验，按需完成校验和、运行 sk_filter_trim_cap，剥离 8 字节 UDP 头并准备 pktinfo，然后投递给 __udp_queue_rcv_skb 或慢速接收队列，失败计丢弃并释放 skb。
 // 名称：udp_queue_rcv_skb
 // 地址：0xc0674380
 // 组件：Linux

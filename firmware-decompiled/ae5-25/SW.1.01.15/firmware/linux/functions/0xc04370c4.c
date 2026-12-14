@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yield_task_fair 的调用。
+// 功能：让出给指定任务：若目标实体在 CFS 队列上，沿其任务组链把 cfs_rq 的 skip 指针指向该实体以优先选中，然后调用 yield_task_fair 让出当前任务，成功返回 1。
 // 名称：yield_to_task_fair
 // 地址：0xc04370c4
 // 组件：Linux

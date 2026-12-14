@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __xmlSimpleError，使用字符串 "Internal error: xmlSchemaItemListRemove, inde…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0008c218
 // 地址：0x8c218
 // 组件：libxml2.so.2.9.4

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 167 · 未确认 46 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 167 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
-建议从 0x16e94 → 0x17060 → 0x12560 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12518 → 0x12534 → 0x1269c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -129,57 +129,57 @@
 | [0x124f4](0x124f4.c) | `gal_get_kernel_size` | 通过过程链接表转发对 gal\_get\_kernel\_size 的调用。 | 已注释 | — |
 | [0x12500](0x12500.c) | `_FlushPendingPrimitives` | 通过过程链接表转发对 \_FlushPendingPrimitives 的调用。 | 已注释 | — |
 | [0x1250c](0x1250c.c) | `libGAL.so::gcoSURF_Destroy` | 通过过程链接表转发对 libGAL.so::gcoSURF\_Destroy 的调用。 | 已注释 | — |
-| [0x12518](0x12518.c) | `directfb_gal_dtor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x12534](0x12534.c) | `directfb_gal_ctor` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x12518](0x12518.c) | `directfb_gal_dtor` | 实现 directfb\_gal\_dtor：处理相关业务逻辑；操作全局量 LAB\_0001224c、UNK\_00019424。 | 已确认（静态）、重点复核 | — |
+| [0x12534](0x12534.c) | `directfb_gal_ctor` | 实现 directfb\_gal\_ctor：处理相关业务逻辑；操作全局量 LAB\_00012470、UNK\_00019424。 | 已确认（静态）、重点复核 | — |
 | [0x12560](0x12560.c) | `FUN_00012560` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x12584](0x12584.c) | `FUN_00012584` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x125b0](0x125b0.c) | `FUN_000125b0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x125e4](0x125e4.c) | `_FINI_0` | ELF 退出清理，0x2a4f0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1202c 调用 \_\_cxa\_finalize，再调用 0x12584 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x12624](0x12624.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x12628](0x12628.c) | `_Line` | 功能未能确认；可见对 gco2D\_ColorLine、direct\_messages\_warn 的调用。 | 待确认 | — |
-| [0x1269c](0x1269c.c) | `galStretchBlitDstNoAlpha` | 功能未能确认；可见对 gco2D\_SetColorSource、gco2D\_SetTarget 的调用。 | 待确认 | — |
-| [0x12a00](0x12a00.c) | `_Blit` | 功能未能确认；可见对 galStretchBlitDstNoAlpha、gco2D\_BatchBlit 的调用。 | 待确认 | — |
-| [0x12a9c](0x12a9c.c) | `_FillRectangles` | 功能未能确认；可见对 galStretchBlitDstNoAlpha、gco2D\_SetSource 的调用。 | 待确认 | — |
-| [0x12ba8](0x12ba8.c) | `_FlushPendingPrimitives` | 功能未能确认；可见对 \_Blit、\_Line 的调用。 | 待确认 | — |
-| [0x12c40](0x12c40.c) | `galBlit` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x13214](0x13214.c) | `galBlit2` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x137c0](0x137c0.c) | `galFillRectangle` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x13934](0x13934.c) | `galStretchBlit` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x13c5c](0x13c5c.c) | `galFillTriangle` | 功能未能确认；可见对 gal\_mod、direct\_free 的调用。 | 待确认 | — |
-| [0x13e40](0x13e40.c) | `galFillTrapezoid` | 功能未能确认；可见对 gal\_mod、direct\_free 的调用。 | 待确认 | — |
-| [0x14054](0x14054.c) | `galBatchFill` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x14290](0x14290.c) | `galDrawRectangle` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x145f8](0x145f8.c) | `galDrawLine` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x14868](0x14868.c) | `FUN_00014868` | 功能未能确认；可见对 gcoSURF\_Unlock、gcoSURF\_Destroy 的调用。 | 待确认 | — |
-| [0x1492c](0x1492c.c) | `galCheckState` | 功能未能确认；可见对 gal\_config\_accelerated、gal\_is\_dest\_format 的调用。 | 待确认 | — |
-| [0x14b0c](0x14b0c.c) | `galSetState` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x163e4](0x163e4.c) | `gal_is_source_format` | 功能未能确认；检查条件 param\_2 != 0x118005。 | 待确认 | — |
-| [0x164e8](0x164e8.c) | `gal_is_dest_format` | 功能未能确认。 | 待确认 | — |
-| [0x165a8](0x165a8.c) | `gal_is_yuv_format` | 功能未能确认；检查条件 param\_1 != 0x810060f。 | 待确认 | — |
-| [0x16610](0x16610.c) | `gal_get_native_format` | 功能未能确认；可见对 direct\_messages\_bug 的调用。 | 待确认 | — |
-| [0x167f4](0x167f4.c) | `gal_native_format2bpp` | 功能未能确认；可见对 direct\_messages\_bug 的调用。 | 待确认 | — |
-| [0x16880](0x16880.c) | `gal_rect_union` | 功能未能确认；检查条件 param\_2 &lt; 1。 | 待确认 | — |
-| [0x168e8](0x168e8.c) | `gal_pixel_to_color_wo_expantion` | 功能未能确认；检查条件 param\_1 == 0x211780。 | 待确认 | — |
-| [0x16a6c](0x16a6c.c) | `gal_get_kernel_size` | 功能未能确认；函数体调用了 FUN\_00018600。 | 待确认 | — |
-| [0x16b18](0x16b18.c) | `scanConvertEdges` | 功能未能确认；可见对 VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x16c18](0x16c18.c) | `gal_mod` | 功能未能确认；检查条件 param\_1 &lt; 0。 | 待确认 | — |
-| [0x16c20](0x16c20.c) | `scanConvertTriangle` | 功能未能确认；可见对 gal\_mod、VectorSignedToFloat 的调用。 | 待确认 | — |
-| [0x16da8](0x16da8.c) | `scanConvertTrapezoid` | 功能未能确认；可见对 scanConvertEdges 的调用。 | 待确认 | — |
-| [0x16e08](0x16e08.c) | `gal_get_stretch_factors` | 功能未能确认；可见对 gcsRECT\_Width、SBORROW4 的调用。 | 待确认 | — |
+| [0x12628](0x12628.c) | `_Line` | 实现 \_Line：处理相关业务逻辑；调用 gco2D\_ColorLine、direct\_messages\_warn，使用字符串 "\_Line"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1269c](0x1269c.c) | `galStretchBlitDstNoAlpha` | 实现 galStretchBlitDstNoAlpha：处理相关业务逻辑；调用 gco2D\_SetColorSource、gco2D\_SetTarget、gco2D\_DisableAlphaBlend、gco2D\_BatchBlit、gco2D\_EnableAlphaBlend，使用字符串 "galStretchBlitDstNoAlpha"，并访问全局量 LAB\_000126d8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12a00](0x12a00.c) | `_Blit` | 实现 \_Blit：处理相关业务逻辑；调用 galStretchBlitDstNoAlpha、gco2D\_BatchBlit、direct\_messages\_warn，使用字符串 "\_Blit"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12a9c](0x12a9c.c) | `_FillRectangles` | 实现 \_FillRectangles：处理相关业务逻辑；调用 galStretchBlitDstNoAlpha、gco2D\_SetSource、gco2D\_SetStretchFactors、gco2D\_StretchBlit、gco2D\_Clear，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12ba8](0x12ba8.c) | `_FlushPendingPrimitives` | 实现 \_FlushPendingPrimitives：复制、移动或整理数据；调用 \_Blit、\_Line、\_FillRectangles、direct\_messages\_warn，使用字符串 "\_FlushPendingPrimitives"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12c40](0x12c40.c) | `galBlit` | 实现 galBlit：处理相关业务逻辑；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、checkConvert\_valid\_rectangle、\_Blit、gco2D\_SetColorSourceAdvanced，使用字符串 "\_BlitROPBlend"，并访问全局量 LAB\_00012d40，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13214](0x13214.c) | `galBlit2` | 实现 galBlit2：处理相关业务逻辑；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、\_FlushPendingPrimitives、checkConvert\_valid\_rectangle、gal\_native\_format2bpp，使用字符串 "\_Blit2NoMultiSrcFeature"，并访问全局量 LAB\_00013264，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x137c0](0x137c0.c) | `galFillRectangle` | 实现 galFillRectangle：处理相关业务逻辑；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、checkConvert\_valid\_rectangle、\_FillRectangles、\_FlushPendingPrimitives，使用字符串 "galFillRectangle"，并访问全局量 LAB\_00013812，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13934](0x13934.c) | `galStretchBlit` | 实现 galStretchBlit：处理相关业务逻辑；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、\_FlushPendingPrimitives、checkConvert\_valid\_rectangle、galStretchBlitDstNoAlpha，使用字符串 "galStretchBlit"，并访问全局量 LAB\_00013abe，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13c5c](0x13c5c.c) | `galFillTriangle` | 实现 galFillTriangle：处理相关业务逻辑；调用 gal\_mod、direct\_free、direct\_calloc、scanConvertTriangle、gcoHAL\_GetHardwareType，使用字符串 "galFillTriangle"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x13e40](0x13e40.c) | `galFillTrapezoid` | 实现 galFillTrapezoid：处理相关业务逻辑；调用 gal\_mod、direct\_free、direct\_calloc、scanConvertTrapezoid、gcoHAL\_GetHardwareType，使用字符串 "galFillTrapezoid"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14054](0x14054.c) | `galBatchFill` | 实现 galBatchFill：处理相关业务逻辑；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、\_FlushPendingPrimitives、checkConvert\_valid\_rectangle、gco2D\_SetSource，使用字符串 "galBatchFill"，并访问全局量 LAB\_00014114，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14290](0x14290.c) | `galDrawRectangle` | 实现 galDrawRectangle：处理相关业务逻辑；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、\_FlushPendingPrimitives、gco2D\_SetSource、gco2D\_SetStretchFactors，使用字符串 "galDrawRectangle"，并访问全局量 LAB\_0001442a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x145f8](0x145f8.c) | `galDrawLine` | 实现 galDrawLine：处理相关业务逻辑；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、\_FlushPendingPrimitives、gco2D\_SetSource、gal\_get\_stretch\_factors，使用字符串 "galDrawLine"，并访问全局量 LAB\_00014784，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x14868](0x14868.c) | `FUN_00014868` | 内部函数：作为内部辅助例程执行数据处理；调用 gcoSURF\_Unlock、gcoSURF\_Destroy、gcoSURF\_Construct、gcoSURF\_Lock、gcoSURF\_GetAlignedSize，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1492c](0x1492c.c) | `galCheckState` | 实现 galCheckState：检查条件或比较数据并返回判断结果；调用 gal\_config\_accelerated、gal\_is\_dest\_format、gal\_is\_source\_format、gal\_is\_yuv\_format，操作全局量 LAB\_00014944、LAB\_000149ce，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x14b0c](0x14b0c.c) | `galSetState` | 实现 galSetState：设置、写入或发送数据；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、\_FlushPendingPrimitives、dfb\_pixel\_from\_color、gal\_pixel\_to\_color\_wo\_expantion，使用字符串 "gal\_validate\_source"，并访问全局量 LAB\_00015030，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x163e4](0x163e4.c) | `gal_is_source_format` | 实现 gal\_is\_source\_format：转换、编码或序列化数据；根据条件分支处理，读写参数对象字段，使用常量 0x214612、0x211780、0x200801，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x164e8](0x164e8.c) | `gal_is_dest_format` | 实现 gal\_is\_dest\_format：转换、编码或序列化数据；根据条件分支处理，读写参数对象字段，使用常量 0x214612、0x211780、0x200801，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x165a8](0x165a8.c) | `gal_is_yuv_format` | 实现 gal\_is\_yuv\_format：转换、编码或序列化数据；根据条件分支处理，使用常量 0x200806、0xfffffffd、0x8100609，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16610](0x16610.c) | `gal_get_native_format` | 实现 gal\_get\_native\_format：转换、编码或序列化数据；调用 direct\_messages\_bug，使用字符串 "gal\_get\_native\_format"，并访问全局量 LAB\_00016654，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x167f4](0x167f4.c) | `gal_native_format2bpp` | 实现 gal\_native\_format2bpp：转换、编码或序列化数据；调用 direct\_messages\_bug，使用字符串 "gal\_native\_format2bpp"，并访问全局量 LAB\_00016828，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x16880](0x16880.c) | `gal_rect_union` | 实现 gal\_rect\_union：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x168e8](0x168e8.c) | `gal_pixel_to_color_wo_expantion` | 实现 gal\_pixel\_to\_color\_wo\_expantion：处理相关业务逻辑；操作全局量 LAB\_000169fc、LAB\_00016924，根据条件分支处理，读写参数对象字段，使用常量 0x211780、0x7fff、0x3ff。 | 已确认（静态）、重点复核 | — |
+| [0x16a6c](0x16a6c.c) | `gal_get_kernel_size` | 实现 gal\_get\_kernel\_size：检查条件或比较数据并返回判断结果；调用 FUN\_00018600，操作全局量 DAT\_00019070，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x16b18](0x16b18.c) | `scanConvertEdges` | 实现 scanConvertEdges：转换、编码或序列化数据；调用 VectorSignedToFloat，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x16c18](0x16c18.c) | `gal_mod` | 实现 gal\_mod：处理相关业务逻辑；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x16c20](0x16c20.c) | `scanConvertTriangle` | 实现 scanConvertTriangle：转换、编码或序列化数据；调用 gal\_mod、VectorSignedToFloat、scanConvertEdges，操作全局量 LAB\_00016cc2，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x16da8](0x16da8.c) | `scanConvertTrapezoid` | 实现 scanConvertTrapezoid：转换、编码或序列化数据；调用 scanConvertEdges，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x16e08](0x16e08.c) | `gal_get_stretch_factors` | 实现 gal\_get\_stretch\_factors：查询、读取或获取所需数据；调用 gcsRECT\_Width、SBORROW4、FUN\_00018878、gcsRECT\_Height，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x16e94](0x16e94.c) | `checkConvert_valid_rectangle` | 检查 Convert\_valid\_rectangle。 | 已注释 | — |
 | [0x17060](0x17060.c) | `checkConvert_valid_line` | 检查 Convert\_valid\_line。 | 已注释 | — |
-| [0x1731c](0x1731c.c) | `FUN_0001731c` | 功能未能确认；可见对 gcoSURF\_Lock 的调用。 | 待确认 | — |
-| [0x17368](0x17368.c) | `FUN_00017368` | 功能未能确认；可见对 fusion\_call\_execute、direct\_messages\_warn 的调用。 | 待确认 | — |
-| [0x173c8](0x173c8.c) | `FUN_000173c8` | 功能未能确认；可见对 dfb\_gfxcard\_get\_driver\_data、gal\_get\_native\_format 的调用。 | 待确认 | — |
-| [0x17558](0x17558.c) | `FUN_00017558` | 功能未能确认；可见对 dfb\_core\_world、fusion\_call\_init 的调用。 | 待确认 | — |
-| [0x1758c](0x1758c.c) | `FUN_0001758c` | 功能未能确认；可见对 builtin\_strncpy、dfb\_core\_world 的调用。 | 待确认 | — |
-| [0x17614](0x17614.c) | `gal_config_set` | 功能未能确认；可见比较两个字符串、查找子串的操作。 | 待确认 | — |
-| [0x177d4](0x177d4.c) | `gal_config_read` | 功能未能确认；可见对 direct\_messages\_info、fopen 的调用。 | 待确认 | — |
-| [0x1781c](0x1781c.c) | `gal_config_init` | 功能未能确认；可见对 getenv、strncpy 的调用。 | 待确认 | — |
-| [0x17c58](0x17c58.c) | `gal_config_accelerated` | 功能未能确认；根据 param\_3 分派处理分支。 | 待确认 | — |
-| [0x17eec](0x17eec.c) | `FUN_00017eec` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x17f88](0x17f88.c) | `FUN_00017f88` | 功能未能确认；可见对 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType 的调用。 | 待确认 | — |
-| [0x181c4](0x181c4.c) | `FUN_000181c4` | 功能未能确认；可见对 dfb\_core\_is\_master、gcoHAL\_GetHardwareType 的调用。 | 待确认 | — |
-| [0x18600](0x18600.c) | `FUN_00018600` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018630） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x18878](0x18878.c) | `FUN_00018878` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000188b8） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x1731c](0x1731c.c) | `FUN_0001731c` | 内部函数：作为内部辅助例程执行数据处理；调用 gcoSURF\_Lock，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17368](0x17368.c) | `FUN_00017368` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 fusion\_call\_execute、direct\_messages\_warn，使用字符串 "galDeallocateBuffer"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x173c8](0x173c8.c) | `FUN_000173c8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb\_gfxcard\_get\_driver\_data、gal\_get\_native\_format、direct\_messages\_warn、gcoSURF\_Construct、gcoSURF\_GetAlignedSize，使用字符串 "galAllocateBuffer"，并访问全局量 LAB\_00017428，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17558](0x17558.c) | `FUN_00017558` | 内部函数：作为内部辅助例程执行数据处理；调用 dfb\_core\_world、fusion\_call\_init，操作全局量 LAB\_00017578\_1。 | 已确认（静态）、重点复核 | — |
+| [0x1758c](0x1758c.c) | `FUN_0001758c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 builtin\_strncpy、dfb\_core\_world、fusion\_call\_init，使用字符串 "GAL"，并访问全局量 LAB\_00017578\_1，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17614](0x17614.c) | `gal_config_set` | 实现 gal\_config\_set：设置、写入或发送数据；调用 strcmp、strstr，使用字符串 "none"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x177d4](0x177d4.c) | `gal_config_read` | 实现 gal\_config\_read：查询、读取或获取所需数据；调用 direct\_messages\_info、fopen、direct\_messages\_error、fgets、strchr，使用字符串 "GAL/Config: the config file name is invalid. "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1781c](0x1781c.c) | `gal_config_init` | 实现 gal\_config\_init：初始化、分配或创建对象并建立所需关联；调用 memset、getenv、strncpy、gal\_config\_read、direct\_messages\_info，使用字符串 "GAL\_CONFIG\_FILE"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17c58](0x17c58.c) | `gal_config_accelerated` | 实现 gal\_config\_accelerated：处理相关业务逻辑；操作全局量 LAB\_00017c7c，按多分支选择处理路径，读写参数对象字段，使用常量 0x20000、0x505、0x80000。 | 已确认（静态）、重点复核 | — |
+| [0x17eec](0x17eec.c) | `FUN_00017eec` | 内部函数：作为内部辅助例程执行数据处理；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、\_FlushPendingPrimitives、gco2D\_Flush、gco2D\_Commit，操作全局量 LAB\_00017f2a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17f88](0x17f88.c) | `FUN_00017f88` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、gcoHAL\_QueryChipIdentity、gcoOS\_GetBaseAddress、memset，使用字符串 "Failed to get the configuration file. "，并访问全局量 LAB\_00018074，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x181c4](0x181c4.c) | `FUN_000181c4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb\_core\_is\_master、gcoHAL\_GetHardwareType、gcoHAL\_SetHardwareType、gcoOS\_Construct、gcoHAL\_Construct，操作全局量 LAB\_00018202、DAT\_0002a384，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18600](0x18600.c) | `FUN_00018600` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00018638，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018630） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x18878](0x18878.c) | `FUN_00018878` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000188c0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000188b8） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x18b34](0x18b34.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

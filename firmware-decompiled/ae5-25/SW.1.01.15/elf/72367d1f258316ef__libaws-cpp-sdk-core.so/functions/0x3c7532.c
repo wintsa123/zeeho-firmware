@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：处理 string→string 哈希节点分配器的移动传播，返回用于移动目标的节点分配器。
 // 名称：__alloc_on_move<std::allocator<std::__detail::_Hash_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>>
 // 地址：0x3c7532
 // 组件：libaws-cpp-sdk-core.so

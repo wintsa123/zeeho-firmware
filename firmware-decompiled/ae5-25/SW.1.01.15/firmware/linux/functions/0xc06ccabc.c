@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table 的调用。
+// 功能：退出 IPv6 xfrm sysctl：若 net+0x2d8 的 sysctl 头非空则 unregister_net_sysctl_table 注销；为空直接返回。
 // 名称：xfrm6_net_sysctl_exit
 // 地址：0xc06ccabc
 // 组件：Linux

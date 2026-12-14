@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509at_get_attr_by_NID、X509at_get_attr 的调用。
+// 功能：实现 PKCS7_digest_from_attributes：处理相关业务逻辑；调用 X509at_get_attr_by_NID、X509at_get_attr、X509_ATTRIBUTE_get0_type，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_digest_from_attributes
 // 地址：0x12d990
 // 组件：libcrypto.so.1.1

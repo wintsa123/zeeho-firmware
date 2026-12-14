@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、usb_ep_enable 的调用。
+// 功能：连接 gserial 端口：按 line 取端口并使能 IN/OUT 端点、关联端点私有数据，设置端口打开状态、恢复缓冲与计数并启动收发。
 // 名称：gserial_connect
 // 地址：0xc05db080
 // 组件：Linux

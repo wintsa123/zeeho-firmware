@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_free_backup_area、_IO_free_wbackup_area 的调用。
+// 功能：实现 __fpurge：处理相关业务逻辑；调用 _IO_free_backup_area、_IO_free_wbackup_area，根据条件分支处理。
 // 名称：__fpurge
 // 地址：0x41dbea9c
 // 组件：libc-2.30.so

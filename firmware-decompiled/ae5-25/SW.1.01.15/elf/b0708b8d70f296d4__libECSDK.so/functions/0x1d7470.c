@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_primitive_free 的调用。
+// 功能：实现 ASN1_TYPE_set：设置、写入或发送数据；调用 ASN1_primitive_free，根据条件分支处理。
 // 名称：ASN1_TYPE_set
 // 地址：0x1d7470
 // 组件：libECSDK.so

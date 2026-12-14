@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chip_rftype_to_hal_rftype、printk 的调用。
+// 功能：实现 _dump_rf_path：输出日志或调试信息；调用 rtw_chip_rftype_to_hal_rftype、printk、seq_printf，使用字符串 "UNKNOWN"，根据条件分支处理，读写参数对象字段。
 // 名称：_dump_rf_path
 // 地址：0x9265c
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find、end 的调用。
+// 功能：在 map<string,unsigned int> 中取已存在值，不存在时以当前 size 作为新值插入并返回。
 // 名称：FUN_000a8808
 // 地址：0xa8808
 // 组件：libtesting-resources.so

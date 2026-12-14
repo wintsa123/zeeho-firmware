@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::__lexicographical_compare::__lc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001c54b2、FUN_001c521a、FUN_001cdf92、FUN_001c54da，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001cd5ae
 // 地址：0x1cd5ae
 // 组件：libalibabacloud-oss-cpp-sdk.so

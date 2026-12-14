@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：控制串口 break 信号：加锁取端口并调用驱动 break_ctl 回调。
 // 名称：uart_break_ctl
 // 地址：0xc05643f0
 // 组件：Linux

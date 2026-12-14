@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、kstrtobool 的调用。
+// 功能：configfs 写 os_desc use 开关：持锁解析布尔值并写入 gadget 偏移 0x2b4 的启用标志。
 // 名称：os_desc_use_store
 // 地址：0xc05d202c
 // 组件：Linux

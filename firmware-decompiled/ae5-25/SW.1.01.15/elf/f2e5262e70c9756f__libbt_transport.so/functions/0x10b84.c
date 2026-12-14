@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、logsystem_get_level 的调用。
+// 功能：实现 BtUart_devInit：初始化、分配或创建对象并建立所需关联；调用 FUN_00010990、sprintf、logsystem_get_level、printf、open64，使用字符串 "/dev/ttyS%d"，并访问全局量 LAB_00010c38，按多分支选择处理路径。
 // 名称：BtUart_devInit
 // 地址：0x10b84
 // 组件：libbt_transport.so

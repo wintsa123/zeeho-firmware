@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_buffer_unref 的调用。
+// 功能：实现 av_buffer_pool_get：查询、读取或获取所需数据；调用 pthread_mutex_lock、av_mallocz、av_buffer_unref、av_buffer_create、pthread_mutex_unlock，操作全局量 LAB_0001b9aa，根据条件分支处理，包含循环遍历。
 // 名称：av_buffer_pool_get
 // 地址：0x1b980
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的移除路径（yaffs_remove_xattrib），调用 yaffs_update_oh。
+// 功能：删除对象扩展属性：把属性名装入 nval 操作结构并以“删除模式”调用 yaffs_update_oh 重写对象头，写回成功返回 0，否则返回 -ENOMEM/错误码 0xffffffe4。
 // 名称：yaffs_remove_xattrib
 // 地址：0xc04f3898
 // 组件：Linux

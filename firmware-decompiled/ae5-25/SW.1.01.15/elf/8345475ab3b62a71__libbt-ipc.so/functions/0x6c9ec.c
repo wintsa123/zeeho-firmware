@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回指定 RFCOMM 信道的最大帧负载长度。
 // 名称：rfcomm_get_max_frame_size
 // 地址：0x6c9ec
 // 组件：libbt-ipc.so

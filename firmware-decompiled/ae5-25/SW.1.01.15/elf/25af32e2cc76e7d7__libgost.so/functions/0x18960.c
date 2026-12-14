@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gost_dec、gost_key 的调用。
+// 功能：实现 cryptopro_key_meshing：处理相关业务逻辑；调用 gost_dec、gost_key、gostcrypt，读写参数对象字段。
 // 名称：cryptopro_key_meshing
 // 地址：0x18960
 // 组件：libgost.so

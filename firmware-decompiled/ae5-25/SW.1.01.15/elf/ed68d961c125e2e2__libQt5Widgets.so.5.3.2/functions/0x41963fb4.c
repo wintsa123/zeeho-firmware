@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGridLayoutEngine::insertOrRemoveRows、QGridLayoutEngine::setRowStretchFactor 的调用。
+// 功能：实现 insertStretch：设置、写入或发送数据；调用 QGraphicsLinearLayout::insertStretch、FUN_41963d1a、QGridLayoutEngine::insertOrRemoveRows、QGridLayoutEngine::setRowStretchFactor，读写参数对象字段，返回处理结果。
 // 名称：insertStretch
 // 地址：0x41963fb4
 // 组件：libQt5Widgets.so.5.3.2

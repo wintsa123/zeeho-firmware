@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：代理等待 rt_mutex 获取：调用 __rt_mutex_slowlock 进入慢路径睡眠，被唤醒后 fixup_rt_mutex_waiters 修正 pending 状态并返回结果。
 // 名称：rt_mutex_wait_proxy_lock
 // 地址：0xc043b5b0
 // 组件：Linux

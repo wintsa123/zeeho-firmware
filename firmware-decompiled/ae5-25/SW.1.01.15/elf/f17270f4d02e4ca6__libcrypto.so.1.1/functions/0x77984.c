@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BF_options：处理相关业务逻辑；调用 blowfish，使用字符串 "blowfish(ptr)"，返回处理结果。
 // 名称：BF_options
 // 地址：0x77984
 // 组件：libcrypto.so.1.1

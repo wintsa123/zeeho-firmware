@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的写入路径（fb_write），调用 __kmalloc、arm_copy_from_user、__memzero，控制流仍需复核。
+// 功能：实现帧缓冲 write：校验 fb_info 与 screen_base 非空（否则 -ENODEV），非阻塞标志(fb_info+0x23c)置位时返回 -1；若 fbops->fb_write（+0x10）存在则转交驱动回调；否则以 fb_info->bufsize(+0x234，为 0 时用 screen_size +0xd8) 为上限校验偏移与长度（越界返回 -EFBIG/-ENOSPC），按 4KB 分块 __kmalloc 缓冲、调用 fbops->fb_sync（+0x3c）、arm_copy_from_user 从用户写入后 mmiocpy 到 screen_base+offset，64 位递增 *ppos 并累计已写字节，拷贝失败返回 -EFAULT，最后 kfree 并返回已写字节数或错误码。
 // 名称：fb_write
 // 地址：0xc054a934
 // 组件：Linux

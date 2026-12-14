@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SetMessage：输出日志或调试信息；返回处理结果。
 // 名称：SetMessage
 // 地址：0x2c0fe8
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_unmapped_area_part_0、capable 的调用。
+// 功能：实现 brk 系统调用：计算新 brk 范围，检查与旧 brk/相邻 VMA 的关系，尝试扩展/合并 VMA，否则新建匿名 VMA 并插入，更新 mm->brk 与计数，返回新 brk 或错误。
 // 名称：do_brk
 // 地址：0xc047f7b0
 // 组件：Linux

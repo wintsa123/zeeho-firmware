@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：BaseView 自定义事件处理：打印对象名与事件类型后，把事件虚转发给成员对象。
 // 名称：customEvent
 // 地址：0x41e949a8
 // 组件：libcomviews.so.1.0.0

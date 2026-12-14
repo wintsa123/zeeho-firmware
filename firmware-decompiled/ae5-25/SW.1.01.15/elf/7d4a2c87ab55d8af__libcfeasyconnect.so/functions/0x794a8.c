@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CFmoto_Ride::Get_CFmoto_Ride、QMessageLogger::debug 的调用。
+// 功能：返回/右键点击处理：按 CFmoto Ride 状态、故障/详情弹窗标志与配对状态决定返回上一页、关闭弹窗或复位配对界面。
 // 名称：button_click_re
 // 地址：0x794a8
 // 组件：libcfeasyconnect.so

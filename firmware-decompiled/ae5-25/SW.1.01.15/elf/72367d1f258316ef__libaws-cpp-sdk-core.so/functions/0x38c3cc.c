@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_lock、Logging::GetLogSystem 的调用。
+// 功能：按组件名称从全局注册表移除登记并执行相应清理。
 // 名称：DeRegisterComponent
 // 地址：0x38c3cc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::TouchPoint 的调用。
+// 功能：QList<QTouchEvent::TouchPoint>::node_copy：在节点数组中逐元素按偏移 4 复制构造 TouchPoint（调用拷贝构造函数）。
 // 名称：node_copy
 // 地址：0x1775a2
 // 组件：libdashclustoractivity.so

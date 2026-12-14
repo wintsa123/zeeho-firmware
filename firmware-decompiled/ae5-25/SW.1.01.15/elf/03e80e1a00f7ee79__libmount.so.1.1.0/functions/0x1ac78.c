@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_split_optstr、mnt_optstr_append_option 的调用。
+// 功能：实现 mnt_fs_append_options：设置、写入或发送数据；调用 mnt_split_optstr、mnt_optstr_append_option、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_fs_append_options
 // 地址：0x1ac78
 // 组件：libmount.so.1.1.0

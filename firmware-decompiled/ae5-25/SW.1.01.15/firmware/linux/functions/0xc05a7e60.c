@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0xb0 处的函数指针间接调用。
+// 功能：标记块为坏块封装：有 _block_markbad 回调时调用，否则返回 0。
 // 名称：mtd_block_markbad
 // 地址：0xc05a7e60
 // 组件：Linux

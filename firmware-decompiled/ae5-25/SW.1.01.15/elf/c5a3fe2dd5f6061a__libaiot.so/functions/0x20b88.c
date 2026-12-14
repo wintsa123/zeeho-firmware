@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_sha1_init、mbedtls_sha1_starts_ret 的调用。
+// 功能：实现 mbedtls_sha1_ret：处理相关业务逻辑；调用 mbedtls_sha1_init、mbedtls_sha1_starts_ret、mbedtls_sha1_update_ret、mbedtls_sha1_finish_ret、mbedtls_sha1_free，根据条件分支处理，返回处理结果。
 // 名称：mbedtls_sha1_ret
 // 地址：0x20b88
 // 组件：libaiot.so

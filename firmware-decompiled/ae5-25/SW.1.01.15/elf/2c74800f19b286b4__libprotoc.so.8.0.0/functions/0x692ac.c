@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 FieldReferencingExpression：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::FieldReferencingExpression、google::protobuf::internal::LogMessage::LogMessage、file、google::protobuf::internal::LogMessage::~LogMessage、std::__cxx11::string::_M_construc…
 // 名称：FieldReferencingExpression
 // 地址：0x692ac
 // 组件：libprotoc.so.8.0.0

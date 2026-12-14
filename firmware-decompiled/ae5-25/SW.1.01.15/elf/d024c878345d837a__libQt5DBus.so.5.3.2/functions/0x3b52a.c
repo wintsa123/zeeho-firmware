@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::isNull 的调用。
+// 功能：实现 typeToSignature：处理相关业务逻辑；调用 QDBusMetaType::typeToSignature、FUN_0003af38、FUN_0002ee90、FUN_0002f93c、FUN_0002f9bc，使用字符串 "as"，并访问全局量 LAB_0003b5ca，按多分支选择处理路径。
 // 名称：typeToSignature
 // 地址：0x3b52a
 // 组件：libQt5DBus.so.5.3.2

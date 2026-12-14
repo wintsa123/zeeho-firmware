@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlGetProp 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000927f4、FUN_00097764、FUN_000924bc、xmlStrEqual、xmlGetProp，使用字符串 "Element <grammar> has no <start> "，并访问全局量 LAB_00097b7a，根据条件分支处理。
 // 名称：FUN_00097a04
 // 地址：0x97a04
 // 组件：libxml2.so.2.7.8

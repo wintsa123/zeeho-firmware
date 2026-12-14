@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getFormattedErrorMessages_abi_cxx11_ 的调用。
+// 功能：Json::Reader::getFormatedErrorMessages，格式化错误信息的包装入口。
 // 名称：getFormatedErrorMessages[abi:cxx11]
 // 地址：0x6bc0c
 // 组件：libECSDKFramework.so

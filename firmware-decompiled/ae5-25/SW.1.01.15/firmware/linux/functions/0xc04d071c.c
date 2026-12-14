@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_groups、detach_attrs 的调用。
+// 功能：分离 config_group：递归 detach_groups 与 detach_attrs，然后 configfs_remove_dir 删除组目录。
 // 名称：configfs_detach_group
 // 地址：0xc04d071c
 // 组件：Linux

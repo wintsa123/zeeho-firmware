@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rpc_dtablesize、LZCOUNT 的调用。
+// 功能：实现 svc_getreqset：处理相关业务逻辑；调用 _rpc_dtablesize、LZCOUNT、svc_getreq_common，根据条件分支处理，包含循环遍历。
 // 名称：svc_getreqset
 // 地址：0x41e25eec
 // 组件：libc-2.30.so

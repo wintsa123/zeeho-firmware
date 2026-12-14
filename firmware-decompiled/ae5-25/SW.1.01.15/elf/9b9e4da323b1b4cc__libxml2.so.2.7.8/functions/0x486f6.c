@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlOutputBufferCreateFilenameValue、xmlRegisterDefaultOutputCallbacks 的调用。
+// 功能：实现 xmlOutputBufferCreateFilename：初始化、分配或创建对象并建立所需关联；调用 __xmlOutputBufferCreateFilenameValue、xmlRegisterDefaultOutputCallbacks、xmlParseURI、xmlStrEqual、xmlURIUnescapeString，使用字符串 "file"，并访问全局量 DAT_000d6f14，根据条件分支处理。
 // 名称：xmlOutputBufferCreateFilename
 // 地址：0x486f6
 // 组件：libxml2.so.2.7.8

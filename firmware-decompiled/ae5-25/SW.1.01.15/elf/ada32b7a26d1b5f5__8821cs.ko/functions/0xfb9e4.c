@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_write_4byte、odm_read_1byte 的调用。
+// 功能：实现 _iqk_indirect_read_reg：查询、读取或获取所需数据；调用 odm_write_4byte、odm_read_1byte、odm_read_4byte，根据条件分支处理，包含循环遍历。
 // 名称：_iqk_indirect_read_reg
 // 地址：0xfb9e4
 // 组件：8821cs.ko

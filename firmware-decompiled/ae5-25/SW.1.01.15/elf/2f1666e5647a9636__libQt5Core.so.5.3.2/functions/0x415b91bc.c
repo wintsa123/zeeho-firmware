@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEvent::QEvent、QCoreApplication::notifyInternal 的调用。
+// 功能：实现 activateSocketNotifiers：处理相关业务逻辑；调用 QEventDispatcherUNIX::activateSocketNotifiers、QEvent::QEvent、FUN_415b95e4、QCoreApplication::notifyInternal、QEvent::~QEvent，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：activateSocketNotifiers
 // 地址：0x415b91bc
 // 组件：libQt5Core.so.5.3.2

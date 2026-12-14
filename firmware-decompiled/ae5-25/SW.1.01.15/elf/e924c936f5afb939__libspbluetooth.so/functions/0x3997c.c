@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrv_userReset：清理、释放相关资源或注销对象；调用 spbt::BpBlueToothImpl::btSrv_userReset、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
 // 名称：btSrv_userReset
 // 地址：0x3997c
 // 组件：libspbluetooth.so

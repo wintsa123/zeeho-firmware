@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 oom_badness_part_0 的调用。
+// 功能：OOM 得分入口：仅对用户态进程（mm 存在）或带 OOM 标记的用户任务调用 oom_badness_part_0，否则返回 0。
 // 名称：oom_badness
 // 地址：0xc0464d20
 // 组件：Linux

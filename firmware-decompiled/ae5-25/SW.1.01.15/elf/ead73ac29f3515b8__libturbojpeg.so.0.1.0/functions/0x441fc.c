@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、FloatVectorNeg 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 undefined1、FUN_0003be14、FUN_0004e488、SBORROW4、FloatVectorNeg，操作全局量 LAB_0004473a、LAB_000447c4，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000441fc
 // 地址：0x441fc
 // 组件：libturbojpeg.so.0.1.0

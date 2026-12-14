@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 fegetexceptflag：处理相关业务逻辑；返回处理结果。
 // 名称：fegetexceptflag
 // 地址：0x41f173bc
 // 组件：libm-2.30.so

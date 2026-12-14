@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、QHashData::freeNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 __aeabi_uidivmod、FUN_41b85650、FUN_41b85600、FUN_41b4ce1a、QHashData::freeNode，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41b85660
 // 地址：0x41b85660
 // 组件：libQt5Gui.so.5.3.2

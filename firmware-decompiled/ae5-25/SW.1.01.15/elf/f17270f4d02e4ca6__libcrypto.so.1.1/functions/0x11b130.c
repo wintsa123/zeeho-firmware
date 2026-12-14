@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 CRYPTO_cts128_decrypt：处理相关业务逻辑；调用 memcpy，根据条件分支处理，读写参数对象字段。
 // 名称：CRYPTO_cts128_decrypt
 // 地址：0x11b130
 // 组件：libcrypto.so.1.1

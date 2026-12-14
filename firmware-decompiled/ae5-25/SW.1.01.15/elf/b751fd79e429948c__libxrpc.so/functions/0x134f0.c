@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XOSAL::Semaphore::wait、XOSAL::Thread::exitPending 的调用。
+// 功能：实现 threadLoop：处理相关业务逻辑；调用 ASyncTransformor::threadLoop、XOSAL::Semaphore::wait、XOSAL::Thread::exitPending、dequeue、TransCaller::processRecv，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：threadLoop
 // 地址：0x134f0
 // 组件：libxrpc.so

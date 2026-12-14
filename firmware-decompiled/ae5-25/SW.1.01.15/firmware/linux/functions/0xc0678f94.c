@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、arm_copy_from_user 的调用。
+// 功能：实现 IPv4 接口 ioctl：处理 SIOCGIFADDR/SIOCSIFADDR/SIOCGIFBRDADDR/SIOCSIFBRDADDR/SIOCGIFNETMASK 等请求，拷入 ifreq、解析设备名，查/改 in_ifaddr 并触发地址增删通知，权限不足或参数非法返回错误。
 // 名称：devinet_ioctl
 // 地址：0xc0678f94
 // 组件：Linux

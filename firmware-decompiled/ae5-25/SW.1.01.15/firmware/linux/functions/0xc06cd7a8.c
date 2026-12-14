@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：带超时的 completion IO 等待(wait_for_completion_io_timeout)：与 wait_for_common_io_constprop_0 同逻辑，禁用中断检查 done 计数并挂 waiter，循环 io_schedule_timeout(timeout) 睡眠；每次醒来检查 done，完成则递减计数并返回(超时0→1)，最后恢复中断返回剩余时间。
 // 名称：wait_for_completion_io_timeout
 // 地址：0xc06cd7a8
 // 组件：Linux

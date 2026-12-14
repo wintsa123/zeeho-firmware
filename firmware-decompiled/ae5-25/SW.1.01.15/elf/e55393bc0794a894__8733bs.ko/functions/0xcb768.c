@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_bb_reg 的调用。
+// 功能：实现 phydm_get_per_path_anapar_jgr3：查询、读取或获取所需数据；调用 printk、odm_get_bb_reg、odm_set_bb_reg、phydm_set_bb_dbg_port、phydm_get_bb_dbg_port_val，使用字符串 "%s%sRTW: path-%d: "，并访问全局量 LAB_000cb828，根据条件分支处理。
 // 名称：phydm_get_per_path_anapar_jgr3
 // 地址：0xcb768
 // 组件：8733bs.ko

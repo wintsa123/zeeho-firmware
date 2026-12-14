@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup 的调用。
+// 功能：保存 HID 报告描述符副本：用 kmemdup 复制原始描述符到 dev_rdesc，分配失败返回 -ENOMEM。
 // 名称：hid_parse_report
 // 地址：0xc0604d84
 // 组件：Linux

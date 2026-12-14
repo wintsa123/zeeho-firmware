@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pow、SUB84 的调用。
+// 功能：RetryTokenBucket 的 CalculateTimeWindow 实现：由测量速率与当前令牌数计算 CUBIC 调整的时间窗口。
 // 名称：CalculateTimeWindow
 // 地址：0x37ae20
 // 组件：libaws-cpp-sdk-core.so

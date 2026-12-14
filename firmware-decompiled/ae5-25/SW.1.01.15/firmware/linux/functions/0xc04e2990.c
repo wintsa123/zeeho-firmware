@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的设置路径（fuse_set_nowrite），调用 software_udf、fuse_set_nowrite_part_0、init_wait_entry。
+// 功能：进入写保护并排空写回：检查 inode 写回链表非空，递增 nowrite 计数（减 0x80000000），若仍有写回未完成则在 inode page_waitq 上睡眠等待。
 // 名称：fuse_set_nowrite
 // 地址：0xc04e2990
 // 组件：Linux

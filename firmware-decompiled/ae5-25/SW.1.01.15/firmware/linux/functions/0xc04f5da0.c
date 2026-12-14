@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs2_checkpt_find_block、yaffs2_do_endian_hdr_part_0 的调用。
+// 功能：读取 checkpoint 数据流：缓冲耗尽时调用 yaffs2_checkpt_find_block 并读入下一个 checkpoint chunk，校验魔数、序号、校验和与尾标记，逐字节返回数据并累计校验和。
 // 名称：yaffs2_checkpt_rd
 // 地址：0xc04f5da0
 // 组件：Linux

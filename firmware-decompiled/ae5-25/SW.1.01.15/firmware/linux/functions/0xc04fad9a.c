@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、__do_div64 的调用。
+// 功能：YAFFS 块数计算辅助：把 64 位字节数（param_1 低字、param_2 高字）除以每块大小 param_3，得到块数；32 位与 64 位除法分别走 __udivsi3/__do_div64。
 // 名称：YCALCBLOCKS
 // 地址：0xc04fad9a
 // 组件：Linux

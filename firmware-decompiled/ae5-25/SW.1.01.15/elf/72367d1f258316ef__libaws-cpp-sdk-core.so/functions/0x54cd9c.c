@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_table_init 的调用。
+// 功能：初始化端点求值作用域与默认变量：建立哈希表、复制请求上下文/规则集元数据；入参 param_1、param_2、param_3、param_4、param_5，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054cd9c
 // 地址：0x54cd9c
 // 组件：libaws-cpp-sdk-core.so

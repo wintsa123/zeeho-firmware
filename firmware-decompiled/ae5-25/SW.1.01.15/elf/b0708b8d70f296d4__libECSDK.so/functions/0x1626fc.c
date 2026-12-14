@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSTypeName、LogMsgWithLevel 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 DNSTypeName、LogMsgWithLevel、s、ResourceRecordAnswersQuestion、AnswerCurrentQuestionWithResourceRecord，使用字符串 "CacheRecordDeferredAdd ERROR m->CurrentQuesti…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001626fc
 // 地址：0x1626fc
 // 组件：libECSDK.so

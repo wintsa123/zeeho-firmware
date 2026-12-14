@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：向 memblock.memory 添加物理内存范围：若 base+size 溢出则截断，调用 memblock_add_range(&memblock.memory, base, size, NUMA_NO_NODE, MEMBLOCK_NONE) 并返回错误码。
 // 名称：memblock_add
 // 地址：0xc0485b94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。在临界区创建 0x5c 字节对象，配置回调及描述符并安装到索引表，按条件计算时序寄存器值并提交调度。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 isCurrentModePrivileged、isIRQinterruptsEnabled、disableIRQinterrupts、func_0x0008218c、enableIRQinterrupts，操作全局量 LAB_00105326、LAB_00104d42，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00104d04
 // 地址：0x104d04
 // 组件：fw_patch_u03.bin

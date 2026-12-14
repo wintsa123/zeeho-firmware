@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::Parcel、IMemoryHeap::getInterfaceDescriptor 的调用。
+// 功能：实现 assertReallyMapped：处理异常、断言或终止执行流程；调用 android::BpMemoryHeap::assertReallyMapped、Parcel::Parcel、IMemoryHeap::getInterfaceDescriptor、Parcel::writeInterfaceToken、Parcel::readFileDescriptor，使用字符串 "IMemory"，根据条件分支处理，读写参数对象字段。
 // 名称：assertReallyMapped
 // 地址：0x31394
 // 组件：libbinder.so

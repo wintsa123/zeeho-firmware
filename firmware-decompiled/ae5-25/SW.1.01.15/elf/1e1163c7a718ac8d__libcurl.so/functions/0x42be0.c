@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 curl_share_setopt：处理相关业务逻辑；调用 FUN_00020300、FUN_0001d1b0、FUN_0002cae4、FUN_000202b0、FUN_0002cb0c，操作全局量 DAT_00075880、DAT_00075874，按多分支选择处理路径，读写参数对象字段。
 // 名称：curl_share_setopt
 // 地址：0x42be0
 // 组件：libcurl.so

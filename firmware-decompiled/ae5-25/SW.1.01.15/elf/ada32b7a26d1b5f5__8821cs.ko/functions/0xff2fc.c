@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_4byte、odm_write_4byte 的调用。
+// 功能：实现 _dpk_set_dpk_sram_to_10_8821c：设置、写入或发送数据；调用 odm_read_4byte、odm_write_4byte，包含循环遍历。
 // 名称：_dpk_set_dpk_sram_to_10_8821c
 // 地址：0xff2fc
 // 组件：8821cs.ko

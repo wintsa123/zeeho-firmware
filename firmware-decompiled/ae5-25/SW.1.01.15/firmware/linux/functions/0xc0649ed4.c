@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_iterate、kfree_skb 的调用。
+// 功能：netfilter 钩子链慢路径：循环 nf_iterate 取裁决，NF_ACCEPT/NF_STOLEN 返回 1，NF_DROP 释放 skb 并返回负错误码，NF_QUEUE 调用 nf_queue 入队，重新取下一钩子继续执行。
 // 名称：nf_hook_slow
 // 地址：0xc0649ed4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、printk 的调用。
+// 功能：inotify group 关闭时 idr 仍存条目的告警回调：首次触发时 warn_slowpath_fmt 报告可能的内存泄漏，并在条目有效时 printk 输出 mark 的 wd 与 inode 信息，返回 0
 // 名称：idr_callback
 // 地址：0xc04b9860
 // 组件：Linux

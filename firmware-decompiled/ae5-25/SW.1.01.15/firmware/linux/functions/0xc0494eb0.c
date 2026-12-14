@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_module 的调用。
+// 功能：字符设备号探测：请求加载 char-major-X-Y 模块，失败后回退请求 char-major-X，返回 0
 // 名称：base_probe
 // 地址：0xc0494eb0
 // 组件：Linux

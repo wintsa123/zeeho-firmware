@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfcomm_can_send_packet_now 的调用。
+// 功能：查询串口实例当前是否可发送 RFCOMM 数据（空实例返回，非空转调底层按信道发送能力检查）。
 // 名称：lib_serial_port_can_send
 // 地址：0x6df3c
 // 组件：libbt-ipc.so

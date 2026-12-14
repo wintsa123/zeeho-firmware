@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d5594e、FUN_ram_02d55982。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d5594e、FUN_ram_02d55982、FUN_ram_02e6869e、FUN_ram_02d4da32、FUN_ram_02db4f6c，使用字符串 "SubPic: No Available SubPic: [%d], Display En…"，根据条件分支处理。
 // 名称：FUN_ram_02d4db66
 // 地址：0x2d4db66
 // 组件：eCos

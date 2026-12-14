@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 2。
+// 功能：实现 xmlSAXVersion：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff、0x9bd61、0x9bb8d，返回处理结果。
 // 名称：xmlSAXVersion
 // 地址：0x9cc90
 // 组件：libxml2.so.2.7.8

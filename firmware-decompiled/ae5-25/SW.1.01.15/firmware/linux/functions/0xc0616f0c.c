@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 _DAT_c084bd88 是否为空。
+// 功能：socket ioctl 总入口：按命令码分发 DLCI、VLAN、bridge 扩展钩子、f_getown、FIONREAD、dev_ioctl、路由/接口查询等，并在需要时请求加载 8021q/bridge 模块。
 // 名称：sock_ioctl
 // 地址：0xc0616f0c
 // 组件：Linux

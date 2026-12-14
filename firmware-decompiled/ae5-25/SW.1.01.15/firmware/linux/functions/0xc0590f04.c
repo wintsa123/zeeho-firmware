@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_mq_freeze_queue、__loop_update_dio 的调用。
+// 功能：切换 loop 设备的 backing 文件：冻结队列、替换文件与块大小/偏移，重新评估直接 IO 并解冻。
 // 名称：loop_switch
 // 地址：0xc0590f04
 // 组件：Linux

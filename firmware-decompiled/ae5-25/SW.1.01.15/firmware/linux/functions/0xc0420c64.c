@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_wait_queue、wait_consider_task 的调用。
+// 功能：等待子进程状态变化：初始化 wait 结构加入 wait_chldexit 队列，遍历子进程与线程调用 wait_consider_task，必要时 schedule 等待。
 // 名称：do_wait
 // 地址：0xc0420c64
 // 组件：Linux

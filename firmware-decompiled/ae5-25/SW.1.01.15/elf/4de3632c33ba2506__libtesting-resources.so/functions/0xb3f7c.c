@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::reportable_test_count 的调用。
+// 功能：返回可报告测试数量（委托给 UnitTestImpl）。
 // 名称：reportable_test_count
 // 地址：0xb3f7c
 // 组件：libtesting-resources.so

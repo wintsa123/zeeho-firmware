@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_next_split、aws_hash_table_find 的调用。
+// 功能：沿对象/数组路径解析端点值：按路径片段分发到对象/数组求值并更新输出游标；入参 param_1、param_2、param_3、param_4、param_5，返回处理结果。
 // 名称：FUN_0054dcd0
 // 地址：0x54dcd0
 // 组件：libaws-cpp-sdk-core.so

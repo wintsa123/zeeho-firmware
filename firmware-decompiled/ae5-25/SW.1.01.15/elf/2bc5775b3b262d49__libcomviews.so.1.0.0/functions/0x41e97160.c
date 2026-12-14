@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QSharedPointer 的调用。
+// 功能：QHash<QString,QSharedPointer<QPixmap>> 节点复制：复制 key 并增引用，拷贝 QSharedPointer 值。
 // 名称：duplicateNode
 // 地址：0x41e97160
 // 组件：libcomviews.so.1.0.0

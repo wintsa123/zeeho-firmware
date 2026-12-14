@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_cursor_split_on_char 的调用。
+// 功能：IMDS 多行文本结果转换回调：成功时将响应按换行分割为字符串列表并回调上层，随后释放上下文。
 // 名称：FUN_00409fe8
 // 地址：0x409fe8
 // 组件：libaws-cpp-sdk-core.so

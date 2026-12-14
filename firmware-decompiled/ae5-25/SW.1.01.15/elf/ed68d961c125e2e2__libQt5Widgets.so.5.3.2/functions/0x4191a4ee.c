@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::tr、QString::fromLatin1_helper 的调用。
+// 功能：实现 aboutQt：处理相关业务逻辑；调用 QMessageBox::aboutQt、QMetaObject::tr、QString::fromLatin1_helper、QString::arg、FUN_4186e0ca，使用字符串 "5.3.2"，根据条件分支处理，返回处理结果。
 // 名称：aboutQt
 // 地址：0x4191a4ee
 // 组件：libQt5Widgets.so.5.3.2

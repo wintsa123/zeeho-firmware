@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回普通 QR 指定版本/纠错级别的数据码字长度。
 // 名称：QRspec_getDataLength
 // 地址：0x41ea9ab8
 // 组件：libcomviews.so.1.0.0

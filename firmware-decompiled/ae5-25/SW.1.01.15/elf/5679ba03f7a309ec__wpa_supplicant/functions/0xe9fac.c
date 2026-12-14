@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_hdr、nlmsg_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nlmsg_hdr、nlmsg_data、genlmsg_attrdata、genlmsg_attrlen、nla_parse，使用字符串 ".tmp"，并访问全局量 DAT_0017226a，根据条件分支处理。
 // 名称：FUN_000e9fac
 // 地址：0xe9fac
 // 组件：wpa_supplicant

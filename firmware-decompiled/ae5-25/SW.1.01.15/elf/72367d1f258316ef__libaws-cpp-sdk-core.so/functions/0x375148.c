@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、begin 的调用。
+// 功能：AWSAuthHelper 的 CanonicalizeHeaders 实现：规范化 HTTP 头（小写名、裁剪合并空白、排序），输出待签名头列表和相关中间状态。
 // 名称：CanonicalizeHeaders
 // 地址：0x375148
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vma_gap_update、__rb_insert_augmented 的调用。
+// 功能：把 VMA 红黑树节点插入 mm->mm_rb 的指定父/位置，初始化 subtree gap 并调用 vma_gap_update 向上更新，是 vma_link 的树插入阶段。
 // 名称：__vma_link_rb
 // 地址：0xc047e25c
 // 组件：Linux

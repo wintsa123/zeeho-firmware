@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 putchar 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000133fc、FUN_000133e4、FUN_00011cc4、putchar、puts，使用字符串 "Could not read pending message."，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000128c0
 // 地址：0x128c0
 // 组件：hostapd_cli

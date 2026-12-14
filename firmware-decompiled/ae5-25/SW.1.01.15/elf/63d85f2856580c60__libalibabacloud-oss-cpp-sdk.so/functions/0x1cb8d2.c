@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>：处理相关业务逻辑；调用 std::allocator<std::__cxx11::string > >、std::allocator<std::__cxx11::string>>、__niter_base<std::__cxx11::string*>。
 // 名称：__relocate_a<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>
 // 地址：0x1cb8d2
 // 组件：libalibabacloud-oss-cpp-sdk.so

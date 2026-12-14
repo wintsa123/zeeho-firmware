@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DebugStatus2Name 的调用。
+// 功能：实现 gcoSURF_Flush：复制、移动或整理数据；调用 FUN_00028bc4、gcoOS_DebugStatus2Name，操作全局量 DAT_00055534，返回处理结果。
 // 名称：gcoSURF_Flush
 // 地址：0x21ccc
 // 组件：libGAL.so

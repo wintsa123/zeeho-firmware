@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_file_ns 的调用。
+// 功能：在类的 sysfs 目录创建属性文件，类指针为空时返回 -EINVAL。
 // 名称：class_create_file_ns
 // 地址：0xc0585f14
 // 组件：Linux

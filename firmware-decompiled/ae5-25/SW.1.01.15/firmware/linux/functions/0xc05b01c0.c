@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_wait_status_ready_constprop_0、nand_wait_ready 的调用。
+// 功能：标准 NAND 命令发送：根据命令选择写列/行地址周期，处理读/编程/擦除等待与状态检查。
 // 名称：nand_command
 // 地址：0xc05b01c0
 // 组件：Linux

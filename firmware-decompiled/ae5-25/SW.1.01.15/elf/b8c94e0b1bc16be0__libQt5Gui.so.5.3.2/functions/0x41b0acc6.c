@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41aefe48、FUN_41b0bece。
+// 功能：实现 detachButKeepEngineData：清理、释放相关资源或注销对象；调用 QFontPrivate::detachButKeepEngineData、FUN_41aefe48、FUN_41b0bece，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：detachButKeepEngineData
 // 地址：0x41b0acc6
 // 组件：libQt5Gui.so.5.3.2

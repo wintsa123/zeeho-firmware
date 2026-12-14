@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_add_pack 的调用。
+// 功能：把packet socket挂入fanout组：dev_add_pack注册协议钩子并加入fanout成员链表。
 // 名称：__fanout_link
 // 地址：0xc06c04fc
 // 组件：Linux

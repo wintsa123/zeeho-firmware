@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __normal_iterator 的调用。
+// 功能：对 std::vector<unsigned char> 迭代器执行 operator+，把元素偏移量加到内部指针并返回新迭代器。
 // 名称：operator+
 // 地址：0x367d38
 // 组件：libaws-cpp-sdk-core.so

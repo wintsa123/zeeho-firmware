@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 != 0。
+// 功能：实现 __ieee_exceptions_MOD_ieee_support_flag_noarg：处理相关业务逻辑；调用 FUN_000240ec，返回处理结果。
 // 名称：__ieee_exceptions_MOD_ieee_support_flag_noarg
 // 地址：0xa5394
 // 组件：libgfortran.so.5.0.0

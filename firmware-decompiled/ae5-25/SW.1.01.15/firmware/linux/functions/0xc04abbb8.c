@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__inode_wait_for_writeback 的调用。
+// 功能：同步单个 inode 的另一实现路径：与 writeback_single_inode 同构，先做 i_state 一致性告警及 I_SYNC 冲突等待(WB_SYNC_ALL 才等待)，确认有脏数据后置 I_SYNC 并调用 __writeback_single_inode；写回后若已不脏则摘除 io 链表并 wb_io_lists_depopulated，清 I_SYNC、inode_add_lru、wake_up_bit 等待者后返回。
 // 名称：sync_inode
 // 地址：0xc04abbb8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scan_positives、dput 的调用。
+// 功能：实现基于 dcache 的目录 readdir：根据 ctx->pos 先输出 "."(ino=inode->i_ino) 与 ".."(ino=parent ino) 两个特殊项；随后循环调用 scan_positives 取下一个有效子 dentry，并通过 dir_emit 回调输出 d_name、d_inode->i_ino 与 d_type；每成功输出一项将 64 位 pos 递增，结束时整理游标链表并 dput 旧游标。
 // 名称：dcache_readdir
 // 地址：0xc04a9b84
 // 组件：Linux

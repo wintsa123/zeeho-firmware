@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、css_task_iter_advance_css_set 的调用。
+// 功能：推进 css_task_iter 到当前 css_set 的下一个任务；当前 cset 遍历完时切换下一 css_set，缺少任务链表时发出警告。
 // 名称：css_task_iter_advance
 // 地址：0xc0457950
 // 组件：Linux

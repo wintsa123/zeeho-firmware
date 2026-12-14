@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_netdev_mqs、mmiocpy 的调用。
+// 功能：按 rtnl_link_ops 创建 net_device：根据 ops->get_link_net 或 dev->rtnl_link_ops 确定 txqs/rxqs，调用 alloc_netdev_mqs 分配并初始化名字空间、名字、地址长度、ops 指针，设置 operstate/group 后返回。
 // 名称：rtnl_create_link
 // 地址：0xc06344c0
 // 组件：Linux

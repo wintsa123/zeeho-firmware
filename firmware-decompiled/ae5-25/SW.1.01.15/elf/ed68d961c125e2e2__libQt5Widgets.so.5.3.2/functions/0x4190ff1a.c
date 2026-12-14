@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internalSetText、internalUndo 的调用。
+// 功能：实现 finishChange：处理相关业务逻辑；调用 QWidgetLineControl::finishChange、FUN_4186e0fe、FUN_4186dff2、internalSetText、FUN_4186e0ca，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：finishChange
 // 地址：0x4190ff1a
 // 组件：libQt5Widgets.so.5.3.2

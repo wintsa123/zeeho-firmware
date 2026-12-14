@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、nl_cb_put 的调用。
+// 功能：实现 nl_socket_set_cb：中止执行流程或报告断言失败；调用 fprintf、__assert_fail、nl_cb_put、nl_cb_get，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。
 // 名称：nl_socket_set_cb
 // 地址：0x1e7d0
 // 组件：libnl-3.so.200.26.0

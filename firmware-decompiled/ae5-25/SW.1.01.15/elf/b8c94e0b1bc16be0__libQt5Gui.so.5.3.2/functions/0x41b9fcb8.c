@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion::rects、QRegion::boundingRect 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、QRegion::rects、FUN_41ad6b32、QRegion、FUN_41ad6b0a，使用字符串 "QRegion(size="，并访问全局量 DAT_41bd3ab1，包含循环遍历。
 // 名称：operator<<
 // 地址：0x41b9fcb8
 // 组件：libQt5Gui.so.5.3.2

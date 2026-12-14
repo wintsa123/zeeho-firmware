@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail 的调用。
+// 功能：头部线性区不足时按需拉取 skb 数据：headlen 小于请求长度时调用 __pskb_pull_tail 拉取至多指定上限字节，成功返回 0，失败返回 -ENOMEM 或 -EPROTO。
 // 名称：skb_maybe_pull_tail
 // 地址：0xc061e150
 // 组件：Linux

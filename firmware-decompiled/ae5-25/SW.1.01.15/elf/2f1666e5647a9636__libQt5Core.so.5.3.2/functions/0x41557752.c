@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo、exists 的调用。
+// 功能：实现 exists：处理相关业务逻辑；调用 QFileInfo::exists、FUN_41573570、FUN_41573e04、FUN_41577040、operator_new，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：exists
 // 地址：0x41557752
 // 组件：libQt5Core.so.5.3.2

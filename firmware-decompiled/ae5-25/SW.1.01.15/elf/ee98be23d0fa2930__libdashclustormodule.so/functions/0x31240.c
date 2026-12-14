@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<BtPhoneHistoryRecord>::detach_helper，无条件分离共享存储并深拷贝全部元素。
 // 名称：detach_helper
 // 地址：0x31240
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、cJSON_AS4CPP_ParseWithLengthOpts 的调用。
+// 功能：解析 JSON 文本：跳过 BOM 和空白后调用解析器，按 require_null_terminated 校验尾部，并输出解析结束位置
 // 名称：cJSON_AS4CPP_ParseWithOpts
 // 地址：0x31b32c
 // 组件：libaws-cpp-sdk-core.so

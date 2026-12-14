@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrGetThreadIndex、CsrPanic 的调用。
+// 功能：实现 CsrSchedBgintReg：处理相关业务逻辑；调用 CsrGetThreadIndex、CsrPanic、CsrMutexLock、CsrMutexUnlock、__stack_chk_fail，使用字符串 "CsrSchedBgintReg not called from scheduler th…"，并访问全局量 DAT_00485c24，根据条件分支处理。
 // 名称：CsrSchedBgintReg
 // 地址：0x29a7c0
 // 组件：libGbtsTask.so

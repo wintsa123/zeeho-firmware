@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_out_of_range_fmt、wcslen 的调用。
+// 功能：实现 compare：检查条件或比较数据并返回判断结果；调用 std::__cxx11::wstring::compare、__throw_out_of_range_fmt、__pos、size、wcslen，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，根据条件分支处理，返回处理结果。
 // 名称：compare
 // 地址：0x41d19c30
 // 组件：libstdc++.so.6.0.28

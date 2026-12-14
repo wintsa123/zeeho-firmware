@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、av_opt_find 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 __isoc99_sscanf、FUN_00025368、av_opt_find、av_opt_next、strcmp，使用字符串 "%d%*1[:/]%d%c"，并访问全局量 LAB_00026940，根据条件分支处理。
 // 名称：FUN_00026890
 // 地址：0x26890
 // 组件：libavutil.so.54.15.100

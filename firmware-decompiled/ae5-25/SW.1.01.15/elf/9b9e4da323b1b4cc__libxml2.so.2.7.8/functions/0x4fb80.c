@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRegExecPushString、xmlRegFreeExecCtxt 的调用。
+// 功能：实现 xmlValidatePopElement：检查条件或比较数据并返回判断结果；调用 xmlRegExecPushString、FUN_0004bf50、xmlRegFreeExecCtxt，使用字符串 "Element %s content does not follow the DTD, E…"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlValidatePopElement
 // 地址：0x4fb80
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：重置链表节点，把前后指针清空
 // 名称：FUN_00451ebc
 // 地址：0x451ebc
 // 组件：libaws-cpp-sdk-core.so

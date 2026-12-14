@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_lookup_slot、software_udf 的调用。
+// 功能：替换 shmem radix 树条目：校验旧条目与预期一致，再写入新页或 swap 项。
 // 名称：shmem_radix_tree_replace
 // 地址：0xc04718d8
 // 组件：Linux

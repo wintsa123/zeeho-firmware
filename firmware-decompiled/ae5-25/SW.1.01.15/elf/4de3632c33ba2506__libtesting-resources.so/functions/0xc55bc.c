@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取纳秒级 steady_clock time_point 的 time_since_epoch，把内部 8 字节 duration 拷贝返回。
 // 名称：time_since_epoch
 // 地址：0xc55bc
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_rwlock_rdlock、pthread_rwlock_unlock 的调用。
+// 功能：实现 nl_cache_ops_lookup：查询、读取或获取所需数据；调用 pthread_rwlock_rdlock、FUN_00019f9c、pthread_rwlock_unlock，操作全局量 DAT_000353e4，返回处理结果。
 // 名称：nl_cache_ops_lookup
 // 地址：0x19fd4
 // 组件：libnl-3.so.200.26.0

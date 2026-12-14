@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、try_to_take_rt_mutex 的调用。
+// 功能：实时互斥锁阻塞加锁慢路径(rt_mutex_slowlock)：关中断后先 try_to_take_rt_mutex 快速尝试；失败则保存任务状态，若有超时对象则将其时间差写入 hrtimer 并 hrtimer_start_range_ns 启动；调用 task_blocks_on_rt_mutex 登记 waiter 并检测死锁(返回 -EDEADLK)，再 __rt_mutex_slowlock 循环阻塞；失败时清除状态并 remove_waiter，遇死锁且不允许 try 时打印 "rtmutex deadlock detected\n" 后死循环(防止死锁蔓延)；结束时修复 waiters、hrtimer_cancel，返回结果。
 // 名称：rt_mutex_slowlock
 // 地址：0xc06ce134
 // 组件：Linux

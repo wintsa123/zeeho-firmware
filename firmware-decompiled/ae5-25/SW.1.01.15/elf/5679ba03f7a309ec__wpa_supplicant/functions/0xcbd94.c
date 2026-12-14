@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000cbd4c、memcmp、FUN_00020a34，使用字符串 "Could not read SSID from driver"，并访问全局量 LAB_000cbe6e，根据条件分支处理。
 // 名称：FUN_000cbd94
 // 地址：0xcbd94
 // 组件：wpa_supplicant

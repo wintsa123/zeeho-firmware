@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::test_to_run_count、std::__cxx11::string::c_str 的调用。
+// 功能：Pretty 打印器处理测试迭代结束：输出通过/失败测试统计、耗时与最终成功失败标记。
 // 名称：OnTestIterationEnd
 // 地址：0xad1ac
 // 组件：libtesting-resources.so

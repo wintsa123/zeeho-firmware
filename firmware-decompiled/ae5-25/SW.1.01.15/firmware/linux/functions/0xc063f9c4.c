@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、qdisc_lookup_default 的调用。
+// 功能：设置系统默认 qdisc 类型（sysctl）：检查 CAP_NET_ADMIN，查找内置默认 qdisc 操作集，找不到时 request_module 加载 sch_%s 后重试；成功则替换默认 qdisc 指定项并释放旧模块引用，失败返回 -ENOENT。
 // 名称：qdisc_set_default
 // 地址：0xc063f9c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_write_txagc_1byte_8821c、config_phydm_read_txagc_8821c 的调用。
+// 功能：实现 _dpk_set_bbtxagc_8821c：设置、写入或发送数据；调用 phydm_write_txagc_1byte_8821c、config_phydm_read_txagc_8821c，包含循环遍历。
 // 名称：_dpk_set_bbtxagc_8821c
 // 地址：0xff382
 // 组件：8821cs.ko

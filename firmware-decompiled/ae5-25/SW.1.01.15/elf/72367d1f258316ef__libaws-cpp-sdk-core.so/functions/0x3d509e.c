@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_allocate_map、_M_deallocate_map 的调用。
+// 功能：在 deque<function<void()>*> 需要更多节点槽时重新分配 map 并复制原有节点指针，更新 start/finish 的节点定位。
 // 名称：_M_reallocate_map
 // 地址：0x3d509e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dcgettext 的调用。
+// 功能：实现 yperr_string：处理相关业务逻辑；调用 __dcgettext，使用字符串 "Success"，按多分支选择处理路径，返回处理结果。
 // 名称：yperr_string
 // 地址：0x135cc
 // 组件：libnsl-2.30.so

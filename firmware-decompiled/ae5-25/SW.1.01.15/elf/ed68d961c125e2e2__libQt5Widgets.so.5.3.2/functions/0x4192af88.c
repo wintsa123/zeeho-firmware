@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QHeaderView::saveState。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4192efc4、FUN_4192ee40、FUN_41873c34、FUN_4192eff8、FUN_4192a758，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4192af88
 // 地址：0x4192af88
 // 组件：libQt5Widgets.so.5.3.2

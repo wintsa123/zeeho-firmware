@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的探测路径（platform_drv_probe），调用 dev_pm_domain_attach、dev_pm_domain_detach、dev_warn。
+// 功能：平台驱动的 probe 包装：先附加 PM 域，再调用 platform_driver->probe(pdev)，失败时解除 PM 域；驱动不支持延迟探测时把 -EPROBE_DEFER 转为 -ENODEV 并告警。
 // 名称：platform_drv_probe
 // 地址：0xc0586824
 // 组件：Linux

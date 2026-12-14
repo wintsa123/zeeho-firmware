@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_rssi_monitor_h2c 的调用。
+// 功能：实现 phydm_calculate_rssi_min_max：处理相关业务逻辑；调用 printk、phydm_rssi_monitor_h2c，使用字符串 "%s%sRTW: [PHYDM] %s ======> "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_calculate_rssi_min_max
 // 地址：0xe7648
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_acquire 的调用。
+// 功能：增加服务器引导对象引用计数
 // 名称：aws_server_bootstrap_acquire
 // 地址：0x456678
 // 组件：libaws-cpp-sdk-core.so

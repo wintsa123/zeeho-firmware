@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02ddb802。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02ddb802，使用字符串 "[H264]%s ERROR: H.264 got NULL sps/pps "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dd6280
 // 地址：0x2dd6280
 // 组件：eCos

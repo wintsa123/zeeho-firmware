@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：未初始化区间拷贝的分发实现：对可平凡拷贝类型直接搬移，否则逐个构造
 // 名称：__uninit_copy<std::move_iterator<void**>,void**>
 // 地址：0x32833e
 // 组件：libaws-cpp-sdk-core.so

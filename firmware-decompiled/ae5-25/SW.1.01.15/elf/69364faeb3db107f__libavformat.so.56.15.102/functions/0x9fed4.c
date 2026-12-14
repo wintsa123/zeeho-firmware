@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、av_free 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memcpy、FUN_0009c4d8、av_free、av_init_packet、av_log，使用字符串 "Dropped corrupted packet (stream = %d) "，并访问全局量 LAB_0009fee8，根据条件分支处理。
 // 名称：FUN_0009fed4
 // 地址：0x9fed4
 // 组件：libavformat.so.56.15.102

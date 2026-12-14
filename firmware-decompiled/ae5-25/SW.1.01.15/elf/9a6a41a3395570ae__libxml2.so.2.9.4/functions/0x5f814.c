@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、htmlDefaultSAXHandlerInit 的调用。
+// 功能：实现 htmlParseDocument：解析输入并执行相应处理流程；调用 xmlInitParser、htmlDefaultSAXHandlerInit、FUN_0005ae40、xmlParserInputGrow、__xmlDefaultSAXLocator，使用字符串 "htmlParseDocument: context error "，并访问全局量 LAB_0005f89c，根据条件分支处理。
 // 名称：htmlParseDocument
 // 地址：0x5f814
 // 组件：libxml2.so.2.9.4

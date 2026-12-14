@@ -1,4 +1,4 @@
-// 功能：功能未能确认；工作队列的注册路径（workqueue_sysfs_register），调用 warn_slowpath_null、kmem_cache_alloc、dev_set_name。
+// 功能：注册工作队列的 sysfs 设备：分配 wq_device、设置设备名、device_register 并创建属性文件，失败时回滚注销，成功后发送 kobject uevent。
 // 名称：workqueue_sysfs_register
 // 地址：0xc042dc50
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strtoul 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getenv、strtoul、strcmp、getuid、geteuid，使用字符串 "ULPATH_DEBUG"，并访问全局量 DAT_00058af8，根据条件分支处理。
 // 名称：FUN_0003cecc
 // 地址：0x3cecc
 // 组件：libmount.so.1.1.0

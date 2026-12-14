@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的注册路径（blk_mq_sysfs_register），调用 blk_mq_register_hctx。
+// 功能：注册队列下所有 hctx 的 sysfs 对象，失败时返回错误码。
 // 名称：blk_mq_sysfs_register
 // 地址：0xc0523440
 // 组件：Linux

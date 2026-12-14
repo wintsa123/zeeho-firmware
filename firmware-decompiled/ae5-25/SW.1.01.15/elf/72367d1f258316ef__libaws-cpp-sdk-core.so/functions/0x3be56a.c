@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_key、_M_get_insert_hint_unique_pos 的调用。
+// 功能：按位置提示向 map<string,Profile> 唯一插入右值字符串键及 Profile 值，成功时链接新节点并返回其迭代器。
 // 名称：_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<std::__cxx11::string&&>,std::tuple<>>
 // 地址：0x3be56a
 // 组件：libaws-cpp-sdk-core.so

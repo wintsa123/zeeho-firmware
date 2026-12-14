@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 feof、ferror 的调用。
+// 功能：文件输入流状态查询：输出 EOF 与错误状态
 // 名称：FUN_0046df70
 // 地址：0x46df70
 // 组件：libaws-cpp-sdk-core.so

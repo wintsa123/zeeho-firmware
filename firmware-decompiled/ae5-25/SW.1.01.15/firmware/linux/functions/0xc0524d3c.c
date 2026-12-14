@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_free_devt_part_0、warn_slowpath_null 的调用。
+// 功能：gendisk 的释放回调：释放动态/扩展 dev_t，释放分区表与 part0 设备，percpu_ref_exit、blk_put_queue 并 kfree 磁盘结构。
 // 名称：disk_release
 // 地址：0xc0524d3c
 // 组件：Linux

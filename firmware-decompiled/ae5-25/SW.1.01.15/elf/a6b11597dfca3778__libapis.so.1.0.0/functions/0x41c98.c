@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::detach_helper、QtPrivate::RefCount::deref 的调用。
+// 功能：QHash<QString,unsigned char>::detach()：当哈希数据共享计数大于 1 时调用 QHashData::detach_helper 复制哈希（duplicateNode/deleteNode2，节点大小 0x10），旧数据引用计数归零时 free_helper，并更新 d 指针。
 // 名称：detach
 // 地址：0x41c98
 // 组件：libapis.so.1.0.0

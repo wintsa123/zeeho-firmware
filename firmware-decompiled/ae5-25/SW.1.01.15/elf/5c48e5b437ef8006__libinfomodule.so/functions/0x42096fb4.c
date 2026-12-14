@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 以双引号包裹形式输出 QString 并结束本次输出。
 // 名称：operator<<
 // 地址：0x42096fb4
 // 组件：libinfomodule.so

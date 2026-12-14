@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、std::__cxx11::string::string 的调用。
+// 功能：ECCallBack::OnOTAUpdateProgress：输出 OTA 进度日志（sid、progress、LeftTime、otaLeftTime），拷贝 sid 字符串并转发给 EasyConnectModuleImpl::OnOTAUpdateProgressHandler。
 // 名称：OnOTAUpdateProgress
 // 地址：0x2ae6c
 // 组件：libeasyconnectmodule.so

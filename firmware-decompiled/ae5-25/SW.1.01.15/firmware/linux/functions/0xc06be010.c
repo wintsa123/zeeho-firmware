@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipip6_tunnel_lookup_constprop_0、__xfrm_policy_check 的调用。
+// 功能：接收IPv4-in-IPv6隧道报文：ipip6_tunnel_lookup找到隧道，xfrm策略检查后用__iptunnel_pull_header剥离外层并经ip_tunnel_rcv交付。
 // 名称：ipip_rcv
 // 地址：0xc06be010
 // 组件：Linux

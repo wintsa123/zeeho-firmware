@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x20 处的操作。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_0001fcec，使用字符串 "/proc/usb_verify_test/hub_level_set"，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001fd20
 // 地址：0x1fd20
 // 组件：device_server

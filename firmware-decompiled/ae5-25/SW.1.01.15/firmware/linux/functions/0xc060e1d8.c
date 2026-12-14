@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 print_binder_transaction_log_entry 的调用。
+// 功能：binder 事务日志 seq_file 展示：先输出环形缓冲中写位置之后的记录，再输出回绕前从头开始的记录。
 // 名称：binder_transaction_log_show
 // 地址：0xc060e1d8
 // 组件：Linux

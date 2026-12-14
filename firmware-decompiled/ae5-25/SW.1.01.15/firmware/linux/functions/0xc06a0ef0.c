@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_get_lladdr、ndisc_send_rs 的调用。
+// 功能：RS 定时器回调：在接口上通过 ndisc_send_rs 发送路由器请求，若尚未收到 RA 则按退避策略重新设定下一次 RS 定时。
 // 名称：addrconf_rs_timer
 // 地址：0xc06a0ef0
 // 组件：Linux

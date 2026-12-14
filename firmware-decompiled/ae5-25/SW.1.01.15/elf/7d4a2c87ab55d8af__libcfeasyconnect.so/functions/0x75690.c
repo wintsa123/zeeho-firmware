@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BSD 左侧盲区预警灯：配置字允许且参数为1/2时保存参数，否则置0，并刷新警告视图。
 // 名称：slots_lamp_bsdl_warn_state
 // 地址：0x75690
 // 组件：libcfeasyconnect.so

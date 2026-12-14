@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003c092。
+// 功能：实现 rtw_mi_check_mlmeinfo_state：检查条件或比较数据并返回判断结果；调用 FUN_0003c092。
 // 名称：rtw_mi_check_mlmeinfo_state
 // 地址：0x3d04e
 // 组件：8821cs.ko

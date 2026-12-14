@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置签名有效期：把 seconds 写入签名配置的 expiration_in_seconds 字段。
 // 名称：SetExpirationInSeconds
 // 地址：0x3f1ca0
 // 组件：libaws-cpp-sdk-core.so

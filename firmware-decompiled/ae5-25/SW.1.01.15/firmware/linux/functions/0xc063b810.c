@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、netdev_store_constprop_0 的调用。
+// 功能：写入 gro_flush_timeout 的 sysfs store：检查 CAP_NET_ADMIN 后委托通用 netdev_store 辅助，用 gro_flush_timeout 设置回调更新 NAPI GRO 刷新超时。
 // 名称：gro_flush_timeout_store
 // 地址：0xc063b810
 // 组件：Linux

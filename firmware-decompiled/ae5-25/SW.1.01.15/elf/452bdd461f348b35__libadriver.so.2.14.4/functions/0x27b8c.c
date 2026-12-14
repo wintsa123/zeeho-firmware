@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plf_mem_init、regs0_init 的调用。
+// 功能：实现 AUDIF_HW_Init：初始化、分配或创建对象并建立所需关联；调用 plf_mem_init、regs0_init、plf_mem_noncache_alloc、pthread_attr_init、pthread_attr_setinheritsched，操作全局量 DAT_00043670、DAT_00043674，返回处理结果。
 // 名称：AUDIF_HW_Init
 // 地址：0x27b8c
 // 组件：libadriver.so.2.14.4

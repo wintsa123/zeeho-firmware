@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 fopen、__errno_location、strerror、bw_debug、fgets，使用字符串 "rt"，并访问全局量 DAT_00041cf8，根据条件分支处理。
 // 名称：FUN_000272ec
 // 地址：0x272ec
 // 组件：librtkvnd.so

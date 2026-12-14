@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 insertBlock、QTextListFormat::QTextListFormat 的调用。
+// 功能：实现 insertList：设置、写入或发送数据；调用 QTextCursor::insertList、insertBlock、QTextListFormat::QTextListFormat、QVariant::QVariant、QTextFormat::setProperty，返回处理结果。
 // 名称：insertList
 // 地址：0x41b3e522
 // 组件：libQt5Gui.so.5.3.2

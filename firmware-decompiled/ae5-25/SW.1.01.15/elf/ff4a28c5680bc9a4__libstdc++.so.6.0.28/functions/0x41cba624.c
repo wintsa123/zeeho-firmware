@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete__ 的调用。
+// 功能：实现 _M_move：复制、移动或整理数据；调用 std::ios_base::_M_move、operator_delete__，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_move
 // 地址：0x41cba624
 // 组件：libstdc++.so.6.0.28

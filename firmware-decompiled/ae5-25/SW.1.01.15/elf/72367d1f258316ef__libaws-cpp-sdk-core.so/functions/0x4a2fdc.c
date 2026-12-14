@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取 ALPN 协商得到的应用层协议名
 // 名称：s2n_get_application_protocol
 // 地址：0x4a2fdc
 // 组件：libaws-cpp-sdk-core.so

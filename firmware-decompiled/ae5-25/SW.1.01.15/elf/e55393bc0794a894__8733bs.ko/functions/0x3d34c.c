@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003c118。
+// 功能：实现 rtw_mi_buddy_p2p_chk_state：处理相关业务逻辑；调用 FUN_0003c118。
 // 名称：rtw_mi_buddy_p2p_chk_state
 // 地址：0x3d34c
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、send_dm_sm_common 的调用。
+// 功能：实现 dm_sm_write_authenticated_payload_timeout_cc：执行同步、等待或加解锁操作；调用 CsrPmemAlloc、__stack_chk_fail、send_dm_sm_common，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_write_authenticated_payload_timeout_cc
 // 地址：0x266b80
 // 组件：libGbtsTask.so

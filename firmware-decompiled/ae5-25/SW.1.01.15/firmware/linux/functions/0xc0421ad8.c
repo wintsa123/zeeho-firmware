@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __release_child_resources、printk 的调用。
+// 功能：递归释放资源的所有子资源，并将子资源起始位置重置为相对偏移。
 // 名称：__release_child_resources
 // 地址：0xc0421ad8
 // 组件：Linux

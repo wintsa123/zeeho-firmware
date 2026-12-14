@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_regex_error、narrow 的调用。
+// 功能：实现 _M_eat_escape_posix：处理相关业务逻辑；调用 __throw_regex_error、narrow、strchr、_ScannerBase::_M_is_awk、_M_eat_escape_awk，使用字符串 "Unexpected end of regex when escaping."，根据条件分支处理，读写参数对象字段。
 // 名称：_M_eat_escape_posix
 // 地址：0x231fa8
 // 组件：libalibabacloud-oss-cpp-sdk.so

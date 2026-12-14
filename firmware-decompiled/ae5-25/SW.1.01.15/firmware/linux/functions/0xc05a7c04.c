@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x78 处的函数指针间接调用。
+// 功能：MTD OOB 写封装：检测 _write_oob 回调与写允许标志，清零 oob 统计后转发底层 OOB 写。
 // 名称：mtd_write_oob
 // 地址：0xc05a7c04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_disk、printk 的调用。
+// 功能：为 SCSI 设备创建 sg 字符设备：分配 sg_device 与 cdev、获取磁盘/sg 类设备号，idr 分配编号并初始化互斥锁/等待队列，注册 cdev 与 device_create，创建 sysfs 链接；失败时回滚释放。
 // 名称：sg_add_device
 // 地址：0xc05a5550
 // 组件：Linux

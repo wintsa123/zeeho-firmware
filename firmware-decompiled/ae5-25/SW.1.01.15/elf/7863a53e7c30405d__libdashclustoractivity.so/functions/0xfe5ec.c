@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::button_click_mode_add：模式加按钮点击处理；输出带时间戳日志 [BaseWidget] ... button_click_mode_add 后，调用 this+0x44 对象 vtable+0xe0 的接口。
 // 名称：button_click_mode_add
 // 地址：0xfe5ec
 // 组件：libdashclustoractivity.so

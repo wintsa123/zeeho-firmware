@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ca4820。
+// 功能：实现 __gcclibcxx_demangle_callback：处理相关业务逻辑；调用 FUN_41ca4820，根据条件分支处理，返回处理结果。
 // 名称：__gcclibcxx_demangle_callback
 // 地址：0x41ca4c30
 // 组件：libstdc++.so.6.0.28

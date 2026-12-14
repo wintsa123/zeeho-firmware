@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_halmac_read_logical_efuse_map：查询、读取或获取所需数据；调用 FUN_000b7504、FUN_000b75ac、printk、FUN_000b6fa4，使用字符串 "%s%sRTW: WARN %s: mask logical efuse FAIL! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_halmac_read_logical_efuse_map
 // 地址：0xb8f3e
 // 组件：8821cs.ko

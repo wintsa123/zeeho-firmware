@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_malloc 的调用。
+// 功能：实现 bn_expand2：处理相关业务逻辑；调用 ERR_put_error、CRYPTO_malloc、CRYPTO_free，使用字符串 "bn_lib.c"，并访问全局量 LAB_001c10d0，根据条件分支处理。
 // 名称：bn_expand2
 // 地址：0x1c1034
 // 组件：libECSDK.so

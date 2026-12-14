@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lower_bound 的调用。
+// 功能：在 map<string,Aws::Config::Profile::SsoSession> 内按键执行 lower_bound，返回首个不小于给定 SsoSession 键的节点位置。
 // 名称：lower_bound
 // 地址：0x3bdfa2
 // 组件：libaws-cpp-sdk-core.so

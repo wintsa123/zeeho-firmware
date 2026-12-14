@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___、_M_get_pointer 的调用。
+// 功能：依据 std::_Manager_operation 对 std::function 中 void(*)() 目标执行析构、复制或搬移，返回是否成功。
 // 名称：_M_manager
 // 地址：0x357658
 // 组件：libaws-cpp-sdk-core.so

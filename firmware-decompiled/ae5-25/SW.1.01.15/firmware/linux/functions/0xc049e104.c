@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write_killable、down_read 的调用。
+// 功能：目录迭代核心：根据 f_op 是否有 iterate/iterate_shared 选择 inode 写锁或读锁（killable/interruptible），调用文件系统的 iterate 回调填充 dir_context，处理 fsnotify 的 ACCESS 事件与 touch_atime。
 // 名称：iterate_dir
 // 地址：0xc049e104
 // 组件：Linux

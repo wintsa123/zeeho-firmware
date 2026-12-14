@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmScDmUserConfirmationRequestNegRes、CsrBtCmScDmUserPasskeyRequestNegRes 的调用。
+// 功能：实现 CsrBtScRejectPendingMsg：处理相关业务逻辑；调用 CsrBtCmScDmUserConfirmationRequestNegRes、CsrBtCmScDmUserPasskeyRequestNegRes、CsrBtCmScDmPinRequestNegRes、CsrBtCmSmSendRepairResNoAccept、CsrBtCmScDmIoCapabilityRequestNegRes，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtScRejectPendingMsg
 // 地址：0x18af4c
 // 组件：libGbtsTask.so

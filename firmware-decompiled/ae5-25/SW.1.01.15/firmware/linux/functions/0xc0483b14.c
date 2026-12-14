@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_vm_area_caller、apply_to_page_range 的调用。
+// 功能：为给定的 pages 分配 vmalloc 虚拟区域但暂不映射：调用 __get_vm_area 取区域并初始化 vm_struct，若需要映射由调用者 map_vm_area；失败返回 NULL。
 // 名称：alloc_vm_area
 // 地址：0xc0483b14
 // 组件：Linux

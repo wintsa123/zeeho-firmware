@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_count、av_strdup 的调用。
+// 功能：实现 av_dict_get_string：查询、读取或获取所需数据；调用 av_dict_count、av_strdup、av_bprint_init、av_dict_get、av_bprint_append_data，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_dict_get_string
 // 地址：0x1d7d4
 // 组件：libavutil.so.54.15.100

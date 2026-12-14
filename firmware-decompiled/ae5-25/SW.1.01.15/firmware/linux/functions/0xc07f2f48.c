@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、proc_mkdir 的调用。
+// 功能：为网络命名空间创建 IPv6 proc 统计：建立 sockstat6、snmp6 文件和子目录，失败时回滚已建节点。
 // 名称：ipv6_proc_init_net
 // 地址：0xc07f2f48
 // 组件：Linux

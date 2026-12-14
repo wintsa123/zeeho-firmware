@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 packNoPLTEImage、QPixmap::fromImage 的调用。
+// 功能：packNoPLTEPixmap：调用 packNoPLTEImage 生成无调色板 QImage，再经 QPixmap::fromImage 转换为 QPixmap 返回给调用方。
 // 名称：packNoPLTEPixmap
 // 地址：0x41031834
 // 组件：liblut8res.so.1.0.0

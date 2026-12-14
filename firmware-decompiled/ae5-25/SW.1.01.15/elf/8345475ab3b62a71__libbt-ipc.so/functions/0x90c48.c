@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_DivW32W16 的调用。
+// 功能：在给定均值和方差下计算高斯概率并更新 VAD 特征统计量。
 // 名称：WebRtcVad_GaussianProbability
 // 地址：0x90c48
 // 组件：libbt-ipc.so

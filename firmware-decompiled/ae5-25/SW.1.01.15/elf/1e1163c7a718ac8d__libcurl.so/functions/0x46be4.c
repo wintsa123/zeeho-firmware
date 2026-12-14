@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 curl_url_strerror：处理相关业务逻辑；使用字符串 "No error"，按多分支选择处理路径，返回处理结果。
 // 名称：curl_url_strerror
 // 地址：0x46be4
 // 组件：libcurl.so

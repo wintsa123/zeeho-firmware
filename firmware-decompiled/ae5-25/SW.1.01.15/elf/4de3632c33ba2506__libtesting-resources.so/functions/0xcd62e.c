@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环遍历 [first,last) 内每个 string 对象，调用 _Destroy<string> 逐个析构。
 // 名称：__destroy<std::__cxx11::string*>
 // 地址：0xcd62e
 // 组件：libtesting-resources.so

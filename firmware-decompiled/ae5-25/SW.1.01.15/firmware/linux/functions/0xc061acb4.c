@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_enable_timestamp、ns_to_timespec 的调用。
+// 功能：以纳秒精度读取套接字收包时间戳：按需开启时间戳，调用 ns_to_timespec 生成 timespec，时间戳缺失或为零时用当前实时时钟填充，再校验用户缓冲后拷贝到用户态。
 // 名称：sock_get_timestampns
 // 地址：0xc061acb4
 // 组件：Linux

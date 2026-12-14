@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x110 写入 iVar1 偏移 0xc 处的操作。
+// 功能：创建引用已有字符串缓冲的字符串节点（type=0x10 且带引用标志），不复制内容
 // 名称：cJSON_AS4CPP_CreateStringReference
 // 地址：0x31cf30
 // 组件：libaws-cpp-sdk-core.so

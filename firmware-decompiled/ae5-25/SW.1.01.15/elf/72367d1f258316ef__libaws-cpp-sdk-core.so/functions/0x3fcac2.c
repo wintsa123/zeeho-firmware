@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：原子 futex 等待循环：读取 futex 值并与期望值比较，未满足时执行 DataMemoryBarrier 及底层等待，供 future::wait 使用。
 // 名称：_M_load_and_test_until
 // 地址：0x3fcac2
 // 组件：libaws-cpp-sdk-core.so

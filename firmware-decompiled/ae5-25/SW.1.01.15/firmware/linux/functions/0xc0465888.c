@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bad_page 的调用。
+// 功能：释放页前的状态检查：检查 mapcount、mapping、refcount 与 PAGE_FLAGS_CHECK_AT_FREE 位，发现非法组合时调用 bad_page 并返回错误原因。
 // 名称：free_pages_check_bad
 // 地址：0xc0465888
 // 组件：Linux

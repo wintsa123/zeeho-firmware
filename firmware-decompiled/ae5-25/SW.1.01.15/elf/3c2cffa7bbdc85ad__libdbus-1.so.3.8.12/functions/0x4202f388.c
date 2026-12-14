@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fcntl、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fcntl、__errno_location、FUN_42031990、FUN_4202eac8、dbus_set_error，使用字符串 "Failed to get flags from file descriptor %d: …"，根据条件分支处理，返回处理结果。
 // 名称：FUN_4202f388
 // 地址：0x4202f388
 // 组件：libdbus-1.so.3.8.12

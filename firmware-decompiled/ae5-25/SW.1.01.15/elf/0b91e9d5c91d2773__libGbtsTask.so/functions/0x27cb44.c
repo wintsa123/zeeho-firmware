@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_conn_find、att_pkt_create 的调用。
+// 功能：实现 att_find_by_type_value_req：查询、读取或获取所需数据；调用 att_conn_find、att_pkt_create、write_uint16、att_pkt_write、att_pkt_send，操作全局量 LAB_0027cbd8，根据条件分支处理，读写参数对象字段。
 // 名称：att_find_by_type_value_req
 // 地址：0x27cb44
 // 组件：libGbtsTask.so

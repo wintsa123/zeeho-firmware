@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、lseek 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00012708、fprintf、__errno_location、FUN_0001536c、lseek，使用字符串 "%s: error!: bad offset %d or length %d, mtd%d…"，并访问全局量 LAB_00013dc8，根据条件分支处理。
 // 名称：FUN_00013b0c
 // 地址：0x13b0c
 // 组件：mtdinfo

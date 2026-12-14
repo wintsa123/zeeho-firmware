@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_gro_receive 的调用。
+// 功能：SIT IPv6-in-IPv6 GRO接收：剥离外层后调用ipv6_gro_receive。
 // 名称：sit_ip6ip6_gro_receive
 // 地址：0xc06bf40c
 // 组件：Linux

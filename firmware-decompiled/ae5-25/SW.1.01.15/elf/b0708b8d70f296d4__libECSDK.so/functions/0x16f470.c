@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、__strdup 的调用。
+// 功能：实现 aevent_setABuffer：设置、写入或发送数据；调用 calloc、FUN_0016f8f4、malloc、__strdup、FUN_0016f840，操作全局量 DAT_00001505，根据条件分支处理，包含循环遍历。
 // 名称：aevent_setABuffer
 // 地址：0x16f470
 // 组件：libECSDK.so

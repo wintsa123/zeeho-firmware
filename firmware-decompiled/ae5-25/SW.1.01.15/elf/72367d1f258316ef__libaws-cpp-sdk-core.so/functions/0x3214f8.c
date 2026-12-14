@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把字符串指标名与 long long 值就地插入请求指标 map（this+0xcc）
 // 名称：AddRequestMetric
 // 地址：0x3214f8
 // 组件：libaws-cpp-sdk-core.so

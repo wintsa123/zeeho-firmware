@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的等待路径（fuse_wait_aborted），调用 init_wait_entry、prepare_to_wait_event、finish_wait。
+// 功能：等待连接中止完成：num_waiting 为 0 时直接返回，否则在 blocked_waitq 上循环睡眠直到等待计数归零。
 // 名称：fuse_wait_aborted
 // 地址：0xc04e1048
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_hwreg 的调用。
+// 功能：实现 rtw_halmac_config_rx_info：处理相关业务逻辑；调用 rtw_hal_get_hwreg，读写参数对象字段，返回处理结果。
 // 名称：rtw_halmac_config_rx_info
 // 地址：0xb7d56
 // 组件：8821cs.ko

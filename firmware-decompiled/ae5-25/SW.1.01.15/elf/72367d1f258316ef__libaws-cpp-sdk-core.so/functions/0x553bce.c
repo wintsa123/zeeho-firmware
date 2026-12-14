@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_c_string 的调用。
+// 功能：初始化端点规则引擎的标准函数哈希表（isSet/getAttr/substring 等）；入参 无显式参数，主要调用 aws_hash_c_string，返回无返回值。
 // 名称：aws_endpoints_rule_engine_init
 // 地址：0x553bce
 // 组件：libaws-cpp-sdk-core.so

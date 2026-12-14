@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_check_private_key、ERR_put_error 的调用。
+// 功能：实现 CMS_add1_signer：设置、写入或发送数据；调用 X509_check_private_key、ERR_put_error、ASN1_item_new、OBJ_nid2obj、ASN1_OBJECT_free，使用字符串 "crypto/cms/cms_sd.c"，并访问全局量 DAT_001c7468，根据条件分支处理。
 // 名称：CMS_add1_signer
 // 地址：0x9f610
 // 组件：libcrypto.so.1.1

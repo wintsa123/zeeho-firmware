@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、cgroup_idr_remove 的调用。
+// 功能：css 释放工作项：持 cgroup_mutex 摘除父级链表，按根或子系统路径移除/置空 IDR 条目，调用子系统 css_free，最后 RCU 释放 css。
 // 名称：css_release_work_fn
 // 地址：0xc0456fb8
 // 组件：Linux

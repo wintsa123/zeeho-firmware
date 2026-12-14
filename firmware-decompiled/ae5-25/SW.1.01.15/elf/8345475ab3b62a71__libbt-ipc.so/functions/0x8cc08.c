@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：执行定点复数逆 FFT：按阶数做旋转因子蝶形并处理归一化。
 // 名称：WebRtcSpl_ComplexIFFT
 // 地址：0x8cc08
 // 组件：libbt-ipc.so

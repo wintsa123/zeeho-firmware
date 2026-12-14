@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x150 处的操作。
+// 功能：隧道MTU变更入口：校验请求值后调用__ip_tunnel_change_mtu生效。
 // 名称：ip_tunnel_change_mtu
 // 地址：0xc0683894
 // 组件：Linux

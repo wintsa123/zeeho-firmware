@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_use_count 的调用。
+// 功能：判断 shared_ptr 控制块是否唯一持有：调用 _M_get_use_count 并比较是否等于 1。
 // 名称：_M_unique
 // 地址：0x3fc80e
 // 组件：libaws-cpp-sdk-core.so

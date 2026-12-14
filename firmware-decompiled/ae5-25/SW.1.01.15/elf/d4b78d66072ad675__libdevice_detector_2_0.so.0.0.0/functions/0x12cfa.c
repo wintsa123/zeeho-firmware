@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::_Rb_tree_decrement 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<int, splus_detector::DeviceDetector::UsbDevice> >、operator_new、std::__cxx11::string::string、std::_Rb_tree_decrement、splus_detector::Device…
 // 名称：_M_emplace_unique<std::pair<int,splus_detector::DeviceDetector::UsbDevice>>
 // 地址：0x12cfa
 // 组件：libdevice_detector_2_0.so.0.0.0

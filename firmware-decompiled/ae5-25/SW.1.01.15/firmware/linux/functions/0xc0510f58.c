@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_destroy_tfm、kzfree 的调用。
+// 功能：销毁 DRBG 的 hash 内核对象：若上下文 +0x2c 存在则销毁其中保存的 shash tfm 并 kzfree，最后清空指针。
 // 名称：drbg_fini_hash_kernel
 // 地址：0xc0510f58
 // 组件：Linux

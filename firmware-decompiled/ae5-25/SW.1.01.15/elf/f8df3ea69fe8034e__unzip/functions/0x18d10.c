@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read、exit 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 read、FUN_0001ee5c、exit、FUN_0001448c、FUN_000144a8，使用字符串 "error: zipfile read error "，并访问全局量 DAT_000d19b8，根据条件分支处理。
 // 名称：FUN_00018d10
 // 地址：0x18d10
 // 组件：unzip

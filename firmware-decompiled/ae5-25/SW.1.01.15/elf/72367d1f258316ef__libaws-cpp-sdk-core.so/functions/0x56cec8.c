@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_thread_join、aws_thread_clean_up 的调用。
+// 功能：回收线程包装链表：从链表头遍历至尾哨兵，保存后继节点后把线程状态设为 2，依次调用 aws_thread_join 和 aws_thread_clean_up 结束并清理线程，销毁包装对象并递减未加入计数，直到全部处理。
 // 名称：aws_thread_join_and_free_wrapper_list
 // 地址：0x56cec8
 // 组件：libaws-cpp-sdk-core.so

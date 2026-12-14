@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateArray、VectorSignedToFloat 的调用。
+// 功能：实现 cJSON_CreateIntArray：初始化、分配或创建对象并建立所需关联；调用 cJSON_CreateArray、VectorSignedToFloat、cJSON_CreateNumber、__stack_chk_fail，操作全局量 LAB_002be0d6，根据条件分支处理，包含循环遍历。
 // 名称：cJSON_CreateIntArray
 // 地址：0x2be078
 // 组件：libGbtsTask.so

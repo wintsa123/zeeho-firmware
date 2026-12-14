@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 func_0x00015ecc、queue_work_on 的调用。
+// 功能：实现 cfg80211_sched_scan_results：解析输入并执行相应处理流程；调用 func_0x00015ecc、queue_work_on，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_sched_scan_results
 // 地址：0x15ed0
 // 组件：cfg80211.ko

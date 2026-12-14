@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDictLookup、xmlErrMemory 的调用。
+// 功能：实现 xmlParseName：解析输入并执行相应处理流程；调用 FUN_00034440、xmlDictLookup、xmlErrMemory、xmlCurrentChar、xmlCharInRange，操作全局量 LAB_00035f42、LAB_00035f08，根据条件分支处理，包含循环遍历。
 // 名称：xmlParseName
 // 地址：0x35c44
 // 组件：libxml2.so.2.7.8

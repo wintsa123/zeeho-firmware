@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__kmalloc 的调用。
+// 功能：实现 config_store：设置、写入或发送数据；调用 printk、__kmalloc、memcpy、pm_runtime_enable、__mmc_claim_host，使用字符串 " "，并访问全局量 LAB_00010b92，根据条件分支处理。
 // 名称：config_store
 // 地址：0x10b24
 // 组件：spsdc.ko

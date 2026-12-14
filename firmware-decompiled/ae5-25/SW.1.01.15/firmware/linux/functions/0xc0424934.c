@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ptrace_access_vm 的调用。
+// 功能：PTRACE_POKEDATA/POKETEXT：把用户给定的 4 字节值通过 ptrace_access_vm 写入目标地址，成功返回 0。
 // 名称：generic_ptrace_pokedata
 // 地址：0xc0424934
 // 组件：Linux

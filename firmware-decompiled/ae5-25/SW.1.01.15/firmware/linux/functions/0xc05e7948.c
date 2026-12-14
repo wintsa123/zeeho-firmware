@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：evdev flush 回调：持客户端互斥锁调用 input_flush_device 清空设备事件队列。
 // 名称：evdev_flush
 // 地址：0xc05e7948
 // 组件：Linux

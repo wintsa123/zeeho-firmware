@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_link、warn_slowpath_null 的调用。
+// 功能：为同一物理位置对应的 USB2/USB3 端口建立 sysfs peer 符号链接，管理运行时 PM 引用并防重复链接。
 // 名称：link_peers
 // 地址：0xc05cb518
 // 组件：Linux

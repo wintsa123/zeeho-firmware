@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tbdaddr_copy_from_bd_addr、dm_acl_find_by_tbdaddr_acl_type 的调用。
+// 功能：实现 dm_acl_ulp_opened：处理相关业务逻辑；调用 tbdaddr_copy_from_bd_addr、dm_acl_find_by_tbdaddr_acl_type、dm_acl_find_white_list_or_undirected、CsrPmemAlloc、memset，操作全局量 LAB_00263a7c、LAB_00263a64，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_ulp_opened
 // 地址：0x263a28
 // 组件：libGbtsTask.so

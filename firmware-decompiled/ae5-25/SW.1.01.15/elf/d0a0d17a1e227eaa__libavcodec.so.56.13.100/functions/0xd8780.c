@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc、CARRY4 的调用。
+// 功能：实现 avpriv_do_elbg：处理相关业务逻辑；调用 av_malloc、memset、CARRY4、FUN_003e7ce4、FUN_003e85e4，操作全局量 LAB_000d8898、LAB_000d8964，根据条件分支处理，包含循环遍历。
 // 名称：avpriv_do_elbg
 // 地址：0xd8780
 // 组件：libavcodec.so.56.13.100

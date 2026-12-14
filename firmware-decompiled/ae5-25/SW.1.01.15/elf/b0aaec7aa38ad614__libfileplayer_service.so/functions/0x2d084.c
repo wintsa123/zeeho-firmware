@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 Stop：清理、释放相关资源或注销对象；调用 spfileplayer::FilePlayer::Stop，操作全局量 LAB_00022f44，返回处理结果。
 // 名称：Stop
 // 地址：0x2d084
 // 组件：libfileplayer_service.so

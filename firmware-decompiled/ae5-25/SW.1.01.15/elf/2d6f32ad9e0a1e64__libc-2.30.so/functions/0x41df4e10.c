@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：实现 re_compile_fastmap：处理相关业务逻辑；调用 memset、FUN_41def7ac，根据条件分支处理，返回处理结果。
 // 名称：re_compile_fastmap
 // 地址：0x41df4e10
 // 组件：libc-2.30.so

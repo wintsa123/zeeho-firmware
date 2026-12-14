@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIODevice::open、QString::clear 的调用。
+// 功能：内部函数：构造异常对象并抛出异常；调用 FUN_415566b8、QIODevice::open、QString::clear、FUN_4157951c、QThread::start，使用字符串 "2activated(int)"，并访问全局量 LAB_41579ef2，根据条件分支处理。
 // 名称：FUN_4155c45e
 // 地址：0x4155c45e
 // 组件：libQt5Core.so.5.3.2

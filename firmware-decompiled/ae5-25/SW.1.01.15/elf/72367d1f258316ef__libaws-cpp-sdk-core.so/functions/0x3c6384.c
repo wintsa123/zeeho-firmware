@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __type___ 的调用。
+// 功能：调用 Profile::SsoSession 的 const 字符串属性读取成员函数并返回该属性引用。
 // 名称：__invoke<std::__cxx11::string_const&(Aws::Config::Profile::SsoSession::*&)()const,Aws::Config::Profile::SsoSession_const&>
 // 地址：0x3c6384
 // 组件：libaws-cpp-sdk-core.so

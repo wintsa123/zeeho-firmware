@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__queue_work 的调用。
+// 功能：把工作排到指定 CPU：关中断检查 work 的 pending 位，首次排队时调用 __queue_work 入队，返回是否成功。
 // 名称：queue_work_on
 // 地址：0xc042baa0
 // 组件：Linux

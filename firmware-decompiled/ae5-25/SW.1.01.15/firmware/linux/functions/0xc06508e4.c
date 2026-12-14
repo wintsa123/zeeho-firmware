@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：设置 IPv4 路由的下一跳与缓存信息：根据 fib_nh 与 fnhe 更新 rt_gateway、fib_nh、metrics、nexthop 异常缓存，处理网关、设备标志与预取源地址，调用 rt_cache_route/fnhe_flush_routes 安装新路由并把旧 dst 通过 call_rcu_sched 释放，未缓存时加入 uncached_list。
 // 名称：rt_set_nexthop.constprop.0
 // 地址：0xc06508e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00033204、FUN_00034734、FUN_0003cd9c、FUN_00034170、FUN_00031012，使用字符串 "Sleep Proxy granted lease time %4d seconds, u…"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_0001b1b0
 // 地址：0x1b1b0
 // 组件：mdnsd

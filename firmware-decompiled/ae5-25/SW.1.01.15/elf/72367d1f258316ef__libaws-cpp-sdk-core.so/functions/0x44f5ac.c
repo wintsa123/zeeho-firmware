@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：向 HTTP/2 流写入 DATA 数据：校验流对象及虚表槽后直接调用虚表的 HTTP/2 数据写入函数
 // 名称：aws_http2_stream_write_data
 // 地址：0x44f5ac
 // 组件：libaws-cpp-sdk-core.so

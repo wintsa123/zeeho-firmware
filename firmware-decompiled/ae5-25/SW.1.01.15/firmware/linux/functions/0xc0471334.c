@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_time、drop_nlink 的调用。
+// 功能：删除 shmem 文件：更新时间戳、drop_nlink，若连接数归零则释放符号链接内存。
 // 名称：shmem_unlink
 // 地址：0xc0471334
 // 组件：Linux

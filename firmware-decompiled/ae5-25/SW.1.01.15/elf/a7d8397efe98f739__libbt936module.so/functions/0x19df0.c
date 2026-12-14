@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：断开全部蓝牙设备：DFU 期间拒绝，否则发送断开全部 AT 命令。
 // 名称：disconnectAll
 // 地址：0x19df0
 // 组件：libbt936module.so

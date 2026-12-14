@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 dump_txpwr_antenna_gain：输出日志或调试信息；调用 printk、d、seq_printf，使用字符串 "%s%sRTW: %d (mBi) "，根据条件分支处理，读写参数对象字段。
 // 名称：dump_txpwr_antenna_gain
 // 地址：0xa5732
 // 组件：8821cs.ko

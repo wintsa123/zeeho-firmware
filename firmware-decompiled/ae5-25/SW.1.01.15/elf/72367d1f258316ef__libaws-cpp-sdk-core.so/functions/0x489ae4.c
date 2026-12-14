@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：扩展缺失回调：QUIC 已启用且未提供传输参数时返回错误，非 QUIC 连接返回成功
 // 名称：FUN_00489ae4
 // 地址：0x489ae4
 // 组件：libaws-cpp-sdk-core.so

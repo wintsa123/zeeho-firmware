@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qCleanupResources_ae4i_egg 的调用。
+// 功能：资源清理包装：调用 qCleanupResources_ae4i_egg 注销 egg 资源后原样返回入参 param_1。
 // 名称：FUN_0017c400
 // 地址：0x17c400
 // 组件：libdashclustoractivity.so

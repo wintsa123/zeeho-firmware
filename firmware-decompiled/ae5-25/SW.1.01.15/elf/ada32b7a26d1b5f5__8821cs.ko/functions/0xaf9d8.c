@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_dlfw、printk 的调用。
+// 功能：实现 rtl8821c_fw_dl：处理相关业务逻辑；调用 rtw_halmac_dlfw、printk，使用字符串 "%s%sRTW: %s Download Firmware from %s success…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8821c_fw_dl
 // 地址：0xaf9d8
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_index、tc_dump_tclass_root 的调用。
+// 功能：处理 RTM_GETTCLASS 转储请求：校验请求长度、按 ifindex 查设备并取引用，依次转储设备根 qdisc 与 ingress qdisc 的类表，更新 dump 计数后释放设备引用，返回 skb 长度。
 // 名称：tc_dump_tclass
 // 地址：0xc063f388
 // 组件：Linux

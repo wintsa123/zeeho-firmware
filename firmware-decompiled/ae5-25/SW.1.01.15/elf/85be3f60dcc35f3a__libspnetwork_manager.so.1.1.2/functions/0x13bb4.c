@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPNetworkMsgListenerImpl、android::RefBase::incStrong 的调用。
+// 功能：实现 self：处理相关业务逻辑；调用 spnetwork::SPNetworkMsgListenerImpl::self、FUN_000131f4、operator_new、SPNetworkMsgListenerImpl、android::RefBase::incStrong，使用字符串 "SPNetworkManagerImpl"，并访问全局量 DAT_0001474c，根据条件分支处理。
 // 名称：self
 // 地址：0x13bb4
 // 组件：libspnetwork_manager.so.1.1.2

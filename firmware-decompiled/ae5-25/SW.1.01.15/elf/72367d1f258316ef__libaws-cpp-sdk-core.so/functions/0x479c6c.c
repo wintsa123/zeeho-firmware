@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：调用 d2i_X509 解析 DER 证书，校验传入长度及 OpenSSL 错误栈并输出 X509 对象
 // 名称：FUN_00479c6c
 // 地址：0x479c6c
 // 组件：libaws-cpp-sdk-core.so

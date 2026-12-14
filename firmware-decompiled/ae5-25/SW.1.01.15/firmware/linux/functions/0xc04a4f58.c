@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__mnt_is_readonly：判断 mount 是否只读：mnt_flags 带 MNT_READONLY 或超级块 s_flags 带 MS_RDONLY 时返回 1，否则 0。
 // 名称：__mnt_is_readonly
 // 地址：0xc04a4f58
 // 组件：Linux

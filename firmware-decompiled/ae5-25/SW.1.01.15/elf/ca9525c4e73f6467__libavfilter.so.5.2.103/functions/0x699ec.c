@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_image_fill_max_pixsteps 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、av_pix_fmt_desc_get、av_image_fill_max_pixsteps、VectorSignedToFloat、av_expr_parse，使用字符串 "Error when evaluating the expression \'%s\' f…"，并访问全局量 PTR_s_main_w_000af678，根据条件分支处理。
 // 名称：FUN_000699ec
 // 地址：0x699ec
 // 组件：libavfilter.so.5.2.103

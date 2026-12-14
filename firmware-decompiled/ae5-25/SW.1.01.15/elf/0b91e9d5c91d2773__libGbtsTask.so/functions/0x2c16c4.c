@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 goc_queue_deinit：清理、释放相关资源或注销对象；调用 __stack_chk_fail，操作全局量 DAT_00486478，根据条件分支处理，读写参数对象字段。
 // 名称：goc_queue_deinit
 // 地址：0x2c16c4
 // 组件：libGbtsTask.so

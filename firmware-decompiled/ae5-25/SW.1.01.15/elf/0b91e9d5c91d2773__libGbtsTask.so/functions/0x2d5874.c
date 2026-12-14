@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 CsrCmnListSearch、ap_is_log_enable、get_log_level、__android_log_print、CsrBtGattAppScanRspWhitelistStatusHandler，使用字符串 "%s gattId:%04X mask:%04X"，并访问全局量 LAB_002d58a2，根据条件分支处理。
 // 名称：FUN_002d5874
 // 地址：0x2d5874
 // 组件：libGbtsTask.so

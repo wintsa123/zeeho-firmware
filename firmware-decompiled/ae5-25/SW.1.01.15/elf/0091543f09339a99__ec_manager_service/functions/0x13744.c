@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 splus_detector::DeviceDetector::self、ExclusiveAccess 的调用。
+// 功能：构造 ECManagerService 本体：初始化各字符串和字段，创建并启动 ECManagerStateMachine，向 DeviceDetector 注册 DeviceDetectorCallback，并保存外层通知回调对象指针。
 // 名称：FUN_00013744
 // 地址：0x13744
 // 组件：ec_manager_service

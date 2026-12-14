@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_driver_release_interface 的调用。
+// 功能：遍历设备配置中的接口，对带 needs_binding 标记且已绑定驱动的接口执行强制解绑并置标记。
 // 名称：unbind_marked_interfaces
 // 地址：0xc05c43d8
 // 组件：Linux

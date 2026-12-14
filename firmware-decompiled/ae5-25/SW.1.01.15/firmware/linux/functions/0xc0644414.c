@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset 的调用。
+// 功能：把 u32 knode 卸载到硬件：填充 tc_cls_u32_offload 的命令、选择器、键/掩码、句柄与动作信息，调用网卡 ndo_setup_tc 的 TC_SETUP_CLSU32 回调，驱动不支持或失败时返回错误码供软件路径处理。
 // 名称：u32_replace_hw_knode
 // 地址：0xc0644414
 // 组件：Linux

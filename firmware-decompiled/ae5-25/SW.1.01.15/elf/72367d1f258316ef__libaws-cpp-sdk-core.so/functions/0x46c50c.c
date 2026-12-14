@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_socket_get_event_loop、aws_fatal_assert 的调用。
+// 功能：创建 socket 通道处理器并初始化统计与事件循环订阅
 // 名称：aws_socket_handler_new
 // 地址：0x46c50c
 // 组件：libaws-cpp-sdk-core.so

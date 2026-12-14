@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_get_mtd_device、printk 的调用。
+// 功能：获取 MTD 设备并校验类型：调用 yaffs_get_mtd_device 获取设备，检查设备类型是否为 NAND（0x1f 高字节、类型 4），有效时打印 writesize/oobsize/erasesize 等几何信息，否则返回 NULL。
 // 名称：yaffs_get_mtd_device
 // 地址：0xc04f72bc
 // 组件：Linux

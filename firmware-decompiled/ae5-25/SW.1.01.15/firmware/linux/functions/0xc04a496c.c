@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_unused_fd、filp_close 的调用。
+// 功能：do_close_on_exec：exec 时关闭所有 FD_CLOEXEC 的 fd：加锁遍历 close_on_exec 位图，对每个置位 fd 摘出 file、清槽位、调用 filp_close，处理 files 共享与 cond_resched。
 // 名称：do_close_on_exec
 // 地址：0xc04a496c
 // 组件：Linux

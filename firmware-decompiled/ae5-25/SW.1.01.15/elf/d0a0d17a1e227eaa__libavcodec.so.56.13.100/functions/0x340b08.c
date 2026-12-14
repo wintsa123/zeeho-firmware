@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 avcodec_default_execute：解析输入并执行相应处理流程；根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：avcodec_default_execute
 // 地址：0x340b08
 // 组件：libavcodec.so.56.13.100

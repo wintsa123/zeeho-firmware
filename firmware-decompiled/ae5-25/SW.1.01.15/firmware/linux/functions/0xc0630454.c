@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、neigh_rand_reach_time_part_0 的调用。
+// 功能：邻居表周期性 GC：更新统计，按 60 秒周期为各 neigh_parms 重算随机 reachable_time，遍历哈希桶清理过期/未解析邻居、丢弃其队列并回收表项，最后重新调度自身。
 // 名称：neigh_periodic_work
 // 地址：0xc0630454
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprint_symbol_no_offset、strreplace 的调用。
+// 功能：判断 initcall 是否被列入黑名单：把地址解析为符号名、空格替换为结束符，再在 initcall_blacklist 链表中按名字比较
 // 名称：initcall_blacklisted
 // 地址：0xc04093a4
 // 组件：Linux

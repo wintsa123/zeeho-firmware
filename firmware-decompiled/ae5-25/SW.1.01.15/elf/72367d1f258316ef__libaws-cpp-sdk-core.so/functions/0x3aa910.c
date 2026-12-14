@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BuiltInParameters::GetAllParameters、ClientContextParameters::GetAllParameters 的调用。
+// 功能：解析端点（非启用配置版本）：合并内置参数和客户端上下文参数，调用 ResolveEndpointDefaultImpl 生成端点解析结果。
 // 名称：ResolveEndpoint
 // 地址：0x3aa910
 // 组件：libaws-cpp-sdk-core.so

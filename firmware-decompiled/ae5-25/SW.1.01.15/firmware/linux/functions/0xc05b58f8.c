@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_1 + 0xc 处的函数指针间接调用。
+// 功能：检查光盘介质变更事件：调用 media_changed 并根据结果返回变化标志。
 // 名称：cdrom_check_events
 // 地址：0xc05b58f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_dev_has_tag 的调用。
+// 功能：实现 blkid_dev_next：处理相关业务逻辑；调用 blkid_dev_has_tag，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：blkid_dev_next
 // 地址：0x16de4
 // 组件：libblkid.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_read_and_config_mp_8821c_txpwr_lmt 的调用。
+// 功能：实现 odm_config_rf_with_header_file：处理相关业务逻辑；调用 printk、s、odm_read_and_config_mp_8821c_txpwr_lmt、odm_read_and_config_mp_8821c_radioa、phydm_set_reg_by_fw，使用字符串 "MPChip"，根据条件分支处理，读写参数对象字段。
 // 名称：odm_config_rf_with_header_file
 // 地址：0xd21cc
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkConfig、open64 的调用。
+// 功能：TcTouchConfig::SaveConfig：校验配置后以 O_CREAT|O_TRUNC 打开 /media/flash/nvm/touch_conf 写入并 fsync，再用 system 调用 md5sum 生成校验文件，返回写入长度是否一致。
 // 名称：SaveConfig
 // 地址：0x80400
 // 组件：libsetupviews.so.1.0.0

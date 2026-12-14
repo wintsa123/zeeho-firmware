@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_watchdog_init、nla_parse 的调用。
+// 功能：初始化 htb 调度器：初始化看门狗定时器、设置类哈希表与等待树链表头、解析 TCA_HTB_INIT（校验版本为 3），初始化 8 棵优先级等待树与直接队列计数，读取 rate2quantum（缺省取设备 tx_queue_len，最小 1）和 defcls，记录 direct_qlen；属性缺失或格式错误返回 -EINVAL，哈希初始化失败返回错误。
 // 名称：htb_init
 // 地址：0xc0642674
 // 组件：Linux

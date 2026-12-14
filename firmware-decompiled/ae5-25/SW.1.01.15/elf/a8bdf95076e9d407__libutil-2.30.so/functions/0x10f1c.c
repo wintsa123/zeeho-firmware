@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 openpty、fork 的调用。
+// 功能：实现 forkpty：处理相关业务逻辑；调用 openpty、close、login_tty、_exit，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：forkpty
 // 地址：0x10f1c
 // 组件：libutil-2.30.so

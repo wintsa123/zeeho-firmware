@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dn_expand、__res_nameinquery 的调用。
+// 功能：实现 __res_queriesmatch：处理相关业务逻辑；调用 __dn_expand、__res_nameinquery，操作全局量 LAB_0001536e，根据条件分支处理，包含循环遍历。
 // 名称：__res_queriesmatch
 // 地址：0x152e0
 // 组件：libresolv-2.30.so

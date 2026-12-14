@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_timecode_adjust_ntsc_framenum2 的调用。
+// 功能：实现 av_timecode_get_smpte_from_framenum：查询、读取或获取所需数据；调用 av_timecode_adjust_ntsc_framenum2、FUN_0003e3b4、FUN_0003e158，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_timecode_get_smpte_from_framenum
 // 地址：0x3ca98
 // 组件：libavutil.so.54.15.100

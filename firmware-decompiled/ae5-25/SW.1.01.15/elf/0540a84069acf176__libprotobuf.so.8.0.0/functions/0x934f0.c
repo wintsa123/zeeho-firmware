@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SerializeMessageSetItemWithCachedSizes、io::CodedOutputStream::WriteVarint32 的调用。
+// 功能：实现 SerializeFieldWithCachedSizes：转换、编码或序列化数据；调用 google::protobuf::internal::WireFormat::SerializeFieldWithCachedSizes、SerializeMessageSetItemWithCachedSizes、io::CodedOutputStream::WriteVarint32、FieldDataOnlyByteSize、WireFormatLite::WriteDouble，操作全局量 LAB_000…
 // 名称：SerializeFieldWithCachedSizes
 // 地址：0x934f0
 // 组件：libprotobuf.so.8.0.0

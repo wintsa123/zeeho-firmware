@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：实现 xmlIsXHTML：检查条件或比较数据并返回判断结果；调用 xmlStrEqual，使用字符串 "-//W3C//DTD XHTML 1.0 Strict//EN"，根据条件分支处理，返回处理结果。
 // 名称：xmlIsXHTML
 // 地址：0xbfc08
 // 组件：libxml2.so.2.9.4

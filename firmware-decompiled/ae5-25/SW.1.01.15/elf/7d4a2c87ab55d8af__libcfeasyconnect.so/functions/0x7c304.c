@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::reallocData 的调用。
+// 功能：QByteArray 写时复制分离：共享引用计数>1或容量非0x10时按需重新分配数据并复制。
 // 名称：detach
 // 地址：0x7c304
 // 组件：libcfeasyconnect.so

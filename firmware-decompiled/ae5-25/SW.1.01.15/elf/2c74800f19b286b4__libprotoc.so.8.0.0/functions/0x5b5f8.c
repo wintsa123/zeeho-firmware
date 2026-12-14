@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FieldGeneratorMap::get 的调用。
+// 功能：实现 GenerateSerializeOneField：转换、编码或序列化数据；调用 google::protobuf::compiler::java::MessageGenerator::GenerateSerializeOneField、FieldGeneratorMap::get，返回处理结果。
 // 名称：GenerateSerializeOneField
 // 地址：0x5b5f8
 // 组件：libprotoc.so.8.0.0

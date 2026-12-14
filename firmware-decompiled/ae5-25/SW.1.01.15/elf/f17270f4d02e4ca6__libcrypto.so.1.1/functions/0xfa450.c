@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_num_bits、ERR_put_error、BN_ucmp、BN_CTX_new、BN_CTX_start，使用字符串 "crypto/engine/eng_devcrypto.c"，并访问全局量 LAB_000fa4fc，按多分支选择处理路径。
 // 名称：FUN_000fa450
 // 地址：0xfa450
 // 组件：libcrypto.so.1.1

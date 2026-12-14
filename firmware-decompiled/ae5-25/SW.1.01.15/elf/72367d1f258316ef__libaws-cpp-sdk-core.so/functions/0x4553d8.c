@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：通道建立成功时调用用户的 on_connection_setup 回调
 // 名称：FUN_004553d8
 // 地址：0x4553d8
 // 组件：libaws-cpp-sdk-core.so

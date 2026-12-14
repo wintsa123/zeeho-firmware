@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：实现 xmlStreamPush：设置、写入或发送数据；调用 block、FUN_000bd7f4、xmlStrEqual，操作全局量 LAB_000bd930、LAB_000bd9a2，根据条件分支处理，包含循环遍历。
 // 名称：xmlStreamPush
 // 地址：0xbe714
 // 组件：libxml2.so.2.9.4

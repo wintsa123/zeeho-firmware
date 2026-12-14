@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、QTransform::QTransform 的调用。
+// 功能：实现 pixelPerMeter：处理相关业务逻辑；调用 QScroller::pixelPerMeter、QMetaObject::cast、QTransform::QTransform、QGraphicsItem::scene、QGraphicsScene::views，根据条件分支处理，返回处理结果。
 // 名称：pixelPerMeter
 // 地址：0x4198955c
 // 组件：libQt5Widgets.so.5.3.2

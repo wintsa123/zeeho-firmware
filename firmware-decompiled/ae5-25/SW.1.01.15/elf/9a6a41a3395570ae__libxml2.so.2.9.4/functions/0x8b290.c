@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlSchemaGetPredefinedType 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlStrEqual、xmlSchemaGetPredefinedType、xmlHashLookup、xmlHashSize，使用字符串 "http://www.w3.org/2001/XMLSchema"，并访问全局量 DAT_000d3054，根据条件分支处理。
 // 名称：FUN_0008b290
 // 地址：0x8b290
 // 组件：libxml2.so.2.9.4

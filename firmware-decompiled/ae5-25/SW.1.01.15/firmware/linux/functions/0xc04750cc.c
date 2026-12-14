@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bdi_register、get_device 的调用。
+// 功能：以设备号格式化名称注册 bdi：调用 bdi_register 并获取设备引用。
 // 名称：bdi_register_owner
 // 地址：0xc04750cc
 // 组件：Linux

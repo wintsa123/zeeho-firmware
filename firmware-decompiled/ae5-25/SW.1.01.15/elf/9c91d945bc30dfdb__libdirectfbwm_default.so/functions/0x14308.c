@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_bug、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 direct_messages_bug、SBORROW4、fusion_vector_move、dfb_wm_dispatch_WindowRestack、FUN_000140b0，使用字符串 "get_priority"，并访问全局量 DAT_00016f54，根据条件分支处理。
 // 名称：FUN_00014308
 // 地址：0x14308
 // 组件：libdirectfbwm_default.so

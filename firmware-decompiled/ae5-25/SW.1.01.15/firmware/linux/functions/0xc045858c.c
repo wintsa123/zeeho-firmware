@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 static_key_count、cgroup_init_cftypes 的调用。
+// 功能：注册 cgroup 文件类型数组：检查子系统 static key 状态、初始化 cftype 并把数组挂入子系统链表，随后在全部已创建 cgroup 上建立文件，出错时回滚并解锁。
 // 名称：cgroup_add_cftypes
 // 地址：0xc045858c
 // 组件：Linux

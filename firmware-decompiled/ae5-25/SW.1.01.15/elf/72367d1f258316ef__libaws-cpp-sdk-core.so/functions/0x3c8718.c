@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_h1 的调用。
+// 功能：计算 void*→Aws::Utils::ComponentRegistry::ComponentDescriptor 中给定 void* 键的哈希值：调用 _M_h1()(key)。
 // 名称：_M_hash_code
 // 地址：0x3c8718
 // 组件：libaws-cpp-sdk-core.so

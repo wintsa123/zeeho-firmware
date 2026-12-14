@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_data、__assert_fail 的调用。
+// 功能：实现 rtnl_cgroup_set_ematch：中止执行流程或报告断言失败；调用 rtnl_tc_data、fprintf、__assert_fail、rtnl_ematch_tree_free，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理。
 // 名称：rtnl_cgroup_set_ematch
 // 地址：0x2a43c
 // 组件：libnl-route-3.so.200.26.0

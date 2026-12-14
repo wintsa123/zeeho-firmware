@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_cache_per_cpu_dst_set 的调用。
+// 功能：设置 IPv4 目的缓存：缓存对象已分配时写入每 CPU dst 条目，并把 IPv4 源地址保存到缓存项 +0xc 字段。
 // 名称：dst_cache_set_ip4
 // 地址：0xc063cdc8
 // 组件：Linux

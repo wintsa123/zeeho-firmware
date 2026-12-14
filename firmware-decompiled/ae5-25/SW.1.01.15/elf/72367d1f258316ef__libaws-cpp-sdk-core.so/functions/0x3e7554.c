@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：执行 std::_Bind 绑定的 ThreadTask 成员函数指针调用：从绑定元组取出 ThreadTask* 参数，再调用 ThreadTask::操作()。
 // 名称：__call<void,,0u>
 // 地址：0x3e7554
 // 组件：libaws-cpp-sdk-core.so

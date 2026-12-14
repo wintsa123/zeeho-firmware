@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItem::sceneEvent、QGuiApplication::inputMethod 的调用。
+// 功能：实现 sceneEvent：处理相关业务逻辑；调用 QGraphicsTextItem::sceneEvent、QGraphicsItem::sceneEvent、QGuiApplication::inputMethod、QInputMethod::reset、QInputMethod::update，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sceneEvent
 // 地址：0x41959608
 // 组件：libQt5Widgets.so.5.3.2

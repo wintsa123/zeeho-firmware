@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：实时互斥锁释放慢路径(rt_mutex_slowunlock)：关闭中断，若锁 owner 为0则原子清除 waiters 标记(owner 字段置0)成功返回0；否则处理待唤醒等待者：取等待链顶端 waiter，检查其为锁 owner，调用 rt_mutex_dequeue_pi 解除优先级继承，设置锁 pending 位(计数=1)并把该 waiter 的任务通过 wake_q_add 加入唤醒队列，返回1表示调用者需执行 wake_up_q。
 // 名称：rt_mutex_slowunlock
 // 地址：0xc06cdf70
 // 组件：Linux

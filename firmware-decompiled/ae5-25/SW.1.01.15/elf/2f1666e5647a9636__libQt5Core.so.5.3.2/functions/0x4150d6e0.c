@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_5 == 1。
+// 功能：实现 compare_helper：检查条件或比较数据并返回判断结果；调用 QString::compare_helper、FUN_4150c104、FUN_4150c218，操作全局量 LAB_4150d764，根据条件分支处理，包含循环遍历。
 // 名称：compare_helper
 // 地址：0x4150d6e0
 // 组件：libQt5Core.so.5.3.2

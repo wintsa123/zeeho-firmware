@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBccmdBccmdCommandBuild 的调用。
+// 功能：实现 CsrTmBlueCoreBuildBccmdSetMsg：设置、写入或发送数据；调用 CsrPmemAlloc、CsrBccmdBccmdCommandBuild，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrTmBlueCoreBuildBccmdSetMsg
 // 地址：0x297034
 // 组件：libGbtsTask.so

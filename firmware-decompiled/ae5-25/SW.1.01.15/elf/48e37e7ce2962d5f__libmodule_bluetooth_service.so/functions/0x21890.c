@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTRfcommMgr_connect 的调用。
+// 功能：实现 btRfcommMgr_connect：初始化、分配或创建对象并建立所需关联；调用 spbt::RG440_BlueTooth::btRfcommMgr_connect、__android_log_print、BTRfcommMgr_connect、pstBtAddr，使用字符串 "RG440_BlueTooth"，根据条件分支处理，返回处理结果。
 // 名称：btRfcommMgr_connect
 // 地址：0x21890
 // 组件：libmodule_bluetooth_service.so

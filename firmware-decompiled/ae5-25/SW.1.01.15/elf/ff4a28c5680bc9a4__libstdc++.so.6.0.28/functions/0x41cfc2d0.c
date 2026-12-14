@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、_M_cache 的调用。
+// 功能：实现 _M_extract<true>：查询、读取或获取所需数据；调用 std::istreambuf_iterator<char, std::char_traits<char> > >::_M_extract<true>、std::istreambuf_iterator<char,std::char_traits<char>>>::_M_extract<true>、use_facet<std::ctype<char>>、locale::id::_M_id、operator_new，操作全局量 PTR____…
 // 名称：_M_extract<true>
 // 地址：0x41cfc2d0
 // 组件：libstdc++.so.6.0.28

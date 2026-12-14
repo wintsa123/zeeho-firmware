@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncasecmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、strncasecmp、strcasecmp、printf、putchar，使用字符串 "Ambiguous command \'%s\'; possible commands:"，并访问全局量 DAT_000186dc，根据条件分支处理。
 // 名称：FUN_00012478
 // 地址：0x12478
 // 组件：hostapd_cli

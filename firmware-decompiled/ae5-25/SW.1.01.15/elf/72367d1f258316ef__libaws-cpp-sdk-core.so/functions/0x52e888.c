@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0052e444、FUN_004fbab4。
+// 功能：解析 ClientHello 原始消息：调用 0x52e444 完成解析，失败时记录错误并返回；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_client_hello_parse_message
 // 地址：0x52e888
 // 组件：libaws-cpp-sdk-core.so

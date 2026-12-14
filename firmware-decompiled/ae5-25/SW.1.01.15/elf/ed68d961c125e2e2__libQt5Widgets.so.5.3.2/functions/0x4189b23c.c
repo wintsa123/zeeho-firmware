@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::toImage、QImage 的调用。
+// 功能：实现 generatedIconPixmap：处理相关业务逻辑；调用 QCommonStyle::generatedIconPixmap、QPixmap::toImage、FUN_418a7810、QImage::~QImage、FUN_418a78a0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：generatedIconPixmap
 // 地址：0x4189b23c
 // 组件：libQt5Widgets.so.5.3.2

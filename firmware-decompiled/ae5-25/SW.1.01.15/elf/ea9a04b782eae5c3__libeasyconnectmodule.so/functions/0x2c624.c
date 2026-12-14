@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::unduckAudio：在状态对象存在且处于 duck 状态时通过 SPAudioSetting::createVolume 恢复音量（虚表首项传 0），清除标志 +0x10 并销毁音量对象、记录结果日志。
 // 名称：unduckAudio
 // 地址：0x2c624
 // 组件：libeasyconnectmodule.so

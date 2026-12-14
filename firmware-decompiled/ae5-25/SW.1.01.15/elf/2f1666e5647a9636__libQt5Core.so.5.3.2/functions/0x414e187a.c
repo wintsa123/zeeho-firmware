@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nanosleep、__errno_location 的调用。
+// 功能：实现 sleep：执行同步、等待或加解锁操作；调用 QThread::sleep、nanosleep、__errno_location，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：sleep
 // 地址：0x414e187a
 // 组件：libQt5Core.so.5.3.2

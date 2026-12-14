@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 destroy_workqueue、kfree 的调用。
+// 功能：EAN 解绑：若 EAN 设备已创建工作队列则 destroy_workqueue 销毁，随后 kfree 报告描述符缓冲、设备缓冲和 EAN 设备结构，清全局指针 _DAT_c084a808。
 // 名称：ean_unbind
 // 地址：0xc05ddd6c
 // 组件：Linux

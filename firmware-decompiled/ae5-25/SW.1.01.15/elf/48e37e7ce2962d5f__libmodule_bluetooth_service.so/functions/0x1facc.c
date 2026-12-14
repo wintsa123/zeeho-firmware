@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTSrv_factoryReset 的调用。
+// 功能：实现 btSrv_factoryReset：清理、释放相关资源或注销对象；调用 spbt::RG440_BlueTooth::btSrv_factoryReset、__android_log_print、BTSrv_factoryReset，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btSrv_factoryReset
 // 地址：0x1facc
 // 组件：libmodule_bluetooth_service.so

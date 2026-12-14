@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::CodedOutputStream::VarintSize32Fallback 的调用。
+// 功能：实现 ComputeUnknownMessageSetItemsSize：输出日志或调试信息；调用 google::protobuf::internal::WireFormat::ComputeUnknownMessageSetItemsSize、io::CodedOutputStream::VarintSize32Fallback，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：ComputeUnknownMessageSetItemsSize
 // 地址：0x9247c
 // 组件：libprotobuf.so.8.0.0

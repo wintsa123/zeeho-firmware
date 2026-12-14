@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_001b4c60、av_mallocz、av_malloc、FUN_003e7a88、av_buffer_pool_init，操作全局量 LAB_001b599c、LAB_001b59c0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001b55f4
 // 地址：0x1b55f4
 // 组件：libavcodec.so.56.13.100

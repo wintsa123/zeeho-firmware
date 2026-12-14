@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg80211_chandef_dfs_required、cfg80211_chandef_valid 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 cfg80211_chandef_dfs_required、cfg80211_chandef_valid、warn_slowpath_null、FUN_0002aa5c、FUN_0002a684，使用字符串 "net/wireless/chan.c"，并访问全局量 DAT_00035681，根据条件分支处理。
 // 名称：FUN_0002ab48
 // 地址：0x2ab48
 // 组件：cfg80211.ko

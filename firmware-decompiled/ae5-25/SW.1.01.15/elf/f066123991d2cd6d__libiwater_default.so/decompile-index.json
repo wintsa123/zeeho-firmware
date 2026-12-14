@@ -9,7 +9,7 @@
     "external": 29,
     "entries": 109,
     "functions": 80,
-    "unconfirmed": 42,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -330,9 +330,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111a0.c",
-      "sha256": "6c9a7eebba6f530772470c51467b5083423ad671c9b45c534f506086ab83d3f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2d9e966ebcf2401b7a5435f20e18da58de24e344d5950b506fa7cfe9e3c96d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_0001105c、PTR_s_HxDpG_0002b138"
     },
     {
       "address": "0x111b0",
@@ -340,9 +341,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111b0.c",
-      "sha256": "b3b1d66bbc0fd08c848a7bf72d2c3b8936f82cc9df082a285920269bb79d94c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d141969261de7b29cf99830e9968471fc2861347856c4bccd3cb60a9c106ec2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_0001113c、PTR_s_HxDpG_0002b138"
     },
     {
       "address": "0x111c0",
@@ -397,9 +399,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11288.c",
-      "sha256": "557abb677ff3e6b9f7a0c03885bed61ca289aa54713428a77920c7e8f31d61d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a44a76c253b6909ee92af8ded117ae5a17bb840b165f7d590028f9b735200ecc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_clock_get_millis、direct_thread_self_name、direct_gettid、FUN_00019ab8、direct_log_printf；使用字符串 \"NO NAME\"；根据条件分支处理"
     },
     {
       "address": "0x11438",
@@ -407,9 +410,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11438.c",
-      "sha256": "06f169f5c3500a494bbed416390933b3aec106b0d1659dfc51f8a2d16bf388ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd0f7034c83da7d9d2354d30bfe110cb5504e633bf71fc303ff4dcde417da8c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 TEST_Transform_Rectangles、direct_debug_at_always、s、dfb_gfxcard_fillrectangles；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 LAB_0001160c"
     },
     {
       "address": "0x1165c",
@@ -417,9 +421,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1165c.c",
-      "sha256": "1453b9d92086e39787c8a2e5043b91e903b89a594f427b59b570c6f60cc2f2b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "059e8a6c6beecf91eac7719908d36e52bdf6748df57cbfd7f76938c523bba1b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 TEST_Transform_Rectangles、direct_debug_at_always、s、dfb_gfxcard_fillrectangles；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 LAB_0001183e"
     },
     {
       "address": "0x11890",
@@ -427,9 +432,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11890.c",
-      "sha256": "c0fe601555a1402a6419343f00b96bec55827d7ebb9af0a159c4d269667e0cce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5175a428a96d3b91d0578f80d435c69847c234ebbac269e3a66dd1c849e1068f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 TEST_Transform_Regions、direct_debug_at_always、s、dfb_gfxcard_drawlines；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 LAB_00011a5e"
     },
     {
       "address": "0x11ab0",
@@ -437,9 +443,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ab0.c",
-      "sha256": "9afe7d7b3ce1446787ef49ece1b632d4126208b4c3bf6ce1bffb9d2e0543f86f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3c6535f5ba905ec5bdee228c166fe9c12272185a3ae0aa7846ab17cdffa8b56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、TEST_Transform_Regions、dfb_gfxcard_drawlines；使用字符串 \"loop\"；并访问全局量 PTR_s_IWater_Interface_0002b0e0"
     },
     {
       "address": "0x11d24",
@@ -447,9 +454,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11d24.c",
-      "sha256": "bcc668cf197a3da60f79474d26e08ea2171fc2f2e6b5299d8d55e512691a5044",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3db0f3c531738a0fdc00071981dd00030bb6deb3c511186a916d38add83c849",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、TEST_Transform_Points、dfb_gfxcard_fillquadrangles、FUN_00011288；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_0002b0e0"
     },
     {
       "address": "0x12990",
@@ -457,9 +465,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12990.c",
-      "sha256": "fdd7db95f0fd3b0da08d113531953e67aafad34108aad656e150c5e3904b4ba3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e2d3545bb8fc72e167993eb8b1ef6f9c73781ef6b93f1edc9560fa46a40c0d72",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、TEST_Transform_Points；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_0002b0e0"
     },
     {
       "address": "0x12b28",
@@ -467,9 +476,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12b28.c",
-      "sha256": "a5895bc460696635fde63715267951e2bf505a2c4efe532cf6872df70d528367",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "534721ace3dcf30901ed83cddabf4524f8096bb9188924003a399586c7f07c0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、direct_messages_bug、s、TEST_Transform_Triangles、dfb_gfxcard_filltriangles；使用字符串 \"-> %d triangles \"；并访问全局量 LAB_00012f00"
     },
     {
       "address": "0x13150",
@@ -477,9 +487,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13150.c",
-      "sha256": "1d627041d37d6f278268b28031348f845fc5ba3442c5404e80a7fb0bc97f2be9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a63ffe3677e080d813c403882f9f793cb2bf5f904269a8150bf88ee21c415fae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 TEST_Transform_Triangles、direct_debug_at_always、s、dfb_gfxcard_filltriangles；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 LAB_00013390"
     },
     {
       "address": "0x133e0",
@@ -487,9 +498,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x133e0.c",
-      "sha256": "616145bb935d963cc0ea0996ea5417a09ac90e02b5705a4b777d64cabc708c2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "696a28596419b2153293f484c4bced1936c8919547c4cc7ffc151b3867393053",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、TEST_Transform_Points、dfb_gfxcard_fillquadrangles；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_0002b0e0"
     },
     {
       "address": "0x135c8",
@@ -497,9 +509,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x135c8.c",
-      "sha256": "f307126579d135ac79b7729b88efead7fa41cce5d355024d602b02f37546ec3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4b0c010717ce1f73a93e1bf54cc71669a4b4d42547d0c44d19151ea5a437fd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、TEST_Transform_Points；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_0002b0e0"
     },
     {
       "address": "0x137a0",
@@ -507,9 +520,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x137a0.c",
-      "sha256": "2d35e73b89f0aad4fa8082425a2169cc2d907be484fb121afe8fb0e4f8854d72",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12b9543764462b3a4e17e3fdc8d99c2cabdc28b08bf0bbe851033a12677ffa8a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、direct_messages_unimplemented、TEST_Render_Triangle；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_0002b0e0"
     },
     {
       "address": "0x138a8",
@@ -517,9 +531,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x138a8.c",
-      "sha256": "37e867acd8dadb2a0b277cab3adbf9360a27ce5acf34f12831a18cb4e1f0a6b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfbafb5d821a32ae53abc88497765464c0638f1b7c27a9772a86dc4def30682b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、direct_messages_unimplemented、TEST_Render_Rectangle；使用字符串 \"%s( %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_0002b0e0"
     },
     {
       "address": "0x13a6c",
@@ -527,9 +542,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a6c.c",
-      "sha256": "e09c1d27ef893a56f47367d8fdf4dd044261f46259cb0c95cbd0ca87554bf93f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c14f91d374a75843c8dbd52cb582164d6d29d1bbd0f1edaea17706fc1435ffc4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13a88",
@@ -537,13 +553,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13a88.c",
-      "sha256": "c3decb972c7e47db50b89be732e291cbd4ac4de8a9696952c8101aa0599ef912",
-      "unconfirmed": true,
+      "sha256": "1ec52a30e642125035daf95daa631eb653af12f49ff3a967b0a16c02b9458ee2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00013af0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, sb, sl, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s；使用字符串 \"%s( %p ) <- %lu ++ \"；并访问全局量 LAB_00013ad6"
     },
     {
       "address": "0x13b68",
@@ -551,9 +568,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b68.c",
-      "sha256": "0cefc906ebca9be3bdc56d2385ff5f024feac21c493cefab6ed349f327dccdb0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a857f20a242e4eae84eecf1475bdcfff37a02fb9dbe53624dc67cfc7b4b2d89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、FUN_00013a88；使用字符串 \"%s( %p, %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x13c04",
@@ -561,9 +579,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c04.c",
-      "sha256": "c9a9b99e403fa7b77ffd9d4e6f327046599faad99e82e0515eccb7ef7c860134",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f658276143f9ad04045aa8855e86a5f037daa9c7a2d83184c7d45dca5f8c077",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、FUN_00013a88；使用字符串 \"%s( %p, %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x13c98",
@@ -571,9 +590,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c98.c",
-      "sha256": "7427dd69427d41d743478a3f4686d2daa3c999db57009f48d7d85fa9c80ec068",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00e9b545b25e18b46443203cbc448587ea8ea52e8546368cd887b5050951bfcc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、FUN_00013a88；使用字符串 \"%s( %p, header %p, value %p ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x13db4",
@@ -581,9 +601,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13db4.c",
-      "sha256": "25d29a18986a2b634ac0786a2214c6b1d866cc381433b464aa513ad958c0cb2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f75f7c5f74094fd6d33504ecf70a2c842ee5910ef32a59f51138f23e8328d0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、MATRIX、FUN_00019b58、direct_messages_bug；使用字符串 \"%s( state %p, attribute %p, transform %p ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x147e0",
@@ -591,9 +612,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x147e0.c",
-      "sha256": "58d19702c17da7e67065f4a38af758a60396899c39809d8e10264eb03fb2ef3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e0c14a97dbc1236d11efd5f34f1c074d0a8b025ce156dd2fa4d8dd99243971e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013a88、direct_messages_unimplemented；使用字符串 \"RenderShape\"；并访问全局量 DAT_0002b0fc"
     },
     {
       "address": "0x14964",
@@ -601,9 +623,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14964.c",
-      "sha256": "044dccbfca71546ad28678aa05cc16c8aa1d3554c9c13d74c54fb6da3b0061d5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "867331661bfa94cd49554f0ad72d9704829cb91bde1ea480be088790c58c75ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dfb_state_set_destination、direct_clock_get_millis、direct_thread_self_name、direct_gettid、FUN_00019ab8；使用字符串 \"NO NAME\"；根据条件分支处理"
     },
     {
       "address": "0x14b0c",
@@ -611,9 +634,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14b0c.c",
-      "sha256": "30c9b4dc9021c688d180626d7d9db52f7d26de4c10b5dddad1d2b12f5cfb656e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cb2990bc7698b4f0a8c55725c5094824386f788013c33507118f3e725e97d7e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、FUN_00014964；使用字符串 \"%s( %p, %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x14be8",
@@ -621,9 +645,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14be8.c",
-      "sha256": "af881584dfdfc038f0e545e15ea977c20f6752aee5df5c6fd6ae4ccf45160e1e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9147fa2b439bd0277f8cae357e58a06bd7b78845d87f9272d691b90bff227b4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、FUN_00014964；使用字符串 \"%s( %p, %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x14cc0",
@@ -631,13 +656,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14cc0.c",
-      "sha256": "8d954927eb05117d2bed7be906a37bfc66a78484f541adcf1e846496872c523b",
-      "unconfirmed": true,
+      "sha256": "9fa8cf834fd329c2133fab901cd082efc430f43f83d7465f3c3822db1def644b",
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x00014d26）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、FUN_00014964；使用字符串 \"%s( %p, header %p, values %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x14d90",
@@ -645,9 +671,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14d90.c",
-      "sha256": "5daff62404ff2fa7dc8d73b7792a0c3908916b7f4004b6191b355c390f490bea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43fff954fbd635b70d673417c94f296252a9774a50cc4b902b2ece15b13bb2cb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、FUN_00014964、FUN_000147e0；使用字符串 \"%s( %p, %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x14e50",
@@ -655,9 +682,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14e50.c",
-      "sha256": "ccb090e13eb81590a0b31d06cb4b7d9560250b3f4a77b6b485e587c2b948c29e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5e8f48f36aa6777311f82e1e7e777d13b960d4775d8dea306ef233ede1b9b53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、FUN_00014964、FUN_000147e0；使用字符串 \"%s( %p, %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x14f14",
@@ -665,9 +693,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14f14.c",
-      "sha256": "73f38d07e5455b57c72454b000b048ba09fb3ddc711f44bbe8094b28fb5099b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e95183818753f9945b229afb7d41712ec448fbfe3ed14be20ca300bd4aee0971",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、FUN_00014964、FUN_000147e0；使用字符串 \"%s( %p ) \"；并访问全局量 PTR_s_IWater_Interface_default_Impleme_0002b100"
     },
     {
       "address": "0x152e8",
@@ -675,9 +704,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x152e8.c",
-      "sha256": "a62c36567663fe64a4ecff6ce49e0b94c1fa20a5cbe71e1ef2f92e395c84525f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ae6431463d5ad1e09a6c56f12bbd5e24f999bb006c6e5a880f3b6024bc458a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、direct_messages_unimplemented、VectorFloatToSignedFixed、VectorSignedToFloat；使用字符串 \"%s( %p ) \"；并访问全局量 PTR_s_IWater_Interface_TEST_Transform_0002b180"
     },
     {
       "address": "0x156d0",
@@ -685,9 +715,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x156d0.c",
-      "sha256": "80cecc1f20231a1753b7fac1cb0798cbfb2eb9c19567e4be561507c11c333700",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93da25a7390000368ad0cf57304abb0d06621e7673b6deb96281fd63651f7429",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、direct_messages_unimplemented、FUN_00019b58；使用字符串 \"%s( %p, %p ) \"；并访问全局量 PTR_s_IWater_Interface_TEST_Transform_0002b180"
     },
     {
       "address": "0x15a5c",
@@ -695,9 +726,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15a5c.c",
-      "sha256": "e4c35111c38e28502a4f6731fced315ed995451f768c8b25f3377f91a5809e93",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24b86b783e5714a8eb172309a619953893330151c32de80cf1a4092372574b2b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、direct_messages_unimplemented、VectorSignedToFloat、sincosf；使用字符串 \"%s( %p ) \"；并访问全局量 PTR_s_IWater_Interface_TEST_Transform_0002b180"
     },
     {
       "address": "0x15e18",
@@ -705,9 +737,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15e18.c",
-      "sha256": "4faf09164c318b81650af327b0d2492644bfdf00d46fcfa94369409bf2af6c82",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e85664c45dc872c807f838e57794e08c0bca1eb476f67c7d2e1f0dd401608276",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、direct_messages_unimplemented；使用字符串 \"%s( %p, %p ) \"；并访问全局量 PTR_s_IWater_Interface_TEST_Transform_0002b180"
     },
     {
       "address": "0x1606c",
@@ -715,9 +748,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1606c.c",
-      "sha256": "38ccadeed3a8ed08acf6d14401a904755a38d1d5280550c4ca75a2ded61c96b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e85fbce447858f98ca133ca27c30ec4aa19ad3b4c1ec71f7d451dc3d51adccc8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VectorSignedToFloat、direct_messages_bug、direct_debug_at_always；使用字符串 \"TEST_Transform_XY\"；并访问全局量 PTR_s_IWater_Interface_TEST_Transform_0002b180"
     },
     {
       "address": "0x161c8",
@@ -725,9 +759,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x161c8.c",
-      "sha256": "8f418567bd74830880036558b3b7ba3bc381ecee71b7af3f275050f3e132b27c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f69442fd8f876a349ad01b305f2f8aad2098c8a95221b5fcda46694fd68dc374",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 TEST_Transform_TypeToMatrix、VectorSignedToFloat；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16238",
@@ -735,9 +770,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16238.c",
-      "sha256": "af9878be7a030de64b6d571771524e52c74f1aa9efbd82a5bd3f0c78445e3a7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27eb746e32bd3bb7476931f14d0bbe518ed090375b1e43e5a4ef530cde9866d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、TEST_Transform_XY、s、direct_messages_bug、direct_messages_unimplemented；使用字符串 \"-> MATRIX \"；并访问全局量 LAB_00016262"
     },
     {
       "address": "0x16e68",
@@ -745,9 +781,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e68.c",
-      "sha256": "b11b68459d2ac08673148bc1277d8911654b1f53644496483f321fe2ef035ef9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aff8cc257a53b0d744ea72aa2bb436a359a13f5600cfd64a482bea7c5c7c22bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、TEST_Transform_XY、direct_messages_bug、s、direct_messages_unimplemented；使用字符串 \"-> MATRIX \"；并访问全局量 LAB_00016e92"
     },
     {
       "address": "0x17bb4",
@@ -755,9 +792,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17bb4.c",
-      "sha256": "b6348484db1297348765e63aec5ae2f2a2ef14b08ca9991c3388d3d431208898",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f32eed9aa8d36f1c375ab70788e359b13e21996e1748814bb5c985622b6330df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、direct_messages_unimplemented、memset、FUN_00019b58；使用字符串 \"%s( %p, %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_TEST_Transform_0002b180"
     },
     {
       "address": "0x18ac4",
@@ -765,9 +803,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18ac4.c",
-      "sha256": "b538ed39d1e88b298c30e09ec67d71688584c2aaf5a2a8e36cf2454d12595a0b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "122c960b16c3e1ebcbe0878601397c93b6115711d75766e3808c1bb814a97f6a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_debug_at_always、s、direct_messages_unimplemented、memset、FUN_00019b58；使用字符串 \"%s( %p, %p [%u] ) \"；并访问全局量 PTR_s_IWater_Interface_TEST_Transform_0002b180"
     },
     {
       "address": "0x19ab8",
@@ -775,9 +814,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19ab8.c",
-      "sha256": "9b048ef4b828d3915655e74b0c71253a94dd894a9395b7c55a50cf0a76e76d16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07e921d0ac2e1eea1d47f1735f0698e23cf66f8454c05b933e2367d5649e5e16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、FUN_00019b94；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19b58",
@@ -785,9 +825,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19b58.c",
-      "sha256": "72254d6a83978f538f5b0a2e5272036eb49fd408cc1397772e5e143003f370ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82abdd1bdf9733bf917eddf730f7acafc88c08f0cca22e22881ee36e89101c16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、FUN_00019b94；根据条件分支处理"
     },
     {
       "address": "0x19b94",
@@ -795,9 +836,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19b94.c",
-      "sha256": "2f260a82818482a1f6e66f05da47d79a2ade25d8a72891a3c373ed126b87d007",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b94ef5d28628f245d6ad9e131488a1fbd466b70e2d8a51a851bc474fd3449f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 LZCOUNT、CARRY4；操作全局量 LAB_00019c40；根据条件分支处理"
     },
     {
       "address": "0x19ca8",

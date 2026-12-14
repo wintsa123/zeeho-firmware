@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genlmsg_put、strlen 的调用。
+// 功能：填充 genetlink 控制族的家族信息消息：genlmsg_put 建立响应头，nla_put 依次写入 family id、name、version、hdrsize、maxattr、ops、mcast_groups 与 family_flags 等属性，空间不足时 skb_trim 并返回 -EMSGSIZE。
 // 名称：ctrl_fill_info
 // 地址：0xc0648840
 // 组件：Linux

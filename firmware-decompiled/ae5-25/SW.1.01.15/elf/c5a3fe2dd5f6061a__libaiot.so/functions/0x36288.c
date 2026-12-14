@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、core_log1 的调用。
+// 功能：实现 aiot_mqtt_pub：处理相关业务逻辑；调用 strlen、core_log1、core_log_hexdump、_core_mqtt_append_rid、_core_mqtt_compress，使用字符串 "pub: %s\r "，并访问全局量 DAT_00040f01，根据条件分支处理。
 // 名称：aiot_mqtt_pub
 // 地址：0x36288
 // 组件：libaiot.so

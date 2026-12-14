@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_clear_free、CRYPTO_free 的调用。
+// 功能：实现 CMS_RecipientInfo_kari_decrypt：处理相关业务逻辑；调用 FUN_0009bafc、FUN_0009cfec、CRYPTO_clear_free、CRYPTO_free，使用字符串 "crypto/cms/cms_kari.c"，根据条件分支处理，读写参数对象字段。
 // 名称：CMS_RecipientInfo_kari_decrypt
 // 地址：0x9d2fc
 // 组件：libcrypto.so.1.1

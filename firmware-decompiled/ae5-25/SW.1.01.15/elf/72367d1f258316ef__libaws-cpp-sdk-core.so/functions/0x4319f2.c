@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：判断 H1 编码器内待发 chunk 链表是否为空：断言 list 非空后比较 head.next 是否指向表头哨兵
 // 名称：FUN_004319f2
 // 地址：0x4319f2
 // 组件：libaws-cpp-sdk-core.so

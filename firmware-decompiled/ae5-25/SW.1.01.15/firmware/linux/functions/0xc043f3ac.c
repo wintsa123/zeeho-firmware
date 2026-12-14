@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、warn_slowpath_fmt 的调用。
+// 功能：释放普通或共享 IRQ：定位匹配 action，停止 IRQ 线程、同步中断、关闭 IRQ 并释放 action 与 proc 项
 // 名称：__free_irq
 // 地址：0xc043f3ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_get_signature 的调用。
+// 功能：实现 currentSignature：处理相关业务逻辑；调用 QDBusArgument::currentSignature、FUN_00039df8、dbus_message_get_signature、FUN_00024890，根据条件分支处理，返回处理结果。
 // 名称：currentSignature
 // 地址：0x381a8
 // 组件：libQt5DBus.so.5.3.2

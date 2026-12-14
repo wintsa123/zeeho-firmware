@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、WifiControl::getWifiState 的调用。
+// 功能：STA 连接接口：仅状态为 4 时把加密类型枚举映射为字符串（open/wpa-psk/wpa2-psk/wpa3，未知默认 wpa2-psk）并调用 STA 后端虚表 +0x14 发起连接，否则返回 -1。
 // 名称：staConnect
 // 地址：0x54c68
 // 组件：libapis.so.1.0.0

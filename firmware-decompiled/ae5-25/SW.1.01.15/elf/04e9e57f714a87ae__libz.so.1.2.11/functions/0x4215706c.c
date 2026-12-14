@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inflateReset2 的调用。
+// 功能：实现 inflateInit2_：初始化、分配或创建对象并建立所需关联；调用 inflateReset2，操作全局量 LAB_4215b6f0_1，根据条件分支处理，读写参数对象字段。
 // 名称：inflateInit2_
 // 地址：0x4215706c
 // 组件：libz.so.1.2.11

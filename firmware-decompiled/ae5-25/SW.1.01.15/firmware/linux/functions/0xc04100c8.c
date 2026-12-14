@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_notify_die 的调用。
+// 功能：未知数据中止码处理：构造 siginfo 并 arm_notify_die 报告 unknown data abort code
 // 名称：baddataabort
 // 地址：0xc04100c8
 // 组件：Linux

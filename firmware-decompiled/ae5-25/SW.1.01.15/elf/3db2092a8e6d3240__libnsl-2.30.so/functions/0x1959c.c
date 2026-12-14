@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、getenv 的调用。
+// 功能：实现 __nis_default_access：处理相关业务逻辑；调用 strstr、getenv、strlen、strncpy，使用字符串 "access="，并访问全局量 LAB_0001900e，按多分支选择处理路径。
 // 名称：__nis_default_access
 // 地址：0x1959c
 // 组件：libnsl-2.30.so

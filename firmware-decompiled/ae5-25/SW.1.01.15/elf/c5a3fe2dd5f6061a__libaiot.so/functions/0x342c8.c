@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_log2、memcmp 的调用。
+// 功能：实现 core_http_recv：查询、读取或获取所需数据；调用 FUN_00033d3c、memset、FUN_00033dd8、core_log2、memcmp，使用字符串 "HTTP/1.1"，并访问全局量 DAT_00038ed1，根据条件分支处理。
 // 名称：core_http_recv
 // 地址：0x342c8
 // 组件：libaiot.so

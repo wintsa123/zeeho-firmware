@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、kernfs_setattr 的调用。
+// 功能：为新建 cgroup 的 kernfs 节点设置属主：读取当前任务凭证的 uid/gid，两者非零时通过 kernfs_setattr 应用。
 // 名称：cgroup_kn_set_ugid
 // 地址：0xc0456470
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_cursor、cJSON_IsObject 的调用。
+// 功能：从 JSON 对象按键取值：把键游标转为临时字符串，若目标不是对象上报错误0x22；存在该键则返回对应 cJSON 节点，否则返回空，最后销毁临时字符串。
 // 名称：aws_json_value_get_from_object
 // 地址：0x568334
 // 组件：libaws-cpp-sdk-core.so

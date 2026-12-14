@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 [first,last) 区间内平凡析构的 TestSuite* 元素执行空操作。
 // 名称：_Destroy<testing::TestSuite**>
 // 地址：0xccb24
 // 组件：libtesting-resources.so

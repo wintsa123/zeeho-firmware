@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_object_get、g_signal_emit_by_name 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_object_get、FUN_0000a738、FUN_0000e3c4、g_signal_emit_by_name、gst_tag_list_get_string，使用字符串 "get-video-tags"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000c9b4
 // 地址：0xc9b4
 // 组件：gst-play-1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_acl_from_pairing、dm_sm_is_device_present 的调用。
+// 功能：实现 sm_fixed_cid_mapped：处理相关业务逻辑；调用 sm_acl_from_pairing、FUN_00268a74、dm_sm_is_device_present、send_dm_sm_io_capability_request_ind、dm_acl_find_by_tbdaddr_acl_type，操作全局量 LAB_002691e4、LAB_000e1704，根据条件分支处理，读写参数对象字段。
 // 名称：sm_fixed_cid_mapped
 // 地址：0x26912c
 // 组件：libGbtsTask.so

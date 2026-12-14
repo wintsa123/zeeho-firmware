@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 generateArbiterMetaData：处理相关业务逻辑；调用 resourcemanager::CResourceManager::generateArbiterMetaData，操作全局量 DAT_0003a3a0，读写参数对象字段，返回处理结果。
 // 名称：generateArbiterMetaData
 // 地址：0x21af0
 // 组件：libresourcemanager_client.so

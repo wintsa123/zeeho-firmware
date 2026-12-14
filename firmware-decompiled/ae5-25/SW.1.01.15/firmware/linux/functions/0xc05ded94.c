@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_waitqueue_head 的调用。
+// 功能：ADB 功能初始化：分配 ADB 函数结构和主设备结构（两次 kmem_cache_alloc），初始化 read_wq/write_wq 等待队列与请求链表头，保存全局 _DAT_c084a944，调用 misc_register 注册 ADB 字符设备；失败时 kfree 并打印。
 // 名称：adb_function_init
 // 地址：0xc05ded94
 // 组件：Linux

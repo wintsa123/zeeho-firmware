@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dma_page_dev_to_cpu 的调用。
+// 功能：DMA 单缓冲 CPU 方向同步：换算页后执行 __dma_page_dev_to_cpu
 // 名称：arm_dma_sync_single_for_cpu
 // 地址：0xc04124c8
 // 组件：Linux

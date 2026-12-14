@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exit 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、exit，使用字符串 "Usage: %1$s add [OPTION] <MTD_DEVICE> <PART_N…"，根据条件分支处理。
 // 名称：FUN_00010c34
 // 地址：0x10c34
 // 组件：mtdpart

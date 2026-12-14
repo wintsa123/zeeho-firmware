@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_ComBar 界面文案重设：设置窗口标题，并为互联按钮按钮 ID 和标签设置翻译文本。
 // 名称：retranslateUi
 // 地址：0x41e94c4c
 // 组件：libcomviews.so.1.0.0

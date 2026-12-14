@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 widget 的调用。
+// 功能：实现 indexOfChild：处理相关业务逻辑；调用 QAccessibleWidget::indexOfChild、widget、FUN_41922f62、FUN_4188a9ce、FUN_41873d92，操作全局量 LAB_419230fc，根据条件分支处理，包含循环遍历。
 // 名称：indexOfChild
 // 地址：0x419230a4
 // 组件：libQt5Widgets.so.5.3.2

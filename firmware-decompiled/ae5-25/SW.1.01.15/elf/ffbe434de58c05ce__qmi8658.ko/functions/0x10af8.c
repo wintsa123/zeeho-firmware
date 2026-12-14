@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 qmi8658_acc_write_cal_params：设置、写入或发送数据；调用 snprintf、printk，使用字符串 "%d,%d,%d"，读写参数对象字段，返回处理结果。
 // 名称：qmi8658_acc_write_cal_params
 // 地址：0x10af8
 // 组件：qmi8658.ko

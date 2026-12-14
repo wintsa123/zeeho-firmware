@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、get_fifo_instance 的调用。
+// 功能：BLE Central socket 重连/扫描恢复：检查电源与 profile 状态，连接 socket、恢复扫描或发起连接。
 // 名称：le_central_socket_reconnect
 // 地址：0x4d21c
 // 组件：libbt-ipc.so

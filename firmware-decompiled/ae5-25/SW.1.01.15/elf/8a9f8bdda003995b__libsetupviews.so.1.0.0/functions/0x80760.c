@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList 的调用。
+// 功能：TouchCalibration::destoryList：遍历并销毁标签列表中的每个 QLabel 对象，清空列表后析构 QList<QLabel*>。
 // 名称：destoryList
 // 地址：0x80760
 // 组件：libsetupviews.so.1.0.0

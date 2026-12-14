@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_value 的调用。
+// 功能：实现 X509_find_by_issuer_and_serial：查询、读取或获取所需数据；调用 OPENSSL_sk_num、OPENSSL_sk_value、X509_issuer_and_serial_cmp，操作全局量 LAB_0015af54，根据条件分支处理，包含循环遍历。
 // 名称：X509_find_by_issuer_and_serial
 // 地址：0x15af18
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 open、__errno_location、strerror、printf、tcflush，使用字符串 "%s ERROR: Can\'t open serial port, %d, %s "，并访问全局量 DAT_00024100，根据条件分支处理。
 // 名称：FUN_00010df8
 // 地址：0x10df8
 // 组件：chipcheck

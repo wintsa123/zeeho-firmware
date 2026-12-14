@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlSimpleError 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __xmlSimpleError，使用字符串 "allocating particle component"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000a1f78
 // 地址：0xa1f78
 // 组件：libxml2.so.2.9.4

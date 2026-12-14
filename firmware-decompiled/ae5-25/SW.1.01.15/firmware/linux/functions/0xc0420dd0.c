@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_rcu_dereference、HintPreloadData 的调用。
+// 功能：尝试通过 RCU 获取任务结构并原子增加 usage 引用计数，获取失败直接返回。
 // 名称：try_get_task_struct
 // 地址：0xc0420dd0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：从设备删除 IPv4 接口地址：处理重复地址/主地址标记，更新 ifa_list 与哈希表、清除辅助地址标志，发送 RTM_DELADDR 通知和 notifier，按需调用 fib_del_ifaddr/fib_add_ifaddr 同步路由，最后 RCU 释放地址项。
 // 名称：__inet_del_ifa
 // 地址：0xc0677e5c
 // 组件：Linux

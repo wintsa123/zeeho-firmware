@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_configure_rx_credits、rfc_timer_start 的调用。
+// 功能：实现 rfc_af_client_par_neg_cmd：处理相关业务逻辑；调用 rfc_configure_rx_credits、FUN_0027f34c、rfc_timer_start、L2CA_DataWriteReqEx、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_af_client_par_neg_cmd
 // 地址：0x2805dc
 // 组件：libGbtsTask.so

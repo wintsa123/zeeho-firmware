@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报里程事件（type 4），携带浮点里程与整型状态。
 // 名称：uploadOdometer
 // 地址：0x5732c
 // 组件：libECSDKFramework.so

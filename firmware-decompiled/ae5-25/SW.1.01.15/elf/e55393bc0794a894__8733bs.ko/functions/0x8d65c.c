@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 rtw_mp_ctx：处理相关业务逻辑；调用 CARRY4、arm_copy_from_user、printk、strncmp、strcmp，使用字符串 "%s%sRTW: %s: in=%s "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_mp_ctx
 // 地址：0x8d65c
 // 组件：8733bs.ko

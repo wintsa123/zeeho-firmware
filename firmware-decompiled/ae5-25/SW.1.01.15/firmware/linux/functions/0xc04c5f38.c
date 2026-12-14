@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、find_task_by_pid_ns 的调用。
+// 功能：查找 /proc/pid/task 下的线程目录项：get_pid_task 取得父 task，按十进制解析名字（带溢出上限检查），find_task_by_pid_ns 在命名空间中找到线程并增加 task 引用，校验与传入 task 属于同一线程组（task+0x338 相同）后调用 proc_task_instantiate；否则返回 -ENOENT，最后释放引用。
 // 名称：proc_task_lookup
 // 地址：0xc04c5f38
 // 组件：Linux

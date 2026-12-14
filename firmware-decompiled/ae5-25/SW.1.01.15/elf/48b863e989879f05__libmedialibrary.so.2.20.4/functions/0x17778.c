@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、__android_log_print 的调用。
+// 功能：实现 db_select_by_collection_type：中止执行流程或报告断言失败；调用 __assert_fail、malloc、__android_log_print、memset、snprintf，使用字符串 "db"，并访问全局量 LAB_0001779a，按多分支选择处理路径。
 // 名称：db_select_by_collection_type
 // 地址：0x17778
 // 组件：libmedialibrary.so.2.20.4

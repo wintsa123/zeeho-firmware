@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、memcmp 的调用。
+// 功能：实现 PrintHandlingOptionalStaticInitializers：输出日志或调试信息；调用 google::protobuf::compiler::cpp::PrintHandlingOptionalStaticInitializers、strlen、std::__cxx11::string::_M_construct<char_const*>、std::tuple<std::__cxx11::string&&>,std::tuple<>>、memcmp，操作全局量 LAB_00048b8…
 // 名称：PrintHandlingOptionalStaticInitializers
 // 地址：0x489e0
 // 组件：libprotoc.so.8.0.0

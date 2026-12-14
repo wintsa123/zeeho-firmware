@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_node_type、plist_dict_get_item 的调用。
+// 功能：实现 instproxy_status_get_current_list：查询、读取或获取所需数据；调用 plist_get_node_type、plist_dict_get_item、plist_array_get_size、plist_copy、plist_get_uint_val，使用字符串 "CurrentList"，并访问全局量 LAB_00019944，根据条件分支处理。
 // 名称：instproxy_status_get_current_list
 // 地址：0x198d8
 // 组件：libimobiledevice.so

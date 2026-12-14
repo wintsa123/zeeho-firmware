@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFBErrorString、direct_messages_error 的调用。
+// 功能：实现 dfb_core_part_leave：处理相关业务逻辑；调用 DirectFBErrorString、direct_messages_error、direct_free，使用字符串 "DirectFB/Core: Could not leave \'%s\' core! …"，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_core_part_leave
 // 地址：0x47024
 // 组件：libdirectfb-1.6.so.0.3.0

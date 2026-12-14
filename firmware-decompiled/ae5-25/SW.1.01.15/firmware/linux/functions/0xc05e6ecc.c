@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __divsi3、adjust_dual 的调用。
+// 功能：为当前触控点分配 MT 槽位：根据上报的 abs 坐标计算代价矩阵并做最小化匹配，避免相邻帧槽位跳变。
 // 名称：input_mt_assign_slots
 // 地址：0xc05e6ecc
 // 组件：Linux

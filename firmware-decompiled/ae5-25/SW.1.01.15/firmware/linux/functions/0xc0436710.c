@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 thread_group_cputime、cputime_adjust 的调用。
+// 功能：获取线程组 cputime 统计后调用 cputime_adjust，按比例修正并输出调整后的 utime/stime。
 // 名称：thread_group_cputime_adjusted
 // 地址：0xc0436710
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、_dl_mcount_wrapper_check 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_41dd7ad8、strlen、_dl_mcount_wrapper_check、__assert_fail、strnlen，使用字符串 "((wchar_t *) data.__outbuf)[-1] == L\'\\0\'"，并访问全局量 DAT_41e60e08，根据条件分支处理。
 // 名称：FUN_41dd7d9c
 // 地址：0x41dd7d9c
 // 组件：libc-2.30.so

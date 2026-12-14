@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：若给定函数指针不等于默认值则返回该指针，否则返回空。
 // 名称：GetNotDefaultOrNull
 // 地址：0xba2e6
 // 组件：libtesting-resources.so

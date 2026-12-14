@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value、XMLUtil::ToFloat 的调用。
+// 功能：解析属性文本并调用 XMLUtil::ToFloat 写入输出参数，转换成功返回 0、格式不符返回 2。
 // 名称：QueryFloatValue
 // 地址：0x387ea0
 // 组件：libaws-cpp-sdk-core.so

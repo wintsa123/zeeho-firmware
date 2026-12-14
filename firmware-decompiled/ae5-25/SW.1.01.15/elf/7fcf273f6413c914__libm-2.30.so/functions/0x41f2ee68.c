@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、feraiseexcept 的调用。
+// 功能：实现 ufromfpx：处理相关业务逻辑；调用 CARRY4、feraiseexcept、coprocessor_movefromRt，操作全局量 LAB_41f2ef8e、LAB_41f2ef68，按多分支选择处理路径，读写参数对象字段。
 // 名称：ufromfpx
 // 地址：0x41f2ee68
 // 组件：libm-2.30.so

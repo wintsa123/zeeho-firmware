@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：查询指定设备在指定 profile 下的连接状态，输出 2 表示已连接、1 表示连接中/活动、0 表示未连接。
 // 名称：BTSrv_getConnectionState
 // 地址：0x35510
 // 组件：libbt-ipc.so

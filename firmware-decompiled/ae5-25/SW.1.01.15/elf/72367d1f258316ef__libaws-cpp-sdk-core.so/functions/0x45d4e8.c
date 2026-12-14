@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：清空指定主机的解析缓存并校验解析器与选项
 // 名称：FUN_0045d4e8
 // 地址：0x45d4e8
 // 组件：libaws-cpp-sdk-core.so

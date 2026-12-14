@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
+// 功能：unique_ptr<aws_signable, function<void(aws_signable*)>> 的 reset：保存旧指针并替换为入参，旧值非空时调用 std::function 删除器释放。
 // 名称：reset
 // 地址：0x3f29e6
 // 组件：libaws-cpp-sdk-core.so

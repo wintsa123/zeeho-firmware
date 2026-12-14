@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_active_pid_ns 的调用。
+// 功能：在 cgroup 的 pidlist 缓存链表中按文件类型和 pid namespace 查找已有项，找到返回该 pidlist 指针，否则返回 NULL。
 // 名称：cgroup_pidlist_find
 // 地址：0xc0457394
 // 组件：Linux

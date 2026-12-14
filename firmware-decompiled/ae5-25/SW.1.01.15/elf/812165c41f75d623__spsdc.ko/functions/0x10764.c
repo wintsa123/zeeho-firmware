@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、printk 的调用。
+// 功能：实现 loglevel_store：设置、写入或发送数据；调用 _kstrtoul、printk，根据条件分支处理。
 // 名称：loglevel_store
 // 地址：0x10764
 // 组件：spsdc.ko

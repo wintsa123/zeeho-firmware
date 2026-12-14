@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、WifiControl::getWifiState 的调用。
+// 功能：禁用指定 Wi-Fi 接口：清空当前接口名与保存状态，按 getWifiState 返回的状态分派到不同后端对象/虚表槽执行关闭，成功后置状态为 0 并返回 0。
 // 名称：disable
 // 地址：0x52fdc
 // 组件：libapis.so.1.0.0

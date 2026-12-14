@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferShrink、xmlBufferGrow 的调用。
+// 功能：实现 xmlCharEncInFunc：处理相关业务逻辑；调用 xmlBufferShrink、xmlBufferGrow、FUN_00030e60、snprintf、FUN_00030df0，使用字符串 "0x%02X 0x%02X 0x%02X 0x%02X"，并访问全局量 LAB_000324f2，根据条件分支处理。
 // 名称：xmlCharEncInFunc
 // 地址：0x32414
 // 组件：libxml2.so.2.9.4

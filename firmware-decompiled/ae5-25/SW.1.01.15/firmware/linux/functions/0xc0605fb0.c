@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、kmem_cache_alloc 的调用。
+// 功能：sysfs 的 new_id 写接口：解析 bus/vendor/product 等 ID，分配 hid_device_id 并调用 driver_attach 立即尝试匹配驱动。
 // 名称：store_new_id
 // 地址：0xc0605fb0
 // 组件：Linux

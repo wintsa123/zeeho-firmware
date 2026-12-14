@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 OPENSSL_gmtime_diff：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xe10、0x15180、0x1a2c，返回处理结果。
 // 名称：OPENSSL_gmtime_diff
 // 地址：0x21c2e4
 // 组件：libECSDK.so

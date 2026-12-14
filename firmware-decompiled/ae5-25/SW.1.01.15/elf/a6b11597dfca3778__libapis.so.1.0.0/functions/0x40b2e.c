@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：QHashData::firstNode()：从桶数组开头扫描，返回第一个非本 QHashData 哨兵的节点；无节点时返回 this 表示空表/结束。
 // 名称：firstNode
 // 地址：0x40b2e
 // 组件：libapis.so.1.0.0

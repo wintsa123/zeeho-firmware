@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chset_search_ch、rtw_acs_get_nhm_noise_pwr_by_ch_idx 的调用。
+// 功能：实现 rtw_acs_get_rsni：查询、读取或获取所需数据；调用 rtw_chset_search_ch、rtw_acs_get_nhm_noise_pwr_by_ch_idx、phydm_env_mntr_get_802_11_k_rsni、printk，使用字符串 "%s%sRTW: [ACS][RSNI]ch=%d chan_idx=%d RSNI=%u…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_acs_get_rsni
 // 地址：0xa8da6
 // 组件：8821cs.ko

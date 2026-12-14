@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、arm_copy_from_user 的调用。
+// 功能：处理 EVIOCGKEYCODE：从用户拷贝按键查询结构，调用 input_get_keycode 并将结果写回用户。
 // 名称：evdev_handle_get_keycode
 // 地址：0xc05e7dcc
 // 组件：Linux

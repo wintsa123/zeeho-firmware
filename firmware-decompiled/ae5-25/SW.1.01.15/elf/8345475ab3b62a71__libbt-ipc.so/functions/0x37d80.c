@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hex2str、bw_debug 的调用。
+// 功能：注册 BLE GATT UUID：把 UUID 字节打印并按 hex2str 转字符串后发送 AT+GATTUUID=<uuidstr>。
 // 名称：BleGattMgr_regGattUuid
 // 地址：0x37d80
 // 组件：libbt-ipc.so

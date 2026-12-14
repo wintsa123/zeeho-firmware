@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：NDISC 报文主接收分发：解析选项并按 RS/RA/NS/NA/Redirect 类型更新路由、邻居表与地址前缀信息。
 // 名称：ndisc_rcv
 // 地址：0xc06aba60
 // 组件：Linux

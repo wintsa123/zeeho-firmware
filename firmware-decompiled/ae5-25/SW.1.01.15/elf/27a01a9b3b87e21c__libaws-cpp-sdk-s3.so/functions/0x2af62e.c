@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 load 的调用。
+// 功能：实现 GetClockSkewOffset：查询、读取或获取所需数据；调用 Aws::Client::AWSAuthSigner::GetClockSkewOffset、load，返回处理结果。
 // 名称：GetClockSkewOffset
 // 地址：0x2af62e
 // 组件：libaws-cpp-sdk-s3.so

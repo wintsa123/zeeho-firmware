@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorMultiply 的调用。
+// 功能：实现 WebRtcAecm_StoreAdaptiveChannelNeon：设置、写入或发送数据；调用 undefined1、VectorMultiply，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcAecm_StoreAdaptiveChannelNeon
 // 地址：0x6f35c
 // 组件：gocsdk

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snmp_seq_show_ipstats_constprop_0、seq_puts 的调用。
+// 功能：/proc/net/snmp总输出：分别打印Ip、Icmp、IcmpMsg、Tcp、Udp等各协议统计段。
 // 名称：snmp_seq_show
 // 地址：0xc06855dc
 // 组件：Linux

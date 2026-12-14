@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_sctx_done_err 的调用。
+// 功能：实现 rtw_ack_tx_done：处理相关业务逻辑；调用 printk、rtw_sctx_done_err，使用字符串 "%s%sRTW: %s ack_tx not set "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_ack_tx_done
 // 地址：0x5a074
 // 组件：8733bs.ko

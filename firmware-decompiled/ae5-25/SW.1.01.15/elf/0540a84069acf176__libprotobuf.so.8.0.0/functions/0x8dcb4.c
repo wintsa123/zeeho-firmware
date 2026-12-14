@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::StringOutputStream::StringOutputStream、Print 的调用。
+// 功能：实现 PrintToString：输出日志或调试信息；调用 google::protobuf::TextFormat::Printer::PrintToString、io::StringOutputStream::StringOutputStream、Print、io::StringOutputStream::~StringOutputStream，读写参数对象字段，返回处理结果。
 // 名称：PrintToString
 // 地址：0x8dcb4
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a0026。
+// 功能：构造 tuple<std::function<void()>>：把函数对象 forward 进元组并写入输出对象（tuple 直接构造版本）。
 // 名称：FUN_0039ffee
 // 地址：0x39ffee
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：嵌套中断的主处理占位函数，被错误地作为主 handler 调用时发出 WARN 并返回 IRQ_NONE
 // 名称：irq_nested_primary_handler
 // 地址：0xc043f1ac
 // 组件：Linux

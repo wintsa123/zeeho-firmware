@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lru_add_drain_cpu、release_pages 的调用。
+// 功能：释放 pagevec 中所有页的引用，调用 release_pages。
 // 名称：__pagevec_release
 // 地址：0xc046c4f8
 // 组件：Linux

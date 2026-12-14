@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、syslog 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 malloc、FUN_00015438、snprintf、syslog、hexdump，使用字符串 "[NULL]"，并访问全局量 DAT_00032228，根据条件分支处理。
 // 名称：FUN_000154ac
 // 地址：0x154ac
 // 组件：wpa_cli

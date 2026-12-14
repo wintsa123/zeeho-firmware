@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_2 与掩码 0xffffff80 按位与的结果是否为零。
+// 功能：实现 utf8catcodepoint：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffff80、0xfffff800、0xffff0000，返回处理结果。
 // 名称：utf8catcodepoint
 // 地址：0x142d20
 // 组件：libECSDK.so

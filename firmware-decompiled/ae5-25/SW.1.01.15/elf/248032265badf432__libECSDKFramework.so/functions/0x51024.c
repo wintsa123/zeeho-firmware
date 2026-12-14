@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_bad_alloc、memmove 的调用。
+// 功能：深拷贝 std::vector<int> 载荷对象。
 // 名称：clone
 // 地址：0x51024
 // 组件：libECSDKFramework.so

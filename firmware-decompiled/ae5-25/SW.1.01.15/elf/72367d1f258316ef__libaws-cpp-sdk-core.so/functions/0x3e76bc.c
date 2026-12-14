@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Crt::DefaultAllocatorImplementation 的调用。
+// 功能：在参数为 1 与 0xffff 时调用 DefaultAllocatorImplementation() 初始化 Aws::Crt::g_allocator 全局分配器，其他参数时直接返回。
 // 名称：FUN_003e76bc
 // 地址：0x3e76bc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1 与掩码 2 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_ram_02e6869e、FUN_ram_02e36660、FUN_ram_02e3669a，使用字符串 "[Disp][%s:%d] bSrcPlaneMask=%d, bExtScanCtrl=…"，并访问全局量 LAB_ram_02e43196，根据条件分支处理。
 // 名称：FUN_ram_02e430f8
 // 地址：0x2e430f8
 // 组件：eCos

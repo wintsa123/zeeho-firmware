@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,413 · 未确认 605 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 19 · 已解释 0 · 剩余疑点 19
+正文 1,413 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 19 · 已解释 0 · 剩余疑点 19
 
 原件路径 `filesystems/spsdk/lib/libwapm.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · Resampler、\~Resampler。以下功能依据静态注释推断。
+共享库 · Reset、ResetIfNeeded、Push。以下功能依据静态注释推断。
 
-- [0x26410](functions/0x26410.c) 构造 Resampler 对象。
-- [0x26434](functions/0x26434.c) 析构 Resampler 对象。
-- [0x2688a](functions/0x2688a.c) 构造 Resampler 对象。
+- [0x26488](functions/0x26488.c) 实现 Reset：清理、释放相关资源或注销对象；调用 webrtc::Resampler::Reset、free、Resampler、operator\_delete、FUN\_00043c3c，操作全局量 LAB\_000265da、LAB\_000265e4，按多分支选择处理路径，包含循环遍历。
+- [0x268b8](functions/0x268b8.c) 实现 ResetIfNeeded：清理、释放相关资源或注销对象；调用 webrtc::Resampler::ResetIfNeeded、Reset，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x268f4](functions/0x268f4.c) 实现 Push：设置、写入或发送数据；调用 webrtc::Resampler::Push、malloc、free、memcpy、WebRtcSpl\_UpsampleBy2，操作全局量 LAB\_000269b8、LAB\_000269f8，按多分支选择处理路径，包含循环遍历。
 
 ## 调用线索
 
-[0x24bcc](functions/0x24bcc.c) → [0x26348](functions/0x26348.c) · [0x24d98](functions/0x24d98.c) → [0x42da4](functions/0x42da4.c) · [0x25264](functions/0x25264.c) → [0x436fe](functions/0x436fe.c) · [0x25ba8](functions/0x25ba8.c) → [0x41850](functions/0x41850.c) · [0x263cc](functions/0x263cc.c) → [0x2636c](functions/0x2636c.c)
+[0x26488](functions/0x26488.c) → [0x43c3c](functions/0x43c3c.c) · [0x26488](functions/0x26488.c) → [0x439a8](functions/0x439a8.c) · [0x268f4](functions/0x268f4.c) → [0x43c3c](functions/0x43c3c.c) · [0x24bcc](functions/0x24bcc.c) → [0x26348](functions/0x26348.c) · [0x24d98](functions/0x24d98.c) → [0x42da4](functions/0x42da4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

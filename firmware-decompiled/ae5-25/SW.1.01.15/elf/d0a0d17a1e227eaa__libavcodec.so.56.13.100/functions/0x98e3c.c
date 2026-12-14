@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、lrintf 的调用。
+// 功能：实现 av_audio_convert：转换、编码或序列化数据；调用 VectorSignedToFloat、lrintf、llrintf、lrint、llrint，操作全局量 LAB_00098f80、LAB_00098f84，根据条件分支处理，包含循环遍历。
 // 名称：av_audio_convert
 // 地址：0x98e3c
 // 组件：libavcodec.so.56.13.100

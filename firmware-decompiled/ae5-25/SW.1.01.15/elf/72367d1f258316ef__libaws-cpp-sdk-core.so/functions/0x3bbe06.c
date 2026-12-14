@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在字符区间内线性查找等于目标无符号字符的首个位置。
 // 名称：__find_if<char_const*,__gnu_cxx::__ops::_Iter_equals_val<unsigned_char_const>>
 // 地址：0x3bbe06
 // 组件：libaws-cpp-sdk-core.so

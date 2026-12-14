@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_string_val、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 GetValue[abi:cxx11]：查询、读取或获取所需数据；调用 PList::String::GetValue_abi_cxx11_、plist_get_string_val、std::__cxx11::string::_M_replace、strlen、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：GetValue[abi:cxx11]
 // 地址：0x180fc
 // 组件：libplist++-2.0.so.3.3.0

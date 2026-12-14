@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 6,718 · 未确认 1,262 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 6,718 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libtesting-resources.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~\_Function\_base、\~function。以下功能依据静态注释推断。
+共享库 · AllocateMemory、FreeMemory、Cleanup。以下功能依据静态注释推断。
 
-- [0x9d03c](functions/0x9d03c.c) 析构 \_Function\_base 对象。
-- [0x9d062](functions/0x9d062.c) 析构 function 对象。
-- [0x9d07c](functions/0x9d07c.c) 析构 function 对象。
+- [0x9d9bc](functions/0x9d9bc.c) BaseTestMemorySystem 分配记账：累加分配次数与当前/峰值字节统计，malloc(size+8) 分配并在块头存长度，断言 rawMemory 非空。
+- [0x9db2c](functions/0x9db2c.c) BaseTestMemorySystem 释放记账：断言未释放计数非零与 blockSize&lt;=已分配字节，回退计数并 free 原分配块。
+- [0x9de8a](functions/0x9de8a.c) 清理精确测试内存系统：沿自由/残留链表释放所有块并释放桶数组。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::transform、QPainter::device 的调用。
+// 功能：实现 setupTransform：转换、编码或序列化数据；调用 QPainterReplayer::setupTransform、QPainter::transform、QPainter::device、qt_defaultDpiX、VectorSignedToFloat，读写参数对象字段，返回处理结果。
 // 名称：setupTransform
 // 地址：0x41ba69b0
 // 组件：libQt5Gui.so.5.3.2

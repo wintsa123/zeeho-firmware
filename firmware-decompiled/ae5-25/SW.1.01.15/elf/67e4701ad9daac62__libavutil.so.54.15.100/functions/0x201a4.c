@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、fcntl64 的调用。
+// 功能：实现 avpriv_open：初始化、分配或创建对象并建立所需关联；调用 open64、fcntl64、av_log，使用字符串 "Failed to set close on exec "，根据条件分支处理，返回处理结果。
 // 名称：avpriv_open
 // 地址：0x201a4
 // 组件：libavutil.so.54.15.100

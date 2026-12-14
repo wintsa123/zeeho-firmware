@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：块设备直接访问：检查 bdev inode 的 DAX/direct_access 回调与请求扇区范围、对齐，调用底层 direct_access 回调并返回可用字节数（受请求长度限制）
 // 名称：bdev_direct_access
 // 地址：0xc04b2afc
 // 组件：Linux

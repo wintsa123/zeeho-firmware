@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_EX_DATA_clear_free_all_data、BN_MONT_CTX_free 的调用。
+// 功能：实现 EC_GROUP_clear_free：清理、释放相关资源或注销对象；调用 EC_EX_DATA_clear_free_all_data、BN_MONT_CTX_free、EC_POINT_clear_free、BN_clear_free、OPENSSL_cleanse，根据条件分支处理。
 // 名称：EC_GROUP_clear_free
 // 地址：0x1fe2d8
 // 组件：libECSDK.so

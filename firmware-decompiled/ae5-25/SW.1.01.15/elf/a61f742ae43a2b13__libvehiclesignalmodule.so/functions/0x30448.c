@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：AmazonWebServiceRequest::PutToPresignedUrl 转发入口：先经虚表槽 0x90 调用派生类钩子，再经虚表槽 0x18 将 URI 传给具体实现。
 // 名称：PutToPresignedUrl
 // 地址：0x30448
 // 组件：libvehiclesignalmodule.so

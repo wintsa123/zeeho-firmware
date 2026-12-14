@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_3 分派处理分支。
+// 功能：std::function 管理器（空 JSON 响应构造回调 39c2c0）：按 op 0/1/2/3 分别写入 type_info、复制捕获、克隆堆对象、析构并释放捕获存储，返回 0。
 // 名称：FUN_003a0db0
 // 地址：0x3a0db0
 // 组件：libaws-cpp-sdk-core.so

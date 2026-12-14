@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 std::allocate_shared 在共享控制块内为 Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL 就地构造实例并返回 shared_ptr，转发构造函数参数：Aws::Utils::CryptoBuffer_const&。
 // 名称：allocate_shared<Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL,std::allocator<Aws::Utils::Crypto::AES_CBC_Cipher_OpenSSL>,Aws::Utils::CryptoBuffer_const&>
 // 地址：0x357a30
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：设置设备的 proto_down 状态：校验 rtnl 锁、设备已注册并实现 ndo_change_proto_down，调用回调修改协议 down 标志并同步状态；未实现返回 -EOPNOTSUPP，参数非法返回 -EINVAL。
 // 名称：dev_change_proto_down
 // 地址：0xc0623cf0
 // 组件：Linux

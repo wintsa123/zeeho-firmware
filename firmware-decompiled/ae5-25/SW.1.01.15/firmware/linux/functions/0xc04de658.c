@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_c081a19c 的操作。
+// 功能：注册 NLS 字符集：检查 owner 已设置（重复注册返回 -EBUSY），沿全局 nls_table 链表去重后插入表头，返回 0。
 // 名称：__register_nls
 // 地址：0xc04de658
 // 组件：Linux

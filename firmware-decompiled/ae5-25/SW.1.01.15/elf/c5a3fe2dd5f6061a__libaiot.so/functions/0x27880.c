@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_ssl_session_free、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 mbedtls_ssl_session_free、memcpy、mbedtls_calloc、mbedtls_x509_crt_init、mbedtls_x509_crt_parse_der，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00027880
 // 地址：0x27880
 // 组件：libaiot.so

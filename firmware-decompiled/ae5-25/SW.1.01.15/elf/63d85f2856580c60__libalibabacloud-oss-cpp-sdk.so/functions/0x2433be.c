@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_copy<std::__detail::_State<char>const*,std::__detail::_State<char>*>：清理、释放相关资源或注销对象；调用 std::__detail::_State<char> const*, std::__detail::_State<char>*>、std::__detail::_State<char>const*,std::__detail::_State<char>*>、__addressof<std::__detail::_…
 // 名称：__uninit_copy<std::__detail::_State<char>const*,std::__detail::_State<char>*>
 // 地址：0x2433be
 // 组件：libalibabacloud-oss-cpp-sdk.so

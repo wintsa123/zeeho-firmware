@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable 的调用。
+// 功能：cap_task_setscheduler 回调：调整其他任务调度策略/优先级前，检查调用进程在其用户命名空间是否具备 CAP_SYS_NICE，允许返回 0 否则 -EPERM。
 // 名称：cap_task_setscheduler
 // 地址：0xc05042f0
 // 组件：Linux

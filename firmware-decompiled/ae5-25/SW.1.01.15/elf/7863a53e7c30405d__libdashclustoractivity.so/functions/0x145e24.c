@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QListData::prepend 的调用。
+// 功能：QList<QString>::prepend：共享数据引用计数小于 2 时用 QListData::prepend 并 ref，否则 detach_helper_grow 后写入。
 // 名称：prepend
 // 地址：0x145e24
 // 组件：libdashclustoractivity.so

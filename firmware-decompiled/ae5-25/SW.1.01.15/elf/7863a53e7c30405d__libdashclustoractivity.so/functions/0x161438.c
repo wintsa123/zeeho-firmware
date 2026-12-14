@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级包 Bin 校验进度转换：进度超过 99 时截为 100，按 0.05 缩放并加 45（45-50 区间）后调用 upgradeProgress。
 // 名称：verifyPackBinFileProgress
 // 地址：0x161438
 // 组件：libdashclustoractivity.so

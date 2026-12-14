@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 const、char_const 的调用。
+// 功能：向错误名到 CoreErrors 错误对象的红黑树写入长度21的字符数组键；若已有相同键则销毁临时节点并复用已有条目。
 // 名称：_M_emplace_unique<char_const(&)[21],Aws::Client::AWSError<Aws::Client::CoreErrors>>
 // 地址：0x3bc9a2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_chunk_error、png_chunk_benign_error 的调用。
+// 功能：实现 png_read_info：查询、读取或获取所需数据；调用 FUN_420616b8、FUN_42063c38、FUN_42061c1c、FUN_42061ed4、FUN_420555ac，使用字符串 "Missing IHDR before IDAT"，根据条件分支处理，包含循环遍历。
 // 名称：png_read_info
 // 地址：0x4205b130
 // 组件：libpng16.so.16.37.0

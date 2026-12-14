@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dl_debug_state 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_4100bb1c、FUN_41011bc0、FUN_41011cd4、free、FUN_41004468，使用字符串 "cannot create shared object descriptor"，并访问全局量 LAB_41004a02，按多分支选择处理路径。
 // 名称：FUN_41004548
 // 地址：0x41004548
 // 组件：ld-2.30.so

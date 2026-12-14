@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cabsf、SQRT 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_00073080、static_cast<int>、size、num_rows，使用字符串 "static_cast<int>(geometry.size()) == mat->num…"，并访问全局量 DAT_000af2a0，根据条件分支处理。
 // 名称：FUN_00060708
 // 地址：0x60708
 // 组件：gocsdk

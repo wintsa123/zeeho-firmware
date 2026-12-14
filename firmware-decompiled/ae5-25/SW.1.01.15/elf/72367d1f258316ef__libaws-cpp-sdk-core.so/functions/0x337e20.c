@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 tuple 存储中取出第 0u 个元素引用（unique_ptr 的指针或删除器）
 // 名称：__get_helper<0u,Aws::Monitoring::DefaultMonitoring*,Aws::Deleter<Aws::Monitoring::DefaultMonitoring>>
 // 地址：0x337e20
 // 组件：libaws-cpp-sdk-core.so

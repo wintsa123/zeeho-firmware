@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
+// 功能：实现 ParseMessageField：输出日志或调试信息；调用 google::protobuf::compiler::Parser::ParseMessageField、std::__throw_logic_error、std::__cxx11::string::_M_create、memcpy、LocationRecorder::LocationRecorder，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LAB_0009c4ee，…
 // 名称：ParseMessageField
 // 地址：0x9c0c0
 // 组件：libprotobuf.so.8.0.0

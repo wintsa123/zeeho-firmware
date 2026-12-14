@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetObjectRequest::GetObjectRequest、std::__cxx11::string::string 的调用。
+// 功能：实现 GetObject：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssEncryptionClient::GetObject、GetObjectRequest::GetObjectRequest、std::__cxx11::string::string、FUN_001aec6c、ServiceRequest::setResponseStreamFactory，返回处理结果。
 // 名称：GetObject
 // 地址：0x1ad024
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffff8ad0 写入 param_1 偏移 0x2c 处的操作。
+// 功能：从 dst 度量填充 tcp_metrics：复制 rtt/rttvar、MTU、cwnd、reordering 与标志位，重置时间戳、计数和已确认标记。
 // 名称：tcpm_suck_dst
 // 地址：0xc066eae0
 // 组件：Linux

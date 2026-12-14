@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、Refill 的调用。
+// 功能：RetryTokenBucket::UpdateRate 在递归互斥锁保护下先 Refill 令牌桶，再把传入发送速率与内部速率上下限常量取 std::max 后写回桶的速率字段，用于平滑调整客户端请求发送速率。
 // 名称：UpdateRate
 // 地址：0x37ab58
 // 组件：libaws-cpp-sdk-core.so

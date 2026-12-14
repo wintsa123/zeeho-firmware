@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_deactivate、dev_graft_qdisc 的调用。
+// 功能：替换 mq 指定类的叶子 qdisc：若设备正在运行则先 dev_deactivate，调用 dev_graft_qdisc 安装新 qdisc 并把旧 qdisc 返回给调用者，标记新 qdisc 标志，运行中的设备随后重新 dev_activate。
 // 名称：mq_graft
 // 地址：0xc063e5c0
 // 组件：Linux

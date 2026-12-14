@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_ti 的调用。
+// 功能：实现 _S_ti：处理相关业务逻辑；调用 std::_Sp_make_shared_tag::_S_ti，返回处理结果。
 // 名称：_S_ti
 // 地址：0x2af010
 // 组件：libaws-cpp-sdk-s3.so

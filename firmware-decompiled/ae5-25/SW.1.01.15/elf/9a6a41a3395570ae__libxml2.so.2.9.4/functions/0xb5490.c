@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRegExecPushString 的调用。
+// 功能：实现 xmlRelaxNGValidatePushCData：检查条件或比较数据并返回判断结果；调用 xmlRegExecPushString、FUN_000ade74，使用字符串 "#text"，根据条件分支处理，包含循环遍历。
 // 名称：xmlRelaxNGValidatePushCData
 // 地址：0xb5490
 // 组件：libxml2.so.2.9.4

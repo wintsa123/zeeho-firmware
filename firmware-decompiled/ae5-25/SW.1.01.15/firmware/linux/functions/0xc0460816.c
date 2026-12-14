@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__context_tracking_enter 的调用。
+// 功能：未命名的 context tracking 进入包装：检查 CPU 已启用 tracking 后关中断，并以状态 1 调用 __context_tracking_enter。
 // 名称：FUN_c0460816
 // 地址：0xc0460816
 // 组件：Linux

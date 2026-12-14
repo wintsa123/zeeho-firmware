@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssEncryptionClient::PutObject 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::OssEncryptionClient::PutObject、FUN_0017d8b2、FUN_0017bc74，读写参数对象字段。
 // 名称：FUN_001adda2
 // 地址：0x1adda2
 // 组件：libalibabacloud-oss-cpp-sdk.so

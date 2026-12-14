@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：逐元素重定位 JsonView 区间：循环调用 __relocate_object_a 对每个元素 move 构造并销毁旧对象，返回新存储尾指针。
 // 名称：__relocate_a_1<Aws::Crt::JsonView*,Aws::Crt::JsonView*,Aws::Crt::StlAllocator<Aws::Crt::JsonView>>
 // 地址：0x3ec176
 // 组件：libaws-cpp-sdk-core.so

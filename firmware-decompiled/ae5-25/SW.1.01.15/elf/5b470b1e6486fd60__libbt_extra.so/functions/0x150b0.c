@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ISettingVolumeAdaptee::impl_demute 的调用。
+// 功能：实现 impl_demute：处理相关业务逻辑；调用 ISettingVolumeAdaptor::impl_demute、ISettingVolumeAdaptee::impl_demute，读写参数对象字段，返回处理结果。
 // 名称：impl_demute
 // 地址：0x150b0
 // 组件：libbt_extra.so

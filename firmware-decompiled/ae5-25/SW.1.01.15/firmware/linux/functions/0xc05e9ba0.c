@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的打开路径（rtc_class_open），调用 class_find_device、try_module_get、put_device。
+// 功能：按名称打开 RTC 类设备：调用 class_find_device 查找匹配设备，成功时增加模块引用计数并返回 rtc_device，未找到返回 NULL。
 // 名称：rtc_class_open
 // 地址：0xc05e9ba0
 // 组件：Linux

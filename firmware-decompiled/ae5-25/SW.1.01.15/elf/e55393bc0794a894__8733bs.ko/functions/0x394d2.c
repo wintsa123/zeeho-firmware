@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_fw_ps_state、printk 的调用。
+// 功能：实现 sitesurvey_cmd_hdl：处理相关业务逻辑；调用 rtw_fw_ps_state、printk、rtw_mi_update_iface_status、sitesurvey_set_offch_state、_rtw_memcpy，使用字符串 "%s%sRTW: scan without leave 32k "，并访问全局量 LAB_000396de，按多分支选择处理路径。
 // 名称：sitesurvey_cmd_hdl
 // 地址：0x394d2
 // 组件：8733bs.ko

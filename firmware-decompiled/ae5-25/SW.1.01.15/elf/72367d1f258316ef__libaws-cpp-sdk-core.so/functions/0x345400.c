@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_buffer_size 的调用。
+// 功能：deque 迭代器 _M_set_node：按缓冲区大小设置当前节点的 first/last，并让 cur 指向新节点的对应元素。
 // 名称：_M_set_node
 // 地址：0x345400
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：从用户空间复制最多 64 字节字符串并解析为 s64，复制失败返回 -EFAULT。
 // 名称：kstrtoll_from_user
 // 地址：0xc053e86c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按成员函数指针（虚函数经 vtable 调整）调用 UnitTestImpl 的布尔成员函数并返回其结果。
 // 名称：HandleSehExceptionsInMethodIfSupported<testing::internal::UnitTestImpl,bool>
 // 地址：0xc7a68
 // 组件：libtesting-resources.so

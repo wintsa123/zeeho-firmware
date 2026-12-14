@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_pernet_subsys、xfrm6_protocol_fini 的调用。
+// 功能：卸载IPv6 XFRM：注销pernet、xfrm6协议与策略afinfo并收尾安全状态。
 // 名称：xfrm6_fini
 // 地址：0xc06bb3b0
 // 组件：Linux

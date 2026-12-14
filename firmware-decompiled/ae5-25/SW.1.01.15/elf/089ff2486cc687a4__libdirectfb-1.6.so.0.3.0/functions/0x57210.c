@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_reactor_dispatch 的调用。
+// 功能：实现 dfb_surface_notify：处理相关业务逻辑；调用 fusion_reactor_dispatch，操作全局量 DAT_000bddbc，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_surface_notify
 // 地址：0x57210
 // 组件：libdirectfb-1.6.so.0.3.0

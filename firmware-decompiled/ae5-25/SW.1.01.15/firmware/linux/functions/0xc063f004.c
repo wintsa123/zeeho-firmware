@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_start_range_ns 的调用。
+// 功能：在指定纳秒时间调度 qdisc 看门狗定时器：仅当 qdisc 未停用且新到期时间与已记录时间不同时，更新记录并调用 hrtimer_start_range_ns 启动高精度定时器。
 // 名称：qdisc_watchdog_schedule_ns
 // 地址：0xc063f004
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d8b4b2、FUN_ram_02e6ac52。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d8b4b2、FUN_ram_02e6ac52，使用字符串 "correctVideoPacket"，并访问全局量 DAT_ram_02ea7290，根据条件分支处理。
 // 名称：FUN_ram_02dfa878
 // 地址：0x2dfa878
 // 组件：eCos

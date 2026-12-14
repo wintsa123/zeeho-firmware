@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：按 profile 类型向指定地址发起连接：0/6 发 AT+HFPCONN、2 发 AT+A2DPCONN、3 发 AT+IAPCONN，类型 1 直接成功，未知类型返回 1。
 // 名称：BTSrv_connect
 // 地址：0x352dc
 // 组件：libbt-ipc.so

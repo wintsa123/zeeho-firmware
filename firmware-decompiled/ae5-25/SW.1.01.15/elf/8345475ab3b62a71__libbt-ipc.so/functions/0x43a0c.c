@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_DetachItemFromObject、cJSON_Delete 的调用。
+// 功能：删除 cJSON 对象中指定键名的子项：摘除后释放该节点。
 // 名称：cJSON_DeleteItemFromObject
 // 地址：0x43a0c
 // 组件：libbt-ipc.so

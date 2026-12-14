@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmHciQosSetupDirect、CsrBtCmDmLocalQueueHandler 的调用。
+// 功能：实现 CsrBtCmDmHciQosSetupReqHandler：处理相关业务逻辑；调用 CsrBtCmDmHciQosSetupDirect、CsrBtCmDmLocalQueueHandler、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmDmHciQosSetupReqHandler
 // 地址：0x19ff88
 // 组件：libGbtsTask.so

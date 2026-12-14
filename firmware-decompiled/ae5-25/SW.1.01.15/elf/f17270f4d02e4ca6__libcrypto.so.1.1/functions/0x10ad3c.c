@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0010a9b0。
+// 功能：实现 EVP_EncodeFinal：转换、编码或序列化数据；调用 FUN_0010a9b0，根据条件分支处理。
 // 名称：EVP_EncodeFinal
 // 地址：0x10ad3c
 // 组件：libcrypto.so.1.1

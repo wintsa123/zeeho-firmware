@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_cli_exec_command、strstr 的调用。
+// 功能：实现 wpa_cli_get_network：查询、读取或获取所需数据；调用 wpa_cli_exec_command、strstr、strlen、strchr、strrchr，使用字符串 "list_networks"，并访问全局量 DAT_00033268，根据条件分支处理。
 // 名称：wpa_cli_get_network
 // 地址：0x18bc8
 // 组件：libwpa_cli.so

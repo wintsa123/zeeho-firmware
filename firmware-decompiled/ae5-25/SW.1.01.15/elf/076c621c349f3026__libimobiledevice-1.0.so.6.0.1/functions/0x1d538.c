@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 mobile_image_mounter_lookup_image：查询、读取或获取所需数据；调用 pthread_mutex_lock、plist_new_dict、plist_new_string、plist_dict_set_item、property_list_service_send_xml_plist，使用字符串 "LookupImage"，根据条件分支处理，读写参数对象字段。
 // 名称：mobile_image_mounter_lookup_image
 // 地址：0x1d538
 // 组件：libimobiledevice-1.0.so.6.0.1

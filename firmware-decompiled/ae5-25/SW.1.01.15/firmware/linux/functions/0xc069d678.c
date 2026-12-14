@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes 的调用。
+// 功能：重新生成接口的随机接口标识符（RFC4941 隐私地址用），用 get_random_bytes 生成新的 64 位 IID 并更新 inet6_dev 中的 rndid 与重生成状态。
 // 名称：ipv6_regen_rndid
 // 地址：0xc069d678
 // 组件：Linux

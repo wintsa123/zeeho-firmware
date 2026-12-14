@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_intf），调用 get_device。
+// 功能：递增 USB 接口引用计数。
 // 名称：usb_get_intf
 // 地址：0xc05b9024
 // 组件：Linux

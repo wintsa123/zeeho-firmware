@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、MessageInQueue 的调用。
+// 功能：获取 AVRCP 曲目状态接口：检查 profile/连接状态并按配置排队周期刷新，调用 avrcp_ct_perform_operation(0x20)。
 // 名称：btAPI_AVRCP_CT_Get_TRACK_Status
 // 地址：0x47a7c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::GTestMutexLock::GTestMutexLock、internal::UnitTestImpl::gtest_trace_stack 的调用。
+// 功能：从 gtest 跟踪栈弹出最近一条 TraceInfo（加锁保护）。
 // 名称：PopGTestTrace
 // 地址：0xb4666
 // 组件：libtesting-resources.so

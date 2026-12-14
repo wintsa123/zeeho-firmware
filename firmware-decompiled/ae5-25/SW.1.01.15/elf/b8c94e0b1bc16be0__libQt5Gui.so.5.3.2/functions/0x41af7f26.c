@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 scaledClipRect：处理相关业务逻辑；调用 QImageReader::scaledClipRect，返回处理结果。
 // 名称：scaledClipRect
 // 地址：0x41af7f26
 // 组件：libQt5Gui.so.5.3.2

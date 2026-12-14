@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_getMinimumVersion、QRinput_getVersion 的调用。
+// 功能：生成 QRinput 字节流：把各块编码位流、按版本补齐数据长度并加 0xEC/0x11 填充字节，再转成字节数组返回。
 // 名称：QRinput_getByteStream
 // 地址：0x41ea945c
 // 组件：libcomviews.so.1.0.0

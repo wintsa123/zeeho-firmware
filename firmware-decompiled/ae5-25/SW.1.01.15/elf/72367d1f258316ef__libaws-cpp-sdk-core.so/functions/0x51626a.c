@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：HMAC 计算层：重置 HMAC 摘要以便复用已有密钥；主要调用 __aeabi_uldivmod、FUN_00515874、FUN_004fbab4、FUN_00512af8；返回计算结果或状态码。
 // 名称：FUN_0051626a
 // 地址：0x51626a
 // 组件：libaws-cpp-sdk-core.so

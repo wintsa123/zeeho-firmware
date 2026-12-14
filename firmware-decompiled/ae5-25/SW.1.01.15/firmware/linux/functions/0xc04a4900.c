@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_unused_fd、filp_close 的调用。
+// 功能：__close_fd：关闭指定 fd：从 fdtable 取 file 并清空槽位，归还 fd 号（__put_unused_fd），调用 filp_close 关闭 file；无该 fd 返回 -EBADF。
 // 名称：__close_fd
 // 地址：0xc04a4900
 // 组件：Linux

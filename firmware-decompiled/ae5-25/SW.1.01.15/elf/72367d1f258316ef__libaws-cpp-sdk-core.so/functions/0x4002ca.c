@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 PKCS#11 槽位 ID：把 slot id 写入选项结构。
 // 名称：SetSlotId
 // 地址：0x4002ca
 // 组件：libaws-cpp-sdk-core.so

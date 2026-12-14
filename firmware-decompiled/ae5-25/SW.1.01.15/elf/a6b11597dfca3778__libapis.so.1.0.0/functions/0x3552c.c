@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：OTAControl::demo_mqtt_default_recv_handler()：MQTT 默认接收回调，按消息类型打印 pub/suback/puback 与心跳响应等调试日志。
 // 名称：demo_mqtt_default_recv_handler
 // 地址：0x3552c
 // 组件：libapis.so.1.0.0

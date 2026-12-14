@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_put_active 的调用。
+// 功能：kernfs seq_file stop_active 回调：取 seq_file 私有的 kernfs_open_file，若 kernfs_ops->seq_stop 存在则先调用它停止输出，再调用 kernfs_put_active(of->kn) 释放节点的活动引用。
 // 名称：kernfs_seq_stop_active
 // 地址：0xc04cdb30
 // 组件：Linux

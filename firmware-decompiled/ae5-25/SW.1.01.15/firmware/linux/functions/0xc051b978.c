@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 part_round_stats、HintPreloadData 的调用。
+// 功能：结束请求的 I/O 统计：按耗时累加读写服务计数，更新分区分组 round 统计，递减磁盘及分区的 in_flight 计数并释放 disk stats 引用。
 // 名称：blk_account_io_done
 // 地址：0xc051b978
 // 组件：Linux

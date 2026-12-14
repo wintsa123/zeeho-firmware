@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：为 tinyxml2 DynArray<XMLNode*,10> 扩容：元素数超过内联容量时分配堆数组并用 memcpy 复制现有指针，随后交换缓冲区与容量。
 // 名称：EnsureCapacity
 // 地址：0x3c7e10
 // 组件：libaws-cpp-sdk-core.so

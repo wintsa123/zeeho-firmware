@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessibleWidget::text、QAccessibleWidget::widget 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAccessibleWidget::text、QAccessibleWidget::widget、QGroupBox::title、qt_accStripAmp、FUN_0001b912，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001bcd4
 // 地址：0x1bcd4
 // 组件：libqtaccessiblewidgets.so

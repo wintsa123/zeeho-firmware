@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：清空 pty 缓冲：若对端存在则 tty_buffer_flush 对端，并设置 pty 对端 packet 状态标志、唤醒对端等待队列
 // 名称：pty_flush_buffer
 // 地址：0xc05590f8
 // 组件：Linux

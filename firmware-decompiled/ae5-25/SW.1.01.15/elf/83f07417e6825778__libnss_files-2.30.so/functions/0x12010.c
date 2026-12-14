@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strpbrk 的调用。
+// 功能：实现 _nss_files_parse_servent：解析输入并执行相应处理流程；调用 strlen、strpbrk、__ctype_b_loc、strtoul，使用字符串 "# "，并访问全局量 LAB_0001205a，根据条件分支处理。
 // 名称：_nss_files_parse_servent
 // 地址：0x12010
 // 组件：libnss_files-2.30.so

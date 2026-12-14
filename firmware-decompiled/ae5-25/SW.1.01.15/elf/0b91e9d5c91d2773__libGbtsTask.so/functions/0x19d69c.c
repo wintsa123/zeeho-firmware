@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmPropgateEvent 的调用。
+// 功能：实现 CsrBtCmA2DPBitrateHandler：处理相关业务逻辑；调用 CsrBtCmPropgateEvent、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtCmA2DPBitrateHandler
 // 地址：0x19d69c
 // 组件：libGbtsTask.so

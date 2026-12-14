@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_0027d4f8、FUN_0027d6dc、av_log、abort，使用字符串 "Internal error, picture buffer overflow "，并访问全局量 LAB_0027e872，根据条件分支处理。
 // 名称：FUN_0027e840
 // 地址：0x27e840
 // 组件：libavcodec.so.56.13.100

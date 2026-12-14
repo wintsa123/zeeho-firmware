@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：查询当前 FIPS 模式：参数非空时先置 0，在 FUN_004f4da8 表示库已初始化且 FUN_0050dd28 返回非零时把输出置 1，查询成功返回 0，未初始化返回 -1。
 // 名称：s2n_get_fips_mode
 // 地址：0x50dd40
 // 组件：libaws-cpp-sdk-core.so

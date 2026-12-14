@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、kmem_cache_alloc 的调用。
+// 功能：处理 KDGKBSENT/KDSKBSENT 字符串键表：按需分配缓冲，拷贝用户字符串并处理 0x1b[[A 等转义形式，读取或修改 VC 键串，最后回写用户空间。
 // 名称：vt_do_kdgkb_ioctl
 // 地址：0xc055e028
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、QString::fromLocal8Bit_helper 的调用。
+// 功能：QByteArray 转 QString：按 QByteArray 数据指针与长度定位后调用 QString::fromLocal8Bit_helper 生成本地编码字符串。
 // 名称：fromLocal8Bit
 // 地址：0x169ee4
 // 组件：libdashclustoractivity.so

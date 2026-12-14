@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_options_echo、ip_route_output_flow 的调用。
+// 功能：发送单播应答报文（如 TCP RST/ACK）：回显请求 IP 选项，按请求路由方向查找路由，追加数据并推送待发帧，最后释放路由。
 // 名称：ip_send_unicast_reply
 // 地址：0xc06574b0
 // 组件：Linux

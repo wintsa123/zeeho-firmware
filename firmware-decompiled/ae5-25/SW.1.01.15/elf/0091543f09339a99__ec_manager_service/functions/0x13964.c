@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000136e2。
+// 功能：EasyConnectManagerService 外层对象析构函数：销毁 ECManagerNotifier 和 ECManagerAccControlHandle 两个子对象，并析构内嵌的 ECManagerService 本体。
 // 名称：FUN_00013964
 // 地址：0x13964
 // 组件：ec_manager_service

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Desc 的调用。
+// 功能：向 ostream 输出肯定描述：先写 "is equal to "，再通用打印期望 string 值。
 // 名称：DescribeTo
 // 地址：0xd19c0
 // 组件：libtesting-resources.so

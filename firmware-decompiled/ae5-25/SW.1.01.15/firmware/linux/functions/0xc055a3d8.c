@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：阻塞等待控制台切换到指定编号：将当前任务挂入 VT 事件队列并循环等待，活跃控制台匹配时返回 0，被信号打断返回 -EINTR。
 // 名称：vt_waitactive
 // 地址：0xc055a3d8
 // 组件：Linux

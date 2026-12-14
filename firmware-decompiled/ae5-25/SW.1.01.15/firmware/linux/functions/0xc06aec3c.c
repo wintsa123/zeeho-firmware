@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、ip6_dgram_sock_seq_show 的调用。
+// 功能：在 /proc/net/raw6 输出表头或一条 RAWv6 socket 记录。
 // 名称：raw6_seq_show
 // 地址：0xc06aec3c
 // 组件：Linux

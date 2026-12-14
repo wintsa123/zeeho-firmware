@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_for_each_child 的调用。
+// 功能：递归检查设备及其子设备是否满足下线条件，存在仍在线/被占用的设备时返回 -EBUSY。
 // 名称：device_check_offline
 // 地址：0xc058360c
 // 组件：Linux

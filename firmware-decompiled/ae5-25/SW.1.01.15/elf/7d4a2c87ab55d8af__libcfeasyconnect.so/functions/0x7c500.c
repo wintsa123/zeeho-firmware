@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::ModuleManager::self、QString::fromAscii_helper 的调用。
+// 功能：读取 IPC 配置字：通过模块管理器取得 ipc 模块并转成 IpcModulePlugin，循环最多10次读取配置字，等待到非全零有效数据。
 // 名称：GetConfigWord
 // 地址：0x7c500
 // 组件：libcfeasyconnect.so

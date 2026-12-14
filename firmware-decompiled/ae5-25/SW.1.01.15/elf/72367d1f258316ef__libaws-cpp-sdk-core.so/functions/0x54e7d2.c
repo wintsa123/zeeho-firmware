@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_remove、aws_logger_get 的调用。
+// 功能：AWS srevertscope；入参 param_1，主要调用 FUN_0054c7b4、FUN_0054c700、FUN_0054c980、aws_hash_table_remove，返回状态码（0 成功、-1 失败等）（日志/常量 "Failed to retrieve value."）。
 // 名称：s_revert_scope
 // 地址：0x54e7d2
 // 组件：libaws-cpp-sdk-core.so

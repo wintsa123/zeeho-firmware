@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：创建名为给定 name 的 NoopTracerSpan 共享对象并返回，作为无操作 span。
 // 名称：CreateSpan
 // 地址：0x3a3bd8
 // 组件：libaws-cpp-sdk-core.so

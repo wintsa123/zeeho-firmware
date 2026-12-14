@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放挂载命名空间引用：原子方式递减 ns->count，归零时卸载其挂载树（drop_collected_mounts）、释放 proc inode 号、归还 ucount 配额并 kfree 命名空间对象
 // 名称：put_mnt_ns
 // 地址：0xc04a7b2c
 // 组件：Linux

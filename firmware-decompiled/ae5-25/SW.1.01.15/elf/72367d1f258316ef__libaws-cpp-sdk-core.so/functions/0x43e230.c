@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：把 HTTP/2 帧类型编号转换为名称字符串，未知类型返回 **UNKNOWN**
 // 名称：aws_h2_frame_type_to_str
 // 地址：0x43e230
 // 组件：libaws-cpp-sdk-core.so

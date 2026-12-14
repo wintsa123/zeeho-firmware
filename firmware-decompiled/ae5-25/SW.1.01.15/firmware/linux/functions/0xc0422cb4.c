@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_taint、__do_proc_doulongvec_minmax 的调用。
+// 功能：处理 /proc/sys/kernel/tainted：读时输出当前 taint 位，写时需 CAP_SYS_ADMIN，解析新值并对新增有效位调用 add_taint。
 // 名称：proc_taint
 // 地址：0xc0422cb4
 // 组件：Linux

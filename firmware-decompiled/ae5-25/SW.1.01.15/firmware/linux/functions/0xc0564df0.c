@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的关闭路径（uart_shutdown），调用 uart_port_shutdown、__wake_up、free_pages。
+// 功能：关闭串口：检查激活状态，调用端口 shutdown、释放 xmit 缓冲、清标志并唤醒等待者。
 // 名称：uart_shutdown
 // 地址：0xc0564df0
 // 组件：Linux

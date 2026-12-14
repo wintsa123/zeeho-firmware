@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::Value、XMLDocument::NewElement 的调用。
+// 功能：新建 XMLElement 并用 ShallowCopy 复制自身名称与属性链表，返回克隆节点。
 // 名称：ShallowClone
 // 地址：0x388b6a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、memcpy 的调用。
+// 功能：实现 avcodec_decode_subtitle2：中止执行流程或报告断言失败；调用 av_log、memcpy、av_packet_split_side_data、memset、iconv_open，使用字符串 "invalid packet: NULL data, size != 0 "，并访问全局量 LAB_00341ec0，根据条件分支处理。
 // 名称：avcodec_decode_subtitle2
 // 地址：0x341e38
 // 组件：libavcodec.so.56.13.100

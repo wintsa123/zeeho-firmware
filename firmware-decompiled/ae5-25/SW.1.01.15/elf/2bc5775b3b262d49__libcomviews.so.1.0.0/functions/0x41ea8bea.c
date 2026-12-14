@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getECCLength、QRinput_new2 的调用。
+// 功能：创建微 QR 输入对象：校验版本 1-4 与纠错级别有效并置微 QR 标志。
 // 名称：QRinput_newMQR
 // 地址：0x41ea8bea
 // 组件：libcomviews.so.1.0.0

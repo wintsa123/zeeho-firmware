@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、big_endian_read_16 的调用。
+// 功能：向 OBEX 消息追加 NAME 头：将名称转为 UTF-16BE（含 2 字节终止符）并按可变头格式写入。
 // 名称：obex_message_builder_header_add_name
 // 地址：0x6f894
 // 组件：libbt-ipc.so

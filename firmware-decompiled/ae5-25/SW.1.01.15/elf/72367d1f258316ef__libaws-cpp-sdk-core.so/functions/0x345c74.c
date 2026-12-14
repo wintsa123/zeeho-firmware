@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：_Rb_tree 的 _M_construct_node(const pair&)：在已分配节点值区用给定 pair 拷贝构造节点数据。
 // 名称：_M_construct_node<std::pair<std::__cxx11::string_const,Aws::FileSystem::DirectoryEntry>&>
 // 地址：0x345c74
 // 组件：libaws-cpp-sdk-core.so

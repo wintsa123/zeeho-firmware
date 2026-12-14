@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QMessageLogger::debug 的调用。
+// 功能：ExeSvcControl::runStage(ExeStage) 总调度入口：switch 枚举值 0 恢复阶段(resumeStageRun)、1 直接阶段(directStageRun)、2 正常阶段(normalStageRun)、3 高优先级阶段(highPriorityStageRun)，default 直接返回；反编译把四个阶段函数体内联进了各 case。
 // 名称：runStage
 // 地址：0x421e8788
 // 组件：libexesvc.so.1.0.0

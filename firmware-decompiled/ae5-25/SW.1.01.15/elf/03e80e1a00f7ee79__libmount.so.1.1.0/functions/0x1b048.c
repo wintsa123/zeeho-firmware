@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_fs_streq_srcpath、strcmp 的调用。
+// 功能：实现 mnt_fs_match_source：检查条件或比较数据并返回判断结果；调用 mnt_fs_streq_srcpath、strcmp、mnt_resolve_spec、mnt_fs_get_srcpath、mnt_resolve_path，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_fs_match_source
 // 地址：0x1b048
 // 组件：libmount.so.1.1.0

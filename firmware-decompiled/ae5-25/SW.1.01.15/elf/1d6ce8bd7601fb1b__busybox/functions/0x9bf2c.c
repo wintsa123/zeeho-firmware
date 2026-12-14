@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、software_interrupt 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0008a168、coprocessor_movefromRt、software_interrupt、FUN_000850cc、FUN_0009beec，返回处理结果。
 // 名称：FUN_0009bf2c
 // 地址：0x9bf2c
 // 组件：busybox

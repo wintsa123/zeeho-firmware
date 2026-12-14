@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event 的调用。
+// 功能：请求指定 AVCTP 信道的 L2CAP 立即发送机会。
 // 名称：avrcp_request_can_send_now
 // 地址：0x63d88
 // 组件：libbt-ipc.so

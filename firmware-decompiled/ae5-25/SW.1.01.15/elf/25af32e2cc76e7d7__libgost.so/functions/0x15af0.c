@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hashsum2bn、BN_CTX_new 的调用。
+// 功能：实现 gost2001_do_sign：转换、编码或序列化数据；调用 hashsum2bn、BN_CTX_new、ERR_GOST_error、BN_CTX_end、BN_CTX_free，使用字符串 "gost2001.c"，并访问全局量 LAB_00015e28，根据条件分支处理。
 // 名称：gost2001_do_sign
 // 地址：0x15af0
 // 组件：libgost.so

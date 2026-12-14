@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_clock_get_time、direct_clock_set_time 的调用。
+// 功能：实现 direct_clock_set_start：初始化、分配或创建对象并建立所需关联；调用 direct_clock_get_time、direct_clock_set_time。
 // 名称：direct_clock_set_start
 // 地址：0x1f674
 // 组件：libdirect-1.6.so.0.3.0

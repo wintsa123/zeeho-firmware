@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_cast、xsputn 的调用。
+// 功能：实现 _M_convert_to_external：转换、编码或序列化数据；调用 std::filebuf::_M_convert_to_external、__throw_bad_cast、xsputn、__throw_ios_failure，使用字符串 "basic_filebuf::_M_convert_to_external convers…"，并访问全局量 LAB_41ce5060，根据条件分支处理。
 // 名称：_M_convert_to_external
 // 地址：0x41ce4f7c
 // 组件：libstdc++.so.6.0.28

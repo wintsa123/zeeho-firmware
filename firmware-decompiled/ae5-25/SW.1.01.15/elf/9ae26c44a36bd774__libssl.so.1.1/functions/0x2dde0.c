@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_X509_NAME、memcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 i2d_X509_NAME、memcmp、CRYPTO_free，根据条件分支处理，返回处理结果。
 // 名称：FUN_0002dde0
 // 地址：0x2dde0
 // 组件：libssl.so.1.1

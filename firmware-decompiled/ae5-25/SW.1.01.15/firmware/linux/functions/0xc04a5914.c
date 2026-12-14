@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 propagate_mount_unlock、propagate_umount 的调用。
+// 功能：umount_tree：拆卸一棵 mount 子树：遍历 mnt_mounts 收集所有子 mount，propagate 组解锁/传播清理，逐项 unhash_mnt、change_mnt_propagation、pin_insert_group，唤醒 namespace poll 并做引用计数处理。
 // 名称：umount_tree
 // 地址：0xc04a5914
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_is_valid、aws_fatal_assert 的调用。
+// 功能：清空哈希表所有条目：校验表有效，若存在键/值销毁回调则遍历所有槽逐一销毁已占用的键值，随后 memset 清空槽区、条目计数置0并再次校验。
 // 名称：aws_hash_table_clear
 // 地址：0x567844
 // 组件：libaws-cpp-sdk-core.so

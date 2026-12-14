@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：调用事件循环虚表请求停止运行
 // 名称：aws_event_loop_stop
 // 地址：0x458f08
 // 组件：libaws-cpp-sdk-core.so

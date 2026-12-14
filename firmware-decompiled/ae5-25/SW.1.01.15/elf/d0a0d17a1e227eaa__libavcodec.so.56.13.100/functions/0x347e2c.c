@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_reduce 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、supported、av_reduce、FUN_0033fb58、FUN_0033fa10，使用字符串 "Header: %0X "，并访问全局量 DAT_0056f668，根据条件分支处理。
 // 名称：FUN_00347e2c
 // 地址：0x347e2c
 // 组件：libavcodec.so.56.13.100

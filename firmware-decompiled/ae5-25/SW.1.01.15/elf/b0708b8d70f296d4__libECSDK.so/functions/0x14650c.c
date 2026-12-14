@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、MakeDomainLabelFromLiteralString 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 calloc、MakeDomainLabelFromLiteralString、MakeDomainNameFromDNSNameString、mDNS_RegisterService、printf，使用字符串 "%s: Registered service %d, name "%s", type "%…"，并访问全局量 DAT_003635dc，根据条件分支处理。
 // 名称：FUN_0014650c
 // 地址：0x14650c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_swing_index、get_cck_swing_index 的调用。
+// 功能：实现 odm_txpowertracking_thermal_meter_init：初始化、分配或创建对象并建立所需关联；调用 get_swing_index、get_cck_swing_index、printk、get_txagc_default_index，使用字符串 "%s%sRTW: [RF] dm txpowertrack_control = %d "，根据条件分支处理，包含循环遍历。
 // 名称：odm_txpowertracking_thermal_meter_init
 // 地址：0xef902
 // 组件：8821cs.ko

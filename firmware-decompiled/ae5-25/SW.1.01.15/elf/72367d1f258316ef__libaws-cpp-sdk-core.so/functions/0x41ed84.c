@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_destroy、aws_mem_release 的调用。
+// 功能：销毁规范化请求 signable 的私有数据：释放保存的规范化请求字符串并释放结构本身。
 // 名称：FUN_0041ed84
 // 地址：0x41ed84
 // 组件：libaws-cpp-sdk-core.so

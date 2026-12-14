@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_alloc_table、software_udf 的调用。
+// 功能：由一组连续物理页构造 scatterlist 表：先按页数申请表项，再逐页累加区间并合并相邻页，按 0x1000 页大小填充各 sg 条目的地址和长度。
 // 名称：sg_alloc_table_from_pages
 // 地址：0xc0538384
 // 组件：Linux

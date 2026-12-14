@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar6 偏移 0x4cb0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02dbe6da、FUN_ram_02da1012、FUN_ram_02da103a、FUN_ram_02d1aff2、FUN_ram_02e6869e，使用字符串 "[PE][PE] Send Msg to PGC Fail Line "，并访问全局量 LAB_ram_02dbe960，根据条件分支处理。
 // 名称：FUN_ram_02dbe74a
 // 地址：0x2dbe74a
 // 组件：eCos

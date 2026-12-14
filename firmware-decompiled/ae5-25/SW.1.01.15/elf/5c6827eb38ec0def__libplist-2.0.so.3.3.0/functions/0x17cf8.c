@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00016c54。
+// 功能：实现 plist_set_uid_val：设置、写入或发送数据；调用 FUN_00016c54。
 // 名称：plist_set_uid_val
 // 地址：0x17cf8
 // 组件：libplist-2.0.so.3.3.0

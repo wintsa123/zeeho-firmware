@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e3774、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_000cfaba，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000cfa90
 // 地址：0xcfa90
 // 组件：libasan.so.5.0.0

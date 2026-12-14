@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0xffffffff。
+// 功能：实现 thunk_FUN_000124c0：处理相关业务逻辑；操作全局量 DAT_0003b238，根据条件分支处理，使用常量 0xffffffff，返回处理结果。
 // 名称：thunk_FUN_000124c0
 // 地址：0xfb4c
 // 组件：rtwpriv

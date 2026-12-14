@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_PKEY_decrypt：处理相关业务逻辑；调用 ERR_put_error、EVP_PKEY_size，使用字符串 "pmeth_fn.c"，并访问全局量 LAB_001d5cd4，根据条件分支处理。
 // 名称：EVP_PKEY_decrypt
 // 地址：0x1d5cb4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 bw_debug、memcpy、rtkbt_heartbeat_cmpl_cback、userial_vendor_usb_ioctl、success，使用字符串 "%s, length is 0, return immediately"，并访问全局量 DAT_0004790c，按多分支选择处理路径。
 // 名称：FUN_0001a994
 // 地址：0x1a994
 // 组件：librtkvnd.so

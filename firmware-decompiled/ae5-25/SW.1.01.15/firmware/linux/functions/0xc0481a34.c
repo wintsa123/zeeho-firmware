@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：新建匿名映射登记 rmap：设置 PageSwapBacked，初始化 mapcount（compound 用 compound_mapcount，普通页 _mapcount=0），为 head 页写入 anon_vma 标记，并递增 NR_ANON_MAPPED/THP 统计。
 // 名称：page_add_new_anon_rmap
 // 地址：0xc0481a34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：销毁自定义数组列表：在列表与已分配缓冲区均存在时释放元素存储，然后把 0x14 字节列表元数据全部清零
 // 名称：FUN_00439b9e
 // 地址：0x439b9e
 // 组件：libaws-cpp-sdk-core.so

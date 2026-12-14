@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::update 的调用。
+// 功能：TouchLight::lightSlot：点亮状态序号循环递增（0–3），并触发 QWidget::update 重绘触摸指示灯。
 // 名称：lightSlot
 // 地址：0x8016c
 // 组件：libsetupviews.so.1.0.0

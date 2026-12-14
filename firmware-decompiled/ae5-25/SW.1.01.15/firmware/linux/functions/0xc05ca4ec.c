@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的通知路径（usb_notify_remove_device），调用 mutex_lock、blocking_notifier_call_chain、mutex_unlock。
+// 功能：设备移除通知链：加锁后以 action=2 调用 blocking_notifier_call_chain 通知 usbfs 等监听者。
 // 名称：usb_notify_remove_device
 // 地址：0xc05ca4ec
 // 组件：Linux

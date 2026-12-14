@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_powered_on、MessageInQueue 的调用。
+// 功能：启动链路连接流程：检查上电状态与 3 号消息队列，按目标 profile 选取配对设备地址，冲突地址不同则先起连接器，否则延迟发送 0x19 号消息。
 // 名称：app_start_linker
 // 地址：0x40c1c
 // 组件：libbt-ipc.so

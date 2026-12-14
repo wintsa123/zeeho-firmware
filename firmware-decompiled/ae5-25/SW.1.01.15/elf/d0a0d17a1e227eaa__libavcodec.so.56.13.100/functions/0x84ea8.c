@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00340694、av_log、small、memset、VectorSignedToFloat，使用字符串 "Frame too small (%d bytes). Truncated file? "，并访问全局量 DAT_003fb38c，按多分支选择处理路径。
 // 名称：FUN_00084ea8
 // 地址：0x84ea8
 // 组件：libavcodec.so.56.13.100

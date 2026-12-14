@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、__pthread_mutex_unlock 的调用。
+// 功能：实现 _nss_db_endrpcent：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_000139ac、__pthread_mutex_unlock，操作全局量 DAT_000261f0、DAT_00026208，返回处理结果。
 // 名称：_nss_db_endrpcent
 // 地址：0x1332c
 // 组件：libnss_db-2.30.so

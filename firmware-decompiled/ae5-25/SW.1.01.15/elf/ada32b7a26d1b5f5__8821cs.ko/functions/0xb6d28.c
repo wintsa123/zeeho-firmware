@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RTW_BUF_DUMP_SEL 的调用。
+// 功能：实现 _halmac_buff_print：输出日志或调试信息；调用 RTW_BUF_DUMP_SEL，使用字符串 "[HALMAC]"，根据条件分支处理。
 // 名称：_halmac_buff_print
 // 地址：0xb6d28
 // 组件：8821cs.ko

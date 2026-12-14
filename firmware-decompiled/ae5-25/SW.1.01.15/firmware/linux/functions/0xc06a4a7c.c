@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtm_to_fib6_config、ip6_route_del 的调用。
+// 功能：处理 RTM_DELROUTE 请求：解析为 fib6_config，单路径直接 ip6_route_del，多路径则调用 ip6_route_multipath_del。
 // 名称：inet6_rtm_delroute
 // 地址：0xc06a4a7c
 // 组件：Linux

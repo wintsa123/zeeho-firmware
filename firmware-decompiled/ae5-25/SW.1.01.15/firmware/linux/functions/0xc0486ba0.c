@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lru_add_drain、page_mapped 的调用。
+// 功能：批量释放页并清理 swap cache：先 lru_add_drain，遍历每个页调用 free_swap_cache，随后 release_pages 批量归还引用。
 // 名称：free_pages_and_swap_cache
 // 地址：0xc0486ba0
 // 组件：Linux

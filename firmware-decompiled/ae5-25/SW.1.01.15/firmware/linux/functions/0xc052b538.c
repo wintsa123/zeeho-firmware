@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 simple_strtol、__msecs_to_jiffies 的调用。
+// 功能：sysfs 写 deadline write_expire 参数：解析毫秒值并通过 __msecs_to_jiffies 转换为 jiffies 后设置写超时。
 // 名称：deadline_write_expire_store
 // 地址：0xc052b538
 // 组件：Linux

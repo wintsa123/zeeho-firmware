@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xstat64、coprocessor_movefromRt 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __xstat64、coprocessor_movefromRt、memset、FUN_41e1cb20、FUN_41e1b6a8，使用字符串 "/etc/resolv.conf"，并访问全局量 LAB_41e1ce44，按多分支选择处理路径。
 // 名称：FUN_41e1cd84
 // 地址：0x41e1cd84
 // 组件：libc-2.30.so

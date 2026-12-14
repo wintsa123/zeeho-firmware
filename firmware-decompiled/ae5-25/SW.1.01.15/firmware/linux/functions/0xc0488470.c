@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：swapoff 核心：遍历所有 mm 调用 unuse_mm 换入仍有指向该 swap 的页，处理残留 swap cache 页与写入进行中情况，回收 cluster，直到 si->inuse_pages 清空；返回错误码。
 // 名称：try_to_unuse
 // 地址：0xc0488470
 // 组件：Linux

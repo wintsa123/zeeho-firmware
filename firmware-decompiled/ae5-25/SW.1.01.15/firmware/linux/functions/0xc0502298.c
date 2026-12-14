@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、down_write 的调用。
+// 功能：进程 fsgid 变化时同步密钥权限信息：取 cred 的线程 keyring，在写锁下把其 gid 字段更新为新的 fsgid。
 // 名称：key_fsgid_changed
 // 地址：0xc0502298
 // 组件：Linux

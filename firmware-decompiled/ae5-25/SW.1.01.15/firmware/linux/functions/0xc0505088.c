@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_completion_killable_timeout、crypto_mod_get 的调用。
+// 功能：等待 larval 算法探测完成：wait_for_completion_killable_timeout 等待 6 秒，被信号中断返回 -EINTR、超时返回 -ETIMEDOUT；有结果时检查算法状态并 crypto_mod_get 取引用，最后 crypto_mod_put 释放 larval 自身引用。
 // 名称：crypto_larval_wait
 // 地址：0xc0505088
 // 组件：Linux

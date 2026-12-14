@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：map<string,TypeParameterizedTestSuiteInfo>::_M_get_insert_unique_pos：二分查找唯一插入点，重复返回 (it,空)，否则返回 (父节点,插入点)。
 // 名称：_M_get_insert_unique_pos
 // 地址：0xc9ce2
 // 组件：libtesting-resources.so

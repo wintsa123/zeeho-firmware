@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、qRound 的调用。
+// 功能：RideDataInfo::CalcInfoPoint：给定额度/类型索引 in_r3 与缩放值 in_r2，若索引小于信息类型列表（this+0x6c）长度，取 this+0x78 的基准点按 in_r2/100 缩放并 qRound 后加上 this+0x84 的偏移点，写入输出点 param_1；越界时输出 (0,0)。
 // 名称：CalcInfoPoint
 // 地址：0x12b2dc
 // 组件：libdashclustoractivity.so

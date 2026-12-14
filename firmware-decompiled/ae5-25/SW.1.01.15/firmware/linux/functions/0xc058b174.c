@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rpm_suspend 的调用。
+// 功能：runtime 自动挂起定时器回调：关中断取得设备并调用 rpm_suspend 尝试挂起。
 // 名称：pm_suspend_timer_fn
 // 地址：0xc058b174
 // 组件：Linux

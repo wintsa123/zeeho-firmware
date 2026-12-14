@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_reqsk_queue_drop、HintPreloadData 的调用。
+// 功能：三次握手完成时的收尾：把请求从 SYN 队列摘除，将新连接加入 accept 队列并处理请求套接字的释放。
 // 名称：inet_csk_complete_hashdance
 // 地址：0xc065ba4c
 // 组件：Linux

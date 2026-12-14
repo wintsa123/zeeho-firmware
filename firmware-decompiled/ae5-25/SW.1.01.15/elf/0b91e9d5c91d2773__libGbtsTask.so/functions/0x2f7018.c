@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbc_calculate_crc 的调用。
+// 功能：实现 sbc_encoder_bitpacking：处理相关业务逻辑；调用 memset、sbc_calculate_crc、__stack_chk_fail，操作全局量 LAB_002f726c、LAB_002f709a，根据条件分支处理，包含循环遍历。
 // 名称：sbc_encoder_bitpacking
 // 地址：0x2f7018
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 curl_global_init_mem：初始化、分配或创建对象并建立所需关联；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、sched_yield、FUN_0002405c，操作全局量 DAT_00076dc0、DAT_00076dbc，根据条件分支处理，包含循环遍历。
 // 名称：curl_global_init_mem
 // 地址：0x24204
 // 组件：libcurl.so

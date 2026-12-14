@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：停止 BLE 广播的接口占位实现，仅打印 [IF] 日志并返回 0。
 // 名称：BleGattMgr_SetAdvertiseStop
 // 地址：0x38398
 // 组件：libbt-ipc.so

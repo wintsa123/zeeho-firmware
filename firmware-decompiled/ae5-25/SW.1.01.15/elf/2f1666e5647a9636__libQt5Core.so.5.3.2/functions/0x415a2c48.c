@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::QDateTime、QUrl::QUrl 的调用。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 QMetaType::create、operator_new、FUN_415a51dc、FUN_415a4cbc、FUN_414d5462，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：create
 // 地址：0x415a2c48
 // 组件：libQt5Core.so.5.3.2

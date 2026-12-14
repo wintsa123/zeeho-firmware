@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_subscribe_to_io_events 的调用。
+// 功能：把 socket 绑定到指定事件循环并订阅 IO 事件
 // 名称：aws_socket_assign_to_event_loop
 // 地址：0x4666f0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_putc 的调用。
+// 功能：输出 /proc/net/dev_mcast 的组播地址条目：跳过表头占位项，遍历设备的 mc 链表，打印接口索引、设备名、引用计数与 MAC 地址十六进制串，并按地址长度打印字节。
 // 名称：dev_mc_seq_show
 // 地址：0xc063bc70
 // 组件：Linux

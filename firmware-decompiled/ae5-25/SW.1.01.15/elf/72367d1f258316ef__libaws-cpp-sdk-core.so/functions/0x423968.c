@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_http_connection_monitoring_options_is_valid 的调用。
+// 功能：校验 HTTP 客户端连接选项：检查 self_size、allocator、host、socket_options、on_setup 非空，校验 HTTP/2 settings 数组、monitoring options 合法性与 prior-knowledge 仅限明文 TCP，出错记录日志并返回错误码 0x22。
 // 名称：s_validate_http_client_connection_options
 // 地址：0x423968
 // 组件：libaws-cpp-sdk-core.so

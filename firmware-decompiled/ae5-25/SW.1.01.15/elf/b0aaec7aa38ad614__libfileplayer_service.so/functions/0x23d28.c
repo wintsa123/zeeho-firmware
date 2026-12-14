@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 FPRmTranCtlFlgCbk：处理相关业务逻辑；调用 BpFilePlayerCallback::FPRmTranCtlFlgCbk、android::Parcel::Parcel、spfileplayer::IFilePlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参…
 // 名称：FPRmTranCtlFlgCbk
 // 地址：0x23d28
 // 组件：libfileplayer_service.so

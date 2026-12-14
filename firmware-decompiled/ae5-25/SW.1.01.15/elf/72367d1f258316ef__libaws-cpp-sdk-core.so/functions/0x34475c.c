@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：_Rb_tree 的 equal_range：调用 lower_bound 找到左边界，再用 upper_bound 求右边界，返回相等键区间。
 // 名称：equal_range
 // 地址：0x34475c
 // 组件：libaws-cpp-sdk-core.so

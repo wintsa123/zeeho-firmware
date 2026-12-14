@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RTW_BUF_DUMP_SEL、rtw_hal_fill_h2c_cmd 的调用。
+// 功能：实现 rtw_hal_set_FwMediaStatusRpt_cmd：设置、写入或发送数据；调用 RTW_BUF_DUMP_SEL、rtw_hal_fill_h2c_cmd、rtw_macid_ctl_set_h2c_msr、rtw_macid_ctl_set_bw、rtw_macid_ctl_set_vht_en，使用字符串 "MediaStatusRpt parm:"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_hal_set_FwMediaStatusRpt_cmd
 // 地址：0x97234
 // 组件：8821cs.ko

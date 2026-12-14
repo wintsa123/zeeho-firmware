@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册 bridge ioctl 处理钩子：在 bridge 互斥锁保护下把 hook 写入全局 _DAT_c084bd80。
 // 名称：brioctl_set
 // 地址：0xc06164e4
 // 组件：Linux

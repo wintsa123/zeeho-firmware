@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 ns_name_ntop：处理相关业务逻辑；调用 coprocessor_movefromRt，使用字符串 "0123456789"，并访问全局量 LAB_00016bf4，按多分支选择处理路径。
 // 名称：ns_name_ntop
 // 地址：0x16a98
 // 组件：libresolv-2.30.so

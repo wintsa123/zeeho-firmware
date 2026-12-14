@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、__android_log_print 的调用。
+// 功能：实现 SP_NVM_Get_Sect_Size：检查条件或比较数据并返回判断结果；调用 GL_SemaphoreTake、FUN_00010bf0、__android_log_print、GL_SemaphoreGive，使用字符串 "PFC_NVM"，根据条件分支处理，读写参数对象字段。
 // 名称：SP_NVM_Get_Sect_Size
 // 地址：0x11cfc
 // 组件：libspnvm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrGeneralExceptionWithInfo 的调用。
+// 功能：实现 CsrBtMapcRegisterQIDReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、CsrGeneralExceptionWithInfo、__stack_chk_fail，使用字符串 "Task not MAPC-manager"，并访问全局量 LAB_00155e06，根据条件分支处理。
 // 名称：CsrBtMapcRegisterQIDReqHandler
 // 地址：0x155d60
 // 组件：libGbtsTask.so

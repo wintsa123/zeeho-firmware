@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_RandU 的调用。
+// 功能：用均匀随机数填充 16 位数组并返回长度。
 // 名称：WebRtcSpl_RandUArray
 // 地址：0x8ec3c
 // 组件：libbt-ipc.so

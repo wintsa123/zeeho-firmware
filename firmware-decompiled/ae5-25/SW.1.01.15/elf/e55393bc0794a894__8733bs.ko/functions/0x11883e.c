@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_write_bbreg 的调用。
+// 功能：实现 mpt_InitHWConfig：初始化、分配或创建对象并建立所需关联；调用 rtw_hal_write_bbreg，根据条件分支处理，读写参数对象字段。
 // 名称：mpt_InitHWConfig
 // 地址：0x11883e
 // 组件：8733bs.ko

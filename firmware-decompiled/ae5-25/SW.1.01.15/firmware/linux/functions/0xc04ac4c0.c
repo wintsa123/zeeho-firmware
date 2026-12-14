@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 propagation_next_part_0、__lookup_mnt 的调用。
+// 功能：处理挂载传播组中的卸载：遍历挂载点/peer 组/子挂载组合收集需要卸载的传播挂载到临时链表，根据标志位(0x8000000 MNT_UMOUNT、0x4000000 MNT_LOCKED、0x800000、0xc000000)筛选并摘除相关挂载树节点、移动父挂载子链表；对已标记卸载的挂载调整挂载点/父链并调用 mnt_change_mountpoint 处理传播挂载点；最后把剩余新挂载挂回原挂载点子链表并返回 0。
 // 名称：propagate_umount
 // 地址：0xc04ac4c0
 // 组件：Linux

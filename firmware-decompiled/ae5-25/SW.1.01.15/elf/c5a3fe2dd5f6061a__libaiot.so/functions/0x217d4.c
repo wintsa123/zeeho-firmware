@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_cmp_int、mbedtls_mpi_copy 的调用。
+// 功能：实现 mbedtls_rsa_export：处理相关业务逻辑；调用 mbedtls_mpi_cmp_int、mbedtls_mpi_copy，操作全局量 LAB_00021844、LAB_00021858，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_rsa_export
 // 地址：0x217d4
 // 组件：libaiot.so

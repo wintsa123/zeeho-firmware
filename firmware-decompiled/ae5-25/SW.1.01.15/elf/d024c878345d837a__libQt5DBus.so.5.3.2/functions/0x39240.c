@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusUnixFileDescriptor 的调用。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 QDBusArgument::TEMPNAMEPLACEHOLDERVALUE、FUN_00038bc4、FUN_00039e38、QDBusUnixFileDescriptor::~QDBusUnixFileDescriptor，根据条件分支处理。
 // 名称：operator>>
 // 地址：0x39240
 // 组件：libQt5DBus.so.5.3.2

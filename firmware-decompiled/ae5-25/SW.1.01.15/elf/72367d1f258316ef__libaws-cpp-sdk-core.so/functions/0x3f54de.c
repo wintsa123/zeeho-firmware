@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：哈希表分配桶数组：_Hashtable_alloc::_M_allocate_buckets 向桶指针分配器申请 n 个桶并依次清零。
 // 名称：_M_allocate_buckets
 // 地址：0x3f54de
 // 组件：libaws-cpp-sdk-core.so

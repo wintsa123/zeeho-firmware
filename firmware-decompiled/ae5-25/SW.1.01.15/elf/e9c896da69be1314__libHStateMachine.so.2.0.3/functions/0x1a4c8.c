@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、Handler::obtainMessage 的调用。
+// 功能：实现 quit：处理相关业务逻辑；调用 HierarchicalStateMachine::SmHandler::quit、AutoTrace::AutoTrace、FUN_00018b16、Handler::obtainMessage、Handler::sendMessage，使用字符串 "SmHandler"，返回处理结果。
 // 名称：quit
 // 地址：0x1a4c8
 // 组件：libHStateMachine.so.2.0.3

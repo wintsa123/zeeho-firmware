@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、ipip6_tunnel_bind_dev 的调用。
+// 功能：初始化SIT隧道设备与统计：设置名称，分配per-CPU devstats，dst_cache_init并调用ipip6_tunnel_bind_dev。
 // 名称：ipip6_tunnel_init
 // 地址：0xc06bd054
 // 组件：Linux

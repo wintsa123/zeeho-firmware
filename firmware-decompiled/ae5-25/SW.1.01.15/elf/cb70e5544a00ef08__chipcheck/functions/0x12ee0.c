@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 epoll_ctl、close 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 epoll_ctl、close，操作全局量 DAT_000241ec、DAT_000241e8，返回处理结果。
 // 名称：FUN_00012ee0
 // 地址：0x12ee0
 // 组件：chipcheck

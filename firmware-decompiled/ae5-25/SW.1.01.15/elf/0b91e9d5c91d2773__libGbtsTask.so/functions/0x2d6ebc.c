@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattConnFsmDisconnectInd、CsrCmnListSearch 的调用。
+// 功能：实现 CsrBtGattConnFsmAttDisconnectInd：清理、释放相关资源或注销对象；调用 CsrBtGattConnFsmDisconnectInd、CsrCmnListSearch、fsm_32bit_run、CsrStateEventExceptionWithInfo、__stack_chk_fail，使用字符串 "GATT FSM invalid state"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattConnFsmAttDisconnectInd
 // 地址：0x2d6ebc
 // 组件：libGbtsTask.so

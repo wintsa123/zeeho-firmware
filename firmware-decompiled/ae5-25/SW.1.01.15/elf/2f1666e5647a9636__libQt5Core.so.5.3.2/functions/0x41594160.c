@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 metaData、QJsonObject::value 的调用。
+// 功能：实现 indexOf：处理相关业务逻辑；调用 QFactoryLoader::indexOf、metaData、FUN_41594eb4、FUN_414d7bdc、QJsonObject::value，操作全局量 DAT_41688040、DAT_41688064，根据条件分支处理，包含循环遍历。
 // 名称：indexOf
 // 地址：0x41594160
 // 组件：libQt5Core.so.5.3.2

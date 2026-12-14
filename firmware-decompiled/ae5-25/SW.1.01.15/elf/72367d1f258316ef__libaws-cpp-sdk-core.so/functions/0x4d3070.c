@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 会话恢复：向连接追加待发送的新会话票据数量；先检查 param_1 是否为空；主要调用 FUN_004c52a8、FUN_004fbab4；返回计算结果或状态码。
 // 名称：s2n_connection_add_new_tickets_to_send
 // 地址：0x4d3070
 // 组件：libaws-cpp-sdk-core.so

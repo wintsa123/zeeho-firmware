@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 autoremove_wake_function 的调用。
+// 功能：数据报接收等待唤醒回调：当 key 为 0 或含 EPOLLIN/EPOLLERR(1|8) 位时调用 autoremove_wake_function 唤醒等待者，否则返回 0 忽略事件。
 // 名称：receiver_wake_function
 // 地址：0xc0620074
 // 组件：Linux

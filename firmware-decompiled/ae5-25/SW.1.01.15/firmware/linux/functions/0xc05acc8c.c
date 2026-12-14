@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、write_cached_data 的调用。
+// 功能：关闭 mtdblock 设备：持锁将缓存数据写回后解锁，并 vfree 释放缓存。
 // 名称：mtdblock_release
 // 地址：0xc05acc8c
 // 组件：Linux

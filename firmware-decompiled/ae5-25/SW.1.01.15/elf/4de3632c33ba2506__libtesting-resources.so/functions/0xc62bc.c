@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr、_M_get_Node_allocator 的调用。
+// 功能：_List_base<pair<char,const char*>>::_M_clear：遍历链表节点，用 allocator_traits::destroy 析构值并 _M_put_node 回收节点。
 // 名称：_M_clear
 // 地址：0xc62bc
 // 组件：libtesting-resources.so

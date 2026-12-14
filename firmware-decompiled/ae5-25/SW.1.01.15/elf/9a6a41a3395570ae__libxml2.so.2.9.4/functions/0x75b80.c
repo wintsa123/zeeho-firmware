@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCopyNode、xmlAddNextSibling 的调用。
+// 功能：实现 xmlXPtrBuildNodeList：处理相关业务逻辑；调用 xmlCopyNode、xmlAddNextSibling、xmlNewTextLen、xmlAddChild、FUN_00073efc，使用字符串 "Internal error at %s:%d "，并访问全局量 LAB_00075c8a，按多分支选择处理路径。
 // 名称：xmlXPtrBuildNodeList
 // 地址：0x75b80
 // 组件：libxml2.so.2.9.4

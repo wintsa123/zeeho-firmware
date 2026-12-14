@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_whichbit 的调用。
+// 功能：实现 _S_maskbit：处理相关业务逻辑；调用 _S_whichbit，返回处理结果。
 // 名称：_S_maskbit
 // 地址：0x2441c4
 // 组件：libalibabacloud-oss-cpp-sdk.so

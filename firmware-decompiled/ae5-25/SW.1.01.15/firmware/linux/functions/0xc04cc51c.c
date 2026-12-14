@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 truncate_inode_pages_final、clear_inode 的调用。
+// 功能：kernfs inode 淘汰处理：取 inode->i_private 对应 kernfs_node，truncate_inode_pages_final 清空页缓存，clear_inode 释放 VFS inode，最后 kernfs_put 释放节点引用。
 // 名称：kernfs_evict_inode
 // 地址：0xc04cc51c
 // 组件：Linux

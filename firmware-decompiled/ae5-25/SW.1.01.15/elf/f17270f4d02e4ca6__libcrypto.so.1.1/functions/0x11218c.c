@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_new、EVP_MD_CTX_copy_ex 的调用。
+// 功能：实现 HMAC_CTX_copy：复制、移动或整理数据；调用 EVP_MD_CTX_new、EVP_MD_CTX_copy_ex、memcpy、EVP_MD_CTX_reset、OPENSSL_cleanse，操作全局量 LAB_001121b0、LAB_0011219e，根据条件分支处理，返回处理结果。
 // 名称：HMAC_CTX_copy
 // 地址：0x11218c
 // 组件：libcrypto.so.1.1

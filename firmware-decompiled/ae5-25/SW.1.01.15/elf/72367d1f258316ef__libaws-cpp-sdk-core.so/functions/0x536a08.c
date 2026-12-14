@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nCRL 查找设置；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_crl_lookup_set
 // 地址：0x536a08
 // 组件：libaws-cpp-sdk-core.so

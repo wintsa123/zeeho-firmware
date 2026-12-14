@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _alloc_mgtxmitframe、update_mgntframe_attrib 的调用。
+// 功能：实现 issue_p2p_invitation_response：处理相关业务逻辑；调用 memset、_alloc_mgtxmitframe、update_mgntframe_attrib、_rtw_memset、_rtw_memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：issue_p2p_invitation_response
 // 地址：0x2fdea
 // 组件：8733bs.ko

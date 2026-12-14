@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 synchronize_sched、mntput_no_expire 的调用。
+// 功能：内核态卸载挂载：参数为空或为错误指针直接返回；清零挂载标志，synchronize_sched 等待 RCU 读者，清空 mnt_ns 后调用 mntput_no_expire 释放引用
 // 名称：kern_unmount
 // 地址：0xc04a5f6c
 // 组件：Linux

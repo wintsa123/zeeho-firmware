@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 _ITM_inTransaction：处理相关业务逻辑；调用 coprocessor_movefromRt，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_ITM_inTransaction
 // 地址：0x166f0
 // 组件：libitm.so.1.0.0

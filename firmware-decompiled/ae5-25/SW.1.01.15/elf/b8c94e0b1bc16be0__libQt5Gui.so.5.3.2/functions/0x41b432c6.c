@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextObject::docHandle 的调用。
+// 功能：实现 tableCellFormatIndex：转换、编码或序列化数据；调用 QTextTableCell::tableCellFormatIndex、QTextObject::docHandle、FUN_41b27422，返回处理结果。
 // 名称：tableCellFormatIndex
 // 地址：0x41b432c6
 // 组件：libQt5Gui.so.5.3.2

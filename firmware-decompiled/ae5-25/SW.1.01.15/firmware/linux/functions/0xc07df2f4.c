@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：早期处理器 ID 设置(smp_setup_processor_id)：清零当前 CPU 标识全局变量 DAT_c0804d80(单核平台 CPU0)，并用 printk 打印启动信息，返回。
 // 名称：smp_setup_processor_id
 // 地址：0xc07df2f4
 // 组件：Linux

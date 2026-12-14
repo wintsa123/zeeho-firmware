@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fork、perror 的调用。
+// 功能：实现 os_exec：处理相关业务逻辑；调用 perror、strdup、strchr、execv、free，使用字符串 "fork"，根据条件分支处理，包含循环遍历。
 // 名称：os_exec
 // 地址：0x1ad36
 // 组件：libwpa_cli.so

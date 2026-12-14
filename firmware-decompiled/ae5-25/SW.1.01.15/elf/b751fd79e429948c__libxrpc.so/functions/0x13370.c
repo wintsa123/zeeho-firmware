@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、exit 的调用。
+// 功能：实现 queue：处理相关业务逻辑；调用 ASyncTransformor::queue、malloc、LogPrint、exit、free，使用字符串 "<3>[xrpc-serve][%s %s %s %d] ERR:"，根据条件分支处理，读写参数对象字段。
 // 名称：queue
 // 地址：0x13370
 // 组件：libxrpc.so

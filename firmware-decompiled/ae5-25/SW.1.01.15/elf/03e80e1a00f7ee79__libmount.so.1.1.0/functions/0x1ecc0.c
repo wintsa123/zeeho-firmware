@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、getpid 的调用。
+// 功能：实现 mnt_table_find_target_with_option：查询、读取或获取所需数据；调用 strlen、getpid、fprintf、FUN_0001d888、mnt_reset_iter，使用字符串 "%d: %s: %8s:"，并访问全局量 LAB_0001ed4c，根据条件分支处理。
 // 名称：mnt_table_find_target_with_option
 // 地址：0x1ecc0
 // 组件：libmount.so.1.1.0

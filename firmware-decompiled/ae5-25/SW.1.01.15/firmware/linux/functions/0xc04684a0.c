@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec_minmax、setup_per_zone_wmarks 的调用。
+// 功能：min_free_kbytes 的 sysctl 处理器：调用 proc_dointvec_minmax 写入后刷新 watermark 并调用 setup_per_zone_wmarks。
 // 名称：min_free_kbytes_sysctl_handler
 // 地址：0xc04684a0
 // 组件：Linux

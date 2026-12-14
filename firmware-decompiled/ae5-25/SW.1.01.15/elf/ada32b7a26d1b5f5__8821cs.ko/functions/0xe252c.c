@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__aeabi_uidiv 的调用。
+// 功能：实现 phydm_nhm_cal_wgt_avg：处理相关业务逻辑；调用 printk、__aeabi_uidiv、noise，使用字符串 "%s%sRTW: [PHYDM] n_sum = 0, don\'t need to up…"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_nhm_cal_wgt_avg
 // 地址：0xe252c
 // 组件：8821cs.ko

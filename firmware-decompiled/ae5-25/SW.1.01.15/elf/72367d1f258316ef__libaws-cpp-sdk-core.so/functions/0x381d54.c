@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Threading::ReaderLockGuard::ReaderLockGuard、AWSProfileConfigLoader::GetProfiles_abi_cxx11_ 的调用。
+// 功能：ConfigAndCredentialsCacheManager 的 HasConfigProfile 实现：在配置缓存中检查指定名称的 profile 是否存在。
 // 名称：HasConfigProfile
 // 地址：0x381d54
 // 组件：libaws-cpp-sdk-core.so

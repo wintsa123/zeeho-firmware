@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tcf_hash_release、module_put 的调用。
+// 功能：销毁整个动作哈希表：遍历所有桶的链表对每个动作调用 __tcf_hash_release 减少引用，释放成功时 module_put 对应模块，若遇到忙引用则中止；最后 kfree 哈希桶数组。
 // 名称：tcf_hashinfo_destroy
 // 地址：0xc06416d0
 // 组件：Linux

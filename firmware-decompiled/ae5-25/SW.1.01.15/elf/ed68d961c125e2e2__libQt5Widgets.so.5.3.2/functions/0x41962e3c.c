@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsLayoutItem::isLayout、instantInvalidatePropagation 的调用。
+// 功能：实现 activate：处理相关业务逻辑；调用 QGraphicsLayout::activate、FUN_41963204、QGraphicsLayoutItem::isLayout、instantInvalidatePropagation、QGraphicsLayoutItem::contentsRect，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：activate
 // 地址：0x41962e3c
 // 组件：libQt5Widgets.so.5.3.2

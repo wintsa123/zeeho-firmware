@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、stop 的调用。
+// 功能：实现 release：清理、释放相关资源或注销对象；调用 CarbitECSDK::Mirror::release、ecLog、stop，使用字符串 "INFO"，返回处理结果。
 // 名称：release
 // 地址：0xf7004
 // 组件：libECSDK.so

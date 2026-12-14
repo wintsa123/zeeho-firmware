@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：实现 __addvdi3：中止执行流程或报告断言失败；调用 CARRY4、SBORROW4、abort，根据条件分支处理，读写参数对象字段。
 // 名称：__addvdi3
 // 地址：0x420d1380
 // 组件：libgcc_s.so.1

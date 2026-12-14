@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mkdir、__errno_location 的调用。
+// 功能：创建目录：取路径 C 串调用 mkdir(0777)，成功或 errno 为 EEXIST(0x11) 视为成功，其他 errno 经 aws_translate_and_raise_io_error 转换返回。
 // 名称：aws_directory_create
 // 地址：0x56b260
 // 组件：libaws-cpp-sdk-core.so

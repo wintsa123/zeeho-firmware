@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：Array<char>::GetUnderlyingData：通过 unique_ptr::get 返回字符数组的裸数据指针。
 // 名称：GetUnderlyingData
 // 地址：0x34ad9c
 // 组件：libaws-cpp-sdk-core.so

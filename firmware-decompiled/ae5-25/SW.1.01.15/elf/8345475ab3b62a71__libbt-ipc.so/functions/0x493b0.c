@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_sink_terminate_ringtone、bw_debug 的调用。
+// 功能：启动 HFP 音频：检查状态并打开 HAL 音频通道，失败时停止并投递重试消息。
 // 名称：hfp_sink_audio_start
 // 地址：0x493b0
 // 组件：libbt-ipc.so

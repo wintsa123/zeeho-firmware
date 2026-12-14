@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 si_meminfo、kmem_cache_create 的调用。
+// 功能：初始化 eventpoll（epoll）子系统：通过 si_meminfo 取得内存信息计算监听上限，并创建 eventpoll_epi 与 eventpoll_pwq 两个 slab 缓存。
 // 名称：eventpoll_init
 // 地址：0xc07e8128
 // 组件：Linux

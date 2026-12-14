@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkMallocCreate、CsrPanic 的调用。
+// 功能：实现 rfc_create_modem_status_cmdrsp：初始化、分配或创建对象并建立所需关联；调用 CsrMblkMallocCreate、CsrPanic、rfc_create_uih_header、rfc_calc_crbit、write_uints，使用字符串 "BLUESTACK_PANIC"，并访问全局量 DAT_00000009，根据条件分支处理。
 // 名称：rfc_create_modem_status_cmdrsp
 // 地址：0x281a38
 // 组件：libGbtsTask.so

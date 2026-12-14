@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion::rects 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、QRegion::rects、FUN_41ba0494、FUN_41b9cf1e、FUN_41b7e038，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x41b9d9f4
 // 组件：libQt5Gui.so.5.3.2

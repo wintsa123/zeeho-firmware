@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：把动作插入哈希表：以动作索引 & hmask 求桶号，在关闭 BH 下将动作的 hlist 节点（+0x18/+0x1c）头插到桶链并修正后继 pprev。
 // 名称：tcf_hash_insert
 // 地址：0xc0641058
 // 组件：Linux

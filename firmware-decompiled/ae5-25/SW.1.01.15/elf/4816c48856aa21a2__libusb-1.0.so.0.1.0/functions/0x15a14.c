@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_has_capability 的调用。
+// 功能：实现 libusb_hotplug_deregister_callback：处理相关业务逻辑；调用 libusb_has_capability、FUN_00013230、pthread_mutex_lock、pthread_mutex_unlock、FUN_0001365c，使用字符串 "libusb_hotplug_deregister_callback"，并访问全局量 DAT_000301f8，根据条件分支处理。
 // 名称：libusb_hotplug_deregister_callback
 // 地址：0x15a14
 // 组件：libusb-1.0.so.0.1.0

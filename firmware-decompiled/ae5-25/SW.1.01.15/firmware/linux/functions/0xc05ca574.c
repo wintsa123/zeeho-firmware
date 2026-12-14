@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_notify_remove_device、usb_set_configuration 的调用。
+// 功能：USB 设备断开回调：通知移除并释放当前配置（usb_set_configuration 传 -1）。
 // 名称：generic_disconnect
 // 地址：0xc05ca574
 // 组件：Linux

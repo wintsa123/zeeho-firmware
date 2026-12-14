@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 set_posix_acl、posix_acl_from_xattr 的调用。
+// 功能：设置 inode 的 ACL xattr：value 为空时调用 set_posix_acl(inode, type, NULL) 删除 ACL；否则 posix_acl_from_xattr 反序列化 value，失败返回其错误码；成功则 set_posix_acl(inode, type, acl) 安装，并在之后释放反序列化 ACL 引用（原子计数归零 call_rcu_sched）；返回 set_posix_acl 结果或解析错误
 // 名称：posix_acl_xattr_set
 // 地址：0xc04c24d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 swr_set_compensation：设置、写入或发送数据；调用 swr_init，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：swr_set_compensation
 // 地址：0x19200
 // 组件：libswresample.so.1.1.100

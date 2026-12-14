@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_update_iface_status、rtw_os_indicate_connect 的调用。
+// 功能：实现 rtw_indicate_connect：初始化、分配或创建对象并建立所需关联；调用 rtw_mi_update_iface_status、rtw_os_indicate_connect、rtw_mi_set_scan_deny，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_indicate_connect
 // 地址：0x27ac4
 // 组件：8733bs.ko

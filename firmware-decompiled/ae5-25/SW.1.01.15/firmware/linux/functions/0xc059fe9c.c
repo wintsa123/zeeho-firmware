@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、strlen 的调用。
+// 功能：sysfs cache_type 写回调：解析缓存模式字符串（write through/write back 及 temporary 变体），通过 MODE SENSE/SELECT 读取并修改缓存页，再更新磁盘缓存标志与队列写缓存能力。
 // 名称：cache_type_store
 // 地址：0xc059fe9c
 // 组件：Linux

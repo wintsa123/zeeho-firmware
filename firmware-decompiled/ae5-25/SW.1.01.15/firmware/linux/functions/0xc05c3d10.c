@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的恢复路径（usb_resume_interface.constprop.0），调用 usb_set_interface、dev_err。
+// 功能：恢复单个接口：未绑定驱动时无需处理；状态为 0 时按需要重新 usb_set_interface；否则调用驱动 resume 或 reset_resume 回调，失败打印错误。
 // 名称：usb_resume_interface.constprop.0
 // 地址：0xc05c3d10
 // 组件：Linux

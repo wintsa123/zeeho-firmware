@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_priority_queue_is_valid、aws_fatal_assert 的调用。
+// 功能：修复优先队列指定位置：先尝试向上调整，若未移动则向下调整，最后再次校验队列
 // 名称：FUN_00579a70
 // 地址：0x579a70
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 freelocale 的调用。
+// 功能：实现 _FINI_2：处理相关业务逻辑；调用 pthread_mutex_lock、FUN_00097f8c、pthread_mutex_unlock、free、freelocale，操作全局量 DAT_000c4830、DAT_000c4a18，包含循环遍历。
 // 名称：_FINI_2
 // 地址：0x22274
 // 组件：libgfortran.so.5.0.0

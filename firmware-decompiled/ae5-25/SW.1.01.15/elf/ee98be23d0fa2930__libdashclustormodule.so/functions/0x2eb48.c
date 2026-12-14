@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：返回前轮胎压结构 _sTypeInfo_BleTireSen，拷贝 this+0x48c 起四个 int 并打印。
 // 名称：get_dashclutorModule_bletpmsFrInfo
 // 地址：0x2eb48
 // 组件：libdashclustormodule.so

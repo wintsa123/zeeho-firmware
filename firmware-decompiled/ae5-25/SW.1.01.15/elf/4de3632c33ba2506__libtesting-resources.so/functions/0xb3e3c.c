@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::test_suite_to_run_count 的调用。
+// 功能：返回计划运行的测试套件数量（委托给内建 UnitTestImpl）。
 // 名称：test_suite_to_run_count
 // 地址：0xb3e3c
 // 组件：libtesting-resources.so

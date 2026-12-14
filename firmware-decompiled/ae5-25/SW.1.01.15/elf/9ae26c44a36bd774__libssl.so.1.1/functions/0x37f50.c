@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、SSL_CONF_CTX_free 的调用。
+// 功能：实现 SSL_CTX_config：处理相关业务逻辑；调用 block、ERR_put_error、SSL_CONF_CTX_free、conf_ssl_name_find、ERR_add_error_data，使用字符串 "ssl/ssl_mcnf.c"，根据条件分支处理，包含循环遍历。
 // 名称：SSL_CTX_config
 // 地址：0x37f50
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 uchardet_new、feof 的调用。
+// 功能：实现 detect：处理相关业务逻辑；调用 uchardet_new、feof、uchardet_data_end、uchardet_get_charset、puts，使用字符串 "unknown"，根据条件分支处理，包含循环遍历。
 // 名称：detect
 // 地址：0x10d08
 // 组件：uchardet

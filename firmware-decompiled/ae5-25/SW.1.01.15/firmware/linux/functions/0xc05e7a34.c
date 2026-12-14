@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_device、kfree 的调用。
+// 功能：释放 evdev 设备结构：put_device 释放引用并 kfree 内存。
 // 名称：evdev_free
 // 地址：0xc05e7a34
 // 组件：Linux

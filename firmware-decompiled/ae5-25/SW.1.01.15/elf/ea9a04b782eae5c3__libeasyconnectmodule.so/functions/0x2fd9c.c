@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModuleImpl::OnPhoneAppInfoHandler：解析手机应用信息 JSON，读取 DAT_00032fab 指定字段的 0x40000000 能力位；不支持时置 this[0x6c]=0、调用 supportPhoneControlMirrorSigal，若非 OTA 状态（this+0x68==0）则 Entereasyconnect 并 ECIntegration::startMirror；支持时置 this[0x6c]=1 并提示等待 OnECStatusMessageHandler 再启动镜像。
 // 名称：OnPhoneAppInfoHandler
 // 地址：0x2fd9c
 // 组件：libeasyconnectmodule.so

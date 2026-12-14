@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_online_group 的调用。
+// 功能：cpu cgroup 的 css_online 回调：调用 sched_online_group 把新建 task_group 上线，失败时返回错误码。
 // 名称：cpu_cgroup_css_online
 // 地址：0xc043543c
 // 组件：Linux

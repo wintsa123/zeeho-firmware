@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zvmalloc、loadparam 的调用。
+// 功能：实现 rtw_sdio_primary_adapter_init：初始化、分配或创建对象并建立所需关联；调用 dbg_rtw_zvmalloc、loadparam、ATOMIC_SET、rtw_set_hal_ops、rtw_init_io_priv，使用字符串 "rtw_sdio_primary_adapter_init"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_sdio_primary_adapter_init
 // 地址：0x6d5ec
 // 组件：8821cs.ko

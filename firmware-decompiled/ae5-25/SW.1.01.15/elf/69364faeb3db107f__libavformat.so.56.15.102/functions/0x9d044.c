@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 av_format_inject_global_side_data：转换、编码或序列化数据；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x530、0x2ac。
 // 名称：av_format_inject_global_side_data
 // 地址：0x9d044
 // 组件：libavformat.so.56.15.102

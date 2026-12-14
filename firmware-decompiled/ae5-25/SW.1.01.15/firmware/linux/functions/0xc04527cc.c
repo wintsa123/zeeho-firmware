@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、do_exit 的调用。
+// 功能：释放当前模块的引用计数后调用 do_exit 终止任务，控制流不返回。
 // 名称：__module_put_and_exit
 // 地址：0xc04527cc
 // 组件：Linux

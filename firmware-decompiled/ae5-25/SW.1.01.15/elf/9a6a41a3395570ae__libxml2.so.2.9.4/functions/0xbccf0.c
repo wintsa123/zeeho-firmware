@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 resolveEntity：解析输入并执行相应处理流程；调用 __xmlGenericError、__xmlGenericErrorContext、xmlSAX2ResolveEntity，使用字符串 "Use of deprecated SAXv1 function %s "，并访问全局量 DAT_000f7cb0，根据条件分支处理。
 // 名称：resolveEntity
 // 地址：0xbccf0
 // 组件：libxml2.so.2.9.4

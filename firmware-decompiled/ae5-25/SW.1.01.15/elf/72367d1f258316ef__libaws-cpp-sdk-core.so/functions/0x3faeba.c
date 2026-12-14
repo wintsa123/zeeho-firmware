@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_Impl::_M_alloc 的调用。
+// 功能：从 StdIOStreamInputStream 控制块取出 allocator<void> 分配器：_M_alloc 调用 _Sp_ebo_helper<1,std::allocator<void>,true>::_S_get。
 // 名称：_M_alloc
 // 地址：0x3faeba
 // 组件：libaws-cpp-sdk-core.so

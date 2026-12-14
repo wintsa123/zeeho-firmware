@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、qgetenv 的调用。
+// 功能：实现 style：处理相关业务逻辑；调用 QApplication::style、QMetaObject::cast、qgetenv、FUN_418738e4、FUN_41873c34，操作全局量 LAB_41870f74、LAB_41870ec4，根据条件分支处理，包含循环遍历。
 // 名称：style
 // 地址：0x41870e5c
 // 组件：libQt5Widgets.so.5.3.2

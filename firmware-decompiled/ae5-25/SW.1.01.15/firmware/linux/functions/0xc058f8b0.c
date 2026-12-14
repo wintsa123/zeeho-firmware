@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、lzo1x_1_compress 的调用。
+// 功能：压缩 LZO 缓存块：分配压缩缓冲并调用 lzo1x_1_compress。
 // 名称：regcache_lzo_compress_cache_block.constprop.0
 // 地址：0xc058f8b0
 // 组件：Linux

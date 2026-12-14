@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_page_frag、kfree 的调用。
+// 功能：释放 skb 的数据头缓冲区：若分片来自 page_frag 则由 __free_page_frag 归还，否则用 kfree 释放 head 指针。
 // 名称：skb_free_head
 // 地址：0xc061b680
 // 组件：Linux

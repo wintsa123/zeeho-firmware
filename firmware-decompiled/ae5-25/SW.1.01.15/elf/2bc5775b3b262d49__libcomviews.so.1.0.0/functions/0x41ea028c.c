@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<ComDeviceInfo> 写时复制扩增：分离共享数据后搬移两段设备信息节点。
 // 名称：detach_helper_grow
 // 地址：0x41ea028c
 // 组件：libcomviews.so.1.0.0

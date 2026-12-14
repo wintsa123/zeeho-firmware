@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把指定节点插入到现有节点之前：设置新节点的 next 为 param_2、prev 为 param_2->prev，并更新前后链接
 // 名称：FUN_004296c8
 // 地址：0x4296c8
 // 组件：libaws-cpp-sdk-core.so

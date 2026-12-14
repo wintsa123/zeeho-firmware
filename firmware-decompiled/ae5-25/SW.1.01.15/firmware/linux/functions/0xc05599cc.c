@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、queue_work_on 的调用。
+// 功能：SysRq-j 处理：分配 work 并异步调度 emergency_thaw_all 解冻所有文件系统
 // 名称：sysrq_handle_thaw
 // 地址：0xc05599cc
 // 组件：Linux

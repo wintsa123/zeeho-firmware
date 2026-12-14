@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AT_INDICATE、avrcp_ct_get_connected_device 的调用。
+// 功能：AVRCP 播放进度指示：输出 0x36 号 AT 文本（当前/总时长的秒值），并在播放状态变化时通过 mBTAudioCbk 上报播放状态(事件 1)或进度(事件 4)。
 // 名称：AT_INDICATE_AVRC_TRACK_STATE
 // 地址：0x3f79c
 // 组件：libbt-ipc.so

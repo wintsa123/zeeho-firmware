@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_input_stream_release 的调用。
+// 功能：释放一条待写数据项：先调用其可选回调，再释放输入流并归还项内存
 // 名称：FUN_00441284
 // 地址：0x441284
 // 组件：libaws-cpp-sdk-core.so

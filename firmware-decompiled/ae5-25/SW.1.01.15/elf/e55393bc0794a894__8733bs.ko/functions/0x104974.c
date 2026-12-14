@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 _halrf_driver_rate_to_tssi_rate_8733b：处理相关业务逻辑；调用 printk，使用字符串 "%s%sRTW: [RF] [RF]======>%s not exit tx rate "，根据条件分支处理，读写参数对象字段。
 // 名称：_halrf_driver_rate_to_tssi_rate_8733b
 // 地址：0x104974
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0040fa6c、FUN_0040fb6e。
+// 功能：按凭证/签名类型分派实际签名计算：类型 0/2 走 HMAC-SHA256，类型 1 走 ECC 签名，其他算法报 0x1800。
 // 名称：s_calculate_signature_value
 // 地址：0x40fc94
 // 组件：libaws-cpp-sdk-core.so

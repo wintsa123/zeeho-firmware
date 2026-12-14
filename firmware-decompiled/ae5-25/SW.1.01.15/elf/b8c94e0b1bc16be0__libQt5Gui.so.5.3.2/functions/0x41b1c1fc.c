@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 attributes、QTextBlock::isValid 的调用。
+// 功能：实现 nextLogicalPosition：处理相关业务逻辑；调用 QTextEngine::nextLogicalPosition、attributes、QTextBlock::isValid、QTextBlock::length，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：nextLogicalPosition
 // 地址：0x41b1c1fc
 // 组件：libQt5Gui.so.5.3.2

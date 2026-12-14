@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs 的调用。
+// 功能：实现 xmlXPathDebugDumpCompExpr：输出日志或调试信息；调用 fputs、fprintf、FUN_000691a0，使用字符串 "Compiled Expression : %d elements "，根据条件分支处理，包含循环遍历。
 // 名称：xmlXPathDebugDumpCompExpr
 // 地址：0x69798
 // 组件：libxml2.so.2.9.4

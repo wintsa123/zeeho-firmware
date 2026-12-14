@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：设置请求路径：校验请求对象，HTTP/1.1 更新内部路径字符串，HTTP/2 写入 :path 伪首部；协议未知返回 0x25，请求字段缺失返回 0x26
 // 名称：aws_http_message_set_request_path
 // 地址：0x44f11c
 // 组件：libaws-cpp-sdk-core.so

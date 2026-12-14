@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__skb_checksum 的调用。
+// 功能：计算 skb 指定范围数据的校验和，分别累加线性区和各分片，返回未取反的 32 位累加和。
 // 名称：__skb_checksum
 // 地址：0xc061c4a8
 // 组件：Linux

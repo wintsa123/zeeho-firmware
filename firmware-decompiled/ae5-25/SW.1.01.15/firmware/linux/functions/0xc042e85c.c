@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：取消任务已登记的 task_work：关中断遍历 task->task_works 链表，按回调函数指针匹配并摘除，返回节点或空。
 // 名称：task_work_cancel
 // 地址：0xc042e85c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNodeSetFreeNs、xmlFreeNodeList 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlXPathNodeSetFreeNs、xmlFreeNodeList，操作全局量 LAB_00069c30，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00069c08
 // 地址：0x69c08
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 功能：Random::Generate(range)：推进线性同余随机数状态并返回 [0,range) 内的值，同时校验 range 上限。
 // 名称：Generate
 // 地址：0xa5f74
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_SqrtLocal 的调用。
+// 功能：实现 WebRtcSpl_Sqrt：处理相关业务逻辑；调用 WebRtcSpl_SqrtLocal，根据条件分支处理，返回处理结果。
 // 名称：WebRtcSpl_Sqrt
 // 地址：0x29d3c
 // 组件：libwapm.so

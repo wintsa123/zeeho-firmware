@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 extract_buf、mmiocpy 的调用。
+// 功能：从随机池提取指定长度字节：循环 extract_buf 并把输出复制到目标缓冲，结束时清零临时数据。
 // 名称：_extract_entropy.constprop.0
 // 地址：0xc05688f4
 // 组件：Linux

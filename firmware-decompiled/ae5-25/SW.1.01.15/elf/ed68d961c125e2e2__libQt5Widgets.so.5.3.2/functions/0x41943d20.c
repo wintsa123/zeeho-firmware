@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextLayout::beginLayout、QTextLayout::createLine 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QTextLayout::beginLayout、QTextLayout::createLine、VectorSignedToFloat、QTextLine::setLineWidth、QTextLine::setPosition，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_41943d20
 // 地址：0x41943d20
 // 组件：libQt5Widgets.so.5.3.2

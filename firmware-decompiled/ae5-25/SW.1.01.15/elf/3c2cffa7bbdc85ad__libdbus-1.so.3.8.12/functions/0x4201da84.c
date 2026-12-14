@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_error_is_set、dbus_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbus_error_is_set、FUN_4202c04c、FUN_4202d4dc、FUN_4201d608、FUN_4202d6d0，使用字符串 "dbus_set_error"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：FUN_4201da84
 // 地址：0x4201da84
 // 组件：libdbus-1.so.3.8.12

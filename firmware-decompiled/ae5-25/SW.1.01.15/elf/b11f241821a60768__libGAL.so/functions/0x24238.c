@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoBUFFER_Reserve、gcoSURF_QueryFormat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00034180、FUN_0002f688、gcoBUFFER_Reserve、FUN_00023fc4、FUN_00029818，操作全局量 LAB_000242a6、LAB_0002456a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00024238
 // 地址：0x24238
 // 组件：libGAL.so

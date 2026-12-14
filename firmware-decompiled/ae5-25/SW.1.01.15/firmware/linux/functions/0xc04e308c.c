@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、CARRY4 的调用。
+// 功能：FUSE fallocate：处理 KEEP_SIZE/PUNCH_HOLE/COLLAPSE_RANGE 等模式，刷新并冻结写回，发送 FALLOCATE 请求（offset、len、mode），成功后更新 i_size、截断页缓存并更新文件时间。
 // 名称：fuse_file_fallocate
 // 地址：0xc04e308c
 // 组件：Linux

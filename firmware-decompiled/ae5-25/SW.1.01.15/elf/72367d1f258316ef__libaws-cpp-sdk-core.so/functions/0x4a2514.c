@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：读取客户端实际 TLS 协议版本
 // 名称：s2n_connection_get_client_protocol_version
 // 地址：0x4a2514
 // 组件：libaws-cpp-sdk-core.so

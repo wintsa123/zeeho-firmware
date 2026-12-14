@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_phone_call_idle：通话空闲槽；清 this+0x23c=0 与 this[0x21f]=0 后经宿主 vtable+0x444 刷新界面。
 // 名称：slots_phone_call_idle
 // 地址：0x106adc
 // 组件：libdashclustoractivity.so

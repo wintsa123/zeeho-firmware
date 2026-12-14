@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：以移动方式写入结果并标记 future 完成，随后唤醒等待者并调度回调
 // 名称：aws_future_impl_set_result_by_move
 // 地址：0x45a900
 // 组件：libaws-cpp-sdk-core.so

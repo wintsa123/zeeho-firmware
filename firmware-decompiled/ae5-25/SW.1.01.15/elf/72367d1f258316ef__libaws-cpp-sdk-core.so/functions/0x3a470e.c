@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 600。
+// 功能：判定 HTTP 状态码是否可重试：仅 408、419、429、440、500、502、503、504、509、598、599 返回真，其余返回假。
 // 名称：IsRetryableHttpResponseCode
 // 地址：0x3a470e
 // 组件：libaws-cpp-sdk-core.so

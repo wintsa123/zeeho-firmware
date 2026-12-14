@@ -1,4 +1,4 @@
-// 功能：功能未能确认；StateInputMid DownOpt 中可见请求重绘。
+// 功能：StateInputMid::DownOpt：中间位输入状态的下键处理；取数字选择控件首项，将数字字段+0x54 加 9 后对 10 取模并重绘。
 // 名称：DownOpt
 // 地址：0xdca00
 // 组件：libdashclustoractivity.so

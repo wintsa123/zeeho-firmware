@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、cgroup_rm_cftypes_locked 的调用。
+// 功能：注销 cgroup 文件类型的外层入口：获取 cgroup_mutex 后调用 cgroup_rm_cftypes_locked，最后释放互斥锁。
 // 名称：cgroup_rm_cftypes
 // 地址：0xc0458568
 // 组件：Linux

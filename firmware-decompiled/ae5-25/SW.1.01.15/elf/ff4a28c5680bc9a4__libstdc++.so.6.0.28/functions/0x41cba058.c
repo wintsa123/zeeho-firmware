@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 _S_run：解析输入并执行相应处理流程；调用 block、std::__future_base::_State_baseV2::_Make_ready::_S_run、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_41cba0ce，根据条件分支处理，包含循环遍历。
 // 名称：_S_run
 // 地址：0x41cba058
 // 组件：libstdc++.so.6.0.28

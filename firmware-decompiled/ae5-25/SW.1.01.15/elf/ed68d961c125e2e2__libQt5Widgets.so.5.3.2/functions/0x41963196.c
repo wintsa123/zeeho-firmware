@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsLayoutItem::parentLayoutItem、QGraphicsLayoutItem::isLayout 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QGraphicsLayoutItem::parentLayoutItem、QGraphicsLayoutItem::isLayout、FUN_41963048、QGraphicsLayoutItem::setParentLayoutItem、QGraphicsLayoutItem::graphicsItem，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41963196
 // 地址：0x41963196
 // 组件：libQt5Widgets.so.5.3.2

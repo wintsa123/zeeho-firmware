@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_preload、HintPreloadData 的调用。
+// 功能：替换页缓存中的页：radix_tree_preload 预分配节点，锁两页后删除旧页并插入新页；若 a_ops->migratepage 失败则回滚并重新插入旧页。
 // 名称：replace_page_cache_page
 // 地址：0xc0462c50
 // 组件：Linux

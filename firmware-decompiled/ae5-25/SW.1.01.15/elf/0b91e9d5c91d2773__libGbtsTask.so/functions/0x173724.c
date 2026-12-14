@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x100 写入 param_1 偏移 8 处的操作。
+// 功能：实现 CsrBtAvrcpConfigRoleNoSupport：处理相关业务逻辑；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpConfigRoleNoSupport
 // 地址：0x173724
 // 组件：libGbtsTask.so

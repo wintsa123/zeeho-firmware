@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 png_start_read_image：初始化、分配或创建对象并建立所需关联；调用 FUN_00017596、FUN_00021c70，使用字符串 "png_start_read_image/png_read_update_info: du…"，根据条件分支处理，读写参数对象字段。
 // 名称：png_start_read_image
 // 地址：0x1a528
 // 组件：libpng16.so.16.2.0

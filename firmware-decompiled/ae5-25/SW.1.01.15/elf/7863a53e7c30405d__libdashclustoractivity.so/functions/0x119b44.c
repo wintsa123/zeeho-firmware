@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：FirstBaseWidget::IsRowHidden：把行是否隐藏的查询转发给内部 QTableView（this+0x74），Ghidra 将目标标为 LAB_000a2aac（未恢复符号的内联/外部调用）。
 // 名称：IsRowHidden
 // 地址：0x119b44
 // 组件：libdashclustoractivity.so

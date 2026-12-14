@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、LZCOUNT 的调用。
+// 功能：为 vmalloc 分配 vmap_area：校验 size/align，调用 alloc_vmap_area 在 vmap 空间选址，初始化 vm_struct 及 flags/node，返回 vm_struct 或 NULL。
 // 名称：__get_vm_area_node
 // 地址：0xc0483600
 // 组件：Linux

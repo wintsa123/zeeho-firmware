@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：另一 QList 指针元素私有节点析构：逆序删除节点中的 4 字节堆对象后释放 QList 数据块。
 // 名称：FUN_00121ca8
 // 地址：0x121ca8
 // 组件：libdashclustoractivity.so

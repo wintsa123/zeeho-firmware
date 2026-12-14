@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：AES-GCM AEAD 加解密：设置 TLS 1.2 AES-128-GCM 的 kTLS 加解密参数；先检查 param_1、param_2 是否为空；主要调用 block、FUN_004f4544、FUN_004f3c00；返回计算结果或状态码。
 // 名称：FUN_00500614
 // 地址：0x500614
 // 组件：libaws-cpp-sdk-core.so

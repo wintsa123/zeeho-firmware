@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettext、length_error::length_error 的调用。
+// 功能：实现 __throw_length_error：构造异常对象并抛出异常；调用 std::__throw_length_error、__cxa_allocate_exception、gettext、length_error::length_error、__cxa_throw，返回处理结果。
 // 名称：__throw_length_error
 // 地址：0x41c99b10
 // 组件：libstdc++.so.6.0.28

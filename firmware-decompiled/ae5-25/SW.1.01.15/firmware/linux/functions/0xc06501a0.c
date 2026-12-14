@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__memzero 的调用。
+// 功能：IPv4 链路失效处理（dst->ops->link_failure）：取出报文 IP 头，必要时用 __pskb_pull_tail 拉入线性区，清零 IP 选项结构并调用 __ip_options_compile 编译选项，再通过 __icmp_send 向源端发送 ICMP 主机/网络不可达，返回后由上层丢弃报文。
 // 名称：ipv4_link_failure
 // 地址：0xc06501a0
 // 组件：Linux

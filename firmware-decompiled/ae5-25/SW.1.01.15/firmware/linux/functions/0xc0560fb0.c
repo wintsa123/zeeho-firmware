@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_console_locked、warn_slowpath_null 的调用。
+// 功能：接管控制台：console_lock 下为 con_driver 创建设备节点、尝试模块引用并调用 do_bind_con_driver 绑定到当前/指定 VC。
 // 名称：do_take_over_console
 // 地址：0xc0560fb0
 // 组件：Linux

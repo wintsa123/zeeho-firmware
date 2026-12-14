@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QString::toStdString_abi_cxx11_ 的调用。
+// 功能：上传日志进度更新：把进度数值写入 persist.sys.feedback 属性，发出 sig_ReUploadSta 状态信号并记录日志。
 // 名称：uploadLogProgessUpdate
 // 地址：0x147e54
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、iswspace_l 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、iswspace_l、towupper_l、iswalpha_l、FUN_41da30b0，操作全局量 LAB_41dd18fa、LAB_41dd1ba6，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41dd18b4
 // 地址：0x41dd18b4
 // 组件：libc-2.30.so

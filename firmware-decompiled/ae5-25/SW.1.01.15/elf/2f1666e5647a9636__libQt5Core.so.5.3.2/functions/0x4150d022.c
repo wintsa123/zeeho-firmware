@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar2 >> 0x1f。
+// 功能：实现 operator<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_4150c89e，返回处理结果。
 // 名称：operator<
 // 地址：0x4150d022
 // 组件：libQt5Core.so.5.3.2

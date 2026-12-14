@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_IsBtControlLps、rtw_mi_get_assoc_if_num 的调用。
+// 功能：实现 LPS_Enter：处理相关业务逻辑；调用 rtw_btcoex_IsBtControlLps、rtw_mi_get_assoc_if_num、PS_RDY_CHECK、rtw_is_wmmps_mode、sprintf，使用字符串 "WMMPS_IDLE"，根据条件分支处理，读写参数对象字段。
 // 名称：LPS_Enter
 // 地址：0x434e4
 // 组件：8733bs.ko

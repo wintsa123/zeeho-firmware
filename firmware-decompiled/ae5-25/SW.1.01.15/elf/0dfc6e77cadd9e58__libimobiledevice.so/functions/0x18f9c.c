@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 buffer_read_from_filename、memcmp 的调用。
+// 功能：实现 plist_read_from_filename：查询、读取或获取所需数据；调用 buffer_read_from_filename、memcmp、plist_from_xml、plist_from_bin、free，使用字符串 "bplist00"，根据条件分支处理，返回处理结果。
 // 名称：plist_read_from_filename
 // 地址：0x18f9c
 // 组件：libimobiledevice.so

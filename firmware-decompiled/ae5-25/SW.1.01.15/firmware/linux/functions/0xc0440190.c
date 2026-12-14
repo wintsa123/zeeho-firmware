@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、irq_chip_pm_get 的调用。
+// 功能：启动阶段安装 per-CPU IRQ handler：获取芯片电源并调用 __setup_irq，失败时回滚
 // 名称：setup_percpu_irq
 // 地址：0xc0440190
 // 组件：Linux

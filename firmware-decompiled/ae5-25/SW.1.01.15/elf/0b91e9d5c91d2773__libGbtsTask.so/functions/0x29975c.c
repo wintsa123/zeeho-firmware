@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAmAudioPathAddSinkCfmSend、CsrAmGenerateAppConnId 的调用。
+// 功能：实现 CsrAmStreamTransCompleteCfm：处理相关业务逻辑；调用 CsrAmAudioPathAddSinkCfmSend、CsrAmGenerateAppConnId、CsrAmAudioPathConnectCfmSend、CsrAmRestoreSavedMessages、CsrAmFreeOperationMessage，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：CsrAmStreamTransCompleteCfm
 // 地址：0x29975c
 // 组件：libGbtsTask.so

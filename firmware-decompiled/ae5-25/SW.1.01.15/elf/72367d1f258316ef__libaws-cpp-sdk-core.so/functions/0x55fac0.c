@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：查询缓存条目数：断言缓存非空，调用虚函数表偏移0x14的 get_element_count 回调返回数量。
 // 名称：aws_cache_get_element_count
 // 地址：0x55fac0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arp_mc_map、dev_mc_del 的调用。
+// 功能：把IPv4组播地址从设备硬件多播过滤表删除：arp_mc_map映射MAC后dev_mc_del。
 // 名称：ip_mc_filter_del
 // 地址：0xc067bbbc
 // 组件：Linux

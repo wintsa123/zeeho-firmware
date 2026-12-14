@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar2 偏移 0x2440 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020828、FUN_00023d54、libraries、FUN_0002a4d0、FUN_0001f954，使用字符串 "%s: too many ignored libraries (max: %d) "，并访问全局量 DAT_00055380，根据条件分支处理。
 // 名称：FUN_0001fe38
 // 地址：0x1fe38
 // 组件：libubsan.so.1.0.0

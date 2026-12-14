@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shmem_parse_options、SBORROW4 的调用。
+// 功能：shmem 重新挂载：复制现有 sb_info，解析新选项并校验后写回。
 // 名称：shmem_remount_fs
 // 地址：0xc0470a98
 // 组件：Linux

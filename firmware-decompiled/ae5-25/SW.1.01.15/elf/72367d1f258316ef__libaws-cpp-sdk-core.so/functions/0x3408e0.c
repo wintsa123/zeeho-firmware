@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConvertTimestampToGmtStruct、strftime 的调用。
+// 功能：DateTime::ToGmtString()：把时间戳转换为 UTC tm，用 strftime 格式化到 100 字节缓冲并返回字符串。
 // 名称：ToGmtString[abi:cxx11]
 // 地址：0x3408e0
 // 组件：libaws-cpp-sdk-core.so

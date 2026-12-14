@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointer_to 的调用。
+// 功能：basic_string(StlAllocator<char>)::_M_local_data：调用 pointer_traits<char*>::pointer_to 对偏移 0xc 的本地 SSO 缓冲首元素取地址，返回其指针。
 // 名称：_M_local_data
 // 地址：0x353236
 // 组件：libaws-cpp-sdk-core.so

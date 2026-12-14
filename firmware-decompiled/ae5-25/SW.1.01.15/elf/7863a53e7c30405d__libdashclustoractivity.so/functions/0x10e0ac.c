@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 slot_delayCheckisLearn 中可见停止定时器。
+// 功能：BaseWidget::slot_delayCheckisLearn：延时检查轮胎学习状态；配置模式 2 时从 MCU 读取胎压故障弹窗字，用 byte0/byte1 的 bit4 分别更新前/后轮学习属性，任一返回变化即调用 reinitTire，并把合并 bit4 写入 this[0x138]，最后输日志并停止定时器。
 // 名称：slot_delayCheckisLearn
 // 地址：0x10e0ac
 // 组件：libdashclustoractivity.so

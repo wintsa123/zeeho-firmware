@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把传入字符串赋值保存为错误异常名字段（偏移 4）。
 // 名称：SetExceptionName
 // 地址：0x3b0a2a
 // 组件：libaws-cpp-sdk-core.so

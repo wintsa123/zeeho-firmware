@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS7_SIGNER_INFO_get0_algs、OBJ_obj2nid 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 PKCS7_SIGNER_INFO_get0_algs、OBJ_obj2nid、EVP_PKEY_id、OBJ_find_sigid_by_algs、OBJ_nid2obj，按多分支选择处理路径，返回处理结果。
 // 名称：FUN_002078cc
 // 地址：0x2078cc
 // 组件：libECSDK.so

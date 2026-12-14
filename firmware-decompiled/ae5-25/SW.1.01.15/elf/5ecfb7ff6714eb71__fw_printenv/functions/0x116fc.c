@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fwrite、FUN_00010ec4，使用字符串 "## Error: default environment not terminated "，并访问全局量 DAT_00024194，根据条件分支处理。
 // 名称：FUN_000116fc
 // 地址：0x116fc
 // 组件：fw_printenv

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate 的调用。
+// 功能：list<Array<uchar>>::_M_get_node：调用节点分配器 allocate 申请一个链表节点。
 // 名称：_M_get_node
 // 地址：0x34b2ea
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_get_i2c_bus、__regmap_init 的调用。
+// 功能：为非 devm 的 I2C regmap 选择总线回调并调用 __regmap_init 初始化。
 // 名称：__regmap_init_i2c
 // 地址：0xc05909ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rpc_thread_svc_max_pollfd、xprt_unregister 的调用。
+// 功能：实现 svc_getreq_poll：执行同步、等待或加解锁操作；调用 __rpc_thread_svc_max_pollfd、FUN_41e25938、xprt_unregister、svc_getreq_common，根据条件分支处理，包含循环遍历。
 // 名称：svc_getreq_poll
 // 地址：0x41e25f68
 // 组件：libc-2.30.so

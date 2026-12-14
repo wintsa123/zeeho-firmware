@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtSppAppHandleSppPrim 的调用。
+// 功能：实现 CsrBtSppAppHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrBtSppAppHandleSppPrim、CsrGeneralExceptionWithInfo、CsrSchedTaskQueueGet、CsrBtGapAppGetSelectedDeviceReq_struct，使用字符串 "Goc_BT_SPP_APP"，并访问全局量 LAB_00142ecc，根据条件分支处理。
 // 名称：CsrBtSppAppHandler
 // 地址：0x142ea0
 // 组件：libGbtsTask.so

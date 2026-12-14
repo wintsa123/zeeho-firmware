@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nlmsg_hdr、nlmsg_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 nlmsg_hdr、nlmsg_data、genlmsg_attrdata、genlmsg_attrlen、nla_parse，使用字符串 "NL80211_CMD_UNKNOWN"，并访问全局量 PTR_s_NL80211_CMD_UNSPEC_000a4a10，根据条件分支处理。
 // 名称：FUN_000542f8
 // 地址：0x542f8
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now 的调用。
+// 功能：将毫秒时长转换为纳秒时间片，加上 steady_clock 当前时间后调用条件等待辅助函数
 // 名称：FUN_0031ddce
 // 地址：0x31ddce
 // 组件：libaws-cpp-sdk-core.so

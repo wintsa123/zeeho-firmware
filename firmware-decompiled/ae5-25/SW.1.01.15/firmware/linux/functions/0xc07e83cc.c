@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mkdir、proc_mkdir_mode 的调用。
+// 功能：初始化 /proc/tty 目录：建立 tty/ldisc 与 tty/driver 两个子目录，并创建 /proc/tty/ldiscs、/proc/tty/drivers 文件展示线路规程与终端驱动列表。
 // 名称：proc_tty_init
 // 地址：0xc07e83cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_read、ERR_put_error 的调用。
+// 功能：实现 b2i_PublicKey_bio：处理相关业务逻辑；调用 block、BIO_read、ERR_put_error、CRYPTO_malloc、FUN_001286e8，使用字符串 "crypto/pem/pvkfmt.c"，并访问全局量 LAB_00128c8e，根据条件分支处理。
 // 名称：b2i_PublicKey_bio
 // 地址：0x12986c
 // 组件：libcrypto.so.1.1

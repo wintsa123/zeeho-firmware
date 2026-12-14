@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_get_ifaddr、ipv6_dev_get_saddr 的调用。
+// 功能：发送 NDP 邻居通告（NA）：构造 ICMPv6 NA 报文、填写目标地址与链路层地址选项，校验后发送。
 // 名称：ndisc_send_na
 // 地址：0xc06aac30
 // 组件：Linux

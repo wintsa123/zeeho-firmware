@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 VCD_Get_DiscType：查询、读取或获取所需数据；调用 spdiscplayer::DiscPlayer::VCD_Get_DiscType，操作全局量 LAB_00029700，返回处理结果。
 // 名称：VCD_Get_DiscType
 // 地址：0x375b8
 // 组件：libdiscplayer_service.so

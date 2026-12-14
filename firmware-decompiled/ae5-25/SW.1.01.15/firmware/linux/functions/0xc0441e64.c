@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的分配路径（irq_domain_alloc_descs），调用 __aeabi_uidivmod、__irq_alloc_descs。
+// 功能：在 domain 的 hwirq 区间内为中断分配 virq 描述符，处理范围与对齐限制
 // 名称：irq_domain_alloc_descs
 // 地址：0xc0441e64
 // 组件：Linux

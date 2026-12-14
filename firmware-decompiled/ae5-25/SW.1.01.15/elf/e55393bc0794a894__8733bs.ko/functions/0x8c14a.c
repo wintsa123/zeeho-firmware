@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 rtw_mp_dump：输出日志或调试信息；调用 CARRY4、arm_copy_from_user、strcmp、mac_reg_dump、bb_reg_dump，使用字符串 "all"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_mp_dump
 // 地址：0x8c14a
 // 组件：8733bs.ko

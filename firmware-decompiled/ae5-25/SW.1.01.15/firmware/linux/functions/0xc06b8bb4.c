@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、software_udf 的调用。
+// 功能：把收到的ICMPv6错误放入套接字错误队列：克隆skb补充错误头信息，设置错误码与信息类型后sock_queue_err_skb入队。
 // 名称：ipv6_icmp_error
 // 地址：0xc06b8bb4
 // 组件：Linux

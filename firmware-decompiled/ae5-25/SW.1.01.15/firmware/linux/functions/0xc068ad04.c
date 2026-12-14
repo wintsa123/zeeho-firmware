@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、HintPreloadData 的调用。
+// 功能：将旧策略的排队报文迁移到新策略：搬运 skb 队列并重启队列超时定时器。
 // 名称：xfrm_policy_requeue
 // 地址：0xc068ad04
 // 组件：Linux

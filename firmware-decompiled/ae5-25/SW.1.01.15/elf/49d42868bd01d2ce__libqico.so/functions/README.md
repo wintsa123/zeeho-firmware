@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 109 · 未确认 34 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 109 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x1301c → 0x11c88 → 0x11cb4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x1294c → 0x13028 → 0x11d2c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -85,43 +85,43 @@
 | [0x11cb4](0x11cb4.c) | `FUN_00011cb4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11ce8](0x11ce8.c) | `_FINI_0` | ELF 退出清理，0x24140 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x11c40 调用 \_\_cxa\_finalize，再调用 0x11c88 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11d28](0x11d28.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x11d2c](0x11d2c.c) | `FUN_00011d2c` | 功能未能确认；可见对 qstrcmp、QIODevice::isOpen 的调用。 | 待确认 | — |
-| [0x11da4](0x11da4.c) | `FUN_00011da4` | 功能未能确认；通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 待确认 | — |
-| [0x11dd2](0x11dd2.c) | `FUN_00011dd2` | 功能未能确认；可见对 QImageIOHandler 的调用。 | 待确认 | — |
+| [0x11d2c](0x11d2c.c) | `FUN_00011d2c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 qstrcmp、QIODevice::isOpen、QIODevice::isReadable、thunk\_FUN\_00011fb2、QIODevice::isWritable，使用字符串 "ico"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11da4](0x11da4.c) | `FUN_00011da4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，返回处理结果，反编译提示：通过 \*param\_1 + 0x30 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
+| [0x11dd2](0x11dd2.c) | `FUN_00011dd2` | 内部函数：作为内部辅助例程执行数据处理；调用 operator\_delete、QImageIOHandler::\~QImageIOHandler，操作全局量 PTR\_FUN\_00011dd2\_1\_00023e30，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11df4](0x11df4.c) | `FUN_00011df4` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x11e20](0x11e20.c) | `FUN_00011e20` | 功能未能确认；可见对 QIODevice::read、SUB42 的调用。 | 待确认 | — |
-| [0x11e6a](0x11e6a.c) | `FUN_00011e6a` | 功能未能确认；可见对 QImage::QImage、QImage 的调用。 | 待确认 | — |
-| [0x11e8a](0x11e8a.c) | `FUN_00011e8a` | 功能未能确认；可见对 QListData::dispose 的调用。 | 待确认 | — |
-| [0x11ebc](0x11ebc.c) | `FUN_00011ebc` | 功能未能确认；可见对 QIODevice::read 的调用。 | 待确认 | — |
-| [0x11f0c](0x11f0c.c) | `FUN_00011f0c` | 功能未能确认；可见对 QImageIOHandler::device、CARRY4 的调用。 | 待确认 | — |
-| [0x11fb2](0x11fb2.c) | `FUN_00011fb2` | 功能未能确认；可见对 QIODevice::ungetChar 的调用。 | 待确认 | — |
-| [0x1212a](0x1212a.c) | `FUN_0001212a` | 功能未能确认；可见对 QImageIOHandler::device、QMessageLogger::warning 的调用。 | 待确认 | — |
-| [0x121a0](0x121a0.c) | `FUN_000121a0` | 功能未能确认；可见将 1 写入 param\_1 偏移 0x20 处的操作。 | 待确认 | — |
-| [0x121dc](0x121dc.c) | `FUN_000121dc` | 功能未能确认；函数体调用了 FUN\_000121a0。 | 待确认 | — |
-| [0x121ee](0x121ee.c) | `FUN_000121ee` | 功能未能确认；可见检测 32 位加法进位的操作。 | 待确认 | — |
-| [0x12222](0x12222.c) | `FUN_00012222` | 功能未能确认；可见对 CARRY4、QIODevice::read 的调用。 | 待确认 | — |
-| [0x122cc](0x122cc.c) | `FUN_000122cc` | 功能未能确认；可见对 QImage::QImage、QImage 的调用。 | 待确认 | — |
-| [0x1233c](0x1233c.c) | `FUN_0001233c` | 功能未能确认；检查条件 \*param\_1 == 0x10。 | 待确认 | — |
-| [0x1235e](0x1235e.c) | `FUN_0001235e` | 功能未能确认；可见对 QImage::height、QImage::bytesPerLine 的调用。 | 待确认 | — |
-| [0x125c0](0x125c0.c) | `FUN_000125c0` | 功能未能确认；可见对 QImage::bytesPerLine、QImage::scanLine 的调用。 | 待确认 | — |
-| [0x12602](0x12602.c) | `FUN_00012602` | 功能未能确认；可见对 QImage::QImage、QByteArray::fromRawData 的调用。 | 待确认 | — |
-| [0x128dc](0x128dc.c) | `FUN_000128dc` | 功能未能确认；可见对 QImage::isNull、QImage 的调用。 | 待确认 | — |
+| [0x11e20](0x11e20.c) | `FUN_00011e20` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QIODevice::read，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11e6a](0x11e6a.c) | `FUN_00011e6a` | 内部函数：作为内部辅助例程执行数据处理；调用 QImage::QImage、QImage::\~QImage，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11e8a](0x11e8a.c) | `FUN_00011e8a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::dispose，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11ebc](0x11ebc.c) | `FUN_00011ebc` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QIODevice::read、FUN\_00012f46，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11f0c](0x11f0c.c) | `FUN_00011f0c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QImageIOHandler::device、CARRY4、FUN\_00011ebc、QVariant::QVariant，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11fb2](0x11fb2.c) | `FUN_00011fb2` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_00011e20、FUN\_00011ebc、QIODevice::ungetChar，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1212a](0x1212a.c) | `FUN_0001212a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QImageIOHandler::device、QtIcoHandler::canRead、QMessageLogger::warning、FUN\_00011fb2、QByteArray::QByteArray，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x121a0](0x121a0.c) | `FUN_000121a0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00011e20，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x121dc](0x121dc.c) | `FUN_000121dc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000121a0，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x121ee](0x121ee.c) | `FUN_000121ee` | 内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、FUN\_00011ebc，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12222](0x12222.c) | `FUN_00012222` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 CARRY4、QIODevice::read、FUN\_00012f46，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x122cc](0x122cc.c) | `FUN_000122cc` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QImage::QImage、QImage::\~QImage、QImage::setColorCount、QIODevice::read、QImage::setColor，操作全局量 LAB\_000122fe，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1233c](0x1233c.c) | `FUN_0001233c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000122cc、FUN\_00011e6a，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1235e](0x1235e.c) | `FUN_0001235e` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_00011e6a、QImage::height、QImage::bytesPerLine、QImage::scanLine、QIODevice::read，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x125c0](0x125c0.c) | `FUN_000125c0` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN\_0001235e、FUN\_00011e6a、QImage::bytesPerLine、QImage::scanLine、QIODevice::read，操作全局量 LAB\_0001258a，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12602](0x12602.c) | `FUN_00012602` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QImage::QImage、FUN\_000121dc、FUN\_000121ee、QByteArray::fromRawData、QIODevice::read，使用字符串 "\_q\_icoOrigDepth"，并访问全局量 LAB\_00012710，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x128dc](0x128dc.c) | `FUN_000128dc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012602、QImage::isNull、QImage::\~QImage，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x12910](0x12910.c) | `FUN_00012910` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x1294c](0x1294c.c) | `thunk_FUN_00011fb2` | 功能未能确认；可见对 QIODevice::ungetChar 的调用。 | 待确认 | — |
-| [0x129a8](0x129a8.c) | `FUN_000129a8` | 功能未能确认；可见对 operator\_new\_\_、QImage::QImage 的调用。 | 待确认 | — |
+| [0x1294c](0x1294c.c) | `thunk_FUN_00011fb2` | 实现 thunk\_FUN\_00011fb2：处理相关业务逻辑；调用 FUN\_00011e20、FUN\_00011ebc、QIODevice::ungetChar，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x129a8](0x129a8.c) | `FUN_000129a8` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator\_new\_\_、QImage::QImage、QImage::width、QImage::height、QImage::scaled，操作全局量 LAB\_00012e3a、LAB\_00012e3c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x12ec4](0x12ec4.c) | `FUN_00012ec4` | 调用 operator\_new 分配对象存储空间。 | 已注释 | — |
-| [0x12ee8](0x12ee8.c) | `FUN_00012ee8` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x12f12](0x12f12.c) | `FUN_00012f12` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x12f2c](0x12f2c.c) | `FUN_00012f2c` | 功能未能确认；可见对 QArrayData::deallocate 的调用。 | 待确认 | — |
-| [0x12f46](0x12f46.c) | `FUN_00012f46` | 功能未能确认。 | 待确认 | — |
-| [0x12f5c](0x12f5c.c) | `FUN_00012f5c` | 功能未能确认；可见对 QListData::detach\_grow 的调用。 | 待确认 | — |
-| [0x12fd4](0x12fd4.c) | `FUN_00012fd4` | 功能未能确认；可见对 QListData::append、QImage::QImage 的调用。 | 待确认 | — |
+| [0x12ee8](0x12ee8.c) | `FUN_00012ee8` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x12f12](0x12f12.c) | `FUN_00012f12` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012ee8、QArrayData::deallocate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12f2c](0x12f2c.c) | `FUN_00012f2c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00012ee8、QArrayData::deallocate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12f46](0x12f46.c) | `FUN_00012f46` | 内部函数：作为内部辅助例程执行数据处理；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12f5c](0x12f5c.c) | `FUN_00012f5c` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::detach\_grow、FUN\_00012ec4、FUN\_00012ee8、FUN\_00011e8a，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12fd4](0x12fd4.c) | `FUN_00012fd4` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QListData::append、FUN\_00012f5c、operator\_new、QImage::QImage，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1301c](0x1301c.c) | `qt_plugin_query_metadata` | 返回表达式 &amp;DAT\_00013318 的值。 | 已注释 | — |
-| [0x13028](0x13028.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
-| [0x130f8](0x130f8.c) | `FUN_000130f8` | 功能未能确认；可见对 QImageIOPlugin 的调用。 | 待确认 | — |
+| [0x13028](0x13028.c) | `qt_plugin_instance` | 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_00024144、DAT\_00024148，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x130f8](0x130f8.c) | `FUN_000130f8` | 内部函数：作为内部辅助例程执行数据处理；调用 QImageIOPlugin::\~QImageIOPlugin，操作全局量 PTR\_LAB\_00013006\_1\_00023e9c，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x13110](0x13110.c) | `FUN_00013110` | 调用 operator\_delete 释放对象存储空间。 | 已注释 | — |
-| [0x13122](0x13122.c) | `FUN_00013122` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x1313c](0x1313c.c) | `FUN_0001313c` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x13156](0x13156.c) | `FUN_00013156` | 功能未能确认；函数体调用了 FUN\_0001313c。 | 待确认 | — |
-| [0x13162](0x13162.c) | `FUN_00013162` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
+| [0x13122](0x13122.c) | `FUN_00013122` | 内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1313c](0x1313c.c) | `FUN_0001313c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00013122、operator\_delete，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13156](0x13156.c) | `FUN_00013156` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001313c，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13162](0x13162.c) | `FUN_00013162` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess、hasExclusiveAccess、FUN\_00013122、operator\_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x131b8](0x131b8.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

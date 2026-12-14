@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_copy<std::__cxx11::string_const*,std::__cxx11::string*>：清理、释放相关资源或注销对象；调用 __uninit_copy<std::__cxx11::string const*, std::__cxx11::string*>、__addressof<std::__cxx11::string>、_Construct<std::__cxx11::string,std::__cxx11::string_const&>，包含循环遍历。
 // 名称：__uninit_copy<std::__cxx11::string_const*,std::__cxx11::string*>
 // 地址：0x2f6b10
 // 组件：libaws-cpp-sdk-s3.so

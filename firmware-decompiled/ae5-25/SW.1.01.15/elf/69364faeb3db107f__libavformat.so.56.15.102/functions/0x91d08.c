@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ffurl_read_complete、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、ffurl_read_complete、av_log、FUN_00090ad0、strcmp，使用字符串 "Message too long "，并访问全局量 LAB_00091db2，根据条件分支处理。
 // 名称：FUN_00091d08
 // 地址：0x91d08
 // 组件：libavformat.so.56.15.102

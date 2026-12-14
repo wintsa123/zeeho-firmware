@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_create、device_create 的调用。
+// 功能：创建设备类 apple 和名为 mfi_iap_unkown 的字符设备节点，并保存设备类指针供后续销毁使用。
 // 名称：iap_ean_dev_create
 // 地址：0xc05e2c44
 // 组件：Linux

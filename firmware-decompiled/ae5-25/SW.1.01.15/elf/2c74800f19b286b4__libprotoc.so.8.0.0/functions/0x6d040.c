@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PrintEnum、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 PrintTopLevelEnums：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintTopLevelEnums、PrintEnum、ModuleLevelDescriptorName<google::protobuf::EnumDescriptor>、google::protobuf::io::Printer::Print、EnumTypeWrapper，使用字符串 "descriptor_name"，并访问全局量 LA…
 // 名称：PrintTopLevelEnums
 // 地址：0x6d040
 // 组件：libprotoc.so.8.0.0

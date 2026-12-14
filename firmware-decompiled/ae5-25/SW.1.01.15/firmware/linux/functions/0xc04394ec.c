@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next、rb_erase 的调用。
+// 功能：从 dl_rq 红黑树删除 DL 实体：释放调度实体占用的树节点并递减 dl_nr_running 与 rq->nr_running；若计数或队列状态不一致则触发 kernel/sched/deadline.c 告警。
 // 名称：__dequeue_dl_entity
 // 地址：0xc04394ec
 // 组件：Linux

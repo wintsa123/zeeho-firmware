@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 coprocessor_movefromRt、FUN_41e26000、FUN_41e1f4b0、FUN_41e254c4、free，操作全局量 DAT_41e641c4，根据条件分支处理。
 // 名称：FUN_41e258bc
 // 地址：0x41e258bc
 // 组件：libc-2.30.so

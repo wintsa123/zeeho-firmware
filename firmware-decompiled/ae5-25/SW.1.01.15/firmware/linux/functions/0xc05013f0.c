@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strndup_user、join_session_keyring 的调用。
+// 功能：KEYCTL_JOIN_SESSION_KEYRING 实现：用 strndup_user 拷贝用户提供的会话 keyring 名称（长度上限 4096），调用 join_session_keyring 获取序列号后 kfree 释放名称。
 // 名称：keyctl_join_session_keyring
 // 地址：0xc05013f0
 // 组件：Linux

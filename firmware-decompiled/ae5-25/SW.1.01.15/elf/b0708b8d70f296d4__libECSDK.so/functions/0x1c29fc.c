@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_mul_normal、bn_cmp_part_words 的调用。
+// 功能：实现 bn_mul_part_recursive：处理相关业务逻辑；调用 bn_mul_normal、bn_cmp_part_words、bn_sub_part_words、bn_mul_comba8、bn_mul_recursive，操作全局量 LAB_001c2b64，按多分支选择处理路径，包含循环遍历。
 // 名称：bn_mul_part_recursive
 // 地址：0x1c29fc
 // 组件：libECSDK.so

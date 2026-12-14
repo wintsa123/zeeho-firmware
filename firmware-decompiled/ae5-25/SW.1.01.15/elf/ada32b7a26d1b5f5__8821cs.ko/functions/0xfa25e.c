@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_store_tx_power_by_rate、printk 的调用。
+// 功能：实现 odm_config_bb_phy_reg_pg_8821c：处理相关业务逻辑；调用 phy_store_tx_power_by_rate、printk，使用字符串 "%s%sRTW: [PHYDM] ===> odm_config_bb_with_head…"，根据条件分支处理。
 // 名称：odm_config_bb_phy_reg_pg_8821c
 // 地址：0xfa25e
 // 组件：8821cs.ko

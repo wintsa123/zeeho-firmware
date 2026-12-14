@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的获取路径（devm_get_gpiod_from_child），调用 devres_alloc_node、fwnode_get_named_gpiod、devres_add。
+// 功能：从固件节点获取 GPIO 描述符（设备托管）：分配 devres 记录后，按 "gpios"、"gpio" 两个属性名（可带 con_id 前缀，用 snprintf 拼成 "con_id-gpios" 形式）调用 fwnode_get_named_gpiod 查找；找到有效描述符则保存并 devres_add，两个属性都不存在返回 -ENOENT，其他错误释放记录并返回错误码，分配失败返回 -ENOMEM。
 // 名称：devm_get_gpiod_from_child
 // 地址：0xc0545848
 // 组件：Linux

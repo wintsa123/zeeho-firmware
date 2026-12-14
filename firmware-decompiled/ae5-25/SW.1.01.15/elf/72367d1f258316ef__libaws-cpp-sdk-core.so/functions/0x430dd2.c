@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_input_stream_acquire 的调用。
+// 功能：创建 H1 chunk 编码对象：按尾随扩展计算头部缓冲大小，通过 mem_acquire_many 一次分配 0x30 字节对象和数据缓冲，acquire 数据输入流并复制大小、完成回调，初始化缓冲后序列化 chunk 头
 // 名称：aws_h1_chunk_new
 // 地址：0x430dd2
 // 组件：libaws-cpp-sdk-core.so

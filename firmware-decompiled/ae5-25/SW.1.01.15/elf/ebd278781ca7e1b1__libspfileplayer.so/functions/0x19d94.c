@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPFilePlayerImpl::prepareFPCallbackThread、SPFilePlayerImpl::SPFilePlayerImpl 的调用。
+// 功能：实现 GetInstance：查询、读取或获取所需数据；调用 spfileplayer::SPFilePlayer::GetInstance、SPFilePlayerImpl::prepareFPCallbackThread、operator_new、SPFilePlayerImpl::SPFilePlayerImpl、__android_log_print，使用字符串 "FilePlayerClient"，根据条件分支处理，返回处理结果。
 // 名称：GetInstance
 // 地址：0x19d94
 // 组件：libspfileplayer.so

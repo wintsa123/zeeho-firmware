@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strpbrk、strtoul 的调用。
+// 功能：实现 _nss_files_parse_etherent：解析输入并执行相应处理流程；调用 strpbrk、strtoul、__ctype_b_loc，使用字符串 "# "，根据条件分支处理，包含循环遍历。
 // 名称：_nss_files_parse_etherent
 // 地址：0x13e50
 // 组件：libnss_files-2.30.so

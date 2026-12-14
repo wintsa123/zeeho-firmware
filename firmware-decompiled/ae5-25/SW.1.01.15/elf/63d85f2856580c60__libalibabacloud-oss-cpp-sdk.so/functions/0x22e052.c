@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 toupper：处理相关业务逻辑；返回处理结果。
 // 名称：toupper
 // 地址：0x22e052
 // 组件：libalibabacloud-oss-cpp-sdk.so

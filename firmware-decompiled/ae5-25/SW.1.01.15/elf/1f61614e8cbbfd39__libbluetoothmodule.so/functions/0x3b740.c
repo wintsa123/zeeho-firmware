@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：读取 HID 协议连接状态并交给 BtConnStateSwitchToAP 归一化。
 // 名称：BTIMPL_GetHidConnectionState
 // 地址：0x3b740
 // 组件：libbluetoothmodule.so

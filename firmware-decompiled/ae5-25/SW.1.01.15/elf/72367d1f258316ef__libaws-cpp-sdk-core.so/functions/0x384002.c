@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string 的调用。
+// 功能：销毁 BuiltInParameters 查询中传入的临时 EndpointParameter 对象并返回其地址，完成资源清理。
 // 名称：FUN_00384002
 // 地址：0x384002
 // 组件：libaws-cpp-sdk-core.so

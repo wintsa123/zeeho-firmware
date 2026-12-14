@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<QPointF>::detach_helper_grow(int,int)：QList<QPointF> 的扩容分离辅助；QListData::detach_grow 后用 node_copy 分两段搬移 POD 元素指针，旧数据引用计数归零时经 FUN_000e0b12 释放，返回插入位置指针。
 // 名称：detach_helper_grow
 // 地址：0xe2d26
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、TestSuite::UnshuffleTests 的调用。
+// 功能：恢复所有 TestSuite 到注册顺序并取消内部测试顺序的随机化。
 // 名称：UnshuffleTests
 // 地址：0xb61b6
 // 组件：libtesting-resources.so

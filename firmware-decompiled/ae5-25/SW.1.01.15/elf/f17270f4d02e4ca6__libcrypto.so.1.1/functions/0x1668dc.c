@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、OPENSSL_sk_set_cmp_func 的调用。
+// 功能：实现 X509v3_addr_canonize：处理相关业务逻辑；调用 OPENSSL_sk_num、OPENSSL_sk_set_cmp_func、OPENSSL_sk_sort、X509v3_addr_is_canonical、OPENSSL_sk_value，操作全局量 LAB_00164c94_1、LAB_00166bc2，根据条件分支处理，包含循环遍历。
 // 名称：X509v3_addr_canonize
 // 地址：0x1668dc
 // 组件：libcrypto.so.1.1

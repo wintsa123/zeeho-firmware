@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_close_device、cancel_work_sync 的调用。
+// 功能：断开 sysrq 输入处理句柄：关闭 input 设备，取消 work 与 timer，注销 input handle，最后释放结构
 // 名称：sysrq_disconnect
 // 地址：0xc0559adc
 // 组件：Linux

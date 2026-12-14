@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_unregister_device、kfree 的调用。
+// 功能：断开 HID 输入设备：摘除并注销所有 input_dev、释放 hidinput 结构，并取消 LED 工作队列。
 // 名称：hidinput_disconnect
 // 地址：0xc06074e4
 // 组件：Linux

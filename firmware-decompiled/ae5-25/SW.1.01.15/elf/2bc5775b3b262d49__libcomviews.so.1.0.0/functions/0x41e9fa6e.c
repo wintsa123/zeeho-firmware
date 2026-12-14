@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString 的调用。
+// 功能：QSharedPointer<SetupDeviceInfo> 自定义删除器：析构内嵌 QString 并释放设备信息对象。
 // 名称：deleter
 // 地址：0x41e9fa6e
 // 组件：libcomviews.so.1.0.0

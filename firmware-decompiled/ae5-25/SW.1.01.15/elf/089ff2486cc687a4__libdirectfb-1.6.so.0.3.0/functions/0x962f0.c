@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Core_PushIdentity、dfb_surface_lock_buffer2 的调用。
+// 功能：实现 gAcquire：查询、读取或获取所需数据；调用 FUN_0008ec0c、Core_PushIdentity、dfb_surface_lock_buffer2、FUN_0008ed74、FUN_00095d98，使用字符串 "DirectFB/Genefx: Could not lock source! "，并访问全局量 LAB_00096396，根据条件分支处理。
 // 名称：gAcquire
 // 地址：0x962f0
 // 组件：libdirectfb-1.6.so.0.3.0

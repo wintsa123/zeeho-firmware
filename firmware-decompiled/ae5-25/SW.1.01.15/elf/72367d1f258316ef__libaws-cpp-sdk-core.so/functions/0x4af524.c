@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_connection_is_quic_enabled、__tls_get_addr 的调用。
+// 功能：握手 I/O 循环：读取输入并按状态分派握手、应用数据与告警记录
 // 名称：FUN_004af524
 // 地址：0x4af524
 // 组件：libaws-cpp-sdk-core.so

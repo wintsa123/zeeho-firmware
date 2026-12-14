@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、sp_vendor_data_init 的调用。
+// 功能：实现 vendor_data_write：设置、写入或发送数据；调用 __android_log_print、sp_vendor_data_init、malloc、memcpy、vendor_data_insert_crc，使用字符串 "VENDORDATA"，并访问全局量 LAB_000136ea，根据条件分支处理。
 // 名称：vendor_data_write
 // 地址：0x13538
 // 组件：libspvendordata.so

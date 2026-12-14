@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_reset 的调用。
+// 功能：s2nCBC 密码 AES 初始化；入参 param_1，主要调用 EVP_CIPHER_CTX_reset，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00541324
 // 地址：0x541324
 // 组件：libaws-cpp-sdk-core.so

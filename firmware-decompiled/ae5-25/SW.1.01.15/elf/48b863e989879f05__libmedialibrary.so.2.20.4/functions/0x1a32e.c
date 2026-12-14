@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<int const, media_library::MediaItemImpl*> >、operator_new、std::_Rb_tree_decrement、operator_delete、std::_Rb_tree_insert_and_rebalance，操作全局量 LAB_00…
 // 名称：_M_emplace_unique<std::pair<int_const,media_library::MediaItemImpl*>>
 // 地址：0x1a32e
 // 组件：libmedialibrary.so.2.20.4

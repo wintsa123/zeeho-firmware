@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 opus_packet_get_nb_frames、opus_packet_get_samples_per_frame 的调用。
+// 功能：实现 opus_packet_get_nb_samples：查询、读取或获取所需数据；调用 opus_packet_get_nb_frames、opus_packet_get_samples_per_frame，根据条件分支处理，返回处理结果。
 // 名称：opus_packet_get_nb_samples
 // 地址：0x3178c
 // 组件：libopus.so.0.5.3

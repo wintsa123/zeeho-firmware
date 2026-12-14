@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、page_mapping 的调用。
+// 功能：页 IO 完成后的处理：按 uptodate 结果置 PG_uptodate 或给 mapping 记录 AS_EIO/AS_ENOSPC，结束 writeback 并释放/唤醒等待页的进程。
 // 名称：page_endio
 // 地址：0xc04626dc
 // 组件：Linux

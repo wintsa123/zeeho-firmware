@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 4 处的操作。
+// 功能：为 6to4/ISATAP 生成 EUI-64 接口标识：检查地址非私有/环回，构造带 0xfe5e 前缀的接口 ID。
 // 名称：__ipv6_isatap_ifid
 // 地址：0xc069cac0
 // 组件：Linux

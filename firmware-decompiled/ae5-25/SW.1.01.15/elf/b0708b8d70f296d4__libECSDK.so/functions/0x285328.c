@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ostream::put 的调用。
+// 功能：实现 ends<char,std::char_traits<char>>：处理相关业务逻辑；调用 std::ends<char, std::char_traits<char> >、std::ends<char,std::char_traits<char>>、ostream::put，返回处理结果。
 // 名称：ends<char,std::char_traits<char>>
 // 地址：0x285328
 // 组件：libECSDK.so

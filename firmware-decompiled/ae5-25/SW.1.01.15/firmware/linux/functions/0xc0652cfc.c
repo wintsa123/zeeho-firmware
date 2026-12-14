@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、hasExclusiveAccess 的调用。
+// 功能：inet_peer 获取外层包装：根据地址与创建标志查找或新建 peer，处理每 CPU 缓存与全局配额，返回前确保引用计数有效。
 // 名称：inet_getpeer
 // 地址：0xc0652cfc
 // 组件：Linux

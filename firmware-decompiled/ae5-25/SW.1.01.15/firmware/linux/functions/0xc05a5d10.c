@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、kstrtoul_from_user 的调用。
+// 功能：/proc/scsi/sg/allow_dio 写处理：需 CAP_SYS_ADMIN，解析 0/1 设置 sg 全局直接 IO 允许标志。
 // 名称：sg_proc_write_adio
 // 地址：0xc05a5d10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、CRYPTO_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0003f160、CRYPTO_zalloc、FUN_00042048、FUN_0003c198、FUN_0003f114，使用字符串 "ssl/statem/extensions.c"，并访问全局量 LAB_0003c4c4，根据条件分支处理。
 // 名称：FUN_0003c240
 // 地址：0x3c240
 // 组件：libssl.so.1.1

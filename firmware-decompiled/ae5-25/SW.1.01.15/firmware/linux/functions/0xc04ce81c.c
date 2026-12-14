@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_unbreak_active_protection、kernfs_put 的调用。
+// 功能：sysfs 恢复活动保护并释放引用：从 kernfs_node 的父目录 priv 取 kobject 指针，调用 kernfs_unbreak_active_protection 恢复活动引用保护，随后 kernfs_put 释放节点引用并 kobject_put 释放 kobject；与 sysfs_break_active_protection 配对。
 // 名称：sysfs_unbreak_active_protection
 // 地址：0xc04ce81c
 // 组件：Linux

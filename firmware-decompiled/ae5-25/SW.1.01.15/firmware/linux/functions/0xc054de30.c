@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的准备路径（clk_prepare_unlock），调用 warn_slowpath_null、mutex_unlock。
+// 功能：释放时钟 prepare 锁：核对当前持锁任务与全局记录一致，检测锁计数为 0 的不平衡解锁并告警（clk.c 0x6c/0x6d），递减递归计数，减到 0 时清空持锁任务并调用 mutex_unlock(&DAT_c081d5dc) 释放互斥量。
 // 名称：clk_prepare_unlock
 // 地址：0xc054de30
 // 组件：Linux

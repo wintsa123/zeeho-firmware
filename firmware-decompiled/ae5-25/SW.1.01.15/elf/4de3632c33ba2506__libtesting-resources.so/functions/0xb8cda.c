@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b8f78。
+// 功能：在 std::string 区间内逐字符扫描查找目标字符的核心循环。
 // 名称：FUN_000b8cda
 // 地址：0xb8cda
 // 组件：libtesting-resources.so

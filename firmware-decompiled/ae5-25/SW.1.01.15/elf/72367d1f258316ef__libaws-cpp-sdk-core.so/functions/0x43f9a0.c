@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_fatal_assert 的调用。
+// 功能：创建 GOAWAY 帧：检查调试数据长度不超帧上限（超限则丢弃调试数据并告警），写入最后流 ID、错误码和可选调试数据
 // 名称：aws_h2_frame_new_goaway
 // 地址：0x43f9a0
 // 组件：libaws-cpp-sdk-core.so

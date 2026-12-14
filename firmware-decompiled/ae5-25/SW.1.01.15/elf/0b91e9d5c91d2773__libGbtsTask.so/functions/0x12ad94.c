@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrSchedTimerCancel 的调用。
+// 功能：实现 hfp_send_clcc：设置、写入或发送数据；调用 __stack_chk_fail、ap_is_log_enable、get_log_level、__android_log_print、CsrSchedTimerCancel，使用字符串 "hf err connection:%d"，并访问全局量 LAB_0012ae6e，根据条件分支处理。
 // 名称：hfp_send_clcc
 // 地址：0x12ad94
 // 组件：libGbtsTask.so

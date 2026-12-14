@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xstat、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0001ed78、free、__xstat、__errno_location、pthread_mutex_lock，使用字符串 "%s::%s():"，并访问全局量 DAT_000e34b4，根据条件分支处理。
 // 名称：FUN_00017ff4
 // 地址：0x17ff4
 // 组件：adbd

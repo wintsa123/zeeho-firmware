@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：判断请求是否携带非空 AWS SessionToken
 // 名称：HasAwsSessionToken
 // 地址：0x336e84
 // 组件：libaws-cpp-sdk-core.so

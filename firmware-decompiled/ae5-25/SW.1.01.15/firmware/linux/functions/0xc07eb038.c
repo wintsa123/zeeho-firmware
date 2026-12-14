@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、gckPLATFORM_QueryOperations 的调用。
+// 功能：初始化厂商 galcore GPU：清零平台信息并调用 gckPLATFORM_QueryOperations 获取操作表，依次调用可选查询/启动回调，按需创建并添加 galcore 平台设备，最后注册平台驱动，失败时回滚设备。
 // 名称：gpu_init
 // 地址：0xc07eb038
 // 组件：Linux

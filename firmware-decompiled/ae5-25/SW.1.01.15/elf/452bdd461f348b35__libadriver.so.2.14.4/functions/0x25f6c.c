@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioAutoDump::resume、audioPrint 的调用。
+// 功能：实现 dumpDataStart：初始化、分配或创建对象并建立所需关联；调用 SpRiscFifo::dumpDataStart、AudioAutoDump::resume、audioPrint，使用字符串 "<1>[%s %s %s %d] INF:"，返回处理结果。
 // 名称：dumpDataStart
 // 地址：0x25f6c
 // 组件：libadriver.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、l2cap_disconnect 的调用。
+// 功能：断开指定 A2DP/AVDTP 连接：按流端点匹配后调用 l2cap_disconnect 释放信令信道。
 // 名称：lib_avdtp_disconnect
 // 地址：0x67b4c
 // 组件：libbt-ipc.so

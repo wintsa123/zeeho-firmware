@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_p2p_ie、printk 的调用。
+// 功能：实现 dump_p2p_ie：输出日志或调试信息；调用 rtw_get_p2p_ie、printk、seq_printf，使用字符串 "(exceed ie_len)"，根据条件分支处理，包含循环遍历。
 // 名称：dump_p2p_ie
 // 地址：0x255f8
 // 组件：8821cs.ko

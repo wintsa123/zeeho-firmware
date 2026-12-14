@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 MergeFrom：复制、移动或整理数据；调用 google::protobuf::compiler::CodeGeneratorRequest::MergeFrom、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage、google::protobuf::internal::RepeatedPtrFieldBase::Reserve、google::p…
 // 名称：MergeFrom
 // 地址：0x3e4f8
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 DM_HCI_WRITE_EXTENDED_INQUIRY_RESPONSE_DATA_REQ_TSerFree：设置、写入或发送数据；调用 FUN_00215d94、__stack_chk_fail、CsrPmemFree，根据条件分支处理，读写参数对象字段。
 // 名称：DM_HCI_WRITE_EXTENDED_INQUIRY_RESPONSE_DATA_REQ_TSerFree
 // 地址：0x21914c
 // 组件：libGbtsTask.so

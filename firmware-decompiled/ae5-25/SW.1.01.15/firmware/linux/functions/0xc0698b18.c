@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、__dev_get_by_index 的调用。
+// 功能：关闭套接字时清理其加入的全部任播成员：持 RTNL 逐项减少设备引用。
 // 名称：ipv6_sock_ac_close
 // 地址：0xc0698b18
 // 组件：Linux

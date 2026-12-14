@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainter::setRenderHint、QPainter::drawPixmap 的调用。
+// 功能：实现 paint：处理相关业务逻辑；调用 QGraphicsPixmapItem::paint、QPainter::setRenderHint、QPainter::drawPixmap、FUN_41955d0c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：paint
 // 地址：0x419560c0
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 TCP 的 /proc 序列文件：调用 proc_create_data 创建条目并绑定操作表与 seq_file 参数。
 // 名称：tcp_proc_register
 // 地址：0xc066c10c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、del_timer 的调用。
+// 功能：销毁策略：核对两个定时器均已停止，再通过 RCU 回调延迟释放策略内存。
 // 名称：xfrm_policy_destroy
 // 地址：0xc068aca4
 // 组件：Linux

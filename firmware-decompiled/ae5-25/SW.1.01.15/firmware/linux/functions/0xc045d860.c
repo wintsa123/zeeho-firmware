@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 delayacct_end 的调用。
+// 功能：结束阻塞 IO 延迟统计：若 delays 标志开启，则调用 delayacct_end 更新 blkio 延迟总量/计数以及 swapin/io 等待等字段。
 // 名称：__delayacct_blkio_end
 // 地址：0xc045d860
 // 组件：Linux

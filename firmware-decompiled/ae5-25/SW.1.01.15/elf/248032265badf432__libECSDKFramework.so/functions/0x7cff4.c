@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：__cxxabiv1::__pointer_to_member_type_info::__pointer_catch：成员指针类型的异常捕获匹配，先比较成员所属类的 type_info，相等时再按被指类型虚表递归匹配。
 // 名称：__pointer_catch
 // 地址：0x7cff4
 // 组件：libECSDKFramework.so

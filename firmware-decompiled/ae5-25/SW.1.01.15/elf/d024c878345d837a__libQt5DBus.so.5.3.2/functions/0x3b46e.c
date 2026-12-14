@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *param_1 分派处理分支。
+// 功能：实现 signatureToType：处理相关业务逻辑；调用 QDBusMetaType::signatureToType、FUN_0003af38、FUN_0003ceb0、FUN_0003cd2c、FUN_0002f9bc，按多分支选择处理路径，返回处理结果。
 // 名称：signatureToType
 // 地址：0x3b46e
 // 组件：libQt5DBus.so.5.3.2

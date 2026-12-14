@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0039ee42。
+// 功能：EndpointParameter 拷贝构造辅助：为 39fe4c 的可变查找准备临时参数缓冲区。
 // 名称：FUN_0039fe2c
 // 地址：0x39fe2c
 // 组件：libaws-cpp-sdk-core.so

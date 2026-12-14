@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、msdos_format_name 的调用。
+// 功能：MSDOS 创建目录：格式化名称并查重，fat_alloc_new_dir 分配初始化目录，msdos_add_entry 写入项，构建 inode 并增加父目录链接数。
 // 名称：msdos_mkdir
 // 地址：0xc04dddf8
 // 组件：Linux

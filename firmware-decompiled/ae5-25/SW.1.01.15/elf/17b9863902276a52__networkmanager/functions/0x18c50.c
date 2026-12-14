@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 block、android::RefBase::RefBase、pthread_mutex_init、FUN_00017c9c、operator_new，使用字符串 "NetworkServiceImpl"，并访问全局量 DAT_0003dd78，读写参数对象字段。
 // 名称：FUN_00018c50
 // 地址：0x18c50
 // 组件：networkmanager

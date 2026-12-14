@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crng_reseed_constprop_0、disableIRQinterrupts 的调用。
+// 功能：从 CRNG 提取数据：用 chacha20_block 生成输出并更新密钥状态。
 // 名称：_extract_crng.constprop.0
 // 地址：0xc05693c0
 // 组件：Linux

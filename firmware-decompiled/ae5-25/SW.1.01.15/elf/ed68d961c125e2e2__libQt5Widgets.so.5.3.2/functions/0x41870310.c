@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、QListData::dispose 的调用。
+// 功能：实现 compressEvent：转换、编码或序列化数据；调用 QApplication::compressEvent、FUN_41873dd4、FUN_4186e0b6、QVariant::~QVariant、operator_delete，操作全局量 LAB_41870340、LAB_4187037c，根据条件分支处理，包含循环遍历。
 // 名称：compressEvent
 // 地址：0x41870310
 // 组件：libQt5Widgets.so.5.3.2

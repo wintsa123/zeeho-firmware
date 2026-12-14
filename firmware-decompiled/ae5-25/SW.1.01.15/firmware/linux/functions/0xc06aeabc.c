@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、csum_partial_copy_nocheck 的调用。
+// 功能：RAWv6 发送取数回调：从用户迭代器拷贝数据到 skb 并计算校验和。
 // 名称：raw6_getfrag
 // 地址：0xc06aeabc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的读取路径（fuse_dev_do_read.constprop.0），调用 __memzero、fuse_copy_one、fuse_copy_finish。
+// 功能：从 fiq 取出请求并通过 /dev/fuse 读给守护进程：等待 pending 请求，拷贝输入参数到用户缓冲，管理流式重试与锁，完成后结束请求。
 // 名称：fuse_dev_do_read.constprop.0
 // 地址：0xc04e06c0
 // 组件：Linux

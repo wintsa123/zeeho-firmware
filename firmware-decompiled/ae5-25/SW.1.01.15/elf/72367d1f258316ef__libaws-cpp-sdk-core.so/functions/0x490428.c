@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：当连接协议版本达到 TLS1.3 时解析服务端 supported_versions，低版本直接忽略
 // 名称：FUN_00490428
 // 地址：0x490428
 // 组件：libaws-cpp-sdk-core.so

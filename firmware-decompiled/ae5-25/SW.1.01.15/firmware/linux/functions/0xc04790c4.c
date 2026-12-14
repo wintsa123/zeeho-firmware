@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、software_udf 的调用。
+// 功能：无 mmap_sem 版本的 get_user_pages 包装：获取 mmap_sem 读锁后调用 __get_user_pages 固定并填补用户页，完成后释放锁，返回页数或错误码。
 // 名称：__get_user_pages_unlocked
 // 地址：0xc04790c4
 // 组件：Linux

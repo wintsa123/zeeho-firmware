@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syscall 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d1bf1a、FUN_ram_02d1bf28、FUN_ram_02e6869e、syscall、FUN_ram_02ddbc06，使用字符串 "Illegal: ISR/DSR code at 0x%08X calls a GSL f…"，并访问全局量 DAT_ram_02fbc000，根据条件分支处理。
 // 名称：FUN_ram_02d19cc4
 // 地址：0x2d19cc4
 // 组件：eCos

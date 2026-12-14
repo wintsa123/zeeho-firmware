@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、__memzero 的调用。
+// 功能：termios 变更时重建 n_tty 状态：按 ICANON/ECHO 等重新设置 ldata 标志，清空 read_flags，校正 read_head/tail 与回显列位置
 // 名称：n_tty_set_termios
 // 地址：0xc0554c58
 // 组件：Linux

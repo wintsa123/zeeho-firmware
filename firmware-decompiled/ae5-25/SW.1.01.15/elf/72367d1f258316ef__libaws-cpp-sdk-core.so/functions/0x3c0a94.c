@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：为 vector<unsigned char> 新分配的存储区默认初始化指定数量的元素（逐字节清零/默认构造），用于 resize 等扩容路径。
 // 名称：_M_default_initialize
 // 地址：0x3c0a94
 // 组件：libaws-cpp-sdk-core.so

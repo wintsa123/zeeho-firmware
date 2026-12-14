@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：将 HttpVersion 枚举值映射为 libcurl 的 CURL_HTTP_VERSION_* 常量
 // 名称：ConvertHttpVersion
 // 地址：0x3274a4
 // 组件：libaws-cpp-sdk-core.so

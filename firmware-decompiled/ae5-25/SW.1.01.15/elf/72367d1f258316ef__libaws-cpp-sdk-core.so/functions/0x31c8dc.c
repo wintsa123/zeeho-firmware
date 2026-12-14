@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateArray、cJSON_AS4CPP_Delete 的调用。
+// 功能：在对象中创建空数组节点并以给定名称插入
 // 名称：cJSON_AS4CPP_AddArrayToObject
 // 地址：0x31c8dc
 // 组件：libaws-cpp-sdk-core.so

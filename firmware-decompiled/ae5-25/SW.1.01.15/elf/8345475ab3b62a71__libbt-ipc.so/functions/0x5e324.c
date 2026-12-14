@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、linked_list_iterator_init 的调用。
+// 功能：分配并初始化 L2CAP 信道记录：保存回调、地址、PSM、本地/远端 MTU 和参数，并在低 CID 范围查找未占用本地 CID。
 // 名称：FUN_0005e324
 // 地址：0x5e324
 // 组件：libbt-ipc.so

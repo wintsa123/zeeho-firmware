@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：内部辅助逻辑：调用 aws_byte_cursor_is_valid、memchr，读取字段并返回状态；入参 param_1、param_2、param_3、param_4、param_5，返回布尔判断结果。
 // 名称：FUN_00555184
 // 地址：0x555184
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::QPersistentModelIndex、QPersistentModelIndex 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPersistentModelIndex::QPersistentModelIndex、FUN_419243fa、QPersistentModelIndex::~QPersistentModelIndex，读写参数对象字段。
 // 名称：FUN_4192969a
 // 地址：0x4192969a
 // 组件：libQt5Widgets.so.5.3.2

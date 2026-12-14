@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_access 的调用。
+// 功能：实现 _M_access<std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,true>const*>：处理相关业务逻辑；调用 std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>, true, true> const*>、std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,t…
 // 名称：_M_access<std::__detail::_BracketMatcher<std::__cxx11::regex_traits<char>,true,true>const*>
 // 地址：0x2447fa
 // 组件：libalibabacloud-oss-cpp-sdk.so

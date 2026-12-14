@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 CRC64：处理相关业务逻辑；调用 AlibabaCloud::OSS::ObjectMetaData::CRC64、allocator、std::__cxx11::string::string、find、end，使用字符串 "x-oss-hash-crc64ecma"，根据条件分支处理，返回处理结果。
 // 名称：CRC64
 // 地址：0x205274
 // 组件：libalibabacloud-oss-cpp-sdk.so

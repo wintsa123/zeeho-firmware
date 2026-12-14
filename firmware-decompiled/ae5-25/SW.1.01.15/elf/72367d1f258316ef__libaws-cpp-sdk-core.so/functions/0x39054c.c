@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、std::__cxx11::string::size 的调用。
+// 功能：vaLog：用 va_list 经 vsnprintf 格式化日志内容，再按日志级别写入。
 // 名称：vaLog
 // 地址：0x39054c
 // 组件：libaws-cpp-sdk-core.so

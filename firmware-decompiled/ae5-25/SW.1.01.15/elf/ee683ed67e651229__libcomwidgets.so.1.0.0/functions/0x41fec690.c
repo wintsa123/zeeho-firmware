@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见触发 Qt 信号分发的操作。
+// 功能：SpMaskBackground 的 moc 静态元调用分发器：action 0 按方法索引发出信号 0/1，action 10 将 pressMask/releaseMask 方法映射为信号索引 0/1。
 // 名称：FUN_41fec690
 // 地址：0x41fec690
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、ovl_dir_reset 的调用。
+// 功能：overlay 目录定位：持 inode 锁读取缓存状态，非合并目录用 vfs_llseek 操作真实目录并同步位置，缓存模式则按 SEEK_SET/CUR/END 在缓存条目链上计算目标索引并返回对应位置。
 // 名称：ovl_dir_llseek
 // 地址：0xc04ebce0
 // 组件：Linux

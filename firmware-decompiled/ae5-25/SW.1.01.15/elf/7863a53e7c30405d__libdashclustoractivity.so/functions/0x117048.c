@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QtPrivate::RefCount::ref 的调用。
+// 功能：Menu::slot_MCUChangeLanguge：MCU 切换语言信号槽，当前实现固定构造 "Chinese" 调用 ChangeLanguage（未使用传入的 param_1）。
 // 名称：slot_MCUChangeLanguge
 // 地址：0x117048
 // 组件：libdashclustoractivity.so

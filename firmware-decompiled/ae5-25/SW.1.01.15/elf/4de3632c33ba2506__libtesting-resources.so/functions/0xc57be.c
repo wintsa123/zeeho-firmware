@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：vector<double>::_M_default_initialize：对已分配首地址调用 __uninitialized_default_n_a 默认构造 n 个 double，并把 finish 设为返回指针。
 // 名称：_M_default_initialize
 // 地址：0xc57be
 // 组件：libtesting-resources.so

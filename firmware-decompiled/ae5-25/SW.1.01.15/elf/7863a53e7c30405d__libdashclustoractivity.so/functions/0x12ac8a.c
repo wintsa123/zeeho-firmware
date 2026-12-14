@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、NAN 的调用。
+// 功能：qRound(float)：按 ARM VFP 浮点状态与转换指令实现的浮点四舍五入取整（Qt qRound 的内联实现，处理负数与 NaN 情形）。
 // 名称：qRound
 // 地址：0x12ac8a
 // 组件：libdashclustoractivity.so

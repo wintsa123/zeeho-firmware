@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：调整设备 allmulti 计数：增减 dev->allmulti，在计数跨 0 时置位/清除 IFF_ALLMULTI，通知驱动并刷新 rx_mode，按需发送 flags 变化通知。
 // 名称：__dev_set_allmulti
 // 地址：0xc06294dc
 // 组件：Linux

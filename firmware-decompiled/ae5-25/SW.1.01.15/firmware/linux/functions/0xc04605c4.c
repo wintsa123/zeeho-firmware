@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arch_jump_label_transform_static 的调用。
+// 功能：为模块中的 jump_entries 应用初始静态跳转：遍历模块跳转表，对无实际跳转目标的条目调用 arch_jump_label_transform_static 写入 NOP/跳转指令。
 // 名称：jump_label_apply_nops
 // 地址：0xc04605c4
 // 组件：Linux

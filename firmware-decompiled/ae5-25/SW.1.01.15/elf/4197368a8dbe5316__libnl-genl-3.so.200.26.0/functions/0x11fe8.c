@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、nl_object_get 的调用。
+// 功能：实现 genl_ctrl_search：中止执行流程或报告断言失败；调用 fprintf、__assert_fail、nl_object_get，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，包含循环遍历。
 // 名称：genl_ctrl_search
 // 地址：0x11fe8
 // 组件：libnl-genl-3.so.200.26.0

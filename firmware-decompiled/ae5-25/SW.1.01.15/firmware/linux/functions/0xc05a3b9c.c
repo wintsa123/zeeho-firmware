@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、scsi_ioctl_block_when_processing_errors 的调用。
+// 功能：光盘块设备 ioctl：检查错误处理阻塞状态，自动 PM 取设备引用，先尝试 scsi_ioctl 处理通用 SCSI 命令，再由 cdrom_ioctl 处理光盘专有命令，最后释放自动 PM 引用。
 // 名称：sr_block_ioctl
 // 地址：0xc05a3b9c
 // 组件：Linux

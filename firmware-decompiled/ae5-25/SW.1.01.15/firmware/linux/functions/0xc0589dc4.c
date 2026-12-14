@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、pm_qos_read_value 的调用。
+// 功能：关中断读取设备 PM QoS latency 有效值，避免并发竞争。
 // 名称：dev_pm_qos_read_value
 // 地址：0xc0589dc4
 // 组件：Linux

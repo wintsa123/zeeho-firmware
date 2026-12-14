@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __devcgroup_check_permission 的调用。
+// 功能：__devcgroup_inode_permission 回调：由 inode 的 mode 判断字符/块设备类型，由 mask 转换出读/写访问位，用 inode 中保存的 dev 取出主次设备号并调用 __devcgroup_check_permission 检查当前任务的设备 cgroup 权限。
 // 名称：__devcgroup_inode_permission
 // 地址：0xc0504e60
 // 组件：Linux

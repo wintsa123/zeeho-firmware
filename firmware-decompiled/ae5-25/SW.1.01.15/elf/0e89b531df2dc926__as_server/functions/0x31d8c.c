@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、operator_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、operator_new、FUN_0003b6f8、FUN_0003bccc、FUN_0003bcd0，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 LAB_00031e10，根据条件分支处理。
 // 名称：FUN_00031d8c
 // 地址：0x31d8c
 // 组件：as_server

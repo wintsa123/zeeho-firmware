@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、__local_bh_enable_ip 的调用。
+// 功能：遍历 SA 表：按遍历器索引推进哈希桶，对符合协议/family 过滤的状态调用回调。
 // 名称：xfrm_state_walk
 // 地址：0xc068e8d0
 // 组件：Linux

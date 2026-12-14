@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：清理内存池：释放 slab 列表与底层内存分配
 // 名称：aws_memory_pool_clean_up
 // 地址：0x461bdc
 // 组件：libaws-cpp-sdk-core.so

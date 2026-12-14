@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 widget、QWidget::windowHandle 的调用。
+// 功能：实现 window：处理相关业务逻辑；调用 QAccessibleWidget::window、widget、QWidget::windowHandle，返回处理结果。
 // 名称：window
 // 地址：0x41922aa4
 // 组件：libQt5Widgets.so.5.3.2

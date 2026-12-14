@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dlclose、close 的调用。
+// 功能：实现 ts_close：清理、释放相关资源或注销对象；调用 free、dlclose、close，操作全局量 LAB_00010bb8，根据条件分支处理，包含循环遍历。
 // 名称：ts_close
 // 地址：0x10b94
 // 组件：libts.so.0.7.1

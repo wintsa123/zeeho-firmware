@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：调用 HttpClient::MakeRequest，传入请求、写限流器与读限流器，返回响应 Outcome。
 // 名称：MakeHttpRequest
 // 地址：0x39b34c
 // 组件：libaws-cpp-sdk-core.so

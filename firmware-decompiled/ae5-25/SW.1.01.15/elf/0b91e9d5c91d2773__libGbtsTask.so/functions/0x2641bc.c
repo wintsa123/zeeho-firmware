@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sm_acl_opened、send_dm_acl_opened_ind 的调用。
+// 功能：实现 dm_acl_callback_opened：处理相关业务逻辑；调用 dm_sm_acl_opened、send_dm_acl_opened_ind、CH_ConnectInd、dm_sync_acl_opened、__stack_chk_fail，使用字符串 "%s default_hci_lp:0x%x"，并访问全局量 DAT_0047f356，根据条件分支处理。
 // 名称：dm_acl_callback_opened
 // 地址：0x2641bc
 // 组件：libGbtsTask.so

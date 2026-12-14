@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、clocks_calc_mult_shift 的调用。
+// 功能：根据设备 tick 频率和最大延迟计算 mult/shift，把 min_delta_ns 与 max_delta_ns 通过 cev_delta2ns 换算成纳秒阈值。
 // 名称：clockevents_config.part.0
 // 地址：0xc044e544
 // 组件：Linux

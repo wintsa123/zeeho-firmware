@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Menu::GetInstance、QString::QString 的调用。
+// 功能：返回上级菜单：取 Menu 单例的 "MenuSet" 页面并切换为当前界面。
 // 名称：LeftOperator
 // 地址：0x13ec20
 // 组件：libdashclustoractivity.so

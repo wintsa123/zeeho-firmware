@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、strlen 的调用。
+// 功能：读取 /proc/pid/ns 目录：get_pid_task 取得目标 task，先输出 . 与 ..，再按位置遍历全局 ns_entries 数组（DAT_c0819d90 起，每项指向含名称的结构），逐项取名称调用 proc_fill_cache 并使用 proc_ns_instantiate 回调实例化；最后释放 task 引用，未找到 task 返回 -ENOENT。
 // 名称：proc_ns_dir_readdir
 // 地址：0xc04c9d3c
 // 组件：Linux

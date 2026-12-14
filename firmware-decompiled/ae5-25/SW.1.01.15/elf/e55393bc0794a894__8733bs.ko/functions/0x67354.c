@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone 的调用。
+// 功能：实现 _rtw_skb_clone：复制、移动或整理数据；调用 skb_clone，根据条件分支处理。
 // 名称：_rtw_skb_clone
 // 地址：0x67354
 // 组件：8733bs.ko

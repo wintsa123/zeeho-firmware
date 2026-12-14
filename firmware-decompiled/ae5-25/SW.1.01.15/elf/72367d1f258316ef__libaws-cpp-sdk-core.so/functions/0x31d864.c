@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：判断节点是否为对象类型（type & 0xFF == 0x40）
 // 名称：cJSON_AS4CPP_IsObject
 // 地址：0x31d864
 // 组件：libaws-cpp-sdk-core.so

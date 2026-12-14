@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_array_list_ensure_capacity 的调用。
+// 功能：按索引覆盖 aws_array_list 中的元素，必要时扩容并复制一个元素
 // 名称：FUN_0046fed0
 // 地址：0x46fed0
 // 组件：libaws-cpp-sdk-core.so

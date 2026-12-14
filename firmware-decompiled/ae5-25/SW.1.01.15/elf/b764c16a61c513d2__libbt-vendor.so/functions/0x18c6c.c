@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 upio_set：设置、写入或发送数据；操作全局量 DAT_0003ce3c、DAT_0003ce3e，根据条件分支处理。
 // 名称：upio_set
 // 地址：0x18c6c
 // 组件：libbt-vendor.so

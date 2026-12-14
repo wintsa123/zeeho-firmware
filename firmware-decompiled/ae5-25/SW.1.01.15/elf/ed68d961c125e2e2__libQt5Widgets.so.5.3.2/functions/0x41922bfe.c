@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 widget、QAccessibleActionInterface::setFocusAction 的调用。
+// 功能：实现 doAction：处理相关业务逻辑；调用 QAccessibleWidget::doAction、widget、FUN_418739be、QAccessibleActionInterface::setFocusAction、QWidget::activateWindow，根据条件分支处理，返回处理结果。
 // 名称：doAction
 // 地址：0x41922bfe
 // 组件：libQt5Widgets.so.5.3.2

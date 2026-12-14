@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_acl_update_mode、current_time 的调用。
+// 功能：simple_set_acl：为 inode 设置简单 ACL 的回调；ACL 类型为 0x8000 时先调用 posix_acl_update_mode 同步 inode 权限模式，失败直接返回错误，随后用 current_time 刷新访问时间并写入 inode+0x48，再 set_cached_acl 保存 ACL 缓存。
 // 名称：simple_set_acl
 // 地址：0xc04c2640
 // 组件：Linux

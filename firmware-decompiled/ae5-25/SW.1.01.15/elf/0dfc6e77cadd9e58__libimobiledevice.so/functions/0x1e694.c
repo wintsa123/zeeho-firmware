@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 lockdownd_stop_session：清理、释放相关资源或注销对象；调用 plist_new_dict、FUN_0001e19c、plist_new_string、plist_dict_set_item、debug_info_real，使用字符串 "StopSession"，根据条件分支处理，返回处理结果。
 // 名称：lockdownd_stop_session
 // 地址：0x1e694
 // 组件：libimobiledevice.so

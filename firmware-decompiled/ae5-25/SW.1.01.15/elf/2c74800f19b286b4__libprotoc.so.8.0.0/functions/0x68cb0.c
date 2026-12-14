@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::_M_construct<char_const*>、std::__cxx11::string::compare、operator_delete、strlen、std::__cxx11::string::_M_construct<char*>，使用字符串 ".protodevel"，并访问全局量 LAB_00068d1e，根据条件分支处理。
 // 名称：FUN_00068cb0
 // 地址：0x68cb0
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGestureRecognizer::QGestureRecognizer 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QGestureRecognizer::QGestureRecognizer，操作全局量 PTR_FUN_4188da98_1_41a272d4，返回处理结果。
 // 名称：FUN_4188cd90
 // 地址：0x4188cd90
 // 组件：libQt5Widgets.so.5.3.2

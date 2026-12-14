@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PasswordULFB70::VertifyFailed、MCUCOMModule::getInstance 的调用。
+// 功能：PasswordULFB70::slot_POWER_ON_PASSWD_CHECK_PASSWD(int)：密码校验结果槽：param_3==0 时校验失败、清状态标志、MCU 播提示音并停定时器；param_3==1 时按 data 值 4 判失败，否则调用 PasswordUL::PowerOn，并打印状态日志。
 // 名称：FUN_0017db5c
 // 地址：0x17db5c
 // 组件：libdashclustoractivity.so

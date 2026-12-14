@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001cc9b8、av_log，使用字符串 "Duplicate POC in a sequence: %d. "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001ccd74
 // 地址：0x1ccd74
 // 组件：libavcodec.so.56.13.100

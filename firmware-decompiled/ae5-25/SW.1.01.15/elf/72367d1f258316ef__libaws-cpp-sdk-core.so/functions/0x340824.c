@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ToGmtString_abi_cxx11_、__assert_fail 的调用。
+// 功能：DateTime::ToGmtString(DateFormat)：按 DateFormat 生成 GMT 时间串；枚举值 0 会在结果后追加 ' GMT'，非法值断言。
 // 名称：ToGmtString[abi:cxx11]
 // 地址：0x340824
 // 组件：libaws-cpp-sdk-core.so

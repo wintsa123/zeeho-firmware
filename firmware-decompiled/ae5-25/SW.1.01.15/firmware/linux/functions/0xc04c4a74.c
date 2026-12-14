@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、HintPreloadData 的调用。
+// 功能：oom_score_adj_read：读 /proc/pid/oom_score_adj；get_pid_task 取任务，读取 signal->oom_score_adj（task+0x338 指向 signal，偏移 0x28e 的有符号短整型），snprintf 成十进制后 simple_read_from_buffer 输出到用户缓冲。
 // 名称：oom_score_adj_read
 // 地址：0xc04c4a74
 // 组件：Linux

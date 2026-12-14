@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、__throw_bad_cast 的调用。
+// 功能：实现 _M_insert<long_long>：设置、写入或发送数据；调用 std::wostream::_M_insert<long long>、std::wostream::_M_insert<long_long>、sentry::sentry、__throw_bad_cast、wios::clear，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_insert<long_long>
 // 地址：0x2872cc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、SetupSpekTest::controlBtnClicked 的调用。
+// 功能：SetupSpekTest 信号分发器：case0 调用 reutrnBtnClicked；case1 取 QString 参数调用 controlBtnClicked；case2 取 QString 参数调用 changeSource。
 // 名称：FUN_000a6742
 // 地址：0xa6742
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kmem_cache_alloc 的调用。
+// 功能：初始化 seq_file：分配 seq_file 对象挂到 file->private_data，初始化其互斥锁，保存 ops 与 file 指针并清 file 的 FMODE_ATOMIC_POS 标志，分配失败返回 -ENOMEM
 // 名称：seq_open
 // 地址：0xc04a7ec0
 // 组件：Linux

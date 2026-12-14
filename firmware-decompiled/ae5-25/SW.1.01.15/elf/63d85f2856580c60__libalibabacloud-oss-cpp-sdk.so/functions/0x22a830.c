@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、gmtime_r 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::stringstream::stringstream、gmtime_r、std::locale::classic、std::ios::imbue、std::locale::~locale，返回处理结果。
 // 名称：FUN_0022a830
 // 地址：0x22a830
 // 组件：libalibabacloud-oss-cpp-sdk.so

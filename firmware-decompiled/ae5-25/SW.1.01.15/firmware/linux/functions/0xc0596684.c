@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的设置路径（scsi_set_medium_removal），调用 scsi_set_medium_removal_part_0。
+// 功能：入口包装：根据请求禁止/允许介质弹出，调用 command 实现。
 // 名称：scsi_set_medium_removal
 // 地址：0xc0596684
 // 组件：Linux

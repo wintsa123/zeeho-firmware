@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kset_create_and_add 的调用。
+// 功能：初始化设备类层级：创建 class kset，建立 /sys/class 供各设备类挂接。
 // 名称：classes_init
 // 地址：0xc07eb6d0
 // 组件：Linux

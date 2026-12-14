@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：实现 mbedtls_ssl_sig_hash_set_find：查询、读取或获取所需数据；根据条件分支处理，返回处理结果。
 // 名称：mbedtls_ssl_sig_hash_set_find
 // 地址：0x27b36
 // 组件：libaiot.so

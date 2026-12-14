@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 lzo1x_decompress_safe：处理相关业务逻辑；操作全局量 LAB_0001d21a、LAB_0001d16e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：lzo1x_decompress_safe
 // 地址：0x1d0a4
 // 组件：liblzo2.so

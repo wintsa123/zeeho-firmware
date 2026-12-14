@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_set_link_policy、CH_DataTxPending 的调用。
+// 功能：实现 kick_policy_manager：处理相关业务逻辑；调用 dm_acl_set_link_policy、CH_DataTxPending、dm_sync_num_connections_acl、FUN_0025e87c、check_mode_change，使用字符串 "%s"，并访问全局量 LAB_0025afdc，根据条件分支处理。
 // 名称：kick_policy_manager
 // 地址：0x25ef3c
 // 组件：libGbtsTask.so

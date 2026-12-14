@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、std::__cxx11::string::size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::empty、FUN_0022a994、std::__cxx11::string::size、std::__cxx11::string::find_last_of、std::__cxx11::string::find，使用字符串 ".m3u8"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0022aa74
 // 地址：0x22aa74
 // 组件：libalibabacloud-oss-cpp-sdk.so

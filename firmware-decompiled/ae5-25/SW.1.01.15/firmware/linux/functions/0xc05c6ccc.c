@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示设备是否支持 LTM：检查连接速度、BOS 指针以及 LTM 能力描述符标志位。
 // 名称：ltm_capable_show
 // 地址：0xc05c6ccc
 // 组件：Linux

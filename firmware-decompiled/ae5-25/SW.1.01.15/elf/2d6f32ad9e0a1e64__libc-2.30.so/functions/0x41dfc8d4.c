@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 posix_spawnattr_getschedpolicy：处理相关业务逻辑；返回处理结果。
 // 名称：posix_spawnattr_getschedpolicy
 // 地址：0x41dfc8d4
 // 组件：libc-2.30.so

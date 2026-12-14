@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回类型参数化测试套件注册表红黑树结点中 pair<const string,TypeParameterizedTestSuiteInfo> 值的指针。
 // 名称：_M_valptr
 // 地址：0xcde0a
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_release_driver、serio_destroy_port 的调用。
+// 功能：断开 serio 端口：释放 device_release_driver 绑定并调用 serio_destroy_port 清理端口。
 // 名称：serio_disconnect_port
 // 地址：0xc05e36b4
 // 组件：Linux

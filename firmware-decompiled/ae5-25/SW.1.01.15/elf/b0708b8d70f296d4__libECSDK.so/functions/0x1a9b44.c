@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtol、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001b32bc、FUN_001b3868、FUN_001a9238、FUN_001b33b0、FUN_001af000，使用字符串 "Unsupported proxy syntax in \'%s\'"，并访问全局量 LAB_001a9c8c，根据条件分支处理。
 // 名称：FUN_001a9b44
 // 地址：0x1a9b44
 // 组件：libECSDK.so

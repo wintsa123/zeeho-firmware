@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_420d8b9c。
+// 功能：实现 _Unwind_Resume_or_Rethrow：处理相关业务逻辑；调用 FUN_420d8b9c。
 // 名称：_Unwind_Resume_or_Rethrow
 // 地址：0x420d93d0
 // 组件：libgcc_s.so.1

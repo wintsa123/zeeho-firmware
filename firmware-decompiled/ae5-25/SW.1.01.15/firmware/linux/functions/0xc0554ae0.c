@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、n_tty_packet_mode_flush_part_0 的调用。
+// 功能：关闭 n_tty 线路规程：如有 packet 模式父 tty 则先 flush packet 队列，vfree 释放 n_tty_data 并清 tty->disc_data
 // 名称：n_tty_close
 // 地址：0xc0554ae0
 // 组件：Linux

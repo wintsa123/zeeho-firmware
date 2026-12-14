@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,098 · 未确认 807 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 20 · 已解释 0 · 剩余疑点 20
+正文 1,098 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 20 · 已解释 0 · 剩余疑点 20
 
 原件路径 `filesystems/spsdk/lib/libdbus-1.so.3.8.12`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、dbus\_address\_entry\_get\_method、dbus\_message\_contains\_unix\_fds。以下功能依据静态注释推断。
+共享库 · entry、dbus\_address\_entries\_free、dbus\_address\_entry\_get\_value。以下功能依据静态注释推断。
 
 - [0x42015d98](functions/0x42015d98.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x420160e4](functions/0x420160e4.c) 读取并返回 param\_1 指向的值。
-- [0x420249c8](functions/0x420249c8.c) 返回表达式 \*(int \*)(param\_1 + 0x70) != 0 的值。
+- [0x420160c4](functions/0x420160c4.c) 实现 dbus\_address\_entries\_free：清理、释放相关资源或注销对象；调用 FUN\_42015e60、dbus\_free，根据条件分支处理，包含循环遍历。
+- [0x420160e8](functions/0x420160e8.c) 实现 dbus\_address\_entry\_get\_value：查询、读取或获取所需数据；调用 FUN\_4202c6b8、FUN\_4202dd18，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x420152ec](functions/0x420152ec.c) → [0x42015d98](functions/0x42015d98.c) · [0x42015e1c](functions/0x42015e1c.c) → [0x42015dbc](functions/0x42015dbc.c) · [0x42015e60](functions/0x42015e60.c) → [0x4202d520](functions/0x4202d520.c) · [0x42015e60](functions/0x42015e60.c) → [0x4202c6b8](functions/0x4202c6b8.c) · [0x42015e60](functions/0x42015e60.c) → [0x4202c68c](functions/0x4202c68c.c)
+[0x420160c4](functions/0x420160c4.c) → [0x42015e60](functions/0x42015e60.c) · [0x420160e8](functions/0x420160e8.c) → [0x4202c6b8](functions/0x4202c6b8.c) · [0x420160e8](functions/0x420160e8.c) → [0x4202dd18](functions/0x4202dd18.c) · [0x420152ec](functions/0x420152ec.c) → [0x42015d98](functions/0x42015d98.c) · [0x42015e1c](functions/0x42015e1c.c) → [0x42015dbc](functions/0x42015dbc.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

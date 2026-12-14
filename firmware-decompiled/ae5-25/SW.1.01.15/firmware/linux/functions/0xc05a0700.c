@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、scsicam_bios_param 的调用。
+// 功能：磁盘几何参数（CHS）获取：按当前容量与块大小计算柱面/磁头/扇区，优先调用磁盘驱动自定义 get_geometry 回调，缺省用 scsicam_bios_param 计算。
 // 名称：sd_getgeo
 // 地址：0xc05a0700
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、FUN_000186d0、pthread_mutex_unlock，操作全局量 DAT_000e34d8、DAT_000e23bc，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000197f8
 // 地址：0x197f8
 // 组件：adbd

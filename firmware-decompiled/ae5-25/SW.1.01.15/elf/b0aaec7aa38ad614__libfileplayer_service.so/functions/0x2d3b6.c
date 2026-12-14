@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 Get_PlaybackStc：查询、读取或获取所需数据；调用 spfileplayer::FilePlayer::Get_PlaybackStc，操作全局量 LAB_000235b4，返回处理结果。
 // 名称：Get_PlaybackStc
 // 地址：0x2d3b6
 // 组件：libfileplayer_service.so

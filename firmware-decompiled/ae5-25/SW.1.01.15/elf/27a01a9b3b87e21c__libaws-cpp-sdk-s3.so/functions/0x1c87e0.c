@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：实现 SetFromClientConfiguration：设置、写入或发送数据；调用 Aws::S3::Endpoint::S3BuiltInParameters::SetFromClientConfiguration、allocator、std::__cxx11::string::string、Aws::Endpoint::BuiltInParameters::SetBooleanParameter、std::__cxx11::string::~string，操作全局量 DAT_0034e56c、DAT_…
 // 名称：SetFromClientConfiguration
 // 地址：0x1c87e0
 // 组件：libaws-cpp-sdk-s3.so

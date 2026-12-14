@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：seq_file 输出任播地址：打印设备 ifindex、设备名、地址和前缀长度。
 // 名称：ac6_seq_show
 // 地址：0xc069860c
 // 组件：Linux

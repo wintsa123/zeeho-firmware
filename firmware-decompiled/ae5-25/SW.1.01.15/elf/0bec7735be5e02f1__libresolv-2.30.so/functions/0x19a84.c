@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、__res_context_hostalias 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strchr、__res_context_hostalias、__ctype_b_loc、inet_pton、strncpy，操作全局量 DAT_0002c6f4、DAT_0002c6f8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00019a84
 // 地址：0x19a84
 // 组件：libresolv-2.30.so

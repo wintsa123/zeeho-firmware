@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_4 偏移 0xc 处的操作。
+// 功能：填充 mq 类的 tcmsg 信息：设置 tcm_info 为 0xffffffff、tcm_handle 低 16 位为类号、tcm_parent 为对应发送队列叶子 qdisc 的 handle。
 // 名称：mq_dump_class
 // 地址：0xc063e2d4
 // 组件：Linux

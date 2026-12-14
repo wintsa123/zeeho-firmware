@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用 std::allocate_shared 为 Aws::Utils::Logging::DefaultLogSystem 一次性分配控制块与对象并构造返回 shared_ptr
 // 名称：allocate_shared<Aws::Utils::Logging::DefaultLogSystem,std::allocator<Aws::Utils::Logging::DefaultLogSystem>,Aws::Utils::Logging::LogLevel_const&,char_const*const&>
 // 地址：0x3176e0
 // 组件：libaws-cpp-sdk-core.so

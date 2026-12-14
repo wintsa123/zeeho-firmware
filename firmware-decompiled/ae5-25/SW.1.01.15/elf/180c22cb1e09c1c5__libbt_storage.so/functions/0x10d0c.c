@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、BT_NVM_FS_Init 的调用。
+// 功能：实现 partition_init：初始化、分配或创建对象并建立所需关联；调用 logsystem_get_level、printf、BT_NVM_FS_Init、BT_NVM_FS_Write，使用字符串 "[Bt_Stack][BT_STORAGE]%s:mode is %d "，并访问全局量 DAT_00022094，根据条件分支处理。
 // 名称：partition_init
 // 地址：0x10d0c
 // 组件：libbt_storage.so

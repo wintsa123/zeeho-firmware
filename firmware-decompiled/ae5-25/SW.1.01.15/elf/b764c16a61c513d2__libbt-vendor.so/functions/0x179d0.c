@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 userial_to_tcio_baud、open 的调用。
+// 功能：实现 userial_vendor_open：初始化、分配或创建对象并建立所需关联；调用 userial_to_tcio_baud、open、tcflush、tcgetattr、cfmakeraw，操作全局量 DAT_0003b418、DAT_0003b474，根据条件分支处理，读写参数对象字段。
 // 名称：userial_vendor_open
 // 地址：0x179d0
 // 组件：libbt-vendor.so

@@ -9,7 +9,7 @@
     "external": 21,
     "entries": 51,
     "functions": 30,
-    "unconfirmed": 8,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -180,9 +180,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10948.c",
-      "sha256": "1b529e95755079c3af316937c2831ecddbb385ed3f9570adc881e9a2dcfeb8e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba984f635e5e6ae4ca4f1ebfd243edb1648fff0bad6a8273991cfcdbe759688a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000108a4、PTR_s_HxDpG_00022070"
     },
     {
       "address": "0x10954",
@@ -190,9 +191,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10954.c",
-      "sha256": "ed2135618bb6ecf62abad72f1838825eb701b1c2c52bd430facf361bdf018934",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b974d753c9da9c365e321fcd8fd50faa6affaa6a0bfabbaad492bae4eab696e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010908、PTR_s_HxDpG_00022070"
     },
     {
       "address": "0x10960",
@@ -247,9 +249,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b18.c",
-      "sha256": "dbdda9f52d7d3145b295d1e8c0abd575cbd193530c257be3343ca8296763bfdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "340149b7bc1224e12150299146b82ff72b114a14b755c8ebe01e7fc2d56165a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10b34",
@@ -257,9 +260,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10b34.c",
-      "sha256": "db9a3dc2e187a287d67ab743742c11d5a397cac7d621b9aab7875f5a121b7e94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47c489ea37cfc7aef5d03598e5a165314cb73994a0eb4cc3583abcf8042e1e0a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DirectFBErrorString、direct_messages_error；使用字符串 \"DirectFB/ImageProvider_PNM: couldn\\'t get %i …\"；根据条件分支处理"
     },
     {
       "address": "0x10be8",
@@ -267,9 +271,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10be8.c",
-      "sha256": "4ffb92bb55f02f9a9321489f6cdd7607b4a570f37f3d5ed71e1ae743271e7041",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a27c8835ba318bf1d8cae8dda0ee8d9a905b27d446043473357a68a823e72f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DirectFBErrorString、direct_messages_error；使用字符串 \"DirectFB/ImageProvider_PNM: couldn\\'t get %i …\"；根据条件分支处理"
     },
     {
       "address": "0x11598",
@@ -277,9 +282,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11598.c",
-      "sha256": "4ef23acc8388390d56de6fb46ee6e097ef9222471f98e35f106f8def7dd9e600",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f641fb627feba3149a791a292ae5963a0f258736def1595591b06faecdb36b3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __ctype_b_loc；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x115cc",
@@ -287,9 +293,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x115cc.c",
-      "sha256": "e37f9cbdd615efb0ff399f91435eab84c05314a2c4df3d4cad1c016b68426ea0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2c7c091f5ab19d4a57f690ab2688c09616efc3ae838e60fa2acb1c80e62ff52",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_calloc、direct_messages_warn；使用字符串 \"Allocate\"；根据条件分支处理"
     },
     {
       "address": "0x11604",
@@ -297,9 +304,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11604.c",
-      "sha256": "02c0c6068e64b83f3ecb6ea87ce489334f71b8cd3fc6c762aafdbf4a8e48ef02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "396789b980bcec53b1c6830e22535857c43f7d381997e57c5553168eb46ea73c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_calloc、DirectFBErrorString、direct_messages_error、__ctype_b_loc、strtol；使用字符串 \"DirectFB/ImageProvider_PNM: couldn\\'t get %i …\"；并访问全局量 LAB_000116d4"
     },
     {
       "address": "0x11910",

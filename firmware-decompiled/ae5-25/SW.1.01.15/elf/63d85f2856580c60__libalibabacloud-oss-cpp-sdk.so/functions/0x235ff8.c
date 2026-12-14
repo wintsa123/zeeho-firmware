@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_handle_accept：解析输入并执行相应处理流程；根据条件分支处理，读写参数对象字段。
 // 名称：_M_handle_accept
 // 地址：0x235ff8
 // 组件：libalibabacloud-oss-cpp-sdk.so

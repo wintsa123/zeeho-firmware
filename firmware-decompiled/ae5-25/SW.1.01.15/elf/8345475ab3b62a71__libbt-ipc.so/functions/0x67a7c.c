@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_create_channel、libMessageSendLater 的调用。
+// 功能：建立 A2DP/AVDTP 信令信道：分配控制块、注册打开超时，向对端 PSM 创建 L2CAP 连接并上报打开中事件。
 // 名称：lib_avdtp_connect
 // 地址：0x67a7c
 // 组件：libbt-ipc.so

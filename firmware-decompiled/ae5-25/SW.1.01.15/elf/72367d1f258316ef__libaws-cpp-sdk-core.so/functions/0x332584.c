@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：以最大重试次数和基础退避毫秒数构造 DefaultRetryStrategy 并返回共享指针
 // 名称：MakeShared<Aws::Client::DefaultRetryStrategy,int,int>
 // 地址：0x332584
 // 组件：libaws-cpp-sdk-core.so

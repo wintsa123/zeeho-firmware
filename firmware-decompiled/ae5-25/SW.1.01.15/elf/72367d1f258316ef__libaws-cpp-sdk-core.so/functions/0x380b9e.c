@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetErrorType 的调用。
+// 功能：DefaultRetryQuotaContainer 的 AcquireRetryQuota 实现：计算本次错误对应的重试配额消耗并在锁内检查/扣减配额，返回是否获得重试许可。（参数：Aws::Client::AWSError<Aws::Client::CoreErrors> const&）
 // 名称：AcquireRetryQuota
 // 地址：0x380b9e
 // 组件：libaws-cpp-sdk-core.so

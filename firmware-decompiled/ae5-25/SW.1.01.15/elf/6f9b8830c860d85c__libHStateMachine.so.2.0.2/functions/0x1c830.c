@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Semaphore::up、Thread::join 的调用。
+// 功能：实现 shutdown：清理、释放相关资源或注销对象；调用 HierarchicalStateMachine::WorkQueueImpl::shutdown、Semaphore::up、Thread::join、operator_delete__，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：shutdown
 // 地址：0x1c830
 // 组件：libHStateMachine.so.2.0.2

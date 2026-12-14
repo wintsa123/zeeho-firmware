@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：根据环境/配置创建 DefaultMonitoring 实例（含服务名、region、端口等参数）并返回 unique_ptr
 // 名称：CreateMonitoringInstance
 // 地址：0x33652c
 // 组件：libaws-cpp-sdk-core.so

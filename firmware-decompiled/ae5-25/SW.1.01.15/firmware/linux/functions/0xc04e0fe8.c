@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、fuse_get_req_nofail_nopages 的调用。
+// 功能：发送强制 FORGET 请求：获取不可失败请求并填充 FUSE_FORGET 的 nodeid/generation 与 nlookup，发送后释放；用于清理阶段的主动通知。
 // 名称：fuse_force_forget
 // 地址：0xc04e0fe8
 // 组件：Linux

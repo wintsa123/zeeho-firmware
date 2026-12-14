@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、config_ep_by_speed 的调用。
+// 功能：设置 EAN 接口备用设置：按 alt=1 启用端点连接并签发工作，alt 变化时先关闭旧连接；通过 config_ep_by_speed 按当前速度配置端点并排队 work。
 // 名称：ean_set_alt
 // 地址：0xc05e23d8
 // 组件：Linux

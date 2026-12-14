@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_start_plug、write_cache_pages 的调用。
+// 功能：执行地址空间写回：优先调用 a_ops->writepages，否则回退 generic_writepages/write_cache_pages，并带 blk plug。
 // 名称：do_writepages
 // 地址：0xc046a6b0
 // 组件：Linux

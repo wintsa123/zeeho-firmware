@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_cursor_from_buf 的调用。
+// 功能：计算 SigV4 签名：调用 FUN_0040f800 派生签名密钥，对 string_to_sign 做 HMAC-SHA256 并十六进制追加到签名字段。
 // 名称：FUN_0040fa6c
 // 地址：0x40fa6c
 // 组件：libaws-cpp-sdk-core.so

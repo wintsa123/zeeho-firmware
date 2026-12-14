@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bindtextdomain、bind_textdomain_codeset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、bindtextdomain、bind_textdomain_codeset、textdomain、g_set_prgname，使用字符串 "version"，并访问全局量 DAT_00016410，根据条件分支处理。
 // 名称：FUN_0000c408
 // 地址：0xc408
 // 组件：gst-stats-1.0

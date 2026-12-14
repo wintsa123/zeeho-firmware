@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::FilePath::FilePath、testing::internal::FilePath::RemoveFileName 的调用。
+// 功能：打开写模式输出文件：先递归创建其目录，失败时用 GTestLog 报告 "Unable to open file".
 // 名称：FUN_000a5e30
 // 地址：0xa5e30
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlTextReaderExpand、xmlStrEqual 的调用。
+// 功能：实现 xmlTextReaderRead：查询、读取或获取所需数据；调用 FUN_000a7c24、xmlTextReaderExpand、xmlStrEqual、xmlXIncludeNewContext、xmlXIncludeSetFlags，使用字符串 "http://www.w3.org/2003/XInclude"，并访问全局量 LAB_000aa1b4，根据条件分支处理。
 // 名称：xmlTextReaderRead
 // 地址：0xaa14c
 // 组件：libxml2.so.2.9.4

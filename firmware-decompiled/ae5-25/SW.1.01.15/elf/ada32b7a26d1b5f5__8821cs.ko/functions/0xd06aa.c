@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_trans_h2c_id、printk 的调用。
+// 功能：实现 odm_fill_h2c_cmd：处理相关业务逻辑；调用 phydm_trans_h2c_id、printk、rtw_hal_fill_h2c_cmd，使用字符串 "%s%sRTW: [PHYDM] [H2C] h2c_id=((0x%x)) "，根据条件分支处理。
 // 名称：odm_fill_h2c_cmd
 // 地址：0xd06aa
 // 组件：8821cs.ko

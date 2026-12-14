@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00073d9c、FUN_00073f30。
+// 功能：实现 xmlXPtrNewRangeNodes：初始化、分配或创建对象并建立所需关联；调用 FUN_00073d9c、FUN_00073f30，使用字符串 "allocating range"，根据条件分支处理，返回处理结果。
 // 名称：xmlXPtrNewRangeNodes
 // 地址：0x74370
 // 组件：libxml2.so.2.9.4

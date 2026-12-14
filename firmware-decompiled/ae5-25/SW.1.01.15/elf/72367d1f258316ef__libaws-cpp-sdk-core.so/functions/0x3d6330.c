@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：从 std::string→std::pair<std::string const, std::string > 红黑树的 _Reuse_or_alloc_node 游标中取出一个待复用节点（若无则返回空），并推进游标及清理其父子链接，供克隆树复用节点内存。
 // 名称：_M_extract
 // 地址：0x3d6330
 // 组件：libaws-cpp-sdk-core.so

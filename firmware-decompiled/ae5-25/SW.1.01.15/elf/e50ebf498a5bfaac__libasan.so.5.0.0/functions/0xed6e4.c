@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0058a028 是否为空。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、sleep、software_udf，使用字符串 "Sanitizer CHECK failed: %s:%d %s (%lld, %lld)…"，并访问全局量 DAT_0058a02c，根据条件分支处理。
 // 名称：FUN_000ed6e4
 // 地址：0xed6e4
 // 组件：libasan.so.5.0.0

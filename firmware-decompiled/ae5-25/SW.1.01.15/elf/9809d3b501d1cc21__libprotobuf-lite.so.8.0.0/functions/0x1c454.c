@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 this + 4 处的函数指针间接调用。
+// 功能：实现 Run：解析输入并执行相应处理流程；调用 google::protobuf::internal::FunctionClosure0::Run，根据条件分支处理，返回处理结果，反编译提示：通过 this + 4 处的函数指针间接调用。
 // 名称：Run
 // 地址：0x1c454
 // 组件：libprotobuf-lite.so.8.0.0

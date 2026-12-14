@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：实现 sessionBus：初始化全局对象并登记析构回调；调用 QDBusConnection::sessionBus、DataMemoryBarrier、__cxa_guard_acquire、FUN_000230cc、__cxa_guard_release，使用字符串 "qt_default_session_bus"，并访问全局量 DAT_00058ffc，根据条件分支处理。
 // 名称：sessionBus
 // 地址：0x22990
 // 组件：libQt5DBus.so.5.3.2

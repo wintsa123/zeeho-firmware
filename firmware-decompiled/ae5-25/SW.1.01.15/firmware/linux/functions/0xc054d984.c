@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的添加路径（clk_debugfs_add_file），调用 debugfs_create_file。
+// 功能：在时钟 debugfs 根目录存在时调用 debugfs_create_file 注册调试文件：通过 clk->core+0x68 检查根目录，参数为文件名、权限/模式及私有数据，供用户态查看调试信息。
 // 名称：clk_debugfs_add_file
 // 地址：0xc054d984
 // 组件：Linux

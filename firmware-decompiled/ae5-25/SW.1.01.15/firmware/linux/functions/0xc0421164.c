@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_start_range_ns 的调用。
+// 功能：hrtimer 到 tasklet 的转换函数：调用用户回调，若返回 HRTIMER_RESTART 则重新启动 hrtimer。
 // 名称：__tasklet_hrtimer_trampoline
 // 地址：0xc0421164
 // 组件：Linux

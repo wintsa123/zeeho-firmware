@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x10 处的操作。
+// 功能：重置流式解码器状态机：清零 prelude/cur 指针和 header 状态区，把 prelude 与 prelude_crc 初值置零并把下一个处理函数设为 0x4059e1。
 // 名称：FUN_00405a80
 // 地址：0x405a80
 // 组件：libaws-cpp-sdk-core.so

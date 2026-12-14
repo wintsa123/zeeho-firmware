@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_timer 的调用。
+// 功能：flow cache 哈希随机数定时器回调：标记需要重算哈希随机数，并把定时器重新安排到 30000 jiffies 之后。
 // 名称：flow_cache_new_hashrnd
 // 地址：0xc063a398
 // 组件：Linux

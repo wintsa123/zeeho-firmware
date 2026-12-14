@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FindSymbol、io::CodedInputStream::ReadTagFallback 的调用。
+// 功能：实现 FindNameOfFileContainingSymbol：查询、读取或获取所需数据；调用 google::protobuf::EncodedDescriptorDatabase::FindNameOfFileContainingSymbol、FindSymbol、io::CodedInputStream::ReadTagFallback、internal::WireFormatLite::ReadString、FileDescriptorProto::FileDescriptorProto，根据条件…
 // 名称：FindNameOfFileContainingSymbol
 // 地址：0x7f9b4
 // 组件：libprotobuf.so.8.0.0

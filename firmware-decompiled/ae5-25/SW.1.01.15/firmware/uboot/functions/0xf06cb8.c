@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_2 == 0xffffffff。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00f57fa0、FUN_00f0689c、FUN_00f57ed8、FUN_00f06574、FUN_00f06c34，使用字符串 "%s %s %d Error: part_name is empty or wl_info…"，并访问全局量 DAT_00f7761c，根据条件分支处理。
 // 名称：FUN_00f06cb8
 // 地址：0xf06cb8
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_get_priority_min、sched_get_priority_max 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sched_get_priority_min、sched_get_priority_max，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_414e161e
 // 地址：0x414e161e
 // 组件：libQt5Core.so.5.3.2

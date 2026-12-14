@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：释放数组列表数据缓冲并把 20 字节列表结构清零。
 // 名称：FUN_004204e2
 // 地址：0x4204e2
 // 组件：libaws-cpp-sdk-core.so

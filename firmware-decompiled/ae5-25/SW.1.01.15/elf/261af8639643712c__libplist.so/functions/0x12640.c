@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 node_create、node_debug 的调用。
+// 功能：实现 main：处理相关业务逻辑；调用 puts、node_create、node_debug、node_destroy，使用字符串 "Creating root node"，返回处理结果。
 // 名称：main
 // 地址：0x12640
 // 组件：libplist.so

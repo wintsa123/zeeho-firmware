@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、genlmsg_put 的调用。
+// 功能：实现 nl80211_common_reg_change_event：处理相关业务逻辑；调用 __alloc_skb、genlmsg_put、nla_put、strlen、wiphy_idx_to_wiphy，使用字符串 "include/net/netlink.h"，并访问全局量 LAB_00026bde，根据条件分支处理。
 // 名称：nl80211_common_reg_change_event
 // 地址：0x26ae4
 // 组件：cfg80211.ko

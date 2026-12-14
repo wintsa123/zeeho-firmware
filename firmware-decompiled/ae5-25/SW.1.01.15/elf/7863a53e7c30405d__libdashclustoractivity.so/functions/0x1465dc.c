@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：自定义对话框状态更新槽：读取 persist.sys.customdialog 属性，条件满足时置为 no 并把当前项状态标记为已处理。
 // 名称：slot_setItem4_updata
 // 地址：0x1465dc
 // 组件：libdashclustoractivity.so

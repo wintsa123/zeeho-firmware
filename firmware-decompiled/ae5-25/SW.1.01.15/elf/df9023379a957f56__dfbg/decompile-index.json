@@ -9,7 +9,7 @@
     "external": 15,
     "entries": 40,
     "functions": 25,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -150,9 +150,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10780.c",
-      "sha256": "c08711594f6edbae0f8e5a9aec631525bb3cb03614ea1e33712db971c2b7dcd5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "298ab1bf891369faa60f9e47a14ebdae25c9337fc463378f2fd2469d3cd0dc34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、DirectFBInit、DirectFBError、strcmp、fprintf；使用字符串 \"DirectFBInit() failed\"；并访问全局量 LAB_00010826"
     },
     {
       "address": "0x10a8c",
@@ -178,9 +179,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10ae4.c",
-      "sha256": "33424aefdfc8ed1b6584147296b8c3fd5a1cf1191cb203e0181e40f891dd8475",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be37f1cd471d90a2e15a80bfc9f135a271f77046cc34b980912b24163ccc155d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __monstartup、__cxa_atexit；使用字符串 \"1.6.3\"；并访问全局量 DAT_0002206c"
     },
     {
       "address": "0x10b24",
@@ -188,9 +190,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x10b24.c",
-      "sha256": "7a24a018cd76b3edb9de5b27bac6f7eb4fd53380ab1941b597e097c8a4d4d0a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "acf17ac0140039107bd5d145a41fe5e27afefef310ed9626f7b21b1ea41873b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__monstartup、__cxa_atexit；使用字符串 \"1.6.3\"；并访问全局量 DAT_0002206c"
     },
     {
       "address": "0x10b48",
@@ -236,9 +239,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10bb4.c",
-      "sha256": "3388e28e3f05a08ad1ccf843c1e61fb56337c6f122109c17f4124f0545bf7507",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "affad26e28edd8c25bf9c00ee43fdb813c76dd2cb6670947a376fa95a0f5ce19",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_mcount_nc、fprintf、Configuration、fputs、fputc；使用字符串 \" DirectFB Desktop Background Configuration (v…\""
     },
     {
       "address": "0x10c38",
@@ -246,9 +250,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c38.c",
-      "sha256": "14fae0b57fbf60cd89353f156e98bbc80b7dba76dfc41354decb909babafdc0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22422b4ce163b04926cffb1bd21566ac257dc8e92321475cab3327e028458c49",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x10c98",

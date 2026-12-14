@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_requeue_request），调用 blk_delete_timer、blk_queue_end_tag、blk_start_request_part_0。
+// 功能：把已取出的请求重新排队：删除请求定时器、清除 STARTED 标志，校验请求队列指针与链表状态后交给调度器 requeue 回调。
 // 名称：blk_requeue_request
 // 地址：0xc051aec0
 // 组件：Linux

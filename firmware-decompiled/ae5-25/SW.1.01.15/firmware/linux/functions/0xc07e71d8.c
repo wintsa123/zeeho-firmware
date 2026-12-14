@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、warn_slowpath_null 的调用。
+// 功能：解除早期 ioremap 映射：按地址和长度匹配槽位，不匹配则告警；命中后调用 __set_fixmap 恢复无效映射并清空槽位记录。
 // 名称：early_iounmap
 // 地址：0xc07e71d8
 // 组件：Linux

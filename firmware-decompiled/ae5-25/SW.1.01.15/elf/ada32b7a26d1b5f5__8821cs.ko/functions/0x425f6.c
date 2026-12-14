@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ie、dump_vht_cap_ie_content 的调用。
+// 功能：实现 dump_vht_cap_ie：输出日志或调试信息；调用 rtw_get_ie、dump_vht_cap_ie_content，根据条件分支处理。
 // 名称：dump_vht_cap_ie
 // 地址：0x425f6
 // 组件：8821cs.ko

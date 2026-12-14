@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::PutObjectResult::PutObjectResult、PutObjectResult 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00189188、FUN_0019334c、FUN_001934f2、FUN_001955f2、FUN_00193364，根据条件分支处理，返回处理结果。
 // 名称：FUN_0018eca0
 // 地址：0x18eca0
 // 组件：libalibabacloud-oss-cpp-sdk.so

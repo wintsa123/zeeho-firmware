@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::Tokenizer::Next、io::Tokenizer::ParseFloat 的调用。
+// 功能：实现 ConsumeDouble：处理相关业务逻辑；调用 google::protobuf::TextFormat::Parser::ParserImpl::ConsumeDouble、io::Tokenizer::Next、operator_delete、io::Tokenizer::ParseFloat、std::__cxx11::string::_M_construct<char*>，使用字符串 "Expected double."，并访问全局量 LAB_0008f0f2，根据条件分支处理。
 // 名称：ConsumeDouble
 // 地址：0x8efb8
 // 组件：libprotobuf.so.8.0.0

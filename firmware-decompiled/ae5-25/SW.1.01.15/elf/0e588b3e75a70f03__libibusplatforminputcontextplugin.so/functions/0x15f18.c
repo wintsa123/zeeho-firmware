@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QVariant::~QVariant、operator_delete，根据条件分支处理。
 // 名称：FUN_00015f18
 // 地址：0x15f18
 // 组件：libibusplatforminputcontextplugin.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_calc_oldest_dirty_seq_part_0 的调用。
+// 功能：判断块是否适合 GC：YAFFS2 的块若带删除/收缩标志位则先补算最旧脏序列，再判断该块序列号是否不大于最旧脏序列；YAFFS1 恒返回 true。
 // 名称：yaffs_block_ok_for_gc
 // 地址：0xc04f84e4
 // 组件：Linux

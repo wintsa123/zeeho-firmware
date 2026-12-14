@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_string_new_from_array 的调用。
+// 功能：创建规范化请求 signable：分配 signable 与 4 字节私有上下文，保存分配器、私有指针和 vtable，复制传入的规范化请求字符串；分配或复制失败时销毁返回空。
 // 名称：aws_signable_new_canonical_request
 // 地址：0x41edc2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的提交路径（usb_submit_urb），调用 warn_slowpath_fmt、__aeabi_uidivmod、sg_next。
+// 功能：提交 USB urb 的公共入口：校验 urb、设备状态、端点类型与控制传输 setup 包，补充传输标志后在设备锁下调用 usb_hcd_submit_urb，成功返回 0。
 // 名称：usb_submit_urb
 // 地址：0xc05c1250
 // 组件：Linux

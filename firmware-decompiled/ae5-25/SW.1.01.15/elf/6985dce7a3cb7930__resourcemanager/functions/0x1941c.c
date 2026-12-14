@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::SortedVectorImpl::remove 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 android::Mutex::lock、android::SortedVectorImpl::remove、FUN_00014974、android::Mutex::Autolock::~Autolock，读写参数对象字段。
 // 名称：FUN_0001941c
 // 地址：0x1941c
 // 组件：resourcemanager

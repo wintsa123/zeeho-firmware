@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_is_locked、printk、dump_stack、call_rcu_sched、FUN_0001392c，使用字符串 "net/wireless/reg.c"，并访问全局量 DAT_00035310，根据条件分支处理。
 // 名称：FUN_00013958
 // 地址：0x13958
 // 组件：cfg80211.ko

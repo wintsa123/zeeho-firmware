@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_register、av_register_codec_parser 的调用。
+// 功能：实现 avcodec_register_all：初始化、分配或创建对象并建立所需关联；调用 avcodec_register、av_register_codec_parser、av_register_bitstream_filter，操作全局量 DAT_005ee3b8、DAT_005c04c0，根据条件分支处理。
 // 名称：avcodec_register_all
 // 地址：0x7ef90
 // 组件：libavcodec.so.56.13.100

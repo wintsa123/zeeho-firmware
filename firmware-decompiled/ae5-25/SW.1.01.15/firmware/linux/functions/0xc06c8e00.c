@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：klist 节点引用计数递减并在归零时删除：原子递减 kref(+0xc)，未归零返回0；归零时检查 kref 状态(异常告警)后把节点从链表摘除，遍历全局 klist_remove_waiters 唤醒等待该节点的 klist_remove 调用者，清 *param_1 返回1。
 // 名称：klist_dec_and_del
 // 地址：0xc06c8e00
 // 组件：Linux

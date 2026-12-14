@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_write、HintPreloadData 的调用。
+// 功能：重定向 tty 写：若全局 redirect 文件存在则对其 vfs_write，否则调用 tty_write 写原 tty
 // 名称：redirected_tty_write
 // 地址：0xc05527e0
 // 组件：Linux

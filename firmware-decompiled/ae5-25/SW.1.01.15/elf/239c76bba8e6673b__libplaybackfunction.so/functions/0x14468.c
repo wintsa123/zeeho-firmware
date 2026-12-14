@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_dict_get、LogPrint 的调用。
+// 功能：实现 metadata：处理相关业务逻辑；调用 playback::FFmpegMetaData::metadata、av_dict_get、LogPrint、strdup，使用字符串 "<2>[ playback ][%s %s %s %d] WRN:"，根据条件分支处理，读写参数对象字段。
 // 名称：metadata
 // 地址：0x14468
 // 组件：libplaybackfunction.so

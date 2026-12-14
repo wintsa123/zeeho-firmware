@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_nan、DistanceBetweenSignAndMagnitudeNumbers 的调用。
+// 功能：FloatingPoint<double>::AlmostEquals：双方均非 NaN 时用 DistanceBetweenSignAndMagnitudeNumbers 求距离，小于 5 个 ULP 视为相等。
 // 名称：AlmostEquals
 // 地址：0xc65fe
 // 组件：libtesting-resources.so

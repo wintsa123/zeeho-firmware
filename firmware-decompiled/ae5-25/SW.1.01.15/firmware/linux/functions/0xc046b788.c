@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、release_pages 的调用。
+// 功能：对 pagevec 中每页执行指定回调（如 LRU 移动/激活），处理孤立页并统计释放。
 // 名称：pagevec_lru_move_fn
 // 地址：0xc046b788
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、pthread_cond_init 的调用。
+// 功能：初始化条件变量：断言指针非空，调用 pthread_cond_init 并在成功后设置 initialized 标志，失败时清零结构并上报错误 0x15。
 // 名称：aws_condition_variable_init
 // 地址：0x56aa7a
 // 组件：libaws-cpp-sdk-core.so

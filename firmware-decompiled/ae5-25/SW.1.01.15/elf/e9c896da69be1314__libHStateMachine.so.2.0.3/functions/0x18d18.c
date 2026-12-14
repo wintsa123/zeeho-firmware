@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoTrace::AutoTrace、AutoTrace 的调用。
+// 功能：实现 invokeEnterMethods：解析输入并执行相应处理流程；调用 HierarchicalStateMachine::SmHandler::invokeEnterMethods、AutoTrace::AutoTrace、AutoTrace::~AutoTrace，使用字符串 "SmHandler"，包含循环遍历，读写参数对象字段。
 // 名称：invokeEnterMethods
 // 地址：0x18d18
 // 组件：libHStateMachine.so.2.0.3

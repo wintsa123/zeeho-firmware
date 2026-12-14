@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。
+// 功能：实现 xmlParseTextDecl：解析输入并执行相应处理流程；调用 FUN_0003282c、xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、FUN_00033ec8，使用字符串 "Space needed after \'<?xml\' "，并访问全局量 LAB_00034e18，根据条件分支处理。
 // 名称：xmlParseTextDecl
 // 地址：0x34cb0
 // 组件：libxml2.so.2.7.8

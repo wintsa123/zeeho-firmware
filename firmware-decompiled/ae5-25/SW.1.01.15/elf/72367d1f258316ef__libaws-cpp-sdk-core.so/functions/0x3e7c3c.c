@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、ApiAllocator 的调用。
+// 功能：加锁检查 s_static_event_loop_group，首次为空时用 ApiAllocator 与默认线程数 0 新建 EventLoopGroup 并缓存，返回该单例。
 // 名称：GetOrCreateStaticDefaultEventLoopGroup
 // 地址：0x3e7c3c
 // 组件：libaws-cpp-sdk-core.so

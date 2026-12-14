@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：String::ShowWideCString：宽字符串转可见文本，空指针返回 "(null)"。
 // 名称：ShowWideCString[abi:cxx11]
 // 地址：0xaa038
 // 组件：libtesting-resources.so

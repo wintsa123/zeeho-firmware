@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
+// 功能：实现 operator*：处理相关业务逻辑；调用 QSequentialIterable::const_iterator::TEMPNAMEPLACEHOLDERVALUE、QVariant::QVariant，根据条件分支处理，返回处理结果。
 // 名称：operator*
 // 地址：0x415b33a0
 // 组件：libQt5Core.so.5.3.2

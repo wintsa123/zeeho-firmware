@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_protocol_min_bytes、printk 的调用。
+// 功能：实现 cfcp_protocol_init：初始化、分配或创建对象并建立所需关联；调用 get_protocol_min_bytes、printk、memcpy，使用字符串 "cfcp_protocol_init"，包含循环遍历，读写参数对象字段。
 // 名称：cfcp_protocol_init
 // 地址：0x131d4
 // 组件：rcar-taurus-cfcp.ko

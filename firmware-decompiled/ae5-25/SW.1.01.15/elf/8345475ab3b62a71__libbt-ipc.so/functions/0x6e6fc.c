@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 goep_client_create_connection 的调用。
+// 功能：BIP 客户端建立连接：保存远端地址与服务参数，按 PSM/通道创建 GOEP 客户端连接并记录连接 ID 与状态。
 // 名称：lib_bip_client_connect
 // 地址：0x6e6fc
 // 组件：libbt-ipc.so

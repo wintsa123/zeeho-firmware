@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 k_shift 的调用。
+// 功能：ScrollLock 键处理：先传递修饰状态，再在非 raw 模式翻转 ScrollLock 标志位并维护修饰计数。
 // 名称：k_slock
 // 地址：0xc055d270
 // 组件：Linux

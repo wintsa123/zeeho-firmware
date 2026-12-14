@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_free_primitive、CsrPmemFree 的调用。
+// 功能：实现 rfc_flush_prim_queue：复制、移动或整理数据；调用 rfc_free_primitive、CsrPmemFree、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rfc_flush_prim_queue
 // 地址：0x27fb54
 // 组件：libGbtsTask.so

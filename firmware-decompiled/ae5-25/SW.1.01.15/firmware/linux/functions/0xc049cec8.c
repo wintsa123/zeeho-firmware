@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：修改 file->f_owner 的属主信息：在关中断写锁保护下，若 force 或原无 pid，则 put_pid 旧 pid、get_pid 新 pid、记录 pid_type 与当前 cred 的 uid/euid；被 f_setown 等调用。
 // 名称：f_modown
 // 地址：0xc049cec8
 // 组件：Linux

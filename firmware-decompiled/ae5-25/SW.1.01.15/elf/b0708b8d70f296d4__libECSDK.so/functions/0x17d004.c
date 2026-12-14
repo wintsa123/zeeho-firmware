@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::resize 的调用。
+// 功能：实现 unindent：中止执行流程或报告断言失败；调用 Json::StyledWriter::unindent、__assert_fail、size、std::__cxx11::string::resize，使用字符串 "indentString_.size() >= indentSize_"，根据条件分支处理，返回处理结果。
 // 名称：unindent
 // 地址：0x17d004
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、net_ratelimit 的调用。
+// 功能：处理路由器通告中的前缀信息选项：校验前缀与生命周期，创建或更新前缀路由和自动配置地址，管理临时地址并通过 netlink 通知用户态。
 // 名称：addrconf_prefix_rcv
 // 地址：0xc06a1e08
 // 组件：Linux

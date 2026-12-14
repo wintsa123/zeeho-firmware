@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmap64、__errno_location 的调用。
+// 功能：实现 mapfd：处理相关业务逻辑；调用 android::MemoryHeapBase::mapfd、FUN_00031b58、mmap64、__errno_location、strerror，使用字符串 "MemoryHeapBase"，根据条件分支处理，读写参数对象字段。
 // 名称：mapfd
 // 地址：0x2fbc4
 // 组件：libbinder.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_mono_to_any、disableIRQinterrupts 的调用。
+// 功能：系统时钟被调整后的 timerfd 通知：取当前 monotonic 时间，遍历全局时钟监听链表 DAT_c0819c78 中登记的 ctx，若记录时间与当前不同，则在关中断下把 moffs 置为 KTIME_MAX 哨兵并递增 ticks（含 64 位进位）以模拟到期，随后 __wake_up_locked 唤醒该 ctx 的等待队列
 // 名称：timerfd_clock_was_set
 // 地址：0xc04bbe6c
 // 组件：Linux

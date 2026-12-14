@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、ktime_get_update_offsets_now 的调用。
+// 功能：高精度定时器中断处理：读取当前时间、运行到期队列并重编程下一次时钟事件，异常时打印
 // 名称：hrtimer_interrupt
 // 地址：0xc044535c
 // 组件：Linux

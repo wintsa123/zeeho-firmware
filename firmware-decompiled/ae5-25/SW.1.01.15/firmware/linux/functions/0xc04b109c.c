@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __getblk_gfp、ll_rw_block 的调用。
+// 功能：块预读辅助：用 __getblk_gfp 取得指定块的 buffer_head，通过 ll_rw_block 以异步只读方式发起预读，随后释放引用
 // 名称：__breadahead
 // 地址：0xc04b109c
 // 组件：Linux

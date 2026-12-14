@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_nid、OBJ_nid2obj 的调用。
+// 功能：实现 EVP_CIPHER_type：处理相关业务逻辑；调用 EVP_CIPHER_nid、OBJ_nid2obj、ASN1_OBJECT_free，操作全局量 LAB_001d4360，根据条件分支处理，返回处理结果。
 // 名称：EVP_CIPHER_type
 // 地址：0x1d4338
 // 组件：libECSDK.so

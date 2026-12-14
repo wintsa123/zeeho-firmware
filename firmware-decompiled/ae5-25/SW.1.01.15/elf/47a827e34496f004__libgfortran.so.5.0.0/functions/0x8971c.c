@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据的操作。
+// 功能：实现 CFI_deallocate：处理相关业务逻辑；调用 fwrite、free，使用字符串 "CFI_deallocate: C Descriptor is NULL. "，并访问全局量 DAT_000c49cc，根据条件分支处理。
 // 名称：CFI_deallocate
 // 地址：0x8971c
 // 组件：libgfortran.so.5.0.0

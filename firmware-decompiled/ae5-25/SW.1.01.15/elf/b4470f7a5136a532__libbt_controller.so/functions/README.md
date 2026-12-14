@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 21 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 21 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10628 → 0x10654 → 0x106c8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x106cc → 0x10730 → 0x1076c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -31,9 +31,9 @@
 | [0x10654](0x10654.c) | `FUN_00010654` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10688](0x10688.c) | `_FINI_0` | ELF 退出清理，0x21048 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x105f8 调用 \_\_cxa\_finalize，再调用 0x10628 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x106c8](0x106c8.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x106cc](0x106cc.c) | `controller_init` | 功能未能确认；可见对 controller\_module\_init、logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x10730](0x10730.c) | `controller_enable` | 功能未能确认；可见对 controller\_module\_enable、logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x1076c](0x1076c.c) | `controller_disable` | 功能未能确认；可见对 controller\_module\_disable、logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x107a8](0x107a8.c) | `controller_deinit` | 功能未能确认；可见对 controller\_module\_deinit、logsystem\_get\_level 的调用。 | 待确认 | — |
-| [0x107e4](0x107e4.c) | `controller_ioctl` | 功能未能确认；可见对 controller\_module\_ioctl、logsystem\_get\_level 的调用。 | 待确认 | — |
+| [0x106cc](0x106cc.c) | `controller_init` | 实现 controller\_init：初始化、分配或创建对象并建立所需关联；调用 controller\_module\_init、logsystem\_get\_level、puts，使用字符串 "\[Bt\_Stack\]\[BT\_CONTROLLER\]controller\_init succ…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10730](0x10730.c) | `controller_enable` | 实现 controller\_enable：初始化、分配或创建对象并建立所需关联；调用 controller\_module\_enable、logsystem\_get\_level、puts，使用字符串 "\[Bt\_Stack\]\[BT\_CONTROLLER\]controller\_enable su…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1076c](0x1076c.c) | `controller_disable` | 实现 controller\_disable：清理、释放相关资源或注销对象；调用 controller\_module\_disable、logsystem\_get\_level、puts，使用字符串 "\[Bt\_Stack\]\[BT\_CONTROLLER\]controller\_disable s…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x107a8](0x107a8.c) | `controller_deinit` | 实现 controller\_deinit：清理、释放相关资源或注销对象；调用 controller\_module\_deinit、logsystem\_get\_level、puts，使用字符串 "\[Bt\_Stack\]\[BT\_CONTROLLER\]controller\_deinit su…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x107e4](0x107e4.c) | `controller_ioctl` | 实现 controller\_ioctl：处理相关业务逻辑；调用 controller\_module\_ioctl、logsystem\_get\_level、printf，使用字符串 "\[Bt\_Stack\]\[BT\_CONTROLLER\]controller\_ioctl cmd…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x10828](0x10828.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、get_bt_chipset_uart_instance 的调用。
+// 功能：厂商 HCI 初始化完成回调：调用芯片/传输层初始化钩子，标记 HCI 已初始化并置运行状态，发出 HCI 状态变更事件后运行状态机。
 // 名称：lib_vendor_hci_initialized
 // 地址：0x5accc
 // 组件：libbt-ipc.so

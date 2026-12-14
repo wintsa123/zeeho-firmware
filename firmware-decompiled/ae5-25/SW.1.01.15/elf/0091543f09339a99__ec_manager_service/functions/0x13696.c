@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：释放 DeviceDetector 通知句柄：以内联原子操作递减引用计数，归零时销毁回调对象（虚表 +0xc）并释放 8 字节控制块。
 // 名称：FUN_00013696
 // 地址：0x13696
 // 组件：ec_manager_service

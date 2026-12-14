@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type、bw_debug 的调用。
+// 功能：处理 SSP 配对应答：定位对端连接并校验配对状态，按接受/拒绝与是否带 passkey 设置连接标志（0x800/0x400/0x200）或保存 passkey，再触发状态机。
 // 名称：lib_gap_ssp_pair_reply
 // 地址：0x59350
 // 组件：libbt-ipc.so

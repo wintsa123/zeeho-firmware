@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_Adjust 的调用。
+// 功能：实现 x_AdjustForNode：处理相关业务逻辑；调用 ECSDK_MARKUP::CMarkup::x_AdjustForNode、x_Adjust，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：x_AdjustForNode
 // 地址：0x18c748
 // 组件：libECSDK.so

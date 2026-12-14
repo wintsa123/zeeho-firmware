@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String8 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e254、android::String8::~String8，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001e2e4
 // 地址：0x1e2e4
 // 组件：resourcemanager

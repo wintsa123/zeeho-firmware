@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xff 写入 param_1 偏移 0x5b 处的操作。
+// 功能：实现 CsrBtCmSdcOpenReqHandler：初始化、分配或创建对象并建立所需关联；调用 FUN_001b5198、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSdcOpenReqHandler
 // 地址：0x1b54a4
 // 组件：libGbtsTask.so

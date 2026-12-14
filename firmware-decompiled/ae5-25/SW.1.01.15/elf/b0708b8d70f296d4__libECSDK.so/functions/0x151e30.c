@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 ConvertUTF8PstringToRFC1034HostLabel：转换、编码或序列化数据；操作全局量 LAB_00151ecc、LAB_00151ea0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ConvertUTF8PstringToRFC1034HostLabel
 // 地址：0x151e30
 // 组件：libECSDK.so

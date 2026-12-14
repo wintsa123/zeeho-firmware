@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 galStretchBlitDstNoAlpha、gco2D_BatchBlit 的调用。
+// 功能：实现 _Blit：处理相关业务逻辑；调用 galStretchBlitDstNoAlpha、gco2D_BatchBlit、direct_messages_warn，使用字符串 "_Blit"，根据条件分支处理，读写参数对象字段。
 // 名称：_Blit
 // 地址：0x12a00
 // 组件：libdirectfb_gal.so

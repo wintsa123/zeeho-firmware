@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::deque 迭代器差值：计算两个 QSharedPointer<WorkItem> 双端队列迭代器之间的元素个数。
 // 名称：operator-
 // 地址：0x41f97e54
 // 组件：libappframework.so.1.0.0

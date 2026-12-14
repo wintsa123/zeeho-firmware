@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_sta_tx_nss、rtw_get_sta_rx_nss 的调用。
+// 功能：实现 rtw_hal_update_sta_mimo_type：设置、写入或发送数据；调用 rtw_get_sta_tx_nss、rtw_get_sta_rx_nss、warn_slowpath_null、printk，使用字符串 "../sdk/wifi/drivers/rtl8821cs/hal/hal_com.c"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_update_sta_mimo_type
 // 地址：0x9607a
 // 组件：8821cs.ko

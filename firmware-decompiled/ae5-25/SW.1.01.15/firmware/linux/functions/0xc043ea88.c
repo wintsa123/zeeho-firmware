@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 per-CPU 设备中断登记的 dev_id 指针（分区掩码首字段）并写入输出参数，无效 IRQ 返回 -EINVAL
 // 名称：irq_get_percpu_devid_partition
 // 地址：0xc043ea88
 // 组件：Linux

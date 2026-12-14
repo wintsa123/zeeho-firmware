@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、x_SetData 的调用。
+// 功能：实现 x_SetData：设置、写入或发送数据；调用 ECSDK_MARKUP::CMarkup::x_SetData、sprintf，使用字符串 "%d"，返回处理结果。
 // 名称：x_SetData
 // 地址：0x18d1f8
 // 组件：libECSDK.so

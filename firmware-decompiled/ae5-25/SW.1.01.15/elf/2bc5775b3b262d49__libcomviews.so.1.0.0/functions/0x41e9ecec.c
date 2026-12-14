@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IconGrid::changeState、initPagePoint 的调用。
+// 功能：GridWidget 改变单个图标状态：转发 IconGrid::changeState 成功后重置翻页基准点。
 // 名称：changeState
 // 地址：0x41e9ecec
 // 组件：libcomviews.so.1.0.0

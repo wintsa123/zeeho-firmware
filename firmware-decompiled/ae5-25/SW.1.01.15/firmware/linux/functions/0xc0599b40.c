@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_mq_free_sgtables、software_udf 的调用。
+// 功能：MQ 请求完成后的命令清理：释放 sg 表、调用驱动 unprep 回调、清空 sglist。
 // 名称：scsi_mq_uninit_cmd
 // 地址：0xc0599b40
 // 组件：Linux

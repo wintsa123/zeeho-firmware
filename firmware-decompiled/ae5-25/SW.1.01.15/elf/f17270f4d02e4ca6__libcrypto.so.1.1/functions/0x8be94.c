@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：实现 BN_CTX_start：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_malloc、ERR_put_error、memcpy、CRYPTO_free，使用字符串 "crypto/bn/bn_ctx.c"，并访问全局量 LAB_0008bea4，根据条件分支处理。
 // 名称：BN_CTX_start
 // 地址：0x8be94
 // 组件：libcrypto.so.1.1

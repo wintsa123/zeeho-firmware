@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_POINT_is_at_infinity、BN_CTX_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 EC_POINT_is_at_infinity、BN_CTX_new、BN_CTX_start、BN_CTX_get、BN_GF2m_add，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000c4d8c
 // 地址：0xc4d8c
 // 组件：libcrypto.so.1.1

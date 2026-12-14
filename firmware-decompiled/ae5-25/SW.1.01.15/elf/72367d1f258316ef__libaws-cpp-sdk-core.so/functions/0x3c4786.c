@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 vector<string> 常量迭代器范围内查找与给定 string 值相等的元素，返回首个匹配或末尾迭代器。
 // 名称：__find_if<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,__gnu_cxx::__ops::_Iter_equals_val<std::__cxx11::string_const>>
 // 地址：0x3c4786
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、sanity 的调用。
+// 功能：估算 iov_iter 剩余数据跨越的物理页数量并以上限 maxpages 截断：遍历各向量按页边界累加页数，返回页数（达到上限即返回）。
 // 名称：iov_iter_npages
 // 地址：0xc0539400
 // 组件：Linux

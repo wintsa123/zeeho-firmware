@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：析构记录数组包装对象：写入虚表 PTR_FUN_00017dac，按 0x60 字节步长遍历 +4/+8 处的起止指针，对每个元素调用 0x17c50 执行虚析构，最后 operator_delete 释放 +4 处的连续存储。
 // 名称：FUN_00017dac
 // 地址：0x17dac
 // 组件：ec_manager_service

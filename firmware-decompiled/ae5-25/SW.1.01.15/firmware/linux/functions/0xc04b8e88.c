@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fsnotify_recalc_mask、__fsnotify_update_child_dentry_flags 的调用。
+// 功能：重新计算 inode 的 fsnotify 事件掩码：汇总 inode 所有 mark 的掩码写入 inode->i_fsnotify_mask，并据此更新子 dentry 的监视标志
 // 名称：fsnotify_recalc_inode_mask
 // 地址：0xc04b8e88
 // 组件：Linux

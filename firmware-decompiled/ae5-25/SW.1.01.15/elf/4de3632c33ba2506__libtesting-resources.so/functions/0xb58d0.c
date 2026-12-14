@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod 的调用。
+// 功能：按测试索引对总分片数取模判断当前测试是否应在本分片运行。
 // 名称：ShouldRunTestOnShard
 // 地址：0xb58d0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _DT_INIT 的调用。
+// 功能：libc 启动初始化例程：执行 _DT_INIT 和 .init_array 中的初始化函数。
 // 名称：__libc_csu_init
 // 地址：0x1710c
 // 组件：Launcher

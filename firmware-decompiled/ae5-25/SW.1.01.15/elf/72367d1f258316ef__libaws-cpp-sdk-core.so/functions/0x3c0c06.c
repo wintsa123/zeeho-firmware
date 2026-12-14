@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：以 ARM 独占访问循环实现 atomic<Aws::Utils::Threading::DefaultExecutor::State>::compare_exchange_strong：比较并交换执行器状态，失败时把实际值写回 expected 并设置内存屏障。
 // 名称：compare_exchange_strong
 // 地址：0x3c0c06
 // 组件：libaws-cpp-sdk-core.so

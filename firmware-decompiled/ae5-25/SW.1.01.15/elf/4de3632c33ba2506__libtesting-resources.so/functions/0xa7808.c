@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 testing::Test 的静态类型标识。
 // 名称：GetTestTypeId
 // 地址：0xa7808
 // 组件：libtesting-resources.so

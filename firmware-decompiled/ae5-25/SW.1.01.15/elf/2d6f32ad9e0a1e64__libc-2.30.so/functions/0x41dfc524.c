@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigprocmask、sched_setparam 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、sigprocmask、FUN_41d974ec、sched_setparam、sched_setscheduler，使用字符串 "__rlimit_resource"，并访问全局量 LAB_41dfc574，按多分支选择处理路径。
 // 名称：FUN_41dfc524
 // 地址：0x41dfc524
 // 组件：libc-2.30.so

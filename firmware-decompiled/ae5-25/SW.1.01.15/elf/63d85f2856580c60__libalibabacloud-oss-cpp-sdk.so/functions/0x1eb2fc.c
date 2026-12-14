@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str 的调用。
+// 功能：实现 stoi：处理相关业务逻辑；调用 std::__cxx11::stoi、std::__cxx11::string::c_str、__gnu_cxx::__stoa<long,int,char,int>，使用字符串 "stoi"，返回处理结果。
 // 名称：stoi
 // 地址：0x1eb2fc
 // 组件：libalibabacloud-oss-cpp-sdk.so

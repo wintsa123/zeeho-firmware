@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_platform_zeroize 的调用。
+// 功能：实现 mbedtls_md_hmac_starts：处理相关业务逻辑；调用 memset、mbedtls_platform_zeroize，操作全局量 LAB_0002b7b0，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_md_hmac_starts
 // 地址：0x2b718
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、Release 的调用。
+// 功能：TransferManager::HandlePutObjectResponse：处理单分片 PUT 异步结果，失败时记录错误并把分片置失败，成功时标记分片完成，并触发相应回调。
 // 名称：HandlePutObjectResponse
 // 地址：0x37e4c
 // 组件：libvehiclesignalmodule.so

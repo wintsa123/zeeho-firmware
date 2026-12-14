@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 coprocessor_movefromRt、FUN_41dd7ad8、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，使用字符串 "Fatal glibc error: gconv module reference cou…"，并访问全局量 DAT_41e60e08，根据条件分支处理。
 // 名称：FUN_41dd7c8c
 // 地址：0x41dd7c8c
 // 组件：libc-2.30.so

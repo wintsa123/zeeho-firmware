@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、memchr 的调用。
+// 功能：设置运行时 PM 自动挂起策略：写入 on 禁用 autosuspend，写入 auto 启用；加锁解析并处理换行。
 // 名称：level_store
 // 地址：0xc05c6d74
 // 组件：Linux

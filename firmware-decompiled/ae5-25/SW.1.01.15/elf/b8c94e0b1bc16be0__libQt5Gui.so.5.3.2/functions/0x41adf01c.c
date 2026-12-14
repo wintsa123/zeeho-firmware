@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::testAttribute、QVariant::toBool 的调用。
+// 功能：实现 synthesizeMouseFromTouchEventsEnabled：处理相关业务逻辑；调用 QGuiApplicationPrivate::synthesizeMouseFromTouchEventsEnabled、QCoreApplication::testAttribute、QVariant::toBool、QVariant::~QVariant，根据条件分支处理，返回处理结果。
 // 名称：synthesizeMouseFromTouchEventsEnabled
 // 地址：0x41adf01c
 // 组件：libQt5Gui.so.5.3.2

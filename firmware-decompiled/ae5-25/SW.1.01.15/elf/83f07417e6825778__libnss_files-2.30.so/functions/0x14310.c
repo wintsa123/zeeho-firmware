@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、__pthread_mutex_unlock 的调用。
+// 功能：实现 _nss_files_setspent：处理相关业务逻辑；调用 __pthread_mutex_lock、FUN_000142c4、__pthread_mutex_unlock，操作全局量 DAT_000271b0、DAT_000271c8，返回处理结果。
 // 名称：_nss_files_setspent
 // 地址：0x14310
 // 组件：libnss_files-2.30.so

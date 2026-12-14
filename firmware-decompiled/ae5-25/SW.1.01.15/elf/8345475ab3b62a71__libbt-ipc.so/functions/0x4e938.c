@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、reverse_bd_addr 的调用。
+// 功能：处理 AAP 串口事件：连接/断开/连接中事件更新状态并直接执行串口数据发送流程。
 // 名称：aap_evt_callback
 // 地址：0x4e938
 // 组件：libbt-ipc.so

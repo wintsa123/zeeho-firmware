@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41ae827e、FUN_41b4c9a6。
+// 功能：实现 nodeIds：处理相关业务逻辑；调用 QCss::StyleSelector::nodeIds、FUN_41ae827e、FUN_41b4c9a6、FUN_41ad6cfe、FUN_41ad6ade，使用字符串 "id"，读写参数对象字段，返回处理结果。
 // 名称：nodeIds
 // 地址：0x41b48626
 // 组件：libQt5Gui.so.5.3.2

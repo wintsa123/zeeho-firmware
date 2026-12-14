@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 weak_ptr、std::__future_base::_State_baseV2::_M_set_delayed_result 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00178ab2、FUN_00178ade、std::move<std::weak_ptr<std::__future_base::_State_baseV2>&>、weak_ptr、std::__future_base::_State_baseV2::_M_set_delayed_result，读写参数对象字段。
 // 名称：FUN_001782ac
 // 地址：0x1782ac
 // 组件：libalibabacloud-oss-cpp-sdk.so

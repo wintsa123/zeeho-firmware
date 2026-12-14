@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__memzero 的调用。
+// 功能：分配资源结构体：优先从 per-cpu 空闲链表取值，否则从 kmem_cache 分配并清零。
 // 名称：alloc_resource
 // 地址：0xc0421d68
 // 组件：Linux

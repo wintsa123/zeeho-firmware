@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::width、QPixmap::height 的调用。
+// 功能：实现 replace：处理相关业务逻辑；调用 QPixmapCache::replace、FUN_41afc648、QPixmap::width、QPixmap::height、QPixmap::depth，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：replace
 // 地址：0x41afcc22
 // 组件：libQt5Gui.so.5.3.2

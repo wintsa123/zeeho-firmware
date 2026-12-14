@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 save_mount_options、kmem_cache_alloc 的调用。
+// 功能：debugfs 的 fill_super 回调：解析挂载选项并 simple_fill_super 建立根目录，再把解析得到的 uid/gid/mode 应用到根 inode，失败返回错误码。
 // 名称：debug_fill_super
 // 地址：0xc04ecd00
 // 组件：Linux

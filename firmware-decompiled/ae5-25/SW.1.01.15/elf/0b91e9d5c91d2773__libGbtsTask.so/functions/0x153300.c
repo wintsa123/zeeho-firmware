@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtCmFreeUpstreamMessageContents 的调用。
+// 功能：实现 CsrBtMapcDeinit：清理、释放相关资源或注销对象；调用 CsrSchedMessageGet、CsrBtCmFreeUpstreamMessageContents、CsrBtMapcFreeDownstreamMessageContents、CsrStateEventExceptionWithInfo、CsrPmemFree，使用字符串 "D:/PROJECT/CFMOTO_RG450_J_P/Q23015_8368U_RG45…"，并访问全局量 DAT_00311d20，根据条件分支处理。
 // 名称：CsrBtMapcDeinit
 // 地址：0x153300
 // 组件：libGbtsTask.so

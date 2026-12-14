@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTaskQueueGet 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrPmemAlloc、CsrSchedTaskQueueGet、CsrSchedMessagePut、ObexUtilCliDisconnect、CsrBtMapcMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001537a8
 // 地址：0x1537a8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_cmp_int、mbedtls_mpi_init 的调用。
+// 功能：实现 mbedtls_mpi_exp_mod：处理相关业务逻辑；调用 mbedtls_mpi_cmp_int、mbedtls_mpi_init、memset、mbedtls_mpi_bitlen、mbedtls_mpi_grow，操作全局量 LAB_00030c2e、LAB_00030a2c，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_mpi_exp_mod
 // 地址：0x30814
 // 组件：libaiot.so

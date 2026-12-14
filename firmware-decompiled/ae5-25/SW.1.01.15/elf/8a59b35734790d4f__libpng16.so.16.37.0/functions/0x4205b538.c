@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、memcpy 的调用。
+// 功能：实现 png_read_row：查询、读取或获取所需数据；调用 FUN_4206464c、FUN_42063c90、FUN_42064568、png_error、FUN_420643a4，使用字符串 "Invalid attempt to read row data"，并访问全局量 LAB_4205b760，按多分支选择处理路径。
 // 名称：png_read_row
 // 地址：0x4205b538
 // 组件：libpng16.so.16.37.0

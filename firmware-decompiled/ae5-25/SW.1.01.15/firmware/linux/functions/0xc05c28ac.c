@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的入队路径（__usb_queue_reset_device），调用 usb_lock_device_for_reset、usb_reset_device、mutex_unlock。
+// 功能：异步复位工作项：对接口所属设备尝试加锁、调用 usb_reset_device 复位、解锁并释放接口引用。
 // 名称：__usb_queue_reset_device
 // 地址：0xc05c28ac
 // 组件：Linux

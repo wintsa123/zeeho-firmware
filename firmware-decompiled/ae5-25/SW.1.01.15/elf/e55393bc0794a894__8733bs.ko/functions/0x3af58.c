@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_set_hwreg、rtw_hal_rcr_set_chk_bssid 的调用。
+// 功能：实现 mlmeext_joinbss_event_callback：处理相关业务逻辑；调用 rtw_hal_set_hwreg、rtw_hal_rcr_set_chk_bssid、rtw_btcoex_connect_notify、update_bmc_sta、update_IOT_info，使用字符串 "%s%sRTW: =>%s - End to Connection without 4-w…"，根据条件分支处理，包含循环遍历。
 // 名称：mlmeext_joinbss_event_callback
 // 地址：0x3af58
 // 组件：8733bs.ko

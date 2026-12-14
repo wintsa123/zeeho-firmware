@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、VectorSignedToFloat 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、VectorSignedToFloat、ABS，使用字符串 "qmin <= qmax"，并访问全局量 LAB_002f34c6，根据条件分支处理。
 // 名称：FUN_002f345c
 // 地址：0x2f345c
 // 组件：libavcodec.so.56.13.100

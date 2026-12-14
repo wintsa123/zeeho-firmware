@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_init_one、mmc_set_data_timeout 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、sg_init_one、mmc_set_data_timeout、mmc_wait_for_req，根据条件分支处理，返回处理结果。
 // 名称：FUN_00014f28
 // 地址：0x14f28
 // 组件：mmc_core.ko

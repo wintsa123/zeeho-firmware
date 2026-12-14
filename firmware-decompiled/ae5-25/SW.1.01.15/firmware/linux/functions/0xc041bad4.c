@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_f080a840 与掩码 0x20 按位与的结果是否为零。
+// 功能：查询 CVBS ADC 模拟域模式：f080a818 低 4 位为 1 时检查 f080a840 bit5，清零返回 12，否则 8。
 // 名称：psu_videoin_analog_cvbs_adc_mode
 // 地址：0xc041bad4
 // 组件：Linux

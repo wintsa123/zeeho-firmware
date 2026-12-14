@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupView::refreshView4SettingChange：打印 RefreshViewPage 消息，消息 1/2 调用 RefreshSelectItem 局部刷新，消息 0/4 调用 refreshViewAll 并随后发出 viewListChanged。
 // 名称：refreshView4SettingChange
 // 地址：0x6c7d4
 // 组件：libsetupviews.so.1.0.0

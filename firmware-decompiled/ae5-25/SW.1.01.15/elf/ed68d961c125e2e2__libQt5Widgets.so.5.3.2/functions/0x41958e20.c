@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::isEmpty、QPainterPath::controlPointRect 的调用。
+// 功能：实现 collidesWithPath：处理相关业务逻辑；调用 QGraphicsItem::collidesWithPath、QPainterPath::isEmpty、FUN_4195481c、QPainterPath::controlPointRect、QRectF::intersects，根据条件分支处理，返回处理结果。
 // 名称：collidesWithPath
 // 地址：0x41958e20
 // 组件：libQt5Widgets.so.5.3.2

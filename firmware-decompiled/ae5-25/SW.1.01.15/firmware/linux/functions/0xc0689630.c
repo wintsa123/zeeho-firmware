@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_local_error 的调用。
+// 功能：xfrm4本地错误处理：调用ip_local_error向发送方socket报告错误。
 // 名称：xfrm4_local_error
 // 地址：0xc0689630
 // 组件：Linux

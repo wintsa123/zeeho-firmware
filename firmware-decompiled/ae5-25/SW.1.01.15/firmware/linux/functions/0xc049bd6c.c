@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、strncpy_from_user 的调用。
+// 功能：从用户空间复制路径名：getname_flags 分配 filename、处理空串与长度上限、strncpy_from_user 拷贝，失败时释放并返回错误；处理 audit 路径名记录。
 // 名称：getname_flags
 // 地址：0xc049bd6c
 // 组件：Linux

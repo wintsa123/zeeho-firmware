@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x5dc 写入 param_1 偏移 0x118 处的操作。
+// 功能：AGC 远端不活跃控制：根据远端活动计数平滑更新 +0x118 的增益/等待值。
 // 名称：WebRtcAgc_SpeakerInactiveCtrl
 // 地址：0x86cc8
 // 组件：libbt-ipc.so

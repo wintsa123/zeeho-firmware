@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的映射路径（usb_gadget_map_request_by_dev），调用 sg_next、software_udf、dev_err。
+// 功能：为 usb_request 建立 DMA 映射：处理带 DMA 缓冲的请求，按方向调用 dma_map_page/页映射并设置 request.dma；映射失败 dev_err 返回 -EFAULT。
 // 名称：usb_gadget_map_request_by_dev
 // 地址：0xc05d28e4
 // 组件：Linux

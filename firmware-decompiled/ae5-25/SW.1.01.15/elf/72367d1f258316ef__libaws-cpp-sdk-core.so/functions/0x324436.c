@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find、SetScheme 的调用。
+// 功能：查找 :// 分隔符：存在时截取前缀解析 scheme 并设置，否则设为 HTTP
 // 名称：ExtractAndSetScheme
 // 地址：0x324436
 // 组件：libaws-cpp-sdk-core.so

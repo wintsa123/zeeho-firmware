@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x4c 处的操作。
+// 功能：更新 HPACK 编码器最大动态表尺寸：置位待发送标志，记录请求的新尺寸，并把待编码的最小表尺寸更新为请求值与已记录最小值的较小者
 // 名称：aws_hpack_encoder_update_max_table_size
 // 地址：0x444ab6
 // 组件：libaws-cpp-sdk-core.so

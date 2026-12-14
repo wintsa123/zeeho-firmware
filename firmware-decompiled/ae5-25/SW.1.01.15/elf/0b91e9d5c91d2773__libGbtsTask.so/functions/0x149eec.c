@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdcGetUint16Direct 的调用。
+// 功能：实现 CsrBtHidhSdpProfileVersion：处理相关业务逻辑；调用 block、CsrBtSdcGetUint16Direct，读写参数对象字段。
 // 名称：CsrBtHidhSdpProfileVersion
 // 地址：0x149eec
 // 组件：libGbtsTask.so

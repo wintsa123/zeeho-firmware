@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock 的调用。
+// 功能：实现 CRYPTO_dup_ex_data：处理相关业务逻辑；调用 CRYPTO_lock，使用字符串 "ex_data.c"，并访问全局量 DAT_0037275c，根据条件分支处理。
 // 名称：CRYPTO_dup_ex_data
 // 地址：0x1bf6c0
 // 组件：libECSDK.so

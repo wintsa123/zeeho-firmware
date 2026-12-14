@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_recv_errqueue、skb_recv_datagram 的调用。
+// 功能：用户态读取 AF_PACKET 数据包：校验 recvmsg 标志，MSG_ERRQUEUE 走 sock_recv_errqueue；skb_recv_datagram 从队列取包，按需调用 packet_rcv_has_room 刷新压力状态，拷贝 sockaddr_ll（含 vnet 头信息）、载荷与时间戳，用户缓冲不足时置 MSG_TRUNC，最后 skb_free_datagram。
 // 名称：packet_recvmsg
 // 地址：0xc06c42f4
 // 组件：Linux

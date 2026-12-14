@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：实现 EC_POINTs_make_affine：处理相关业务逻辑；调用 ERR_put_error，使用字符串 "ec_lib.c"，并访问全局量 LAB_001fef9e，根据条件分支处理。
 // 名称：EC_POINTs_make_affine
 // 地址：0x1fef6c
 // 组件：libECSDK.so

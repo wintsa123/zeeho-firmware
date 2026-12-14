@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(ushort *)((int)param_3 + 6) & 0xfff 分派处理分支。
+// 功能：实现 cfg80211_wext_siwauth：处理相关业务逻辑；操作全局量 LAB_0002b676，按多分支选择处理路径，读写参数对象字段，使用常量 0x1cc、0xffffffa1、0xfff。
 // 名称：cfg80211_wext_siwauth
 // 地址：0x2b4e8
 // 组件：cfg80211.ko

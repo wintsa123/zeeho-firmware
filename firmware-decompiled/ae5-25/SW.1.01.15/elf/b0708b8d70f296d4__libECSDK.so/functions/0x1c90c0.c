@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 BN_CTX_start、BN_CTX_get、BN_init、BN_MONT_CTX_set_locked、BN_num_bits，操作全局量 LAB_001c9392、LAB_001c93d4，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001c90c0
 // 地址：0x1c90c0
 // 组件：libECSDK.so

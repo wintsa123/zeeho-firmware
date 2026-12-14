@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：打开光盘块设备：持锁取得设备引用，自动 PM 取得设备并调用 check_disk_change 检查介质更换，再由 cdrom_open 处理打开逻辑，失败时回滚 PM 与引用。
 // 名称：sr_block_open
 // 地址：0xc05a3c50
 // 组件：Linux

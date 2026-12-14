@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disk_part_iter_next、part_round_stats 的调用。
+// 功能：输出 /proc/diskstats：遍历所有磁盘分区，打印主次设备号、名称及读写 IO 次数、合并数、扇区数、耗时等统计。
 // 名称：diskstats_show
 // 地址：0xc0524a08
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、mbedtls_ssl_flush_output 的调用。
+// 功能：实现 mbedtls_ssl_handshake_step：处理相关业务逻辑；调用 mbedtls_debug_print_msg、mbedtls_ssl_flush_output、mbedtls_ssl_flight_transmit、mbedtls_ssl_config_defaults、mbedtls_ssl_write_version，使用字符串 "external/mbedtls/library/ssl_cli.c"，并访问全局量 LAB_00024320，按多分支选择处理路径。
 // 名称：mbedtls_ssl_handshake_step
 // 地址：0x27606
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 drain_pages_zone_constprop_0、first_online_pgdat 的调用。
+// 功能：排空本地（或所有 zone）的 per-cpu 页缓存：若指定 zone 则直接 drain 该 zone，否则遍历在线 pgdat/zone 逐个 drain。
 // 名称：drain_local_pages
 // 地址：0xc0465efc
 // 组件：Linux

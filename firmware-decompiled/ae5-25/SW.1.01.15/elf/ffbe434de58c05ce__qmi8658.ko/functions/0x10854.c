@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、qmi8658_read_reg 的调用。
+// 功能：实现 qmi8658_getreg：处理相关业务逻辑；调用 printk、qmi8658_read_reg、sprintf，使用字符串 "qmi8658%s "，并访问全局量 DAT_0001368a。
 // 名称：qmi8658_getreg
 // 地址：0x10854
 // 组件：qmi8658.ko

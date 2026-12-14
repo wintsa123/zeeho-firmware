@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,295 · 未确认 845 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 33 · 已解释 0 · 剩余疑点 33
+正文 1,295 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 33 · 已解释 0 · 剩余疑点 33
 
 原件路径 `filesystems/spsdk/lib/libcurl.so`、`filesystems/spsdk/lib/libcurl.so.4`、`filesystems/spsdk/lib/libcurl.so.4.8.0`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · curl\_easy\_getinfo、curl\_escape、curl\_pushheader\_bynum。以下功能依据静态注释推断。
+共享库 · free、thunk\_FUN\_00023ad8、curl\_global\_init。以下功能依据静态注释推断。
 
-- [0x24558](functions/0x24558.c) 将调用转交给 FUN\_0002a9cc。
-- [0x24d2c](functions/0x24d2c.c) 将调用转交给 curl\_easy\_escape。
-- [0x31f58](functions/0x31f58.c) 直接返回常量 0。
+- [0x18ee4](functions/0x18ee4.c) 实现 free：清理、释放相关资源或注销对象；操作全局量 DAT\_00075874。
+- [0x23c1c](functions/0x23c1c.c) 实现 thunk\_FUN\_00023ad8：处理相关业务逻辑；调用 memcpy，操作全局量 DAT\_00075874、LAB\_00023b10，根据条件分支处理，包含循环遍历。
+- [0x241b4](functions/0x241b4.c) 实现 curl\_global\_init：初始化、分配或创建对象并建立所需关联；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、sched\_yield、FUN\_0002405c，操作全局量 DAT\_00076dc0，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 
-[0x24558](functions/0x24558.c) → [0x2a9cc](functions/0x2a9cc.c) · [0x17068](functions/0x17068.c) → [0x18190](functions/0x18190.c) · [0x18214](functions/0x18214.c) → [0x181b4](functions/0x181b4.c) · [0x18258](functions/0x18258.c) → [0x50620](functions/0x50620.c) · [0x183cc](functions/0x183cc.c) → [0x18390](functions/0x18390.c)
+[0x241b4](functions/0x241b4.c) → [0x2405c](functions/0x2405c.c) · [0x17068](functions/0x17068.c) → [0x18190](functions/0x18190.c) · [0x18214](functions/0x18214.c) → [0x181b4](functions/0x181b4.c) · [0x18258](functions/0x18258.c) → [0x50620](functions/0x50620.c) · [0x183cc](functions/0x183cc.c) → [0x18390](functions/0x18390.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SharedBuffer::edit、tolower 的调用。
+// 功能：实现 makeLower：处理相关业务逻辑；调用 android::String16::makeLower、FUN_0001c9ee、SharedBuffer::edit、tolower，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：makeLower
 // 地址：0x1ce48
 // 组件：libutils.so

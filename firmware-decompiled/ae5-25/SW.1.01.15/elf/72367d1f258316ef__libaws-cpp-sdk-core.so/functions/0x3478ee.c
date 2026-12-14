@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 Aws::Utils::DocumentView::IsIntegerType。
+// 功能：对 char 字符串区间执行 all_of 式判定：以 FUN_00347948 查找谓词失败位置，返回该位置是否到达尾迭代器（全部满足）。
 // 名称：FUN_003478ee
 // 地址：0x3478ee
 // 组件：libaws-cpp-sdk-core.so

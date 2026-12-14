@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf 的调用。
+// 功能：scnprintf 可变参数包装：先取出 va_list 再调用 vsnprintf 做有界格式化
 // 名称：scnprintf
 // 地址：0xc0536254
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、calloc 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、calloc、plist_get_node_type、strdup、FUN_000120a8，使用字符串 "data"，并访问全局量 LAB_00017210，按多分支选择处理路径。
 // 名称：FUN_000170f0
 // 地址：0x170f0
 // 组件：libplist-2.0.so.3.3.0

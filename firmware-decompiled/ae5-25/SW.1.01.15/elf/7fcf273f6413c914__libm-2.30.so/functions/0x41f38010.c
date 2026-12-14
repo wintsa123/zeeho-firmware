@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、feraiseexcept 的调用。
+// 功能：实现 llrintf32：处理相关业务逻辑；调用 ABS、feraiseexcept，操作全局量 DAT_41f5ea70、LAB_41f38076，根据条件分支处理，返回处理结果。
 // 名称：llrintf32
 // 地址：0x41f38010
 // 组件：libm-2.30.so

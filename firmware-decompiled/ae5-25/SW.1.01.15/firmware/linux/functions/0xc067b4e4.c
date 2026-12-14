@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 igmp_mcf_get_next、__local_bh_enable_ip 的调用。
+// 功能：/proc/net/igmp_mcf序列遍历起点：加RCU读锁并按seq位置找到设备组播链表中的首个源项。
 // 名称：igmp_mcf_seq_start
 // 地址：0xc067b4e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_reboot_notifier、del_mtd_partitions 的调用。
+// 功能：注销 MTD 设备及其分区：先注销重启通知，删除分区，再调用 del_mtd_device 注销主设备。
 // 名称：mtd_device_unregister
 // 地址：0xc05a8cac
 // 组件：Linux

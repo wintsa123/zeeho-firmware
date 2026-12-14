@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的注册路径（devm_rtc_device_register），调用 devres_alloc_node、rtc_device_register、devres_add。
+// 功能：托管式注册 RTC 设备：用 devres_alloc_node 分配释放记录并调用 rtc_device_register，成功后把设备指针记录到 devres 节点并注册到设备资源链表，失败时释放记录。
 // 名称：devm_rtc_device_register
 // 地址：0xc05e99d8
 // 组件：Linux

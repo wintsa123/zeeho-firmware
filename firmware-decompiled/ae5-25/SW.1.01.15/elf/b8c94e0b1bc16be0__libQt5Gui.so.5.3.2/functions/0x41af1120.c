@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 constScanLine 的调用。
+// 功能：实现 allGray：处理相关业务逻辑；调用 QImage::allGray、FUN_41af4dd8、constScanLine、FUN_41af4e70，操作全局量 DAT_41bf9ec8、DAT_41bf9ca4，按多分支选择处理路径，包含循环遍历。
 // 名称：allGray
 // 地址：0x41af1120
 // 组件：libQt5Gui.so.5.3.2

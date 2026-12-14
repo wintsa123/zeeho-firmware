@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：销毁并释放 smithy::components::tracing::MeterProvider 对象：非空时调用析构函数再 Free。
 // 名称：Delete<smithy::components::tracing::MeterProvider>
 // 地址：0x3c20ae
 // 组件：libaws-cpp-sdk-core.so

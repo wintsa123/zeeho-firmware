@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_get_table、HintPreloadData 的调用。
+// 功能：查找指定设备的 IPv6 默认路由（按网关匹配），返回路由项引用。
 // 名称：rt6_get_dflt_router
 // 地址：0xc06a68a0
 // 组件：Linux

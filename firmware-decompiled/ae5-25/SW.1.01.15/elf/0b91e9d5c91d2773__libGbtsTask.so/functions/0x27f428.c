@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rfc_get_mux_by_cid：查询、读取或获取所需数据；调用 block，包含循环遍历，读写参数对象字段。
 // 名称：rfc_get_mux_by_cid
 // 地址：0x27f428
 // 组件：libGbtsTask.so

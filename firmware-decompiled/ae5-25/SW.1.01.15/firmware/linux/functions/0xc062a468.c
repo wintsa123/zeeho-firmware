@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：读取模块 EEPROM：优先通过 PHY 的 get_module_eeprom 回调，否则调用 ethtool_ops 的 get_module_eeprom，缺少回调返回 -EOPNOTSUPP。
 // 名称：__ethtool_get_module_eeprom
 // 地址：0xc062a468
 // 组件：Linux

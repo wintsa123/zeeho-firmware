@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、xmlXPathNodeSetCreate 的调用。
+// 功能：实现 xmlXPathLeadingSorted：处理相关业务逻辑；调用 SBORROW4、xmlXPathNodeSetCreate、xmlXPathNodeSetContains、xmlXPathNodeSetAddUnique，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：xmlXPathLeadingSorted
 // 地址：0x6b360
 // 组件：libxml2.so.2.9.4

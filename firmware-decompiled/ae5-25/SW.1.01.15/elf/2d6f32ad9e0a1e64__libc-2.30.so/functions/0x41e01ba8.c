@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、coprocessor_movefromRt 的调用。
+// 功能：实现 fts64_read：查询、读取或获取所需数据；调用 FUN_41e0113c、open、coprocessor_movefromRt、close、free，操作全局量 LAB_41e01c48、LAB_41e01c5c，根据条件分支处理，包含循环遍历。
 // 名称：fts64_read
 // 地址：0x41e01ba8
 // 组件：libc-2.30.so

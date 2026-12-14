@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4、ptrace_request 的调用。
+// 功能：ARM ptrace 请求分发：处理 PEEKUSR/POKEUSR、获取/设置 GPR、FPA、VFP、TLS 等寄存器与调试请求，其余转 ptrace_request
 // 名称：arch_ptrace
 // 地址：0xc040ec90
 // 组件：Linux

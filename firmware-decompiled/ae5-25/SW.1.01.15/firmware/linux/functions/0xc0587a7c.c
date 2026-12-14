@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_init、mutex_lock 的调用。
+// 功能：注册 attribute container：初始化内嵌 klist，并把容器链接入全局容器链表，供设备匹配触发。
 // 名称：attribute_container_register
 // 地址：0xc0587a7c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_put、bio_endio 的调用。
+// 功能：链式子 bio 的完成回调：把子 bio 的状态传给父 bio（父状态为空时），释放子 bio，再调用父 bio 的 bio_endio 推进链式完成。
 // 名称：bio_chain_endio
 // 地址：0xc0517e90
 // 组件：Linux

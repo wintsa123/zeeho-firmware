@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::toMSecsSinceEpoch 的调用。
+// 功能：实现 qHash：处理相关业务逻辑；调用 QDateTime::toMSecsSinceEpoch，返回处理结果。
 // 名称：qHash
 // 地址：0x414f3ac8
 // 组件：libQt5Core.so.5.3.2

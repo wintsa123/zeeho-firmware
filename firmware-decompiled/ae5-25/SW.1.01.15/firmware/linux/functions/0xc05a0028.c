@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scmd_printk、scsi_device_set_state 的调用。
+// 功能：sd 错误处理动作判定：根据命令完成状态与 sense 信息决定重试或失败；介质访问超时累计超过阈值时打印提示并把设备置为离线。
 // 名称：sd_eh_action
 // 地址：0xc05a0028
 // 组件：Linux

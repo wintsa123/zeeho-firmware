@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_inode、alloc_inode 的调用。
+// 功能：按自定义 test/hash 获取 inode：先 find_inode 查找现有 inode，命中则等待 I_NEW 完成；否则 alloc_inode 新建并 insert_inode_locked4，返回 inode（inode->i_state 含 I_NEW 表示需调用者初始化）。
 // 名称：iget5_locked
 // 地址：0xc04a3494
 // 组件：Linux

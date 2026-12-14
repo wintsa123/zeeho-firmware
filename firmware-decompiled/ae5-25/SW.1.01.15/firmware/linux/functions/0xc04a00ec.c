@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：以深度优先遍历 dentry 子树：维护遍历状态（当前节点、父节点、回调返回值），按 enter/visit/leave 阶段调用回调，处理 DCACHE_RCUACCESS 回收、锁重试与 revalidate 标记。
 // 名称：d_walk
 // 地址：0xc04a00ec
 // 组件：Linux

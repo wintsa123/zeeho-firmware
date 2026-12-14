@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 core_sysdep_sleep：执行同步、等待或加解锁操作；操作全局量 LAB_0001975c。
 // 名称：core_sysdep_sleep
 // 地址：0x1a500
 // 组件：libaiot.so

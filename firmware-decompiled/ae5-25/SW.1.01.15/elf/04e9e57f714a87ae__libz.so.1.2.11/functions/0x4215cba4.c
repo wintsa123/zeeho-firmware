@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 deflateInit2_ 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 malloc、FUN_4215c068、free、deflateInit2_，使用字符串 "out of memory"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4215cba4
 // 地址：0x4215cba4
 // 组件：libz.so.1.2.11

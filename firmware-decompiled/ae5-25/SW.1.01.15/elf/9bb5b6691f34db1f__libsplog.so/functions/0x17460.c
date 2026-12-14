@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 system、__android_log_print 的调用。
+// 功能：实现 shellexe：处理相关业务逻辑；调用 splog::LogService::shellexe、system、__android_log_print、__errno_location、strerror，使用字符串 "system error! "，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：shellexe
 // 地址：0x17460
 // 组件：libsplog.so

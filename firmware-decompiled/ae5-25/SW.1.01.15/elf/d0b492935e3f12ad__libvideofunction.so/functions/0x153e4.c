@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EIPC_Init、IPC_FunctionCall 的调用。
+// 功能：实现 PE_ES_Init：初始化、分配或创建对象并建立所需关联；调用 printf、EIPC_Init、puts、IPC_FunctionCall，使用字符串 "[fn_name]:[\x1b[33m%s\x1b[0m], [line]: \x1b[3…"，根据条件分支处理，返回处理结果。
 // 名称：PE_ES_Init
 // 地址：0x153e4
 // 组件：libvideofunction.so

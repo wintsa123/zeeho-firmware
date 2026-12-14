@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：ActiveLable::keyReleaseEvent：输出调试日志后，把按键释放事件转发给所属对象（*(this+4)+8 处对象）虚表 +0x60 的 keyReleaseEvent。
 // 名称：keyReleaseEvent
 // 地址：0x5329c
 // 组件：libcfeasyconnect.so

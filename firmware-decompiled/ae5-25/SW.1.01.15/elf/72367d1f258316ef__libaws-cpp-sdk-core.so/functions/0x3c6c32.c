@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：在 string→SsoSession 红黑树中执行 lower_bound 包装：处理空树/边界后调用内部 _M_lower_bound 返回首个不小于键的迭代器。
 // 名称：lower_bound
 // 地址：0x3c6c32
 // 组件：libaws-cpp-sdk-core.so

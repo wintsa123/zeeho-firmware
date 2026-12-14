@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销inet_diag协议handler：mutex下清除handlers表项。
 // 名称：inet_diag_unregister
 // 地址：0xc068770c
 // 组件：Linux

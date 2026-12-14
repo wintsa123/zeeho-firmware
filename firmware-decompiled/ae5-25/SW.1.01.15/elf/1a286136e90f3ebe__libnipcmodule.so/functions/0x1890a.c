@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QStringList 共享数据销毁：逆序析构各 QString 元素后调用 QListData::dispose 释放数组。
 // 名称：FUN_0001890a
 // 地址：0x1890a
 // 组件：libnipcmodule.so

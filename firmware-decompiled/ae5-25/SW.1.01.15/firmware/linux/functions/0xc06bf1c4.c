@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、ipv6_gso_pull_exthdrs 的调用。
+// 功能：IPv6 GRO接收：检查IPv6头并跳过扩展头，按流比较地址与长度合并同流skb（memcmp与部分校验和验证），更新GRO统计。
 // 名称：ipv6_gro_receive
 // 地址：0xc06bf1c4
 // 组件：Linux

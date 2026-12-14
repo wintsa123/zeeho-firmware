@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp 的调用。
+// 功能：实现 _M_clear：清理、释放相关资源或注销对象；调用 sp、operator_delete，包含循环遍历。
 // 名称：_M_clear
 // 地址：0x4ecbc
 // 组件：libbluetooth_service.so

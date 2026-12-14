@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node、const 的调用。
+// 功能：为 CoreErrors 错误映射分配红黑树节点，并用长度20的字符数组键和 AWSError<CoreErrors> 值构造 pair<const string,AWSError> 节点内容。
 // 名称：_M_create_node<char_const(&)[20],Aws::Client::AWSError<Aws::Client::CoreErrors>>
 // 地址：0x3c5680
 // 组件：libaws-cpp-sdk-core.so

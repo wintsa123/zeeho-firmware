@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__bitmap_complement 的调用。
+// 功能：把新的 link_mode bitmap 转回旧的 32 位掩码，并通过检查高 17 位是否被置位来返回是否有信息丢失。
 // 名称：ethtool_convert_link_mode_to_legacy_u32
 // 地址：0xc062a52c
 // 组件：Linux

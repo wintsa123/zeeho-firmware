@@ -9,7 +9,7 @@
     "external": 42,
     "entries": 205,
     "functions": 163,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -490,9 +490,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13e8c.c",
-      "sha256": "e81bc8e0c13fd56568e013eabfea21e5b776604d76bcbb57b8188f5a4407c1cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "504ff8254ffd8dbe8e8ae11d7c3cde5e12cf31725f3054d46fb7d8731104e872",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __aeabi_atexit、pthread_mutex_init；操作全局量 DAT_00026140、DAT_00026108"
     },
     {
       "address": "0x13fac",
@@ -970,9 +971,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbManager::requestHiCarNcmSwitch",
       "relative_path": "functions/0x142f0.c",
-      "sha256": "fe4dbd47d88412aca1f22b3083e236d9c903099fd9b89463a5a1d04ba0016a38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c8a88d239ba0742a44e504333464c69591aec4f402464a48d55c4313659d315",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbManager::requestHiCarNcmSwitch；返回处理结果"
     },
     {
       "address": "0x14304",
@@ -981,9 +983,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbManager::getUsbSerialNumber[abi:cxx11]",
       "relative_path": "functions/0x14304.c",
-      "sha256": "0ce94f6ef0a5a3f8f14ce9325df20bd58c948bf0671400008c06fa7c281cc49c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecff0cda7dd7bb71f51124f9a05b6ec45d88068bb0e7ce55f93b2e4facf3f65f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbManager::getUsbSerialNumber_abi_cxx11_；操作全局量 DAT_00026140；返回处理结果"
     },
     {
       "address": "0x1431c",
@@ -1434,9 +1437,10 @@
       "mode": "Thumb",
       "qualified_name": "usb::UsbManagerDeathNotifier::binderDied",
       "relative_path": "functions/0x14654.c",
-      "sha256": "70da557b41492bb0f9280325a88ce7a50f271892e77eb30698a05852b011c2da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09d3c6b150f1182a1af6a5a9d929a2bc6861c3c1b9ff75f698b0250ac091d183",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 usb::UsbManagerDeathNotifier::binderDied、__android_log_print、exit；使用字符串 \"UsbManager\"；返回处理结果"
     },
     {
       "address": "0x14674",
@@ -1574,9 +1578,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1484c.c",
-      "sha256": "ba5a6d9d719e2a5189a4c4f79653d4928d0fbed465bcde2f84b695a016eaf530",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d812453499fd7350a8b4a6e04091f24af0421cd2acc643efaee46dd05edd0fe0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong；使用字符串 \"UsbManager\"；并访问全局量 DAT_00026110"
     },
     {
       "address": "0x14ad8",

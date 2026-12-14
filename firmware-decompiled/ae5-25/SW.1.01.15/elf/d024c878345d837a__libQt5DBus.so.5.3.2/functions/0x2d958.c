@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::isSignalConnected、QMetaObject::methodCount 的调用。
+// 功能：实现 disconnectNotify：清理、释放相关资源或注销对象；调用 QDBusAbstractInterface::disconnectNotify、QObject::isSignalConnected、QMetaObject::methodCount、QMetaObject::method、QMetaMethod::methodType，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：disconnectNotify
 // 地址：0x2d958
 // 组件：libQt5DBus.so.5.3.2

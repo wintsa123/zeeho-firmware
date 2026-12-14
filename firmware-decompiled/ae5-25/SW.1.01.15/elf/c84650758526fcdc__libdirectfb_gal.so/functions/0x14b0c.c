@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType 的调用。
+// 功能：实现 galSetState：设置、写入或发送数据；调用 gcoHAL_GetHardwareType、gcoHAL_SetHardwareType、_FlushPendingPrimitives、dfb_pixel_from_color、gal_pixel_to_color_wo_expantion，使用字符串 "gal_validate_source"，并访问全局量 LAB_00015030，按多分支选择处理路径。
 // 名称：galSetState
 // 地址：0x14b0c
 // 组件：libdirectfb_gal.so

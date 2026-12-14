@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：求值端点条件表达式：解析并读取条件，检查布尔结果，失败时报错；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054d6f4
 // 地址：0x54d6f4
 // 组件：libaws-cpp-sdk-core.so

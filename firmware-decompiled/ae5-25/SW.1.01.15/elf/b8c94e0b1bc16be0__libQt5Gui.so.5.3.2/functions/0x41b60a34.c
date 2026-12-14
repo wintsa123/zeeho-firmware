@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toRgb、green 的调用。
+// 功能：实现 green：处理相关业务逻辑；调用 QColor::green、toRgb，根据条件分支处理，返回处理结果。
 // 名称：green
 // 地址：0x41b60a34
 // 组件：libQt5Gui.so.5.3.2

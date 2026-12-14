@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：标记重试令牌对应操作成功
 // 名称：aws_retry_token_record_success
 // 地址：0x467188
 // 组件：libaws-cpp-sdk-core.so

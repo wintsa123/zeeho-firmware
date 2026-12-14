@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：计算ESP封装后的MTU：根据状态加密开销与设备MTU计算返回可用MTU。
 // 名称：esp4_get_mtu
 // 地址：0xc06860c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_mc_reset、mld_del_delrec 的调用。
+// 功能：设备地址或映射变化时重建组播：ipv6_mc_reset复位后逐组mld_del_delrec并igmp6_group_added重新报告。
 // 名称：ipv6_mc_remap
 // 地址：0xc06b4444
 // 组件：Linux

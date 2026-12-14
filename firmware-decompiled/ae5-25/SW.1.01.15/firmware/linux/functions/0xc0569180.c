@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、__get_user_4 的调用。
+// 功能：随机设备 ioctl：处理 RNDGETENTCNT、RNDADDTOENTCNT、RNDADDENTROPY、RNDZAPENTCNT、RNDCLEARPOOL、RNDRESEEDCRNG 等，校验 CAP_SYS_ADMIN 后读写熵计数和随机池。
 // 名称：random_ioctl
 // 地址：0xc0569180
 // 组件：Linux

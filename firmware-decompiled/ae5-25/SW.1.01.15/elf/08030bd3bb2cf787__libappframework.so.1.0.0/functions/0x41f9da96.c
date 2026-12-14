@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QSharedPointer 的调用。
+// 功能：QHash<QString,QSharedPointer<Activity>>::duplicateNode：复制哈希节点，含 QString 键引用与 QSharedPointer<Activity> 值。
 // 名称：duplicateNode
 // 地址：0x41f9da96
 // 组件：libappframework.so.1.0.0

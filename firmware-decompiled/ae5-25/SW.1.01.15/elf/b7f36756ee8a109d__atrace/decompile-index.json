@@ -9,7 +9,7 @@
     "external": 78,
     "entries": 194,
     "functions": 116,
-    "unconfirmed": 28,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -770,9 +770,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12094.c",
-      "sha256": "18be3aa716ff3fd91fe50425313e01ad41d0c4ab6ef6ce620baaec2d33e71bd9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b0a94d045bde95dda9a2138516310b78cb884c3d7b4bf5813a7137eeca06609",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、FUN_00012e74、FUN_00013034、getopt_long、FUN_00013270；使用字符串 \"--help\"；并访问全局量 LAB_000120bc"
     },
     {
       "address": "0x12d60",
@@ -780,9 +781,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12d60.c",
-      "sha256": "4214b1baffda44d5e3f70dd98a132825b64b0d614d22d7446baaddba6aaee573",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8cef78141de043f1c44f5ffe56d2a6170dd447ef86f2ac36884576472651ac46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __aeabi_atexit；操作全局量 DAT_00026208、DAT_00026210"
     },
     {
       "address": "0x12d98",
@@ -876,9 +878,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_move_forward",
       "relative_path": "functions/0x12ee2.c",
-      "sha256": "ae7bd9aee1616c79e39a20d02a8839a801a97dc135b34721083370a2ec4661ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "68309eb121dde864909402c7c358656174ca79bf72ee90a2d862fd24f22a9757",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011fd0；返回处理结果"
     },
     {
       "address": "0x12eec",
@@ -887,9 +890,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_move_backward",
       "relative_path": "functions/0x12eec.c",
-      "sha256": "3f2847b20e4b17a69e8c4ae46bf9794ba8601eb3dac22f61b54b6ba5c5193017",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a128bc2136008ed44ed2eb7257d11cc0165518c6e2e5a41cbb299ea358974a69",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011fd0；返回处理结果"
     },
     {
       "address": "0x12ef6",
@@ -898,9 +902,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_copy",
       "relative_path": "functions/0x12ef6.c",
-      "sha256": "87eff115d5ae286092d138d01be50d2f31acbf4c55cc24ac2e1cf970456220ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "750ebb1fef616e8879238fdca1b57d8d2089d8bb77f060977e7c50fbc3620baa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12f12",
@@ -909,9 +914,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_splat",
       "relative_path": "functions/0x12f12.c",
-      "sha256": "3afca5b9183b1fdb2c02e4ddbd233debef384d52ae0ad4139a5e9a0f7ed55dba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "844d9e2a0293727df55a107b5f1ff86a1ecde8c34e730da6987b7a808e10b407",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12f2c",
@@ -920,9 +926,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_destroy",
       "relative_path": "functions/0x12f2c.c",
-      "sha256": "f383c4152344a91d8e6dd2b6b67d8c7f4df53cd8d201ac9ccc35971a1e439d3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc0680feb4502e5a53c7632ac4fe6df2395b08f19aede6f1d2778127f1142afe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::~String16；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12f42",
@@ -931,9 +938,10 @@
       "mode": "Thumb",
       "qualified_name": "android::Vector<android::String16>::do_construct",
       "relative_path": "functions/0x12f42.c",
-      "sha256": "368637d0df9fa0011b1f976571719fe1f0950cb64978e0090f015af785c4d168",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9dbdd18cabc068ed6f637ef04433f695db7e60e9031721d1322e45b4a964430d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 android::String16::String16；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x12f58",
@@ -941,9 +949,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12f58.c",
-      "sha256": "4d6de05fbe1306a8a1d82fe5a1971226d6c0608925069f1bf0d46fb32a97394f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1706a4eb4f0ea2f3c5a01b0bc5890b25c969611ee60fdc5e67fe9c270c72354",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 snprintf、property_set、fputs；使用字符串 \"%#llx\"；并访问全局量 DAT_000261ec"
     },
     {
       "address": "0x12fb0",
@@ -951,9 +960,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12fb0.c",
-      "sha256": "a306c387df3ff6e1bd9d9912463069d8d51a0f39e44621cbce2f781040cd6a13",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14ca887f1566a930a2f2af3847368256d4ba5c6e67111b043b06bbc116ccb8c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 property_set、fputs；使用字符串 \"error setting trace app system property \"；并访问全局量 DAT_000261e8"
     },
     {
       "address": "0x12fec",
@@ -961,9 +971,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12fec.c",
-      "sha256": "fb4c42d356a2453da675f87a52baf4e11c5a5a15a427fb7ff5e49599df1c4262",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19d12ebb0692307d9ebf4107b8de44d9f3fb322c1e43de0bc8213f051fed97ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy_chars；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13034",
@@ -971,9 +982,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13034.c",
-      "sha256": "a7ef3e18804bd69fda83f65b3d67fec86bf267c0a530b5c2f5983cee31fb0bd7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f27b137eb345fd23de6805fa279ed06c9585ffcfcf9d035bffc072651848431b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DataMemoryBarrier、__cxa_guard_acquire、FUN_00012fec、__cxa_guard_release、__aeabi_atexit；使用字符串 \"/sys/kernel/debug/tracing/\"；并访问全局量 DAT_000261f8"
     },
     {
       "address": "0x1321c",
@@ -981,9 +993,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1321c.c",
-      "sha256": "eb71d60ce15e36c239b5da6d73d6631176955f1e7a4d8ceb4f1464e05cd138d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d44708f9abce5fa00402a2946331513968c1cc43cb2b704bc103d1301fa57332",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::string、std::__cxx11::string::append；返回处理结果"
     },
     {
       "address": "0x13240",
@@ -991,9 +1004,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13240.c",
-      "sha256": "59242571b6cbb3ba1f99cbbcaa1565deb2229d789cb611c39bd69708adc1de53",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19bf5e12ca6a81eec78f4db9a686b83870e3e74c36caa645102eeb34b2c29198",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001321c、access、std::__cxx11::string::_M_dispose；操作全局量 DAT_00026208；返回处理结果"
     },
     {
       "address": "0x13270",
@@ -1001,9 +1015,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13270.c",
-      "sha256": "df47d1042a645e5467db1624b1dfba9f12e9f596b19b04aa828637cd16355cff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "223a92008d095c0baff34650d4ae612f99b7f0d00b508e09102ba0a7bd242a5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013240；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x132a4",
@@ -1011,9 +1026,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x132a4.c",
-      "sha256": "8b4ee893d3a1e1c06551d9ffc56c3fd92c0d8d5f53cfa89efc6ec1385173e241",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b6a97d5e884f5e15dbf6ecb3c95d8461b5c27f8e4d723265c1b6ab6d9792cf4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001321c、access、std::__cxx11::string::_M_dispose；操作全局量 DAT_00026208；返回处理结果"
     },
     {
       "address": "0x132d4",
@@ -1021,9 +1037,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x132d4.c",
-      "sha256": "8b2ed962a5f46d51c702df941aa6db01a96169769500386f82703eec491a0528",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd5f79ddb0977544072d120c37dd057623d3558d4dfeb15888d93c2459e1243f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001321c、open64、__errno_location、strerror、fprintf；使用字符串 \"error opening %s: %s (%d) \"；并访问全局量 DAT_00026208"
     },
     {
       "address": "0x133a8",
@@ -1040,9 +1057,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x133b0.c",
-      "sha256": "3a10f9f7960eee0a20a8016cc3609023cda22a40e12ea7ff8b3fac2c347994d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8b2de472d1bac9a14250679c2d1c62f98d56cfefd20d9593725abe2811c6cb7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 snprintf、FUN_000133a8；使用字符串 \"%d\"；根据条件分支处理"
     },
     {
       "address": "0x133f8",
@@ -1050,9 +1068,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x133f8.c",
-      "sha256": "24ae42b4dd467c56a1468cef06b4ae435c9dd16bc6816a795b16e9fcf3a4a3bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "017df3447a25b248b93607e86f3a2b420be71bafd01d89c88aa7a3f98db2c28f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013240、FUN_000133a8；操作全局量 DAT_00025984、DAT_00014028；根据条件分支处理"
     },
     {
       "address": "0x13448",
@@ -1060,9 +1079,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13448.c",
-      "sha256": "53c0f41d35c428d7ca0d6b95deb3441dd0652ab595a0eff301417056811abc8c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbef0de1bf0766965de965bda2ec835685d7c42854ad7f01288cf1a9ef794b91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000132a4、FUN_000133a8；使用字符串 \"options/print-tgid\"；并访问全局量 DAT_00014028"
     },
     {
       "address": "0x134b0",
@@ -1070,9 +1090,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x134b0.c",
-      "sha256": "b653d062a9ac1df7c0efe18f5cfd7d70c187485ba2face7973d1b6082c4b07f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d91d7bd6106684edf71f5f91a9bc5ac90ff846c63519d5283501b13ebdbc1d16",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001321c、creat64、std::__cxx11::string::_M_dispose、close、__errno_location；使用字符串 \"error truncating %s: %s (%d) \"；并访问全局量 DAT_00026208"
     },
     {
       "address": "0x13544",
@@ -1080,9 +1101,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13544.c",
-      "sha256": "2e3eef159ad222b1321a117830301c5cecb03cf9994d8cf2210d3f56b0b0bb03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a282b157804a50cf663e743763f641baa28fa916a121d9fc26e8ac499da4c50",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013240、FUN_000133a8、FUN_000134b0、strdup、strtok；使用字符串 \"current_tracer\"；并访问全局量 DAT_0001407e"
     },
     {
       "address": "0x13648",
@@ -1090,9 +1112,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13648.c",
-      "sha256": "a591cb965825722db33dc5fe489ea14a0ba5380b67ef2a4874d77474f2245463",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33ac72cfebaaef8bea30913d90f766761cd3a2b660b7f5a5ea49b148b0872d2f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001321c、open64、std::__cxx11::string::_M_dispose、__errno_location、strerror；使用字符串 \"trace_pipe\"；并访问全局量 DAT_00026208"
     },
     {
       "address": "0x1373c",
@@ -1120,9 +1143,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13770.c",
-      "sha256": "3dc7db7ea343fd8e8f2e4efc59792abcb7f882ab1e515417408ed851f656c51d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28f714459389a6b092fda73b4bc2e2a45ea39775acd73249606ff28a10d6eadd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x13780",
@@ -1130,9 +1154,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13780.c",
-      "sha256": "30919cee2e8297555d9510af20839dd022a4f4c5255506939c59b9493f329783",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c80d07ca5482cc7bc219b1d5c4861e502e9ef93605f116c071901db545bbb8a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::streambuf::sgetc；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1379e",
@@ -1140,9 +1165,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1379e.c",
-      "sha256": "81ecf56422be026862c2a47c3a0b717b6ceee247f400a840545f883712f19e71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0dcd4f6bf1d1cf608e08481d79476ffbbd5c7bd388ce4d2599a0ced9dd4356a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013780、std::streambuf::sbumpc、std::__cxx11::string::_M_create、std::__cxx11::string::_S_copy、std::__cxx11::string::_M_dispose；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1389c",
@@ -1150,9 +1176,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1389c.c",
-      "sha256": "e9a6247f587ff1e87dfb10d0b00b42b82a1bc0b07c8755cd270b50c4a0461780",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97a470d1ebb18fa4ffdc3311ffb5c5a4372228e5623bdf165e111eb0af5cf4ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001321c、std::ifstream::ifstream、std::__cxx11::string::_M_dispose、FUN_0001379e、std::__cxx11::string::find；使用字符串 \"trace_clock\"；并访问全局量 DAT_00026208"
     },
     {
       "address": "0x139bc",
@@ -1160,9 +1187,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x139bc.c",
-      "sha256": "bb9734a4ed9524f8d2aacfc28d6d1bb3822fc9c71dfb4d07b364f6260e40983d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c51e05a3128d01f893fcc3d80e51fbe5eb93bbcd7b5aa1fdbd265ce873777ab1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x13a00",

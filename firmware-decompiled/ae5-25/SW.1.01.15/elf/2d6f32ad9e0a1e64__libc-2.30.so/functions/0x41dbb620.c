@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_switch_to_wget_mode、_IO_free_wbackup_area 的调用。
+// 功能：实现 __wunderflow：处理相关业务逻辑；调用 FUN_41dbcfcc、_IO_switch_to_wget_mode、_IO_free_wbackup_area、FUN_41dbb04c、FUN_41dbf290，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__wunderflow
 // 地址：0x41dbb620
 // 组件：libc-2.30.so

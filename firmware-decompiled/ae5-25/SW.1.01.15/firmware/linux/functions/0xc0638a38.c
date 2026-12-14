@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_c082f204 的操作。
+// 功能：BPF 辅助函数 bpf_redirect：根据 flags 选择重定向方向，返回供后续 redirect 使用的标志值（ingress 或 egress）。
 // 名称：bpf_redirect
 // 地址：0xc0638a38
 // 组件：Linux

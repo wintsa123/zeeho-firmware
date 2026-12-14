@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_get_from_anchor），调用 usb_get_urb、__usb_unanchor_urb。
+// 功能：关中断从 anchor 取首个 URB：增加引用、从链表摘除并返回该 URB；anchor 为空时返回 NULL。
 // 名称：usb_get_from_anchor
 // 地址：0xc05c19b8
 // 组件：Linux

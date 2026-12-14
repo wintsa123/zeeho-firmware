@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_POINT_new 的调用。
+// 功能：实现 o2i_ECPublicKey：处理相关业务逻辑；调用 ERR_put_error、EC_POINT_new、EC_POINT_oct2point，使用字符串 "ec_asn1.c"，根据条件分支处理，读写参数对象字段。
 // 名称：o2i_ECPublicKey
 // 地址：0x1c8550
 // 组件：libECSDK.so

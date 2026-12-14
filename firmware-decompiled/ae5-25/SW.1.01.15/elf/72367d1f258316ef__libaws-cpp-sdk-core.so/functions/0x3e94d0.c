@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reset 的调用。
+// 功能：在库清理时释放 s_errorMessage 与 s_okMessage 两个全局消息字符串（unique_ptr::reset(nullptr)）。
 // 名称：OnLibraryCleanup
 // 地址：0x3e94d0
 // 组件：libaws-cpp-sdk-core.so

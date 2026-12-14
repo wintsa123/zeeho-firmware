@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMimeData::data、QMimeData::hasImage 的调用。
+// 功能：实现 renderDataHelper：处理相关业务逻辑；调用 QInternalMimeData::renderDataHelper、FUN_41ae827e、QMimeData::data、FUN_41adc2cc、QMimeData::hasImage，使用字符串 "application/x-color"，并访问全局量 LAB_41ae8064，根据条件分支处理。
 // 名称：renderDataHelper
 // 地址：0x41ae7ff4
 // 组件：libQt5Gui.so.5.3.2

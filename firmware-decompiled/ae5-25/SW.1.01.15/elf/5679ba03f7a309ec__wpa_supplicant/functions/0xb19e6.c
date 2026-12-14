@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、EC_POINT_get_affine_coordinates_GFp 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_new、EC_POINT_get_affine_coordinates_GFp、BN_bn2hex、FUN_000204c8、s，使用字符串 "%s (%s,%s)"，根据条件分支处理。
 // 名称：FUN_000b19e6
 // 地址：0xb19e6
 // 组件：wpa_supplicant

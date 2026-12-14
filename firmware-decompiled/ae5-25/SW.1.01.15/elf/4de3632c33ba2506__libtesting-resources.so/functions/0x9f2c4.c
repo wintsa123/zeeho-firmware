@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：PrintTo<unsigned int>：调用 PrintWithFallback<unsigned int> 输出无符号整型。
 // 名称：PrintTo<unsigned_int>
 // 地址：0x9f2c4
 // 组件：libtesting-resources.so

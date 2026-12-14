@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：zram 设备打开检查：若设备已被标记移除则返回 -EBUSY。
 // 名称：zram_open
 // 地址：0xc0593ccc
 // 组件：Linux

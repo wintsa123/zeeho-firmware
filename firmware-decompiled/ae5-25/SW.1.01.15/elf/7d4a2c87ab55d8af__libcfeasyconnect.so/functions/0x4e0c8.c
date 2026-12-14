@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewSpeedValueTxt：创建并布局车速数字与单位文本项——设置字体 Alibaba PuHuiTi、像素大小/字重/字间距、文本颜色与块边距，单位项按 "P" 字宽右对齐定位。
 // 名称：NewSpeedValueTxt
 // 地址：0x4e0c8
 // 组件：libcfeasyconnect.so

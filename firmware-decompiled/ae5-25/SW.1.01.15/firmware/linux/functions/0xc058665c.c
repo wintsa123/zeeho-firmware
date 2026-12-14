@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的添加路径（platform_device_add），调用 ida_simple_get、dev_set_name、insert_resource。
+// 功能：添加平台设备：设置父设备/release/bus，按 id 生成设备名或分配自动 ID，填写未命名资源名称并插入资源，最后 device_add；失败逆序释放资源与 ID。
 // 名称：platform_device_add
 // 地址：0xc058665c
 // 组件：Linux

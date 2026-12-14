@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：实现 mmc_release_host：清理、释放相关资源或注销对象；调用 warn_slowpath_null、disableIRQinterrupts、__wake_up、__pm_runtime_suspend，使用字符串 "drivers/mmc/core/core.c"，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_release_host
 // 地址：0x106a4
 // 组件：mmc_core.ko

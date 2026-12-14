@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cfg_pri_ch_idx_87xx、cfg_bw_87xx 的调用。
+// 功能：实现 cfg_ch_bw_87xx：处理相关业务逻辑；调用 cfg_pri_ch_idx_87xx、cfg_bw_87xx、cfg_ch_87xx，使用字符串 "[TRACE]%s ===> "，读写参数对象字段，返回处理结果。
 // 名称：cfg_ch_bw_87xx
 // 地址：0xb97cc
 // 组件：8733bs.ko

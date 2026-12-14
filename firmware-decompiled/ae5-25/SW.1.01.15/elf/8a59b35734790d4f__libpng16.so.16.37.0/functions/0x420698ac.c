@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_error、FUN_42065d3c、strlen、png_malloc、FUN_42068928，使用字符串 "Unrecognized equation type for pCAL chunk"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_420698ac
 // 地址：0x420698ac
 // 组件：libpng16.so.16.37.0

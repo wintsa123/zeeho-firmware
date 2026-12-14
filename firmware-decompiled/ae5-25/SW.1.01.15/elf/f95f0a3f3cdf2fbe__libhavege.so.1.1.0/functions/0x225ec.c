@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 havege_nddestroy：处理相关业务逻辑；调用 free，根据条件分支处理，读写参数对象字段。
 // 名称：havege_nddestroy
 // 地址：0x225ec
 // 组件：libhavege.so.1.1.0

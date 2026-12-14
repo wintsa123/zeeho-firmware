@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 _Destroy_aux<false>::__destroy 逐个析构 vector<EditType> 元素。
 // 名称：_Destroy<std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>*>
 // 地址：0xcaa8a
 // 组件：libtesting-resources.so

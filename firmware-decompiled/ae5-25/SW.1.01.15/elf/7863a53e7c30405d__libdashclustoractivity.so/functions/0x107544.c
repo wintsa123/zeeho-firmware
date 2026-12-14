@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getCurrentVolume、QMessageLogger::debug 的调用。
+// 功能：BaseWidget::slots_addSound：音量加槽；读取 Api_BtPhone::getCurrentVolume 写入 this+0x210，加一后限制到 0–15，再经 vtable+0x484 与 vtable+0x48c(host,音量) 刷新音量显示。
 // 名称：slots_addSound
 // 地址：0x107544
 // 组件：libdashclustoractivity.so

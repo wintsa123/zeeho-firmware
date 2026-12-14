@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00048fe4 的操作。
+// 功能：实现 BTSrv_regBTServiceCallback：处理相关业务逻辑；调用 block，操作全局量 DAT_00048fe4，根据条件分支处理。
 // 名称：BTSrv_regBTServiceCallback
 // 地址：0x1ab0c
 // 组件：libbt-ipc.so

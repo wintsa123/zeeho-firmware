@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_Black_Panel 的调用。
+// 功能：实现 Black_Panel：处理相关业务逻辑；调用 dispctrl::DispControl::Black_Panel、MID_DISP_Black_Panel，返回处理结果。
 // 名称：Black_Panel
 // 地址：0x20408
 // 组件：libdisp_service.so

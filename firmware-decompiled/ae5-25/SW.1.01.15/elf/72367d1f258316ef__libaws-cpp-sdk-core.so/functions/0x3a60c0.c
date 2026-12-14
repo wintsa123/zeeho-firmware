@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：Bearer 签名器的双字符串预签名重载，透传 region、service 及 64 位过期时间。
 // 名称：PresignRequest
 // 地址：0x3a60c0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、av_strcasecmp 的调用。
+// 功能：实现 av_parse_time：解析输入并执行相应处理流程；调用 time、av_strcasecmp、av_small_strptime、av_isdigit、gmtime_r，使用字符串 "%Y-%m-%d"，并访问全局量 DAT_0004442c，根据条件分支处理。
 // 名称：av_parse_time
 // 地址：0x29f60
 // 组件：libavutil.so.54.15.100

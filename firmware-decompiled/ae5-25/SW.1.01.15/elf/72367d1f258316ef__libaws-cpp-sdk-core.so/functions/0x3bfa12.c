@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 MemPoolT<52>::Block* 数组取走末尾块指针并减少元素数。
 // 名称：Pop
 // 地址：0x3bfa12
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlNewGlobalNs：初始化、分配或创建对象并建立所需关联；调用 __xmlGenericError、__xmlGenericErrorContext，使用字符串 "xmlNewGlobalNs() deprecated function reached "，并访问全局量 DAT_000d7c0c，根据条件分支处理。
 // 名称：xmlNewGlobalNs
 // 地址：0xa0224
 // 组件：libxml2.so.2.7.8

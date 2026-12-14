@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netif_carrier_off、rtw_cfg80211_indicate_disconnect 的调用。
+// 功能：实现 rtw_os_indicate_disconnect：清理、释放相关资源或注销对象；调用 netif_carrier_off、rtw_cfg80211_indicate_disconnect、rtw_indicate_wx_disassoc_event、rtw_reset_securitypriv_cmd，读写参数对象字段。
 // 名称：rtw_os_indicate_disconnect
 // 地址：0x7a31c
 // 组件：8821cs.ko

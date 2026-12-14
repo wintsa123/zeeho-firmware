@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 HTTP 流所属的连接：从 this+0x10 的 shared_ptr<HttpClientConnection> 解引用并返回它。
 // 名称：GetConnection
 // 地址：0x3f6aea
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：遍历已注册 frontswap 操作表的 invalidate_area 回调清理该交换区，并把该区 frontswap 位图清零
 // 名称：__frontswap_invalidate_area
 // 地址：0xc0489a44
 // 组件：Linux

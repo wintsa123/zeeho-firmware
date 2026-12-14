@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、EVP_PKEY_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_0002be7c、FUN_0002beda、FUN_00020888、memcmp、FUN_000204c8，使用字符串 "Unexpected Authentication Response"，并访问全局量 LAB_000310e4，根据条件分支处理。
 // 名称：FUN_000310c0
 // 地址：0x310c0
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：实现 aosp_create_socket：初始化、分配或创建对象并建立所需关联；调用 socket、ap_is_log_enable、get_log_level、__errno_location、strerror，使用字符串 "Failed to open socket \'%s\': %s "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：aosp_create_socket
 // 地址：0x2b924c
 // 组件：libGbtsTask.so

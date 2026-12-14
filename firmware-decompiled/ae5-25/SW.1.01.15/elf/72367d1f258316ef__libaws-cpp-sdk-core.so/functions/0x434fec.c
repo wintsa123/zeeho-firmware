@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_schedule_task_now 的调用。
+// 功能：通道消息写完成回调：写成功时记录日志并调用 aws_channel_schedule_task_now 重新调度连接的 outgoing frame task；写失败时记录错误名并调用 aws_h2_connection_shutdown_due_to_write_err 关闭连接
 // 名称：FUN_00434fec
 // 地址：0x434fec
 // 组件：libaws-cpp-sdk-core.so

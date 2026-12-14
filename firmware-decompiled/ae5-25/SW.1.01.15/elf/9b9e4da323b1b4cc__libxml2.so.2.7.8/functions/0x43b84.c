@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlDictLookup 的调用。
+// 功能：实现 xmlNewDocProp：初始化、分配或创建对象并建立所需关联；调用 FUN_00040268、xmlStrdup、xmlDictLookup、xmlStringGetNodeList、__xmlRegisterNodeDefaultValue，使用字符串 "building attribute"，根据条件分支处理，包含循环遍历。
 // 名称：xmlNewDocProp
 // 地址：0x43b84
 // 组件：libxml2.so.2.7.8

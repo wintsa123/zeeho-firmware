@@ -1,4 +1,4 @@
-// 功能：功能未能确认；KeyDelegate app_key_press_down 中可见启动定时器。
+// 功能：KeyDelegate::app_key_press_down：下键按下处理；清 this[0xbc] 标志，若 this[0x59] 非 0 启动 this+0x34 的 QTimer，若 this[0x5e] 非 0 再启动 this+0x48 的 QTimer。
 // 名称：app_key_press_down
 // 地址：0xdf966
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、fget 的调用。
+// 功能：处理 FUSE 设备克隆 ioctl：从用户态读取 fd，fget 校验目标设备与本设备同 inode 同连接，在全局互斥锁保护下克隆 fuse_dev 并挂到目标文件的私有数据。
 // 名称：fuse_dev_ioctl
 // 地址：0xc04deb44
 // 组件：Linux

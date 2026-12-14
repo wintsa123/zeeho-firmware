@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestInfo::result、TestResult::Passed 的调用。
+// 功能：Pretty 打印器处理测试结束：输出 OK/FAILED/SKIPPED 状态与耗时，并在失败时补全参数信息。
 // 名称：OnTestEnd
 // 地址：0xacc0c
 // 组件：libtesting-resources.so

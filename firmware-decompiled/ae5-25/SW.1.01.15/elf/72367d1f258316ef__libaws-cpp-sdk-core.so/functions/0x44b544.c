@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_last_error 的调用。
+// 功能：基本认证隧道请求头回调：首次调用时置已添加标记并生成认证头，成功走成功回调，失败或重复调用以错误回调（重复为 0x817）通知
 // 名称：s_basic_auth_tunnel_add_header
 // 地址：0x44b544
 // 组件：libaws-cpp-sdk-core.so

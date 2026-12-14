@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant 的调用。
+// 功能：实现 read：查询、读取或获取所需数据；调用 QListWidgetItem::read、FUN_4194b50c、FUN_4194af7c、FUN_4194b368、FUN_4194b592，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：read
 // 地址：0x4194a0b4
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x14 处的操作。
+// 功能：实现 FT_GlyphLoader_Rewind：处理相关业务逻辑；读写参数对象字段。
 // 名称：FT_GlyphLoader_Rewind
 // 地址：0x18b18
 // 组件：libfreetype.so.6.11.1

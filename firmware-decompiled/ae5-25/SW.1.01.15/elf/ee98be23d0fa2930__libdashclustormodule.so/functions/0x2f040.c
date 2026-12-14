@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：插件启动入口 startup：模块实例（this+0x10）非空时调用其 dashclustor_init，否则返回 -1。
 // 名称：startup
 // 地址：0x2f040
 // 组件：libdashclustormodule.so

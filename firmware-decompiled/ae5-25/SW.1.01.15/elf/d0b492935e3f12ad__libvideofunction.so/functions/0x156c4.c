@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EIPC_FunctionCall、memcpy 的调用。
+// 功能：实现 PE_ES_DecodeFrame：解析输入并执行相应处理流程；调用 EIPC_FunctionCall、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：PE_ES_DecodeFrame
 // 地址：0x156c4
 // 组件：libvideofunction.so

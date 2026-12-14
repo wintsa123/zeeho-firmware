@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rtnl_unlock、__wait_rcu_gp 的调用。
+// 功能：符号名虽为 wireless_dev_seq_stop，函数体实际是设备注销收尾流程(netdev_run_todo，来自 net/core/dev.c)：解锁 RTNL 后若待处理列表非空则 __wait_rcu_gp 等待 RCU；循环取出待注销 netdev，在 rtnl 锁内调用 call_netdevice_notifiers_info(NETDEV_UNREGISTER)、linkwatch_forget_dev/synchronize 处理，递减计数、wake_up 并 kobject_put 释放设备引用，非预期状态时 printk+dump_stack。
 // 名称：wireless_dev_seq_stop
 // 地址：0xc06c8858
 // 组件：Linux

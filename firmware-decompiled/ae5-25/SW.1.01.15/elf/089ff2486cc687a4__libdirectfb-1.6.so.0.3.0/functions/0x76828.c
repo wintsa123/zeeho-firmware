@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 uVar1 & 0xfffffff7。
+// 功能：实现 dfb_clip_edges：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffb、0xfffffffd、0xfffffff7，返回处理结果。
 // 名称：dfb_clip_edges
 // 地址：0x76828
 // 组件：libdirectfb-1.6.so.0.3.0

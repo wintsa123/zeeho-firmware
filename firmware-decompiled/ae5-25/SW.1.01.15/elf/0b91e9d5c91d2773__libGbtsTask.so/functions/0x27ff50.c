@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_get_reg_server_chan_by_dlci、rfc_dlc_new 的调用。
+// 功能：实现 rfc_validate_server_connect_req：检查条件或比较数据并返回判断结果；调用 rfc_get_reg_server_chan_by_dlci、rfc_dlc_new、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_validate_server_connect_req
 // 地址：0x27ff50
 // 组件：libGbtsTask.so

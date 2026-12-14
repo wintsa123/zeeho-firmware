@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CA_FreeConfigPtrs 的调用。
+// 功能：实现 MCB_RegisterFixedCid：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、L2CA_FreeConfigPtrs、__stack_chk_fail、L2CA_PutMessage，操作全局量 LAB_0026f132、LAB_0026f1aa，根据条件分支处理，包含循环遍历。
 // 名称：MCB_RegisterFixedCid
 // 地址：0x26f0fc
 // 组件：libGbtsTask.so

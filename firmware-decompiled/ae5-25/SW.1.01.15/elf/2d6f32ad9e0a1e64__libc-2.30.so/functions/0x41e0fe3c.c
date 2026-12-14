@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41e0fda8。
+// 功能：实现 argp_error：输出日志或调试信息；调用 FUN_41e0fda8。
 // 名称：argp_error
 // 地址：0x41e0fe3c
 // 组件：libc-2.30.so

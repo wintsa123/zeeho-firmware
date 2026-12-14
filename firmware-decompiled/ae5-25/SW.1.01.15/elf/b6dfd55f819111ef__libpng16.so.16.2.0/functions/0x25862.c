@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning、png_save_uint_32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_warning、png_save_uint_32、FUN_0002580a、png_error，使用字符串 "Invalid bit depth for grayscale image"，并访问全局量 LAB_0002589a，按多分支选择处理路径。
 // 名称：FUN_00025862
 // 地址：0x25862
 // 组件：libpng16.so.16.2.0

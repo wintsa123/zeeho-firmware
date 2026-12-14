@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、kern_path 的调用。
+// 功能：挂载路径解析（不转义）：对空路径报错，用 kern_path 解析并确认目标是目录且不带 0x60003 禁止标志，错误时打印告警并 path_put，返回 -EINVAL。
 // 名称：ovl_mount_dir_noesc
 // 地址：0xc04e8f38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的初始化路径（rtc_dev_init），调用 alloc_chrdev_region。
+// 功能：为 RTC 字符设备动态分配主次设备号区域，失败时打印错误。
 // 名称：rtc_dev_init
 // 地址：0xc07ece88
 // 组件：Linux

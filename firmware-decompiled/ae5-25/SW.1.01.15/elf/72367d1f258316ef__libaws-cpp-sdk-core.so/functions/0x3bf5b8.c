@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Push 的调用。
+// 功能：从 MemPoolT<60> 池中分配 60 字节项，耗尽当前块时新建 0xfb4 字节 Block 并加入块列表，返回首项指针。
 // 名称：Alloc
 // 地址：0x3bf5b8
 // 组件：libaws-cpp-sdk-core.so

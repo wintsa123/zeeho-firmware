@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo::QFileInfo、QFileInfo::absoluteFilePath 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFileInfo::QFileInfo、QFileInfo::absoluteFilePath、QFileInfo::~QFileInfo、FUN_4156adc4、FUN_4156aef4，操作全局量 DAT_4178d6a4、LAB_4156d132，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4156d0ec
 // 地址：0x4156d0ec
 // 组件：libQt5Core.so.5.3.2

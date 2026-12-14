@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 create_mnt_ns、vfs_path_lookup 的调用。
+// 功能：为挂载子树建立独立命名空间上下文：create_mnt_ns 创建新 mnt_namespace，vfs_path_lookup 查找目标路径，随后释放临时命名空间；查找成功时对结果路径的 mount 取引用并加写锁，返回 0
 // 名称：mount_subtree
 // 地址：0xc04a7b6c
 // 组件：Linux

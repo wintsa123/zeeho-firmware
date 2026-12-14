@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的设置路径（uart_set_termios），调用 mutex_lock、uart_change_speed、mutex_unlock。
+// 功能：设置串口 termios：加锁更新读写标志，调用 uart_change_speed，必要时重启发送并调整流控寄存器。
 // 名称：uart_set_termios
 // 地址：0xc0564438
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 fopen、__errno_location、errno2result、fgets、feof，使用字符串 "keycode %i = %s = %s %s %s %s %i "，并访问全局量 LAB_0004f77a，根据条件分支处理。
 // 名称：FUN_0004f504
 // 地址：0x4f504
 // 组件：libdirectfb-1.6.so.0.3.0

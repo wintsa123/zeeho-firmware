@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、_clear_bit 的调用。
+// 功能：键盘输入层 SysRq 过滤器：跟踪 SysRq 键按下/释放与重复事件，映射键码到 SysRq 字符并调用 __handle_sysrq，同时处理同步、重启定时器等工作队列。
 // 名称：sysrq_filter
 // 地址：0xc0559dec
 // 组件：Linux

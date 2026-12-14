@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：设置 freezer css 状态：更新 css->flags，比较冻结位变化时增减全局 freezing 计数，并在状态改变时遍历 css 下任务调用 freeze_task 或 __thaw_task。
 // 名称：freezer_apply_state
 // 地址：0xc045b4f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、__memzero 的调用。
+// 功能：输出SNMP6统计项：snmp_get_cpu_field累加各CPU计数并用seq_printf逐项打印名称与值。
 // 名称：snmp6_seq_show_item
 // 地址：0xc06bc3e0
 // 组件：Linux

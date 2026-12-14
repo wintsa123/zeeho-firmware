@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __remove_inode_hash、current_time 的调用。
+// 功能：把 inode 标记为坏：从 inode hash 摘除，设置 S_IFREG、时间戳为当前时间、i_op/i_fop 指向 bad_inode_ops/bad_file_ops 并置 I_BAD 状态。
 // 名称：make_bad_inode
 // 地址：0xc04a3ee8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_unix_gc、__memzero 的调用。
+// 功能：unix 流发送：处理 SCM 凭证/fds，检查对端并分配 skb 链，逐段拷贝数据排队，处理阻塞与错误/信号。
 // 名称：unix_stream_sendmsg
 // 地址：0xc0696324
 // 组件：Linux

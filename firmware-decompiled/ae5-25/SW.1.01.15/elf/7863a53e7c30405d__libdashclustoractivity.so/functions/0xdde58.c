@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PasswordUL InitUI 中可见启动定时器。
+// 功能：PasswordUL::InitUI：界面初始化；new QTimer 连接 timeout→slot_delayErrorShow；ReadErrorTimes 写入 this+0x1f8；循环创建 4 个 PassNumberSeclect（y=i*0xa6+0xd0、高 0x84、父 this）加入 this+0x1e8 列表并按当前索引 0 置状态 1、其余 3；获取 MCU 实例、读错误时间与当前秒数比较：无记录或错误次数为 3 则重置后进入 StateInputFirst；600 秒内为 StateNone 并启动计时；超 600 秒重置并进入 StateInputFirst，否则 StateStop。
 // 名称：InitUI
 // 地址：0xdde58
 // 组件：libdashclustoractivity.so

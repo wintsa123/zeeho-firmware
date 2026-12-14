@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtc_valid_tm、rtc_read_time 的调用。
+// 功能：初始化已存在的闹钟：校验传入闹钟时间并读取当前时间，持 ops 互斥锁把闹钟转为 ktime 后保存到 aie_timer；若闹钟已启用且时间在未来，则将其加入 timerqueue（不写硬件）。
 // 名称：rtc_initialize_alarm
 // 地址：0xc05ea10c
 // 组件：Linux

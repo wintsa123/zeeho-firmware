@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 back 的调用。
+// 功能：实现 top：处理相关业务逻辑；调用 back，返回处理结果。
 // 名称：top
 // 地址：0x23850c
 // 组件：libalibabacloud-oss-cpp-sdk.so

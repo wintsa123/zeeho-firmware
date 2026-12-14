@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse 的调用。
+// 功能：校验设备 IPv4 link 属性：解析 AF_INET 嵌套属性并逐项检查 IPv4 sysctl 配置值是否在允许范围及对齐边界，属性非法返回 -EINVAL，设备无 IPv4 配置返回 -ENODEV。
 // 名称：inet_validate_link_af
 // 地址：0xc067833c
 // 组件：Linux

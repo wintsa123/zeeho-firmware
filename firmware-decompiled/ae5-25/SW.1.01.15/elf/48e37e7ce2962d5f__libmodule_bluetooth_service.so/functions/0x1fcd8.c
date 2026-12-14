@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTSrv_setPairMode 的调用。
+// 功能：实现 btSrv_setPairMode：设置、写入或发送数据；调用 spbt::RG440_BlueTooth::btSrv_setPairMode、__android_log_print、BTSrv_setPairMode，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btSrv_setPairMode
 // 地址：0x1fcd8
 // 组件：libmodule_bluetooth_service.so

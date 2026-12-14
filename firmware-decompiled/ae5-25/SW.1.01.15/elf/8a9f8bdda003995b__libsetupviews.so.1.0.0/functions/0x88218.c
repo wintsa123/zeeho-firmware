@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 savePos、append 的调用。
+// 功能：Parklines::lineSave：保存四个控制点位置（Y 坐标加 0x58 偏移），构造 QList<QPoint> 并调用 updateParkLineHandle 更新折线手柄。
 // 名称：lineSave
 // 地址：0x88218
 // 组件：libsetupviews.so.1.0.0

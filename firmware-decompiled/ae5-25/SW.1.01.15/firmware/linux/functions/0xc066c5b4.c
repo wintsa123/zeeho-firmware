@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：TCP 预排队处理：启用 prequeue 时把 skb 挂入 sk_add_backlog 前的 prequeue 队列，更新队列长度与内存计费，首包唤醒等待进程并按需启动延迟 ACK 定时器；超额则转正常 backlog。
 // 名称：tcp_prequeue
 // 地址：0xc066c5b4
 // 组件：Linux

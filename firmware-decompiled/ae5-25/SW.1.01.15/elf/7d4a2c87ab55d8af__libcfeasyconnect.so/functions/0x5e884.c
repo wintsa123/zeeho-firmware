@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::changeTemperatureUintToF：把温度单位成员 this+0x1c0 设为 1（华氏度），并输出带时间戳的调试日志。
 // 名称：changeTemperatureUintToF
 // 地址：0x5e884
 // 组件：libcfeasyconnect.so

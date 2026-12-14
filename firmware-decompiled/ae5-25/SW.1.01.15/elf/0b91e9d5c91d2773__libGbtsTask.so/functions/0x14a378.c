@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHidhSdpServiceName、CsrPmemFree 的调用。
+// 功能：实现 CsrBtHidhCmSdcAttributeCfm：处理相关业务逻辑；调用 CsrBtHidhSdpServiceName、CsrPmemFree、CsrBtCmSdcAttributeRangeReqSend、CsrBtCmSdcCloseReqSend、CsrBtSdcGetUint16Direct，操作全局量 LAB_0014a5b2、LAB_0014a3da，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtHidhCmSdcAttributeCfm
 // 地址：0x14a378
 // 组件：libGbtsTask.so

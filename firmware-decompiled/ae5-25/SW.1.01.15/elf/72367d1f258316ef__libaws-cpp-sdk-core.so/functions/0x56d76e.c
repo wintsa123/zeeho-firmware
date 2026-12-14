@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、aws_mem_calloc 的调用。
+// 功能：注册当前线程退出时要执行的回调：要求 TLS 已初始化（否则报错 0xe），分配 0xc 字节节点保存回调与参数并挂到 TLS 退出链表头部，内存分配失败返回 -1。
 // 名称：aws_thread_current_at_exit
 // 地址：0x56d76e
 // 组件：libaws-cpp-sdk-core.so

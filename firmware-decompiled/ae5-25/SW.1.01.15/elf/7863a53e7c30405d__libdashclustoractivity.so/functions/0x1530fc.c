@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：删除配对设备槽：比较当前选中设备地址，调用 ConnectBTPhone/RemoveBTPhoneBound 解绑，并用 QTimer::singleShot 延迟调用 slot_ClearDevice。
 // 名称：slot_deletePairedDevice
 // 地址：0x1530fc
 // 组件：libdashclustoractivity.so

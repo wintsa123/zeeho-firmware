@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 close：清理、释放相关资源或注销对象；调用 media_library::MediaLibDBImpl::close，操作全局量 LAB_00016a04，返回处理结果。
 // 名称：close
 // 地址：0x19128
 // 组件：libmedialibrary.so.2.20.4

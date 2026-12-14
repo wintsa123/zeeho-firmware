@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_update_iface_status 的调用。
+// 功能：实现 _rtw_p2p_set_role：设置、写入或发送数据；调用 rtw_mi_update_iface_status，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_p2p_set_role
 // 地址：0x5de38
 // 组件：8821cs.ko

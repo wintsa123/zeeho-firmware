@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btAudioMgr_SendCmd_getAvrcpPlayStatus：设置、写入或发送数据；调用 spbt::BlueTooth::btAudioMgr_SendCmd_getAvrcpPlayStatus、__android_log_print，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btAudioMgr_SendCmd_getAvrcpPlayStatus
 // 地址：0x390a4
 // 组件：libbluetooth_service.so

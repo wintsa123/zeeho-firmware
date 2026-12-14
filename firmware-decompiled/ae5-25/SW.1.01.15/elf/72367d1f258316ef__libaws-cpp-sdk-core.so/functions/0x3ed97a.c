@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_new_delegate 的调用。
+// 功能：创建委托凭证提供器：把用户配置的 std::function 放进 DelegateCredentialsProviderCallbackArgs，构造 delegate options 并调用 aws_credentials_provider_new_delegate。
 // 名称：CreateCredentialsProviderDelegate
 // 地址：0x3ed97a
 // 组件：libaws-cpp-sdk-core.so

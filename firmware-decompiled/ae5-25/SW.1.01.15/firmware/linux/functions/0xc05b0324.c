@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_get_device、nand_isbad_bbt 的调用。
+// 功能：MTD 层坏块查询入口：获取 NAND 设备后调用 nand_isbad_bbt 判断指定块，结束时释放设备。
 // 名称：nand_block_isbad
 // 地址：0xc05b0324
 // 组件：Linux

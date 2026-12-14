@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00038a1c、FUN_00033fae。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00038a1c、FUN_00033fae、FUN_000337a0，使用字符串 "Can\'t start DFS CAC, DFS functionality is no…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00023a86
 // 地址：0x23a86
 // 组件：hostapd

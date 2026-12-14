@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_object_size、CRYPTO_malloc 的调用。
+// 功能：实现 i2d_ASN1_OBJECT：处理相关业务逻辑；调用 ASN1_object_size、CRYPTO_malloc、ERR_put_error、ASN1_put_object、memcpy，使用字符串 "crypto/asn1/a_object.c"，根据条件分支处理，返回处理结果。
 // 名称：i2d_ASN1_OBJECT
 // 地址：0x68370
 // 组件：libcrypto.so.1.1

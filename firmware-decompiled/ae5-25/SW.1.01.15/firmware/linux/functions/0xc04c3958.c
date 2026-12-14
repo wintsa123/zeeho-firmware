@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_reg_llseek：proc 文件 llseek 包装；获取 pde 引用后取 proc_fops+0x4 的 llseek 回调，缺省使用 default_llseek，完成后 unuse_pde 并返回 64 位新偏移或错误。
 // 名称：proc_reg_llseek
 // 地址：0xc04c3958
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、X509_SIG_get0 的调用。
+// 功能：实现 PKCS12_verify_mac：检查条件或比较数据并返回判断结果；调用 ERR_put_error、FUN_0012b048、X509_SIG_get0、ASN1_STRING_length、ASN1_STRING_get0_data，使用字符串 "crypto/pkcs12/p12_mutl.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_verify_mac
 // 地址：0x12b2a8
 // 组件：libcrypto.so.1.1

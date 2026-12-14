@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __zcomp_cpu_notifier_constprop_0、free_percpu 的调用。
+// 功能：销毁压缩器：先释放各 CPU 压缩流，再释放 per-cpu 空间和 zcomp 结构。
 // 名称：zcomp_destroy
 // 地址：0xc0592e2c
 // 组件：Linux

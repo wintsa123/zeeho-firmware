@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_lock、dfb_wm_get_insets 的调用。
+// 功能：实现 Resize：处理相关业务逻辑；调用 DirectFB::IWindow_Real::Resize、dfb_windowstack_lock、dfb_wm_get_insets、dfb_window_resize、dfb_windowstack_unlock，读写参数对象字段，返回处理结果。
 // 名称：Resize
 // 地址：0x4413c
 // 组件：libdirectfb-1.6.so.0.3.0

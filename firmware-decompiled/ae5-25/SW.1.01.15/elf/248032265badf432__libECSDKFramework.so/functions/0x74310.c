@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、ABS 的调用。
+// 功能：Json::Value::asBool：null 返回 false，整数/无符号非零为 true，double 按非零判真，布尔原样返回；其他类型抛出 "Value is not convertible to bool."。
 // 名称：asBool
 // 地址：0x74310
 // 组件：libECSDKFramework.so

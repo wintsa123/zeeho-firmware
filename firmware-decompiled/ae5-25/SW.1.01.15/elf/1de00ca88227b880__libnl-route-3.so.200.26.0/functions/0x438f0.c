@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00043774、FUN_000436cc。
+// 功能：实现 rtnl_pktloc_lookup：查询、读取或获取所需数据；调用 FUN_00043774、FUN_000436cc，根据条件分支处理。
 // 名称：rtnl_pktloc_lookup
 // 地址：0x438f0
 // 组件：libnl-route-3.so.200.26.0

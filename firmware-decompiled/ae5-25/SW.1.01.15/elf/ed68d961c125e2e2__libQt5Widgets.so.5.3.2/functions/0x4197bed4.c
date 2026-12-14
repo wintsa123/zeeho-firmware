@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QGraphicsSceneDragDropEvent::QGraphicsSceneDragDropEvent 的调用。
+// 功能：实现 dragLeaveEvent：处理相关业务逻辑；调用 QGraphicsView::dragLeaveEvent、FUN_4186e0fe、QMessageLogger::warning、QGraphicsSceneDragDropEvent::QGraphicsSceneDragDropEvent、QGraphicsSceneDragDropEvent::scenePos，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 DAT…
 // 名称：dragLeaveEvent
 // 地址：0x4197bed4
 // 组件：libQt5Widgets.so.5.3.2

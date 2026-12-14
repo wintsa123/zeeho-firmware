@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BaseWidget::slots_password_ui：密码界面槽；param_1==1 时置 this[0x1bb]=1 并以 this、this 为参数调用本对象虚表偏移 0x110 的接口。
 // 名称：slots_password_ui
 // 地址：0x106d44
 // 组件：libdashclustoractivity.so

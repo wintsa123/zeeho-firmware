@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、cdrom_print_info_constprop_0 的调用。
+// 功能：生成 CD-ROM 信息表：加锁遍历设备，用 scnprintf 输出驱动名、速度、槽位及各能力标志，供 sysctl/proc 读取。
 // 名称：cdrom_sysctl_info
 // 地址：0xc05b6f9c
 // 组件：Linux

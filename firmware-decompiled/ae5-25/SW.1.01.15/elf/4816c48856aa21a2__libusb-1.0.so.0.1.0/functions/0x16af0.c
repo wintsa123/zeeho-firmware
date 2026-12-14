@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见等待条件变量的操作。
+// 功能：实现 libusb_wait_for_event：执行同步、等待或加解锁操作；调用 pthread_cond_wait、FUN_00017704，操作全局量 DAT_000301f8，根据条件分支处理，读写参数对象字段。
 // 名称：libusb_wait_for_event
 // 地址：0x16af0
 // 组件：libusb-1.0.so.0.1.0

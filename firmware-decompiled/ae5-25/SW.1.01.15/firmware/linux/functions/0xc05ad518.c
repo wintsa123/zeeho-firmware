@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar1 与掩码 1 按位与的结果是否为零。
+// 功能：带 syndrome 的写 OOB 实现：按 ECC 布局先写主区数据，再生成并写入 ECC 字节，完成 OOB 写入。
 // 名称：nand_write_oob_syndrome
 // 地址：0xc05ad518
 // 组件：Linux

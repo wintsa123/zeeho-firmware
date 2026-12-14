@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFocusEvent::reason、QWidget::setFocus 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFocusEvent::reason、FUN_41894522、QWidget::setFocus，根据条件分支处理。
 // 名称：FUN_41894582
 // 地址：0x41894582
 // 组件：libQt5Widgets.so.5.3.2

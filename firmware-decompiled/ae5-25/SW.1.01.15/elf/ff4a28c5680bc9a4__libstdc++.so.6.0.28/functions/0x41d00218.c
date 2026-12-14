@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 std::wostream::TEMPNAMEPLACEHOLDERVALUE、_M_insert<long>。
 // 名称：operator<<
 // 地址：0x41d00218
 // 组件：libstdc++.so.6.0.28

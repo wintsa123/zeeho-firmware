@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_zspage_mapping_part_0、obj_free 的调用。
+// 功能：释放 zsmalloc 对象：由 handle 定位页与 zspage，obj_free 清槽、fix_fullness_group 调整分组，zspage 全空时 free_zspage，最后归还 handle 对象
 // 名称：zs_free
 // 地址：0xc048ec18
 // 组件：Linux

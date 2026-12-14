@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 leaf_walk_rcu 的调用。
+// 功能：/proc/net/route遍历推进：调用leaf_walk_rcu取得下一个含路由的叶子alias。
 // 名称：fib_route_seq_next
 // 地址：0xc067f438
 // 组件：Linux

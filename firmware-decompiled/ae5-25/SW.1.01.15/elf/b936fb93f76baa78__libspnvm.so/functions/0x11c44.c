@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、memcpy 的调用。
+// 功能：实现 SP_NVM_Read_Section：查询、读取或获取所需数据；调用 GL_SemaphoreTake、FUN_00010bf0、memcpy、GL_SemaphoreGive、__android_log_print，使用字符串 "PFC_NVM"，根据条件分支处理，读写参数对象字段。
 // 名称：SP_NVM_Read_Section
 // 地址：0x11c44
 // 组件：libspnvm.so

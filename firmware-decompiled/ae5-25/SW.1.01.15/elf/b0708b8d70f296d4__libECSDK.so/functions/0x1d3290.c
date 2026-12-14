@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_NAME_do_all_sorted 的调用。
+// 功能：实现 EVP_MD_do_all_sorted：处理相关业务逻辑；调用 OBJ_NAME_do_all_sorted，操作全局量 LAB_001d310c_1。
 // 名称：EVP_MD_do_all_sorted
 // 地址：0x1d3290
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextTable::cellAt 的调用。
+// 功能：实现 complexSelectionTable：处理相关业务逻辑；调用 QTextCursorPrivate::complexSelectionTable、FUN_41b2e422、FUN_41b3c594、QTextTable::cellAt，根据条件分支处理，返回处理结果。
 // 名称：complexSelectionTable
 // 地址：0x41b3d162
 // 组件：libQt5Gui.so.5.3.2

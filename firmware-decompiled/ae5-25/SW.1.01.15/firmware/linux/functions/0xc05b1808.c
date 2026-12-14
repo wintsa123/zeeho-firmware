@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_read_oob、CARRY4 的调用。
+// 功能：扫描读取 MTD 区域：按长度循环调用 mtd_read 或 mtd_read_oob 读取缓冲，检查返回值并累计读取量。
 // 名称：scan_read
 // 地址：0xc05b1808
 // 组件：Linux

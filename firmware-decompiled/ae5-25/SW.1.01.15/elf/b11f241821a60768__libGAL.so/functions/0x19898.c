@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_GetPos、gcoOS_Write 的调用。
+// 功能：实现 gcoDUMP_FrameBegin：处理相关业务逻辑；调用 gcoOS_GetPos、gcoOS_Write、gcoOS_DebugStatus2Name，操作全局量 DAT_000554fc，根据条件分支处理，读写参数对象字段。
 // 名称：gcoDUMP_FrameBegin
 // 地址：0x19898
 // 组件：libGAL.so

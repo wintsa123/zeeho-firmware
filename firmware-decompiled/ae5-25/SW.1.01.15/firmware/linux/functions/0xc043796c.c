@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 check_cfs_rq_runtime、update_curr 的调用。
+// 功能：把 cfs_rq 上的 prev 实体放回队列：检查带宽与限流状态，必要时更新 curr，再 __enqueue_entity 并清空 curr 指针。
 // 名称：put_prev_entity
 // 地址：0xc043796c
 // 组件：Linux

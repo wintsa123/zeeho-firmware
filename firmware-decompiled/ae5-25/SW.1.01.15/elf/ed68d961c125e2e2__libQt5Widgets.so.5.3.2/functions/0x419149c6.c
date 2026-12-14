@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 moveCursor：复制、移动或整理数据；调用 QPlainTextEdit::moveCursor，操作全局量 LAB_4186bbf8，读写参数对象字段，返回处理结果。
 // 名称：moveCursor
 // 地址：0x419149c6
 // 组件：libQt5Widgets.so.5.3.2

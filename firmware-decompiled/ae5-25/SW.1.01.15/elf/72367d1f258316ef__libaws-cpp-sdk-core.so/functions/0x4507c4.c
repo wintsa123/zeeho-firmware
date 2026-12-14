@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：重置 HTTP/2 流：存在 HTTP/2 专属虚表槽时转调，其他流记录日志并返回错误 0x26
 // 名称：aws_http2_stream_reset
 // 地址：0x4507c4
 // 组件：libaws-cpp-sdk-core.so

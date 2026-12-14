@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cli_txt_list_free 的调用。
+// 功能：实现 cli_txt_list_flush：复制、移动或整理数据；调用 cli_txt_list_free，包含循环遍历。
 // 名称：cli_txt_list_flush
 // 地址：0x1a6a0
 // 组件：libwpa_cli.so

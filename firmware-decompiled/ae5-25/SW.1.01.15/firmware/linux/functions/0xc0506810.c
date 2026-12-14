@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_putc 的调用。
+// 功能：/proc/crypto 的 show 回调：输出算法条目的 name、driver、module、type、async、blocksize、ivsize、maxauthsize 等字段。
 // 名称：c_show
 // 地址：0xc0506810
 // 组件：Linux

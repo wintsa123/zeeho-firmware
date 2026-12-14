@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_address_entry_get_method、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbus_address_entry_get_method、strcmp、dbus_address_entry_get_value、FUN_42016000、FUN_4202d4dc，使用字符串 "unix"，并访问全局量 DAT_42036880，根据条件分支处理。
 // 名称：FUN_42027cd0
 // 地址：0x42027cd0
 // 组件：libdbus-1.so.3.8.12

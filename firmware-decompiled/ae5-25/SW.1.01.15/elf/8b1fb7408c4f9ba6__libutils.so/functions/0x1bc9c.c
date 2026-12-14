@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 printLine：输出日志或调试信息；调用 android::LogPrinter::printLine、__android_log_print，使用字符串 "Printer"，并访问全局量 DAT_000205c4，根据条件分支处理。
 // 名称：printLine
 // 地址：0x1bc9c
 // 组件：libutils.so

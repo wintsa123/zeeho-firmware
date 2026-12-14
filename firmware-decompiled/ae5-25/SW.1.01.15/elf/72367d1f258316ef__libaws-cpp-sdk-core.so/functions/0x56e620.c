@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_is_valid 的调用。
+// 功能：忽略大小写比较 aws_string 与 aws_byte_buf：校验有效性并处理空指针边界后调用 aws_array_eq_ignore_case 比较字符数据。
 // 名称：aws_string_eq_byte_buf_ignore_case
 // 地址：0x56e620
 // 组件：libaws-cpp-sdk-core.so

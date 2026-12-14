@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、get_fifo_instance 的调用。
+// 功能：向 BLE GATT 写数据：依据 APP 状态位走 FIFO(0x12)+AT+GATTSEND，或拼装 AT+LESEND=<长度+2><句柄><hex数据> 发送。
 // 名称：BleGattMgr_WriteData
 // 地址：0x38024
 // 组件：libbt-ipc.so

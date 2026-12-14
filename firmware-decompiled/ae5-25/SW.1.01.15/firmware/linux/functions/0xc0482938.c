@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、rb_prev 的调用。
+// 功能：释放 vmap_area 记录：清除 rb_node 并从 vmap_area_list 删除，最后用 call_rcu_sched 延迟释放结构，避免与无锁查找竞争。
 // 名称：__free_vmap_area
 // 地址：0xc0482938
 // 组件：Linux

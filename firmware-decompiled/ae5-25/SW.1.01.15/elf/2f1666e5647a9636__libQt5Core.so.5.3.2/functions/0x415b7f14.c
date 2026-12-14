@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSystemSemaphore::setKey、QMetaObject::tr 的调用。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 QSharedMemory::create、FUN_415b7bf0、QSystemSemaphore::setKey、FUN_414dabe4、FUN_414f8bc8，使用字符串 "QSharedMemory::create"，并访问全局量 LAB_415b7fa4，根据条件分支处理。
 // 名称：create
 // 地址：0x415b7f14
 // 组件：libQt5Core.so.5.3.2

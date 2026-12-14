@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_erase 的调用。
+// 功能：把 kernfs_node 从父目录的子节点红黑树摘除：若 rb 节点未挂入（parent+0x10 指向自身）返回 0；目录节点先递减父节点 children 计数，再 rb_erase，重置节点链并返回 1。
 // 名称：kernfs_unlink_sibling
 // 地址：0xc04cc888
 // 组件：Linux

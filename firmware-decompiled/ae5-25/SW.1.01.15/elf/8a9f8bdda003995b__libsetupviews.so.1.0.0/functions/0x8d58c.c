@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::objectName、QString 的调用。
+// 功能：Ui_SpeakerTestForm::setupUi：构建扬声器测试界面，1024x600，背景 06_bg.png、返回与 next 按钮、6 个 SpDisLabel、6 个 SpLockButton、2 个 SpIconButton、网格/嵌套布局和 12 个弹簧，使用 sound_control、speaker_up/down/left/right、accessory_btn 图片，设置字体、几何尺寸与样式。
 // 名称：setupUi
 // 地址：0x8d58c
 // 组件：libsetupviews.so.1.0.0

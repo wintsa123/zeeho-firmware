@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::controlPointRect 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPainterPath::controlPointRect、FUN_4197558e、FUN_419762ee，读写参数对象字段。
 // 名称：FUN_419760f0
 // 地址：0x419760f0
 // 组件：libQt5Widgets.so.5.3.2

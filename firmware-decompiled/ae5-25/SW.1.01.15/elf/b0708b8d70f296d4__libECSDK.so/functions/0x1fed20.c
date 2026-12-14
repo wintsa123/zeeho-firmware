@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EC_GROUP_method_of、EC_METHOD_get_field_type 的调用。
+// 功能：实现 EC_GROUP_cmp：处理相关业务逻辑；调用 EC_GROUP_method_of、EC_METHOD_get_field_type、EC_GROUP_get_curve_name、BN_CTX_start、BN_CTX_get，操作全局量 LAB_001fee78、LAB_001fed5e，根据条件分支处理，返回处理结果。
 // 名称：EC_GROUP_cmp
 // 地址：0x1fed20
 // 组件：libECSDK.so

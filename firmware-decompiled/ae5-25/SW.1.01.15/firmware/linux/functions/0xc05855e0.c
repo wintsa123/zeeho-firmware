@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__pm_runtime_resume 的调用。
+// 功能：异步设备 attach 工作项：锁定设备、恢复父设备运行时电源，遍历总线驱动匹配绑定，随后释放锁与引用。
 // 名称：__device_attach_async_helper
 // 地址：0xc05855e0
 // 组件：Linux

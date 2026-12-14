@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero 的调用。
+// 功能：读取驱动器 MODE SENSE 页：构造命令读取指定页并返回页数据。
 // 名称：cdrom_mode_sense
 // 地址：0xc05b5e50
 // 组件：Linux

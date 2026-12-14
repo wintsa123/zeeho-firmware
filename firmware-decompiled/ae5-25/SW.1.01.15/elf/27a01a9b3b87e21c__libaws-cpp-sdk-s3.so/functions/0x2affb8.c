@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str 的调用。
+// 功能：实现 SignRequest：转换、编码或序列化数据；调用 Aws::Client::AWSAuthV4Signer::SignRequest、std::__cxx11::string::c_str，返回处理结果。
 // 名称：SignRequest
 // 地址：0x2affb8
 // 组件：libaws-cpp-sdk-s3.so

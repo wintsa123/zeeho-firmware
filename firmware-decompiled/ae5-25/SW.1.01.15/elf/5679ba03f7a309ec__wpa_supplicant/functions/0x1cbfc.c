@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、复制字符串并分配存储空间的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strcmp、free、FUN_000204c8、FUN_000202dc、strdup，使用字符串 "Do not allow key_data field to be exposed"，并访问全局量 DAT_000ef03c，根据条件分支处理。
 // 名称：FUN_0001cbfc
 // 地址：0x1cbfc
 // 组件：wpa_supplicant

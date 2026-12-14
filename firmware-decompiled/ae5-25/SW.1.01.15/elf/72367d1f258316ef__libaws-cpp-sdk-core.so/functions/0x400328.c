@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 PKCS#11 证书文件路径：保存 certificate file path 字符串。
 // 名称：SetCertificateFilePath
 // 地址：0x400328
 // 组件：libaws-cpp-sdk-core.so

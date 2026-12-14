@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、GL_SemaphoreTake 的调用。
+// 功能：实现 _SOBJ_ReadErr_Handle：解析输入并执行相应处理流程；调用 __android_log_print、GL_SemaphoreTake、GL_SemaphoreGive、_SOBJ_Notify，使用字符串 "StreamObject"，并访问全局量 DAT_0002092c，根据条件分支处理。
 // 名称：_SOBJ_ReadErr_Handle
 // 地址：0x1ac04
 // 组件：libpregine.so

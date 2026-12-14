@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CARRY4、FUN_00020e30、FUN_00020dc4、connect、FUN_0001e740，使用字符串 "REFUSED_STREAM, retrying a fresh connect"，并访问全局量 DAT_0007587c，根据条件分支处理。
 // 名称：FUN_0004ae90
 // 地址：0x4ae90
 // 组件：libcurl.so

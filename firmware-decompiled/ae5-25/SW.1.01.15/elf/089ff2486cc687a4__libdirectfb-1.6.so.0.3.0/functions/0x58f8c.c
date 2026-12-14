@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_create_surface_allocation、memcpy 的调用。
+// 功能：实现 dfb_surface_allocation_create：初始化、分配或创建对象并建立所需关联；调用 dfb_core_create_surface_allocation、memcpy、fusion_shcalloc、direct_messages_warn、fusion_shfree，使用字符串 "dfb_surface_allocation_create"，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_surface_allocation_create
 // 地址：0x58f8c
 // 组件：libdirectfb-1.6.so.0.3.0

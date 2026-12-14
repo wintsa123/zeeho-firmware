@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DrivingAssistanceSet::slot_setItem3_updata、DrivingAssistanceSet::slot_setItem4_updata 的调用。
+// 功能：DrivingAssistanceSet 元调用分派：调用类型0 时索引0 调 slot_setItem3_updata（5参数）、索引1 调 slot_setItem4_updata（5参数+uint3）。
 // 名称：FUN_00183850
 // 地址：0x183850
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的设置路径（clk_set_min_rate），调用 clk_set_rate_range。
+// 功能：clk_set_min_rate 接口：句柄为空直接返回，否则以新下限和当前 clk->max_rate（+0x10）调用 clk_set_rate_range 调整频率下限。
 // 名称：clk_set_min_rate
 // 地址：0xc054e668
 // 组件：Linux

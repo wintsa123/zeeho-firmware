@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、btMalloc 的调用。
+// 功能：AT 命令行接收处理：从 FIFO 通道 1 读取字节流，按 "AT\r\n" 状态机切分完整命令行，调用 parseUartCommandLine 解析并释放/消费缓冲区。
 // 名称：CommandLine_Process
 // 地址：0x3963c
 // 组件：libbt-ipc.so

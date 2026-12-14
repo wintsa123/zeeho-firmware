@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。
+// 功能：实现 xmlParseAttributeType：解析输入并执行相应处理流程；调用 FUN_00037b98、xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、xmlParseEnumeratedType，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlParseAttributeType
 // 地址：0x3e8e4
 // 组件：libxml2.so.2.9.4

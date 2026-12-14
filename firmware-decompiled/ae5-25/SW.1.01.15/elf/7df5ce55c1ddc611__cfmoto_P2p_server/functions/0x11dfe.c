@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、socket 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 block、FUN_00011d6a、operator_new__、socket、__android_log_print，使用字符串 "socket_conn IN:"，并访问全局量 DAT_00026168，根据条件分支处理。
 // 名称：FUN_00011dfe
 // 地址：0x11dfe
 // 组件：cfmoto_P2p_server

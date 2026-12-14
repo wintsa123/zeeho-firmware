@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_messages_info 的调用。
+// 功能：实现 dfb_input_device_reload_keymap：处理相关业务逻辑；调用 direct_messages_info、FUN_0004ed58，使用字符串 "DirectFB/Input: Reloading keymap for \'%s\' […"，根据条件分支处理，包含循环遍历。
 // 名称：dfb_input_device_reload_keymap
 // 地址：0x504c0
 // 组件：libdirectfb-1.6.so.0.3.0

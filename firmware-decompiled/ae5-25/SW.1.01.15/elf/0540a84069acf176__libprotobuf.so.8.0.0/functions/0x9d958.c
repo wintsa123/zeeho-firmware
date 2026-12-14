@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SourceCodeInfo::SourceCodeInfo、io::Tokenizer::NextWithComments 的调用。
+// 功能：实现 Parse：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::Parse、SourceCodeInfo::SourceCodeInfo、io::Tokenizer::NextWithComments、LocationRecorder::LocationRecorder、std::__cxx11::string::compare，使用字符串 "Unmatched "}"."，并访问全局量 LAB_0009d9b2，根据条件分支处理。
 // 名称：Parse
 // 地址：0x9d958
 // 组件：libprotobuf.so.8.0.0

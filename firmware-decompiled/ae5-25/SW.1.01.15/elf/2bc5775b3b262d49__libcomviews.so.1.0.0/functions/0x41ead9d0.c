@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QrInfo::getGetQRCodeUrlSig、std::__cxx11::string::string 的调用。
+// 功能：Qt 信号槽分发器（QrInfo）：转发 getGetQRCodeUrlSig/ecGetQRCodeUrl/sendGetQRCodeUrlSig/getWifiName 等信号。
 // 名称：FUN_41ead9d0
 // 地址：0x41ead9d0
 // 组件：libcomviews.so.1.0.0

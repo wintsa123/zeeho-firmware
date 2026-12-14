@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sync_filesystem、fat_set_state 的调用。
+// 功能：FAT 重新挂载：sync_filesystem 同步后按读写标志设置脏/恢复状态。
 // 名称：fat_remount
 // 地址：0xc04da38c
 // 组件：Linux

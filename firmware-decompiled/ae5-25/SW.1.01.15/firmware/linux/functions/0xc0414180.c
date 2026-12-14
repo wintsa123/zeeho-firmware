@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_1、safe_usermode 的调用。
+// 功能：写入 /proc/cpu/alignment 设置：读取用户首字节，取值 '0'~'5' 时经 safe_usermode 调整并保存
 // 名称：alignment_proc_write
 // 地址：0xc0414180
 // 组件：Linux

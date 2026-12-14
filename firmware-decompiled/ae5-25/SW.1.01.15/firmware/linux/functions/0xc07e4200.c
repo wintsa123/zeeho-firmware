@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sched_clock_register、update_sched_clock 的调用。
+// 功能：调度时钟后初始化：若尚未注册时钟源则注册 jiffies 回退实现，并启动用于定期更新 sched_clock 的 hrtimer。
 // 名称：sched_clock_postinit
 // 地址：0xc07e4200
 // 组件：Linux

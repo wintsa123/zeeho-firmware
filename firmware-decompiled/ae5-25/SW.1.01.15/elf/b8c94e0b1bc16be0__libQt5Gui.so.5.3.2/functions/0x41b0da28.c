@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 6400000 写入 param_1 偏移 4 处的操作。
+// 功能：实现 tightBoundingBox：处理相关业务逻辑；调用 QFontEngine::tightBoundingBox，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：tightBoundingBox
 // 地址：0x41b0da28
 // 组件：libQt5Gui.so.5.3.2

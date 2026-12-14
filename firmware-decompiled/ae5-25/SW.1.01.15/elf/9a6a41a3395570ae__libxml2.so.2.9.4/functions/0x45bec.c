@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufGetInputBase、xmlBufUse 的调用。
+// 功能：实现 xmlParseChunk：解析输入并执行相应处理流程；调用 FUN_00036510、xmlBufGetInputBase、xmlBufUse、xmlParserInputBufferPush、FUN_00035904，使用字符串 "UTF-16"，并访问全局量 LAB_00045d12，根据条件分支处理。
 // 名称：xmlParseChunk
 // 地址：0x45bec
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_internal_memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __asan_internal_memset、FUN_0002c0b4、FUN_0002beb4、FUN_0002be38、FUN_0002be68，使用字符串 "DW_FORM_strp out of range"，并访问全局量 LAB_0002c1c0，按多分支选择处理路径。
 // 名称：FUN_0002c1a4
 // 地址：0x2c1a4
 // 组件：libubsan.so.1.0.0

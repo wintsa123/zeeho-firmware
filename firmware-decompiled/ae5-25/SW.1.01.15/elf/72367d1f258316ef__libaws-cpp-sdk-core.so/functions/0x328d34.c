@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：libcurl 响应头回调：按日志级别记录头行，以冒号拆分为键值、Trim 后写入响应头，并返回字节数
 // 名称：FUN_00328d34
 // 地址：0x328d34
 // 组件：libaws-cpp-sdk-core.so

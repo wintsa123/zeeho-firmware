@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 localtime_r 的调用。
+// 功能：调用 localtime_r 将 time_t 转换为本地时间结构，失败时返回 false。
 // 名称：FUN_000ae278
 // 地址：0xae278
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、jiffies_to_msecs 的调用。
+// 功能：填充邻居参数 netlink 属性：把 GC 间隔、未解析队列长度、各种重传/延迟/探测超时按单位换算后写入 NDA_* 属性，并填写 ndtmsg 的 family。
 // 名称：neightbl_fill_parms
 // 地址：0xc062f6cc
 // 组件：Linux

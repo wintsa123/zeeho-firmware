@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swr_is_initialized、av_log 的调用。
+// 功能：实现 swr_convert：中止执行流程或报告断言失败；调用 swr_is_initialized、av_log、FUN_00017d44、memcpy、abort，使用字符串 "Context has not been initialized "，并访问全局量 LAB_00018b6a，根据条件分支处理。
 // 名称：swr_convert
 // 地址：0x18a78
 // 组件：libswresample.so.1.1.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：初始化 chunkmem 媒体内存分配器：分配并注册名为 chunkmem 的 misc 设备，建立 sysfs 与启动保护属性，按配置分配区域描述数组，逐区用 dlMallocInit 建立 4KB 粒度分配池并初始化两个链表，失败时注销设备并释放。
 // 名称：chunkmem_init
 // 地址：0xc07e1e5c
 // 组件：Linux

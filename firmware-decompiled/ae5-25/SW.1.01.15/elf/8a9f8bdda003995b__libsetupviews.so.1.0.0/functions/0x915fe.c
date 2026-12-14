@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::x、QWidget::y 的调用。
+// 功能：SetupFilterArea::moveAdjustBtn：判断触摸点是否在区域内或拖动状态，把坐标限制到 this+0x40/0x44/0x48/0x4c 边界，更新调节按钮位置与坐标并重绘。
 // 名称：moveAdjustBtn
 // 地址：0x915fe
 // 组件：libsetupviews.so.1.0.0

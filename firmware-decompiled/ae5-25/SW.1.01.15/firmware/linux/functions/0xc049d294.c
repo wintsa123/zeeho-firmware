@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：清除 file->f_owner 的 pid 记录：关中断下 put_pid 并清空 owner 的 pid/type 字段，用于释放 fasync 或文件时的 owner 清理。
 // 名称：f_delown
 // 地址：0xc049d294
 // 组件：Linux

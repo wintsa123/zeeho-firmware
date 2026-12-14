@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：shmctl 无锁查询：处理 SHM_INFO/SHM_STAT/SHM_LOCK/SHM_UNLOCK，查找段或统计全局 ShmTotal，检查权限（锁定需 CAP_IPC_LOCK），填充 shmid64_ds 并复制到用户态。
 // 名称：shmctl_nolock
 // 地址：0xc04fe6a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength、Pump 的调用。
+// 功能：EventStreamDecoder::Pump：把输入字节数组送入事件流解析器，驱动解码并派发完整事件消息。（参数：Aws::Utils::Array<unsigned char> const&）
 // 名称：Pump
 // 地址：0x365d5e
 // 组件：libaws-cpp-sdk-core.so

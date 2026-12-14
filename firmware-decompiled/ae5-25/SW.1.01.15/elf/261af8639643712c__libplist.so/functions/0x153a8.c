@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_data、strcmp 的调用。
+// 功能：实现 plist_data_compare：检查条件或比较数据并返回判断结果；调用 plist_get_data、strcmp、memcmp，操作全局量 LAB_00015416，按多分支选择处理路径，读写参数对象字段。
 // 名称：plist_data_compare
 // 地址：0x153a8
 // 组件：libplist.so

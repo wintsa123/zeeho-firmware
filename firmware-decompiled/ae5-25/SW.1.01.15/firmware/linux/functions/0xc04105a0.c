@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：用户态 IRQ 入口：退出用户上下文跟踪并把现场交给 IRQ 处理函数
 // 名称：__irq_usr
 // 地址：0xc04105a0
 // 组件：Linux

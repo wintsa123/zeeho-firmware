@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QGuiApplicationPrivate::sendQWindowEventToQPlatformWindow 的调用。
+// 功能：实现 notify：处理相关业务逻辑；调用 QApplication::notify、QMessageLogger::warning、QGuiApplicationPrivate::sendQWindowEventToQPlatformWindow、QObject::thread、QThread::currentThread，使用字符串 "default"，并访问全局量 LAB_418723d4，按多分支选择处理路径。
 // 名称：notify
 // 地址：0x41872224
 // 组件：libQt5Widgets.so.5.3.2

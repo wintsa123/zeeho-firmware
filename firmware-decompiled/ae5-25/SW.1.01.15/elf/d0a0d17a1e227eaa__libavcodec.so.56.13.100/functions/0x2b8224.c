@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 av_register_codec_parser：初始化、分配或创建对象并建立所需关联；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_0096e9d8、LAB_002b8242，根据条件分支处理，包含循环遍历。
 // 名称：av_register_codec_parser
 // 地址：0x2b8224
 // 组件：libavcodec.so.56.13.100

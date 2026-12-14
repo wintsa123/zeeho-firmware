@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、printk 的调用。
+// 功能：处理 FDB 条目新增（RTM_NEWNEIGH+NTF_FDB）：解析 ndmsg 与 NDA_LLADDR/VLAN/MASTER 等属性，校验设备/权限，调用驱动 ndo_fdb_add 或默认 __hw_addr 添加，成功后发送 FDB 通知。
 // 名称：rtnl_fdb_add
 // 地址：0xc06352ac
 // 组件：Linux

@@ -9,7 +9,7 @@
     "external": 69,
     "entries": 528,
     "functions": 459,
-    "unconfirmed": 237,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1389,9 +1389,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16020.c",
-      "sha256": "86ed1b111c2fb396b3d6ac51aa47c930d8b25acd45892c7796c2034c3c19589b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "869134010320c0631a3fe296d973c54e8ee7a9351f776dd10469edb2dbb6df5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x16084",
@@ -1428,9 +1429,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1614c.c",
-      "sha256": "4f637251e7d91967a9ede8ae3c7f005587e90fb8f79700d684da4d922749106e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "48886e9724e54398ca4397a669b6589190c32997d5ba12b5b115ac1c8ac23f3f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_0003e00c；根据条件分支处理"
     },
     {
       "address": "0x16178",
@@ -1447,9 +1449,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x161a8.c",
-      "sha256": "be5653e19c84dc716b4ab3ce040acc589fc7335c7d87c9eac76d8be610db8d12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "90c005ec685e456932bda778c09771d95d6c276884cb6a4201e0ec7b2f49eb85",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy、memset、builtin_strncpy、strlen、sprintf；使用字符串 \"print_uuid\"；根据条件分支处理"
     },
     {
       "address": "0x16278",
@@ -1457,9 +1460,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16278.c",
-      "sha256": "2fa6bc52857eb596fe6b6f73aeaf3dbc30d0f1ac2acbca22004b45d5135d730f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22b9e70a45182855ad98e30836e6f8f3e1b770288da39f64c77f6144d1917815",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、SBORROW4；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x16314",
@@ -1467,9 +1471,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16314.c",
-      "sha256": "9ef6ab11e1299ed44ca6835ed529583195e18c510301cfc6d0c72689306aefca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77f9ba504f7d8af1750ace3198c155e1cb5a5fb596b4821a7be55833fa52cc17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcmp、__stack_chk_fail；操作全局量 LAB_00016366；根据条件分支处理"
     },
     {
       "address": "0x16390",
@@ -1477,9 +1482,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16390.c",
-      "sha256": "5f3b2c4c64e4d2786f0fb203a4b854797d24d8cf1aa5f2832a4fa4f2c11c0c92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "83ac5d40b017dbbbe58436766fe2085f8b8554c89c306ff724cfeb058c0bf827",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcmp、__stack_chk_fail；操作全局量 LAB_000163e6；根据条件分支处理"
     },
     {
       "address": "0x1640c",
@@ -1505,9 +1511,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x164cc.c",
-      "sha256": "c93e9e980371ab7abfb709d23642dc137b0c97cdd9092e046404df51a1bcd153",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e300ae53e4b37240fb249462aa0b358e4e789975e5eb2db6a4da13eaa06074b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 addr_equal、__stack_chk_fail；操作全局量 LAB_00016528；根据条件分支处理"
     },
     {
       "address": "0x1655c",
@@ -1524,9 +1531,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x165e0.c",
-      "sha256": "83e7847c93a34dbccc7227bb90999538e3dcaac56db76d28bd52dc58d46bf71d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b03a101bf588b2933c5784b0334b373a0492ca141d576cb81ad33fec739da47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 addr_equal、__stack_chk_fail；操作全局量 LAB_00016638；根据条件分支处理"
     },
     {
       "address": "0x16660",
@@ -1552,9 +1560,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16760.c",
-      "sha256": "65a417929084791873e8f90d51ec7390b0c5b01da9eefdecfd7e2bd3c205433c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "db5fc3ff1e31249a2213a6d2a1a5bdc8092df6027c3f59e9c0a42c4c259e3f52",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、addr_equal、addr_is_zero；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x16860",
@@ -1562,9 +1571,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16860.c",
-      "sha256": "20849d5f85c12f602076a5307d56e1a2c350182d4abd9c4151c7628d8584e219",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60e4bc233332ccc0ab49205f1520092e71bcf54e53671898ba84040482249d9e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 addr_equal、__stack_chk_fail；操作全局量 LAB_000168ba；根据条件分支处理"
     },
     {
       "address": "0x168ec",
@@ -1572,9 +1582,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x168ec.c",
-      "sha256": "53eded3ade0a3c88908bfa9eb2ec80e485af46c16f46f8a3bd0aa6894d3d1e1b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15667b489a391b5661cb3e231d5b4aa16b901bace9d1e4ae79205025b23029e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、addr_equal、IsHaveSubMem、pthread_mutex_unlock、__stack_chk_fail；操作全局量 DAT_0003e470、LAB_0001696a；根据条件分支处理"
     },
     {
       "address": "0x1699c",
@@ -1618,9 +1629,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16e74.c",
-      "sha256": "63a968200bfdd49e1fb1b0bcad1fbe7ad1ed5827e1e4b3d44141842223c96b13",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43431eb712e9fc6be70434f494eed52ccf3c05a0cbf1678935406c8cd56fd0d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、memset、is_log_enable、get_log_level、__android_log_print；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0003e488"
     },
     {
       "address": "0x16f20",
@@ -1628,9 +1640,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16f20.c",
-      "sha256": "e1f726df702ed39b40f1cf687d137811503679374122b28c638d2c220067403b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "beb7b0eb63b7db7cee8d465e04b01ebdcfe77a74e81bb7e63785c42e0fb50158",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock、is_log_enable、get_log_level、__android_log_print；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0003e488"
     },
     {
       "address": "0x17118",
@@ -1638,9 +1651,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17118.c",
-      "sha256": "21923ec8099250b38b3720bbd0e4e21c6cf9d50bcf659b09cef81a229f7f25e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0952f231feb8a3ef56e060bb51fdd57b05dc4af2846e018e936b5a35ff9deb1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、is_log_enable、get_log_level、__android_log_print、addr_equal；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0003e488"
     },
     {
       "address": "0x175c4",
@@ -1648,9 +1662,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x175c4.c",
-      "sha256": "8b57ac46f9dd8f5d71786db88964c60d4cf4dc07d00b3d94423b43cd70f80e99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d42c940c57bea030a0a82edbb5b9a735087cd5feb9b36e8e368d7a1e53ed0ffd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、is_log_enable、get_log_level、__android_log_print、addr_equal；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0003e488"
     },
     {
       "address": "0x176fc",
@@ -1676,9 +1691,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17890.c",
-      "sha256": "45e7572241556948855b472733211ea0aef063bcb969c83d7980dec1527ff703",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "824882fad3f73950bc46cc58ff9e963fafa525de5fbe10d06453cd3ce044383b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcmp、is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 LAB_000178d8"
     },
     {
       "address": "0x17940",
@@ -1695,9 +1711,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1797c.c",
-      "sha256": "8939616392d0f7747cb58813805748da33657132373d5cfdc0ea21baf01154dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7153ac9cebc1f9cccdd0ca0e678d4c224db7c0579c09802dc17e29c98027367f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 access、__stack_chk_fail；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x179b8",
@@ -1714,9 +1731,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17a2c.c",
-      "sha256": "856bd54448a8a45cd259dbc581e1bca903a81a75e6685d600f32db79075372ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14a359257f3c5e0570ea3b342843fe39907e6b3889a54cb44b0b807d32f797b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17a70",
@@ -1724,9 +1742,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17a70.c",
-      "sha256": "43d8f664343587c2d502e63085a4025580dccffd7b015f41eb428b8de2d0eafe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfa4ab2c660db6b026babdb5864437ecaa32a9c0081a24767a632d4aa2d3b866",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17ac0",
@@ -1734,9 +1753,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17ac0.c",
-      "sha256": "128400cc110817f4a1e977cf9080df46dc55f36d8cde3492033cfe3e10d6b7e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5c089b3ddf2e43894f20c730122ad4d681c102f33942cdb234cf7e4bb6c8638",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17b50",
@@ -1753,9 +1773,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17b94.c",
-      "sha256": "2c9c8161c99aea231604eb8529a970401d56880e44a4a0c61a45253bc450b984",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3445e071f9ea4a8e07e04276cd631485df807aed3f39d907b7b549c0697c1aa6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fa0；根据条件分支处理"
     },
     {
       "address": "0x17bd0",
@@ -1763,9 +1784,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17bd0.c",
-      "sha256": "8c8806c352ea6ccf6fd3de39e4d128c61d07bd437b9942a5bb29c1d8d56d9ae3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0bbca657075f60c65a6f93cf2c20dee9d08d808ca3351ff09e80d9bf456f58d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；操作全局量 DAT_00048fa4；根据条件分支处理"
     },
     {
       "address": "0x17c0c",
@@ -1773,9 +1795,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17c0c.c",
-      "sha256": "096fc32319f1db9ab8e988f98e2e8a809af5aef9a4f8db2d2dbcfb9fed4e478f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6db5caf44e0b7d372d6082a45bc95b553cf43fc8ff1deae013647deec0eb5811",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；操作全局量 DAT_00048fa4；根据条件分支处理"
     },
     {
       "address": "0x17c50",
@@ -1783,9 +1806,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17c50.c",
-      "sha256": "574aa5a5c423e9df2474f7c0363989d13eeb9f96b326773117cbd61729fad8bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0e88bdd8118c455c947e2611020c1a806c3e29f5a88d93f9855b1d57c582ed1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x17c84",
@@ -1847,9 +1871,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17da4.c",
-      "sha256": "8a840433f9d8b0bd266347017566ff25c1ebb2a89e485681691cc8c1e8722286",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34926fd1d2c412dec5213b7d983d47d88c914b850da92c0adc287a9c15a22f69",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fa8；根据条件分支处理"
     },
     {
       "address": "0x17de0",
@@ -1857,9 +1882,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17de0.c",
-      "sha256": "fdefad2c0f963c97c6d1a8a82bf92b77c1488d4f12e53f42ce9fe8093224053e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eac44cf2a3a8560251391ecfef7ee54fb72b84572eac0ce6c817b7af98a62538",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fa8；根据条件分支处理"
     },
     {
       "address": "0x17e1c",
@@ -1876,9 +1902,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17e4c.c",
-      "sha256": "e2c4b1b644e381b602997674e0613f301c1b1eea612fc8ecf3d809394331e057",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "23ee9267cb26d4d79d3ddec4bc4641ab4d78bd4f8322c91f9f3ea67e58139e76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；操作全局量 DAT_00048fac；根据条件分支处理"
     },
     {
       "address": "0x17e90",
@@ -1886,9 +1913,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17e90.c",
-      "sha256": "71db765be752c41cd6a024adaebeec908cf61ee17417756e40d410c656d5e7d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8a63dedf582272c84326d92a045e03662fc4db529ea8ed8f20c9e6737b6b7d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；操作全局量 DAT_00048fac；根据条件分支处理"
     },
     {
       "address": "0x17ed4",
@@ -1905,9 +1933,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17f04.c",
-      "sha256": "0be2763a17b07ae8a8285453ab3186963024b07d44671187a6208dc406ae4db2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ec09b2b827082d99793720cf141eac156b0cbe0a42eddb40f6990db7eedc3389",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fb0；根据条件分支处理"
     },
     {
       "address": "0x17f40",
@@ -1915,9 +1944,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17f40.c",
-      "sha256": "9014f85256151d0ffa762e5ee0e6d67bc3481549f0f6e290f6d557230dbd9c57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ae2c6814d8c5c0c7fe1ccc01377bad3ab71b67276382757073f97ce124cd51e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x17f74",
@@ -1925,9 +1955,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17f74.c",
-      "sha256": "b97bba723e11304cb3c6c00c37c832a615c77934f0e8f249bdcdec7e4cb509e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97073e1c51411f309666b42cd9e8eb1683bb26ca05eb4c10dbb09b01f23f9728",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；操作全局量 DAT_00048fb4；根据条件分支处理"
     },
     {
       "address": "0x17fb0",
@@ -1935,9 +1966,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17fb0.c",
-      "sha256": "e19cdaf0f72fdcea6a873756a3b0f3492716c58c9da2a0098cd317b0c724b15e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd0703a6f7d755d2e19968ba22378f82649387a2ee24b053b534342dae7335cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fb8；根据条件分支处理"
     },
     {
       "address": "0x17fec",
@@ -1945,9 +1977,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x17fec.c",
-      "sha256": "fe60fb224b5459dfd7046bb4ac31f79d1b9d80ebdf202ebca33dccb524fd16b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55ff4911df44415c46bcdbc4039d9febb092d25bb7864b743e1e6760728eed40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fb8；根据条件分支处理"
     },
     {
       "address": "0x1802c",
@@ -2027,9 +2060,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x181ac.c",
-      "sha256": "82ee263b2a6cf49320bd1dce4c99c4b145652a133a0d2d1f5622cc01d2a8a1c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "840a0a2526dc4d358f33fd9cc680e291efa7ea5a948cb3782aff79df42cee549",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fbc；根据条件分支处理"
     },
     {
       "address": "0x181e8",
@@ -2055,9 +2089,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18248.c",
-      "sha256": "0a788e7ad42197a51f9ca9ea51ecbe69334f56b1077607d28b7aab7ba7879bc5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8218f5d20c061276044ec09cba921e927bc6498423fc908c64489687d152b02f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block"
     },
     {
       "address": "0x18284",
@@ -2065,9 +2100,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18284.c",
-      "sha256": "3ea7f73a76e71095ae0836a5815ad841447de19169d8610d557ba175b1b7147a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93477f9d6bb827ac1d41b8e0eca22f24b221c4b3b6f1afa6818c99f666831af1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 clock_gettime、__stack_chk_fail；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x18308",
@@ -2075,9 +2111,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18308.c",
-      "sha256": "504fb7c8ed62e4b940fc09e35e42c6898fd8f9f9484991acf5f7e1796da9038e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b5c02ee475818dae23cb08836ce5e2e75b152efcf37fc0966da491dbaed4b34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __xstat、__stack_chk_fail；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x18348",
@@ -2094,9 +2131,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18380.c",
-      "sha256": "b2d0dbae712a27303809ed6aed1dca2b5aad21f506d7b4b1d1908124520e4710",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c26babd95a9fa9ded37057857fbb7110933db0a7d866a8399439ceefbced4f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、strlen、is_log_enable、get_log_level、__android_log_print；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x18490",
@@ -2104,9 +2142,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18490.c",
-      "sha256": "4014cd3a2ee15cc79be6f6f377a2cfec08372e347d82c55d1d3db71022e2d8ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b3835b244a8e60969ea764a91f02d81ece2a367cf1e5384476e4666a8d758ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、opendir、is_log_enable、get_log_level、__android_log_print；使用字符串 \"/proc\"；并访问全局量 LAB_00018586"
     },
     {
       "address": "0x185f4",
@@ -2114,9 +2153,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x185f4.c",
-      "sha256": "ce470df683b71d8fbbdf314a2b367addb9c8f767113b2af18419924394a169c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "038e426c173b9d2252cfcb90f2ff12220193198d71764c952e6f4dc36ee08d70",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 opendir、is_log_enable、get_log_level、__android_log_print、readdir；使用字符串 \"/proc\"；并访问全局量 LAB_0001863e"
     },
     {
       "address": "0x18764",
@@ -2124,9 +2164,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18764.c",
-      "sha256": "4ad63508ec57d843e8807a79b30fbe6b74808d66c8845fc6719c91f4304fb90d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7c79aada2854b0e65e7e1782eefce85cbac3c9d315284a34291808b85af9cc9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、strlen、str_to_int；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00018792"
     },
     {
       "address": "0x18868",
@@ -2134,9 +2175,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18868.c",
-      "sha256": "d865d6876094b9e6029262398947423ec49dae7997f489a5a589a75d7fbbf005",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04082a20a48a55787296015f78177f739e796201dafffd1db3a9f9a88398932e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、sprintf、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 LAB_000188a2"
     },
     {
       "address": "0x18918",
@@ -2144,9 +2186,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18918.c",
-      "sha256": "995a73de9a88c4df51804d76da8f6f2a5ed60fa73a1ec8d344ce86a68a3546fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e64676684a0c65c6c67367a79dd4158dd59593c5e1c849d590dd536959cb495",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、str_to_int、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00018972"
     },
     {
       "address": "0x189e4",
@@ -2154,9 +2197,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x189e4.c",
-      "sha256": "70ff1c85d332eaadf289bdc488031744dbd1b7fb07102acae4e504b2a19ea61d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18958165d27bb66e56f429835a7bd9e75f0d11f53e520d1435d25cfbb90301e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、str_to_int、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00018a3e"
     },
     {
       "address": "0x18ab0",
@@ -2164,9 +2208,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18ab0.c",
-      "sha256": "6110e8421081dc5f306fe8d559889c4a88c495634701ab5d9ee2509a46a34cd2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63a72b35f5dba57157446171f1e425240e36e1b2890a3bf5f4ed4e261ed979be",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、sprintf、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00018aea"
     },
     {
       "address": "0x18b60",
@@ -2174,9 +2219,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18b60.c",
-      "sha256": "8e5347b7b90f37b04a45f2a09fd1c97f2ea1d19c2e16de4aa87a692db862a322",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94a12c2348469f27c990ec22475d5ec31d325f95d1705c7193772c12d5d13954",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fa0"
     },
     {
       "address": "0x18bd4",
@@ -2184,9 +2230,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18bd4.c",
-      "sha256": "2c25dd7c815e4014eba8cf4c6aae1c7f75a9a16ad1f90dd1f8bdb747a9dcf304",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ec9e3ef4ca8c4b2affcd8ac0e234286af01da005380b88148bf4b27d690d5bf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x18c38",
@@ -2194,9 +2241,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18c38.c",
-      "sha256": "5e15f03d629d09a9157a642541da32997b6136e3960638bddd2c6efe0f1d31f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89945d1713ded153b7634c35ab0786e7c1b2589222e79bd402c4097af565f10b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x18c9c",
@@ -2204,9 +2252,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18c9c.c",
-      "sha256": "eba6afb2decab79c78b5c2c35c48da47917748c8408ed2a90b124bec558611c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5b107546fedb720dfc0e2c15be82887d721673d0d3322ac24e580aefea54ad80",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x18d00",
@@ -2214,9 +2263,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18d00.c",
-      "sha256": "5257b2b9bd1a1198f57a51c4f23189e68eddd61f90e065ba145adb39e2302db2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e13cad06b6e60fc7ccb574f91d5311ece0b6c9a27f91ac352868eb07a07341f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x18d60",
@@ -2224,9 +2274,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18d60.c",
-      "sha256": "dacc2badc9365d7bfbaf74373f529535b4890d03016297554c6a31f660079da6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4dabe372161c7afbe35efdeced350d02f1fbfb840168c3e67340e9620d88fe45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc0"
     },
     {
       "address": "0x18dd8",
@@ -2234,9 +2285,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18dd8.c",
-      "sha256": "5a2ed69ad8d65f7a34b784059cbbf8cbefa97e7937adbaa436959a6799cc1cb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "931cd1dbb072be5664a4207414051dd497d810c6b99e283cabc58882e362ba69",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 addr_equal、pthread_mutex_lock、BTAddr_t_to_str、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x18f20",
@@ -2244,9 +2296,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18f20.c",
-      "sha256": "8d49720393b8cce2147dd0c833e7c0ccc8709af8c9495a6a59a291d00f9fcf26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3cda7429cd4dd9aaa812932bea11e941e5a1eca79ad57ab986a30da0c4a24ff9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 addr_equal、pthread_mutex_lock、BTAddr_t_to_str、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x19068",
@@ -2254,9 +2307,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19068.c",
-      "sha256": "92704b90d8d6c5fb4efdf068a3cb6eb3d350b8e3626e7f2fd63ec08f2d440558",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7468a7a95aedfd9ac5aab62cc369553c3dc82106f0fa292b716aebb40ef3b1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 addr_equal、pthread_mutex_lock、BTAddr_t_to_str、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x191ac",
@@ -2264,9 +2318,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x191ac.c",
-      "sha256": "35fc14f648b250a8db28dab4350252a4dcf85f6f96a67b1547e867d87797ae19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d485c616df9f3dc65cf9b79f0f67c501a9c9b5c106efabb891921971702c2c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、addr_equal；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x19330",
@@ -2274,9 +2329,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19330.c",
-      "sha256": "5b523c2d627f72dc86417f61cb6e987bd98fa7e2b5020963b303ab7be1a83c8c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13a29ac289483d90a76c84c6673c2803ab3911e26d1dcf1534bed522a6b61bcb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、addr_equal；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x194b4",
@@ -2284,9 +2340,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x194b4.c",
-      "sha256": "fa441fba8cb50f0672cbde654f33c39da8cfc5e0cd095ef6beb4eb573062c947",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4943b5af5040e259b152904d2a4172ea62d3f5dfdaeb0b2123409fe8e653e831",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fb0"
     },
     {
       "address": "0x19528",
@@ -2294,9 +2351,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19528.c",
-      "sha256": "797b16d8c43192d322e9b4ab9c44e409f78e0ad3f529843c25e298189f5b15d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "36279f4d167d490b817b52c35f9402c86f785b76acdae8327e4e784abfb662e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_Sco_Connect_By_addr、is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x19590",
@@ -2304,9 +2362,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19590.c",
-      "sha256": "77641ad9bcc812de51a1db1d1ea7e97068700a457269b2bfc117b99c88739fba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed45dac9b9146377a378855cf208e5269fa6362eafc2c049fc2927468be4b5c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、printf_call_list；使用字符串 \"goc-ipc\"；并访问全局量 LAB_000195fe"
     },
     {
       "address": "0x19774",
@@ -2314,9 +2373,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19774.c",
-      "sha256": "e3442b6942cda564972b52853e76bf486cd61b9d859e9684c7fc3e494623f9b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "844e5d4f15ec4e25c71c3f056a90b77c6debe3d9ae52bee4bc46d13c88a7d874",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、addr_equal；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x19908",
@@ -2324,9 +2384,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19908.c",
-      "sha256": "cdd707ffb6372dc5a1ac1cb82c253e97260b44353d7166ef806652ffd18640b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f0fca6a5e6cb8d5335c735e35ba139001d23c727e2fee064b74e4f2a1b6e3dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、addr_equal；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x19a9c",
@@ -2334,9 +2395,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19a9c.c",
-      "sha256": "1f20da9695e55f4dd49036580007c639a7e52d071019bac29d9af59afc9eea1a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d045a11182134d0a543d9a9edb05397d1a97453fae97d0be40bc444e8cb64dde",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、addr_equal；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x19d14",
@@ -2344,9 +2406,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19d14.c",
-      "sha256": "a2c08a6ac2e6aad05d14f538671b72805c4eadedfccf90c9223209ba9f16315a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fee5290113a584933ec0c172be5ce183e4efc1bce023b7b722253179df01882",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fbc"
     },
     {
       "address": "0x19d84",
@@ -2354,9 +2417,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x19d84.c",
-      "sha256": "a1ac04cae77a557ffe4f2a13cf20cebefac40e48266ce1a158759a1d131b52db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f4770c959cc7150feca2667157b81b66ab76ecf646fabf36bcc251c4e82ebf2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x19df4",
@@ -2391,9 +2455,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a05c.c",
-      "sha256": "ff41a1f86185df696cf0e8a5eab084459b120d777a3088ebd2d09ad77a7d2987",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f3f3886731870eba6406307bab0cf889c1c0e6d4a1b2e9a7e78e78b188a3dc4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail；操作全局量 DAT_00048fc4、DAT_00048fdc；根据条件分支处理"
     },
     {
       "address": "0x1a0b0",
@@ -2401,9 +2466,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a0b0.c",
-      "sha256": "e9616393777e6c495f2e0fec9f30ed200e0fef45d509c5869303e35563cdebe5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "500203413027b39c750dabb8da3beadd5655fe03efd858c42db68d0bc4f8fac9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；操作全局量 DAT_0003e458；根据条件分支处理"
     },
     {
       "address": "0x1a0ec",
@@ -2411,9 +2477,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a0ec.c",
-      "sha256": "95ba0eba2540cbbcc84460774497b0c5a220389a3dfc8eea890f7b74f1315b30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9d75697054e5c5e745378248e8a83a5ca593e25016d03817dd7331234e94bd1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail；操作全局量 DAT_00048fc4、DAT_00048fe0；根据条件分支处理"
     },
     {
       "address": "0x1a140",
@@ -2421,9 +2488,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a140.c",
-      "sha256": "4b0ccafe420a265cc6c2098478b6d3cfe1cd3f436892f2ab11493b53e51b0719",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b584092b9693b8fd40de61e8d7fc149391ce523eeb76148011d7a4e402005aa8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；操作全局量 DAT_0003e45c；根据条件分支处理"
     },
     {
       "address": "0x1a17c",
@@ -2440,9 +2508,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a1b8.c",
-      "sha256": "0c1c4a677739b98db060ff0728808081605644ef2ee76067535901a1bf6bb49a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6bebffea575f60817f77d63ee065693b0d99a148125093aba715c955d485a67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、get_discover_info_by_addr、pthread_mutex_lock、pthread_mutex_unlock、memcmp；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1a300",
@@ -2450,9 +2519,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a300.c",
-      "sha256": "bf97803caa8ebe65797ffdff7c9aa8f16d5f074e518fcd1553cd385aa59b6a6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8ee693876af3843bbc4e5de268e744b1021d1ae7e94b633dd94741a23a04a515",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 get_discover_info_by_index、is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1a3c4",
@@ -2460,9 +2530,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a3c4.c",
-      "sha256": "80f9b8c629218d179eacacac9d1d47e5351ba70bbeb568e8c989cb1beb2295a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71e158517125b488fb324a96e8680ce97a00932395568ed9fb4407a2662796fc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock、is_log_enable、get_log_level、__android_log_print；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1a458",
@@ -2470,9 +2541,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a458.c",
-      "sha256": "0a1e761cdc80fe15cbe636832bd524c055f1b4d99e78f29280971563acc2aefb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "effebffe328b7a18df4e3baed6d454e17ac1a8378b439a12f4c87bf43ddaf029",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、pthread_mutex_lock、pthread_mutex_unlock；使用字符串 \"goc-ipc\"；并访问全局量 LAB_0001a480"
     },
     {
       "address": "0x1a5cc",
@@ -2480,9 +2552,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a5cc.c",
-      "sha256": "f9229c6ba7ed7763434a2bb3685da2300054938bb385f365d78f34aaf03c7b7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e92065a0579526ab8401833a0091cc074bf00254cac1075a910b52830941f832",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、pthread_mutex_lock；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1a700",
@@ -2490,9 +2563,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a700.c",
-      "sha256": "1e7e1ef5834a857341db6a6a5b18f10e9643a4da1fd5b8e356290914756a70f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66f6962d54adf07dabfd95b3fcbacce8848a44cea06b6acdca6defb04bf6329a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、pthread_mutex_lock、strlen、memcpy、is_log_enable；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1a7c8",
@@ -2500,9 +2574,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a7c8.c",
-      "sha256": "da7a8f087c13b004f6299aba7d4ee31db0154b9777c6541e6c3d0c53975445e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc622f123bdef446e56ddaa0f117dcce7e3d6e619522e761f27e547be72a53c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、BTAddr_t_to_str、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1a87c",
@@ -2510,9 +2585,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a87c.c",
-      "sha256": "09d2d11bfec05d7af0e0cbfb5d3405b03e3e68c6a56b356c4035e961a2d46b4d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9bbb98e968b854b2a0dca19555cfd045e4f673e116ffecb73434d5ca5c3a0cc4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1a8d0",
@@ -2520,9 +2596,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a8d0.c",
-      "sha256": "6052ebcb8dc5c833df6701e3e958168ed6d79220333b90d5c8babcfcfb1355e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9b1bdf57e11fb02705d835b3f58156227ed83eeddb35a851f95889d142e4e8f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1a924",
@@ -2530,9 +2607,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a924.c",
-      "sha256": "85fab0ec7dc10cdc87462070f0c6d4b2414283f29036c754e46cdff48b570bfe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25acceec4a47ab288a1916340e1af4990515f534fc76ae00b593c2f25906b531",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1a994",
@@ -2540,9 +2618,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1a994.c",
-      "sha256": "26746175d300cbb19dd6654dd6f45864bb13095b3e6582755d6bbbf18a41726d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d1e4af19f495237e92e66f743daf8d4e75dd4649022d61babbf38c640b52477",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1aa00",
@@ -2550,9 +2629,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1aa00.c",
-      "sha256": "c552a60668de4501e4a09aa9e218c5eda2907f395a729541e135601501069fea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "966be3b16adccf4d69895e39cdd938566ed9eeab2d92a4c4b8b9fb8da7c082c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_Sco_COnnected、__stack_chk_fail；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1aa40",
@@ -2587,9 +2667,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1aad0.c",
-      "sha256": "8b1f53185be978c4b801ec635e782b899ce01a46fcb4963803d19701511d2d87",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b349a6010fbe46aa4690ec78d406ecb4776c321b46e3c7b3a4fabf46790a2daa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy、__stack_chk_fail；根据条件分支处理"
     },
     {
       "address": "0x1ab0c",
@@ -2597,9 +2678,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ab0c.c",
-      "sha256": "d49634d768d799573d0135618fd6d9a0b93c108b12b5f68a43badb064dbf2f49",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a7718a5509f99a9d2f50fd1fbdd9c1394b50a863168e45c6764397ac0ad68c8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fe4；根据条件分支处理"
     },
     {
       "address": "0x1ab48",
@@ -2607,9 +2689,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ab48.c",
-      "sha256": "f1747576ddfb1323fd4ea633d476f4a6a072b9acdef61f57a15d3a62509cd760",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aeb7ebeb5192a4f940c080ee83bb34979587e178a532b25c0b62937855798234",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fe8；根据条件分支处理"
     },
     {
       "address": "0x1ab84",
@@ -2617,9 +2700,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ab84.c",
-      "sha256": "042afc010aa70a418c8487f43c653ef8246204844594370964b369bbfcf0def6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84c8e029069d54ef65106d4e801395f075480f1de855c9e95060c14f27f59eb1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fe4"
     },
     {
       "address": "0x1abf4",
@@ -2627,9 +2711,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1abf4.c",
-      "sha256": "dbbacbdeeea137a49378ff8ba65b01220405414c1c1976cd43358896f1627481",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4528cb9872d953d8cccf0d8fd6c10a94bc3f0a35945650f99686b34fbe71346",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fe8"
     },
     {
       "address": "0x1ac64",
@@ -2637,9 +2722,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ac64.c",
-      "sha256": "bb021d6cf7e2fae4e408f9ef06c850a0dd4115f722e67732cd215dedec1e0e2f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5714a325140cd2188aae76fda36724c59a1079555bcf1dd533d03635bcac4e0f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、pthread_mutex_lock、memcmp、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1adf4",
@@ -2647,9 +2733,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1adf4.c",
-      "sha256": "5492490849daadef7e19e98d6c4bacc5903b5be0eb0dd94228649c0ecd625a42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "113d3c8489618a7990b00899a9a9032a47a08ca3914c9e31c6870eb3628a6a6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、black_list_add、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1aec4",
@@ -2657,9 +2744,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1aec4.c",
-      "sha256": "54685a321f08a7dd2ece439815c71d64cda61448a58b3586d35a106e527daa1e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "efb3c925fc7354f522408f62bf9508d2d0eaced303cf50745a24b889306910da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、black_list_clear_by_addr、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1af2c",
@@ -2667,9 +2755,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1af2c.c",
-      "sha256": "63983663ffcea3c43055cf159e58c192eb3f7708326d6db4e445d6b544d0af2d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "859b28f4170e88a437d619410cba0d8f4f190712275d80953e42b39f30b91b19",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、builtin_strncpy；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1b010",
@@ -2677,9 +2766,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b010.c",
-      "sha256": "1750b520584f7f3de0f66f766f78f03dec612af98fdf3a0c49a66bbf06558bbd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5bf876b86ff1f64621fbdcb923f960f8c71d3ccf893a97d012b1e2ba08cee45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、read_uuid_from_uuidlist；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1b0e8",
@@ -2687,9 +2777,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b0e8.c",
-      "sha256": "269fb1095fed76bd63aaf4b36a26491c97d5ff7d6603a930875fd3577b3022d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd31c91ff45aa214fbb1789a35fb95f055aa098b6f3b2bf45e4fee4ffbba22da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、pthread_mutex_lock、memset；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1b1b0",
@@ -2841,9 +2932,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b4b0.c",
-      "sha256": "8014fbbe6ddea6b92f899966fd898247947aba706df3df374be8d6671e9c4366",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4d293782926391066e3f5059711a6a8a8b3be743ea0cd046be442609d2b5f917",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1b514",
@@ -2851,9 +2943,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b514.c",
-      "sha256": "18856216ce9b101aa00b0df5b218d0422b2b14e0e1ecea3a4dd64fb705ccdcf3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ae6f7331d70d35fbfabd7af8d3e91e6618e64fe38dc5350aca111b00d504a85",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fec；根据条件分支处理"
     },
     {
       "address": "0x1b550",
@@ -2861,9 +2954,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b550.c",
-      "sha256": "0aa9befa9dabaed69e7cd1370fddee3da2935d3324a8e76f79b470818db5fecd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "054ad9bf3564f9d39ceaed43c3e2c8928576dc6090687867a1ae8169d19d28f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；操作全局量 DAT_00048fec；根据条件分支处理"
     },
     {
       "address": "0x1b590",
@@ -2871,9 +2965,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b590.c",
-      "sha256": "9fc6e6f8a9cefbe43d6b44af35ef21df4cd18ba9cd583e814dd7b2a6b9c6dbcb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82bb8ae2b816015ac4c27e745c124ee7cd0ea3243faf32242d4951a29653e5a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1b5d4",
@@ -2881,9 +2976,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b5d4.c",
-      "sha256": "c39094d14c64fc5df8b2b83898947e8bd9d1300109a5ce442bcec3f3515c08d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8efef4b88ec5c60ed12b7b63ee3908d2bfac940a1ad5480ee9a13ef1a18f5ade",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1b66c",
@@ -2891,9 +2987,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b66c.c",
-      "sha256": "f04ace23536e7a3de6a74cc1604bdae5643438b426356396b87a13b75e68cadd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2cee2bd1904460132d5a7354fdc331847d8ba486f412dee7b73ceadcbf200f2f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、free、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1b70c",
@@ -2901,9 +2998,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b70c.c",
-      "sha256": "cec3160e5cc3b3e59462b956224c1677d6ed3fdfd737109ec4dd5ac823dec7bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b78f0ae5adc729351d8b54291f3d4d14bafa611ff5e8595979fd3c79848c3c90",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048ff0"
     },
     {
       "address": "0x1b780",
@@ -2929,9 +3027,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b8b4.c",
-      "sha256": "e38350ce0351c30828ad7518591367ffc8286aa5dcfdb8f2ec11e8fbf1222ece",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d4d835777f33fe270b12a4933e02e2db9ebcb2e6fa1a4597dd7d41e8807094b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；操作全局量 LAB_0001b8ca、LAB_0001b8ce；根据条件分支处理"
     },
     {
       "address": "0x1b968",
@@ -2939,9 +3038,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1b968.c",
-      "sha256": "838e49f9291952f7e78dfb48c19c117fc15002ea87ab92f30d632ad987d3be8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "24039c74f720952014a9d1bf3157dc097198ecafcf768460dcb5dad1f5573342",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 start_with、strstr、strncpy、is_log_enable、get_log_level；使用字符串 \"LP\"；并访问全局量 LAB_0001b9b6"
     },
     {
       "address": "0x1ba0c",
@@ -2962,9 +3062,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ba90.c",
-      "sha256": "12238248c1ea5a9a900ebd30b76b61f72ca3110207847a8e6ccb3825fc3bce10",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "20f3af38d8c6583bc2c0e826542a8c4a14e9e8d2a8eec43553bc19490ca3d89c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、open、sleep；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048ff4"
     },
     {
       "address": "0x1bc4c",
@@ -2972,9 +3073,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1bc4c.c",
-      "sha256": "fe5b156d22e246bfe197beefe6598d722bf4b9bf5a03d5c268a1a5a26380cf45",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b67270d1dc7b37bd9c958cb22a91078e03340754eba0daefcebf2929995c36d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 bt_serial_open、pthread_create、is_log_enable、get_log_level、__android_log_print；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048ffc"
     },
     {
       "address": "0x1bd1c",
@@ -2982,9 +3084,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1bd1c.c",
-      "sha256": "adc27da7afdcc179076aab10540e4eabf6f6b0f7d8de678cc853dab01efd0a5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d33f95bf38b80308e8f49aab3de1462616a21643fc7939f5eadd6ccc3bcced79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、pthread_join、close；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048ffc"
     },
     {
       "address": "0x1bddc",
@@ -2992,9 +3095,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1bddc.c",
-      "sha256": "a17678d6ba5affa1f7f80a61dbd6754ab1a5134dfec942d81377019603ab3bda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b5b6406a507dcd4546fec0264ae987f5ce44ba1320f47147a92841d961afdcf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、is_log_enable、get_log_level、__android_log_print、pthread_mutex_lock；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048ff4"
     },
     {
       "address": "0x1c0a4",
@@ -3002,9 +3106,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c0a4.c",
-      "sha256": "9335154382b24ff6e4bb7b2f0d12625c27b7a30e90870bf4df2f735c8b84b192",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55f9d7fe6c1efce408b32066cf7892de68dedc8bd81787e1c960c0d3748988ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"VB\"；根据条件分支处理"
     },
     {
       "address": "0x1c0e4",
@@ -3012,9 +3117,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c0e4.c",
-      "sha256": "112e46f1b700a2311aaf3b8ad2c5df631031ed750bd3206fe7d72f2e61b47533",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d52190af0cb507181d20f40289fab22ca921beda0837cfd2a0fe041c11517f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"VB\"；根据条件分支处理"
     },
     {
       "address": "0x1c124",
@@ -3022,9 +3128,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c124.c",
-      "sha256": "51421dcdcdebe85f74cdb8d758296e46029fb721bbd275ae6fbbec4ac1785794",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d41564b11412c12b792fdee289990a2ba1480df9426197307aa35de238fe3e38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、cmd_write；使用字符串 \"goc-ipc\"；按多分支选择处理路径"
     },
     {
       "address": "0x1c270",
@@ -3032,9 +3139,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c270.c",
-      "sha256": "b01a9e82e7864091972d502911f8474ce0b83d59d672cadb5b41ecfe4c8e09a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d7e33b5bfefa4cf1c9c8e897d06e2e0474d358949215ae79e6b39b8fbba528ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"VI\"；根据条件分支处理"
     },
     {
       "address": "0x1c2ac",
@@ -3042,9 +3150,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c2ac.c",
-      "sha256": "b86a0798595b9b5593c5b94977a4183cb1dd79ee3fc8ebeb049bdb723e77accf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0caf1cbd4353ecc762530d4db23c4b4021f3996ec05564d8438ec714755dd7fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1c340",
@@ -3052,9 +3161,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c340.c",
-      "sha256": "c80b975f172f4eaa92be2fcb59ca04dfe41bd8dcadc193017ce2272817ca1377",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7b25688c19fc55684b97c4fde1674532954af54e56b2141768c3a0585c5951c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、snprintf、cmd_write、__stack_chk_fail；使用字符串 \"%d%d\"；根据条件分支处理"
     },
     {
       "address": "0x1c3a8",
@@ -3062,9 +3172,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c3a8.c",
-      "sha256": "b9a34e3a755aa19dceada8cf378f1115af2123853df062500710ac074e2e82da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6829d3883c8a58abc6ae90ac9fa5756b5a09715aa0e85a80e7b27f2415e52402",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"MK\"；根据条件分支处理"
     },
     {
       "address": "0x1c3e4",
@@ -3072,9 +3183,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c3e4.c",
-      "sha256": "bb1ee4f368bcd2b8e54e72a75bcf106b978990fc376484ede0cbc7eda87f1ca6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e4bb2d7da398849e3b7846444da2dbe0e4e0e2cf33d5b7811b88c27f11a6460",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、is_log_enable、get_log_level、__android_log_print、snprintf；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0002b120"
     },
     {
       "address": "0x1c4c8",
@@ -3082,9 +3194,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c4c8.c",
-      "sha256": "070a52fdc4d03bd9c8b0295c0820c8948fc420f4de28009714a722d2e5d32ca2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "298391521d3e40feb3e1c5b592e437f4a11d6fe5f306b9e8d690c674b47a7bdf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、snprintf、cmd_write；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1c570",
@@ -3092,9 +3205,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c570.c",
-      "sha256": "f9e972a037209903b9ccb45d59917558bd8a90ba50c9ca178db259da273c3995",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1626bc98db6ab169bea0d570aeb767374d8d61651cef72f062f9076b8529e5b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1c5e8",
@@ -3102,9 +3216,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c5e8.c",
-      "sha256": "193820045c12bb0e267ac01f1f0438a8094120137d739985c4aead6bce2349a1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40b3bffeb97abacf265567080ab10b17cc507c6cfa432d9bdb2ab7b6dd866f28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、snprintf、cmd_write；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1c694",
@@ -3112,9 +3227,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c694.c",
-      "sha256": "1547ec4c1be283af98f1cc5380b90a9ec89b2f7841c48808dd5b971894a80ba3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b466679c2de2936bdf7910e6ada93470117fbb7d46de6e631446a5c171f63c8b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、snprintf、cmd_write、__stack_chk_fail；使用字符串 \"%d,%d\"；根据条件分支处理"
     },
     {
       "address": "0x1c6fc",
@@ -3122,9 +3238,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c6fc.c",
-      "sha256": "9eaff580df2e160258c8ad3966be2b36f4cb928fbee2034862fcfc485d464ed7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8fb2411c935c0afac4619d670f15b30d0db431d9a4736fcf5f8cbbf0ac371763",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、snprintf、cmd_write；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1c7a8",
@@ -3132,9 +3249,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c7a8.c",
-      "sha256": "58932247645b4762da509d3dc311fc7edca42d3b750dc4c6f2ddfa0044b75549",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "506af5386a846947ef254e076f1d4604b9fd931d598747d13c68f072e0565e1d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"HK\"；根据条件分支处理"
     },
     {
       "address": "0x1c804",
@@ -3142,9 +3260,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c804.c",
-      "sha256": "5539ea86368416444a3cc6fcdf86f4997197686079088d65101b3f8722af4b1f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "399f1212dcde9b90f65bb6e15214c38e773a95b021a60cf443abed7732dba387",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1c878",
@@ -3152,9 +3271,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c878.c",
-      "sha256": "1ecea399552bd97f011c05a8840a83165aee5e3dd6112871c8d49dfea348bc43",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9102119c681b8d2930f830c12336ec65a145b00c4c097e8c3e1e75d61b1e2d70",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、malloc、memset；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1c958",
@@ -3162,9 +3282,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c958.c",
-      "sha256": "53be6afd6bf7c684bb5811d02886743b05cb6b98c49bf3774b738e0e3fd29964",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4bd82ea473b870b6c406d68d720b7ecbc5b8447ab02e3ed613134ac86181762",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1c9d0",
@@ -3172,9 +3293,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1c9d0.c",
-      "sha256": "27e8ebc5111b0c1e6ebe7b406d6775e5fcc75e8e63700e35c1a714c7d5be90ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e40377f493176a82109a88b371af3237d2744eb0c8398db6e3762d28b565d10b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、memset、sprintf、cmd_write、free；使用字符串 \"%02X\"；根据条件分支处理"
     },
     {
       "address": "0x1ca60",
@@ -3182,9 +3304,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ca60.c",
-      "sha256": "92669635b502fd51c4aae42d828bb5b901e3ebb70dee7aa6da2a7ab01fb67e83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66f5fdc17d8987de1ac32080410c4f94c762ed21e9ede00374ccc5af0f08a424",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1cb20",
@@ -3192,9 +3315,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1cb20.c",
-      "sha256": "edbb7b245ede6970382f5dda63ed91b3c90cb5674411868bc514d6e1cf3b9211",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "84446de9dc7149b8f772d628f14a5b1b92c9b5a78cbd6c47e77940784aff4a32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1cb98",
@@ -3202,9 +3326,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1cb98.c",
-      "sha256": "1d845e5366865937646625e8a7a48f66b9954745767c68aaff1499a5d2c15d7e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f736197f16a81be86618871679f5784eab6ed24f32a3fec9e2b21cdcc5950ce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock、addr_equal、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1cce0",
@@ -3212,9 +3337,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1cce0.c",
-      "sha256": "c77478c22ccd056afd04e0549abe70f90843aa7b45fc4506d14cef0cab58ff07",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38cec7ba03959fd587116d22aa412b4f16dbe48a0772b159582c988ce02e2419",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock、addr_equal、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1ce30",
@@ -3222,9 +3348,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ce30.c",
-      "sha256": "8ab16dc07ad70596045a995f7cfb63a8f942d4a414416c88862af3fd66719f5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26c00965e903fca53ccc2eed107b57036b6fa287ce1ecc975f4c5baa50b4d940",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、pthread_mutex_unlock、addr_equal、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1cfb0",
@@ -3232,9 +3359,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1cfb0.c",
-      "sha256": "ce53c8f9f2e6ca91b76eb0bd299a65b0eaa28ae53ee1bc7c460fd588ced4342d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7529724ce00a4ae799b0b0bbb53d9387a0fdf7e7fb786f7809aa78ef225edbe5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0002b120"
     },
     {
       "address": "0x1d024",
@@ -3242,9 +3370,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d024.c",
-      "sha256": "228e949e072e3a2438dceff16055ec3104b1f1dcf2bdadce0c41a1bd38b207b3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d496e86d46fbd1751ef0b97542a24439fe8d11ba4adf2d8d8f383385486201d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0002b120"
     },
     {
       "address": "0x1d098",
@@ -3252,9 +3381,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d098.c",
-      "sha256": "36ccb2e32c93c8f8f49dcd82ab5a7dc44a737359e9a9750f83f16e36b81081b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a19d71a46dcdece5ca853cb6578b2df496e56d4ab64e0958d79b013eb4f5224c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0002b120"
     },
     {
       "address": "0x1d10c",
@@ -3262,9 +3392,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d10c.c",
-      "sha256": "19b239262eca98e597a59bae225685d5a1e666ca3da5b25c57028070ea824889",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e69fa9157e1f251185c89e68984bbd32fd1d258282eb2f982304dd66f79b517",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0002b120"
     },
     {
       "address": "0x1d180",
@@ -3272,9 +3403,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d180.c",
-      "sha256": "de48fb0da8bf1825d1cad7d8756e8a54bba8b7a9ea801ff6b610ffc7beeca13e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1d59ddf32dda8f45802734a1b36552562fb825c30a5ae33cf94198012c371da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0002b120"
     },
     {
       "address": "0x1d1f8",
@@ -3282,9 +3414,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d1f8.c",
-      "sha256": "547b3ec43c7979f917ef5eafc20b9be2a842bdf3b9baac7b6e8b8b2bba70bb40",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d2e92994390b54900fec8a93b09e74058c63735cb29564827df64d3efdaf2ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0002b120"
     },
     {
       "address": "0x1d270",
@@ -3292,9 +3425,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d270.c",
-      "sha256": "dae06715acf6f46a2b0475cb348219a4d79a1831be0fe8c62f9b9108fa373a2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b006e7b9166e6d974c6199afc11ad8c44b6b66578dce2b9b0220ad07042ea91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail；使用字符串 \"CM\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1d2e8",
@@ -3302,9 +3436,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d2e8.c",
-      "sha256": "42e4123fe5ea4bdb18f6fdaae3d35cf1275dfc7a15af26281245001429163849",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d31395336f270d6f09dafe825fe502e38a7d440557e6f92d2495b0cb81d68225",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1d374",
@@ -3312,9 +3447,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d374.c",
-      "sha256": "db2e9e012710ce5d83ffa7647664ca27fcb588f04ff4a710ddefd1843907c010",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfa895c995009bfbf63a1fdc8473c766f80a88f983c02fc28d0d91903b49136d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"RP\"；根据条件分支处理"
     },
     {
       "address": "0x1d3b8",
@@ -3322,9 +3458,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d3b8.c",
-      "sha256": "a2bfe606417997d588b20e03abab04c7952d7c78bb7c30b8ad60259be3cc96bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21ede9dc8e8b6e92dd935d92cd46eeb90cecd07627624639dc09b11e42192717",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、free、malloc；使用字符串 \"goc-ipc\"；按多分支选择处理路径"
     },
     {
       "address": "0x1d504",
@@ -3332,9 +3469,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d504.c",
-      "sha256": "6def88733ba02414051dc0d7b16cf43099b1edf491f9fe4399043bce9125848f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e0531bccf8f3199541b4afc8179276c806ccec04cef9d061c523975321c28778",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"PA\"；根据条件分支处理"
     },
     {
       "address": "0x1d56c",
@@ -3342,9 +3480,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d56c.c",
-      "sha256": "6128cfa549de027eb819660560131a31d74384d3915b7ad9231ad262ef29da94",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2a5cc1f2e88bf4eb37e29f61147dd621993c449deaed7a24fbd95a30d2ca1f36",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"HK\"；根据条件分支处理"
     },
     {
       "address": "0x1d5c8",
@@ -3352,9 +3491,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d5c8.c",
-      "sha256": "6545bb3e8ae46b12df9d35a265f117673d01217e71a63da26b3004b8d1c0583d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab0acfc38a025adc2a4b8a83e078079186e8867d2b3e95055de1c5bd219e5817",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"PS\"；根据条件分支处理"
     },
     {
       "address": "0x1d604",
@@ -3362,9 +3502,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d604.c",
-      "sha256": "e5ce5628433ec68acad9f8025d95291f757c23652356a267556041bc9a66fd05",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee3d217dd9f754e2d2341a55c2da5151e268f742a7b73dcb30bc46a3e1e7bd47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、snprintf、is_log_enable、get_log_level、__android_log_print；使用字符串 \"%s%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02…\"；根据条件分支处理"
     },
     {
       "address": "0x1d734",
@@ -3372,9 +3513,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d734.c",
-      "sha256": "8318803e8ed85df5c8361c717873a3e7ef49cc5492d2fff24b0a76a5806426bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee2d25e3c0d9bb177fad858ada03b318fc8a7d72c3baf5c0c31e143c24ab8a6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、sprintf、cmd_write；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1d7cc",
@@ -3382,9 +3524,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1d7cc.c",
-      "sha256": "6669001deec27aa3339b21c8573b779db8593411d0841fe6055d658bb4810dbf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a792a275232d9024fb0fc1d21107d693fda4bf2674e9396a1aacb2371aa0563b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、pthread_create；使用字符串 \"goc-ipc\"；并访问全局量 LAB_0001d8e0"
     },
     {
       "address": "0x1da20",
@@ -3392,9 +3535,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1da20.c",
-      "sha256": "78be0e01e71a58f2d16c2bf108d79124413b7e80dfe303e9755a1a8986054404",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f2d410a5454228992e062a932fdec9227e7621d601ee19ca167de91eaaf6be1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、command_stop、__stack_chk_fail；使用字符串 \"P0\"；并访问全局量 DAT_0003e45c"
     },
     {
       "address": "0x1da74",
@@ -3402,9 +3546,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1da74.c",
-      "sha256": "66b9a2054cf818c7634b522d3fe04105c2996df77018d8c9687cb548cee10589",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9d6de332b695be57a28c752b2d2ce15c756bd465c18dde05856c0ecbddafa3b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1dae4",
@@ -3412,9 +3557,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1dae4.c",
-      "sha256": "5f251234c482198704f0392b911850a7fa49362387d0a05cf0f0099713f29c4d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30a3e9fb17362d1006a422f9a1a43c32c4771772ccf30cc0ee8d3996cbde7495",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 addr_is_zero、BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1dba0",
@@ -3422,9 +3568,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1dba0.c",
-      "sha256": "e26cece573a7aae8a10dadd047c576834ece5746c2b6c3c72d06f8e81a2756f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08ffacb6da06e437e4fb255ecfe845e775962315e3697c5ef630deaeacffaf98",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1dc10",
@@ -3432,9 +3579,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1dc10.c",
-      "sha256": "e7a2d1c1a98589f97c64a7e16a0bed5b6a60852d35464b440228154f5b123117",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecc9f64b73f5d294e58291f99ef08fafec9600238e5526cf989dfdab76e714cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"MH\"；根据条件分支处理"
     },
     {
       "address": "0x1dc60",
@@ -3442,9 +3590,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1dc60.c",
-      "sha256": "2cbe0369ba0e2dc1684fdcd253b79878b10f289e3b5465d74233d95cff9d9235",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f97db80d438e81c08fda7de763a48eafe47ead65ff0745cb816f9fbbb793865c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 snprintf、cmd_write、pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail；使用字符串 \"%d\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1dcf4",
@@ -3452,9 +3601,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1dcf4.c",
-      "sha256": "624300c96fa1ce90184a668942072148caea4f63437b9d1f81ee4b288b34bd5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1110778d1eb936d1991d67504081c90001508b5f295f36ee6dd1114c9bbf8fb6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"ST\"；根据条件分支处理"
     },
     {
       "address": "0x1dd34",
@@ -3462,9 +3612,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1dd34.c",
-      "sha256": "9cad1b32a22e9442add86890ddd66822e354f74f600d8b7e5efab97723c7300d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f2cfd37186705eb98d54de42e0618c7280bfa323f9b7c3445923515580a2f415",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"SD\"；根据条件分支处理"
     },
     {
       "address": "0x1dd74",
@@ -3472,9 +3623,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1dd74.c",
-      "sha256": "7238ea7c76d6c2abd4b488d531c708ad4c932d377bc0416470ad4c19d7917c78",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e07bda940e43cda7389dd862acfeb5a669a143f7b007c1dea2e26a7a0eb7c237",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、BTSrv_getRemoteDevice；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1de24",
@@ -3482,9 +3634,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1de24.c",
-      "sha256": "c3ec1df87cf70a4c276e916d85431230d2e48220b073105ec4850627da10919d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ee6e19e761066f7234f78c1562906835022e46cf08518c52fb90de377510e7a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、BTAddr_t_to_str；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0002b4b0"
     },
     {
       "address": "0x1df98",
@@ -3492,9 +3645,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1df98.c",
-      "sha256": "912a9dcf368e4af1ac5a4709afc6d21b7b2ca462a7f5592990688b3718cc4431",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0602c0252f2277c472ad4de050b7de076b10ff7abd2b9e86ed50423a85528d23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"MM\"；根据条件分支处理"
     },
     {
       "address": "0x1dfd8",
@@ -3502,9 +3656,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1dfd8.c",
-      "sha256": "da19d175ab1dde1706a8edc8c56965b37050a1bfe10c71d7ae07184f2dfcd980",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33d5a85e4af7d13cc666e26b9e578fd1fec0c7b4c004ccf3f16813668eecdc46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fe4"
     },
     {
       "address": "0x1e0c4",
@@ -3512,9 +3667,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1e0c4.c",
-      "sha256": "596e6f69f71498cb810a6a53090d2190e62161da29144a2bc9da0af3d82035bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67368741ce092010a888eb0c3dd1a50e8102a0140cb0805d1baea941f740057b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0003e458"
     },
     {
       "address": "0x1e140",
@@ -3522,9 +3678,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1e140.c",
-      "sha256": "fca576980cc89634486e0fcf12af11dd9cff93de2d5de1d25c17403c8b09d115",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19f8de2f264a4eb79cea2653fcf2bf814b57f459e3fe0884379fa65a04e9bf07",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、BTAddr_t_to_str、BTSrv_getRemoteDevice；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1e228",
@@ -3532,9 +3689,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1e228.c",
-      "sha256": "2b30a7ab28161b8c7c8937164ebcd12f4a024ba1a1e7f81dfac9d680d53fb9e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e6919f407867917d5d0cb4fb6c3115dfdc7f96e7566b7c1e73cd3dc10f60ff43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cmd_write、__stack_chk_fail；使用字符串 \"MN\"；根据条件分支处理"
     },
     {
       "address": "0x1e268",
@@ -3542,9 +3700,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1e268.c",
-      "sha256": "0a3688ce0212f13967d1ccb532ac17515b5a94936d08e1ec082c4b5a86325edb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a90eb04518cec261d6abd4147a6c0521334370f6944eaa372fb05c5a7d7d9d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、sprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1e334",
@@ -3552,9 +3711,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1e334.c",
-      "sha256": "5fba0deb43363fb7c128bdb3d1ffb0797049471249a80b4cb6300f71c64663bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4274b67e75d17863e9157401d1e7a9a86de4d207009bd923bfb2b875220ff076",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、pthread_mutex_lock；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1e878",
@@ -3562,9 +3722,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1e878.c",
-      "sha256": "784d561a048b267d1060d8a0ac9bbd08a989eab733c3458f89ff42a33ab14ccc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "889f0370d569c7de829b619ca5565d958fc03136c6ead6ea000805b6af06470a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、memset；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00048fc4"
     },
     {
       "address": "0x1ebb0",
@@ -3572,9 +3733,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ebb0.c",
-      "sha256": "085126da42ea010630946d12cd53dd0ab3bfd9c57aa3f02c7d5792671b17e2e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "669a898ba8b86220b18518b4a31574920d5e3e0144047612e5692e948afe3060",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1ec28",
@@ -3582,9 +3744,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ec28.c",
-      "sha256": "29e0c7c090df4fbd1023c39aa723b6f32491f3cebdec8b9dfdfd267ec9a7ffdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de3f3cd25ae8f6ecd708b0ebb834489941cf85c0138de0f3f4f741eb3f202870",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1ec98",
@@ -3592,9 +3755,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ec98.c",
-      "sha256": "1c6eee4f2988858e9f78447cf461da7825634edd0fa92890586e0ddc44f93faa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "178276af54ae099017506385ef10334b18ff5f5832ab3f72de0aed4fe4eaf3a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1ed08",
@@ -3602,9 +3766,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ed08.c",
-      "sha256": "df227280bba4c930b3d3100a8a70a705980b977d9729dd0370877a7aa4d86533",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2d6bb51bec9d9bd85fb3e3f2349057d21817df99babe63c707d2a92a7f396b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、sprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1edec",
@@ -3612,9 +3777,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1edec.c",
-      "sha256": "bed696355b15f8ec85734f74d34a20f3a6f10daf556139067b794126091ff877",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7d688eda3043f63057722434513ddbfc18a5c0628a4bce7f1f8d663fec814c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、sprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1eed0",
@@ -3622,9 +3788,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1eed0.c",
-      "sha256": "1478b10fcf637fc2014b21ae6da567f4cacb988af1aa2f7297e0f4b1fdbb7956",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25f9a185d59b15a4c0f09ec9ce876b33d2dee2235976335b3240d4030d45786a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、pthread_mutex_lock；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f0c8",
@@ -3632,9 +3799,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f0c8.c",
-      "sha256": "0c9d43e7c6b50fed5912bb78e22d79960ed6bd23f68dc02337f7d6859bdfab79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ecf3ca9cc5c571ce179f9875370f970aec0d8ec77fb35d1df9223652fb2d54a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、cmd_write、__stack_chk_fail；使用字符串 \"CK\"；根据条件分支处理"
     },
     {
       "address": "0x1f11c",
@@ -3642,9 +3810,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f11c.c",
-      "sha256": "1d43c239071aa803176dfdb80d158b5beb6332f4354144aad454bc7d39dd11cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb235efb875233ab77f9e8f7f917c517eb55bc20583f6841dff652e9194c8bc9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、uuid_to_str、snprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f220",
@@ -3652,9 +3821,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f220.c",
-      "sha256": "bc9b767bbffce7061e8dbf94b54d5a22c85b4ab86635b5ea58a4284d03ddf11f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "27d4aab9eb19beb82eaca6485a5eea2ed5bc6e53d4a46deda7f796777dcfbcc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、is_log_enable、get_log_level、__android_log_print、uuid_to_str；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f254",
@@ -3662,9 +3832,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f254.c",
-      "sha256": "f99b23db2ba8144fcc98aaad1a7f5fea212229073c211854c9740ad2a2fa5961",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae086d76d6fb4101983211cfbe2eeb100a3363569fceea86707678931316d904",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、snprintf、cmd_write；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f2f0",
@@ -3672,9 +3843,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f2f0.c",
-      "sha256": "b963db6839771989e4bdc323cedfcc5f2ae754ec42cb326cea9f82fff09d8bb8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "956267a37855a0ea0f1b8376c766b2b60ac6dcc94a37cebfc9e3bfffa3db0c4b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、is_log_enable、get_log_level、__android_log_print、snprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f324",
@@ -3682,9 +3854,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f324.c",
-      "sha256": "2149c23e8f6326b57cd24567cdf60fd35a3a888ccda3ebd663ca60982f01270a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c3e53a2be7c9f2df9fb6dbc97cec75f128597b34795a96ea150757aef7bd225",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f39c",
@@ -3692,9 +3865,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f39c.c",
-      "sha256": "2684d48435c1e4784426d76f5dce3e30afc5dc4497839673725560a76cadb5eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a41d8a369a1ef3afb6806e0c9fb452ce1fecd922e4db6a290c7cc86e790779a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、cmd_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f414",
@@ -3702,9 +3876,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f414.c",
-      "sha256": "7aea222a876d3e2b3d29c0e020ff31354ba9ec88c7b97964adee910d73018e1b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9717da73440c35100a7f8ce9676e16f6225c8f93857ab2f27a355e36210bf7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、BTAddr_t_to_str、snprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f4d8",
@@ -3712,9 +3887,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f4d8.c",
-      "sha256": "bc3a03a6093e23ebb39edd4b4cb2760d5d49eecfa92b1b4f40bb63aaf893d5f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c11c584fb31869eb165d50b5411e152dde55d2de5d8ab37ea37525f18803266",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、BTAddr_t_to_str、snprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f5ac",
@@ -3722,9 +3898,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f5ac.c",
-      "sha256": "42c930671be635c67fc82d8dea224a5fc0936a1c118c89170767a605b8b54cf0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a1c3aec455d0ee3a3db8f3f2f0b684c8e8336768c80a32697da06b4e2863837",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、sprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f6e4",
@@ -3732,9 +3909,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f6e4.c",
-      "sha256": "abc45fec78a1fd9f31b6f6620e69cf2f38f2cc48051bc555dae13a51e98865e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45498044442d67a91399bd3fe43ec75f251766b3ea92d3a35f40322e106640b8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、is_log_enable、get_log_level、__android_log_print、memset；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f718",
@@ -3742,9 +3920,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f718.c",
-      "sha256": "bc6f5521b9c9f2d5f8d4e691cee29611f41a555d02bf0d3ed1324072e6293892",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "adc131b6db488cc303e59ed6e8ffa6088de662bbaac722c4564b12f782f4c185",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、sprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f8c0",
@@ -3752,9 +3931,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f8c0.c",
-      "sha256": "d74b6e020f49a9ba1e3348a807db9702ca3757ba980abdbcd074898f2494bd9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b86f1da0b621a346f16562dfb4d8380635987f431c245540c5bbd9cc68d680c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、is_log_enable、get_log_level、__android_log_print、memset；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1f900",
@@ -3762,9 +3942,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1f900.c",
-      "sha256": "addfacd1998f0478496b1a03e94fad371f339566a06911cc688b72292b2de148",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "752cb2f60a2d9a823508497eeadb694177f90a14c7ba379f2976c20b8effab2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、sprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1faa8",
@@ -3772,9 +3953,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1faa8.c",
-      "sha256": "8a498df86b46fd5136f5073b225fc28b90dc15ee4c71d65f2042b5dc982d9fef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72412faaec74cc1e786dd4c87be3489209680a13ec8e66ca9dd771e88159dd39",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、is_log_enable、get_log_level、__android_log_print、memset；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1fae8",
@@ -3782,9 +3964,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1fae8.c",
-      "sha256": "6f339fdbb9103c1e37dc77fa5594f3890b0a78238ce32fb26616e0b593f9c4a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "92886ff517743f5a38e52c1189e13a714920746a110ac4fbd5372887beb6b1ec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、sprintf、cmd_write；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1fb8c",
@@ -3792,9 +3975,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1fb8c.c",
-      "sha256": "65c49554fd1e859a90f175ad2331fb5a6b650176e4c216bc5c19483008ffd470",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76ae4684a946e8889414bf5e69288df0f799fd0deeb4a73a3b88710b37779b11",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、is_log_enable、get_log_level、__android_log_print、sprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1fbc0",
@@ -3802,9 +3986,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1fbc0.c",
-      "sha256": "ca308a279169424458c4ab0198940001c22dea3055d991934346326896dbca7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a498ef45208afff04acd30671cfdac8096f38df2807e1a27cc5f01b7a0172f7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、snprintf、cmd_write；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1fc68",
@@ -3812,9 +3997,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1fc68.c",
-      "sha256": "2c4529361279929a446639f08343d90b25e59b473a88ef84c3728dda33049f7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5381d0b2495abdba8c0778ea4177dd0af60d47cbac92093aabc14c4ab015952",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、is_log_enable、get_log_level、__android_log_print、snprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1fc9c",
@@ -3822,9 +4008,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1fc9c.c",
-      "sha256": "6018e52dcec398b2432051eeb424a25cc64e1618407a9fd93116676e2cb44618",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef1fa2878bef1d0980f8b06fdc7c2dfa32a9af822f1506ad7f94dd0a90650db4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、is_log_enable、get_log_level、__android_log_print、snprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1fdec",
@@ -3832,9 +4019,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1fdec.c",
-      "sha256": "bdcf40c3b01f14ef2293b2ee5c9451aa4a25991cbfd87e92b6e236267bd045e8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98fad1f93785e84afea380822d691483c8bc76fca798d485f141d8784dcdcf22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、memset、is_log_enable、get_log_level、__android_log_print；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1fe2c",
@@ -3842,9 +4030,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1fe2c.c",
-      "sha256": "af1c00cf0d72ec7e576c283ce7dc613f33d1b02b1a0b33b7434ddbf7d6ad8d47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a284b600a72759ee43ad45272289f153ec0e533f817f601ea034a06b6838b726",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、BTAddr_t_to_str、snprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x1ff00",
@@ -3852,9 +4041,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1ff00.c",
-      "sha256": "b21266665144998ae0370afce35fe723a0ab10468de5e4e41859ffd9612304be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67477c9c1e8e1666a66844750bec417514bcc3780103d98e08e3b394fdeef9cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、sprintf；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x20000",
@@ -3862,9 +4052,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20000.c",
-      "sha256": "efe412cea724998e13323e68323b01d516710de76160085efbdbfb62bfa723c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25b14060bd8a488f74c456a6d1894fd8dcedc27910e7e9158248710ccac25d45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、snprintf、cmd_write；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x200b4",
@@ -3872,9 +4063,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x200b4.c",
-      "sha256": "145c7c70331235df53d08134f1ec0805b8252e2e2e66c4fa687a6da72f932b3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8e5744f46d3b03e0c521c0dd84b7d036504a2f5265081e2e4791dc9a60c5687",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、memset、sprintf；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00020180"
     },
     {
       "address": "0x2021c",
@@ -3882,9 +4074,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2021c.c",
-      "sha256": "62f0ecf7b146587563256ae0e5d4405bc967b4769a9a03934da1909c5bb4f577",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4581a42e6910b15cb3d3f1d3a225a36e5e42f06ea358ea1bb2bffa4a514e6de5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、sprintf、cmd_write；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x202bc",
@@ -3892,9 +4085,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x202bc.c",
-      "sha256": "bbb832f7031a241d70c64e7aa0e5215bc7808feb0e303a8ba38e618a11e84fc0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8be619ade8d0a25a80f8fa6ed82f9fbc6934b349b0bc44c67e57ffc0844538a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sprintf、cmd_write、__stack_chk_fail；使用字符串 \"%d\"；根据条件分支处理"
     },
     {
       "address": "0x20328",
@@ -3902,9 +4096,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20328.c",
-      "sha256": "242a597c6a49a055eba715583d09ae9341a47ff544cc26ddcc21827bb73bf88b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bdf7c6afaf8c24a74c08b83e9b5d74855e93eb586e5c874411695a3c7e40b1fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sprintf、cmd_write、__stack_chk_fail；使用字符串 \"%d\"；根据条件分支处理"
     },
     {
       "address": "0x20394",
@@ -3912,9 +4107,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20394.c",
-      "sha256": "5067bf27babfb6386693585c267a2f18c98f8cdb47c7953877a390a191b16aed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc82bee0401a7a4ad51b862c7da720954715e72a7684753a734eeb9e0e8c571c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BTAddr_t_to_str、cmd_write、__stack_chk_fail；使用字符串 \"AN\"；根据条件分支处理"
     },
     {
       "address": "0x203e4",
@@ -3931,9 +4127,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20524.c",
-      "sha256": "42563aec2eb06a9e0a7f0343069eb1a583911ebbc7ef952082f06a869ed5a70e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2fc27595dc4587fe25e5a028f3b52e7b690c5c8e3d98a36c8ff1b7fbc8aff582",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、free、malloc；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0002b884"
     },
     {
       "address": "0x206f8",
@@ -3950,9 +4147,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x207f0.c",
-      "sha256": "6da633d75dbf7509f04e83cf4fb5d520a460834782edb1fdf1ce512c1ba329b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9be69d27edc17fc141fed4b7206a466608a825a2626bd5bf8579940849a477a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、strlen、sendAdvdata；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x20914",
@@ -3960,9 +4158,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20914.c",
-      "sha256": "bc3956f73cd0154c890a9a9abc6872d470c744e4750bea975f98b90cab032d35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7204e538ebade20fd89e8fa5c332ee776bf1ef33e94e5e5f1c7ec44b8ba71047",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、sendAdvdata、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x2098c",
@@ -3970,9 +4169,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2098c.c",
-      "sha256": "93a7ec6216e8d7cfc47180ee128964e0159fc9f5a82431880fbb9f17ca6fd5ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "837375d638a16d9364dbb52db37ea65b9b942df8666fa22fff27ec0a3a9b0e8c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 socket、is_log_enable、get_log_level、__android_log_print、memset；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x20b88",
@@ -3980,9 +4180,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20b88.c",
-      "sha256": "af13ed46fb8ced615aa08a12051b888bea82e69550bdd971b283bbd00d62b9a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "492d93bedda84552ae17d07a56e199d94cf8898eac8953478c9f46c9cae73cbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、syscall、__android_log_print、prctl；使用字符串 \"goc-ipc\"；并访问全局量 DAT_0004901c"
     },
     {
       "address": "0x21074",
@@ -3990,9 +4191,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x21074.c",
-      "sha256": "2f33c006e5bdab55a36b970e415d56399687c88097968712cf9e6f66d734054d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "207f61565d4f5324bb33b9519c1d804a3e5e163e89b93faf1cf80574d7f6e685",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、close、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x210e0",
@@ -4009,9 +4211,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x211c4.c",
-      "sha256": "a8669f5285d17b891ac84b879f0bf4ba3902b4684293d78ed85f46adaf44a421",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9ca4a9d622c1ea42eced60278bc2b067d5ae8e873d170bfd3c62e7a486adabe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf_filter、is_log_enable、get_log_level、__android_log_print、start_with；使用字符串 \"goc-ipc\"；并访问全局量 DAT_00049024"
     },
     {
       "address": "0x27074",
@@ -4028,9 +4231,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2723c.c",
-      "sha256": "8bb386864a34502c3a0feaad087694cfaf3fb691fb111c2ec5bcda8b57a59636",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f428553a114dea3a69597dbfe8b37cd30f5ee819ad1c2f6637bca8503561d41",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 write、usleep、__stack_chk_fail；操作全局量 LAB_000272e0、LAB_000272c2；根据条件分支处理"
     },
     {
       "address": "0x27310",
@@ -4038,9 +4242,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27310.c",
-      "sha256": "decd0b2dee3e6e3598c0951032721c48a7f7467ad0005d9db53e16c29fcb910a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a673ed0c70071399b161e8e901a4d85d746f6ee3129af658f718e9dd6b8db82",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、snprintf、spb_print_hex；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x273bc",
@@ -4048,9 +4253,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x273bc.c",
-      "sha256": "25c7d555c38d325cfccba7927e33f1f0f9bdf64907e8a86cdd3bec69b0a9b047",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b04b0bd4c2c0a3fabf154eb4306ac8ebec3e87c82dfa49452729d5ff24bc737f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、spp_socket_write、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x2743c",
@@ -4058,9 +4264,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2743c.c",
-      "sha256": "ed87bc65a1df48e51ccffbef7a9e2b72cccc41d1ea2cea5f6f41a46895061a7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b1d5eb3ce072db517b30a8397b345318c25008e3ade151e86e2b8b26acea50d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x274a0",
@@ -4068,9 +4275,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x274a0.c",
-      "sha256": "64530a5cefe6f6e62f99b95e94a46e1e92d2b4083187276c0478082f29e07fc8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0afe211f4e0c34eb60fce83205a0ef05a72685d2c8dca61ad384ff41fd3e58d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、__stack_chk_fail；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x27508",
@@ -4078,9 +4286,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27508.c",
-      "sha256": "9ae785c05621997c2cfafefbcb94002392364371fcf697308b4fac14f07ec92c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb6bc05a39cf3958c73f298e21522f9721811c104b230c6efc381af2c792d3a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2753c",
@@ -4097,9 +4306,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27578.c",
-      "sha256": "b2fa42e735ecc1431bb344000fe3291673d0f9fdd002cd2ee2354db10b4cbc52",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ac40cbd85d04da1c45d684f30adbc9217066ebaa4c220ba736fcbbbaf6538164",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x275b8",
@@ -4116,9 +4326,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x275f0.c",
-      "sha256": "a4cf9ef04a80b5c2b728e54f3460ccd55c121005fa25f7d8e317c5a0574a1b02",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85853e9708aa3c83263be738c3bd4e787185b08338a6e51850d66301eb47cd67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __stack_chk_fail；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x27630",
@@ -4126,9 +4337,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27630.c",
-      "sha256": "12dc9cc1b1ae11cbd59e6e1f02f7d324803348769402b210af517bf8d2777ea7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b3559f4fd692ac6168fce4e2dbae61915f099b14d3739dd86a09f045bf0f7372",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__stack_chk_fail；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x27664",
@@ -4136,9 +4348,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27664.c",
-      "sha256": "3fb8317c8a89e6c69f578f9ef679f059125b5423dd313fa03eba256614f6d0a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "80f39178044435035c2771dd2b4b04fe6aa28242a0c7bfa188d0205bccc5fad9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__stack_chk_fail；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x27698",
@@ -4146,9 +4359,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27698.c",
-      "sha256": "6735ed1bb63e02f4871e008e091f10a8f1f7c71a2d9e8eba1a1964e7cb6553cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63f119a607c4294d250138f74dcb599b3286ecf4e51009efad1c4289a7d1cdb1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__stack_chk_fail；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x276cc",
@@ -4156,9 +4370,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x276cc.c",
-      "sha256": "8c76097bab0adc6efe17de6e9deb6768c3518efa0d95ee8c5553ff6a2ed27564",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "123735f388d3e34ae42f1f5894bccd89661024377360493a02e381c3cc6c5c40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__stack_chk_fail；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x27700",
@@ -4166,9 +4381,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27700.c",
-      "sha256": "ee814cf99feb51eeddeb25a65a40ea3276933fba6b9f526c95a9151ab8191776",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50971192a81a7226ff43c4a95bef1483e1fb1143d7c4d34d59567be9fbd7dbd9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__stack_chk_fail；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x27734",
@@ -4176,9 +4392,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27734.c",
-      "sha256": "5d06c3813e33fb22c32d707b2b14a79c7a2a7499f2ad1298fcb492a390a85601",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb13b0a219b0f1cf0cfad9522742cd8c1394a0a0c7a4415a7ef34f2b1091448b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__stack_chk_fail；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x27768",
@@ -4186,9 +4403,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27768.c",
-      "sha256": "f618e2cd2f832c9001421ca357b0e0ebf5e54dc6cb36caa090940f9f804aba46",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "efdc40d6b2faee319eea6943ab2ed6cc8a3c573f4cc8123e651ea8a2c7e4f7a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__stack_chk_fail；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x2779c",
@@ -4241,9 +4459,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x278bc.c",
-      "sha256": "3e9acc8d8db8c150ac794a55deeadbb4c916cc89002cce04c105020f24e4c0dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fccd7123fba9e3cf110d1e43c92ca5e0e9a849ef8660bcaecc5ca754dd2138f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ad_iterator_init、ad_iterator_has_more、__stack_chk_fail、ad_iterator_get_data_type、ad_iterator_get_data_len；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00027ab4"
     },
     {
       "address": "0x27bc0",
@@ -4251,9 +4470,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27bc0.c",
-      "sha256": "06728706c999945f01a777485428624c85f1eafda52684c91ce8e62cab5800da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7200d8ab1f5b317ee89424d2d82f4bc3a1799382dee8df58de3ac1c7a53ae482",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、sprintf、__stack_chk_fail；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00027c3e"
     },
     {
       "address": "0x27cb4",
@@ -4261,9 +4481,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27cb4.c",
-      "sha256": "b43628636fe13d53c5efea354a3fc0490aea888763551fe124e67659497cd822",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c26d9783ddcf2e0959555493b437442d0ea816e0072ef6c1864905150edf6d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、strlen、str_to_int；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00027cec"
     },
     {
       "address": "0x27ec0",
@@ -4271,9 +4492,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x27ec0.c",
-      "sha256": "3f15a2726afc131b31dca7d510958464f14973148a5a476e247aa14c084345e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f1bd8948ef6b07630f7485771a72aaade2b461f40b2dcd5fca5c5615c6fdecb7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 is_log_enable、get_log_level、__android_log_print、strlen、str_to_int；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00027ef8"
     },
     {
       "address": "0x280d4",
@@ -4281,9 +4503,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x280d4.c",
-      "sha256": "53f3a44a19ee60c2dee10c51c724d9237c1c156c34a8f09eef33e151dae8c900",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b70c0e1ad9e34a85ad6471248313f883a356b3a86c1d00fad60192d9808d0479",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtol、__stack_chk_fail；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x28134",
@@ -4291,9 +4514,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28134.c",
-      "sha256": "4f71988475a8d2a09e03c3a3943601073c5b66003be3f9318af3a2bc824ca507",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00a6161d6ada14410ca2d2e75602a6368416b46e3f78857f4ac25b9da91618d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtok、strtol、str_to_BTAddr_t、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x28208",
@@ -4301,9 +4525,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28208.c",
-      "sha256": "3096bd467ae5d684ba5aca1024d458172ee0671ec74cef7cbfce639fe23ad1b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ea57e10deefa712cf29985df56f7cf9d8d4ba7392f088e334185452c86da664",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtok、strtol、str_to_BTAddr_t、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x282ec",
@@ -4311,9 +4536,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x282ec.c",
-      "sha256": "d39e7cee5a1de138c60145c942ec07180d19acb5cc3f42808dcd8ba5a07960a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40a37d775c4333bb9b5254b71b4aa1e36fad29b3ab4b631f29abcc74350ecb10",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtok、strtol、strlen、str_to_int、str_to_uuid_full；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00028356"
     },
     {
       "address": "0x28568",
@@ -4321,9 +4547,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28568.c",
-      "sha256": "fb813fe9b77d92663cf44b1b576842332c5dcfeaeab3de67730795571d1afa7d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c98bfff97818604ca458f0cef00903830b00f20ce0e4ee6aecb5c96ac7b1a013",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtok、strtol、str_to_BTAddr_t、malloc、str_to_int；使用字符串 \"e_data_write_ind:\"；根据条件分支处理"
     },
     {
       "address": "0x286cc",
@@ -4331,9 +4558,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x286cc.c",
-      "sha256": "460f1d561ec083dd021c9f0b1a386df520e42a3a83d5559d680e2f82e3066aa2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "988be325368b50fed9732cea85b02877f27db3cf3932b9198c1ebd157ab9f8bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtok、strtol、str_to_BTAddr_t、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；根据条件分支处理"
     },
     {
       "address": "0x28784",
@@ -4341,9 +4569,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28784.c",
-      "sha256": "a90f1e8d650c5a4fee6e5fe612fc481089aba799a51ce44fd9d88064cfedf7a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dec7c769137789c6901b30a2d90d2436201d8bb3300adfbd27602f682731e2f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtol、__stack_chk_fail；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x287d0",
@@ -4351,9 +4580,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x287d0.c",
-      "sha256": "c5b07771fc15d624632346314d8bdffbb4341d3da4867f3bec1a3479beb00098",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9fb8b4b7736b14ee3a0f61070468d880513fb983a97780e30fc5f388b4a677c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtol、__stack_chk_fail；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x2881c",
@@ -4361,9 +4591,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2881c.c",
-      "sha256": "970f6676fce3c1dcf0a5c253f783bc29de488d5b16b8478d8ab7a36b5e0bb346",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f616ec3f40807e281a81e900ebef0de039f0d8c3d9f09cec64cb6ae7c01a8b00",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 str_to_BTAddr_t、strlen、memcpy、__stack_chk_fail；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x288a4",
@@ -4371,9 +4602,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x288a4.c",
-      "sha256": "0ce43a64df543c91d749814c03ecfdf4e49a0adf9a0ba07e2335830b15bb9589",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc8a55be5a751fbae75d24e9ea9247a79cc688870f6bb7c0d64f004913b0a14d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 str_to_BTAddr_t、__stack_chk_fail；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x288ec",
@@ -4381,9 +4613,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x288ec.c",
-      "sha256": "bd4797cc564afa83244edeeb084d4c45d1ebb9fdb6a3fb4e3dcc067822543129",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae109c7aa6da0181aed064588e0382076f29f578742518f2c3b6f9982c19565e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 str_to_BTAddr_t、memset、str_to_int、is_log_enable、get_log_level；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00028abc"
     },
     {
       "address": "0x28cb0",
@@ -4391,9 +4624,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x28cb0.c",
-      "sha256": "8a8c5e71569cdc0fc7ea850dcf6261b7aebd279ff42faa1886d06536e31b7333",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9590c7354bbbc19238d1c6bda98e07ea451aced23983f0ff55c0d8c759b0cd3f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtok、strtol、is_log_enable、get_log_level、__android_log_print；使用字符串 \"goc-ipc\"；并访问全局量 LAB_00028cf4"
     },
     {
       "address": "0x292bc",
@@ -4419,9 +4653,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29314.c",
-      "sha256": "6a302fc2fcc1fa83ea7e460ce2b33ebd0dfa74d3ff2398aa9e4e885426c824f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73eea142406924d3f391c9b9528e468a8591a6b59f340c4ca44be8ce998e6643",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtok、strtol、str_to_uuid、ble_add_service、__stack_chk_fail；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x293b4",
@@ -4429,9 +4664,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x293b4.c",
-      "sha256": "83212eb45ee721e54e51836866c34cae97defc91e7e008157f97349a0bbf35d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e40ea50359bcb30df58147d464b2ffc7a9d88e46beee3816a522289a3a6ab542",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strchr、memcpy、strtol、gatt_command_callback_register、gatt_command_callback_connected；按多分支选择处理路径；返回处理结果"
     },
     {
       "address": "0x29478",
@@ -4439,13 +4675,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x29478.c",
-      "sha256": "b111b53ffb521019e35f4cbc213481ae71537eb843519e682616fb88e153fabc",
-      "unconfirmed": true,
+      "sha256": "8e4a317cd26d3f752977aeb25c16190b8372f64269f79d80e0306bd0e0dc778f",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000294a8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_000294b0；根据条件分支处理"
     },
     {
       "address": "0x296fc",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::inputMethodQuery、QVariant::QVariant 的调用。
+// 功能：实现 inputMethodQuery：查询、读取或获取所需数据；调用 QPlainTextEdit::inputMethodQuery、QWidget::inputMethodQuery、QVariant::QVariant、std::swap<QVariant::Private>、QVariant::~QVariant，操作全局量 LAB_41916f4e、LAB_41916fe0，根据条件分支处理，读写参数对象字段。
 // 名称：inputMethodQuery
 // 地址：0x41916f26
 // 组件：libQt5Widgets.so.5.3.2

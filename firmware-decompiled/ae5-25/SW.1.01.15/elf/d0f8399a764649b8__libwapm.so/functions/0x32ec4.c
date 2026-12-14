@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_ZerosArrayW16 的调用。
+// 功能：实现 WebRtcNsx_FeatureParameterExtraction：处理相关业务逻辑；调用 FUN_00043730、FUN_000439a8、WebRtcSpl_ZerosArrayW16，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcNsx_FeatureParameterExtraction
 // 地址：0x32ec4
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 WebRtcAecm_get_error_code：输出日志或调试信息；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff、0x178，返回处理结果。
 // 名称：WebRtcAecm_get_error_code
 // 地址：0x2f2dc
 // 组件：libwapm.so

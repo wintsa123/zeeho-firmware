@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、lib_hfp_hf_general_operations 的调用。
+// 功能：HFP 语音识别接口：根据能力标志与当前状态，调用 general_operations(0x10/0x11) 启停语音识别。
 // 名称：btAPI_HFP_SNK_Voice_Recognition
 // 地址：0x4980c
 // 组件：libbt-ipc.so

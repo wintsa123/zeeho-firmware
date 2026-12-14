@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放IPv6 flowlabel引用：原子递减users，归零时按linger安排回收定时器或直接kfree。
 // 名称：fl_release
 // 地址：0xc06b9858
 // 组件：Linux

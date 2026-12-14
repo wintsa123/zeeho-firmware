@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、time 的调用。
+// 功能：实现 hci_open_firmware_log_file_rtk：初始化、分配或创建对象并建立所需关联；调用 bw_debug、time、localtime、strftime、snprintf，使用字符串 "%s this is first segment!!"，并访问全局量 DAT_000493a8，根据条件分支处理。
 // 名称：hci_open_firmware_log_file_rtk
 // 地址：0x282d0
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vma_wants_writenotify 的调用。
+// 功能：计算并写回 vma->vm_page_prot：按 vm_flags 从 pgprot 表取基础保护并考虑 prot 修改；若 vma_wants_writenotify 则去掉 VM_SHARED 位生成只读保护以触发 page_mkwrite。
 // 名称：vma_set_page_prot
 // 地址：0xc047eb7c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、printk 的调用。
+// 功能：早期格式化打印(early_print)：用 vsnprintf 把格式化串输出到 256 字节栈缓冲，再用 printk("%s", buf) 输出，避免在 console 早期直接使用 printk 格式化。
 // 名称：early_print
 // 地址：0xc07df2c4
 // 组件：Linux

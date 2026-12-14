@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：将 socket 域枚举映射为系统 AF 常量
 // 名称：FUN_004632d8
 // 地址：0x4632d8
 // 组件：libaws-cpp-sdk-core.so

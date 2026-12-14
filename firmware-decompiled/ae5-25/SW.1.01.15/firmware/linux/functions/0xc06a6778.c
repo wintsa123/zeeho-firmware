@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、dst_destroy 的调用。
+// 功能：ICMPv6 目的项垃圾回收回调：释放不再使用的目的项与指标。
 // 名称：icmp6_dst_gc
 // 地址：0xc06a6778
 // 组件：Linux

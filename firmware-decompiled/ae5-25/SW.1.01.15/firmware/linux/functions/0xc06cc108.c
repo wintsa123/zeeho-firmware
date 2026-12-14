@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __clk_get_hw、vclkdev_alloc 的调用。
+// 功能：分配 clock lookup 项(clkdev_alloc)：先调用 __clk_get_hw 把 struct clk 转为硬件 clk_hw 描述，再把 dev_id/clk_id 与 hw 交给 vclkdev_alloc 生成查找项并返回。
 // 名称：clkdev_alloc
 // 地址：0xc06cc108
 // 组件：Linux

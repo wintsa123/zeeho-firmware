@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：直接映射模式页 actor 的首个页回调：下标置 1，递增当前任务的 pagefault_disable 计数，并把首个页转换为映射地址存入 actor。
 // 名称：direct_first_page
 // 地址：0xc04d4ed4
 // 组件：Linux

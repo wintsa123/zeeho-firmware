@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDictOwns、xmlDictLookup 的调用。
+// 功能：实现 xmlHashAddEntry3：设置、写入或发送数据；调用 xmlDictOwns、xmlDictLookup、FUN_000468ea、xmlStrdup、memset，操作全局量 LAB_00046b98、LAB_00046aa6，根据条件分支处理，包含循环遍历。
 // 名称：xmlHashAddEntry3
 // 地址：0x46a90
 // 组件：libxml2.so.2.7.8

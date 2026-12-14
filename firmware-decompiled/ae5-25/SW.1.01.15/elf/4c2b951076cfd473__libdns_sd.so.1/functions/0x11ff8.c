@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syslog 的调用。
+// 功能：实现 DNSServiceRefSockFD：处理相关业务逻辑；调用 syslog，使用字符串 "dnssd_clientstub DNSServiceRefSockFD called w…"，根据条件分支处理，读写参数对象字段。
 // 名称：DNSServiceRefSockFD
 // 地址：0x11ff8
 // 组件：libdns_sd.so.1

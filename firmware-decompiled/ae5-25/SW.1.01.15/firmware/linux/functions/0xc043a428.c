@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_up_process 的调用。
+// 功能：已持队列锁时唤醒一个简单等待者：取 task_list 首节点、调用 wake_up_process 唤醒并将其从队列移除。
 // 名称：swake_up_locked.part.0
 // 地址：0xc043a428
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_indent、BN_num_bits 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_indent、BN_num_bits、BIO_printf、ASN1_bn_print、BIO_puts，使用字符串 "%s: (%d bit) "，并访问全局量 LAB_000aaa82，根据条件分支处理。
 // 名称：FUN_000aa900
 // 地址：0xaa900
 // 组件：libcrypto.so.1.1

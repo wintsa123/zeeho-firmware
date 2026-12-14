@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_url_split 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memset、av_log、FUN_00070240、av_url_split、av_strlcpy，使用字符串 "Invalid UDP port range, max port %d less than…"，并访问全局量 DAT_000b3380，根据条件分支处理。
 // 名称：FUN_00090088
 // 地址：0x90088
 // 组件：libavformat.so.56.15.102

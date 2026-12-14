@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：实现 xmlGetPredefinedEntity：查询、读取或获取所需数据；调用 xmlStrEqual，使用字符串 "lt"，并访问全局量 DAT_000c3f6c，按多分支选择处理路径。
 // 名称：xmlGetPredefinedEntity
 // 地址：0x30098
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_get_pages、HintPreloadData 的调用。
+// 功能：把 iov_iter 指向的页批量转成 pipe 缓冲：反复 iov_iter_get_pages 取最多 PAGE_SIZE 的页片段，add_to_pipe 放入 pipe 后 advance 迭代器并累加字节数；遇到错误或迭代器耗尽时释放尚未转交的页引用，返回成功移入的总字节数(全未成功则返回错误码)。
 // 名称：iter_to_pipe
 // 地址：0xc04ad070
 // 组件：Linux

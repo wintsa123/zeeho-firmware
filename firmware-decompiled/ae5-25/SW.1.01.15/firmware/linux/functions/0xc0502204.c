@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keyring_alloc、HintPreloadData 的调用。
+// 功能：为凭据安装会话 keyring：传入 keyring 为空时用 keyring_alloc 创建匿名会话 keyring 并取其引用，否则取现有引用，然后替换 cred->session_keyring 并 key_put 旧值。
 // 名称：install_session_keyring_to_cred
 // 地址：0xc0502204
 // 组件：Linux

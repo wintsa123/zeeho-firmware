@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memchr、aws_byte_cursor_advance 的调用。
+// 功能：在字节游标中查找子串：长度不足或子串为空返回错误，循环用 memchr 定位首字节并用 memcmp 校验，命中后输出剩余游标。
 // 名称：aws_byte_cursor_find_exact
 // 地址：0x55c2a0
 // 组件：libaws-cpp-sdk-core.so

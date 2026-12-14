@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：devm 托管 clk_hw 资源匹配回调：资源指针 param_2 为空时触发 WARN（clk.c 0xb1d）并返回假，否则判断其是否等于目标 clk_hw 指针 param_3。
 // 名称：devm_clk_hw_match
 // 地址：0xc054d818
 // 组件：Linux

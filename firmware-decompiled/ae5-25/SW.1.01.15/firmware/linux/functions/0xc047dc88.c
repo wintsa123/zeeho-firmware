@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：special mapping 的 mremap 回调：若 vma->vm_ops->mremap 存在则调用并返回结果，否则返回 0，用于旧式特殊映射的重映射通知。
 // 名称：special_mapping_mremap
 // 地址：0xc047dc88
 // 组件：Linux

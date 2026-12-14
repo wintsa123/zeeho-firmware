@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_GetVideoSrcToDisp 的调用。
+// 功能：实现 GetVideoSrcToDisp：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetVideoSrcToDisp、MID_DISP_GetVideoSrcToDisp，返回处理结果。
 // 名称：GetVideoSrcToDisp
 // 地址：0x2067c
 // 组件：libdisp_service.so

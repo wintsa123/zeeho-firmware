@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、sg_lookup_dev 的调用。
+// 功能：显示单个 sg 设备状态：按编号查找设备并输出 host/channel/id/lun/type/opens/qdepth/busy/online 九个字段，找不到设备时输出全 -1 行。
 // 名称：sg_proc_seq_show_dev
 // 地址：0xc05a5928
 // 组件：Linux

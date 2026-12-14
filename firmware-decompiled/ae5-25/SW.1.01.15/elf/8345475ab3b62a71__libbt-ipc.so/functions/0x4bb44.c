@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、memcpy 的调用。
+// 功能：构造并设置 BLE 外设广播数据：从应用数据库读取名称与地址，写入广播字段并打印十六进制。
 // 名称：le_peripheral_set_adv_data
 // 地址：0x4bb44
 // 组件：libbt-ipc.so

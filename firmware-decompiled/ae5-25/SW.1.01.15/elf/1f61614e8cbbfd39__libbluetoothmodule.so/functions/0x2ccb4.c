@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：CP 通话状态检查：处于 CP 通话(this[0xc6] 非 0)且通话状态 this+0xb4==1 时发 CallRequestInfoSignal，==3 时发 ShowCallRequestInfo_DialogInVisibleSignal。
 // 名称：callChangeCheckCPCallState
 // 地址：0x2ccb4
 // 组件：libbluetoothmodule.so

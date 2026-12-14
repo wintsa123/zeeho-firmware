@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 run_cmd、printk 的调用。
+// 功能：reboot 工作函数：打印重启提示，emergency_sync 同步文件系统，运行 /sbin/reboot 命令，最后调用 kernel_restart。
 // 名称：reboot_work_func
 // 地址：0xc0431318
 // 组件：Linux

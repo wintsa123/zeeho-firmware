@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：异步 socket 唤醒：根据事件类型(读/写/其他)选择信号 SIGIO 或 SIGURG，调用 kill_fasync 通知 fasync 队列，无队列直接返回。
 // 名称：sock_wake_async
 // 地址：0xc0616900
 // 组件：Linux

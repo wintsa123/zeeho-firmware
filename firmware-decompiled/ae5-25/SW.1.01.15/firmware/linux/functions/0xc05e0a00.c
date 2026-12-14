@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_enable、prealloc 的调用。
+// 功能：USB Ethernet 连接：全局 g_ether 为空返回 -EINVAL；把 g_ether 写入 IN/OUT 端点 driver_data，usb_ep_enable 启用两端点，按链路速度计算每端点请求数量并 prealloc 预分配收发请求，随后 eth_start 启动收发并 netif_carrier_on 通知网络栈链路就绪；失败时禁用端点并返回错误。
 // 名称：gether_connect
 // 地址：0xc05e0a00
 // 组件：Linux

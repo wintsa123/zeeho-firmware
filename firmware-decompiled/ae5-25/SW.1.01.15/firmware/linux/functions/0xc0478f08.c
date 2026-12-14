@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：页面逐出时生成 workingset shadow 条目值：原子递增全局 workingset 归档时间戳，与节点/归档基值组合后左移 2 位并置低类型位，返回供 radix tree 保存的编码。
 // 名称：workingset_eviction
 // 地址：0xc0478f08
 // 组件：Linux

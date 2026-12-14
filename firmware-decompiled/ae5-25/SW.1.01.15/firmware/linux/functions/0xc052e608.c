@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_stack_print_info、show_stack 的调用。
+// 功能：打印当前 CPU 的调用栈用于调试
 // 名称：dump_stack
 // 地址：0xc052e608
 // 组件：Linux

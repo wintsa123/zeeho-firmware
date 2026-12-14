@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_current_mss、warn_slowpath_fmt 的调用。
+// 功能：发送 Tail Loss Probe 探测：选择队列中最后可重传的 skb，必要时拆分或直接重传，更新在途与重传计数后重启 RTO。
 // 名称：tcp_send_loss_probe
 // 地址：0xc0669848
 // 组件：Linux

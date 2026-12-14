@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、_dump_regd_exc_list 的调用。
+// 功能：实现 dump_regd_exc_list：输出日志或调试信息；调用 mutex_lock_interruptible、_dump_regd_exc_list、mutex_unlock，读写参数对象字段。
 // 名称：dump_regd_exc_list
 // 地址：0x46ba0
 // 组件：8821cs.ko

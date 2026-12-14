@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、count 的调用。
+// 功能：对返回 bool 的调用做耗时插桩：创建 Microseconds 直方图并用 steady_clock 测量执行时间、记录观测后返回原值，直方图创建失败时记录 'Failed to create histogram'。
 // 名称：MakeCallWithTiming<bool>
 // 地址：0x3b6488
 // 组件：libaws-cpp-sdk-core.so

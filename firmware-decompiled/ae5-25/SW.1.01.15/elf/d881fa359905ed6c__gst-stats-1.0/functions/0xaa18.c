@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSub、g_snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 VectorSub、FUN_000097bc、g_snprintf、printf、size，使用字符串 "%s.%s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000aa18
 // 地址：0xaa18
 // 组件：gst-stats-1.0

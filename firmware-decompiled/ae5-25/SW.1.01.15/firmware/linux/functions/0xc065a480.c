@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_free、module_put 的调用。
+// 功能：释放 TIME_WAIT 套接字内存：归还协议专属缓存并减少模块引用。
 // 名称：inet_twsk_free
 // 地址：0xc065a480
 // 组件：Linux

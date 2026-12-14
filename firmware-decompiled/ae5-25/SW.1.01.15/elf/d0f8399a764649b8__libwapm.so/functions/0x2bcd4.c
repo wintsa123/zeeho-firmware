@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、strlen 的调用。
+// 功能：实现 WebRtcAec_get_version：查询、读取或获取所需数据；调用 builtin_strncpy、strlen、strncpy，使用字符串 "AEC 2.5."，根据条件分支处理，返回处理结果。
 // 名称：WebRtcAec_get_version
 // 地址：0x2bcd4
 // 组件：libwapm.so

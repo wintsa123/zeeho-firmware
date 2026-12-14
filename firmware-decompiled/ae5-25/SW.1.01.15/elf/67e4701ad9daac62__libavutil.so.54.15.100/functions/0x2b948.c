@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 av_pixelutils_get_sad_fn：查询、读取或获取所需数据；操作全局量 LAB_0002b5a8_1，根据条件分支处理，使用常量 0x2b7e9、0x2b72d、0x2b5f1，返回处理结果。
 // 名称：av_pixelutils_get_sad_fn
 // 地址：0x2b948
 // 组件：libavutil.so.54.15.100

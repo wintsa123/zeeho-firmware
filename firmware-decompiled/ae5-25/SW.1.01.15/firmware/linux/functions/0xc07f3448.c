@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid、disableIRQinterrupts 的调用。
+// 功能：将引导内存区域的页帧标记为保留：更新最大 PFN，逐页检查 PFN 有效性、初始化页链表并置位 PG_reserved。
 // 名称：reserve_bootmem_region
 // 地址：0xc07f3448
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：若设备具备 USB2 LPM 能力则调用 HCD 驱动的硬件 LPM 开启回调，成功时置位设备 LPM 标志。
 // 名称：usb_enable_usb2_hardware_lpm
 // 地址：0xc05c483c
 // 组件：Linux

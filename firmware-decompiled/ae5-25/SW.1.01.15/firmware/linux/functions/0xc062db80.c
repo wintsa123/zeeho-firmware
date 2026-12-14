@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：在 RTNL 锁保护下向设备的设备地址列表添加地址，成功后发送 flags 变更通知（NETDEV_CHANGEADDR），返回添加结果。
 // 名称：dev_addr_add
 // 地址：0xc062db80
 // 组件：Linux

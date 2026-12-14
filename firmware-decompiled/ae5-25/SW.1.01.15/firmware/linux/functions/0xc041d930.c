@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：fork/clone 核心流程：复制 task_struct 与内核栈、复制或共享 mm、files、fs、sighand、namespaces，拷贝 creds 与线程上下文并分配 pid，初始化后返回新任务。
 // 名称：copy_process.part.0
 // 地址：0xc041d930
 // 组件：Linux

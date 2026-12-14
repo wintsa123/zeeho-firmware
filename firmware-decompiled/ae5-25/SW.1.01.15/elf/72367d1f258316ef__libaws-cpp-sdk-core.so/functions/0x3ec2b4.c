@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：重绑定分配器的 construct：在红黑树节点值区以拷贝方式构造 pair<const string,JsonView>，用于节点创建。
 // 名称：_S_construct<std::pair<std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>const,Aws::Crt::JsonView>,std::__cxx11::basic_string<char,std::char_traits<char>,Aws::Crt::StlAllocator<char>>,Aws::Crt::JsonView>
 // 地址：0x3ec2b4
 // 组件：libaws-cpp-sdk-core.so

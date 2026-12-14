@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配 SHA-256 HMAC 对象并用标签参数构造，返回带 Deleter 的 unique_ptr。
 // 名称：MakeUnique<Aws::Utils::Crypto::Sha256HMAC>
 // 地址：0x3b066a
 // 组件：libaws-cpp-sdk-core.so

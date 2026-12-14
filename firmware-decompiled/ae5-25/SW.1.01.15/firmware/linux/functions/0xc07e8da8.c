@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、rb_insert_color 的调用。
+// 功能：初始化密钥管理子系统：创建 key_jar 缓存并初始化密钥序列树等结构，通过 rb_insert_color 建立根 keyring 的红黑树节点。
 // 名称：key_init
 // 地址：0xc07e8da8
 // 组件：Linux

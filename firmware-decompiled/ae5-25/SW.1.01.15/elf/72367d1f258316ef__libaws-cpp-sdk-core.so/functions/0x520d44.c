@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 客户端支持的组列表接收；入参 param_1、param_2，主要调用 FUN_0052042c、FUN_004fbad4、FUN_00484c16、FUN_00520738，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00520d44
 // 地址：0x520d44
 // 组件：libaws-cpp-sdk-core.so

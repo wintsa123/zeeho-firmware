@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStopParser、xmlFreeParserInputBuffer 的调用。
+// 功能：实现 xmlTextReaderClose：清理、释放相关资源或注销对象；调用 xmlStopParser、FUN_000a84fc、xmlFreeParserInputBuffer，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlTextReaderClose
 // 地址：0xa92b0
 // 组件：libxml2.so.2.9.4

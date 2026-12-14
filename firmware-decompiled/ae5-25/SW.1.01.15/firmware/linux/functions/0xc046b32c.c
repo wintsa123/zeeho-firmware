@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_kernel_pages 的调用。
+// 功能：获取单个内核页的封装：把参数装入单元素数组后调用 get_kernel_pages。
 // 名称：get_kernel_page
 // 地址：0xc046b32c
 // 组件：Linux

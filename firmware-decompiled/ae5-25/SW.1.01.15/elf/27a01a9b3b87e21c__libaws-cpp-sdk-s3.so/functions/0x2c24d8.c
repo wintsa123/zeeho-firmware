@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、count 的调用。
+// 功能：实现 MakeCallWithTiming<Aws::Utils::Outcome<Aws::Endpoint::AWSEndpoint,Aws::Client::AWSError<Aws::Clie…：处理相关业务逻辑；调用 Aws::Client::AWSError<Aws::Client::CoreErrors> > >、Aws::Client::AWSError<Aws::Client::CoreErrors> >、Aws::Client::AWSError<Aws::Client::CoreErro…
 // 名称：MakeCallWithTiming<Aws::Utils::Outcome<Aws::Endpoint::AWSEndpoint,Aws::Client::AWSError<Aws::Client::CoreErrors>>>
 // 地址：0x2c24d8
 // 组件：libaws-cpp-sdk-s3.so

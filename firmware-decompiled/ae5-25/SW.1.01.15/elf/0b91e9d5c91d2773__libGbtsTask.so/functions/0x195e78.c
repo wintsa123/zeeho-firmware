@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x1f 写入 iVar3 偏移 0x62c 处的操作。
+// 功能：实现 CsrBtCmBnepConnectAcceptReqInitHandler：初始化、分配或创建对象并建立所需关联；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmBnepConnectAcceptReqInitHandler
 // 地址：0x195e78
 // 组件：libGbtsTask.so

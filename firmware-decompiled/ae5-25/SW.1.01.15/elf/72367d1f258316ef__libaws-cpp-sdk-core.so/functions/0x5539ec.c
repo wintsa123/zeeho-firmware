@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_argv_expect、aws_is_valid_host_label 的调用。
+// 功能：端点标准库函数 isVirtualHostableS3Bucket：检查桶名长度、字符集以及 IPv4/IPv6 形式；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_005539ec
 // 地址：0x5539ec
 // 组件：libaws-cpp-sdk-core.so

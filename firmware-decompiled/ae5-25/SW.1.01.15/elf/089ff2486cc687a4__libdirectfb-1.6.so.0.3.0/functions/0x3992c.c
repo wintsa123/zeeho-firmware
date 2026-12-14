@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_malloc、direct_messages_warn 的调用。
+// 功能：实现 TextureTriangles：处理相关业务逻辑；调用 block、DirectFB::IGraphicsState_Requestor::TextureTriangles、direct_malloc、direct_messages_warn、fusion_call_execute3，使用字符串 "TextureTriangles"，根据条件分支处理，返回处理结果。
 // 名称：TextureTriangles
 // 地址：0x3992c
 // 组件：libdirectfb-1.6.so.0.3.0

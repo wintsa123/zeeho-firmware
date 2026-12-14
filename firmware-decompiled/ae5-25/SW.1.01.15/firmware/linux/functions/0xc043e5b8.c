@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0x100。
+// 功能：IRQ 号转 irq_desc：编号小于 256 时返回静态 irq_desc 数组中对应项（每项 0x23 个 word），否则返回 NULL。
 // 名称：irq_to_desc
 // 地址：0xc043e5b8
 // 组件：Linux

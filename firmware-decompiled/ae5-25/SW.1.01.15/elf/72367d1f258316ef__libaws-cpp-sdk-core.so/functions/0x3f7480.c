@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_use_count、DataMemoryBarrier 的调用。
+// 功能：尝试增加 shared_ptr 强引用且不抛异常：use_count 为 0 返回 0，否则在独占访问下把强计数加一并返回 1。
 // 名称：_M_add_ref_lock_nothrow
 // 地址：0x3f7480
 // 组件：libaws-cpp-sdk-core.so

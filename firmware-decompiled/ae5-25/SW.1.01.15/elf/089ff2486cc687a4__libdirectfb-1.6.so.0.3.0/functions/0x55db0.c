@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_at_translated、dfb_layer_screen 的调用。
+// 功能：实现 dfb_screen_id_translated：处理相关业务逻辑；调用 dfb_layer_at_translated、dfb_layer_screen，根据条件分支处理，返回处理结果。
 // 名称：dfb_screen_id_translated
 // 地址：0x55db0
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：让当前进程脱离控制终端：若当前无 tty 则处理 session 的 tty 引用并发送 SIGHUP/SIGCONT，否则清理进程 signal->tty 并释放旧 pid 引用
 // 名称：disassociate_ctty.part.0
 // 地址：0xc0552ed8
 // 组件：Linux

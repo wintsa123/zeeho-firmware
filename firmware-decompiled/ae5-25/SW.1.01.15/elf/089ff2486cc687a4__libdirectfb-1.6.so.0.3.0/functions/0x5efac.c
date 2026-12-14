@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_windowstack_lock、dfb_surface_lock_buffer 的调用。
+// 功能：实现 dfb_windowstack_cursor_enable：初始化、分配或创建对象并建立所需关联；调用 dfb_windowstack_lock、FUN_0005e5f4、dfb_surface_lock_buffer、direct_messages_error、memset，使用字符串 "Core/WindowStack: cannot lock the cursor surf…"，并访问全局量 LAB_0005efee，根据条件分支处理。
 // 名称：dfb_windowstack_cursor_enable
 // 地址：0x5efac
 // 组件：libdirectfb-1.6.so.0.3.0

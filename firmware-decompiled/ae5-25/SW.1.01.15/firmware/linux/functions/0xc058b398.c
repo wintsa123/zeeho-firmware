@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：重新初始化设备 runtime PM 状态（probe 失败路径）：禁用计数非零时若无 parent 将状态置为 suspended，清除 irq_safe 标志并在有驱动时调用 idle。
 // 名称：pm_runtime_reinit
 // 地址：0xc058b398
 // 组件：Linux

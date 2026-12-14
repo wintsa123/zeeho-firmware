@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find_first_of、std::__throw_out_of_range_fmt 的调用。
+// 功能：实现 splitString：复制、移动或整理数据；调用 CarbitECSDK::DeviceManager::splitString、std::__cxx11::string::find_first_of、FUN_00117ea4、_M_realloc_insert<std::__cxx11::string>、operator_delete，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，根据条件分支处理，包含循环遍历。
 // 名称：splitString
 // 地址：0x119034
 // 组件：libECSDK.so

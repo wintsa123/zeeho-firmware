@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、memmove 的调用。
+// 功能：实现 _M_push_back_aux<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>const&>：设置、写入或发送数据；调用 HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem> const&>、HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine:…
 // 名称：_M_push_back_aux<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::WorkItem>const&>
 // 地址：0x1cadc
 // 组件：libHStateMachine.so.2.0.3

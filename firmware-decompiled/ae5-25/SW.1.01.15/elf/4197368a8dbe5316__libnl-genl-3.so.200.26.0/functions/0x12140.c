@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、genl_family_put 的调用。
+// 功能：实现 genl_ctrl_resolve_grp：解析输入并执行相应处理流程；调用 FUN_00011e94、strcmp、genl_family_put，操作全局量 LAB_0001217c，根据条件分支处理，包含循环遍历。
 // 名称：genl_ctrl_resolve_grp
 // 地址：0x12140
 // 组件：libnl-genl-3.so.200.26.0

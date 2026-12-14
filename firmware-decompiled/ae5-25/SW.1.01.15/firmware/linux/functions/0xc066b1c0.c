@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_delete_keepalive_timer、inet_csk_reset_keepalive_timer 的调用。
+// 功能：设置 TCP 保活：非 TCP 套接字直接返回；关闭 SO_KEEPALIVE 时删除保活定时器，开启且允许用户设定定时器时按 keepalive_time 重设保活定时器。
 // 名称：tcp_set_keepalive
 // 地址：0xc066b1c0
 // 组件：Linux

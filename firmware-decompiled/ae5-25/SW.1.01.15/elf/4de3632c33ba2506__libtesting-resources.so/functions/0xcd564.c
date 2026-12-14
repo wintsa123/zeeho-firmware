@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 unique_ptr<InternalRunDeathTestFlag> 的内部元组第 0 项取出指针并返回可修改引用。
 // 名称：__get_helper<0u,testing::internal::InternalRunDeathTestFlag*,std::default_delete<testing::internal::InternalRunDeathTestFlag>>
 // 地址：0xcd564
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、clear 的调用。
+// 功能：实现 threadSafeKeyEmpty：检查条件或比较数据并返回判断结果；调用 Aws::S3::DefaultAsyncS3ExpressIdentityProvider::threadSafeKeyEmpty、lock_guard、clear，返回处理结果。
 // 名称：threadSafeKeyEmpty
 // 地址：0x1ca47c
 // 组件：libaws-cpp-sdk-s3.so

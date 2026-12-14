@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mld_in_v1_mode、mld_send_report 的调用。
+// 功能：MLD组定时器到期回调：按mld_in_v1_mode选择mld_send_report或igmp6_send发送报告，随后ma_put释放组引用。
 // 名称：igmp6_timer_handler
 // 地址：0xc06b2c80
 // 组件：Linux

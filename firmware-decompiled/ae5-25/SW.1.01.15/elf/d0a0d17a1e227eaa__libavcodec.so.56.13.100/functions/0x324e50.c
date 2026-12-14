@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、memcpy、av_init_packet、FUN_00249c88、av_free，使用字符串 "\r\t \v \b\r\v \v\x0e\x0e\r\x0f\x13 \x15\x13\…"，并访问全局量 DAT_00521154，根据条件分支处理。
 // 名称：FUN_00324e50
 // 地址：0x324e50
 // 组件：libavcodec.so.56.13.100

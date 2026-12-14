@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_put 的调用。
+// 功能：向分片化的 skb 追加数据：若 tail 与 head 为不同 skb，先同步增加 head 的 len 与 data_len，再扩展 tail 尾部。
 // 名称：pskb_put
 // 地址：0xc061cdec
 // 组件：Linux

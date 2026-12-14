@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_getDataLength、QRspec_getECCLength 的调用。
+// 功能：QRspec_getEccSpec：查表 DAT_001a96b4 得到指定版本/纠错等级的总块数与第二组块数，按数据长度/EC 长度计算每组块的数据码字数与纠错码字数写入输出数组。
 // 名称：QRspec_getEccSpec
 // 地址：0x17b9a4
 // 组件：libdashclustoractivity.so

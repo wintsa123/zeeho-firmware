@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、InstructionSynchronizationBarrier 的调用。
+// 功能：devinet_ioctl 的内核态调用封装：临时把当前线程的 addr_limit 设为 KERNEL_DS（写 0），调用 devinet_ioctl 配置地址、掩码或广播后恢复 addr_limit。
 // 名称：ic_devinet_ioctl.constprop.0
 // 地址：0xc07f0b18
 // 组件：Linux

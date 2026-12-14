@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、memcpy 的调用。
+// 功能：实现 blkid_encode_string：转换、编码或序列化数据；调用 FUN_000187fc、FUN_00018920、sprintf、memcpy，使用字符串 "\\x%02x"，并访问全局量 LAB_000189b2，根据条件分支处理。
 // 名称：blkid_encode_string
 // 地址：0x18964
 // 组件：libblkid.so.1.1.0

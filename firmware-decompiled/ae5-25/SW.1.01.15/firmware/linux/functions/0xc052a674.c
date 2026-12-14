@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：释放 blkcg 结构：加锁将其从 blkcg 链表移除，并 kfree 释放（含各策略 pd 指针数组）。
 // 名称：blkcg_css_free
 // 地址：0xc052a674
 // 组件：Linux

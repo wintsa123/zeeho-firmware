@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xc 处的操作。
+// 功能：实现 fusion_call_destroy：清理、释放相关资源或注销对象；读写参数对象字段，返回处理结果。
 // 名称：fusion_call_destroy
 // 地址：0x13d0c
 // 组件：libfusion-1.6.so.0.3.0

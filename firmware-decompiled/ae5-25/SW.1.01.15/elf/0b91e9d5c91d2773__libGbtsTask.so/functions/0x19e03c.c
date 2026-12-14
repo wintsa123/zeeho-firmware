@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 returnAclConnectionElement、CsrBtBdAddrEq 的调用。
+// 功能：实现 CsrBtCmDmReturnRequestedMode：处理相关业务逻辑；调用 CsrBtBdAddrEq、__stack_chk_fail，操作全局量 LAB_0019e0aa、LAB_0019e12e，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmDmReturnRequestedMode
 // 地址：0x19e03c
 // 组件：libGbtsTask.so

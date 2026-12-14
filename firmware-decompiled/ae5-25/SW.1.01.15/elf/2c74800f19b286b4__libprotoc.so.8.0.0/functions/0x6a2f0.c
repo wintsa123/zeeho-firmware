@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、std::__cxx11::string::_M_replace 的调用。
+// 功能：实现 PrintFileDescriptor：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::PrintFileDescriptor、std::__cxx11::string::_M_construct<char_const*>、std::tuple<std::__cxx11::string&&>,std::tuple<>>、memcmp、std::__cxx11::string::_M_replace，使用字符串 "descriptor…
 // 名称：PrintFileDescriptor
 // 地址：0x6a2f0
 // 组件：libprotoc.so.8.0.0

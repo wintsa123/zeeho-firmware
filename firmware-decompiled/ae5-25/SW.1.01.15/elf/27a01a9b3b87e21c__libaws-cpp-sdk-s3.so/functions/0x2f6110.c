@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 end 的调用。
+// 功能：实现 _M_erase：清理、释放相关资源或注销对象；调用 end、std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>>、std::allocator<std::__cxx11::string>>::destroy<std::__cxx11::string>，根据条件分支处理，读写参数对象字段。
 // 名称：_M_erase
 // 地址：0x2f6110
 // 组件：libaws-cpp-sdk-s3.so

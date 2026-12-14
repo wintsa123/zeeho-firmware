@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_credentials_provider_init_base 的调用。
+// 功能：创建默认凭证提供者链：初始化 TLS 上下文，按配置依次构造环境、profile、web identity、process、ECS/IMDS 提供者，组装 chain 并注入缓存包装器。
 // 名称：aws_credentials_provider_new_chain_default
 // 地址：0x415602
 // 组件：libaws-cpp-sdk-core.so

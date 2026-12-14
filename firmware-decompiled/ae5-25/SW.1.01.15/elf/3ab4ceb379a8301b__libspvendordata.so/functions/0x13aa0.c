@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、vendor_data_get_lock 的调用。
+// 功能：实现 sp_vendor_data_read_bool：查询、读取或获取所需数据；调用 __android_log_print、pointer、vendor_data_get_lock、vendor_data_extract_raw、vendor_data_release_lock，使用字符串 "VENDORDATA"，并访问全局量 LAB_00013b3c，根据条件分支处理。
 // 名称：sp_vendor_data_read_bool
 // 地址：0x13aa0
 // 组件：libspvendordata.so

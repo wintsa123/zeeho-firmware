@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2d_X509_REQ_INFO 的调用。
+// 功能：实现 i2d_re_X509_REQ_tbs：处理相关业务逻辑；调用 i2d_X509_REQ_INFO。
 // 名称：i2d_re_X509_REQ_tbs
 // 地址：0x15c7f8
 // 组件：libcrypto.so.1.1

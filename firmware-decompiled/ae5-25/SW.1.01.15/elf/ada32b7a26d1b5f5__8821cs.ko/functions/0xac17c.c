@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 hal_btcoex_SetAntIsolationType：设置、写入或发送数据；按多分支选择处理路径，读写参数对象字段，使用常量 0x4558、0x83b4。
 // 名称：hal_btcoex_SetAntIsolationType
 // 地址：0xac17c
 // 组件：8821cs.ko

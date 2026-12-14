@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 listen、aws_logger_get 的调用。
+// 功能：把已绑定的 socket 切换为监听状态并设置 backlog
 // 名称：aws_socket_listen
 // 地址：0x464cb8
 // 组件：libaws-cpp-sdk-core.so

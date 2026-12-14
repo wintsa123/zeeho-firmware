@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 PKCS#11 证书文件内容：保存 certificate file contents 字符串。
 // 名称：SetCertificateFileContents
 // 地址：0x400346
 // 组件：libaws-cpp-sdk-core.so

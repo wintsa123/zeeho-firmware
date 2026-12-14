@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、linked_list_iterator_init 的调用。
+// 功能：按 MTU 检查后发送带额外头部的 L2CAP 数据：把主负载与头部分别复制到出站缓冲并调用 l2cap_send_prepared。
 // 名称：l2cap_send_with_header
 // 地址：0x5ffd4
 // 组件：libbt-ipc.so

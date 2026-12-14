@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_feof、avio_r8 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avio_feof、avio_r8、avio_rl16、FUN_000ad2d8、avformat_new_stream，使用字符串 "incomplete audio block "，并访问全局量 LAB_0002fdba，按多分支选择处理路径。
 // 名称：FUN_0002fd60
 // 地址：0x2fd60
 // 组件：libavformat.so.56.15.102

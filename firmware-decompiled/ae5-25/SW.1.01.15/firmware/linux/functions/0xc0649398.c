@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、down_write 的调用。
+// 功能：注册 generic netlink 家族：持写锁与 genl_mutex 检查名冲突、查找空闲 family id、扩展家族数组、分配 mcast 组 ID 并初始化 family 与组描述，最后以 genl_ctrl_event 通知用户态，失败路径回滚释放。
 // 名称：__genl_register_family
 // 地址：0xc0649398
 // 组件：Linux

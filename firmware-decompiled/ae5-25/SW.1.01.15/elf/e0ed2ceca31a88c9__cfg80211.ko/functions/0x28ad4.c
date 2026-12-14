@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：实现 cfg80211_clear_ibss：清理、释放相关资源或注销对象；调用 mutex_lock、FUN_000288b4、mutex_unlock，读写参数对象字段。
 // 名称：cfg80211_clear_ibss
 // 地址：0x28ad4
 // 组件：cfg80211.ko

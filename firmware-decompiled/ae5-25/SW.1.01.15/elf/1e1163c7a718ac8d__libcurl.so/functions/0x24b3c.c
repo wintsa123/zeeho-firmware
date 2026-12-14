@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_strequal 的调用。
+// 功能：实现 curl_easy_option_by_name：处理相关业务逻辑；调用 curl_strequal，操作全局量 DAT_00075884，根据条件分支处理，包含循环遍历。
 // 名称：curl_easy_option_by_name
 // 地址：0x24b3c
 // 组件：libcurl.so

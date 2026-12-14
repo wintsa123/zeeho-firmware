@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_CTX_copy_ex、EVP_MD_block_size 的调用。
+// 功能：实现 HMAC_Init_ex：初始化、分配或创建对象并建立所需关联；调用 EVP_MD_CTX_copy_ex、EVP_MD_block_size、EVP_DigestInit_ex、EVP_DigestUpdate、EVP_DigestFinal_ex，操作全局量 LAB_00111d6a、LAB_00111e84，根据条件分支处理，返回处理结果。
 // 名称：HMAC_Init_ex
 // 地址：0x111d40
 // 组件：libcrypto.so.1.1

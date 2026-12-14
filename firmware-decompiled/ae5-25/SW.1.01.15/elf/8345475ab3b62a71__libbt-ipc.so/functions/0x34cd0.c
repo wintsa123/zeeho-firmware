@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_addr_to_str、bw_debug 的调用。
+// 功能：对指定蓝牙地址发起 HFP 配对/连接，发送 AT+HFPCONN 命令并返回失败标志位。
 // 名称：BTSrv_createBond
 // 地址：0x34cd0
 // 组件：libbt-ipc.so

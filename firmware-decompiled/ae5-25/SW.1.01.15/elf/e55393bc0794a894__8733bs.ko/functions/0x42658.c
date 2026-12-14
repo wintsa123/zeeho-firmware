@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_down_sema、ATOMIC_READ 的调用。
+// 功能：实现 rtw_fw_ps_state：处理相关业务逻辑；调用 _rtw_down_sema、ATOMIC_READ、printk、rtw_hal_set_hwreg、rtw_hal_get_hwreg，使用字符串 "True"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_fw_ps_state
 // 地址：0x42658
 // 组件：8733bs.ko

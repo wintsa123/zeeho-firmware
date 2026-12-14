@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：动作名匹配函数（SetCertificateTime）：取动作对象的动作名字符串，与 FUN_00016c38 构造的 "SetCertificateTime" 比较并返回是否相等。
 // 名称：FUN_00013be6
 // 地址：0x13be6
 // 组件：ec_manager_service

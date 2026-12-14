@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：tty flush_chars 回调：关中断并检查 port_usb 已连接后调用 gs_start_tx 启动发送。
 // 名称：gs_flush_chars
 // 地址：0xc061530c
 // 组件：Linux

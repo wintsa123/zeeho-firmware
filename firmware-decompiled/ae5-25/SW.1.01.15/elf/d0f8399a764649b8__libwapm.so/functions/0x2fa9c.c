@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x3690 处的操作。
+// 功能：实现 WebRtcAecm_Control：处理相关业务逻辑；读写参数对象字段，使用常量 0x3690、0x3692，返回处理结果。
 // 名称：WebRtcAecm_Control
 // 地址：0x2fa9c
 // 组件：libwapm.so

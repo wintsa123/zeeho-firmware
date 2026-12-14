@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、coprocessor_movefromRt 的调用。
+// 功能：实现 pthread_setname_np：处理相关业务逻辑；调用 strlen、coprocessor_movefromRt、prctl、sprintf、__open64_nocancel，使用字符串 "/proc/self/task/%u/comm"，根据条件分支处理，包含循环遍历。
 // 名称：pthread_setname_np
 // 地址：0x420ff5f8
 // 组件：libpthread-2.30.so

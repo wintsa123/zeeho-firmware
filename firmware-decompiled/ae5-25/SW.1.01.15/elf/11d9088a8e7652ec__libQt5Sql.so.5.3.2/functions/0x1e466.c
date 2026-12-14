@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 isSelect：查询、读取或获取所需数据；调用 QSqlQuery::isSelect，操作全局量 LAB_0001daec，返回处理结果。
 // 名称：isSelect
 // 地址：0x1e466
 // 组件：libQt5Sql.so.5.3.2

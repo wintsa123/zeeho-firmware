@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的获取路径（input_get_new_minor），调用 ida_simple_get。
+// 功能：分配输入设备次设备号：用 ida_simple_get 在指定区间内取可用编号。
 // 名称：input_get_new_minor
 // 地址：0xc05e5874
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、SSL_in_init 的调用。
+// 功能：实现 SSL_shutdown：清理、释放相关资源或注销对象；调用 ERR_put_error、SSL_in_init、ASYNC_get_current_job、FUN_00032d80，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_00032cf8_1，根据条件分支处理。
 // 名称：SSL_shutdown
 // 地址：0x340d4
 // 组件：libssl.so.1.1

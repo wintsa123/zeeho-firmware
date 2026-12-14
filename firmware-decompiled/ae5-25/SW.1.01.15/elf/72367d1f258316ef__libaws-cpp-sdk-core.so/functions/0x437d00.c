@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_h2_connection_enqueue_outgoing_frame、aws_mem_release 的调用。
+// 功能：执行 H2 连接跨线程工作：成功状态时加锁，把连接上五组待处理流链表搬到本地临时链表、取出待入队帧和错误状态并清空原字段；解锁后逐帧加入发送队列、逐个激活新流、发送 RST/完成流，最后触发 aws_h2_try_write_outgoing_frames，错误时关闭连接
 // 名称：FUN_00437d00
 // 地址：0x437d00
 // 组件：libaws-cpp-sdk-core.so

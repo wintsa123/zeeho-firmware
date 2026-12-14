@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __duplocale、__throw_runtime_error 的调用。
+// 功能：实现 _S_lc_ctype_c_locale：处理相关业务逻辑；调用 std::locale::facet::_S_lc_ctype_c_locale、__duplocale、__throw_runtime_error、__newlocale、__freelocale，使用字符串 "locale::facet::_S_lc_ctype_c_locale duplocale…"，根据条件分支处理，返回处理结果。
 // 名称：_S_lc_ctype_c_locale
 // 地址：0x2385c4
 // 组件：libECSDK.so

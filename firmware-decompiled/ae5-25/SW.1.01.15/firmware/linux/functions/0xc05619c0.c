@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、vc_allocate 的调用。
+// 功能：安装控制台 tty 设备：console_lock 下调用 vc_allocate 为次设备号分配 VC，再调用 tty_port_install。
 // 名称：con_install
 // 地址：0xc05619c0
 // 组件：Linux

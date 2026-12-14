@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：模块卸载时清理 jump_label 项：遍历模块 jump_entries，把指向该模块的条目从各 static key 的 entries 链表摘除并 kfree。
 // 名称：jump_label_del_module
 // 地址：0xc04601b0
 // 组件：Linux

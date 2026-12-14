@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从 X.509 证书解析公钥并填充 s2n_pkey
 // 名称：FUN_0047bb7e
 // 地址：0x47bb7e
 // 组件：libaws-cpp-sdk-core.so

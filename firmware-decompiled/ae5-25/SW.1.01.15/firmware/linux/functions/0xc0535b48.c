@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 string、strlen 的调用。
+// 功能：块设备名称转换：输出 bdev 的设备名与分区信息
 // 名称：bdev_name.constprop.0
 // 地址：0xc0535b48
 // 组件：Linux

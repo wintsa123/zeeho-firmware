@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleOptionMenuItem::QStyleOptionMenuItem、QApplication::palette 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 QStyleOptionMenuItem::QStyleOptionMenuItem、QApplication::palette、QPalette::resolve、QPalette::~QPalette、FUN_418cd8be，使用字符串 "QMenu"，并访问全局量 DAT_41a3a5fc，根据条件分支处理。
 // 名称：FUN_418caf20
 // 地址：0x418caf20
 // 组件：libQt5Widgets.so.5.3.2

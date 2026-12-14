@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vector、size 的调用。
+// 功能：edit_distance::CalculateOptimalEdits(vector<string>,vector<string>)：把字符串向量借助行号映射转换为整数序列后求最优编辑序列。
 // 名称：CalculateOptimalEdits
 // 地址：0xa88aa
 // 组件：libtesting-resources.so

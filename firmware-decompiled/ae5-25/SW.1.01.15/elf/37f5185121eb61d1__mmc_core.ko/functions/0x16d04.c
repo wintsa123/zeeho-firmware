@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、mmc_wait_for_app_cmd 的调用。
+// 功能：实现 mmc_app_set_bus_width：设置、写入或发送数据；调用 memset、software_udf、mmc_wait_for_app_cmd，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_app_set_bus_width
 // 地址：0x16d04
 // 组件：mmc_core.ko

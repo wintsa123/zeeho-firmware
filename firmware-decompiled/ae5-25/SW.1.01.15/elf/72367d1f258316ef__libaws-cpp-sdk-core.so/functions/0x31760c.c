@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、std::mutex::lock 的调用。
+// 功能：锁定关联互斥量并更新 unique_lock 的所有权标志
 // 名称：lock
 // 地址：0x31760c
 // 组件：libaws-cpp-sdk-core.so

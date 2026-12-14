@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、io::Tokenizer::Next 的调用。
+// 功能：实现 ConsumeIdentifier：处理相关业务逻辑；调用 google::protobuf::TextFormat::Parser::ParserImpl::ConsumeIdentifier、std::__cxx11::string::_M_assign、io::Tokenizer::Next、std::__cxx11::string::_M_create、internal::LogMessage::LogMessage，使用字符串 "google/protobuf/text_format.cc"，…
 // 名称：ConsumeIdentifier
 // 地址：0x8e43c
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nanosleep、__errno_location 的调用。
+// 功能：实现 GL_TaskSleep：执行同步、等待或加解锁操作；调用 nanosleep、__errno_location，根据条件分支处理，包含循环遍历。
 // 名称：GL_TaskSleep
 // 地址：0x12254
 // 组件：libgsl.so

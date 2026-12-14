@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把待释放的 skb 链延后到 RTNL 解锁后处理：将 tail->next 指向全局延迟链表头，并把全局头更新为 head，由 __rtnl_unlock 统一 kfree_skb。
 // 名称：rtnl_kfree_skbs
 // 地址：0xc0632658
 // 组件：Linux

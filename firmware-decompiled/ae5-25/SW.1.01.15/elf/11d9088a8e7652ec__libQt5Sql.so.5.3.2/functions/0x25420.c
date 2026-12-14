@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::endResetModel 的调用。
+// 功能：实现 endResetModel：清理、释放相关资源或注销对象；调用 QSqlQueryModel::endResetModel、QAbstractItemModel::endResetModel，根据条件分支处理，返回处理结果。
 // 名称：endResetModel
 // 地址：0x25420
 // 组件：libQt5Sql.so.5.3.2

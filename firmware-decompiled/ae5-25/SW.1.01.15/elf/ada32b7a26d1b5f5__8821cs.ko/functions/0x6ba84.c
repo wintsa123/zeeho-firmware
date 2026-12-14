@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_cfg80211_dev_res_register、rtw_os_ndev_register 的调用。
+// 功能：实现 rtw_os_ndevs_register：初始化、分配或创建对象并建立所需关联；调用 rtw_cfg80211_dev_res_register、rtw_os_ndev_register、warn_slowpath_null、rtw_os_ndev_unregister、rtw_cfg80211_dev_res_unregister，使用字符串 "wlan%d"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_os_ndevs_register
 // 地址：0x6ba84
 // 组件：8821cs.ko

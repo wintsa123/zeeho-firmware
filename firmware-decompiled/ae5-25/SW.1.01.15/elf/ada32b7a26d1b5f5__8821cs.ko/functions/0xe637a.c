@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_move_memory、printk 的调用。
+// 功能：实现 phydm_psd：处理相关业务逻辑；调用 odm_move_memory、printk、phydm_pause_func、ODM_delay_us、phydm_stop_ic_trx，使用字符串 "%s%sRTW: [PHYDM] PSD Start => "，并访问全局量 LAB_000e6778，根据条件分支处理。
 // 名称：phydm_psd
 // 地址：0xe637a
 // 组件：8821cs.ko

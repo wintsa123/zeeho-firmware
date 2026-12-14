@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bitmap_set 的调用。
+// 功能：GCMA 回收单页：关中断后若页带 GCMA 标志则 bitmap_set 标记空闲并设置页标志，否则 bitmap_clear 清除对应位
 // 名称：gcma_free_page
 // 地址：0xc048f3e8
 // 组件：Linux

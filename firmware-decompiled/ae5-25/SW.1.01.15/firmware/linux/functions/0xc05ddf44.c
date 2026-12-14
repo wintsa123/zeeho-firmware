@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlcpy 的调用。
+// 功能：USB 厂商名字符串属性写入：输入长度小于 0x100 时把用户值复制到 256 字节厂商名缓冲区（默认 unknown），返回写入长度；超长返回 -EINVAL。
 // 名称：iManufacturer_store
 // 地址：0xc05ddf44
 // 组件：Linux

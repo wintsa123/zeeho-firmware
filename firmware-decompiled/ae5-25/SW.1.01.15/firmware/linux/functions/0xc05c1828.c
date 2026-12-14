@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的分配路径（usb_alloc_urb），调用 __kmalloc、__memzero。
+// 功能：分配并初始化 URB，包含 iso_packets 个等时描述符：清零结构、kref 置 1、初始化 anchor 链表头与锚点字段。
 // 名称：usb_alloc_urb
 // 地址：0xc05c1828
 // 组件：Linux

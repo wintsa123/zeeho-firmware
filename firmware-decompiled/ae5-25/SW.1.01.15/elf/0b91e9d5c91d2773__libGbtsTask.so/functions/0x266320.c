@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、sm_free 的调用。
+// 功能：实现 dm_acl_client_deinit_sm：清理、释放相关资源或注销对象；调用 CsrPmemFree、sm_free、FUN_00264f5c、__stack_chk_fail，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dm_acl_client_deinit_sm
 // 地址：0x266320
 // 组件：libGbtsTask.so

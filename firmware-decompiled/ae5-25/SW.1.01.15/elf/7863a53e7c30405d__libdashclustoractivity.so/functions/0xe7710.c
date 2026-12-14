@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseDialog::getBaseWidgetTheme(bool)：记录带日期时间与 bool 参数的日志 [BaseWidget] ... ===|getBaseWidgetTheme: %1，随后调用 DialogControl::getBaseWidgetTheme(this+0x34 的字节值) 转发主题读取。
 // 名称：getBaseWidgetTheme
 // 地址：0xe7710
 // 组件：libdashclustoractivity.so

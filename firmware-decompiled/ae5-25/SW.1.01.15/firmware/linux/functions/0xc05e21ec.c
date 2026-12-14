@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、usb_ep_enable 的调用。
+// 功能：使能 EAN 双向端点并启动传输：启用 IN/OUT 端点，预分配请求，循环为 IN 端点分配 0x800 字节缓冲并 usb_ep_queue 入队，失败时回滚禁用端点。
 // 名称：ean_connect
 // 地址：0xc05e21ec
 // 组件：Linux

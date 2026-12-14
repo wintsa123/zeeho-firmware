@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16 的调用。
+// 功能：按连接句柄查询 LE 服务端注册表，返回匹配服务项的 16 位 UUID；未找到或服务项带 0x200 标志时返回 0。
 // 名称：le_server_uuid_for_handle
 // 地址：0x71b14
 // 组件：libbt-ipc.so

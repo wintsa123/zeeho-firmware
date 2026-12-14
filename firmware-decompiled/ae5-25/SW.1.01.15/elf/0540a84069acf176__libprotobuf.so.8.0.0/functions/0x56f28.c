@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Extension::Clear 的调用。
+// 功能：实现 ClearExtension：清理、释放相关资源或注销对象；调用 google::protobuf::internal::ExtensionSet::ClearExtension、Extension::Clear，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ClearExtension
 // 地址：0x56f28
 // 组件：libprotobuf.so.8.0.0

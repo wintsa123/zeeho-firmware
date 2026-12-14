@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strspn、strchr 的调用。
+// 功能：实现 av_opt_get_key_value：查询、读取或获取所需数据；调用 strspn、strchr、av_malloc、memcpy、av_get_token，使用字符串 " \t"，并访问全局量 LAB_00025cc6，根据条件分支处理。
 // 名称：av_opt_get_key_value
 // 地址：0x25c44
 // 组件：libavutil.so.54.15.100

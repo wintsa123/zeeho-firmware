@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::topLevelWindows、QListData::detach 的调用。
+// 功能：实现 topLevelAt：处理相关业务逻辑；调用 QPlatformScreen::topLevelAt、QGuiApplication::topLevelWindows、QListData::detach、memcpy、FUN_41ad6ab4，操作全局量 LAB_41adb440，根据条件分支处理，包含循环遍历。
 // 名称：topLevelAt
 // 地址：0x41adb3a4
 // 组件：libQt5Gui.so.5.3.2

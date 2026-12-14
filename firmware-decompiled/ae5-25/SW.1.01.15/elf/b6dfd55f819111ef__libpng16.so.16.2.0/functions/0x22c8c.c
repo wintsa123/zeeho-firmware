@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_free、memcpy 的调用。
+// 功能：实现 png_set_unknown_chunks：设置、写入或发送数据；调用 FUN_000182d0、FUN_000175de、png_free、FUN_00021eb8、FUN_0001828c，使用字符串 "too many unknown chunks"，并访问全局量 LAB_00022d14，根据条件分支处理。
 // 名称：png_set_unknown_chunks
 // 地址：0x22c8c
 // 组件：libpng16.so.16.2.0

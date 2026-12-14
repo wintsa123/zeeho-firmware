@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlRMutexLock、xmlRMutexUnlock 的调用。
+// 功能：实现 xmlDictReference：处理相关业务逻辑；调用 FUN_0009a600、xmlRMutexLock、xmlRMutexUnlock，操作全局量 DAT_000d7bdc、DAT_000d7be0，根据条件分支处理，读写参数对象字段。
 // 名称：xmlDictReference
 // 地址：0x9a748
 // 组件：libxml2.so.2.7.8

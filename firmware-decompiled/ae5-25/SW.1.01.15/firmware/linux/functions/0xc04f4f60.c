@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_del_obj、printk 的调用。
+// 功能：YAFFS 初始化失败后的清理：若未处于重启清理阶段，则删除 deleted/unlinked 目录里的对象，再把哈希桶中不属于根/已删/已解链目录的孤立对象移入 lost+found，最后删除 lost+found 内容。
 // 名称：yaffs_guts_cleanup
 // 地址：0xc04f4f60
 // 组件：Linux

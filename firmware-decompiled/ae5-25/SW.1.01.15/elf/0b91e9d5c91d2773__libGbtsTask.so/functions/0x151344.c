@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrGeneralExceptionWithInfo 的调用。
+// 功能：实现 CsrBtPacHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrGeneralExceptionWithInfo、CsrBtPacFreeDownstreamMessageContents、CsrBtPacCmSdsRegistertCfmHandler、ObexUtilCmMsgHandler，使用字符串 "unhandled CSR_BT_PAC_PRIM"，并访问全局量 PTR_CsrBtPacConnectReqHandler_004664b0，根据条件分支处理。
 // 名称：CsrBtPacHandler
 // 地址：0x151344
 // 组件：libGbtsTask.so

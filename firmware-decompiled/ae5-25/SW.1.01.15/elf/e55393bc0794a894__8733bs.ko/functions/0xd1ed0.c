@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_fill_fw_dig_info、printk 的调用。
+// 功能：实现 phydm_fw_dm_ctrl_en：处理相关业务逻辑；调用 phydm_fill_fw_dig_info、printk、odm_fill_h2c_cmd，使用字符串 "%s%sRTW: [PHYDM] H2C[0x59] fun_idx=%d,en=%d,p…"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_fw_dm_ctrl_en
 // 地址：0xd1ed0
 // 组件：8733bs.ko

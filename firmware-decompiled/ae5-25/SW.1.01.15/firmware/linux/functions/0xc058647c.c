@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的获取路径（platform_get_irq），调用 irq_get_irq_data。
+// 功能：获取平台设备指定序号的 IRQ 资源并规范触发类型：跳过非 IRQ 资源，匹配后从 irq_data 设置 flags 的低 4 位触发类型并返回 IRQ 号。
 // 名称：platform_get_irq
 // 地址：0xc058647c
 // 组件：Linux

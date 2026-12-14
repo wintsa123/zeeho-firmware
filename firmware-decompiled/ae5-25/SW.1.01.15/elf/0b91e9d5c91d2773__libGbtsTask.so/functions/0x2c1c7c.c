@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_00486598 的操作。
+// 功能：实现 sbc_queue_init：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail，操作全局量 DAT_00486548、DAT_00486598，根据条件分支处理，返回处理结果。
 // 名称：sbc_queue_init
 // 地址：0x2c1c7c
 // 组件：libGbtsTask.so

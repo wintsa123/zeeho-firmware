@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、blkid_free_probe 的调用。
+// 功能：实现 blkid_put_cache：设置、写入或发送数据；调用 FUN_0001c898、getpid、fprintf、FUN_000161c4、FUN_00016b9c，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f5b4，根据条件分支处理。
 // 名称：blkid_put_cache
 // 地址：0x163a8
 // 组件：libblkid.so.1.1.0

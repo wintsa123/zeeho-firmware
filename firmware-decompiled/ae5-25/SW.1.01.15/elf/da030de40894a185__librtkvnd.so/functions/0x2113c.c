@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 poll、recvfrom 的调用。
+// 功能：实现 udpsocket_recv：查询、读取或获取所需数据；调用 memset、poll、recvfrom、bw_debug、memcpy，使用字符串 "ERROR in recvfrom"，根据条件分支处理，包含循环遍历。
 // 名称：udpsocket_recv
 // 地址：0x2113c
 // 组件：librtkvnd.so

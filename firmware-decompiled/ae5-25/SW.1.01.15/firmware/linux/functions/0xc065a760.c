@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_i_uid、inet_bind_bucket_create 的调用。
+// 功能：为套接字选择并绑定本地端口：在端口范围内搜索可用桶，处理端口 0 随机分配、冲突重试与 reuse 规则，成功后调用 inet_bind_hash。
 // 名称：inet_csk_get_port
 // 地址：0xc065a760
 // 组件：Linux

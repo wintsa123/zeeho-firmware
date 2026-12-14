@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREADID_current、CRYPTO_lock 的调用。
+// 功能：实现 CRYPTO_is_mem_check_on：检查条件或比较数据并返回判断结果；调用 CRYPTO_THREADID_current、CRYPTO_lock、CRYPTO_THREADID_cmp，使用字符串 "mem_dbg.c"，并访问全局量 DAT_0037273c，根据条件分支处理。
 // 名称：CRYPTO_is_mem_check_on
 // 地址：0x1beb90
 // 组件：libECSDK.so

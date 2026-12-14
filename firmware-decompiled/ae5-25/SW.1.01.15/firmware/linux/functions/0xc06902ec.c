@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：计算 SA 的 MTU：隧道模式下若 afinfo 提供 mtu 回调则调用，否则用路径 MTU 减去状态头长度。
 // 名称：xfrm_state_mtu
 // 地址：0xc06902ec
 // 组件：Linux

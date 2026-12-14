@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、genlmsg_put 的调用。
+// 功能：实现 nl80211_send_connect_result：初始化、分配或创建对象并建立所需关联；调用 __alloc_skb、genlmsg_put、nla_put、netlink_broadcast、warn_slowpath_null，使用字符串 "include/net/genetlink.h"，并访问全局量 LAB_00026d60，根据条件分支处理。
 // 名称：nl80211_send_connect_result
 // 地址：0x26cf0
 // 组件：cfg80211.ko

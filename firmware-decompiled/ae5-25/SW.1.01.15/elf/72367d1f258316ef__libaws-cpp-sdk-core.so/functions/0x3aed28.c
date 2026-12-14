@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：分配并构造 EC2 实例配置文件加载器共享对象，返回其 shared_ptr。
 // 名称：MakeShared<Aws::Config::EC2InstanceProfileConfigLoader>
 // 地址：0x3aed28
 // 组件：libaws-cpp-sdk-core.so

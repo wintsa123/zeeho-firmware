@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询微 QR 格式信息位串，参数非法返回 0。
 // 名称：MQRspec_getFormatInfo
 // 地址：0x41ea8168
 // 组件：libcomviews.so.1.0.0

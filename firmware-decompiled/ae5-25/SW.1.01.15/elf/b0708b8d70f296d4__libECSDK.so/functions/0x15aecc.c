@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSRandom、__aeabi_uidivmod 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 mDNSRandom、__aeabi_uidivmod、__aeabi_uidiv、FUN_0015ad5c、GetRRDisplayString_rdb，使用字符串 "mDNS_Reconfirm_internal:%6ld ticks to go for …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015aecc
 // 地址：0x15aecc
 // 组件：libECSDK.so

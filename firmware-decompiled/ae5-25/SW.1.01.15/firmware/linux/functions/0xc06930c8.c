@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、nla_put 的调用。
+// 功能：把策略模板数组拷贝到 netlink 消息：逐项 nla_put，失败时清理。
 // 名称：copy_to_user_tmpl.part.0
 // 地址：0xc06930c8
 // 组件：Linux

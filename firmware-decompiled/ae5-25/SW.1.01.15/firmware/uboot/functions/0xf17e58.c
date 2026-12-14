@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f19ce4、FUN_00f3422c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f19ce4、FUN_00f3422c，使用字符串 "No storage devices, perhaps not \'usb start\'…"，并访问全局量 DAT_00f97610，根据条件分支处理。
 // 名称：FUN_00f17e58
 // 地址：0xf17e58
 // 组件：U-Boot

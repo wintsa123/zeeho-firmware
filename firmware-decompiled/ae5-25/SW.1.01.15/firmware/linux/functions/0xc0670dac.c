@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：IPv4 数据报连接主体：校验地址长度与族，查找输出路由并选择源地址；未绑定端口时自动绑定，设置 daddr/dport、状态与路由缓存，并将套接字加入哈希，失败清理 dst。
 // 名称：__ip4_datagram_connect
 // 地址：0xc0670dac
 // 组件：Linux

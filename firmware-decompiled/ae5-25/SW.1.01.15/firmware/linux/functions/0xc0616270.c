@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从 file 结构取出对应 socket：仅当 f_op 为 socket_file_ops 且 private_data 有效时返回 socket 指针，否则设置 -ENOTSOCK 并返回空。
 // 名称：sock_from_file
 // 地址：0xc0616270
 // 组件：Linux

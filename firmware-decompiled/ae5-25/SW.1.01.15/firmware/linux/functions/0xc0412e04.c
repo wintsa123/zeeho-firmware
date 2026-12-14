@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：页缓存维护：VMA 可执行且 CPU 支持时执行 I-cache invalidate 并等待 DSB
 // 名称：flush_cache_page
 // 地址：0xc0412e04
 // 组件：Linux

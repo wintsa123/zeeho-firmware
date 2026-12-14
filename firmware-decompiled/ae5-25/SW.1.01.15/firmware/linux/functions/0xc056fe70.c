@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vm_munmap 的调用。
+// 功能：解除用户态映射的逻辑包装，进程有 mm 时调用 vm_munmap。
 // 名称：_UnmapUserLogical
 // 地址：0xc056fe70
 // 组件：Linux

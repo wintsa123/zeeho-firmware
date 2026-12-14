@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的读取路径（rtc_read_offset），调用 mutex_lock、mutex_unlock。
+// 功能：读取 RTC 时钟偏移：持 ops 互斥锁检查驱动是否实现 read_offset，调用回调返回偏移值（ppb），未实现时返回错误。
 // 名称：rtc_read_offset
 // 地址：0xc05ea718
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fileno、fclose 的调用。
+// 功能：实现 mnt_table_parse_stream：解析输入并执行相应处理流程；调用 fileno、FUN_000254e4、FUN_00026304、FUN_00020954、fclose，根据条件分支处理，返回处理结果。
 // 名称：mnt_table_parse_stream
 // 地址：0x22210
 // 组件：libmount.so.1.1.0

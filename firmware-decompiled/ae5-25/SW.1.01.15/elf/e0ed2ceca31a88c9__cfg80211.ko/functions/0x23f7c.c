@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、rtnl_unlock 的调用。
+// 功能：实现 nl80211_dump_interface：输出日志或调试信息；调用 rtnl_lock、FUN_00023ecc、FUN_0001cfe4、rtnl_unlock，操作全局量 LAB_00023ff0、LAB_00023fd4，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_dump_interface
 // 地址：0x23f7c
 // 组件：cfg80211.ko

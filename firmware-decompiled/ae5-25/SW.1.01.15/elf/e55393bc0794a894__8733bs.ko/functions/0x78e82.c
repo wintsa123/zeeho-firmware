@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、cfg80211_michael_mic_failure 的调用。
+// 功能：实现 rtw_handle_tkip_mic_err：解析输入并执行相应处理流程；调用 _rtw_get_current_time、cfg80211_michael_mic_failure、_rtw_memset、_rtw_memcpy，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_handle_tkip_mic_err
 // 地址：0x78e82
 // 组件：8733bs.ko

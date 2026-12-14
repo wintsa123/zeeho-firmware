@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::StringUtils::ToLower_abi_cxx11_、find 的调用。
+// 功能：将头名转小写并判断头 map 是否包含该键，返回是否存在的布尔结果。
 // 名称：HasHeader
 // 地址：0x38a682
 // 组件：libaws-cpp-sdk-core.so

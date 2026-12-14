@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattStdBtConnIdCfmSend、CsrCmnListElementRemove 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrBtGattStdBtConnIdCfmSend、CsrCmnListElementRemove、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002dc234
 // 地址：0x2dc234
 // 组件：libGbtsTask.so

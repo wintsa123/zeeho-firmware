@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr、InitializeAWSLogging 的调用。
+// 功能：关闭 AWS SDK 日志系统：释放全局 Logger、刷新缓冲并清空日志系统单例。
 // 名称：ShutdownAWSLogging
 // 地址：0x38f774
 // 组件：libaws-cpp-sdk-core.so

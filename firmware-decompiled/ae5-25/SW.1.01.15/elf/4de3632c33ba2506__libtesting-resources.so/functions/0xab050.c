@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnitTest::GetInstance、allocator 的调用。
+// 功能：ReportFailureInUnknownLocation：以未知文件位置向全局 UnitTest 报告指定类型的测试失败。
 // 名称：ReportFailureInUnknownLocation
 // 地址：0xab050
 // 组件：libtesting-resources.so

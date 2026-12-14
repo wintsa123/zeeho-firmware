@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、xmlSchemaValidateLengthFacetWhtsp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 software_udf、FUN_0008b738、xmlSchemaValidateLengthFacetWhtsp、xmlSchemaValidateFacetWhtsp、FUN_0008dcbc，使用字符串 "xmlSchemaValidateFacets"，并访问全局量 LAB_0008ed86，根据条件分支处理。
 // 名称：FUN_0008ebfc
 // 地址：0x8ebfc
 // 组件：libxml2.so.2.9.4

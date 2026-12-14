@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_check_change、down_read 的调用。
+// 功能：n_tty 写实现：按 OPOST/ONOCR/ONLRET 等处理输出，把用户数据分段写入驱动，处理回显、流控与阻塞等待，遇信号返回已写字节数
 // 名称：n_tty_write
 // 地址：0xc0554f40
 // 组件：Linux

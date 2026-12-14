@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、crypto_mod_put 的调用。
+// 功能：销毁 larval 算法：校验其类型确为 larval（否则 software_udf），若已绑定算法则 crypto_mod_put 释放，最后 kfree larval 结构。
 // 名称：crypto_larval_destroy
 // 地址：0xc05050dc
 // 组件：Linux

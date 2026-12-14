@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_ahash_final、wait_for_completion 的调用。
+// 功能：结束散列计算并输出摘要：把输出缓冲指针写入请求，调用 crypto_ahash_final，异步时等待完成并返回最终状态。
 // 名称：cryptodev_hash_final
 // 地址：0xc0514df4
 // 组件：Linux

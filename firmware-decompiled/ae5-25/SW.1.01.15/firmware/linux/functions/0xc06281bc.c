@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：驱动收包通用入口：处理接收时间戳与流量拥塞统计，必要时 kfree_skb 丢弃，正常情况下调用 netif_rx_internal 把 skb 入 backlog 并触发 NET_RX 软中断，返回入队结果。
 // 名称：netif_rx
 // 地址：0xc06281bc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415a7dcc、FUN_4155669e。
+// 功能：实现 classInfoName：处理相关业务逻辑；调用 QMetaObjectBuilder::classInfoName、FUN_415a7dcc、FUN_4155669e、FUN_414d5462，根据条件分支处理，返回处理结果。
 // 名称：classInfoName
 // 地址：0x415a5ca8
 // 组件：libQt5Core.so.5.3.2

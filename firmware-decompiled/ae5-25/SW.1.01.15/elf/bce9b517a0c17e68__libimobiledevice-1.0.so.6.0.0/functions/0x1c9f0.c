@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_new_string 的调用。
+// 功能：实现 instproxy_restore：处理相关业务逻辑；调用 plist_new_dict、plist_new_string、plist_dict_set_item、plist_copy、FUN_0001c500，使用字符串 "Restore"，根据条件分支处理。
 // 名称：instproxy_restore
 // 地址：0x1c9f0
 // 组件：libimobiledevice-1.0.so.6.0.0

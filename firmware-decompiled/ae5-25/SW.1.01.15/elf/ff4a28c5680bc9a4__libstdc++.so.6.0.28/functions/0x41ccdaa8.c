@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::compare、strtoul 的调用。
+// 功能：实现 _M_init_pretr1：初始化、分配或创建对象并建立所需关联；调用 std::random_device::_M_init_pretr1、std::string::compare、strtoul、__throw_runtime_error、random_device::random_device，使用字符串 "mt19937"，根据条件分支处理，包含循环遍历。
 // 名称：_M_init_pretr1
 // 地址：0x41ccdaa8
 // 组件：libstdc++.so.6.0.28

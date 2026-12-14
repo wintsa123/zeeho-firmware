@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从对象头读取属性到 yaffs_obj：把对象头中的 uid、gid、mode、mtime、ctime 与别名/inode 指针字段复制到对象结构。
 // 名称：yaffs_load_attribs
 // 地址：0xc04f77cc
 // 组件：Linux

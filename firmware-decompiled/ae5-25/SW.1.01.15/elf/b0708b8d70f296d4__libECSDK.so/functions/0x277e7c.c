@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 equal、_M_get 的调用。
+// 功能：实现 _M_extract_int<long>：查询、读取或获取所需数据；调用 std::char_traits<wchar_t> > >::_M_extract_int<long>、std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>:: _M_extract_int<long>、operator、equal、_M_get，操作全局量 LAB_00277eca、LAB_00278388，根据条件分支处理，包含循环遍历。
 // 名称：_M_extract_int<long>
 // 地址：0x277e7c
 // 组件：libECSDK.so

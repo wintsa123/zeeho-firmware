@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x198 处的操作。
+// 功能：设置 socket peek 偏移：负值返回 -EINVAL，否则写入 sk_peek_off(sk+0x198) 并返回 0。
 // 名称：sk_set_peek_off
 // 地址：0xc0617eb8
 // 组件：Linux

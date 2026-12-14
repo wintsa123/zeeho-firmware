@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8733b_get_rx_desc_size、printk 的调用。
+// 功能：实现 rtl8733b_c2h_handler_no_io：处理相关业务逻辑；调用 rtl8733b_get_rx_desc_size、printk、FUN_000ad408、rtw_c2h_packet_wk_cmd、C2H，使用字符串 "%s%sRTW: %s: C2H, ID=%d seq=%d len=%d "，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtl8733b_c2h_handler_no_io
 // 地址：0xadd90
 // 组件：8733bs.ko

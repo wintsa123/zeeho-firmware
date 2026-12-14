@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_end_of_queue_search、_rtw_memcmp 的调用。
+// 功能：实现 _rtw_access_ctrl：处理相关业务逻辑；调用 rtw_end_of_queue_search、_rtw_memcmp、__local_bh_enable_ip、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_sta_mg…"，并访问全局量 LAB_0004e9ba，根据条件分支处理。
 // 名称：_rtw_access_ctrl
 // 地址：0x4e924
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_tls_ctx_options_init_default_client、aws_byte_buf_init_copy_from_cursor 的调用。
+// 功能：从内存证书和私钥缓冲区初始化客户端双向 TLS 选项
 // 名称：aws_tls_ctx_options_init_client_mtls
 // 地址：0x46e2b2
 // 组件：libaws-cpp-sdk-core.so

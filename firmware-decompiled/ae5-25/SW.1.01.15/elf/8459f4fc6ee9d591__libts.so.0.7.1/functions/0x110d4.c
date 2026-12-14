@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、ts_open 的调用。
+// 功能：实现 ts_setup：处理相关业务逻辑；调用 getenv、ts_open、ts_config、__errno_location、strerror，使用字符串 "TSLIB_TSDEVICE"，并访问全局量 DAT_00021ef4，根据条件分支处理。
 // 名称：ts_setup
 // 地址：0x110d4
 // 组件：libts.so.0.7.1

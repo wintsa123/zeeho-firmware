@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hal_btcoex_SetDBG：设置、写入或发送数据；根据条件分支处理。
 // 名称：hal_btcoex_SetDBG
 // 地址：0xac0a0
 // 组件：8821cs.ko

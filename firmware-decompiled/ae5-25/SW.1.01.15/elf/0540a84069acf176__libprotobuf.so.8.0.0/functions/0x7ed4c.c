@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DescriptorPool::FindFileByName、FileDescriptor::CopyTo 的调用。
+// 功能：实现 FindFileByName：查询、读取或获取所需数据；调用 google::protobuf::DescriptorPoolDatabase::FindFileByName、DescriptorPool::FindFileByName、FileDescriptor::CopyTo，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FindFileByName
 // 地址：0x7ed4c
 // 组件：libprotobuf.so.8.0.0

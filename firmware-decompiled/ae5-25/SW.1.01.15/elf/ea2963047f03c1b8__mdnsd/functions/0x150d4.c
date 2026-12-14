@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002a204、FUN_00033476、FUN_0003cd9c、allow，使用字符串 "ShouldSuppressUnicastQuery: Query suppressed …"，并访问全局量 DAT_0007ad18，根据条件分支处理。
 // 名称：FUN_000150d4
 // 地址：0x150d4
 // 组件：mdnsd

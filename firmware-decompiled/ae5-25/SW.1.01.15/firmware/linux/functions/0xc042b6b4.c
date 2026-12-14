@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、scnprintf 的调用。
+// 功能：显示工作队列的 nice 值：读取属性中的 nice 字段，持锁用 scnprintf 输出十进制文本。
 // 名称：wq_nice_show
 // 地址：0xc042b6b4
 // 组件：Linux

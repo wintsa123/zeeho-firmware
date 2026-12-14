@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 xalloc：处理相关业务逻辑；调用 block、std::ios_base::xalloc、DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_41d6acd8，包含循环遍历，返回处理结果。
 // 名称：xalloc
 // 地址：0x41cba3e8
 // 组件：libstdc++.so.6.0.28

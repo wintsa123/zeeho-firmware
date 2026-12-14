@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_000331e0、FUN_00034ad4、getpid、fprintf、FUN_00031ef4，使用字符串 "DBUS_BLOCK_ON_ABORT"，根据条件分支处理。
 // 名称：FUN_00034aec
 // 地址：0x34aec
 // 组件：dbus-daemon

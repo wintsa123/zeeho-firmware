@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_hash_size、fusion_sync 的调用。
+// 功能：实现 fusion_object_pool_destroy：清理、释放相关资源或注销对象；调用 fusion_hash_size、fusion_sync、fusion_skirmish_prevail、fusion_call_destroy、fusion_ref_stat，使用字符串 "fusion_object_pool_destroy"，并访问全局量 LAB_00014da6，根据条件分支处理。
 // 名称：fusion_object_pool_destroy
 // 地址：0x14d18
 // 组件：libfusion-1.6.so.0.3.0

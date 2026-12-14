@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement 的调用。
+// 功能：ValueIteratorBase::decrement：调用 std::_Rb_tree_decrement 将迭代器退回红黑树中的前一个节点。
 // 名称：decrement
 // 地址：0x73584
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x558 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e26292、FUN_ram_02dcc880、FUN_ram_02e6869e，使用字符串 "force reset stc:(%lld) at:(%lld) "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dccc86
 // 地址：0x2dccc86
 // 组件：eCos

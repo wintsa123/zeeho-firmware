@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001cc90、FUN_0001cbb4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001cc90、FUN_0001cbb4、FUN_0001cc04、FUN_00046138、FUN_0001cdd8，使用字符串 "haproxy protocol not support with SSL encrypt…"，并访问全局量 LAB_0001dbde，根据条件分支处理。
 // 名称：FUN_0001dbb8
 // 地址：0x1dbb8
 // 组件：libcurl.so

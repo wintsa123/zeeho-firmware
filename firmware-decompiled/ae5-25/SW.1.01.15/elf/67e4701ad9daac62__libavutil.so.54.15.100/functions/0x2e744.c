@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_bytes_per_sample、av_sample_fmt_is_planar 的调用。
+// 功能：实现 av_samples_get_buffer_size：检查条件或比较数据并返回判断结果；调用 av_get_bytes_per_sample、av_sample_fmt_is_planar、FUN_0003e3d0、SBORROW4，根据条件分支处理，读写参数对象字段。
 // 名称：av_samples_get_buffer_size
 // 地址：0x2e744
 // 组件：libavutil.so.54.15.100

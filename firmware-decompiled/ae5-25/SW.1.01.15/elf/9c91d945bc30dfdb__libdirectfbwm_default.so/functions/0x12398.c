@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_wm_dispatch_WindowRemove、fusion_shfree 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dfb_wm_dispatch_WindowRemove、FUN_00011f44、fusion_shfree、fusion_vector_remove、dfb_wm_dispatch_WindowState，操作全局量 LAB_00012428，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00012398
 // 地址：0x12398
 // 组件：libdirectfbwm_default.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 secure_getenv、__open_nocancel 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 secure_getenv、__open_nocancel、strchrnul、strlen、abort，使用字符串 "LIBC_FATAL_STDERR_"，并访问全局量 DAT_41e43038，根据条件分支处理。
 // 名称：FUN_41dbeb14
 // 地址：0x41dbeb14
 // 组件：libc-2.30.so

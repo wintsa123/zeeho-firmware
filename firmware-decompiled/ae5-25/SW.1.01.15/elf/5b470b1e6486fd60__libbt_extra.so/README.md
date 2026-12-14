@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 288 · 未确认 126 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 34 · 已解释 0 · 剩余疑点 34
+正文 288 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 34 · 已解释 0 · 剩余疑点 34
 
 原件路径 `filesystems/spsdk/lib/libbt_extra.so`
 
@@ -16,9 +16,9 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
-- [0x15090](functions/0x15090.c) 从首参数 +4 取出转发对象，保留 r1 至 r3，经 0x148fc 尾跳到 ISettingSourceAdaptee::impl\_enablePcmHwInterface(bool)，本件目标 0x19510。伪代码可能省略透传参数。
-- [0x15080](functions/0x15080.c) 将调用转交给 ISettingSourceAdaptee::impl\_setInputDestination。
-- [0x15088](functions/0x15088.c) 将调用转交给 ISettingSourceAdaptee::impl\_setOutPutSource。
+- [0x14d38](functions/0x14d38.c) 实现 bt\_audio\_track\_create：中止执行流程或报告断言失败；调用 printf、abort、audio\_track\_pcm\_cfg、audio\_track\_pcm\_enable、audio\_track\_hfp\_pcm\_create，使用字符串 "\[%s\]\[%s\]\[line is %d\] CHECK\_ASSERT is not succ…"，根据条件分支处理，返回处理结果。
+- [0x14df0](functions/0x14df0.c) 实现 bt\_audio\_track\_destory：中止执行流程或报告断言失败；调用 printf、abort、audio\_track\_impl\_destory，使用字符串 "\[%s\]\[%s\]\[line is %d\] CHECK\_ASSERT is not succ…"，根据条件分支处理，返回处理结果。
+- [0x14e20](functions/0x14e20.c) 实现 bt\_audio\_track\_clear：中止执行流程或报告断言失败；调用 printf、abort、BtAudioAdapterWaitSem::GetInstance、DataMemoryBarrier、\_\_cxa\_guard\_acquire，使用字符串 "\[%s\]\[%s\]\[line is %d\] CHECK\_ASSERT is not succ…"，并访问全局量 LAB\_000158f0，根据条件分支处理。
 
 ## 调用线索
 

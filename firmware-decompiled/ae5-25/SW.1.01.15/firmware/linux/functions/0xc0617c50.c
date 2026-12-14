@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sockfd_lookup_light、___sys_recvmsg 的调用。
+// 功能：系统调用 recvmsg：按 fd 查 socket，调用 ___sys_recvmsg 接收并回写结果，随后 fput。
 // 名称：__sys_recvmsg
 // 地址：0xc0617c50
 // 组件：Linux

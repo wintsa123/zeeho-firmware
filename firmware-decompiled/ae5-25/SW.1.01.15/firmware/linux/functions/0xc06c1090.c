@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：AF_PACKET套接字ioctl：分派SNDBUF/RCVBUF、时间戳、统计、设备绑定、promisc、路由等命令处理。
 // 名称：packet_ioctl
 // 地址：0xc06c1090
 // 组件：Linux

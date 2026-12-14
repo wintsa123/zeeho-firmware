@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_array 的调用。
+// 功能：从 aws_string 构造 aws_byte_cursor：断言字符串有效，通过 FUN_0056dd8e 取字符数据指针、读取长度字段，调用 aws_byte_cursor_from_array 写入输出游标结构并返回该输出指针。
 // 名称：aws_byte_cursor_from_string
 // 地址：0x56e86c
 // 组件：libaws-cpp-sdk-core.so

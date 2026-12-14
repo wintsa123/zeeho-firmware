@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 0xc 处的操作。
+// 功能：实现 release：清理、释放相关资源或注销对象；调用 std::pmr::__pool_resource::release，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：release
 // 地址：0x41d28ed4
 // 组件：libstdc++.so.6.0.28

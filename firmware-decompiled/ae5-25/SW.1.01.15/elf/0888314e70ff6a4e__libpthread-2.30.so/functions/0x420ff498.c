@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 pthread_mutex_setprioceiling：执行同步、等待或加解锁操作；调用 FUN_420ff0c0、coprocessor_movefromRt、FUN_420ff0e0、ExclusiveAccess、hasExclusiveAccess，操作全局量 DAT_421122cc、DAT_421122c8，根据条件分支处理，包含循环遍历。
 // 名称：pthread_mutex_setprioceiling
 // 地址：0x420ff498
 // 组件：libpthread-2.30.so

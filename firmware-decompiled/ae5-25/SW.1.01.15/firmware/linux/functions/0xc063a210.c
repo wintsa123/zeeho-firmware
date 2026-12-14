@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __reuseport_alloc、__local_bh_enable_ip 的调用。
+// 功能：为 socket 创建 reuseport 组：若 sk 尚无组指针则分配 128 槽位组，设置 owner socket 和槽位数 1 并回写 sk+0x1bc，内存不足返回 -ENOMEM。
 // 名称：reuseport_alloc
 // 地址：0xc063a210
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：导出 runtime PM 活跃累计时间：关中断刷新统计，将 jiffies 转为毫秒输出。
 // 名称：rtpm_active_time_show
 // 地址：0xc05892d4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 mpt_to_mgnt_rate：处理相关业务逻辑；调用 printk，使用字符串 "%s%sRTW: <===mpt_to_mgnt_rate(), Invalid Rate…"，按多分支选择处理路径。
 // 名称：mpt_to_mgnt_rate
 // 地址：0x1169c8
 // 组件：8821cs.ko

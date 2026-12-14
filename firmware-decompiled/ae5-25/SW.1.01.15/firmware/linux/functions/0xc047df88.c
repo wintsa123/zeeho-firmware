@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断新 VMA 能否与前一个 VMA 合并：比较 vm_flags、vm_pgoff 连续性、vm_file/anon 与 vm_ops、vm_policy，并要求地址紧邻。
 // 名称：can_vma_merge_before
 // 地址：0xc047df88
 // 组件：Linux

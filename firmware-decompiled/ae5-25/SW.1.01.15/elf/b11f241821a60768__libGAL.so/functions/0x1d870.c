@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 1。
+// 功能：实现 gco2D_GetPackSize：转换、编码或序列化数据；操作全局量 DAT_00055520，根据条件分支处理，读写参数对象字段，使用常量 0xffffffff、0xfffffff3。
 // 名称：gco2D_GetPackSize
 // 地址：0x1d870
 // 组件：libGAL.so

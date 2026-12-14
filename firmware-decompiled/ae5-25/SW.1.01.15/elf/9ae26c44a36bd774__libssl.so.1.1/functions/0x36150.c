@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0004202c、FUN_00035618。
+// 功能：实现 SSL_set_connect_state：初始化、分配或创建对象并建立所需关联；调用 FUN_0004202c、FUN_00035618、FUN_00035e84。
 // 名称：SSL_set_connect_state
 // 地址：0x36150
 // 组件：libssl.so.1.1

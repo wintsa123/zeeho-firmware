@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_data_aux、HintPreloadData 的调用。
+// 功能：Reader::parse(beginDoc,endDoc,root,collectComments)：保存文档区间与 collectComments 标志，清空错误队列和解析状态，循环 readValue/skipCommentTokens 解析 JSON，按结果设置 root 并处理注释，失败时 addError，返回成功标志。
 // 名称：parse
 // 地址：0x70554
 // 组件：libECSDKFramework.so

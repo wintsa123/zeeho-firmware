@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFrame::iterator::iterator、QTextDocument::rootFrame 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b367b0、QTextFrame::iterator::iterator、QTextDocument::rootFrame、FUN_41b3cc02、FUN_41b3cbf0，操作全局量 LAB_41b38b4a、LAB_41b38d14，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b389fe
 // 地址：0x41b389fe
 // 组件：libQt5Gui.so.5.3.2

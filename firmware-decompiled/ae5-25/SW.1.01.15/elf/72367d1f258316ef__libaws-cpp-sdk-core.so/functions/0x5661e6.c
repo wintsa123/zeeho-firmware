@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_table_state_is_valid、aws_fatal_assert 的调用。
+// 功能：包装哈希表键比较：校验状态后调用比较回调辅助函数并再次校验状态，返回比较结果。
 // 名称：FUN_005661e6
 // 地址：0x5661e6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLElement::SetName 的调用。
+// 功能：从内存池分配 XMLElement 并调用 XMLNode::SetValue 设置元素名，返回新节点。
 // 名称：NewElement
 // 地址：0x388f60
 // 组件：libaws-cpp-sdk-core.so

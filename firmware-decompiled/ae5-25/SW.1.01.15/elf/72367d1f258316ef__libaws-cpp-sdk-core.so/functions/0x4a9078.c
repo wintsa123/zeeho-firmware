@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：释放 connection 中 +0xc 处的 early data 上下文缓冲区
 // 名称：FUN_004a9078
 // 地址：0x4a9078
 // 组件：libaws-cpp-sdk-core.so

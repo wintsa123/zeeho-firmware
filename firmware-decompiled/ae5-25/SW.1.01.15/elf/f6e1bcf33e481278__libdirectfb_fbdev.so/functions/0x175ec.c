@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__errno_location 的调用。
+// 功能：实现 dfb_vt_detach：清理、释放相关资源或注销对象；调用 open、__errno_location、direct_messages_perror、errno2result、ioctl，使用字符串 "/dev/tty"，根据条件分支处理，返回处理结果。
 // 名称：dfb_vt_detach
 // 地址：0x175ec
 // 组件：libdirectfb_fbdev.so

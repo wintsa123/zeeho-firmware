@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：X.509 证书验证器：按策略证书偏好校验证书类型和签名算法；先检查 param_1、param_2 是否为空；主要调用 FUN_0049f7a4、FUN_0047a408、FUN_004fbab4、FUN_004d5fd8；失败返回 -1。
 // 名称：FUN_004ee1ac
 // 地址：0x4ee1ac
 // 组件：libaws-cpp-sdk-core.so

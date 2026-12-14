@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：api_logic_drivermode：把两个 uchar 参数原样拼成64位返回（驾驶模式透传占位实现）。
 // 名称：api_logic_drivermode
 // 地址：0x1f5dc
 // 组件：libnipcmodule.so

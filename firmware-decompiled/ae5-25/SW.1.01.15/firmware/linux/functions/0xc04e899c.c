@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的设置路径（fuse_set_acl），调用 fuse_removexattr、__kmalloc、posix_acl_to_xattr。
+// 功能：设置 POSIX ACL：校验挂载能力与 ACL 类型，空 ACL 则删除对应 xattr，否则序列化为 xattr 格式并通过 fuse_setxattr 写入；最后清除 inode ACL 缓存并失效属性。
 // 名称：fuse_set_acl
 // 地址：0xc04e899c
 // 组件：Linux

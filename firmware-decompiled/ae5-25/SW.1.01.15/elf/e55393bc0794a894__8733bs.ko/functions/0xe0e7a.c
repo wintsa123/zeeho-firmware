@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_set_bb_dbg_port 的调用。
+// 功能：实现 phydm_la_set_bb_dbg_port：设置、写入或发送数据；调用 printk、phydm_set_bb_dbg_port、phydm_get_bb_dbg_port_idx、odm_set_bb_reg，使用字符串 "[BB Setting] fake-trigger! "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_la_set_bb_dbg_port
 // 地址：0xe0e7a
 // 组件：8733bs.ko

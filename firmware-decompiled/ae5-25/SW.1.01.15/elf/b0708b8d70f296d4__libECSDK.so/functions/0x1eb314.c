@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 type 分派处理分支。
+// 功能：实现 GENERAL_NAME_set0_value：设置、写入或发送数据；按多分支选择处理路径。
 // 名称：GENERAL_NAME_set0_value
 // 地址：0x1eb314
 // 组件：libECSDK.so

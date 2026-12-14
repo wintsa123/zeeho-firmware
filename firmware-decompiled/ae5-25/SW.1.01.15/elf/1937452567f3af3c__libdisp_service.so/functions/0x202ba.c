@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_GetContrast 的调用。
+// 功能：实现 GetContrast：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetContrast、MID_DISP_GetContrast，返回处理结果。
 // 名称：GetContrast
 // 地址：0x202ba
 // 组件：libdisp_service.so

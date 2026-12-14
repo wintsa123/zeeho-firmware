@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00065df4。
+// 功能：实现 _gfortran_eoshift3_4_char4：处理相关业务逻辑；调用 FUN_00065df4。
 // 名称：_gfortran_eoshift3_4_char4
 // 地址：0x66328
 // 组件：libgfortran.so.5.0.0

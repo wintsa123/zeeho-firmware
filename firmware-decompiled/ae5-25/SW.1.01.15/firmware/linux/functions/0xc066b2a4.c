@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把收到的 skb 加入套接字 backlog：检查内存上限后挂到 sk_backlog 尾部并累计长度，超额则递增 drop 计数；以原子方式更新队列末端。
 // 名称：tcp_add_backlog
 // 地址：0xc066b2a4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_oow_rate_limited、disableIRQinterrupts 的调用。
+// 功能：校验收到的 TCP 段：检查序号与 ACK 合法性、时间戳 PAWS、挑战 ACK 保护；对无效段发送复位或重复 ACK，决定丢弃或接受。
 // 名称：tcp_validate_incoming
 // 地址：0xc066468c
 // 组件：Linux

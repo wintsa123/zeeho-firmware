@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_4221518c 的操作。
+// 功能：实现 aio_init：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_lock、pthread_mutex_unlock，操作全局量 DAT_42215174、DAT_422151c0，根据条件分支处理。
 // 名称：aio_init
 // 地址：0x4220204c
 // 组件：librt-2.30.so

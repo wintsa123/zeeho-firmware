@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 assoc_array_destroy_subtree_part_0 的调用。
+// 功能：销毁整棵 assoc_array：调用 destroy_subtree 释放所有节点并把根指针置空。
 // 名称：assoc_array_destroy
 // 地址：0xc053ef24
 // 组件：Linux

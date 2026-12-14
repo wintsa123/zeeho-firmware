@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_handle_init_req、rfc_handle_register_req 的调用。
+// 功能：实现 rfc_host_handler：处理相关业务逻辑；调用 rfc_handle_init_req、rfc_handle_register_req、rfc_handle_unregister_req、rfc_handle_fc_req、rfc_handle_client_connect_req，按多分支选择处理路径。
 // 名称：rfc_host_handler
 // 地址：0x27edc8
 // 组件：libGbtsTask.so

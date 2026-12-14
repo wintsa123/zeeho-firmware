@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_modules_finish、sk_num 的调用。
+// 功能：实现 CONF_modules_unload：清理、释放相关资源或注销对象；调用 CONF_modules_finish、sk_num、sk_value、sk_delete、DSO_free，操作全局量 DAT_00372c4c，根据条件分支处理，包含循环遍历。
 // 名称：CONF_modules_unload
 // 地址：0x1f1df0
 // 组件：libECSDK.so

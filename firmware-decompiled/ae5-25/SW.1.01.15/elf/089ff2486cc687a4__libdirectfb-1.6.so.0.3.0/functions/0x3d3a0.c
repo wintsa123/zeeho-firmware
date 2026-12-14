@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::ILayer_Real::ActivateContext、DirectFB::ILayer_Requestor::ActivateContext 的调用。
+// 功能：实现 CoreLayer_ActivateContext：处理相关业务逻辑；调用 DirectFB::ILayer_Real::ActivateContext、DirectFB::ILayer_Requestor::ActivateContext，操作全局量 PTR_CreateContext_000bd8b8、PTR_CreateContext_000bd88c，根据条件分支处理，读写参数对象字段。
 // 名称：CoreLayer_ActivateContext
 // 地址：0x3d3a0
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置 Android Auto 状态并处理 UI 源：写入 this[0xbc]；关闭时若通话状态不为 0/5，则向 this+0x18 虚表 +0x18 申请 UI 源，成功后置 bit3 并触发新通话规则。
 // 名称：SetAAState
 // 地址：0x332f0
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、__android_log_print 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、usb::UsbDetector::isAppleCarplaySupport、FUN_00020d34、__android_log_print、libusb_open，使用字符串 "detector"，并访问全局量 LAB_00020f54，根据条件分支处理。
 // 名称：FUN_00020e90
 // 地址：0x20e90
 // 组件：device_server

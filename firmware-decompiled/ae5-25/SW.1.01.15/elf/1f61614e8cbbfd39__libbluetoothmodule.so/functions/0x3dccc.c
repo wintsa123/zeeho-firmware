@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：在通话中发送 DTMF 按键字符。
 // 名称：BTPhoneIMPL_PressDtmf
 // 地址：0x3dccc
 // 组件：libbluetoothmodule.so

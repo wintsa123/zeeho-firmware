@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_set_session。
+// 功能：从 stuffer 读取受限长度字段，调用 0x4f3664 转换并写回取值
 // 名称：FUN_004837d6
 // 地址：0x4837d6
 // 组件：libaws-cpp-sdk-core.so

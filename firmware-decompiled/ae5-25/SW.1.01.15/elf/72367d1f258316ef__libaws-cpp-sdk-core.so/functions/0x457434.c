@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_schedule_task_now 的调用。
+// 功能：异步销毁服务器监听器：停止接受连接并清理监听 socket
 // 名称：aws_server_bootstrap_destroy_socket_listener
 // 地址：0x457434
 // 组件：libaws-cpp-sdk-core.so

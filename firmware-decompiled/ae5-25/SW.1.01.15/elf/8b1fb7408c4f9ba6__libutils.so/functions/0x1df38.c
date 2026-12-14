@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 release_storage 的调用。
+// 功能：实现 finish_vector：处理相关业务逻辑；调用 android::VectorImpl::finish_vector、release_storage，读写参数对象字段，返回处理结果。
 // 名称：finish_vector
 // 地址：0x1df38
 // 组件：libutils.so

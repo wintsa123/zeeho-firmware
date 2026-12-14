@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、__vfs_setxattr 的调用。
+// 功能：无权限检查的 xattr 设置主体：对 security. 前缀清除 inode 的 I_DIRTY? 相关标志；调用 __vfs_setxattr 写入，成功后触发 fsnotify 事件并返回 0；不支持返回 -EOPNOTSUPP，坏 inode 返回 -EIO
 // 名称：__vfs_setxattr_noperm
 // 地址：0xc04a92c8
 // 组件：Linux

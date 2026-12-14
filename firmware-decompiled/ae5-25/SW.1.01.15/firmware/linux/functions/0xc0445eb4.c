@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getrawmonotonic64 的调用。
+// 功能：读取不受 NTP 调整的 CLOCK_MONOTONIC_RAW 并转换为 timespec
 // 名称：posix_get_monotonic_raw
 // 地址：0xc0445eb4
 // 组件：Linux

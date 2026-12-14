@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、strcmp 的调用。
+// 功能：C 字符串键相等回调：校验两个 C 字符串有效，用 strcmp 比较是否相等，返回比较结果（相等为真）。
 // 名称：aws_hash_callback_c_str_eq
 // 地址：0x567c0e
 // 组件：libaws-cpp-sdk-core.so

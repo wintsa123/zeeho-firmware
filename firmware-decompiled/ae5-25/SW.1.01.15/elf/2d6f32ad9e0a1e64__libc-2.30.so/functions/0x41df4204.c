@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 realloc、calloc 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 realloc、memset、malloc、calloc、coprocessor_movefromRt，使用字符串 "UTF-8"，并访问全局量 LAB_41df4636，按多分支选择处理路径。
 // 名称：FUN_41df4204
 // 地址：0x41df4204
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket_receive_timeout 的调用。
+// 功能：实现 usbmuxd_recv_timeout：执行同步、等待或加解锁操作；调用 socket_receive_timeout，根据条件分支处理，返回处理结果。
 // 名称：usbmuxd_recv_timeout
 // 地址：0x13260
 // 组件：libusbmuxd.so

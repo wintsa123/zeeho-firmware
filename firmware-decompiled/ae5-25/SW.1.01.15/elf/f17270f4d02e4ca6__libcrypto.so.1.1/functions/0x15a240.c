@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_get_version、BIO_printf 的调用。
+// 功能：实现 X509_print_ex：输出日志或调试信息；调用 X509_get_version、BIO_printf、ld、Unknown、X509_get0_tbs_sigalg，使用字符串 "%8sVersion: %ld (0x%lx) "，并访问全局量 LAB_0015a390，根据条件分支处理。
 // 名称：X509_print_ex
 // 地址：0x15a240
 // 组件：libcrypto.so.1.1

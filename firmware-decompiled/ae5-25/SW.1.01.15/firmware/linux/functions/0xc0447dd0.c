@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、ExclusiveAccess 的调用。
+// 功能：检查并触发到期的 POSIX CPU timers：采样线程组 CPU 时间、比较 expiry，到期则发送信号并重新武装
 // 名称：run_posix_cpu_timers
 // 地址：0xc0447dd0
 // 组件：Linux

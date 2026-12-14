@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回车机 TTS 文本载荷的 RTTI 类型信息。
 // 名称：type
 // 地址：0x50ea0
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、std::chrono::_V2::system_clock::now 的调用。
+// 功能：以带谓词的期限等待：在条件变量上阻塞到指定 steady_clock 时间点，返回谓词结果
 // 名称：wait_until<std::chrono::_V2::steady_clock,std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>>
 // 地址：0x31e61a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_GetTagName_abi_cxx11_、std::__cxx11::string::assign 的调用。
+// 功能：实现 GetTagName[abi:cxx11]：查询、读取或获取所需数据；调用 ECSDK_MARKUP::CMarkup::GetTagName_abi_cxx11_、x_GetTagName_abi_cxx11_、std::__cxx11::string::assign、TokenPos::FindName、FUN_00188f14，使用字符串 "#cdata-section"，并访问全局量 LAB_0018bb48，根据条件分支处理。
 // 名称：GetTagName[abi:cxx11]
 // 地址：0x18bae8
 // 组件：libECSDK.so

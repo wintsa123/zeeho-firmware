@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Delegate 请求回调销毁：把对象首字段当作 allocator，调用 Delete<DelegateCredentialsProviderCallbackArgs> 释放回调参数。
 // 名称：FUN_003ed95a
 // 地址：0x3ed95a
 // 组件：libaws-cpp-sdk-core.so

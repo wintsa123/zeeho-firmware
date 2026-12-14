@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_expand_gray_1_2_4_to_8 的调用。
+// 功能：实现 png_set_gray_to_rgb：设置、写入或发送数据；调用 FUN_4205d740、png_set_expand_gray_1_2_4_to_8，根据条件分支处理，读写参数对象字段。
 // 名称：png_set_gray_to_rgb
 // 地址：0x4205e328
 // 组件：libpng16.so.16.37.0

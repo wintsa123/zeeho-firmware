@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：返回请求的 AWS Authorization 头值字符串。
 // 名称：GetAwsAuthorization[abi:cxx11]
 // 地址：0x3a44d8
 // 组件：libaws-cpp-sdk-core.so

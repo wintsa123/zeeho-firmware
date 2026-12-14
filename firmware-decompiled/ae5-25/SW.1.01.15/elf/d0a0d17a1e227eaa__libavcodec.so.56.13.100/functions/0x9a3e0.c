@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_packet_free_side_data、av_buffer_unref 的调用。
+// 功能：实现 av_packet_unref：处理相关业务逻辑；调用 av_packet_free_side_data、av_buffer_unref、av_init_packet，读写参数对象字段。
 // 名称：av_packet_unref
 // 地址：0x9a3e0
 // 组件：libavcodec.so.56.13.100

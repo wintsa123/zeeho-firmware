@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtok、gcoOS_StrToFloat 的调用。
+// 功能：实现 gcoOS_HexStrToFloat：处理相关业务逻辑；调用 strtok、gcoOS_StrToFloat、gcoOS_HexStrToInt、VectorSignedFixedToFloat、pow，使用字符串 "x.p"，根据条件分支处理，读写参数对象字段。
 // 名称：gcoOS_HexStrToFloat
 // 地址：0x3629c
 // 组件：libGAL.so

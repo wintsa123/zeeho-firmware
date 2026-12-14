@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：线程表 emplace 模板：转发 thread::id 键和 std::thread 值，在哈希表中构造节点并返回迭代器与插入标志。
 // 名称：emplace<std::thread::id_const&,std::thread>
 // 地址：0x3b5742
 // 组件：libaws-cpp-sdk-core.so

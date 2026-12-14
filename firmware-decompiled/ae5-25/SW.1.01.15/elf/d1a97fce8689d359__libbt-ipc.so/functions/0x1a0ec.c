@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：实现 BTSrv_isDiscovering：检查条件或比较数据并返回判断结果；调用 pthread_mutex_lock、pthread_mutex_unlock、__stack_chk_fail，操作全局量 DAT_00048fc4、DAT_00048fe0，根据条件分支处理，读写参数对象字段。
 // 名称：BTSrv_isDiscovering
 // 地址：0x1a0ec
 // 组件：libbt-ipc.so

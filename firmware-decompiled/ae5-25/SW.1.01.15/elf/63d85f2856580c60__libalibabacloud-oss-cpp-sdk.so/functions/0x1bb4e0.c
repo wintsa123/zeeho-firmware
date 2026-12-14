@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001be9de、FUN_001bc782。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001be9de、FUN_001bc782、FUN_001bca5c、FUN_001bc97e、FUN_001bc598，使用字符串 "collectComments"。
 // 名称：FUN_001bb4e0
 // 地址：0x1bb4e0
 // 组件：libalibabacloud-oss-cpp-sdk.so

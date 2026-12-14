@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、entry 的调用。
+// 功能：实现 DNSServiceConstructFullName：处理相关业务逻辑；调用 strlen、entry、strncasecmp，使用字符串 "_tcp"，并访问全局量 LAB_000111c0，根据条件分支处理。
 // 名称：DNSServiceConstructFullName
 // 地址：0x110bc
 // 组件：libdns_sd.so.1

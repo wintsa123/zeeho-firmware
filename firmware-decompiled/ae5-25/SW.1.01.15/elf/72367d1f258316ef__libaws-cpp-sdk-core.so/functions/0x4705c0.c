@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_starts_with、aws_byte_cursor_advance 的调用。
+// 功能：从 PEM 文本游标提取并校验 BEGIN/END 头，返回头类型
 // 名称：s_extract_header_type_cur
 // 地址：0x4705c0
 // 组件：libaws-cpp-sdk-core.so

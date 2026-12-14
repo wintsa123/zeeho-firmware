@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strlen 的调用。
+// 功能：QRcode_encodeString8bitMQR 公共接口：按 strlen 取长度并走微 QR 分支编码。
 // 名称：QRcode_encodeString8bitMQR
 // 地址：0x41ea899a
 // 组件：libcomviews.so.1.0.0

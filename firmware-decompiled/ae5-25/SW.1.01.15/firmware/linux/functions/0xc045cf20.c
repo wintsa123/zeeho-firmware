@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：CPU/内存热插拔工作函数：加锁刷新各 cpuset 的 cpus_allowed/mems_allowed，遍历层级重建调度域并更新任务掩码，处理热插拔序列与等待。
 // 名称：cpuset_hotplug_workfn
 // 地址：0xc045cf20
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：dbs 延迟工作回调：取 policy 与 governor 数据，加锁调用 governor 的 dbs_timer 回调，重设下次采样时间并调度下次工作。
 // 名称：dbs_work_handler
 // 地址：0xc05f35b8
 // 组件：Linux

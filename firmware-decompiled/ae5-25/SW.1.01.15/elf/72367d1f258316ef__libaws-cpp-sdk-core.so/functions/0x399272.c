@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、std::__cxx11::string::string 的调用。
+// 功能：若请求已有同名头，则取出旧值追加分隔与给定值后覆盖设置；否则直接设置该头。
 // 名称：AppendHeaderValueToRequest
 // 地址：0x399272
 // 组件：libaws-cpp-sdk-core.so

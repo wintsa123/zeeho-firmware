@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：QBasicAtomicOps<4>::ref<int>：以独占加载/存储循环对 4 字节原子整数加 1，返回新值是否非零。
 // 名称：ref<int>
 // 地址：0x64a78
 // 组件：libsetupviews.so.1.0.0

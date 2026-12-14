@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 128 位 UUID 发现服务的特征：取服务起止句柄后转调 handle_range 版本。
 // 名称：gatt_client_discover_characteristics_for_service_by_uuid128
 // 地址：0x743c0
 // 组件：libbt-ipc.so

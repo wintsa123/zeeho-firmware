@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：AmbientLight::slot_setItem3_updata：解析 _tStrInfo_SetIt3 多字节字段刷新六行状态——DAT_0019ef45 行取 param_5>>24、DAT_0019ef52 行取 param_6&0xff、DAT_0019ef5f 行取 param_3&0xff、"ECO" 行取 (param_6>>8)&0xff、"STREET" 行取 param_6>>24、"SPORT" 行取 (param_6>>16)&0xff，最后 UpdateSelectRow。
 // 名称：slot_setItem3_updata
 // 地址：0x13a048
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、shared_ptr 的调用。
+// 功能：实现 Body：处理相关业务逻辑；调用 AlibabaCloud::OSS::OssRequest::Body、std::__cxx11::string::empty、std::make_shared<std::__cxx11::stringstream>、shared_ptr、std::__cxx11::string::~string，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Body
 // 地址：0x19da1a
 // 组件：libalibabacloud-oss-cpp-sdk.so

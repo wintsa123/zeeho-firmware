@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 widget、QWidget::palette 的调用。
+// 功能：实现 backgroundColor：处理相关业务逻辑；调用 QAccessibleWidget::backgroundColor、widget、QWidget::palette、QWidget::backgroundRole、QPalette::brush，读写参数对象字段，返回处理结果。
 // 名称：backgroundColor
 // 地址：0x41922bc0
 // 组件：libQt5Widgets.so.5.3.2

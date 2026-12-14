@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 cVar1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d10ba6、FUN_ram_02d84d64、FUN_ram_02d84dda，操作全局量 LAB_ram_02d91c30、LAB_ram_02d91c4c，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_ram_02d91bec
 // 地址：0x2d91bec
 // 组件：eCos

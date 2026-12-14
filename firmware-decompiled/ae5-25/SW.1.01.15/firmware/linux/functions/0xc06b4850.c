@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、icmpv6_param_prob 的调用。
+// 功能：IPv6分片接收与重组主流程：解析Fragment头并校验偏移长度，按源目的地址与ID查找或创建分片队列，inet_frag_queue_insert插入分片，重组完成经inet_frag_reasm_prepare/finish交付上层，处理重叠与首片缺失并回ICMP参数问题。
 // 名称：ipv6_frag_rcv
 // 地址：0xc06b4850
 // 组件：Linux

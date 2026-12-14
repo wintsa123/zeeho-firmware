@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DialogConnect slot_headset_acceptcall 中可见请求重绘，间接调用目标待核。
+// 功能：DialogConnect::slot_headset_acceptcall：this+0x44==1 时调用 AcceptCall 接听，把状态置 3、通话计时文本 this+0x70 重置为 "00:00"，调用虚函数 +0x114 关闭/返回页面，刷新界面并停止菜单定时器。
 // 名称：slot_headset_acceptcall
 // 地址：0x136288
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strcspn 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、strcspn，使用字符串 "\x01\x02\x03\x04\x05\x06\a\b\t \v\f\r\x0e\x0f…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_001b2a8c
 // 地址：0x1b2a8c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socketpair、fcntl 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 socketpair、puts、fcntl、malloc、FUN_000129d0，使用字符串 "cannot create service socket pair"，并访问全局量 LAB_0001a324_1，根据条件分支处理。
 // 名称：FUN_0001aba8
 // 地址：0x1aba8
 // 组件：adbd

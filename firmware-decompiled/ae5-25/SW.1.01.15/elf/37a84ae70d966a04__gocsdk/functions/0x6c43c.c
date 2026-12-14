@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new、free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0007fd48、thunk_FUN_000822e8、FUN_0007fd74、operator_new、FUN_0006c3f0，根据条件分支处理，返回处理结果。
 // 名称：FUN_0006c43c
 // 地址：0x6c43c
 // 组件：gocsdk

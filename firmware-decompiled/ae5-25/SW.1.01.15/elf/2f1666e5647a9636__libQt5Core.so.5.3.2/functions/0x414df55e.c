@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWaitCondition::wait、VectorShiftRight 的调用。
+// 功能：实现 tryAcquire：查询、读取或获取所需数据；调用 QSemaphore::tryAcquire、FUN_414de02c、QWaitCondition::wait、VectorShiftRight、QElapsedTimer::start，操作全局量 LAB_414df5f4，根据条件分支处理，包含循环遍历。
 // 名称：tryAcquire
 // 地址：0x414df55e
 // 组件：libQt5Core.so.5.3.2

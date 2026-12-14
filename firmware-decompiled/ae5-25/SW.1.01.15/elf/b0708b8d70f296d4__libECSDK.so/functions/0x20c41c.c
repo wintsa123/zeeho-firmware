@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DSO_new_method、ERR_put_error 的调用。
+// 功能：实现 DSO_load：查询、读取或获取所需数据；调用 DSO_new_method、ERR_put_error、DSO_ctrl、DSO_set_filename、DSO_free，使用字符串 "dso_lib.c"，并访问全局量 LAB_0020c444，根据条件分支处理。
 // 名称：DSO_load
 // 地址：0x20c41c
 // 组件：libECSDK.so

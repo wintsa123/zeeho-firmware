@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_ldivmod 的调用。
+// 功能：实现 elapsed：处理相关业务逻辑；调用 QElapsedTimer::elapsed、FUN_41518184、__aeabi_ldivmod，返回处理结果。
 // 名称：elapsed
 // 地址：0x415182b8
 // 组件：libQt5Core.so.5.3.2

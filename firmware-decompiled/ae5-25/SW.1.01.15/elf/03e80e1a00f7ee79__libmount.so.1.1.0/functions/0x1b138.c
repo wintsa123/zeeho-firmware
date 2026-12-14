@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、mnt_fs_get_source 的调用。
+// 功能：实现 mnt_fs_print_debug：输出日志或调试信息；调用 fwrite、mnt_fs_get_source、fprintf、mnt_fs_get_target、mnt_fs_get_fstype，使用字符串 "------ fs: "，根据条件分支处理，返回处理结果。
 // 名称：mnt_fs_print_debug
 // 地址：0x1b138
 // 组件：libmount.so.1.1.0

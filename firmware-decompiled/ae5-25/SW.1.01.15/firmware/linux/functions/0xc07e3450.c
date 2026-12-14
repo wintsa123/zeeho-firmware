@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memparse、printk 的调用。
+// 功能：解析 log_buf_len= 启动参数：用 memparse 读取长度，限制不超过 0x80000000 并向上取整为 2 的幂，写入 log_buf_len 全局量（小于当前缓冲则保持原值）。
 // 名称：log_buf_len_setup
 // 地址：0xc07e3450
 // 组件：Linux

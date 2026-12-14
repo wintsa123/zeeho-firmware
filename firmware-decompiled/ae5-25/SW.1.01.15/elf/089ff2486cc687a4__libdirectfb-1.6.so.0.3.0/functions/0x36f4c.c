@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFBError、exit 的调用。
+// 功能：实现 DirectFBErrorFatal：处理异常、断言或终止执行流程；调用 DirectFBError、exit。
 // 名称：DirectFBErrorFatal
 // 地址：0x36f4c
 // 组件：libdirectfb-1.6.so.0.3.0

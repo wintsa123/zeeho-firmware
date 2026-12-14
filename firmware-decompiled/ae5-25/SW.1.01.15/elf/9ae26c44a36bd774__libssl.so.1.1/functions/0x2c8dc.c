@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_new、EVP_PKEY_set1_DH 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_new、EVP_PKEY_set1_DH、EVP_PKEY_free，根据条件分支处理，返回处理结果。
 // 名称：FUN_0002c8dc
 // 地址：0x2c8dc
 // 组件：libssl.so.1.1

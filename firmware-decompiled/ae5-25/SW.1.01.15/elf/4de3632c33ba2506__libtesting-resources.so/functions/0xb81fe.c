@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 testing::internal::ParseGoogleTestFlagsOnlyImpl。
+// 功能：解析 "--name=value" 形式字符串标志并写入目标 std::string，成功时返回 true。
 // 名称：FUN_000b81fe
 // 地址：0xb81fe
 // 组件：libtesting-resources.so

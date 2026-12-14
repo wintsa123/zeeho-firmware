@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、capable 的调用。
+// 功能：处理串口 ioctl：TIOCGSERIAL/TIOCSSERIAL、TIOCMIWAIT、TIOCGICOUNT 等，拷贝 serial_struct、配置端口、关闭/重启并读写 modem 计数。
 // 名称：uart_ioctl
 // 地址：0xc05666f8
 // 组件：Linux

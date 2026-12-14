@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlMutexLock、xmlMutexUnlock 的调用。
+// 功能：实现 xmlThrDefDefaultBufferSize：检查条件或比较数据并返回判断结果；调用 xmlMutexLock、xmlMutexUnlock，操作全局量 DAT_000f7ac8、DAT_000f65d4，返回处理结果。
 // 名称：xmlThrDefDefaultBufferSize
 // 地址：0x7ef5c
 // 组件：libxml2.so.2.9.4

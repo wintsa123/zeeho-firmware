@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtGattServiceChangedIndicationSend 的调用。
+// 功能：实现 CsrBtGattConnInstSendServiceChanged：设置、写入或发送数据；调用 block、CsrBtGattServiceChangedIndicationSend，操作全局量 LAB_002e4c66，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtGattConnInstSendServiceChanged
 // 地址：0x2e4c08
 // 组件：libGbtsTask.so

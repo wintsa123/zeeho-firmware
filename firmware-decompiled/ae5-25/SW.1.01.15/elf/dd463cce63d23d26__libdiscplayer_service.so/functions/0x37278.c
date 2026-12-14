@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 DI_Open：初始化、分配或创建对象并建立所需关联；调用 spdiscplayer::DiscPlayer::DI_Open，操作全局量 LAB_00029a1c，返回处理结果。
 // 名称：DI_Open
 // 地址：0x37278
 // 组件：libdiscplayer_service.so

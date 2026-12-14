@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、__dev_get_by_index 的调用。
+// 功能：处理 RTM_GETADDRLABEL 单条查询：解析前缀属性、查找规则并构造响应单播返回。
 // 名称：ip6addrlbl_get
 // 地址：0xc06a35e8
 // 组件：Linux

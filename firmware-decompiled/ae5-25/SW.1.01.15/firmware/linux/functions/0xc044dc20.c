@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、disableIRQinterrupts 的调用。
+// 功能：获取 alarmtimer 时钟当前时间：关中断读取 hrtimer 到期时间或当前时间，转换为 timespec 返回。
 // 名称：alarm_clock_get
 // 地址：0xc044dc20
 // 组件：Linux

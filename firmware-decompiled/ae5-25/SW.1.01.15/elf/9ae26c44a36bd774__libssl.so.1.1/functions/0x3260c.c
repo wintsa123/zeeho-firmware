@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_CTX_use_PrivateKey_file、SSL_use_PrivateKey_file 的调用。
+// 功能：实现 SSL_CONF_CTX_finish：处理相关业务逻辑；调用 SSL_CTX_use_PrivateKey_file、SSL_use_PrivateKey_file、SSL_set0_CA_list、SSL_CTX_set0_CA_list、OPENSSL_sk_pop_free，操作全局量 LAB_0003261e、LAB_00032716，根据条件分支处理，返回处理结果。
 // 名称：SSL_CONF_CTX_finish
 // 地址：0x3260c
 // 组件：libssl.so.1.1

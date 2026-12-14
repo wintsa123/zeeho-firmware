@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：按列表键移除并销毁一个 devinfo 列表：从全局链表摘除，逐条释放其 vendor/model 条目，再释放列表结构。
 // 名称：scsi_dev_info_remove_list
 // 地址：0xc059e454
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_doall_arg 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_LH_doall_arg，操作全局量 LAB_000fe9e0_1，根据条件分支处理。
 // 名称：FUN_000fed18
 // 地址：0xfed18
 // 组件：libcrypto.so.1.1

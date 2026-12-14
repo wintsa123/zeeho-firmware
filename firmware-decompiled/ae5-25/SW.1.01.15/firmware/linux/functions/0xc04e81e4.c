@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的添加路径（fuse_ctl_add_dentry），调用 software_udf、d_alloc_name、new_inode。
+// 功能：在 fuse 控制文件系统创建目录项：分配 dentry 与 inode，设置 mode、inode 号、uid/gid、时间戳、size、nlink 与私有连接数据，注册到父目录并返回结果。
 // 名称：fuse_ctl_add_dentry
 // 地址：0xc04e81e4
 // 组件：Linux

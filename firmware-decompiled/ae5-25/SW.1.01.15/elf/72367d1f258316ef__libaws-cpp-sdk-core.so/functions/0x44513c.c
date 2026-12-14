@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_hpack_resize_dynamic_table 的调用。
+// 功能：编码整个 HPACK 头块：动态表尺寸有更新时先写入最小与最终表尺寸更新指令并调整动态表，随后遍历 HTTP 头集合逐个调用头编码器，失败返回 -1
 // 名称：aws_hpack_encode_header_block
 // 地址：0x44513c
 // 组件：libaws-cpp-sdk-core.so

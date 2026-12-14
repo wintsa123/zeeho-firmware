@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_get0、ERR_GOST_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_ALGOR_get0、ERR_GOST_error、OBJ_obj2nid、d2i_GOST_KEY_PARAMS、GOST_KEY_PARAMS_free，使用字符串 "gost_ameth.c"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00019480
 // 地址：0x19480
 // 组件：libgost.so

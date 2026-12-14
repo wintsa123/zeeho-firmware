@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_stainfo、_rtw_memcmp 的调用。
+// 功能：实现 mgt_dispatcher：处理相关业务逻辑；调用 rtw_get_stainfo、_rtw_memcmp、printk、FUN_0002b586，使用字符串 "%s%sRTW: Drop duplicate management frame with…"，并访问全局量 LAB_0002e1b4，根据条件分支处理。
 // 名称：mgt_dispatcher
 // 地址：0x2e09c
 // 组件：8821cs.ko

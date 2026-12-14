@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、std::__throw_logic_error 的调用。
+// 功能：OurReader::getStructuredErrors：遍历内部错误 deque，把每条 ErrorInfo 的起止偏移与错误消息组装成 StructuredError 追加到输出 vector。
 // 名称：getStructuredErrors
 // 地址：0x6f124
 // 组件：libECSDKFramework.so

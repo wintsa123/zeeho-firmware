@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reallocData、memmove 的调用。
+// 功能：实现 prepend：处理相关业务逻辑；调用 QByteArray::prepend、FUN_414e5162、FUN_414e5148、reallocData、memmove，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：prepend
 // 地址：0x414e3aaa
 // 组件：libQt5Core.so.5.3.2

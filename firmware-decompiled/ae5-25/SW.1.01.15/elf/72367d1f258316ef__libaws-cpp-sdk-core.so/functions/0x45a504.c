@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：获取 future 结果缓冲区的地址
 // 名称：aws_future_impl_get_result_address
 // 地址：0x45a504
 // 组件：libaws-cpp-sdk-core.so

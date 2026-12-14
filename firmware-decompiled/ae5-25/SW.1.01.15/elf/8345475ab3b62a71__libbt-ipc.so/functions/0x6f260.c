@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：发送 GOEP/OBEX 原始数据包：为连接预留 RFCOMM 缓冲（或使用 L2CAP），写入 OBEX 头长度与载荷后经对应底层发送。
 // 名称：goep_client_packet_send
 // 地址：0x6f260
 // 组件：libbt-ipc.so

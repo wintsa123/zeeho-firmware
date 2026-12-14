@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断 compaction 是否需要重启：检查失败计数与 defer_shift 达到重启条件。
 // 名称：compaction_restarting
 // 地址：0xc0477988
 // 组件：Linux

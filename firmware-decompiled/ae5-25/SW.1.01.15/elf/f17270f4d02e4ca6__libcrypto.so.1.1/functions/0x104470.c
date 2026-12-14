@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_get_cipher_data、EVP_CIPHER_CTX_key_length 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_CIPHER_CTX_get_cipher_data、EVP_CIPHER_CTX_key_length、FUN_00062620、FUN_00062400、AES_set_decrypt_key，操作全局量 DAT_001dc920、LAB_000626e0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00104470
 // 地址：0x104470
 // 组件：libcrypto.so.1.1

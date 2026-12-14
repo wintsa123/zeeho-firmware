@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 101 · 未确认 11 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 101 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
-建议从 0x12498 → 0x125b0 → 0x125c4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x12658 → 0x12b1c → 0x133ec 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -74,13 +74,13 @@
 | [0x12498](0x12498.c) | `video::ClientDecoder::~ClientDecoder` | 析构 ClientDecoder 对象。 | 已注释 | — |
 | [0x125b0](0x125b0.c) | `video::ClientDecoder::~ClientDecoder` | 析构 ClientDecoder 对象。 | 已注释 | — |
 | [0x125c4](0x125c4.c) | `video::ClientDecoder::getVersion` | ClientDecoder：读取 Version。 | 已注释 | — |
-| [0x12658](0x12658.c) | `video::ClientDecoder::configFrameBuffer` | 功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、LogPrint 的调用。 | 待确认 | — |
+| [0x12658](0x12658.c) | `video::ClientDecoder::configFrameBuffer` | 实现 configFrameBuffer：处理相关业务逻辑；调用 video::ClientDecoder::configFrameBuffer、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt，使用字符串 "&lt;4&gt;\[xxxxxxxxxx\]\[%s %s %s %d\] BUG:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x126f4](0x126f4.c) | `video::ClientDecoder::clearOutFrame` | ClientDecoder：清除 OutFrame。 | 已注释 | — |
 | [0x12790](0x12790.c) | `video::ClientDecoder::clearDecFrame` | ClientDecoder：清除 DecFrame。 | 已注释 | — |
 | [0x12824](0x12824.c) | `video::ClientDecoder::setEndOfStream` | ClientDecoder：设置 EndOfStream。 | 已注释 | — |
 | [0x128c4](0x128c4.c) | `video::ClientDecoder::getInputBuffer` | ClientDecoder：读取 InputBuffer。 | 已注释 | — |
 | [0x12a60](0x12a60.c) | `video::ClientDecoder::getInitialInfo` | ClientDecoder：读取 InitialInfo。 | 已注释 | — |
-| [0x12b1c](0x12b1c.c) | `video::ClientDecoder::decodeFrame` | 功能未能确认；可见对 XOSAL::RemoteCall::allocParameter、LogPrint 的调用。 | 待确认 | — |
+| [0x12b1c](0x12b1c.c) | `video::ClientDecoder::decodeFrame` | 实现 decodeFrame：解析输入并执行相应处理流程；调用 video::ClientDecoder::decodeFrame、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt，使用字符串 "&lt;4&gt;\[xxxxxxxxxx\]\[%s %s %s %d\] BUG:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x12bd8](0x12bd8.c) | `video::ClientDecoder::ClientDecoder` | 构造 ClientDecoder 对象。 | 已注释 | — |
 | [0x12c6c](0x12c6c.c) | `video::ClientDecoder::initCheck` | ClientDecoder：初始化 Check。 | 已注释 | — |
 | [0x12cbc](0x12cbc.c) | `video::ClientRender::~ClientRender` | 析构 ClientRender 对象。 | 已注释 | — |
@@ -91,10 +91,10 @@
 | [0x130a4](0x130a4.c) | `video::ClientRender::getDispFbNum` | ClientRender：读取 DispFbNum。 | 已注释 | — |
 | [0x13224](0x13224.c) | `video::ClientRender::setHue` | ClientRender：设置 Hue。 | 已注释 | — |
 | [0x13308](0x13308.c) | `video::ClientRender::getHue` | ClientRender：读取 Hue。 | 已注释 | — |
-| [0x133ec](0x133ec.c) | `video::ClientRender::putFrame` | 功能未能确认；可见对 LogPrint、exit 的调用。 | 待确认 | — |
+| [0x133ec](0x133ec.c) | `video::ClientRender::putFrame` | 实现 putFrame：设置、写入或发送数据；调用 video::ClientRender::putFrame、LogPrint、exit、XOSAL::Mutex::lock、XOSAL::Mutex::unlock，使用字符串 "&lt;4&gt;\[video\]\[%s %s %s %d\] BUG:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1350c](0x1350c.c) | `video::ClientRender::getFrame` | ClientRender：读取 Frame。 | 已注释 | — |
 | [0x1362c](0x1362c.c) | `video::ClientRender::getDispFbAnchor` | ClientRender：读取 DispFbAnchor。 | 已注释 | — |
-| [0x13778](0x13778.c) | `video::ClientRender::anchor2VirtAddr` | 功能未能确认；可见对 open64、LogPrint 的调用。 | 待确认 | — |
+| [0x13778](0x13778.c) | `video::ClientRender::anchor2VirtAddr` | 实现 anchor2VirtAddr：处理相关业务逻辑；调用 video::ClientRender::anchor2VirtAddr、open64、LogPrint、getpagesize、mmap64，使用字符串 "/dev/mem"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x138dc](0x138dc.c) | `video::ClientRender::setBrightness` | ClientRender：设置 亮度。 | 已注释 | — |
 | [0x139c0](0x139c0.c) | `video::ClientRender::setContrast` | ClientRender：设置 Contrast。 | 已注释 | — |
 | [0x13aa4](0x13aa4.c) | `video::ClientRender::setSaturation` | ClientRender：设置 Saturation。 | 已注释 | — |
@@ -106,14 +106,14 @@
 | [0x13f20](0x13f20.c) | `video::ClientUiRender::~ClientUiRender` | 析构 ClientUiRender 对象。 | 已注释 | — |
 | [0x13f64](0x13f64.c) | `video::ClientUiRender::~ClientUiRender` | 析构 ClientUiRender 对象。 | 已注释 | — |
 | [0x13f78](0x13f78.c) | `video::ClientUiRender::getFrameShareBuffer` | ClientUiRender：读取 FrameShareBuffer。 | 已注释 | — |
-| [0x14160](0x14160.c) | `video::ClientUiRender::control` | 功能未能确认；可见对 XOSAL::Mutex::lock、XOSAL::RemoteCall::allocParameter 的调用。 | 待确认 | — |
+| [0x14160](0x14160.c) | `video::ClientUiRender::control` | 实现 control：处理相关业务逻辑；调用 video::ClientUiRender::control、XOSAL::Mutex::lock、XOSAL::RemoteCall::allocParameter、LogPrint、exit，使用字符串 "&lt;4&gt;\[video\]\[%s %s %s %d\] BUG:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1427c](0x1427c.c) | `video::ClientUiRender::writeFrame` | ClientUiRender：写入 Frame。 | 已注释 | — |
 | [0x1440c](0x1440c.c) | `video::ClientUiRender::ClientUiRender` | 构造 ClientUiRender 对象。 | 已注释 | — |
 | [0x14510](0x14510.c) | `video::ClientUiRender::initCheck` | ClientUiRender：初始化 Check。 | 已注释 | — |
-| [0x14514](0x14514.c) | `video::SPVideoDecoder::create` | 功能未能确认；可见对 LogPrint、ClientDecoder::ClientDecoder 的调用。 | 待确认 | — |
-| [0x14610](0x14610.c) | `video::SPVideoDecoder::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001464c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x14688](0x14688.c) | `video::SPVideoRender::create` | 功能未能确认；可见对 LogPrint、ClientRender::ClientRender 的调用。 | 待确认 | — |
-| [0x1478c](0x1478c.c) | `video::SPVideoRender::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000147c8） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x14804](0x14804.c) | `video::SPVideoUiRender::create` | 功能未能确认；可见对 LogPrint、ClientUiRender::ClientUiRender 的调用。 | 待确认 | — |
-| [0x1491c](0x1491c.c) | `video::SPVideoUiRender::destroy` | 功能未能确认；可见对 LogPrint 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00014958） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x14514](0x14514.c) | `video::SPVideoDecoder::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 video::SPVideoDecoder::create、LogPrint、name、type、operator\_new，使用字符串 "&lt;3&gt;\[-ldecoder\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x14610](0x14610.c) | `video::SPVideoDecoder::destroy` | 实现 destroy：清理、释放相关资源或注销对象；调用 video::SPVideoDecoder::destroy、LogPrint，使用字符串 "&lt;1&gt;\[-ldecoder\]\[%s %s %s %d\] INF:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001464c） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x14688](0x14688.c) | `video::SPVideoRender::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 video::SPVideoRender::create、LogPrint、name、id、mode，使用字符串 "&lt;3&gt;\[-lvideo\]\[%s %s %s %d\] ERR:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1478c](0x1478c.c) | `video::SPVideoRender::destroy` | 实现 destroy：清理、释放相关资源或注销对象；调用 video::SPVideoRender::destroy、LogPrint，使用字符串 "&lt;1&gt;\[-lvideo\]\[%s %s %s %d\] INF:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000147c8） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x14804](0x14804.c) | `video::SPVideoUiRender::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 video::SPVideoUiRender::create、LogPrint、name、operator\_new、ClientUiRender::ClientUiRender，使用字符串 "&lt;2&gt;\[-lvideo\]\[%s %s %s %d\] WRN:"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1491c](0x1491c.c) | `video::SPVideoUiRender::destroy` | 实现 destroy：清理、释放相关资源或注销对象；调用 video::SPVideoUiRender::destroy、LogPrint，使用字符串 "&lt;1&gt;\[-lvideo\]\[%s %s %s %d\] INF:"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00014958） .text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
 | [0x14994](0x14994.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

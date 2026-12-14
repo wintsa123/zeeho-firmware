@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的加锁路径（usb_lock_device_for_reset），调用 mutex_trylock。
+// 功能：为复位操作锁定 USB 设备：尝试获取设备锁与状态锁，必要时等待并重试，返回锁定结果。
 // 名称：usb_lock_device_for_reset
 // 地址：0xc05b9034
 // 组件：Linux

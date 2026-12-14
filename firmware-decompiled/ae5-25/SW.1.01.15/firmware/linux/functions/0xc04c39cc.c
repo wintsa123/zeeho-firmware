@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_get_link：proc inode 的 get_link 实现；原子递增 pde 引用后把 delayed_call 清理函数设为 proc_put_link、参数设为 pde，返回 pde+0x3c 保存的符号链接目标指针。
 // 名称：proc_get_link
 // 地址：0xc04c39cc
 // 组件：Linux

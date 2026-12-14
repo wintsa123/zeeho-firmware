@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的传输路径（__i2c_transfer），调用 i2c_quirk_error。
+// 功能：I2C 传输内部实现：依据适配器 quirk 限制校验每条消息长度与消息数量，发现越界调用 i2c_quirk_error 报告，校验通过后经算法回调执行 master_xfer。
 // 名称：__i2c_transfer
 // 地址：0xc05ec0dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 usb_device_id 的 match_flags 匹配设备描述符字段：idVendor/idProduct、bcdDevice 上下限、bDeviceClass/SubClass/Protocol。
 // 名称：usb_match_device
 // 地址：0xc05c3fd0
 // 组件：Linux

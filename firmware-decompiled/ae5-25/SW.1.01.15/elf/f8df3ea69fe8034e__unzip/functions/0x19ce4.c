@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00018e4c、FUN_00018c68、free、malloc、sprintf，使用字符串 "--- Press `Q\' to quit, or any other key to c…"，并访问全局量 DAT_000d18e4，按多分支选择处理路径。
 // 名称：FUN_00019ce4
 // 地址：0x19ce4
 // 组件：unzip

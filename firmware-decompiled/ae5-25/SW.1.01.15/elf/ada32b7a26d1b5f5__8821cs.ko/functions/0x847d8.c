@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cfg80211_alloc_event_skb、match_mstat_sniff_rules 的调用。
+// 功能：实现 dbg_rtw_cfg80211_vendor_event_alloc：初始化、分配或创建对象并建立所需关联；调用 __cfg80211_alloc_event_skb、match_mstat_sniff_rules、printk、s、rtw_mstat_update，使用字符串 "%s%sRTW: DBG_MEM_ALLOC %s:%d %s(%d), skb:%p, …"，并访问全局量 LAB_00084812，根据条件分支处理。
 // 名称：dbg_rtw_cfg80211_vendor_event_alloc
 // 地址：0x847d8
 // 组件：8821cs.ko

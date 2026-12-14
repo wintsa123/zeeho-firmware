@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_mark_head_lost 的调用。
+// 功能：根据 SACK 与丢包信息更新 loss 状态板：对已丢失的 skb 标记 lost 并触发重传统计更新。
 // 名称：tcp_update_scoreboard
 // 地址：0xc06611b0
 // 组件：Linux

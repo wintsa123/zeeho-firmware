@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_sta_info_get_by_idx、__local_bh_enable_ip 的调用。
+// 功能：实现 cfg80211_rtw_dump_station：输出日志或调试信息；调用 rtw_sta_info_get_by_idx、__local_bh_enable_ip、_rtw_memcpy、_rtw_get_passing_time_ms，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_rtw_dump_station
 // 地址：0x80a3a
 // 组件：8733bs.ko

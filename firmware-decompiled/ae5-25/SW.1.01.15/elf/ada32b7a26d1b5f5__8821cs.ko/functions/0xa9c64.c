@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_get_assoc_if_num、rtw_get_center_ch 的调用。
+// 功能：实现 halbtcoutsrc_getwifilinkinfo：处理相关业务逻辑；调用 rtw_mi_get_assoc_if_num、rtw_get_center_ch、rtw_linked_check、printk，使用字符串 "%s%sRTW: ERROR %s do not support n_assoc_ifac…"，根据条件分支处理，包含循环遍历。
 // 名称：halbtcoutsrc_getwifilinkinfo
 // 地址：0xa9c64
 // 组件：8821cs.ko

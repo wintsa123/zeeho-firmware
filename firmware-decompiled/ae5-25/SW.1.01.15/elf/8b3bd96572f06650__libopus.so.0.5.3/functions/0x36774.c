@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、SBORROW4 的调用。
+// 功能：实现 celt_pitch_xcorr_edsp：处理相关业务逻辑；调用 SCARRY4、SBORROW4、FUN_00036684，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：celt_pitch_xcorr_edsp
 // 地址：0x36774
 // 组件：libopus.so.0.5.3

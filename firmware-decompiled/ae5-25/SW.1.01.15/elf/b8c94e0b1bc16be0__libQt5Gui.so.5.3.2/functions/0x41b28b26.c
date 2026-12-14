@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 metaInformation：处理相关业务逻辑；调用 QTextDocument::metaInformation、FUN_41ad6a76，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：metaInformation
 // 地址：0x41b28b26
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<EntranceInfo_t>::node_copy：把源节点区间内每个 EntranceInfo_t 指针所指对象深拷贝为新的 0x10 字节实例，复制其三个 QString 引用并分别 ref，再复制最后一个整型字段，并写入目标节点。
 // 名称：node_copy
 // 地址：0x4212e01a
 // 组件：libsysset.so.1.0.0

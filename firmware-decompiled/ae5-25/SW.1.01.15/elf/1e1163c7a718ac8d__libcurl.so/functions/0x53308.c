@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_CTX_set_default_passwd_cb_userdata、SSL_CTX_set_default_passwd_cb 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000529d8、SSL_CTX_set_default_passwd_cb_userdata、SSL_CTX_set_default_passwd_cb、FUN_00020dc4、curl_strnequal，使用字符串 "crypto engine not set, can\'t load certificat…"，并访问全局量 LAB_000529ac_1，根据条件分支处理。
 // 名称：FUN_00053308
 // 地址：0x53308
 // 组件：libcurl.so

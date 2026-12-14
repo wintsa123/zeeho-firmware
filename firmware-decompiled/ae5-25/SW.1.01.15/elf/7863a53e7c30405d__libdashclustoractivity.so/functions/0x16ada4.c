@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InitConfigList、detach_helper 的调用。
+// 功能：初始化顶部栏：调用 InitConfigList 后立即遍历 +0x24 回调列表执行全部刷新函数。
 // 名称：Init
 // 地址：0x16ada4
 // 组件：libdashclustoractivity.so

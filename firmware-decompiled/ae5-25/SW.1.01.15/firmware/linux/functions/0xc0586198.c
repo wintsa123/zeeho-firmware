@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、mutex_lock 的调用。
+// 功能：注册类接口：把接口挂入 class 的接口链表，并对该 class 的下属设备逐个调用 add_dev 回调。
 // 名称：class_interface_register
 // 地址：0xc0586198
 // 组件：Linux

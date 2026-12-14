@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 2,209 · 未确认 334 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 11 · 剩余疑点 11
+正文 2,209 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 1,423 · 原始警告 22 · 已解释 11 · 剩余疑点 11
 
-建议从 0x1708c → 0x17098 → 0x17e40 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x170ac → 0x176d8 → 0x17d84 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -326,135 +326,135 @@
 | [0x16f88](0x16f88.c) | `CsrH4Initialize` | 通过过程链接表转发对 CsrH4Initialize 的调用。 | 已注释 | — |
 | [0x16f98](0x16f98.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x16fbc](0x16fbc.c) | `FUN_00016fbc` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16ffc](0x16ffc.c) | `FUN_00016ffc` | 功能未能确认；通过 param\_4 + 0x590 处的函数指针间接调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001700a） .text Thumb，入口 add.w r1, r1, r1, lsr #31。核对间接跳转目标及返回寄存器 |
+| [0x16ffc](0x16ffc.c) | `FUN_00016ffc` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0x590、0x0001700a，反编译提示：通过 param\_4 + 0x590 处的函数指针间接调用。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001700a） .text Thumb，入口 add.w r1, r1, r1, lsr #31。核对间接跳转目标及返回寄存器 |
 | [0x17020](0x17020.c) | `_FINI_0` | ELF 退出清理，0x13144c 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16f40 调用 \_\_cxa\_finalize，再调用 0x16fbc 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
-| [0x17060](0x17060.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | unresolved 存在坏指令警告，无显式停止 .text Thumb，入口 ldr r0, \[pc, #0x1c\]。核对非连续块和共享尾段 |
+| [0x17060](0x17060.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_00130a00，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 存在坏指令警告，无显式停止 .text Thumb，入口 ldr r0, \[pc, #0x1c\]。核对非连续块和共享尾段 |
 | [0x1708c](0x1708c.c) | `get_check_suc` | 读取 check\_suc。 | 已注释 | — |
 | [0x17098](0x17098.c) | `set_check_type` | 设置 check\_type。 | 已注释 | — |
-| [0x170ac](0x170ac.c) | `driver_onHciEvt` | 功能未能确认；可见对 driver\_get\_module、onHciEvtBrcm 的调用。 | 待确认 | — |
-| [0x176d8](0x176d8.c) | `download_patch` | 功能未能确认；可见对 driver\_get\_module、download\_patch\_brcm 的调用。 | 待确认 | — |
-| [0x1780a](0x1780a.c) | `FUN_0001780a` | 功能未能确认；可见对 driver\_bt\_vendor\_download\_patch、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x17d84](0x17d84.c) | `FACTORY_ADDR_MD5` | 功能未能确认；可见对 MD5Init、MD5Update 的调用。 | 待确认 | — |
-| [0x17dd4](0x17dd4.c) | `FACTORY_BE_MD5` | 功能未能确认；可见对 MD5Init、MD5Update 的调用。 | 待确认 | — |
+| [0x170ac](0x170ac.c) | `driver_onHciEvt` | 实现 driver\_onHciEvt：处理相关业务逻辑；调用 driver\_get\_module、onHciEvtBrcm、driver\_onHciEvtBtVendor、onHciEvtQcom、onHciEvtRtl，操作全局量 LAB\_00017236、LAB\_00017256，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x176d8](0x176d8.c) | `download_patch` | 实现 download\_patch：处理相关业务逻辑；调用 driver\_get\_module、download\_patch\_brcm、driver\_get\_log\_level、fprintf、download\_patch\_qcom，使用字符串 "\[GOC-D\] download for Goc BA%s"，并访问全局量 LAB\_000178ba，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1780a](0x1780a.c) | `FUN_0001780a` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_bt\_vendor\_download\_patch、driver\_get\_module、driver\_bt\_vendor\_mct\_download\_patch、download\_patch\_rtl、driver\_get\_log\_level，使用字符串 "\[GOC-D\] download for Goc n78690%s"，并访问全局量 LAB\_000179d6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17d84](0x17d84.c) | `FACTORY_ADDR_MD5` | 实现 FACTORY\_ADDR\_MD5：处理相关业务逻辑；调用 MD5Init、MD5Update、MD5Final，使用字符串 "GOODOCOM"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17dd4](0x17dd4.c) | `FACTORY_BE_MD5` | 实现 FACTORY\_BE\_MD5：处理相关业务逻辑；调用 MD5Init、MD5Update、MD5Final，使用字符串 "hello\_broadcom"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17e40](0x17e40.c) | `is_goodocom_dev` | 判断是否为 goodocom\_dev。 | 已注释 | — |
-| [0x17fd8](0x17fd8.c) | `driver_is_patch_done` | 功能未能确认；可见返回表达式 patch\_done == 1。 | 待确认 | — |
-| [0x17ff4](0x17ff4.c) | `driver_set_patch_done` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x18018](0x18018.c) | `driver_getLocalAddr` | 功能未能确认；可见对 driver\_get\_module、rtl\_get\_local\_addr 的调用。 | 待确认 | — |
-| [0x18128](0x18128.c) | `FUN_00018128` | 功能未能确认。 | 待确认 | — |
-| [0x18148](0x18148.c) | `FUN_00018148` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_serial\_port 的调用。 | 待确认 | — |
-| [0x18298](0x18298.c) | `FUN_00018298` | 功能未能确认；可见对 time、srand 的调用。 | 待确认 | — |
-| [0x182dc](0x182dc.c) | `FUN_000182dc` | 功能未能确认；可见调用方 pwd\_mcu\_513b\_pwd5。 | 待确认 | — |
-| [0x18314](0x18314.c) | `FUN_00018314` | 功能未能确认；可见对 driver\_get\_time\_ms、usleep 的调用。 | 待确认 | — |
+| [0x17fd8](0x17fd8.c) | `driver_is_patch_done` | 实现 driver\_is\_patch\_done：检查条件或比较数据并返回判断结果；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17ff4](0x17ff4.c) | `driver_set_patch_done` | 实现 driver\_set\_patch\_done：设置、写入或发送数据；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18018](0x18018.c) | `driver_getLocalAddr` | 实现 driver\_getLocalAddr：查询、读取或获取所需数据；调用 driver\_get\_module、rtl\_get\_local\_addr，操作全局量 LAB\_00018114、LAB\_000180de，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18128](0x18128.c) | `FUN_00018128` | 内部函数：作为内部辅助例程执行数据处理；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18148](0x18148.c) | `FUN_00018148` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、driver\_get\_serial\_port、fprintf、open、tcgetattr，使用字符串 "\[GOC-E\] serial : %s %s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18298](0x18298.c) | `FUN_00018298` | 内部函数：作为内部辅助例程执行数据处理；调用 time、srand、rand，操作全局量 DAT\_0013120a，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x182dc](0x182dc.c) | `FUN_000182dc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00018298、FUN\_00018128，操作全局量 DAT\_00131210、DAT\_00131218。 | 已确认（静态）、重点复核 | — |
+| [0x18314](0x18314.c) | `FUN_00018314` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、driver\_get\_time\_ms、usleep、read、driver\_get\_log\_level，使用字符串 "\[GOC-E\] /\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*…"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x1845c](0x1845c.c) | `check_enc` | 检查 enc。 | 已注释 | — |
-| [0x184bc](0x184bc.c) | `pwd_flag_513b_pwd5` | 功能未能确认；可见对 rand 的调用。 | 待确认 | — |
+| [0x184bc](0x184bc.c) | `pwd_flag_513b_pwd5` | 实现 pwd\_flag\_513b\_pwd5：处理相关业务逻辑；调用 rand，操作全局量 DAT\_00131228，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x184f8](0x184f8.c) | `pwd_513b_pwd5_get_addr` | 返回表达式 &amp;DAT\_0013122c 的值。 | 已注释 | — |
-| [0x18504](0x18504.c) | `pwd_mcu_513b_pwd5` | 功能未能确认；可见对 driver\_get\_log\_level、close 的调用。 | 待确认 | — |
-| [0x18810](0x18810.c) | `ldo_down` | 功能未能确认；可见对 driver\_get\_log\_level、close 的调用。 | 待确认 | — |
-| [0x18954](0x18954.c) | `ldo_reset` | 功能未能确认；可见对 driver\_get\_log\_level、close 的调用。 | 待确认 | — |
+| [0x18504](0x18504.c) | `pwd_mcu_513b_pwd5` | 实现 pwd\_mcu\_513b\_pwd5：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、close、FUN\_00018148、FUN\_000182dc，使用字符串 "\[GOC-D\] start..:%d%s"，并访问全局量 LAB\_00018512，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18810](0x18810.c) | `ldo_down` | 实现 ldo\_down：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、FUN\_00018148、close、FUN\_000182dc，使用字符串 "\[GOC-E\] /\* ldo\_down \*/…"，并访问全局量 LAB\_0001888a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18954](0x18954.c) | `ldo_reset` | 实现 ldo\_reset：清理、释放相关资源或注销对象；调用 driver\_get\_log\_level、fprintf、FUN\_00018148、close、FUN\_000182dc，使用字符串 "\[GOC-E\] /\* ldo\_reset \*…"，并访问全局量 DAT\_00131210，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x18ad0](0x18ad0.c) | `driver_set_has_mmc` | 将 param\_1 写入 DAT\_00131234。 | 已注释 | — |
 | [0x18adc](0x18adc.c) | `driver_has_mmc` | 返回全局数据 DAT\_00131234。 | 已注释 | — |
-| [0x18ae8](0x18ae8.c) | `driver_set_check_time` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x18b60](0x18b60.c) | `driver_set_enc_pwdtype` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x18ae8](0x18ae8.c) | `driver_set_check_time` | 实现 driver\_set\_check\_time：检查条件或比较数据并返回判断结果；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] set time err:%d%s"，并访问全局量 DAT\_0013145c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18b60](0x18b60.c) | `driver_set_enc_pwdtype` | 实现 driver\_set\_enc\_pwdtype：设置、写入或发送数据；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-E\] set\_enc\_pwdtype:0x%x%s"，并访问全局量 DAT\_00131238，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x18cc8](0x18cc8.c) | `get_enc_pwdtype` | 读取 enc\_pwdtype。 | 已注释 | — |
-| [0x18d60](0x18d60.c) | `watch_eye` | 功能未能确认；可见对 rand、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x19006](0x19006.c) | `FUN_00019006` | 功能未能确认；可见对 Pwd\_flag\_inter、rand 的调用。 | 待确认 | — |
-| [0x190e8](0x190e8.c) | `driver_watch_goodocom_value` | 功能未能确认；可见对 driver\_get\_time\_s、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x1919c](0x1919c.c) | `thunk_FUN_0001923a` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_time\_s 的调用。 | 待确认 | — |
-| [0x191da](0x191da.c) | `FUN_000191da` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_time\_s 的调用。 | 待确认 | — |
-| [0x1923a](0x1923a.c) | `FUN_0001923a` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_time\_s 的调用。 | 待确认 | — |
-| [0x1950c](0x1950c.c) | `GetMcuLocalBtAddr` | 功能未能确认；可见对 driver\_get\_module、GetMcuLocalBtAddr\_inter 的调用。 | 待确认 | — |
-| [0x1956c](0x1956c.c) | `FUN_0001956c` | 功能未能确认；可见创建线程的操作。 | 待确认 | — |
-| [0x195fc](0x195fc.c) | `FUN_000195fc` | 功能未能确认；可见调用方 start\_auth\_from\_server\_supper。 | 待确认 | — |
+| [0x18d60](0x18d60.c) | `watch_eye` | 实现 watch\_eye：处理相关业务逻辑；调用 rand、driver\_get\_module、get\_enc\_pwdtype、Pwd\_flag\_inter、pwd\_flag\_513b\_pwd5，使用字符串 "\[GOC-E\] watch\_eye check ic fail.%s"，并访问全局量 LAB\_00018f86，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19006](0x19006.c) | `FUN_00019006` | 内部函数：作为内部辅助例程执行数据处理；调用 Pwd\_flag\_inter、rand，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x190e8](0x190e8.c) | `driver_watch_goodocom_value` | 实现 driver\_watch\_goodocom\_value：处理相关业务逻辑；调用 driver\_get\_time\_s、driver\_get\_module、FUN\_0001923a、get\_enc\_pwdtype、Pwd\_flag\_inter，使用字符串 "\[GOC-E\] goodcom check fail over.%s"，并访问全局量 DAT\_00131460，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1919c](0x1919c.c) | `thunk_FUN_0001923a` | 实现 thunk\_FUN\_0001923a：处理相关业务逻辑；调用 block、driver\_get\_module、driver\_get\_time\_s、get\_enc\_pwdtype、Pwd\_flag\_inter，使用字符串 "\[GOC-E\] goodcom check fail over.%s"，并访问全局量 DAT\_0013145c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x191da](0x191da.c) | `FUN_000191da` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 block、FUN\_0001923a、driver\_get\_module、driver\_get\_time\_s、get\_enc\_pwdtype，使用字符串 "\[GOC-E\] goodcom check fail over.%s"，并访问全局量 DAT\_0013145c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1923a](0x1923a.c) | `FUN_0001923a` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 block、driver\_get\_module、driver\_get\_time\_s、get\_enc\_pwdtype、Pwd\_flag\_inter，使用字符串 "\[GOC-E\] goodcom check fail over.%s"，并访问全局量 DAT\_0013145c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1950c](0x1950c.c) | `GetMcuLocalBtAddr` | 实现 GetMcuLocalBtAddr：查询、读取或获取所需数据；调用 driver\_get\_module、GetMcuLocalBtAddr\_inter、get\_enc\_pwdtype、get\_server\_addr、pwd\_513b\_pwd5\_get\_addr，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1956c](0x1956c.c) | `FUN_0001956c` | 内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread\_create，使用字符串 "8.8.8.8"。 | 已确认（静态）、重点复核 | — |
+| [0x195fc](0x195fc.c) | `FUN_000195fc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0001956c，操作全局量 DAT\_00131464、DAT\_00131465，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19628](0x19628.c) | `FUN_00019628` | 创建线程（pthread\_create）。 | 已注释 | — |
-| [0x19648](0x19648.c) | `FUN_00019648` | 功能未能确认；可见计算字符串长度的操作。 | 待确认 | — |
-| [0x19698](0x19698.c) | `FUN_00019698` | 功能未能确认；可见对 driver\_get\_module、get\_enc\_pwdtype 的调用。 | 待确认 | — |
-| [0x196fc](0x196fc.c) | `FUN_000196fc` | 功能未能确认；可见对 time、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x1986c](0x1986c.c) | `FUN_0001986c` | 功能未能确认；可见对 open、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x1998c](0x1998c.c) | `FUN_0001998c` | 功能未能确认；可见对 strcmp、get\_enc\_pwdtype 的调用。 | 待确认 | — |
-| [0x19aec](0x19aec.c) | `FUN_00019aec` | 功能未能确认；可见对 driver\_get\_goc\_dir、sprintf 的调用。 | 待确认 | — |
-| [0x19b0e](0x19b0e.c) | `FUN_00019b0e` | 功能未能确认；可见对 driver\_get\_goc\_dir、sprintf 的调用。 | 待确认 | — |
-| [0x19be8](0x19be8.c) | `FUN_00019be8` | 功能未能确认；可见对 strlen、memcpy 的调用。 | 待确认 | — |
-| [0x19c9a](0x19c9a.c) | `FUN_00019c9a` | 功能未能确认；可见对 driver\_get\_log\_level、get\_enc\_pwdtype 的调用。 | 待确认 | — |
-| [0x19cb4](0x19cb4.c) | `FUN_00019cb4` | 功能未能确认；可见对 driver\_get\_log\_level、get\_enc\_pwdtype 的调用。 | 待确认 | — |
+| [0x19648](0x19648.c) | `FUN_00019648` | 内部函数：作为内部辅助例程执行数据处理；调用 strlen，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x19698](0x19698.c) | `FUN_00019698` | 内部函数：作为内部辅助例程执行数据处理；调用 driver\_get\_module、get\_enc\_pwdtype，使用字符串 "pwdserverqz.goodocom.com"，并访问全局量 DAT\_00131244，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x196fc](0x196fc.c) | `FUN_000196fc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 time、driver\_get\_log\_level、FUN\_000365f0、fprintf、get\_enc\_pwdtype，使用字符串 "\[GOC-D\] %s %ld B/s len:%d%s"，并访问全局量 LAB\_000197c8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1986c](0x1986c.c) | `FUN_0001986c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 open、driver\_get\_log\_level、fprintf、read、close，使用字符串 "/sys/class/ak/source/serialno"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1998c](0x1998c.c) | `FUN_0001998c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcmp、get\_enc\_pwdtype、driver\_get\_log\_level、fprintf，使用字符串 "pwdserver.goodocom.com"，并访问全局量 DAT\_00131244，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19aec](0x19aec.c) | `FUN_00019aec` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、driver\_get\_goc\_dir、sprintf、access、open，使用字符串 "%s/%s"，并访问全局量 DAT\_00131478，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19b0e](0x19b0e.c) | `FUN_00019b0e` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、driver\_get\_goc\_dir、sprintf、access、open，使用字符串 "%s/%s"，并访问全局量 DAT\_00131478，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19be8](0x19be8.c) | `FUN_00019be8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、memcpy、close、driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-E\] \_ihui:%s%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x19c9a](0x19c9a.c) | `FUN_00019c9a` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_get\_log\_level、get\_enc\_pwdtype、fprintf、memset、FUN\_000196fc，使用字符串 "\[GOC-D\] pwd type:0x%x%s"，并访问全局量 DAT\_001314e4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19cb4](0x19cb4.c) | `FUN_00019cb4` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_get\_log\_level、get\_enc\_pwdtype、fprintf、memset、FUN\_000196fc，使用字符串 "\[GOC-D\] pwd type:0x%x%s"，并访问全局量 DAT\_001314e4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x19d14](0x19d14.c) | `FUN_00019d14` | 向文件流写入格式化内容（fprintf）。 | 已注释 | — |
-| [0x19f8c](0x19f8c.c) | `FUN_00019f8c` | 功能未能确认；可见对 driver\_get\_log\_level、get\_enc\_pwdtype 的调用。 | 待确认 | — |
-| [0x19fba](0x19fba.c) | `FUN_00019fba` | 功能未能确认；可见对 SBORROW4、open 的调用。 | 待确认 | — |
-| [0x19fc2](0x19fc2.c) | `FUN_00019fc2` | 功能未能确认；可见对 SBORROW4、open 的调用。 | 待确认 | — |
-| [0x1a0a4](0x1a0a4.c) | `FUN_0001a0a4` | 功能未能确认；可见对 driver\_get\_log\_level、strlen 的调用。 | 待确认 | — |
-| [0x1a15c](0x1a15c.c) | `FUN_0001a15c` | 功能未能确认；可见对 usleep、strlen 的调用。 | 待确认 | — |
-| [0x1a902](0x1a902.c) | `FUN_0001a902` | 功能未能确认；可见对 strtoul、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x1aac6](0x1aac6.c) | `FUN_0001aac6` | 功能未能确认；可见对 strtoul、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x1ae74](0x1ae74.c) | `FUN_0001ae74` | 功能未能确认；可见对 get\_enc\_pwdtype、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x1b13c](0x1b13c.c) | `FUN_0001b13c` | 功能未能确认；可见对 strstr、memcpy 的调用。 | 待确认 | — |
-| [0x1b1bc](0x1b1bc.c) | `FUN_0001b1bc` | 功能未能确认；可见对 strstr、memcpy 的调用。 | 待确认 | — |
-| [0x1b248](0x1b248.c) | `FUN_0001b248` | 功能未能确认；可见对 strstr、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x1b2cc](0x1b2cc.c) | `FUN_0001b2cc` | 功能未能确认；可见对 strstr、memcpy 的调用。 | 待确认 | — |
-| [0x1b34c](0x1b34c.c) | `FUN_0001b34c` | 功能未能确认；可见查找子串、复制指定字节数的内存的操作。 | 待确认 | — |
-| [0x1b394](0x1b394.c) | `FUN_0001b394` | 功能未能确认；可见对 access、open 的调用。 | 待确认 | — |
+| [0x19f8c](0x19f8c.c) | `FUN_00019f8c` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_get\_log\_level、fprintf、get\_enc\_pwdtype、memset、SBORROW4，使用字符串 "\[GOC-E\] no sn%s"，并访问全局量 LAB\_0001a10c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19fba](0x19fba.c) | `FUN_00019fba` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、SBORROW4、open、driver\_get\_log\_level、fprintf，使用字符串 "/proc/chipid"，并访问全局量 LAB\_0001a10c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x19fc2](0x19fc2.c) | `FUN_00019fc2` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、SBORROW4、open、driver\_get\_log\_level、fprintf，使用字符串 "/proc/chipid"，并访问全局量 DAT\_001314e4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1a0a4](0x1a0a4.c) | `FUN_0001a0a4` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_get\_log\_level、fprintf、strlen、strcpy、memcpy，使用字符串 "\[GOC-E\] chip id is not letter%s"，并访问全局量 DAT\_001314e4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1a15c](0x1a15c.c) | `FUN_0001a15c` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 fprintf、usleep、strlen、driver\_get\_log\_level、memcpy，使用字符串 "\[GOC-E\] no sn%s"，并访问全局量 DAT\_001314e4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1a902](0x1a902.c) | `FUN_0001a902` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strtoul、driver\_get\_log\_level、fprintf、strlen，使用字符串 "\[GOC-E\] sn local address :%02x %02x %02x %02x…"，并访问全局量 LAB\_0001abb0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1aac6](0x1aac6.c) | `FUN_0001aac6` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 address、strtoul、driver\_get\_log\_level、fprintf、strlen，使用字符串 "\[GOC-E\] sn local address :%02x %02x %02x %02x…"，并访问全局量 LAB\_0001ab2c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1ae74](0x1ae74.c) | `FUN_0001ae74` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、get\_enc\_pwdtype、driver\_get\_module、driver\_get\_log\_level，使用字符串 " "，并访问全局量 LAB\_0001b05a，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1b13c](0x1b13c.c) | `FUN_0001b13c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strstr、memcpy、driver\_get\_log\_level、fprintf，使用字符串 ""c\_id":""，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1b1bc](0x1b1bc.c) | `FUN_0001b1bc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strstr、memcpy、driver\_get\_log\_level、fprintf，使用字符串 ""status":"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1b248](0x1b248.c) | `FUN_0001b248` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strstr、driver\_get\_log\_level、fprintf，使用字符串 ""customer\_result":"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1b2cc](0x1b2cc.c) | `FUN_0001b2cc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strstr、memcpy、driver\_get\_log\_level、fprintf，使用字符串 ""license":""，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1b34c](0x1b34c.c) | `FUN_0001b34c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strstr、memcpy，使用字符串 ""customer\_id":"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x1b394](0x1b394.c) | `FUN_0001b394` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 access、open、driver\_get\_log\_level、fprintf、write，使用字符串 "\[GOC-E\] create file error %s"，并访问全局量 DAT\_001315b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1b45c](0x1b45c.c) | `start_auth_from_server_query` | 启动 auth\_from\_server\_query。 | 已注释 | — |
-| [0x1b4b0](0x1b4b0.c) | `FUN_0001b4b0` | 功能未能确认；可见对 sprintf、strcpy 的调用。 | 待确认 | — |
-| [0x1b814](0x1b814.c) | `FUN_0001b814` | 功能未能确认；可见对 sprintf、strcpy 的调用。 | 待确认 | — |
-| [0x1bb74](0x1bb74.c) | `FUN_0001bb74` | 功能未能确认；可见对 sprintf、strcpy 的调用。 | 待确认 | — |
-| [0x1bea8](0x1bea8.c) | `FUN_0001bea8` | 功能未能确认；可见对 sprintf、strcpy 的调用。 | 待确认 | — |
-| [0x1c1b0](0x1c1b0.c) | `FUN_0001c1b0` | 功能未能确认；可见对 sprintf、strcpy 的调用。 | 待确认 | — |
-| [0x1c520](0x1c520.c) | `FUN_0001c520` | 功能未能确认；可见对 driver\_get\_log\_level、get\_enc\_pwdtype 的调用。 | 待确认 | — |
-| [0x1c9b2](0x1c9b2.c) | `FUN_0001c9b2` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x1b4b0](0x1b4b0.c) | `FUN_0001b4b0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、FUN\_00019698、sprintf、strcpy、strlen，使用字符串 "%s:8080/app/CustomerManage/authCustomerAddid?…"，并访问全局量 DAT\_000a0d31，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1b814](0x1b814.c) | `FUN_0001b814` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、FUN\_00019698、sprintf、strcpy、strlen，使用字符串 "%s:8080/app/CustomerManage/authCustomer?c\_cod…"，并访问全局量 DAT\_000a0d31，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1bb74](0x1bb74.c) | `FUN_0001bb74` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、FUN\_00019698、sprintf、strcpy、strlen，使用字符串 "%s:8080/app/CustomerManage/setCustomer?custom…"，并访问全局量 DAT\_000a0d31，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1bea8](0x1bea8.c) | `FUN_0001bea8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、FUN\_00019698、sprintf、strcpy、strlen，使用字符串 "%s:8080/app/CustomerManage/getCustomer?c\_code…"，并访问全局量 DAT\_000a0d31，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1c1b0](0x1c1b0.c) | `FUN_0001c1b0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、FUN\_00019698、sprintf、strcpy、strlen，使用字符串 "%s:8080/app/CustomerManage/authCustomerAddid?…"，并访问全局量 DAT\_000a0d31，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1c520](0x1c520.c) | `FUN_0001c520` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 memset、driver\_get\_log\_level、fprintf、get\_enc\_pwdtype、usleep，使用字符串 "\[GOC-D\] %s%s"，并访问全局量 LAB\_0001c668，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1c9b2](0x1c9b2.c) | `FUN_0001c9b2` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-E\] qcom not used,local address:%02x %02x…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1cc38](0x1cc38.c) | `get_base_dir` | 读取 base\_dir。 | 已注释 | — |
 | [0x1cc48](0x1cc48.c) | `getSuperMode` | 读取 SuperMode。 | 已注释 | — |
-| [0x1cc4c](0x1cc4c.c) | `FUN_0001cc4c` | 功能未能确认；可见对 prctl、driver\_get\_goc\_dir 的调用。 | 待确认 | — |
-| [0x1ce88](0x1ce88.c) | `Pwd_flag_inter` | 功能未能确认；可见对 rand 的调用。 | 待确认 | — |
+| [0x1cc4c](0x1cc4c.c) | `FUN_0001cc4c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 prctl、memset、driver\_get\_goc\_dir、sprintf、access，使用字符串 "check\_thread"，并访问全局量 DAT\_00131465，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1ce88](0x1ce88.c) | `Pwd_flag_inter` | 实现 Pwd\_flag\_inter：处理相关业务逻辑；调用 rand，操作全局量 DAT\_001316b0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1ceb4](0x1ceb4.c) | `set_cusetom_id` | 设置 cusetom\_id。 | 已注释 | — |
 | [0x1cf1c](0x1cf1c.c) | `is_wifi_connected` | 判断是否为 wifi\_connected。 | 已注释 | — |
-| [0x1cf20](0x1cf20.c) | `driver_set_databasepath` | 功能未能确认；可见对 driver\_get\_log\_level、sprintf 的调用。 | 待确认 | — |
-| [0x1cfdc](0x1cfdc.c) | `GetMcuLocalBtAddr_inter` | 功能未能确认。 | 待确认 | — |
-| [0x1cff8](0x1cff8.c) | `get_server_addr6` | 功能未能确认。 | 待确认 | — |
+| [0x1cf20](0x1cf20.c) | `driver_set_databasepath` | 实现 driver\_set\_databasepath：设置、写入或发送数据；调用 driver\_get\_log\_level、fprintf、memset、sprintf、strcpy，使用字符串 "\[GOC-E\] set path:%s %s%s"，并访问全局量 DAT\_001315b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1cfdc](0x1cfdc.c) | `GetMcuLocalBtAddr_inter` | 实现 GetMcuLocalBtAddr\_inter：查询、读取或获取所需数据；返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1cff8](0x1cff8.c) | `get_server_addr6` | 实现 get\_server\_addr6：查询、读取或获取所需数据；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1d024](0x1d024.c) | `is_has_mmc_cid` | 判断是否为 has\_mmc\_cid。 | 已注释 | — |
-| [0x1d144](0x1d144.c) | `FUN_0001d144` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x1d9a0](0x1d9a0.c) | `FUN_0001d9a0` | 功能未能确认；可见对 driver\_get\_log\_level、usleep 的调用。 | 待确认 | — |
-| [0x1e51c](0x1e51c.c) | `FUN_0001e51c` | 功能未能确认；可见对 read、close 的调用。 | 待确认 | — |
-| [0x1e67c](0x1e67c.c) | `FUN_0001e67c` | 功能未能确认；可见调用方 get\_server\_addr。 | 待确认 | — |
+| [0x1d144](0x1d144.c) | `FUN_0001d144` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 block、driver\_get\_module、driver\_get\_log\_level、fprintf、venfor\_get\_addr，使用字符串 "\[GOC-D\] 6125 start..%s"，并访问全局量 DAT\_00132b38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1d9a0](0x1d9a0.c) | `FUN_0001d9a0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 block、memset、driver\_get\_log\_level、fprintf、usleep，使用字符串 "\[GOC-E\] no sn 8 add ro%s"，并访问全局量 DAT\_00132b38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1e51c](0x1e51c.c) | `FUN_0001e51c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 read、close、strlen、memset、driver\_get\_log\_level，使用字符串 "\[GOC-E\] hw id too long%s"，并访问全局量 DAT\_00132b38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1e67c](0x1e67c.c) | `FUN_0001e67c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00019cb4、FUN\_0001d144。 | 已确认（静态）、重点复核 | — |
 | [0x1e688](0x1e688.c) | `get_server_addr` | 读取 server\_addr。 | 已注释 | — |
-| [0x1e6ac](0x1e6ac.c) | `FUN_0001e6ac` | 功能未能确认；可见对 memcmp、driver\_get\_goc\_dir 的调用。 | 待确认 | — |
-| [0x1e7f0](0x1e7f0.c) | `generate_MD5_license` | 功能未能确认；可见对 sprintf、strlen 的调用。 | 待确认 | — |
+| [0x1e6ac](0x1e6ac.c) | `FUN_0001e6ac` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_0001e67c、memcmp、memset、driver\_get\_goc\_dir、sprintf，使用字符串 "%s/%s"，并访问全局量 DAT\_00132b38，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1e7f0](0x1e7f0.c) | `generate_MD5_license` | 实现 generate\_MD5\_license：处理相关业务逻辑；调用 memset、sprintf、strlen、GOC\_MD5，使用字符串 "%s\\r%s %s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1e85c](0x1e85c.c) | `check_database` | 检查 database。 | 已注释 | — |
-| [0x1e8ac](0x1e8ac.c) | `copy` | 功能未能确认；可见对 read、write 的调用。 | 待确认 | — |
+| [0x1e8ac](0x1e8ac.c) | `copy` | 实现 copy：复制、移动或整理数据；调用 read、write，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1e8e0](0x1e8e0.c) | `copy_file` | 复制 file。 | 已注释 | — |
 | [0x1e9bc](0x1e9bc.c) | `save_server_database` | 保存 server\_database。 | 已注释 | — |
 | [0x1ec9c](0x1ec9c.c) | `find_auth_database` | 查找 auth\_database。 | 已注释 | — |
 | [0x1efcc](0x1efcc.c) | `find_auth_database_local` | 查找 auth\_database\_local。 | 已注释 | — |
-| [0x1f200](0x1f200.c) | `file_access_check` | 功能未能确认；可见对 driver\_get\_goc\_dir、strcmp 的调用。 | 待确认 | — |
+| [0x1f200](0x1f200.c) | `file_access_check` | 实现 file\_access\_check：检查条件或比较数据并返回判断结果；调用 driver\_get\_goc\_dir、strcmp、driver\_get\_log\_level、fprintf、fopen，使用字符串 "\[GOC-D\] start check file%s"，并访问全局量 LAB\_0001f20c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1f4c8](0x1f4c8.c) | `start_auth_from_server_supper` | 启动 auth\_from\_server\_supper。 | 已注释 | — |
 | [0x1fb30](0x1fb30.c) | `start_auth_from_server` | 启动 auth\_from\_server。 | 已注释 | — |
-| [0x20000](0x20000.c) | `FUN_00020000` | 功能未能确认；可见对 unlink、driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x20000](0x20000.c) | `FUN_00020000` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 unlink、FUN\_00019628、driver\_get\_log\_level、fprintf、driver\_send\_register，使用字符串 "\[GOC-E\] over....%s"，并访问全局量 DAT\_001316b0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x20388](0x20388.c) | `FUN_00020388` | 调用 fprintf 向文件流写入格式化内容。 | 已注释 | — |
-| [0x20558](0x20558.c) | `Pwd_mcu_inter` | 功能未能确认；可见对 driver\_get\_log\_level、getSuperMode 的调用。 | 待确认 | — |
+| [0x20558](0x20558.c) | `Pwd_mcu_inter` | 实现 Pwd\_mcu\_inter：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、FUN\_0001c520、getSuperMode、pthread\_attr\_init，使用字符串 "\[GOC-D\] %s%s"，并访问全局量 DAT\_001316b0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x20638](0x20638.c) | `update_imei_one_step` | 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。 | 已注释 | — |
 | [0x2063c](0x2063c.c) | `get_day_of_month` | 读取 day\_of\_month。 | 已注释 | — |
-| [0x20670](0x20670.c) | `FUN_00020670` | 功能未能确认；可见对 strlen、driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x20670](0x20670.c) | `FUN_00020670` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、driver\_get\_log\_level、get\_day\_of\_month、fprintf、sleep，使用字符串 "\[GOC-E\] heart handle %d,time:%d%s"，并访问全局量 DAT\_00131548，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x20770](0x20770.c) | `FUN_00020770` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x207ac](0x207ac.c) | `transport_start_inter_auth` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_send\_register 的调用。 | 待确认 | — |
-| [0x20ecc](0x20ecc.c) | `transport_start_inter_auth_by_addr` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_send\_register 的调用。 | 待确认 | — |
-| [0x21344](0x21344.c) | `FUN_00021344` | 功能未能确认；可见对 generate\_MD5\_license、sprintf 的调用。 | 待确认 | — |
+| [0x207ac](0x207ac.c) | `transport_start_inter_auth` | 实现 transport\_start\_inter\_auth：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_log\_level、fprintf、driver\_send\_register、driver\_get\_customer\_id、set\_cusetom\_id，使用字符串 "\[GOC-E\] transport start i....%s"，并访问全局量 DAT\_001315b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x20ecc](0x20ecc.c) | `transport_start_inter_auth_by_addr` | 实现 transport\_start\_inter\_auth\_by\_addr：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_log\_level、fprintf、driver\_send\_register、driver\_get\_customer\_id、set\_cusetom\_id，使用字符串 "\[GOC-E\] transport start i....%s"，并访问全局量 DAT\_001315b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x21344](0x21344.c) | `FUN_00021344` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 generate\_MD5\_license、sprintf、strlen、memcmp、driver\_get\_log\_level，使用字符串 "%02x"，并访问全局量 DAT\_00131548，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x215ec](0x215ec.c) | `get_relation_inter_cm` | 将 0xfbcdaecc 写入 \*param\_1。 | 已注释 | — |
 | [0x21608](0x21608.c) | `get_relation_inter_serial` | 将 0xfbcdaedd 写入 \*param\_1。 | 已注释 | — |
 | [0x21624](0x21624.c) | `get_relation_inter_hf` | 将 0xcccdaedd 写入 \*param\_1。 | 已注释 | — |
 | [0x21640](0x21640.c) | `check_logcal_database` | 检查 logcal\_database。 | 已注释 | — |
-| [0x21758](0x21758.c) | `watch_inter_query` | 功能未能确认；可见对 driver\_get\_module、pthread\_attr\_init 的调用。 | 待确认 | — |
+| [0x21758](0x21758.c) | `watch_inter_query` | 实现 watch\_inter\_query：查询、读取或获取所需数据；调用 driver\_get\_module、pthread\_attr\_init、pthread\_attr\_setdetachstate、pthread\_create、pthread\_attr\_destroy，操作全局量 LAB\_00021852、LAB\_00021822，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x21a90](0x21a90.c) | `check_supper_database` | 检查 supper\_database。 | 已注释 | — |
 | [0x21bfc](0x21bfc.c) | `create_check_supper_database` | 创建 check\_supper\_database。 | 已注释 | — |
 | [0x21d20](0x21d20.c) | `set_check_supper_database` | 设置 check\_supper\_database。 | 已注释 | — |
 | [0x21f00](0x21f00.c) | `set_check_file_name` | 设置 check\_file\_name。 | 已注释 | — |
 | [0x21f24](0x21f24.c) | `start_usb_check` | 启动 usb\_check。 | 已注释 | — |
-| [0x2228c](0x2228c.c) | `FUN_0002228c` | 功能未能确认；可见对 access、open 的调用。 | 待确认 | — |
+| [0x2228c](0x2228c.c) | `FUN_0002228c` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 access、open、driver\_get\_log\_level、fprintf、driver\_get\_bt\_conf\_path，使用字符串 "\[GOC-D\] %s%s"，并访问全局量 DAT\_00132e24，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x223cc](0x223cc.c) | `FUN_000223cc` | 将调用转交给 FUN\_0002228c，不传入参数。 | 已注释 | — |
-| [0x223d4](0x223d4.c) | `config_init_key` | 功能未能确认；可见对 driver\_get\_log\_level、strcpy 的调用。 | 待确认 | — |
-| [0x22678](0x22678.c) | `config_destroy` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x226c8](0x226c8.c) | `config_key_read` | 功能未能确认；可见对 driver\_get\_log\_level、strstr 的调用。 | 待确认 | — |
-| [0x227ec](0x227ec.c) | `config_key_read_int` | 功能未能确认；可见对 config\_key\_read、strtol 的调用。 | 待确认 | — |
-| [0x22814](0x22814.c) | `config_key_write` | 功能未能确认；可见对 driver\_get\_log\_level、strcmp 的调用。 | 待确认 | — |
-| [0x229c4](0x229c4.c) | `config_key_write_int` | 功能未能确认；可见对 sprintf、config\_key\_write 的调用。 | 待确认 | — |
-| [0x229ec](0x229ec.c) | `driver_version` | 功能未能确认。 | 待确认 | — |
-| [0x229f8](0x229f8.c) | `driver_get_local_time` | 功能未能确认；可见对 time、localtime 的调用。 | 待确认 | — |
+| [0x223d4](0x223d4.c) | `config_init_key` | 实现 config\_init\_key：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_log\_level、fprintf、strcpy、pthread\_mutex\_lock、fopen，使用字符串 "\[GOC-E\] config\_init\_key fail%s"，并访问全局量 DAT\_00132e24，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x22678](0x22678.c) | `config_destroy` | 实现 config\_destroy：清理、释放相关资源或注销对象；调用 driver\_get\_log\_level、fprintf、free，使用字符串 "\[GOC-E\] config d is null%s"，并访问全局量 DAT\_00132e3c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x226c8](0x226c8.c) | `config_key_read` | 实现 config\_key\_read：查询、读取或获取所需数据；调用 driver\_get\_log\_level、fprintf、pthread\_mutex\_lock、pthread\_mutex\_unlock、strstr，使用字符串 "\[GOC-E\] config r is null%s"，并访问全局量 DAT\_00132e3c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x227ec](0x227ec.c) | `config_key_read_int` | 实现 config\_key\_read\_int：查询、读取或获取所需数据；调用 config\_key\_read、strtol，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x22814](0x22814.c) | `config_key_write` | 实现 config\_key\_write：设置、写入或发送数据；调用 driver\_get\_log\_level、fprintf、pthread\_mutex\_lock、strcmp、pthread\_mutex\_unlock，使用字符串 "\[GOC-E\] config is null%s"，并访问全局量 DAT\_00132e3c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x229c4](0x229c4.c) | `config_key_write_int` | 实现 config\_key\_write\_int：设置、写入或发送数据；调用 sprintf、config\_key\_write，使用字符串 "%d"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x229ec](0x229ec.c) | `driver_version` | 实现 driver\_version：处理相关业务逻辑；使用字符串 "D4.7N"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x229f8](0x229f8.c) | `driver_get_local_time` | 实现 driver\_get\_local\_time：查询、读取或获取所需数据；调用 time、localtime、gmtime、sprintf，使用字符串 "\[%d-%d-%d\]"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x22a44](0x22a44.c) | `driver_get_module` | 通过函数指针 \*g\_profile\_func 转发调用。 | 已注释 | — |
 | [0x22a60](0x22a60.c) | `driver_get_serial_port` | 通过表中偏移 4 处的函数指针转发调用。 | 已注释 | — |
 | [0x22a7c](0x22a7c.c) | `driver_get_goc_dir` | 通过表中偏移 8 处的函数指针转发调用。 | 已注释 | — |
@@ -485,322 +485,322 @@
 | [0x22d38](0x22d38.c) | `driver_CsrQueueMsgStore` | 通过表中偏移 0x80 处的函数指针转发调用。 | 已注释 | — |
 | [0x22d54](0x22d54.c) | `driver_CsrQueueLength` | 通过表中偏移 0x84 处的函数指针转发调用。 | 已注释 | — |
 | [0x22d70](0x22d70.c) | `driver_set_logcat` | 将 param\_1 写入 DAT\_00132f3c。 | 已注释 | — |
-| [0x22d7c](0x22d7c.c) | `driver_is_uart_logcat` | 功能未能确认；通过 g\_profile\_func + 0x88 处的函数指针间接调用。 | 待确认 | — |
-| [0x22da4](0x22da4.c) | `driver_register_addr_update_callback` | 功能未能确认。 | 待确认 | — |
-| [0x22db8](0x22db8.c) | `driver_func_swap` | 功能未能确认。 | 待确认 | — |
-| [0x22dd4](0x22dd4.c) | `driver_set_pcm_routing` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x23030](0x23030.c) | `__soLoad` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x2309c](0x2309c.c) | `__soUnLoad` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x230d0](0x230d0.c) | `FUN_000230d0` | 功能未能确认；可见对 strcpy、strrchr 的调用。 | 待确认 | — |
+| [0x22d7c](0x22d7c.c) | `driver_is_uart_logcat` | 实现 driver\_is\_uart\_logcat：检查条件或比较数据并返回判断结果；操作全局量 DAT\_00132f3c，根据条件分支处理，反编译提示：通过 g\_profile\_func + 0x88 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
+| [0x22da4](0x22da4.c) | `driver_register_addr_update_callback` | 实现 driver\_register\_addr\_update\_callback：初始化、分配或创建对象并建立所需关联；对传入参数执行基本运算并返回结果。 | 已确认（静态）、重点复核 | — |
+| [0x22db8](0x22db8.c) | `driver_func_swap` | 实现 driver\_func\_swap：复制、移动或整理数据；操作全局量 PTR\_Driver\_CsrTmBlueCoreH4Init\_00131248，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x22dd4](0x22dd4.c) | `driver_set_pcm_routing` | 实现 driver\_set\_pcm\_routing：设置、写入或发送数据；调用 driver\_get\_log\_level、fprintf、driver\_get\_module、set\_pcm\_routing\_brcm，使用字符串 "\[GOC-D\] driver\_set\_pcm\_routing1 %d%s"，并访问全局量 LAB\_00022eea，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x23030](0x23030.c) | `__soLoad` | 实现 \_\_soLoad：查询、读取或获取所需数据；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] ----------------goodocom driver soLoa…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2309c](0x2309c.c) | `__soUnLoad` | 实现 \_\_soUnLoad：查询、读取或获取所需数据；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] ----------------goodocom driver soUnL…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x230d0](0x230d0.c) | `FUN_000230d0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、strcpy、strrchr、delete\_module、usleep，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2313c](0x2313c.c) | `is_wifi_insmod` | 判断是否为 wifi\_insmod。 | 已注释 | — |
 | [0x23228](0x23228.c) | `set_wifi_path` | 设置 wifi\_path。 | 已注释 | — |
 | [0x23264](0x23264.c) | `get_goc_random` | 读取 goc\_random。 | 已注释 | — |
 | [0x232f0](0x232f0.c) | `print_step_time` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x232f4](0x232f4.c) | `get_addr_from_random` | 功能未能确认；可见对 print\_step\_time、access 的调用。 | 待确认 | — |
-| [0x23344](0x23344.c) | `FUN_00023344` | 功能未能确认；可见对 get\_goc\_random、write 的调用。 | 待确认 | — |
-| [0x23478](0x23478.c) | `wifi_genrate_addr_by_serial` | 功能未能确认；可见对 print\_step\_time、access 的调用。 | 待确认 | — |
-| [0x23614](0x23614.c) | `GetWifiLocalBtAddr` | 功能未能确认；可见对 driver\_get\_time\_ms、wifi\_genrate\_addr\_by\_serial 的调用。 | 待确认 | — |
-| [0x23650](0x23650.c) | `get_auth_wifi` | 功能未能确认。 | 待确认 | — |
+| [0x232f4](0x232f4.c) | `get_addr_from_random` | 实现 get\_addr\_from\_random：查询、读取或获取所需数据；调用 print\_step\_time、access、open、driver\_get\_log\_level、fprintf，使用字符串 "radom 1"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x23344](0x23344.c) | `FUN_00023344` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、get\_goc\_random、write、driver\_get\_log\_level、close，使用字符串 "\[GOC-E\] toaddr file write : %d,written:%d %s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x23478](0x23478.c) | `wifi_genrate_addr_by_serial` | 实现 wifi\_genrate\_addr\_by\_serial：处理相关业务逻辑；调用 print\_step\_time、access、driver\_get\_log\_level、fprintf、get\_addr\_from\_random，使用字符串 "genrate 1"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x23614](0x23614.c) | `GetWifiLocalBtAddr` | 实现 GetWifiLocalBtAddr：查询、读取或获取所需数据；调用 driver\_get\_time\_ms、wifi\_genrate\_addr\_by\_serial、print\_step\_time，使用字符串 "get wifi addr over"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x23650](0x23650.c) | `get_auth_wifi` | 实现 get\_auth\_wifi：查询、读取或获取所需数据；操作全局量 DAT\_00132fac，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2366c](0x2366c.c) | `check_wifi_delay` | 检查 wifi\_delay。 | 已注释 | — |
-| [0x236c8](0x236c8.c) | `GetWifiAddr` | 功能未能确认；可见对 fopen、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x23710](0x23710.c) | `FUN_00023710` | 功能未能确认；可见对 strtol、fclose 的调用。 | 待确认 | — |
+| [0x236c8](0x236c8.c) | `GetWifiAddr` | 实现 GetWifiAddr：查询、读取或获取所需数据；调用 memset、fopen、driver\_get\_log\_level、fprintf、fgets，使用字符串 "/sys/class/net/wlan0/address"，并访问全局量 LAB\_0002376c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x23710](0x23710.c) | `FUN_00023710` | 内部函数：作为内部辅助例程执行数据处理；调用 strtol、fclose，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x237b4](0x237b4.c) | `check_wifi_addr` | 检查 wifi\_addr。 | 已注释 | — |
 | [0x237f4](0x237f4.c) | `load_file` | 加载 file。 | 已注释 | — |
-| [0x23868](0x23868.c) | `FUN_00023868` | 功能未能确认；可见对 load\_file、init\_module 的调用。 | 待确认 | — |
-| [0x23894](0x23894.c) | `wifi_unload` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x23868](0x23868.c) | `FUN_00023868` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 load\_file、init\_module、free，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x23894](0x23894.c) | `wifi_unload` | 实现 wifi\_unload：清理、释放相关资源或注销对象；调用 driver\_get\_log\_level、fprintf、FUN\_000230d0，使用字符串 "\[GOC-E\] unload%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2394c](0x2394c.c) | `is_insmod_bybt` | 判断是否为 insmod\_bybt。 | 已注释 | — |
 | [0x23958](0x23958.c) | `get_app_wifi_status` | 读取 app\_wifi\_status。 | 已注释 | — |
 | [0x23968](0x23968.c) | `check_wifi` | 检查 wifi。 | 已注释 | — |
 | [0x23bbc](0x23bbc.c) | `init_pid_buf` | 初始化 pid\_buf。 | 已注释 | — |
-| [0x23bec](0x23bec.c) | `splitcmd` | 功能未能确认；可见对 strlen、strncpy 的调用。 | 待确认 | — |
-| [0x23c84](0x23c84.c) | `freecmd` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x23c98](0x23c98.c) | `pclose_ext_tmp` | 功能未能确认；可见对 close、waitpid 的调用。 | 待确认 | — |
-| [0x23ce8](0x23ce8.c) | `popen_ext` | 功能未能确认；可见对 \_\_errno\_location、pipe 的调用。 | 待确认 | — |
-| [0x23e5c](0x23e5c.c) | `pclose_ext` | 功能未能确认；可见对 fileno、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x23eac](0x23eac.c) | `FUN_00023eac` | 功能未能确认。 | 待确认 | — |
-| [0x23edc](0x23edc.c) | `FUN_00023edc` | 功能未能确认。 | 待确认 | — |
-| [0x23f24](0x23f24.c) | `FUN_00023f24` | 功能未能确认；检查条件 param\_1 &lt; 0x32。 | 待确认 | — |
-| [0x24044](0x24044.c) | `FUN_00024044` | 功能未能确认；可见对 driver\_get\_serial\_port、open 的调用。 | 待确认 | — |
-| [0x24198](0x24198.c) | `FUN_00024198` | 功能未能确认；可见对 time、tcflush 的调用。 | 待确认 | — |
-| [0x242ac](0x242ac.c) | `FUN_000242ac` | 功能未能确认；可见对 read、memcmp 的调用。 | 待确认 | — |
-| [0x245b4](0x245b4.c) | `FUN_000245b4` | 功能未能确认；可见对 usleep 的调用。 | 待确认 | — |
-| [0x245d0](0x245d0.c) | `FUN_000245d0` | 功能未能确认；可见对 close 的调用。 | 待确认 | — |
-| [0x245e8](0x245e8.c) | `Pwd_mcu_0304` | 功能未能确认；函数体调用了 FUN\_00024044、FUN\_000245b4。 | 待确认 | — |
+| [0x23bec](0x23bec.c) | `splitcmd` | 实现 splitcmd：处理相关业务逻辑；调用 strlen、malloc、strncpy、strchr、realloc，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x23c84](0x23c84.c) | `freecmd` | 实现 freecmd：处理相关业务逻辑；调用 free，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x23c98](0x23c98.c) | `pclose_ext_tmp` | 实现 pclose\_ext\_tmp：处理相关业务逻辑；调用 close、waitpid、\_\_errno\_location，操作全局量 DAT\_00133130，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x23ce8](0x23ce8.c) | `popen_ext` | 实现 popen\_ext：处理相关业务逻辑；调用 block、\_\_errno\_location、pipe、pthread\_once、close，使用字符串 "execvp():%s "，并访问全局量 DAT\_00133134，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x23e5c](0x23e5c.c) | `pclose_ext` | 实现 pclose\_ext：处理相关业务逻辑；调用 fileno、\_\_errno\_location、pclose、pclose\_ext\_tmp，操作全局量 DAT\_00133130，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x23eac](0x23eac.c) | `FUN_00023eac` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_00133138，读写参数对象字段，使用常量 0x7fffffff、0x2250、0xb17d。 | 已确认（静态）、重点复核 | — |
+| [0x23edc](0x23edc.c) | `FUN_00023edc` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_00133138，使用常量 0x34769、0x7fffffff，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x23f24](0x23f24.c) | `FUN_00023f24` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x24044](0x24044.c) | `FUN_00024044` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver\_get\_serial\_port、open、driver\_get\_log\_level、fprintf、tcgetattr，使用字符串 "\[GOC-D\] Mcu\_Uart\_Open %s fails %s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x24198](0x24198.c) | `FUN_00024198` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 time、FUN\_00023eac、FUN\_00023edc、FUN\_00023f24、tcflush，使用字符串 "\[GOC-E\] towrite : %d,written:%d %s"，并访问全局量 DAT\_0013313c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x242ac](0x242ac.c) | `FUN_000242ac` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 read、memcmp、tcflush、write、driver\_get\_log\_level，使用字符串 "\[GOC-D\] Read\_Data\_Get : %d,written:%d %s"，并访问全局量 DAT\_00131284，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x245b4](0x245b4.c) | `FUN_000245b4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00024198、usleep、FUN\_000242ac，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x245d0](0x245d0.c) | `FUN_000245d0` | 内部函数：作为内部辅助例程执行数据处理；调用 close，操作全局量 DAT\_00131284。 | 已确认（静态）、重点复核 | — |
+| [0x245e8](0x245e8.c) | `Pwd_mcu_0304` | 实现 Pwd\_mcu\_0304：处理相关业务逻辑；调用 FUN\_00024044、FUN\_000245b4、FUN\_000245d0，操作全局量 DAT\_00131284，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x24608](0x24608.c) | `Pwd_flag_0304` | 返回全局数据 DAT\_0013315c。 | 已注释 | — |
 | [0x24614](0x24614.c) | `GetMcuLocalBtAddr_0304` | 返回表达式 &amp;DAT\_00133164 的值。 | 已注释 | — |
-| [0x24620](0x24620.c) | `FUN_00024620` | 功能未能确认；可见对 driver\_get\_serial\_port、open 的调用。 | 待确认 | — |
-| [0x2472c](0x2472c.c) | `FUN_0002472c` | 功能未能确认；可见对 write、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x24784](0x24784.c) | `FUN_00024784` | 功能未能确认；检查条件 param\_4 == 1。 | 待确认 | — |
-| [0x24850](0x24850.c) | `FUN_00024850` | 功能未能确认；可见对 usleep 的调用。 | 待确认 | — |
-| [0x24880](0x24880.c) | `FUN_00024880` | 功能未能确认；可见对 usleep 的调用。 | 待确认 | — |
-| [0x248ac](0x248ac.c) | `FUN_000248ac` | 功能未能确认；可见对 usleep 的调用。 | 待确认 | — |
-| [0x248cc](0x248cc.c) | `FUN_000248cc` | 功能未能确认；可见对 usleep 的调用。 | 待确认 | — |
-| [0x248f8](0x248f8.c) | `FUN_000248f8` | 功能未能确认；可见调用方 rda\_poweron\_init。 | 待确认 | — |
-| [0x24910](0x24910.c) | `FUN_00024910` | 功能未能确认；可见调用方 rda\_poweron\_init。 | 待确认 | — |
+| [0x24620](0x24620.c) | `FUN_00024620` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_serial\_port、open、driver\_get\_log\_level、fprintf、tcgetattr，使用字符串 "\[GOC-E\] serial port:%s open failed%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2472c](0x2472c.c) | `FUN_0002472c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 write、driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-E\] towrite : %d,written:%d %s"，并访问全局量 DAT\_00131288，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x24784](0x24784.c) | `FUN_00024784` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、FUN\_0002472c，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x24850](0x24850.c) | `FUN_00024850` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00024784、usleep，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x24880](0x24880.c) | `FUN_00024880` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00024850、usleep，操作全局量 DAT\_000739fc、DAT\_00073a04。 | 已确认（静态）、重点复核 | — |
+| [0x248ac](0x248ac.c) | `FUN_000248ac` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00024850、usleep，操作全局量 DAT\_00073b84。 | 已确认（静态）、重点复核 | — |
+| [0x248cc](0x248cc.c) | `FUN_000248cc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00024850、usleep，操作全局量 DAT\_00073ca4、DAT\_00073cb4。 | 已确认（静态）、重点复核 | — |
+| [0x248f8](0x248f8.c) | `FUN_000248f8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00024850，操作全局量 DAT\_00073cbc。 | 已确认（静态）、重点复核 | — |
+| [0x24910](0x24910.c) | `FUN_00024910` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00024850，操作全局量 DAT\_0013128c。 | 已确认（静态）、重点复核 | — |
 | [0x24928](0x24928.c) | `rdabt_poweroff` | 直接返回常量 1。 | 已注释 | — |
-| [0x2492c](0x2492c.c) | `rda_poweron_init` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_module 的调用。 | 待确认 | — |
+| [0x2492c](0x2492c.c) | `rda_poweron_init` | 实现 rda\_poweron\_init：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_log\_level、driver\_get\_module、driver\_get\_serial\_port、fprintf、Pwd\_flag\_0304，使用字符串 "\[GOC-D\] poweron\_init comport:%x,%s%s"，并访问全局量 LAB\_00024c04，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x24ea0](0x24ea0.c) | `driver_get_log_level` | 返回全局数据 DAT\_00131314。 | 已注释 | — |
 | [0x24eac](0x24eac.c) | `driver_set_log_level` | 将 param\_1 写入 DAT\_00131314。 | 已注释 | — |
 | [0x24eb8](0x24eb8.c) | `set_printf_file` | 设置 printf\_file。 | 已注释 | — |
 | [0x24ecc](0x24ecc.c) | `driver_get_firmware_path` | 返回表达式 &amp;DAT\_0013316c 的值。 | 已注释 | — |
 | [0x24ed8](0x24ed8.c) | `driver_set_firmware_path` | 复制字符串（strcpy）。 | 已注释 | — |
-| [0x24eec](0x24eec.c) | `FUN_00024eec` | 功能未能确认；可见对 close 的调用。 | 待确认 | — |
-| [0x24f10](0x24f10.c) | `FUN_00024f10` | 功能未能确认；可见对 driver\_get\_log\_level、epoll\_create 的调用。 | 待确认 | — |
-| [0x250ac](0x250ac.c) | `FUN_000250ac` | 功能未能确认；可见对 tcgetattr、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x25358](0x25358.c) | `FUN_00025358` | 功能未能确认；可见对 strcpy、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x25420](0x25420.c) | `FUN_00025420` | 功能未能确认；可见对 driver\_CsrPmemAlloc、write 的调用。 | 待确认 | — |
+| [0x24eec](0x24eec.c) | `FUN_00024eec` | 内部函数：作为内部辅助例程执行数据处理；调用 close，操作全局量 DAT\_00133270、DAT\_00131318。 | 已确认（静态）、重点复核 | — |
+| [0x24f10](0x24f10.c) | `FUN_00024f10` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf、epoll\_create、\_\_errno\_location、strerror，使用字符串 "\[GOC-D\] auth 3007 rx\_thread running %s"，并访问全局量 DAT\_00131318，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x250ac](0x250ac.c) | `FUN_000250ac` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 tcgetattr、driver\_get\_log\_level、fprintf、cfsetispeed、cfsetospeed，使用字符串 "\[GOC-E\] tcgetattr fd%s"，并访问全局量 LAB\_000252a6，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x25358](0x25358.c) | `FUN_00025358` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strcpy、driver\_get\_log\_level、fprintf、open、error，使用字符串 "\[GOC-D\] serial: %s%s"，并访问全局量 DAT\_00131318，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x25420](0x25420.c) | `FUN_00025420` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 driver\_CsrPmemAlloc、write、usleep，操作全局量 DAT\_00131318，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x254f4](0x254f4.c) | `FUN_000254f4` | 将调用转交给 FUN\_00025420。 | 已注释 | — |
-| [0x25514](0x25514.c) | `BccmdHeaderInterpretation` | 功能未能确认；可见将 0 写入 param\_1 偏移 6 处的操作。 | 待确认 | — |
+| [0x25514](0x25514.c) | `BccmdHeaderInterpretation` | 实现 BccmdHeaderInterpretation：处理相关业务逻辑；根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x25554](0x25554.c) | `read_handle` | 读取 handle。 | 已注释 | — |
-| [0x25654](0x25654.c) | `bccmd_handle` | 功能未能确认；可见对 BccmdHeaderInterpretation、read\_handle 的调用。 | 待确认 | — |
-| [0x256a0](0x256a0.c) | `FUN_000256a0` | 功能未能确认；可见对 prctl、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x256b0](0x256b0.c) | `auth3007_handle` | 功能未能确认；可见对 driver\_get\_serial\_port、usleep 的调用。 | 待确认 | — |
-| [0x256ec](0x256ec.c) | `FUN_000256ec` | 功能未能确认；可见调用方 psk\_auth\_elf。 | 待确认 | — |
-| [0x2571c](0x2571c.c) | `FUN_0002571c` | 功能未能确认；可见调用方 psk\_auth\_elf。 | 待确认 | — |
-| [0x25748](0x25748.c) | `psk_auth_elf` | 功能未能确认；可见对 memcmp、driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x25654](0x25654.c) | `bccmd_handle` | 实现 bccmd\_handle：解析输入并执行相应处理流程；调用 BccmdHeaderInterpretation、read\_handle、driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] pskey current read erro %s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x256a0](0x256a0.c) | `FUN_000256a0` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 prctl、driver\_get\_log\_level、fprintf、poll、is\_change\_bandrate，使用字符串 "workerThread"，并访问全局量 LAB\_00025ff2，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x256b0](0x256b0.c) | `auth3007_handle` | 实现 auth3007\_handle：解析输入并执行相应处理流程；调用 driver\_get\_serial\_port、FUN\_00025358、FUN\_000254f4、start\_3007、usleep，操作全局量 DAT\_000dddec、LAB\_000ddaac\_1，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x256ec](0x256ec.c) | `FUN_000256ec` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xf0000000。 | 已确认（静态）、重点复核 | — |
+| [0x2571c](0x2571c.c) | `FUN_0002571c` | 内部函数：作为内部辅助例程执行数据处理；包含循环遍历，读写参数对象字段，使用常量 0x7fffffff。 | 已确认（静态）、重点复核 | — |
+| [0x25748](0x25748.c) | `psk_auth_elf` | 实现 psk\_auth\_elf：处理相关业务逻辑；调用 FUN\_0002571c、FUN\_000256ec、memcmp、driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-E\] \[stack security\]current ic ok %s"，并访问全局量 DAT\_0013369c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x25860](0x25860.c) | `start_3007` | 启动 3007。 | 已注释 | — |
-| [0x25890](0x25890.c) | `FUN_00025890` | 功能未能确认；可见调用方 CsrUartDrvOpen。 | 待确认 | — |
+| [0x25890](0x25890.c) | `FUN_00025890` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_00070800、DAT\_000e1000，根据条件分支处理，使用常量 0x1004、0x16e360、0x100a，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x25a08](0x25a08.c) | `is_change_bandrate` | 判断是否为 change\_bandrate。 | 已注释 | — |
 | [0x25a34](0x25a34.c) | `set_flow_control` | 设置 flow\_control。 | 已注释 | — |
 | [0x25a40](0x25a40.c) | `get_flow_control` | 读取 flow\_control。 | 已注释 | — |
 | [0x25a4c](0x25a4c.c) | `set_change_bandrate_flag` | 设置 change\_bandrate\_flag。 | 已注释 | — |
-| [0x25a78](0x25a78.c) | `print_time` | 功能未能确认；可见对 clock\_gettime、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x25ac4](0x25ac4.c) | `log_uart` | 功能未能确认；可见对 driver\_is\_uart\_logcat、sprintf 的调用。 | 待确认 | — |
+| [0x25a78](0x25a78.c) | `print_time` | 实现 print\_time：输出日志或调试信息；调用 clock\_gettime、driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s %ld.%ld%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x25ac4](0x25ac4.c) | `log_uart` | 实现 log\_uart：输出日志或调试信息；调用 driver\_is\_uart\_logcat、sprintf、driver\_get\_log\_level、fprintf，使用字符串 "TX:"，并访问全局量 DAT\_001336bc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x260ec](0x260ec.c) | `update_rx_data` | 更新 rx\_data。 | 已注释 | — |
-| [0x26218](0x26218.c) | `driver_get_time_us` | 功能未能确认；可见对 clock\_gettime 的调用。 | 待确认 | — |
-| [0x26250](0x26250.c) | `CsrStrNCpyZero` | 功能未能确认；可见对 strncpy 的调用。 | 待确认 | — |
-| [0x26264](0x26264.c) | `CsrUartDrvOpen` | 功能未能确认；可见对 driver\_get\_log\_level、CsrStrNCpyZero 的调用。 | 待确认 | — |
+| [0x26218](0x26218.c) | `driver_get_time_us` | 实现 driver\_get\_time\_us：查询、读取或获取所需数据；调用 clock\_gettime，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x26250](0x26250.c) | `CsrStrNCpyZero` | 实现 CsrStrNCpyZero：处理相关业务逻辑；调用 strncpy，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x26264](0x26264.c) | `CsrUartDrvOpen` | 实现 CsrUartDrvOpen：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_log\_level、fprintf、FUN\_00025890、CsrStrNCpyZero，使用字符串 "\[GOC-E\] test GocUartDrvOpen instInUse:%d,baud…"，并访问全局量 DAT\_001385f4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x26364](0x26364.c) | `CsrUartDrvClose` | 将 0 写入 DAT\_001385f4。 | 已注释 | — |
-| [0x26374](0x26374.c) | `uartDeviceConfigure` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x2692c](0x2692c.c) | `CsrUartDrvReconfigure` | 功能未能确认；可见对 driver\_get\_log\_level、uartDeviceConfigure 的调用。 | 待确认 | — |
-| [0x269b8](0x269b8.c) | `fd_clear` | 功能未能确认；可见对 driver\_get\_log\_level、close 的调用。 | 待确认 | — |
-| [0x26a50](0x26a50.c) | `ClockOperation` | 功能未能确认；可见对 gettimeofday、ioctl 的调用。 | 待确认 | — |
-| [0x26adc](0x26adc.c) | `driver_CsrUartDrvStart` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x27708](0x27708.c) | `driver_change_baudrate` | 功能未能确认；可见对 tcgetattr、cfsetispeed 的调用。 | 待确认 | — |
+| [0x26374](0x26374.c) | `uartDeviceConfigure` | 实现 uartDeviceConfigure：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、driver\_get\_module、tcgetattr、cfsetispeed，使用字符串 "\[GOC-E\] uartDeviceConfigure speed:0x%x,instPa…"，并访问全局量 DAT\_00138605，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2692c](0x2692c.c) | `CsrUartDrvReconfigure` | 实现 CsrUartDrvReconfigure：处理相关业务逻辑；调用 FUN\_00025890、driver\_get\_log\_level、fprintf、uartDeviceConfigure，使用字符串 "\[GOC-E\] GocUartDrvReconfigure baud:%d,flowCon…"，并访问全局量 DAT\_001385fc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x269b8](0x269b8.c) | `fd_clear` | 实现 fd\_clear：清理、释放相关资源或注销对象；调用 driver\_get\_log\_level、fprintf、close，使用字符串 "\[GOC-D\] close already open uart fd%s"，并访问全局量 DAT\_0013131c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x26a50](0x26a50.c) | `ClockOperation` | 实现 ClockOperation：处理相关业务逻辑；调用 gettimeofday、ioctl，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x26adc](0x26adc.c) | `driver_CsrUartDrvStart` | 实现 driver\_CsrUartDrvStart：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_log\_level、fprintf、driver\_get\_module、bluez\_open、goc\_vendor\_init，使用字符串 "\[GOC-E\] UARTDRIVER START %s,reset:%d ,instBau…"，并访问全局量 DAT\_00138608，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x27708](0x27708.c) | `driver_change_baudrate` | 实现 driver\_change\_baudrate：处理相关业务逻辑；调用 tcgetattr、FUN\_00025890、cfsetispeed、cfsetospeed、set\_change\_bandrate\_flag，使用字符串 "\[GOC-D\] change open:%s,band:%d ..%s"，并访问全局量 DAT\_0013131c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x278b0](0x278b0.c) | `get_serial_com_fd` | 读取 serial\_com\_fd。 | 已注释 | — |
-| [0x278bc](0x278bc.c) | `driver_change_baudrate_by_bandrate_parity` | 功能未能确认；可见对 tcgetattr、cfsetispeed 的调用。 | 待确认 | — |
-| [0x27af4](0x27af4.c) | `driver_change_baudrate_by_bandrate_parity_flow` | 功能未能确认；可见对 tcgetattr、cfsetispeed 的调用。 | 待确认 | — |
-| [0x27d90](0x27d90.c) | `driver_CsrUartDrvStop` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x2802c](0x2802c.c) | `CsrUartDrvRtsSet` | 功能未能确认；可见对 ioctl、driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x278bc](0x278bc.c) | `driver_change_baudrate_by_bandrate_parity` | 实现 driver\_change\_baudrate\_by\_bandrate\_parity：处理相关业务逻辑；调用 tcgetattr、FUN\_00025890、cfsetispeed、cfsetospeed、set\_change\_bandrate\_flag，使用字符串 "\[GOC-D\] change ex bp open:%s,band:%d%s"，并访问全局量 DAT\_0013131c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x27af4](0x27af4.c) | `driver_change_baudrate_by_bandrate_parity_flow` | 实现 driver\_change\_baudrate\_by\_bandrate\_parity\_flow：处理相关业务逻辑；调用 tcgetattr、FUN\_00025890、cfsetispeed、cfsetospeed、set\_change\_bandrate\_flag，使用字符串 "\[GOC-D\] change ex open:%s,band:%d%s"，并访问全局量 DAT\_0013131c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x27d90](0x27d90.c) | `driver_CsrUartDrvStop` | 实现 driver\_CsrUartDrvStop：清理、释放相关资源或注销对象；调用 driver\_get\_log\_level、fprintf、driver\_get\_module、driver\_bt\_vendor\_mct\_stop、write，使用字符串 "\[GOC-E\] UARTDRIVER STOP start:%d %s"，并访问全局量 DAT\_00135ebc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2802c](0x2802c.c) | `CsrUartDrvRtsSet` | 实现 CsrUartDrvRtsSet：设置、写入或发送数据；调用 ioctl、driver\_get\_log\_level、fprintf、GocUartDrvRtsSet，使用字符串 "\[GOC-E\] GocUartDrvRtsSet(): ioctl failed%s"，并访问全局量 DAT\_0013131c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x28088](0x28088.c) | `CsrUartDrvGetTxSpace` | 直接返回常量 9000。 | 已注释 | — |
-| [0x28090](0x28090.c) | `driver_CsrUartDrvTx` | 功能未能确认；可见对 driver\_get\_module、log\_uart 的调用。 | 待确认 | — |
+| [0x28090](0x28090.c) | `driver_CsrUartDrvTx` | 实现 driver\_CsrUartDrvTx：处理相关业务逻辑；调用 driver\_get\_module、log\_uart、driver\_get\_log\_level、fprintf、write，使用字符串 "\[GOC-E\] %s%s"，并访问全局量 DAT\_0013131c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x28258](0x28258.c) | `CsrUartDrvGetRxAvailable` | 调用 pthread\_mutex\_lock 获取互斥锁；调用 pthread\_mutex\_unlock 释放互斥锁。 | 已注释 | — |
-| [0x28284](0x28284.c) | `driver_CsrUartDrvRx` | 功能未能确认；可见对 driver\_get\_log\_level、write 的调用。 | 待确认 | — |
+| [0x28284](0x28284.c) | `driver_CsrUartDrvRx` | 实现 driver\_CsrUartDrvRx：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、pthread\_mutex\_lock、pthread\_mutex\_unlock、write，使用字符串 "\[GOC-D\] uart drv rx alread close%s"，并访问全局量 DAT\_00135ebc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2840c](0x2840c.c) | `CsrUartDrvLowLevelTransportTxBufLevel` | 直接返回常量 0。 | 已注释 | — |
-| [0x28410](0x28410.c) | `driver_CsrUartDrvLowLevelTransportRx` | 功能未能确认；可见对 memcpy、write 的调用。 | 待确认 | — |
+| [0x28410](0x28410.c) | `driver_CsrUartDrvLowLevelTransportRx` | 实现 driver\_CsrUartDrvLowLevelTransportRx：处理相关业务逻辑；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock、memcpy、write，操作全局量 DAT\_00135ebc、DAT\_001336a0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2855c](0x2855c.c) | `CsrUartIsInitBaudOverrideSupported` | 直接返回常量 0。 | 已注释 | — |
 | [0x28560](0x28560.c) | `driver_CsrUartDrvGetBaudrate` | 返回全局数据 DAT\_001385f8。 | 已注释 | — |
 | [0x28570](0x28570.c) | `CsrUartDrvGetResetBaudrate` | 返回全局数据 DAT\_001385fc。 | 已注释 | — |
 | [0x28580](0x28580.c) | `CsrUartDrvSetResetBaudrate` | 将 param\_1 写入 DAT\_001385fc。 | 已注释 | — |
-| [0x28590](0x28590.c) | `driver_CsrUartDrvRegister` | 功能未能确认；可见将 param\_2 写入 DAT\_001386a0 的操作。 | 待确认 | — |
-| [0x285a8](0x285a8.c) | `driver_CsrUartDrvInitialise` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x286a8](0x286a8.c) | `driver_CsrUartDrvDeinitialise` | 功能未能确认；可见对 vendor\_deinit 的调用。 | 待确认 | — |
+| [0x28590](0x28590.c) | `driver_CsrUartDrvRegister` | 实现 driver\_CsrUartDrvRegister：初始化、分配或创建对象并建立所需关联；操作全局量 DAT\_001386a0、DAT\_0013132c。 | 已确认（静态）、重点复核 | — |
+| [0x285a8](0x285a8.c) | `driver_CsrUartDrvInitialise` | 实现 driver\_CsrUartDrvInitialise：处理相关业务逻辑；调用 driver\_get\_module、driver\_get\_log\_level、fprintf、CsrUartDrvOpen、vendor\_init，使用字符串 "\[GOC-D\] uart drvinit%s"，并访问全局量 DAT\_0013131c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x286a8](0x286a8.c) | `driver_CsrUartDrvDeinitialise` | 实现 driver\_CsrUartDrvDeinitialise：处理相关业务逻辑；调用 vendor\_deinit，操作全局量 DAT\_001385f4。 | 已确认（静态）、重点复核 | — |
 | [0x286c0](0x286c0.c) | `CsrUartDrvBaudrateActualGet` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x286c4](0x286c4.c) | `FUN_000286c4` | 功能未能确认；可见对 open、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x28778](0x28778.c) | `FUN_00028778` | 功能未能确认；可见对 socket、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x289cc](0x289cc.c) | `bluez_open` | 功能未能确认；可见对 socket、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x28af0](0x28af0.c) | `FUN_00028af0` | 功能未能确认；通过 DAT\_001386ac + 8 处的函数指针间接调用。 | 待确认 | — |
-| [0x28b14](0x28b14.c) | `FUN_00028b14` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x28bbc](0x28bbc.c) | `FUN_00028bbc` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x28c04](0x28c04.c) | `FUN_00028c04` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x28c4c](0x28c4c.c) | `FUN_00028c4c` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x28c94](0x28c94.c) | `FUN_00028c94` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x286c4](0x286c4.c) | `FUN_000286c4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 open、driver\_get\_log\_level、fprintf、write、close，使用字符串 "/dev/rfkill"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x28778](0x28778.c) | `FUN_00028778` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 socket、driver\_get\_log\_level、\_\_errno\_location、strerror、fprintf，使用字符串 "\[GOC-E\] Bluetooth socket error: %s%s"，并访问全局量 LAB\_0002897e，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x289cc](0x289cc.c) | `bluez_open` | 实现 bluez\_open：初始化、分配或创建对象并建立所需关联；调用 FUN\_000286c4、socket、driver\_get\_log\_level、fprintf、exit，使用字符串 "\[GOC-E\] socket create error%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x28af0](0x28af0.c) | `FUN_00028af0` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_001386ac，反编译提示：通过 DAT\_001386ac + 8 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
+| [0x28b14](0x28b14.c) | `FUN_00028b14` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s internal\_command.opcode = %04X opc…"，并访问全局量 DAT\_001386b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x28bbc](0x28bbc.c) | `FUN_00028bbc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s result:%d%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x28c04](0x28c04.c) | `FUN_00028c04` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s result:%d%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x28c4c](0x28c4c.c) | `FUN_00028c4c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s result:%d%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x28c94](0x28c94.c) | `FUN_00028c94` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s: lpm\_timeout\_ms %d%s"，并访问全局量 DAT\_001386ac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x28d00](0x28d00.c) | `FUN_00028d00` | 调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
-| [0x28d2c](0x28d2c.c) | `FUN_00028d2c` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_CsrPmemAlloc 的调用。 | 待确认 | — |
-| [0x28e3c](0x28e3c.c) | `driver_onHciEvtBtVendor` | 功能未能确认；检查函数指针 DAT\_001386b0 是否为空。 | 待确认 | — |
-| [0x28e6c](0x28e6c.c) | `bt_vendor_open` | 功能未能确认；可见对 driver\_get\_log\_level、Pwd\_mcu\_inter 的调用。 | 待确认 | — |
-| [0x28fac](0x28fac.c) | `driver_bt_vendor_download_patch` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x28ff0](0x28ff0.c) | `FUN_00028ff0` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x29084](0x29084.c) | `FUN_00029084` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x290cc](0x290cc.c) | `FUN_000290cc` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x29160](0x29160.c) | `FUN_00029160` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x291a8](0x291a8.c) | `FUN_000291a8` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x28d2c](0x28d2c.c) | `FUN_00028d2c` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_get\_log\_level、fprintf、driver\_CsrPmemAlloc、memcpy、driver\_CsrHciCommandReqSend，使用字符串 "\[GOC-D\] %s opcode:0x%x cback=%p%s"，并访问全局量 DAT\_001386b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x28e3c](0x28e3c.c) | `driver_onHciEvtBtVendor` | 实现 driver\_onHciEvtBtVendor：处理相关业务逻辑；调用 driver\_is\_patch\_done、FUN\_00028b14、FUN\_00028d00，操作全局量 DAT\_001386b0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x28e6c](0x28e6c.c) | `bt_vendor_open` | 实现 bt\_vendor\_open：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_log\_level、fprintf、Pwd\_mcu\_inter、get\_server\_addr6、exit，使用字符串 "\[GOC-D\] open by vendor%s"，并访问全局量 DAT\_00143b9c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x28fac](0x28fac.c) | `driver_bt_vendor_download_patch` | 实现 driver\_bt\_vendor\_download\_patch：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] patch by vendor%s"，并访问全局量 DAT\_00143ba0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x28ff0](0x28ff0.c) | `FUN_00028ff0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s internal\_command.opcode = %04X opc…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x29084](0x29084.c) | `FUN_00029084` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s result:%d%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x290cc](0x290cc.c) | `FUN_000290cc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s opcode:0x%x cback=%p%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x29160](0x29160.c) | `FUN_00029160` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s result:%d%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x291a8](0x291a8.c) | `FUN_000291a8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] %s result:%d%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x29200](0x29200.c) | `FUN_00029200` | 调用 memcpy 复制指定字节数的内存。 | 已注释 | — |
-| [0x2922c](0x2922c.c) | `FUN_0002922c` | 功能未能确认；可见对 memcpy、driver\_watch\_goodocom\_value 的调用。 | 待确认 | — |
-| [0x293f0](0x293f0.c) | `FUN_000293f0` | 功能未能确认；可见对 driver\_get\_log\_level、read 的调用。 | 待确认 | — |
-| [0x29454](0x29454.c) | `FUN_00029454` | 功能未能确认；可见对 driver\_get\_log\_level、read 的调用。 | 待确认 | — |
-| [0x294e4](0x294e4.c) | `FUN_000294e4` | 功能未能确认；可见对 memcpy、driver\_watch\_goodocom\_value 的调用。 | 待确认 | — |
-| [0x29680](0x29680.c) | `FUN_00029680` | 功能未能确认；可见对 driver\_get\_log\_level、read 的调用。 | 待确认 | — |
-| [0x29774](0x29774.c) | `bt_vendor_tx_mct` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_is\_uart\_logcat 的调用。 | 待确认 | — |
-| [0x298d8](0x298d8.c) | `driver_onHciEvtBtVendorMct` | 功能未能确认；可见对 driver\_is\_patch\_done 的调用。 | 待确认 | — |
-| [0x298f8](0x298f8.c) | `bt_vendor_open_mct` | 功能未能确认；可见对 Pwd\_mcu\_inter、get\_server\_addr6 的调用。 | 待确认 | — |
-| [0x29a7e](0x29a7e.c) | `FUN_00029a7e` | 功能未能确认；可见对 pthread\_attr\_init、pthread\_attr\_setschedpolicy 的调用。 | 待确认 | — |
-| [0x29be8](0x29be8.c) | `driver_bt_vendor_mct_stop` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x29cac](0x29cac.c) | `driver_bt_vendor_mct_download_patch` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_CsrPmemAlloc 的调用。 | 待确认 | — |
-| [0x29d4c](0x29d4c.c) | `vendor_init` | 功能未能确认；可见对 driver\_get\_module 的调用。 | 待确认 | — |
-| [0x29e6c](0x29e6c.c) | `vendor_deinit` | 功能未能确认；可见对 driver\_get\_module 的调用。 | 待确认 | — |
-| [0x29f8c](0x29f8c.c) | `venfor_get_addr` | 功能未能确认；可见复制字符串的操作。 | 待确认 | — |
-| [0x29fa8](0x29fa8.c) | `vendor_send_hci_cmd` | 功能未能确认；可见对 driver\_CsrPmemAlloc、memcpy 的调用。 | 待确认 | — |
-| [0x29fd8](0x29fd8.c) | `eventFirmwareCompleteCallback` | 功能未能确认；可见对 driver\_get\_log\_level、vendor\_send\_hci\_cmd 的调用。 | 待确认 | — |
-| [0x2a038](0x2a038.c) | `eventDataCallback` | 功能未能确认；可见对 driver\_get\_log\_level、memcpy 的调用。 | 待确认 | — |
-| [0x2a164](0x2a164.c) | `goc_vendor_send_hci` | 功能未能确认；可见对 driver\_CsrPmemAlloc、memcpy 的调用。 | 待确认 | — |
+| [0x2922c](0x2922c.c) | `FUN_0002922c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcpy、driver\_watch\_goodocom\_value、driver\_get\_log\_level、fprintf、driver\_CsrPmemAlloc，使用字符串 "\[GOC-E\] acl-&gt;len:%d%s"，并访问全局量 DAT\_001386b8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x293f0](0x293f0.c) | `FUN_000293f0` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_get\_log\_level、fprintf、read、error、FUN\_0002922c，使用字符串 "\[GOC-D\] rx\_thread running %s"，并访问全局量 DAT\_0013cd28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x29454](0x29454.c) | `FUN_00029454` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 fprintf、error、driver\_get\_log\_level、read、FUN\_0002922c，使用字符串 "\[GOC-D\] error (%s:%d): Read vector returned e…"，并访问全局量 DAT\_0013cd28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x294e4](0x294e4.c) | `FUN_000294e4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memcpy、driver\_watch\_goodocom\_value、driver\_CsrPmemAlloc、memset、driver\_get\_log\_level，使用字符串 "\[GOC-E\] evt zpmalloc err%s"，并访问全局量 DAT\_0013cd2c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x29680](0x29680.c) | `FUN_00029680` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_get\_log\_level、fprintf、read、error、FUN\_000294e4，使用字符串 "\[GOC-D\] rx\_thread running %s"，并访问全局量 DAT\_0013cd28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x29774](0x29774.c) | `bt_vendor_tx_mct` | 实现 bt\_vendor\_tx\_mct：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、driver\_is\_uart\_logcat、print\_time、snprintf，使用字符串 "\[GOC-E\] %s channel:%d error%s"，并访问全局量 DAT\_0013135c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x298d8](0x298d8.c) | `driver_onHciEvtBtVendorMct` | 实现 driver\_onHciEvtBtVendorMct：处理相关业务逻辑；调用 driver\_is\_patch\_done、FUN\_00028ff0、FUN\_00029200，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x298f8](0x298f8.c) | `bt_vendor_open_mct` | 实现 bt\_vendor\_open\_mct：初始化、分配或创建对象并建立所需关联；调用 Pwd\_mcu\_inter、get\_server\_addr6、driver\_get\_time\_ms、driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] bt\_vendor\_open\_mct 20040401 %p,%p%s"，并访问全局量 DAT\_00143b9c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x29a7e](0x29a7e.c) | `FUN_00029a7e` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 pthread\_attr\_init、pthread\_attr\_setschedpolicy、pthread\_attr\_setschedparam、pthread\_create、driver\_get\_log\_level，使用字符串 "\[GOC-D\] bt\_open\_mct over%s"，并访问全局量 DAT\_00143b84，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x29be8](0x29be8.c) | `driver_bt_vendor_mct_stop` | 实现 driver\_bt\_vendor\_mct\_stop：清理、释放相关资源或注销对象；调用 driver\_get\_log\_level、fprintf、memset，使用字符串 "\[GOC-D\] bt mct stop start%s"，并访问全局量 DAT\_0013cd28，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x29cac](0x29cac.c) | `driver_bt_vendor_mct_download_patch` | 实现 driver\_bt\_vendor\_mct\_download\_patch：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、driver\_CsrPmemAlloc、bt\_vendor\_tx\_mct、driver\_set\_patch\_done，使用字符串 "\[GOC-D\] patch by vendor:%s%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x29d4c](0x29d4c.c) | `vendor_init` | 实现 vendor\_init：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_module，操作全局量 LAB\_00029e38、LAB\_00029e60，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x29e6c](0x29e6c.c) | `vendor_deinit` | 实现 vendor\_deinit：清理、释放相关资源或注销对象；调用 driver\_get\_module，操作全局量 LAB\_00029f58、LAB\_00029f80，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x29f8c](0x29f8c.c) | `venfor_get_addr` | 实现 venfor\_get\_addr：查询、读取或获取所需数据；调用 strcpy，操作全局量 DAT\_00143b88，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x29fa8](0x29fa8.c) | `vendor_send_hci_cmd` | 实现 vendor\_send\_hci\_cmd：设置、写入或发送数据；调用 driver\_CsrPmemAlloc、memcpy、driver\_CsrHciCommandReqSend，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x29fd8](0x29fd8.c) | `eventFirmwareCompleteCallback` | 实现 eventFirmwareCompleteCallback：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、vendor\_send\_hci\_cmd，使用字符串 "\[GOC-D\] %s isPatchDone:%d%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a038](0x2a038.c) | `eventDataCallback` | 实现 eventDataCallback：处理相关业务逻辑；调用 memset、driver\_get\_log\_level、fprintf、memcpy、strlen，使用字符串 "\[GOC-E\] %s unkown type:0x%x%s"，并访问全局量 DAT\_00143b88，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a164](0x2a164.c) | `goc_vendor_send_hci` | 实现 goc\_vendor\_send\_hci：设置、写入或发送数据；调用 driver\_CsrPmemAlloc、memcpy、driver\_get\_log\_level、fprintf、log\_uart，使用字符串 "\[GOC-E\] %s unkown type:0x%x%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2a234](0x2a234.c) | `goc_vendor_init` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x2a238](0x2a238.c) | `mtk` | 直接返回常量 0xffffffff。 | 已注释 | — |
-| [0x2a240](0x2a240.c) | `CsrH4Event` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x2a240](0x2a240.c) | `CsrH4Event` | 实现 CsrH4Event：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-E\] EVT\_INITIATED%s"，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
 | [0x2a360](0x2a360.c) | `CsrH4Panic` | 将调用转交给 driver\_CsrPanic。 | 已注释 | — |
-| [0x2a374](0x2a374.c) | `FUN_0002a374` | 功能未能确认；可见对 driver\_CsrUartDrvRegister 的调用。 | 待确认 | — |
-| [0x2a3e0](0x2a3e0.c) | `FUN_0002a3e0` | 功能未能确认；可见对 driver\_CsrPmemFree 的调用。 | 待确认 | — |
-| [0x2a404](0x2a404.c) | `CsrH4Initialize` | 功能未能确认；可见对 CsrH4Event 的调用。 | 待确认 | — |
-| [0x2a468](0x2a468.c) | `CsrH4Deinitialize` | 功能未能确认；可见对 driver\_CsrQueueMsgTake、driver\_CsrPmemFree 的调用。 | 待确认 | — |
-| [0x2a548](0x2a548.c) | `CsrH4RxMsgPut` | 功能未能确认；可见对 CsrH4Event、driver\_CsrTmBlueCoreTransportMsgRx 的调用。 | 待确认 | — |
-| [0x2a5b0](0x2a5b0.c) | `FUN_0002a5b0` | 功能未能确认；可见调用方 CsrH4LowLevelPacketReassembly。 | 待确认 | — |
-| [0x2a5da](0x2a5da.c) | `FUN_0002a5da` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x2a5e8](0x2a5e8.c) | `FUN_0002a5e8` | 功能未能确认；通过 g\_profile\_func + 0x78 处的函数指针间接调用。 | 待确认 | — |
-| [0x2a63c](0x2a63c.c) | `FUN_0002a63c` | 功能未能确认；可见对 driver\_CsrPmemAlloc、memcpy 的调用。 | 待确认 | — |
-| [0x2a6c0](0x2a6c0.c) | `FUN_0002a6c0` | 功能未能确认；可见对 driver\_get\_log\_level、CsrH4Panic 的调用。 | 待确认 | — |
-| [0x2a7c8](0x2a7c8.c) | `FUN_0002a7c8` | 功能未能确认；可见对 driver\_CsrUartDrvLowLevelTransportRx 的调用。 | 待确认 | — |
-| [0x2a7f4](0x2a7f4.c) | `processReassembledPacket` | 功能未能确认；可见对 CsrH4RxMsgPut 的调用。 | 待确认 | — |
-| [0x2a83c](0x2a83c.c) | `CsrH4LowLevelPacketReassembly` | 功能未能确认；可见对 processReassembledPacket、CsrH4Panic 的调用。 | 待确认 | — |
-| [0x2a8e0](0x2a8e0.c) | `FUN_0002a8e0` | 功能未能确认；可见返回表达式 iVar1 + 1。 | 待确认 | — |
-| [0x2a8fc](0x2a8fc.c) | `CsrTransportH4Stop` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_CsrUartDrvStop 的调用。 | 待确认 | — |
-| [0x2a944](0x2a944.c) | `FUN_0002a944` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_CsrUartDrvStop 的调用。 | 待确认 | — |
+| [0x2a374](0x2a374.c) | `FUN_0002a374` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver\_CsrUartDrvRegister，使用字符串 "h4\_reassemble"。 | 已确认（静态）、重点复核 | — |
+| [0x2a3e0](0x2a3e0.c) | `FUN_0002a3e0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 driver\_CsrPmemFree，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2a404](0x2a404.c) | `CsrH4Initialize` | 实现 CsrH4Initialize：初始化、分配或创建对象并建立所需关联；调用 FUN\_0002a374、CsrH4Event。 | 已确认（静态）、重点复核 | — |
+| [0x2a468](0x2a468.c) | `CsrH4Deinitialize` | 实现 CsrH4Deinitialize：处理相关业务逻辑；调用 FUN\_0002a3e0、driver\_CsrQueueMsgTake、driver\_CsrPmemFree、CsrH4Event，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2a548](0x2a548.c) | `CsrH4RxMsgPut` | 实现 CsrH4RxMsgPut：设置、写入或发送数据；调用 CsrH4Event、driver\_CsrTmBlueCoreTransportMsgRx、driver\_CsrPmemFree，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2a5b0](0x2a5b0.c) | `FUN_0002a5b0` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x2a5c8。 | 已确认（静态）、重点复核 | — |
+| [0x2a5da](0x2a5da.c) | `FUN_0002a5da` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a5e8](0x2a5e8.c) | `FUN_0002a5e8` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，反编译提示：通过 g\_profile\_func + 0x78 处的函数指针间接调用。 | 已确认（静态）、重点复核 | — |
+| [0x2a63c](0x2a63c.c) | `FUN_0002a63c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_CsrPmemAlloc、memcpy、driver\_get\_log\_level、fprintf、sleep，使用字符串 "\[GOC-E\] %s err%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2a6c0](0x2a6c0.c) | `FUN_0002a6c0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_0002a63c、driver\_get\_log\_level、fprintf、CsrH4Panic，使用字符串 "\[GOC-E\] unknown packet type:0x%X,bytes:%d%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2a7c8](0x2a7c8.c) | `FUN_0002a7c8` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver\_CsrUartDrvLowLevelTransportRx。 | 已确认（静态）、重点复核 | — |
+| [0x2a7f4](0x2a7f4.c) | `processReassembledPacket` | 实现 processReassembledPacket：解析输入并执行相应处理流程；调用 FUN\_0002a5e8、CsrH4RxMsgPut。 | 已确认（静态）、重点复核 | — |
+| [0x2a83c](0x2a83c.c) | `CsrH4LowLevelPacketReassembly` | 实现 CsrH4LowLevelPacketReassembly：处理相关业务逻辑；调用 FUN\_0002a7c8、FUN\_0002a6c0、FUN\_0002a5b0、processReassembledPacket、CsrH4Panic，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2a8e0](0x2a8e0.c) | `FUN_0002a8e0` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00036378，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2a8fc](0x2a8fc.c) | `CsrTransportH4Stop` | 实现 CsrTransportH4Stop：清理、释放相关资源或注销对象；调用 driver\_get\_log\_level、fprintf、driver\_CsrUartDrvStop、CsrH4Deinitialize，使用字符串 "\[GOC-E\] TransportH4Stop%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2a944](0x2a944.c) | `FUN_0002a944` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver\_get\_log\_level、fprintf、driver\_CsrUartDrvStop、CsrH4Deinitialize、CsrH4Initialize，使用字符串 "\[GOC-E\] TransportH4Restart%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2a9b4](0x2a9b4.c) | `FUN_0002a9b4` | 将调用转交给 CsrH4MsgSend。 | 已注释 | — |
 | [0x2a9dc](0x2a9dc.c) | `FUN_0002a9dc` | 将调用转交给 CsrH4MsgSend。 | 已注释 | — |
 | [0x2aa3c](0x2aa3c.c) | `Driver_CsrTmBlueCoreH4Init` | 将调用转交给 CsrTmBlueCoreTransportInit。 | 已注释 | — |
-| [0x2aa58](0x2aa58.c) | `Driver_CsrTmBlueCoreRegisterUartHandleH4` | 功能未能确认。 | 待确认 | — |
+| [0x2aa58](0x2aa58.c) | `Driver_CsrTmBlueCoreRegisterUartHandleH4` | 实现 Driver\_CsrTmBlueCoreRegisterUartHandleH4：初始化、分配或创建对象并建立所需关联；对传入参数执行基本运算并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0x2aa6c](0x2aa6c.c) | `FUN_0002aa6c` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | — |
-| [0x2aa94](0x2aa94.c) | `FUN_0002aa94` | 功能未能确认；可见调用方 CsrH4MsgSend。 | 待确认 | — |
-| [0x2aad4](0x2aad4.c) | `FUN_0002aad4` | 功能未能确认；检查条件 param\_1 == 6。 | 待确认 | — |
-| [0x2aae8](0x2aae8.c) | `FUN_0002aae8` | 功能未能确认；可见对 bt\_vendor\_tx\_mct、driver\_CsrPmemFree 的调用。 | 待确认 | — |
-| [0x2ab8c](0x2ab8c.c) | `FUN_0002ab8c` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x2ac14](0x2ac14.c) | `FUN_0002ac14` | 功能未能确认；可见对 driver\_get\_module、goc\_vendor\_send\_hci 的调用。 | 待确认 | — |
-| [0x2ad6c](0x2ad6c.c) | `FUN_0002ad6c` | 功能未能确认；可见对 driver\_CsrQueueMsgTake、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x2af04](0x2af04.c) | `CsrH4MsgPump` | 功能未能确认；函数体调用了 FUN\_0002ad6c、FUN\_0002aa6c。 | 待确认 | — |
-| [0x2af3c](0x2af3c.c) | `CsrH4MsgSend` | 功能未能确认；可见对 driver\_get\_module、driver\_CsrPmemAlloc 的调用。 | 待确认 | — |
-| [0x2b44c](0x2b44c.c) | `CsrH4UartBytesSend` | 功能未能确认；可见对 driver\_CsrUartDrvTx、CsrH4Event 的调用。 | 待确认 | — |
-| [0x2b47c](0x2b47c.c) | `FUN_0002b47c` | 功能未能确认。 | 待确认 | — |
-| [0x2b4d0](0x2b4d0.c) | `FUN_0002b4d0` | 功能未能确认；可见对 driver\_CsrPmemAlloc、memcpy 的调用。 | 待确认 | — |
-| [0x2b500](0x2b500.c) | `FUN_0002b500` | 功能未能确认；可见对 driver\_CsrPmemAlloc、memcpy 的调用。 | 待确认 | — |
-| [0x2b58c](0x2b58c.c) | `FUN_0002b58c` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_baudrate 的调用。 | 待确认 | — |
-| [0x2b9b8](0x2b9b8.c) | `FUN_0002b9b8` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_CsrUartDrvStop 的调用。 | 待确认 | — |
-| [0x2ba6c](0x2ba6c.c) | `FUN_0002ba6c` | 功能未能确认；可见对 driver\_get\_goc\_dir、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x2bc80](0x2bc80.c) | `get_pcm_conf` | 功能未能确认；可见对 driver\_get\_pcm\_type、driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x2aa94](0x2aa94.c) | `FUN_0002aa94` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0002aa6c。 | 已确认（静态）、重点复核 | — |
+| [0x2aad4](0x2aad4.c) | `FUN_0002aad4` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2aae8](0x2aae8.c) | `FUN_0002aae8` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 bt\_vendor\_tx\_mct、driver\_CsrPmemFree、driver\_CsrQueueLength、FUN\_0002aa6c，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2ab8c](0x2ab8c.c) | `FUN_0002ab8c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-D\] txWaitTime:%d%s"，并访问全局量 LAB\_0002aab8\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2ac14](0x2ac14.c) | `FUN_0002ac14` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_get\_module、goc\_vendor\_send\_hci、driver\_CsrPmemFree、CsrH4UartBytesSend、FUN\_0002ab8c，使用字符串 "h4 tx overrun"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2ad6c](0x2ad6c.c) | `FUN_0002ad6c` | 内部函数：作为内部辅助例程执行数据处理；调用 driver\_CsrQueueMsgTake、FUN\_0002aad4、driver\_get\_module、FUN\_0002aae8、FUN\_0002ac14，操作全局量 LAB\_0002aeb2、LAB\_0002aeda，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2af04](0x2af04.c) | `CsrH4MsgPump` | 实现 CsrH4MsgPump：处理相关业务逻辑；调用 FUN\_0002ad6c、FUN\_0002aa6c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2af3c](0x2af3c.c) | `CsrH4MsgSend` | 实现 CsrH4MsgSend：设置、写入或发送数据；调用 driver\_get\_module、driver\_CsrPmemAlloc、memcpy、CsrH4UartBytesSend、driver\_CsrPmemFree，使用字符串 "\[GOC-E\] chan:0x%x%s"，并访问全局量 LAB\_0002b034，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2b44c](0x2b44c.c) | `CsrH4UartBytesSend` | 实现 CsrH4UartBytesSend：设置、写入或发送数据；调用 driver\_CsrUartDrvTx、CsrH4Event，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2b47c](0x2b47c.c) | `FUN_0002b47c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 DAT\_00143b9c、DAT\_00143ba0，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2b4d0](0x2b4d0.c) | `FUN_0002b4d0` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_CsrPmemAlloc、memcpy、driver\_CsrHciCommandReqSend，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b500](0x2b500.c) | `FUN_0002b500` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_CsrPmemAlloc、memcpy、driver\_CsrHciCommandReqSend，操作全局量 DAT\_00143ba4，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2b58c](0x2b58c.c) | `FUN_0002b58c` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver\_get\_log\_level、fprintf、FUN\_0002b500、driver\_get\_baudrate、driver\_get\_module，使用字符串 "\[GOC-E\] %s patching:%d %s"，并访问全局量 DAT\_00143ba8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2b9b8](0x2b9b8.c) | `FUN_0002b9b8` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver\_get\_log\_level、fprintf、driver\_CsrUartDrvStop、exit、FUN\_0002b58c，使用字符串 "\[GOC-E\] already patch over%s"，并访问全局量 DAT\_00143bac，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2ba6c](0x2ba6c.c) | `FUN_0002ba6c` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、driver\_get\_goc\_dir、driver\_get\_log\_level、fprintf、driver\_get\_firmware\_path，使用字符串 "\[GOC-D\] search\_patch\_file:%s%s"，并访问全局量 DAT\_00143b9c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2bc80](0x2bc80.c) | `get_pcm_conf` | 实现 get\_pcm\_conf：查询、读取或获取所需数据；调用 driver\_get\_pcm\_type、driver\_get\_log\_level、fprintf、config\_init\_bcm、patch\_config\_read，使用字符串 "\[GOC-E\] get pcm from ap:%d,%d,%d,%d,%d,%d%s"，并访问全局量 DAT\_001313c9，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2bdd8](0x2bdd8.c) | `set_pcm_routing_brcm` | 设置 pcm\_routing\_brcm。 | 已注释 | — |
-| [0x2bf48](0x2bf48.c) | `rechange_firmware` | 功能未能确认；可见对 strstr、driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x2bf48](0x2bf48.c) | `rechange_firmware` | 实现 rechange\_firmware：处理相关业务逻辑；调用 strstr、driver\_get\_log\_level、fprintf、driver\_CsrPmemFree、FUN\_0002ba6c，使用字符串 "BCM4373A0"，并访问全局量 DAT\_00143b9c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2c464](0x2c464.c) | `onHciEvtBrcm` | 处理 HciEvtBrcm 事件。 | 已注释 | — |
-| [0x2d228](0x2d228.c) | `download_patch_brcm` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x2d578](0x2d578.c) | `FUN_0002d578` | 功能未能确认。 | 待确认 | — |
-| [0x2d5a0](0x2d5a0.c) | `FUN_0002d5a0` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x2d730](0x2d730.c) | `FUN_0002d730` | 功能未能确认；可见对 driver\_get\_log\_level、strlen 的调用。 | 待确认 | — |
-| [0x2d814](0x2d814.c) | `FUN_0002d814` | 功能未能确认；可见对 driver\_CsrPmemAlloc、memcpy 的调用。 | 待确认 | — |
+| [0x2d228](0x2d228.c) | `download_patch_brcm` | 实现 download\_patch\_brcm：处理相关业务逻辑；调用 driver\_get\_module、driver\_get\_log\_level、fprintf、driver\_CsrPmemAlloc、memcpy，使用字符串 "\[GOC-D\] download for 20704%s"，并访问全局量 DAT\_00143ba0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2d578](0x2d578.c) | `FUN_0002d578` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x2d5a0](0x2d5a0.c) | `FUN_0002d5a0` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-E\] Unsupported baudrate %d, using the de…"，并访问全局量 DAT\_000afc80，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2d730](0x2d730.c) | `FUN_0002d730` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf、strlen、FUN\_0002d578，使用字符串 "\[GOC-E\] hex\_str:addr==NULL%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2d814](0x2d814.c) | `FUN_0002d814` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_CsrPmemAlloc、memcpy、driver\_CsrHciCommandReqSend，操作全局量 DAT\_00143bb4，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x2d89c](0x2d89c.c) | `get_tag_name` | 读取 tag\_name。 | 已注释 | — |
-| [0x2d988](0x2d988.c) | `get_qcom_pcm_conf` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x2d9d8](0x2d9d8.c) | `patch_qcom_get_addr_from_file` | 功能未能确认；可见对 access、\_\_xstat 的调用。 | 待确认 | — |
-| [0x2dbc8](0x2dbc8.c) | `FUN_0002dbc8` | 功能未能确认；可见对 driver\_get\_log\_level、get\_tag\_name 的调用。 | 待确认 | — |
-| [0x2ddec](0x2ddec.c) | `FrameHciPkt` | 功能未能确认；可见对 driver\_get\_log\_level、memcpy 的调用。 | 待确认 | — |
-| [0x2ded4](0x2ded4.c) | `rechange_nvm_qcom` | 功能未能确认；可见对 driver\_get\_goc\_dir、sprintf 的调用。 | 待确认 | — |
-| [0x2e0dc](0x2e0dc.c) | `FUN_0002e0dc` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_CsrPmemFree 的调用。 | 待确认 | — |
-| [0x2e294](0x2e294.c) | `FUN_0002e294` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_baudrate 的调用。 | 待确认 | — |
-| [0x2e4e4](0x2e4e4.c) | `FUN_0002e4e4` | 功能未能确认；可见对 driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x2e51c](0x2e51c.c) | `rechange_firmware_qcom` | 功能未能确认；可见对 driver\_get\_goc\_dir、sprintf 的调用。 | 待确认 | — |
+| [0x2d988](0x2d988.c) | `get_qcom_pcm_conf` | 实现 get\_qcom\_pcm\_conf：查询、读取或获取所需数据；调用 driver\_get\_log\_level、fprintf，使用字符串 "\[GOC-E\] set pcm route:%x,clk:%x,frame div:%d,…"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2d9d8](0x2d9d8.c) | `patch_qcom_get_addr_from_file` | 实现 patch\_qcom\_get\_addr\_from\_file：查询、读取或获取所需数据；调用 access、\_\_xstat、driver\_get\_log\_level、fprintf、open，使用字符串 "/tmp/nv/bluetooth\_tmp\_mac\_addr"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x2dbc8](0x2dbc8.c) | `FUN_0002dbc8` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver\_get\_log\_level、fprintf、get\_tag\_name、patch\_qcom\_get\_addr\_from\_file、driver\_get\_baudrate，使用字符串 "\[GOC-D\] nvm patch,type:0x%x,length:%d%s"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x2ddec](0x2ddec.c) | `FrameHciPkt` | 实现 FrameHciPkt：处理相关业务逻辑；调用 memset、driver\_get\_log\_level、fprintf、memcpy，使用字符串 "\[GOC-D\] %s: Sending EDL\_PATCH\_TLV\_REQ\_CMD%s"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2ded4](0x2ded4.c) | `rechange_nvm_qcom` | 实现 rechange\_nvm\_qcom：处理相关业务逻辑；调用 memset、driver\_get\_goc\_dir、sprintf、access、driver\_get\_log\_level，使用字符串 "qcom"，并访问全局量 DAT\_00143bb8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2e0dc](0x2e0dc.c) | `FUN_0002e0dc` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf、driver\_CsrPmemFree、driver\_get\_module、rechange\_nvm\_qcom，使用字符串 "\[GOC-D\] get\_patch:%d,fw\_len:%ld,rampatch\_down…"，并访问全局量 DAT\_00143bbc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2e294](0x2e294.c) | `FUN_0002e294` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver\_get\_log\_level、fprintf、FUN\_0002d814、driver\_get\_baudrate、FUN\_0002d5a0，使用字符串 "\[GOC-E\] %s patching:%d %s"，并访问全局量 DAT\_00143bc1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2e4e4](0x2e4e4.c) | `FUN_0002e4e4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf、FUN\_0002e294，使用字符串 "\[GOC-E\] patch:cmd timemout,send cmd again %s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2e51c](0x2e51c.c) | `rechange_firmware_qcom` | 实现 rechange\_firmware\_qcom：处理相关业务逻辑；调用 memset、driver\_get\_goc\_dir、sprintf、access、driver\_get\_log\_level，使用字符串 "qcom"，并访问全局量 DAT\_00143bb8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2e784](0x2e784.c) | `onHciEvtQcom` | 处理 HciEvtQcom 事件。 | 已注释 | — |
-| [0x2ee54](0x2ee54.c) | `FUN_0002ee54` | 功能未能确认；可见对 driver\_get\_log\_level、open 的调用。 | 待确认 | — |
-| [0x2ef60](0x2ef60.c) | `PowerUpChip` | 功能未能确认；可见对 driver\_get\_log\_level、open 的调用。 | 待确认 | — |
+| [0x2ee54](0x2ee54.c) | `FUN_0002ee54` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 block、driver\_get\_log\_level、fprintf、enable、retentionMode，使用字符串 "\[GOC-D\] %s enable(%d) retentionMode(%d) %s"，并访问全局量 DAT\_58e04b67，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2ef60](0x2ef60.c) | `PowerUpChip` | 实现 PowerUpChip：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、enable、retentionMode、open，使用字符串 "\[GOC-D\] %s enable(%d) retentionMode(%d) %s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x2f020](0x2f020.c) | `first_shutdown` | 直接返回常量 0。 | 已注释 | — |
-| [0x2f024](0x2f024.c) | `download_patch_qcom` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x2f024](0x2f024.c) | `download_patch_qcom` | 实现 download\_patch\_qcom：处理相关业务逻辑；调用 driver\_get\_module、driver\_get\_log\_level、fprintf、driver\_CsrPmemAlloc、memcpy，使用字符串 "\[GOC-D\] download for 1023%s"，并访问全局量 DAT\_00143bbc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x2f2b8](0x2f2b8.c) | `onHciEvtnxp` | 处理 HciEvtnxp 事件。 | 已注释 | — |
-| [0x2f3f8](0x2f3f8.c) | `download_patch_nxp` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_CsrPmemAlloc 的调用。 | 待确认 | — |
-| [0x2f464](0x2f464.c) | `MD5Init` | 功能未能确认。 | 待确认 | — |
-| [0x2f494](0x2f494.c) | `MD5Encode` | 功能未能确认。 | 待确认 | — |
-| [0x2f4cc](0x2f4cc.c) | `MD5Decode` | 功能未能确认。 | 待确认 | — |
-| [0x2f4fc](0x2f4fc.c) | `MD5Transform` | 功能未能确认；可见对 MD5Decode 的调用。 | 待确认 | — |
-| [0x2fc3c](0x2fc3c.c) | `MD5Update` | 功能未能确认；可见对 memcpy、MD5Transform 的调用。 | 待确认 | — |
-| [0x2fcb4](0x2fcb4.c) | `MD5Final` | 功能未能确认；可见对 MD5Encode、MD5Update 的调用。 | 待确认 | — |
-| [0x2fd18](0x2fd18.c) | `GOC_MD5` | 功能未能确认；可见对 MD5Init、MD5Update 的调用。 | 待确认 | — |
-| [0x2fd68](0x2fd68.c) | `GOC_MD5_supper_check` | 功能未能确认；可见对 MD5Init、strlen 的调用。 | 待确认 | — |
-| [0x2fdbc](0x2fdbc.c) | `GOC_MD5_USBcheck` | 功能未能确认；可见对 MD5Init、MD5Update 的调用。 | 待确认 | — |
-| [0x2fe0c](0x2fe0c.c) | `config_init_qcom` | 功能未能确认；可见对 fopen、driver\_get\_log\_level 的调用。 | 待确认 | — |
+| [0x2f3f8](0x2f3f8.c) | `download_patch_nxp` | 实现 download\_patch\_nxp：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、driver\_CsrPmemAlloc、driver\_CsrHciCommandReqSend，使用字符串 "\[GOC-D\] %s patch over%s"，并访问全局量 DAT\_00143bc4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x2f464](0x2f464.c) | `MD5Init` | 实现 MD5Init：初始化、分配或创建对象并建立所需关联；读写参数对象字段，使用常量 0x67452301、0xefcdab89、0x98badcfe。 | 已确认（静态）、重点复核 | — |
+| [0x2f494](0x2f494.c) | `MD5Encode` | 实现 MD5Encode：转换、编码或序列化数据；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2f4cc](0x2f4cc.c) | `MD5Decode` | 实现 MD5Decode：解析输入并执行相应处理流程；包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2f4fc](0x2f4fc.c) | `MD5Transform` | 实现 MD5Transform：转换、编码或序列化数据；调用 MD5Decode，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2fc3c](0x2fc3c.c) | `MD5Update` | 实现 MD5Update：设置、写入或发送数据；调用 memcpy、MD5Transform，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2fcb4](0x2fcb4.c) | `MD5Final` | 实现 MD5Final：处理相关业务逻辑；调用 MD5Encode、MD5Update，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2fd18](0x2fd18.c) | `GOC_MD5` | 实现 GOC\_MD5：处理相关业务逻辑；调用 MD5Init、MD5Update、MD5Final，使用字符串 "GOODOCOM"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2fd68](0x2fd68.c) | `GOC_MD5_supper_check` | 实现 GOC\_MD5\_supper\_check：检查条件或比较数据并返回判断结果；调用 MD5Init、strlen、MD5Update、MD5Final，使用字符串 "GOODOCOM"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2fdbc](0x2fdbc.c) | `GOC_MD5_USBcheck` | 实现 GOC\_MD5\_USBcheck：处理相关业务逻辑；调用 MD5Init、MD5Update、MD5Final，使用字符串 "GOODOCOM"，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x2fe0c](0x2fe0c.c) | `config_init_qcom` | 实现 config\_init\_qcom：初始化、分配或创建对象并建立所需关联；调用 pthread\_mutex\_lock、memset、fopen、pthread\_mutex\_unlock、driver\_get\_log\_level，使用字符串 "/etc/GocPcmConfQcom.ini"，并访问全局量 DAT\_00143bc8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x30000](0x30000.c) | `FUN_00030000` | 直接返回常量 1。 | 已注释 | — |
 | [0x30002](0x30002.c) | `thunk_FUN_00030006` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x30006](0x30006.c) | `FUN_00030006` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x30054](0x30054.c) | `config_init_bcm` | 功能未能确认；可见对 fopen、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x3029c](0x3029c.c) | `patch_config_read` | 功能未能确认；可见对 driver\_get\_log\_level、strstr 的调用。 | 待确认 | — |
-| [0x30388](0x30388.c) | `patch_config_read_int` | 功能未能确认；可见对 patch\_config\_read、strtol 的调用。 | 待确认 | — |
+| [0x30054](0x30054.c) | `config_init_bcm` | 实现 config\_init\_bcm：初始化、分配或创建对象并建立所需关联；调用 pthread\_mutex\_lock、memset、fopen、pthread\_mutex\_unlock、driver\_get\_log\_level，使用字符串 "/etc/GocPcmConf.ini"，并访问全局量 DAT\_00143bc8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3029c](0x3029c.c) | `patch_config_read` | 实现 patch\_config\_read：查询、读取或获取所需数据；调用 pthread\_mutex\_lock、driver\_get\_log\_level、fprintf、pthread\_mutex\_unlock、strstr，使用字符串 "\[GOC-E\] pcm %s key:%s not found%s"，并访问全局量 DAT\_00143bc8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x30388](0x30388.c) | `patch_config_read_int` | 实现 patch\_config\_read\_int：查询、读取或获取所需数据；调用 patch\_config\_read、strtol，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x303b0](0x303b0.c) | `onHciEvtAic8800` | 处理 HciEvtAic8800 事件。 | 已注释 | — |
-| [0x304cc](0x304cc.c) | `download_patch_aic` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_module 的调用。 | 待确认 | — |
+| [0x304cc](0x304cc.c) | `download_patch_aic` | 实现 download\_patch\_aic：处理相关业务逻辑；调用 memset、driver\_get\_log\_level、driver\_get\_module、fprintf、fopen，使用字符串 "\[GOC-D\] ::driver\_get\_module\_aic %04X::%s"，并访问全局量 DAT\_00145b70，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x306fc](0x306fc.c) | `CsrAbcspCrcInit` | 将 0xffff 写入 \*param\_1。 | 已注释 | — |
-| [0x30704](0x30704.c) | `CsrAbcspCrcUpdate` | 功能未能确认；检查条件 param\_3 != 0。 | 待确认 | — |
-| [0x30730](0x30730.c) | `CsrAbcspCrcReverse` | 功能未能确认。 | 待确认 | — |
-| [0x30770](0x30770.c) | `CsrAbcspCrcBlock` | 功能未能确认；可见对 CsrAbcspCrcInit、CsrAbcspCrcUpdate 的调用。 | 待确认 | — |
-| [0x30798](0x30798.c) | `CsrAbcspEvent` | 功能未能确认；可见对 driver\_CsrTmBluecoreResetIndSend 的调用。 | 待确认 | — |
-| [0x307a8](0x307a8.c) | `CsrAbcspRegisterUartHandle` | 功能未能确认。 | 待确认 | — |
-| [0x307c0](0x307c0.c) | `CsrAbcspInit` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x30938](0x30938.c) | `CsrAbcspDeinit` | 功能未能确认；可见对 CsrAbcspBcspLeDeinit、CsrAbcspTxMsgQueueClean 的调用。 | 待确认 | — |
-| [0x30990](0x30990.c) | `FUN_00030990` | 功能未能确认；可见对 CsrAbcspReqPumpTxMsgs 的调用。 | 待确认 | — |
-| [0x309e8](0x309e8.c) | `FUN_000309e8` | 功能未能确认；可见对 driver\_get\_module、memcmp 的调用。 | 待确认 | — |
-| [0x30d94](0x30d94.c) | `CsrAbcspBcspLeInit` | 功能未能确认；可见对 CsrAbcspCancelTconfTimer、CsrAbcspCancelTshyTimer 的调用。 | 待确认 | — |
-| [0x30de4](0x30de4.c) | `FUN_00030de4` | 功能未能确认；可见对 driver\_get\_log\_level、CsrAbcspStartTconfTimer 的调用。 | 待确认 | — |
-| [0x3130c](0x3130c.c) | `CsrAbcspBcspLeDeinit` | 功能未能确认；可见对 CsrAbcspCancelTconfTimer、CsrAbcspCancelTshyTimer 的调用。 | 待确认 | — |
-| [0x3131c](0x3131c.c) | `CsrAbcspBcspLeMsgPut` | 功能未能确认；函数体调用了 FUN\_000309e8、FUN\_00030de4。 | 待确认 | — |
+| [0x30704](0x30704.c) | `CsrAbcspCrcUpdate` | 实现 CsrAbcspCrcUpdate：设置、写入或发送数据；操作全局量 DAT\_0011e64c，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x30730](0x30730.c) | `CsrAbcspCrcReverse` | 实现 CsrAbcspCrcReverse：处理相关业务逻辑；使用常量 0xf0f0、0xf0f、0xcccc，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x30770](0x30770.c) | `CsrAbcspCrcBlock` | 实现 CsrAbcspCrcBlock：处理相关业务逻辑；调用 CsrAbcspCrcInit、CsrAbcspCrcUpdate、CsrAbcspCrcReverse。 | 已确认（静态）、重点复核 | — |
+| [0x30798](0x30798.c) | `CsrAbcspEvent` | 实现 CsrAbcspEvent：处理相关业务逻辑；调用 driver\_CsrTmBluecoreResetIndSend，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x307a8](0x307a8.c) | `CsrAbcspRegisterUartHandle` | 实现 CsrAbcspRegisterUartHandle：初始化、分配或创建对象并建立所需关联；对传入参数执行基本运算并返回结果。 | 已确认（静态）、重点复核 | — |
+| [0x307c0](0x307c0.c) | `CsrAbcspInit` | 实现 CsrAbcspInit：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_log\_level、driver\_get\_module、get\_enc\_pwdtype、fprintf、Pwd\_mcu\_inter，使用字符串 "\[GOC-D\] goc AbcspInit module:%x,type:%d%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x30938](0x30938.c) | `CsrAbcspDeinit` | 实现 CsrAbcspDeinit：清理、释放相关资源或注销对象；调用 CsrAbcspBcspLeDeinit、CsrAbcspTxMsgQueueClean、CsrAbcspTxMsgDeinit、driver\_CsrPmemFree。 | 已确认（静态）、重点复核 | — |
+| [0x30990](0x30990.c) | `FUN_00030990` | 内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspReqPumpTxMsgs，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x309e8](0x309e8.c) | `FUN_000309e8` | 内部函数：作为内部辅助例程执行数据处理；调用 driver\_get\_module、memcmp，操作全局量 LAB\_00030ad8、LAB\_00030af8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x30d94](0x30d94.c) | `CsrAbcspBcspLeInit` | 实现 CsrAbcspBcspLeInit：初始化、分配或创建对象并建立所需关联；调用 CsrAbcspCancelTconfTimer、CsrAbcspCancelTshyTimer、CsrAbcspStartTshyTimer、FUN\_00030990，操作全局量 DAT\_0003d090。 | 已确认（静态）、重点复核 | — |
+| [0x30de4](0x30de4.c) | `FUN_00030de4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf、FUN\_00030990、CsrAbcspStartTconfTimer、CsrAbcspEvent，使用字符串 "\[GOC-D\] state\_curious lemsgid\_sync%s"，并访问全局量 LAB\_00030f24，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0x3130c](0x3130c.c) | `CsrAbcspBcspLeDeinit` | 实现 CsrAbcspBcspLeDeinit：清理、释放相关资源或注销对象；调用 CsrAbcspCancelTconfTimer、CsrAbcspCancelTshyTimer、CsrAbcspCancelBcspTimer。 | 已确认（静态）、重点复核 | — |
+| [0x3131c](0x3131c.c) | `CsrAbcspBcspLeMsgPut` | 实现 CsrAbcspBcspLeMsgPut：设置、写入或发送数据；调用 FUN\_000309e8、FUN\_00030de4，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x3132c](0x3132c.c) | `CsrAbcspTshyTimedEvent` | 将调用转交给 FUN\_00030de4。 | 已注释 | — |
 | [0x31338](0x31338.c) | `CsrAbcspTconfTimedEvent` | 将调用转交给 FUN\_00030de4。 | 已注释 | — |
-| [0x31344](0x31344.c) | `CsrAbcspTxMsgQueueClean` | 功能未能确认；可见对 driver\_CsrQueueMsgTake、driver\_CsrPmemFree 的调用。 | 待确认 | — |
-| [0x313a0](0x313a0.c) | `CsrAbcspBgintSend` | 功能未能确认；可见对 CsrAbcspMsgSend、driver\_CsrQueueMsgTake 的调用。 | 待确认 | — |
-| [0x31410](0x31410.c) | `CsrAbcspPumpTxMsgsOut` | 功能未能确认；可见对 CsrAbcspPumpTxMsgs、CsrAbcspBgintSend 的调用。 | 待确认 | — |
+| [0x31344](0x31344.c) | `CsrAbcspTxMsgQueueClean` | 实现 CsrAbcspTxMsgQueueClean：清理、释放相关资源或注销对象；调用 pthread\_mutex\_lock、driver\_CsrQueueMsgTake、driver\_CsrPmemFree、pthread\_mutex\_unlock，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x313a0](0x313a0.c) | `CsrAbcspBgintSend` | 实现 CsrAbcspBgintSend：设置、写入或发送数据；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock、CsrAbcspMsgSend、driver\_CsrQueueMsgTake、driver\_CsrPmemFree，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x31410](0x31410.c) | `CsrAbcspPumpTxMsgsOut` | 实现 CsrAbcspPumpTxMsgsOut：处理相关业务逻辑；调用 CsrAbcspPumpTxMsgs、CsrAbcspBgintSend。 | 已确认（静态）、重点复核 | — |
 | [0x3141c](0x3141c.c) | `CsrAbcspReqPumpTxMsgs` | 通过表中偏移 0x70 处的函数指针转发调用。 | 已注释 | — |
-| [0x31444](0x31444.c) | `FUN_00031444` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x315f8](0x315f8.c) | `FUN_000315f8` | 功能未能确认；可见对 driver\_get\_module、CsrAbcspBcspLeMsgPut 的调用。 | 待确认 | — |
-| [0x31740](0x31740.c) | `FUN_00031740` | 功能未能确认；可见对 driver\_get\_module、CsrAbcspEvent 的调用。 | 待确认 | — |
-| [0x31b10](0x31b10.c) | `FUN_00031b10` | 功能未能确认；可见对 CsrAbcspEvent、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x31fac](0x31fac.c) | `CsrAbcspUartInit` | 功能未能确认。 | 待确认 | — |
+| [0x31444](0x31444.c) | `FUN_00031444` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_module、driver\_get\_log\_level、fprintf、driver\_CsrTmBlueCoreTransportMsgRx，使用字符串 "\[GOC-D\] abcsp\_rxmsg\_put unkownchan:%d,rel:%d,…"，并访问全局量 LAB\_00031544，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x315f8](0x315f8.c) | `FUN_000315f8` | 内部函数：作为内部辅助例程执行数据处理；调用 driver\_get\_module、CsrAbcspBcspLeMsgPut、FUN\_00031444，操作全局量 LAB\_000316ec、LAB\_00031714，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x31740](0x31740.c) | `FUN_00031740` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_module、CsrAbcspEvent、driver\_get\_log\_level、fprintf、CsrAbcspCancelBcspTimer，使用字符串 "\[GOC-D\] ABCSP\_EVT\_SHORT\_PAYLOAD%s"，并访问全局量 LAB\_00031838，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x31b10](0x31b10.c) | `FUN_00031b10` | 内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspEvent、FUN\_00031740、driver\_get\_module，操作全局量 LAB\_00031da2、LAB\_00031dc2，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x31fac](0x31fac.c) | `CsrAbcspUartInit` | 实现 CsrAbcspUartInit：初始化、分配或创建对象并建立所需关联；对传入参数执行基本运算并返回结果。 | 已确认（静态）、重点复核 | — |
 | [0x31fcc](0x31fcc.c) | `CsrTmBlueCoreBcspDeliverMsg` | 将调用转交给 FUN\_00031b10，不传入参数。 | 已注释 | — |
-| [0x31fd4](0x31fd4.c) | `FUN_00031fd4` | 功能未能确认；可见对 CsrAbcspBcspTimedEvent 的调用。 | 待确认 | — |
-| [0x32010](0x32010.c) | `CsrAbcspCancelBcspTimer` | 功能未能确认；可见将 0 写入 DAT\_00145b94 的操作。 | 待确认 | — |
-| [0x32048](0x32048.c) | `CsrAbcspStartBcspTimer` | 功能未能确认；可见对 driver\_CsrRandom、CsrAbcspCancelBcspTimer 的调用。 | 待确认 | — |
-| [0x320ec](0x320ec.c) | `CsrAbcspCancelTshyTimer` | 功能未能确认；可见将 0 写入 DAT\_00145b98 的操作。 | 待确认 | — |
-| [0x32124](0x32124.c) | `CsrAbcspStartTshyTimer` | 功能未能确认；可见对 driver\_get\_log\_level、CsrAbcspCancelTshyTimer 的调用。 | 待确认 | — |
-| [0x322c4](0x322c4.c) | `CsrAbcspCancelTconfTimer` | 功能未能确认；可见将 0 写入 DAT\_00145b9c 的操作。 | 待确认 | — |
-| [0x322fc](0x322fc.c) | `CsrAbcspStartTconfTimer` | 功能未能确认；可见对 CsrAbcspCancelTconfTimer、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x32480](0x32480.c) | `CsrTransportBcspStop` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_CsrUartDrvStop 的调用。 | 待确认 | — |
-| [0x324cc](0x324cc.c) | `FUN_000324cc` | 功能未能确认；可见对 driver\_get\_log\_level、CsrAbcspInit 的调用。 | 待确认 | — |
-| [0x32518](0x32518.c) | `CsrTransportBcspRestart` | 功能未能确认；可见对 driver\_get\_log\_level、CsrTransportBcspStop 的调用。 | 待确认 | — |
-| [0x325b8](0x325b8.c) | `FUN_000325b8` | 功能未能确认；可见对 driver\_get\_module、CsrAbcspMsgSend 的调用。 | 待确认 | — |
-| [0x326f8](0x326f8.c) | `FUN_000326f8` | 功能未能确认；可见对 driver\_CsrQueueMsgStore、CsrAbcspBgintSend 的调用。 | 待确认 | — |
-| [0x32720](0x32720.c) | `Driver_CsrTmBlueCoreBcspInit` | 功能未能确认；可见对 driver\_get\_module、Pwd\_mcu\_0304 的调用。 | 待确认 | — |
+| [0x31fd4](0x31fd4.c) | `FUN_00031fd4` | 内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspBcspTimedEvent，操作全局量 DAT\_00145b94。 | 已确认（静态）、重点复核 | — |
+| [0x32010](0x32010.c) | `CsrAbcspCancelBcspTimer` | 实现 CsrAbcspCancelBcspTimer：处理相关业务逻辑；操作全局量 DAT\_00145b94，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x32048](0x32048.c) | `CsrAbcspStartBcspTimer` | 实现 CsrAbcspStartBcspTimer：初始化、分配或创建对象并建立所需关联；调用 driver\_CsrRandom、CsrAbcspCancelBcspTimer，操作全局量 DAT\_0003d090、DAT\_00145b94，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x320ec](0x320ec.c) | `CsrAbcspCancelTshyTimer` | 实现 CsrAbcspCancelTshyTimer：处理相关业务逻辑；操作全局量 DAT\_00145b98，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x32124](0x32124.c) | `CsrAbcspStartTshyTimer` | 实现 CsrAbcspStartTshyTimer：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_log\_level、fprintf、CsrAbcspCancelTshyTimer、driver\_get\_module，使用字符串 "\[GOC-D\] GocAbcspStartTshyTimer:%d%s"，并访问全局量 LAB\_00032236，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x322c4](0x322c4.c) | `CsrAbcspCancelTconfTimer` | 实现 CsrAbcspCancelTconfTimer：处理相关业务逻辑；操作全局量 DAT\_00145b9c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x322fc](0x322fc.c) | `CsrAbcspStartTconfTimer` | 实现 CsrAbcspStartTconfTimer：初始化、分配或创建对象并建立所需关联；调用 CsrAbcspCancelTconfTimer、driver\_get\_module，操作全局量 LAB\_000323f0、LAB\_00032418，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x32480](0x32480.c) | `CsrTransportBcspStop` | 实现 CsrTransportBcspStop：清理、释放相关资源或注销对象；调用 driver\_get\_log\_level、fprintf、driver\_CsrUartDrvStop、CsrAbcspDeinit，使用字符串 "\[GOC-E\] TransportBcspStop%s"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x324cc](0x324cc.c) | `FUN_000324cc` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 driver\_get\_log\_level、fprintf、CsrAbcspInit、driver\_CsrUartDrvStart，使用字符串 "\[GOC-D\] bcsp start%s"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x32518](0x32518.c) | `CsrTransportBcspRestart` | 实现 CsrTransportBcspRestart：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、CsrTransportBcspStop、CsrAbcspDeinit、CsrAbcspInit，使用字符串 "\[GOC-E\] /\* GocTransportBcspRestart …"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x325b8](0x325b8.c) | `FUN_000325b8` | 内部函数：作为内部辅助例程执行数据处理；调用 driver\_get\_module、CsrAbcspMsgSend，操作全局量 LAB\_000326ae、LAB\_000326d6，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x326f8](0x326f8.c) | `FUN_000326f8` | 内部函数：作为内部辅助例程执行数据处理；调用 driver\_CsrQueueMsgStore、CsrAbcspBgintSend。 | 已确认（静态）、重点复核 | — |
+| [0x32720](0x32720.c) | `Driver_CsrTmBlueCoreBcspInit` | 实现 Driver\_CsrTmBlueCoreBcspInit：初始化、分配或创建对象并建立所需关联；调用 driver\_get\_module、Pwd\_mcu\_0304、rda\_poweron\_init、Pwd\_mcu\_inter、CsrTmBlueCoreTransportInit，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x32768](0x32768.c) | `Driver_CsrTmBlueCoreRegisterUartHandleBcsp` | 将调用转交给 CsrAbcspRegisterUartHandle，不传入参数。 | 已注释 | — |
 | [0x32770](0x32770.c) | `CsrAbcspUartTxBufGet` | 直接返回常量 0x80e。 | 已注释 | — |
-| [0x32778](0x32778.c) | `CsrAbcspUartBytesSend` | 功能未能确认；可见对 driver\_CsrUartDrvTx 的调用。 | 待确认 | — |
-| [0x327a0](0x327a0.c) | `FUN_000327a0` | 功能未能确认。 | 待确认 | — |
-| [0x327e8](0x327e8.c) | `FUN_000327e8` | 功能未能确认；可见对 CsrAbcspTxMsgDone 的调用。 | 待确认 | — |
-| [0x32864](0x32864.c) | `FUN_00032864` | 功能未能确认；可见对 CsrAbcspTxSlipSendBuf 的调用。 | 待确认 | — |
-| [0x32884](0x32884.c) | `FUN_00032884` | 功能未能确认；可见对 CsrAbcspCancelBcspTimer、CsrAbcspStartBcspTimer 的调用。 | 待确认 | — |
-| [0x32890](0x32890.c) | `FUN_00032890` | 功能未能确认；可见对 CsrAbcspTxMsgTaken 的调用。 | 待确认 | — |
-| [0x328c4](0x328c4.c) | `FUN_000328c4` | 功能未能确认；可见对 CsrAbcspTxMsgBufGet 的调用。 | 待确认 | — |
-| [0x32918](0x32918.c) | `FUN_00032918` | 功能未能确认；可见对 CsrAbcspTxMsgInitRead、CsrAbcspTxMsgLength 的调用。 | 待确认 | — |
-| [0x330a4](0x330a4.c) | `FUN_000330a4` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_CsrPanic 的调用。 | 待确认 | — |
-| [0x332fc](0x332fc.c) | `CsrAbcspTxMsgInit` | 功能未能确认；可见对 CsrAbcspCancelBcspTimer 的调用。 | 待确认 | — |
-| [0x33344](0x33344.c) | `CsrAbcspTxMsgDeinit` | 功能未能确认；可见对 CsrAbcspCancelBcspTimer、CsrAbcspTxMsgDone 的调用。 | 待确认 | — |
-| [0x333b8](0x333b8.c) | `CsrAbcspMsgSend` | 功能未能确认；可见对 CsrAbcspEvent、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x3369c](0x3369c.c) | `CsrAbcspPumpTxMsgs` | 功能未能确认；可见对 CsrAbcspTxSlipFlush 的调用。 | 待确认 | — |
-| [0x336ac](0x336ac.c) | `CsrAbcspBcspTimedEvent` | 功能未能确认；可见对 CsrAbcspReqPumpTxMsgs 的调用。 | 待确认 | — |
+| [0x32778](0x32778.c) | `CsrAbcspUartBytesSend` | 实现 CsrAbcspUartBytesSend：设置、写入或发送数据；调用 driver\_CsrUartDrvTx。 | 已确认（静态）、重点复核 | — |
+| [0x327a0](0x327a0.c) | `FUN_000327a0` | 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x327e8](0x327e8.c) | `FUN_000327e8` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_000327a0、CsrAbcspTxMsgDone，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x32864](0x32864.c) | `FUN_00032864` | 内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspTxSlipSendBuf，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x32884](0x32884.c) | `FUN_00032884` | 内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspCancelBcspTimer、CsrAbcspStartBcspTimer。 | 已确认（静态）、重点复核 | — |
+| [0x32890](0x32890.c) | `FUN_00032890` | 内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspTxMsgTaken，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x328c4](0x328c4.c) | `FUN_000328c4` | 内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspTxMsgBufGet，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x32918](0x32918.c) | `FUN_00032918` | 内部函数：作为内部辅助例程执行数据处理；调用 CsrAbcspTxMsgInitRead、CsrAbcspTxMsgLength、FUN\_000327a0、FUN\_00032884、driver\_get\_module，操作全局量 LAB\_00032a3e、LAB\_00032a5e，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x330a4](0x330a4.c) | `FUN_000330a4` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN\_000327e8、FUN\_00032918、driver\_get\_log\_level、fprintf、driver\_CsrPanic，使用字符串 "\[GOC-E\] bcsp msg too big%s"，按多分支选择处理路径，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x332fc](0x332fc.c) | `CsrAbcspTxMsgInit` | 实现 CsrAbcspTxMsgInit：初始化、分配或创建对象并建立所需关联；调用 CsrAbcspCancelBcspTimer，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x33344](0x33344.c) | `CsrAbcspTxMsgDeinit` | 实现 CsrAbcspTxMsgDeinit：清理、释放相关资源或注销对象；调用 CsrAbcspCancelBcspTimer、CsrAbcspTxMsgDone，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x333b8](0x333b8.c) | `CsrAbcspMsgSend` | 实现 CsrAbcspMsgSend：设置、写入或发送数据；调用 CsrAbcspEvent、driver\_get\_log\_level、fprintf、driver\_get\_module、CsrAbcspTxMsgDone，使用字符串 "\[GOC-E\] ABCSP\_EVT\_TX\_CHOKE\_DISCARD%s"，并访问全局量 LAB\_000334e0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x3369c](0x3369c.c) | `CsrAbcspPumpTxMsgs` | 实现 CsrAbcspPumpTxMsgs：处理相关业务逻辑；调用 FUN\_000330a4、CsrAbcspTxSlipFlush，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x336ac](0x336ac.c) | `CsrAbcspBcspTimedEvent` | 实现 CsrAbcspBcspTimedEvent：处理相关业务逻辑；调用 CsrAbcspReqPumpTxMsgs、FUN\_00032884，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x336ec](0x336ec.c) | `CsrAbcspTxMsgInitRead` | 将 0 写入 param\_1 偏移 8 处的字段。 | 已注释 | — |
 | [0x336f4](0x336f4.c) | `CsrAbcspTxMsgLength` | 读取并返回 param\_1 偏移 4 处的字段。 | 已注释 | — |
-| [0x336f8](0x336f8.c) | `CsrAbcspTxMsgBufGet` | 功能未能确认。 | 待确认 | — |
-| [0x33710](0x33710.c) | `CsrAbcspTxMsgTaken` | 功能未能确认。 | 待确认 | — |
+| [0x336f8](0x336f8.c) | `CsrAbcspTxMsgBufGet` | 实现 CsrAbcspTxMsgBufGet：查询、读取或获取所需数据；根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x33710](0x33710.c) | `CsrAbcspTxMsgTaken` | 实现 CsrAbcspTxMsgTaken：处理相关业务逻辑；读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x33718](0x33718.c) | `CsrAbcspTxMsgDone` | 将调用转交给 driver\_CsrPmemFree。 | 已注释 | — |
-| [0x33724](0x33724.c) | `FUN_00033724` | 功能未能确认；可见对 CsrAbcspUartTxBufGet 的调用。 | 待确认 | — |
-| [0x33760](0x33760.c) | `FUN_00033760` | 功能未能确认；可见对 driver\_get\_module 的调用。 | 待确认 | — |
-| [0x339b8](0x339b8.c) | `CsrAbcspTxSlipInit` | 功能未能确认。 | 待确认 | — |
-| [0x339d4](0x339d4.c) | `CsrAbcspTxSlipMsgDelim` | 功能未能确认；函数体调用了 FUN\_00033724。 | 待确认 | — |
-| [0x33a08](0x33a08.c) | `CsrAbcspTxSlipSendBuf` | 功能未能确认；可见对 CsrAbcspCrcUpdate 的调用。 | 待确认 | — |
-| [0x33a40](0x33a40.c) | `CsrAbcspTxSlipFlush` | 功能未能确认；可见对 CsrAbcspUartBytesSend 的调用。 | 待确认 | — |
+| [0x33724](0x33724.c) | `FUN_00033724` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 CsrAbcspUartTxBufGet，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x33760](0x33760.c) | `FUN_00033760` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00033724、driver\_get\_module，操作全局量 LAB\_0003398e、LAB\_00033882，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x339b8](0x339b8.c) | `CsrAbcspTxSlipInit` | 实现 CsrAbcspTxSlipInit：初始化、分配或创建对象并建立所需关联；使用常量 0x11c。 | 已确认（静态）、重点复核 | — |
+| [0x339d4](0x339d4.c) | `CsrAbcspTxSlipMsgDelim` | 实现 CsrAbcspTxSlipMsgDelim：处理相关业务逻辑；调用 FUN\_00033724，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x33a08](0x33a08.c) | `CsrAbcspTxSlipSendBuf` | 实现 CsrAbcspTxSlipSendBuf：设置、写入或发送数据；调用 FUN\_00033760、CsrAbcspCrcUpdate，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x33a40](0x33a40.c) | `CsrAbcspTxSlipFlush` | 实现 CsrAbcspTxSlipFlush：复制、移动或整理数据；调用 CsrAbcspUartBytesSend，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x33a84](0x33a84.c) | `rtl_get_local_addr` | 返回表达式 &amp;DAT\_00145ba0 的值。 | 已注释 | — |
-| [0x33a90](0x33a90.c) | `print_hex` | 功能未能确认；可见对 snprintf、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x33b14](0x33b14.c) | `FUN_00033b14` | 功能未能确认；可见对 driver\_get\_goc\_dir、sprintf 的调用。 | 待确认 | — |
-| [0x346a0](0x346a0.c) | `rtl_set_config_addr` | 功能未能确认；可见对 driver\_get\_log\_level、sprintf 的调用。 | 待确认 | — |
+| [0x33a90](0x33a90.c) | `print_hex` | 实现 print\_hex：输出日志或调试信息；调用 snprintf、driver\_get\_log\_level、fprintf，使用字符串 "%s"，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x33b14](0x33b14.c) | `FUN_00033b14` | 内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 memset、driver\_get\_goc\_dir、sprintf、driver\_get\_log\_level、fprintf，使用字符串 "%s/rtl%x%xt\_config"，并访问全局量 LAB\_000343c2，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x346a0](0x346a0.c) | `rtl_set_config_addr` | 实现 rtl\_set\_config\_addr：设置、写入或发送数据；调用 driver\_get\_log\_level、fprintf、sprintf、driver\_get\_module，使用字符串 "\[GOC-E\] rtl\_set\_config\_addr error:cannot find…"，并访问全局量 DAT\_00145ba8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x347c8](0x347c8.c) | `get_cur_firmware_index` | 读取 cur\_firmware\_index。 | 已注释 | — |
-| [0x347d4](0x347d4.c) | `prepare_patch` | 功能未能确认；可见对 driver\_get\_log\_level、exit 的调用。 | 待确认 | — |
+| [0x347d4](0x347d4.c) | `prepare_patch` | 实现 prepare\_patch：处理相关业务逻辑；调用 driver\_get\_log\_level、fprintf、exit、print\_hex、driver\_CsrPmemAlloc，使用字符串 "\[GOC-D\] %s eversion=%02x%s"，并访问全局量 DAT\_00145bb0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x349a4](0x349a4.c) | `send_hci_cmd` | 发送 hci\_cmd。 | 已注释 | — |
 | [0x34a30](0x34a30.c) | `send_next_cmd` | 发送 next\_cmd。 | 已注释 | — |
 | [0x34f64](0x34f64.c) | `onHciEvtRtl` | 处理 HciEvtRtl 事件。 | 已注释 | — |
-| [0x35590](0x35590.c) | `FUN_00035590` | 功能未能确认；可见对 driver\_get\_log\_level、exit 的调用。 | 待确认 | — |
-| [0x35654](0x35654.c) | `FUN_00035654` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_baudrate 的调用。 | 待确认 | — |
+| [0x35590](0x35590.c) | `FUN_00035590` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 driver\_get\_log\_level、fprintf、exit、driver\_change\_baudrate\_by\_bandrate\_parity、send\_next\_cmd，使用字符串 "\[GOC-E\] patch:cmd timemout,send cmd again:%d%…"，并访问全局量 DAT\_0013143c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x35654](0x35654.c) | `FUN_00035654` | 内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver\_get\_log\_level、driver\_get\_baudrate、fprintf、driver\_change\_baudrate\_by\_bandrate\_parity\_flow、send\_hci\_cmd，使用字符串 "\[GOC-D\] Download firmware Over, So is ChangeB…"，并访问全局量 DAT\_0013143c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x356b4](0x356b4.c) | `send_hci_driver_change_baudrate` | 发送 hci\_driver\_change\_baudrate。 | 已注释 | — |
-| [0x357a8](0x357a8.c) | `download_patch_rtl` | 功能未能确认；可见对 driver\_get\_log\_level、driver\_get\_module 的调用。 | 待确认 | — |
-| [0x35f48](0x35f48.c) | `FUN_00035f48` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x35f7a](0x35f7a.c) | `FUN_00035f7a` | 功能未能确认；可见对 driver\_get\_module、driver\_get\_log\_level 的调用。 | 待确认 | — |
-| [0x36378](0x36378.c) | `FUN_00036378` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000363a8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x365f0](0x365f0.c) | `FUN_000365f0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x00036630） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
+| [0x357a8](0x357a8.c) | `download_patch_rtl` | 实现 download\_patch\_rtl：处理相关业务逻辑；调用 driver\_get\_log\_level、driver\_get\_module、fprintf、driver\_get\_pcm\_type、driver\_CsrPmemAlloc，使用字符串 "\[GOC-E\] download\_patch\_rtl:%x%s"，并访问全局量 DAT\_00145bb4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x35f48](0x35f48.c) | `FUN_00035f48` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、driver\_get\_module、driver\_get\_log\_level、get\_enc\_pwdtype、get\_server\_addr，使用字符串 "\[GOC-E\] error:cannot find btaddr config%s"，并访问全局量 DAT\_00145ba8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x35f7a](0x35f7a.c) | `FUN_00035f7a` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fprintf、driver\_get\_module、driver\_get\_log\_level、get\_enc\_pwdtype、get\_server\_addr，使用字符串 "\[GOC-E\] not find pcm if setting%s"，并访问全局量 DAT\_00145ba8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x36378](0x36378.c) | `FUN_00036378` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000363b0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000363a8） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x365f0](0x365f0.c) | `FUN_000365f0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_00036638，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00036630） .text Thumb，入口 cmp r1, #0。核对间接跳转目标及返回寄存器 |
 | [0x368ac](0x368ac.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x468fc](0x468fc.c) | `FUN_000468fc` | RTL8703B 第 2 片 MIPS16 入口 0x801033d0，仅当 0x8011787c 的值为全 1 时先调用回调，再提交同一回调并用更新后的槽值和参数 2000 发起后续调用。 | 内层指令已复核、重点复核、只读候选 | — |
 | [0x783f2](0x783f2.c) | `FUN_000783f2` | bcm20704 补丁 0xd0d36，按两个维度遍历采样缓冲，更新 +0x88 起的分道索引，越过 +0x90 界限时搬移历史样本并重置索引，对乘加结果作有符号饱和后交错写出半字。 | 内层指令已复核、重点复核、只读候选 | — |

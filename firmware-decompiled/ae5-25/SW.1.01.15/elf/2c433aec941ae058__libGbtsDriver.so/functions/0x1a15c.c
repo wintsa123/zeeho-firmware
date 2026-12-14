@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usleep、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 fprintf、usleep、strlen、driver_get_log_level、memcpy，使用字符串 "[GOC-E] no sn%s"，并访问全局量 DAT_001314e4，根据条件分支处理。
 // 名称：FUN_0001a15c
 // 地址：0x1a15c
 // 组件：libGbtsDriver.so

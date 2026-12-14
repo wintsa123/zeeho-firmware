@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：构造 GOEP/OBEX CONNECT 请求并设置目标与最大包长参数。
 // 名称：goep_client_request_create_connect
 // 地址：0x6f308
 // 组件：libbt-ipc.so

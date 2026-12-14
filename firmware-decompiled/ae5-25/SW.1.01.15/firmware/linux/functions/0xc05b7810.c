@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdrom_get_disc_info、printk 的调用。
+// 功能：MRW 设备退出处理：读取光盘信息，将驱动器从 MRW 写模式切回默认模式并处理错误。
 // 名称：cdrom_mrw_exit
 // 地址：0xc05b7810
 // 组件：Linux

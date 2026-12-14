@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：初始化双向链表：头哨兵 next 指向尾哨兵、头 prev 置零、尾 prev 指向头哨兵、尾 next 置零，并校验链表结构
 // 名称：FUN_004401b4
 // 地址：0x4401b4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、phydm_cmd 的调用。
+// 功能：实现 proc_get_phydm_cmd：查询、读取或获取所需数据；调用 _rtw_zmalloc、phydm_cmd、printk、seq_printf、_rtw_mfree，操作全局量 DAT_001c9d6c，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_phydm_cmd
 // 地址：0x89072
 // 组件：8733bs.ko

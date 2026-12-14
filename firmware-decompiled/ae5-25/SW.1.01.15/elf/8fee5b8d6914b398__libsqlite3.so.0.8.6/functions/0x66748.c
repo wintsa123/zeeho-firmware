@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mprintf、sqlite3_blob_open 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sqlite3_mprintf、sqlite3_blob_open、sqlite3_blob_reopen、sqlite3_blob_bytes、sqlite3_malloc，使用字符串 "%s_segments"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00066748
 // 地址：0x66748
 // 组件：libsqlite3.so.0.8.6

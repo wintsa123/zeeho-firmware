@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_bin2bn、ECDSA_SIG_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_bin2bn、ECDSA_SIG_new、ECDSA_SIG_set0、i2d_ECDSA_SIG、FUN_000204c8，使用字符串 "OpenSSL: Could not DER encode signature"，根据条件分支处理。
 // 名称：FUN_000b2558
 // 地址：0xb2558
 // 组件：wpa_supplicant

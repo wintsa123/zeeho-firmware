@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SUB84 的调用。
+// 功能：实现 logf64：处理相关业务逻辑；调用 CARRY4、FUN_41f40188、FUN_41f401bc、VectorSignedToFloat，操作全局量 DAT_41f61060、DAT_41f60fc8，根据条件分支处理，返回处理结果。
 // 名称：logf64
 // 地址：0x41f23078
 // 组件：libm-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_instance 的调用。
+// 功能：注册 skcipher 实例：校验 blocksize/ivsize 上限、补全 ivsize 默认值并设置实例类型，然后调用 crypto_register_instance。
 // 名称：skcipher_register_instance
 // 地址：0xc05084bc
 // 组件：Linux

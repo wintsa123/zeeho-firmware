@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar2 偏移 4 处的操作。
+// 功能：noop 电梯添加请求：将请求挂入 fifo 调度链表尾部。
 // 名称：noop_add_request
 // 地址：0xc052b3dc
 // 组件：Linux

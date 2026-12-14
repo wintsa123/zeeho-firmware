@@ -1,4 +1,4 @@
-// 功能：功能未能确认。调用 0x801001a4。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtl_write_special、FUN_801001a4、func_0x800106a4、rtl_read_special。
 // 名称：FUN_8010053c
 // 地址：0x8010053c
 // 组件：array_mp_8821c_fw_spic

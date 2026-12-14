@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_00018224、std::__cxx11::string::_M_dispose，使用字符串 "Startup"，并访问全局量 LAB_00018144_1。
 // 名称：FUN_00018980
 // 地址：0x18980
 // 组件：libspeasyconnect.so.2.3.16

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_acl_from_pairing、dm_acl_find_by_tbdaddr_acl_type 的调用。
+// 功能：实现 sm_check_smp_timeout：执行同步、等待或加解锁操作；调用 sm_acl_from_pairing、dm_acl_find_by_tbdaddr_acl_type、dm_acl_close、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_check_smp_timeout
 // 地址：0x268dfc
 // 组件：libGbtsTask.so

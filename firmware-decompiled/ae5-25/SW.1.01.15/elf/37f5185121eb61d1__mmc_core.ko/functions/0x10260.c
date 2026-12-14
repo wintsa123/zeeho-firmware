@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：实现 mmc_erase_group_aligned：清理、释放相关资源或注销对象；调用 __aeabi_uidivmod，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mmc_erase_group_aligned
 // 地址：0x10260
 // 组件：mmc_core.ko

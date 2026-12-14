@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtl8821c_cancel_thread、_rtw_up_sema 的调用。
+// 功能：实现 cancel_thread：处理相关业务逻辑；调用 rtl8821c_cancel_thread、_rtw_up_sema、kthread_stop，根据条件分支处理，读写参数对象字段。
 // 名称：cancel_thread
 // 地址：0xb62ee
 // 组件：8821cs.ko

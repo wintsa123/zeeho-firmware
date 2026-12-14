@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_h1_encoder_message_clean_up 的调用。
+// 功能：销毁 H1 编码器对象：断言无在途消息且 chunk/trailer 链表为空，清理内嵌 h1 编码消息、释放头块字节缓冲、归还编码器内存
 // 名称：FUN_00431eb4
 // 地址：0x431eb4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000143d4、fprintf、magic、mismatch，使用字符串 "magicID3"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00012ff0
 // 地址：0x12ff0
 // 组件：as_spaudiotrack

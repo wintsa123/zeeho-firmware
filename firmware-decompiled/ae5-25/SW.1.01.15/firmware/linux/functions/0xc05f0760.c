@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 _DAT_c084af30 + 0x2c 处的函数指针间接调用。
+// 功能：调用驱动 fast_switch 回调以无锁方式切换频率：先把目标频率夹到 policy 的 min/max 之间再调用驱动回调。
 // 名称：cpufreq_driver_fast_switch
 // 地址：0xc05f0760
 // 组件：Linux

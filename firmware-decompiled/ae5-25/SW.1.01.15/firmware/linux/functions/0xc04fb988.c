@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、down_read 的调用。
+// 功能：无锁消息控制（IPC_STAT/IPC_INFO/IPC_SET 等）：按命令读取队列状态、复制 ipc_perm/msqid64_ds 到用户态，或校验权限与上限后更新权限。
 // 名称：msgctl_nolock
 // 地址：0xc04fb988
 // 组件：Linux

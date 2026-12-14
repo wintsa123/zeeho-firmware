@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_link_service_receive 的调用。
+// 功能：实现 mobilebackup_receive：查询、读取或获取所需数据；调用 device_link_service_receive，根据条件分支处理，返回处理结果。
 // 名称：mobilebackup_receive
 // 地址：0x1c440
 // 组件：libimobiledevice.so

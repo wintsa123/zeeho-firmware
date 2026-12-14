@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_24、big_endian_store_16 的调用。
+// 功能：向当前 AVRCP 播放器发送 PlayItem（按 scope 与 UID）命令并请求 L2CAP 发送。
 // 名称：lib_avrcp_controller_play_item_for_scope
 // 地址：0x64ce4
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0001debc、time、FUN_00048e30、FUN_0003ff0c、__errno_location，使用字符串 "%s"，并访问全局量 LAB_000491fe，按多分支选择处理路径。
 // 名称：FUN_00048e8c
 // 地址：0x48e8c
 // 组件：libcurl.so

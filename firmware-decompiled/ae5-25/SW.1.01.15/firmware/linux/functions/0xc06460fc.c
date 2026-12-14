@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、kfree_skb 的调用。
+// 功能：netlink socket 析构：释放 dump 会话相关 skb 与模块引用，清空接收队列，并检查 rmem 与订阅计数是否存在泄漏（异常时打印警告）。
 // 名称：netlink_sock_destruct
 // 地址：0xc06460fc
 // 组件：Linux

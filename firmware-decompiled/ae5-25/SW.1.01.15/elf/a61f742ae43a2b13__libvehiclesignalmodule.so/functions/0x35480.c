@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shared_count、__shared_ptr 的调用。
+// 功能：管理回调对象链表节点的复用/构造：从 *param_1 取空闲节点，空则 new 0xc 字节节点，否则摘下链表头并把节点 +4 的 shared_ptr<TransferHandle> 重新赋值为 param_2，返回该节点。
 // 名称：FUN_00035480
 // 地址：0x35480
 // 组件：libvehiclesignalmodule.so

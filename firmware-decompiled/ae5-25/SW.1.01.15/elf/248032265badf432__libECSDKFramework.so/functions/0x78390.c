@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::CZString::CZString、Json::Value::Value 的调用。
+// 功能：std::_Rb_tree<...>::_M_copy：深拷贝 Value 对象/数组的红黑树子树，为每个源节点新建节点并递归拷贝 CZString 与 Value 值。
 // 名称：_M_copy<std::_Rb_tree<Json::Value::CZString,std::pair<Json::Value::CZString_const,Json::Value>,std::_Select1st<std::pair<Json::Value::CZString_const,Json::Value>>,std::less<Json::Value::CZString>,std::allocator<std::pair<Json::Value::CZString_const,Json::Value>>>::_Alloc_node>
 // 地址：0x78390
 // 组件：libECSDKFramework.so

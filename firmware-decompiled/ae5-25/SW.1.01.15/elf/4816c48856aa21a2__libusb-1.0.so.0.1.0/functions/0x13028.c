@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00012cd0、FUN_00018c60、fwrite、FUN_00017784、snprintf，使用字符串 "[timestamp] [threadID] facility level [functi…"，并访问全局量 DAT_000301f8，按多分支选择处理路径。
 // 名称：FUN_00013028
 // 地址：0x13028
 // 组件：libusb-1.0.so.0.1.0

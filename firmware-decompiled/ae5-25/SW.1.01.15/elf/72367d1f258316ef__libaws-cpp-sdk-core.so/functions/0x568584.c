@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsArray、cJSON_GetArraySize 的调用。
+// 功能：校验目标为 JSON 数组且下标小于数组长度，满足时调用 cJSON_GetArrayItem 取出元素指针返回，类型不符上报错误 0x22，越界上报错误 10 并返回空。
 // 名称：aws_json_get_array_element
 // 地址：0x568584
 // 组件：libaws-cpp-sdk-core.so

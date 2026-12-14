@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_buf_alloc、single_open 的调用。
+// 功能：带预分配缓冲区的单条目打开：先按 size 用 seq_buf_alloc 分配缓冲，再 single_open 初始化，最后把缓冲和容量写入 seq_file，失败时释放缓冲并返回错误码
 // 名称：single_open_size
 // 地址：0xc04a84fc
 // 组件：Linux

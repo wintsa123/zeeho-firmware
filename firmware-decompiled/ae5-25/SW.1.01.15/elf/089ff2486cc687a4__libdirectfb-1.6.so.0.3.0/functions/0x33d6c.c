@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_reactor_detach、fusion_ref_down 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fusion_reactor_detach、fusion_ref_down、CoreWindowStack_CursorEnable，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00033d6c
 // 地址：0x33d6c
 // 组件：libdirectfb-1.6.so.0.3.0

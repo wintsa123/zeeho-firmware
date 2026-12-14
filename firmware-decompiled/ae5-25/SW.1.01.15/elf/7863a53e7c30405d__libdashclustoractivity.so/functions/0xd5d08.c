@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：platformtheme::RideEggs_SYSPRO(int)：骑行彩蛋索引持久化；param_1 为 0 时读属性 persist.sys.rideindex，若不为 "0" 则按 ":" 拆分，恰 10 段时用 QString::toInt 填入 this+0x588 的 10 个槽并打印读取日志；param_1 为 1 时把 10 个槽格式化为字符串以 ":" 连接写回该属性并打印写入日志。
 // 名称：RideEggs_SYSPRO
 // 地址：0xd5d08
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用 std::allocate_shared 为 Aws::Http::CurlHttpClient 一次性分配控制块与对象并构造返回 shared_ptr
 // 名称：allocate_shared<Aws::Http::CurlHttpClient,std::allocator<Aws::Http::CurlHttpClient>,Aws::Client::ClientConfiguration_const&>
 // 地址：0x31f5fe
 // 组件：libaws-cpp-sdk-core.so

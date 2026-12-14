@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：设置任务的 jobctl 挂起位：校验允许的位组合，若任务已死或被追踪则跳过，写入 task->jobctl 低 16 位与新位。
 // 名称：task_set_jobctl_pending
 // 地址：0xc042520c
 // 组件：Linux

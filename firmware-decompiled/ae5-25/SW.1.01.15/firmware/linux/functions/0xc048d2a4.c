@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 param_1 偏移 0x280 处的操作。
+// 功能：cleancache 文件系统失效：把 sb 池号置 -1 后如原池有效则调用 ops->invalidate_fs 整体清空该文件系统缓存
 // 名称：__cleancache_invalidate_fs
 // 地址：0xc048d2a4
 // 组件：Linux

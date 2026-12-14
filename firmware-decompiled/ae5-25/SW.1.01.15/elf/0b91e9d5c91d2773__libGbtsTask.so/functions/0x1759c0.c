@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strchr、StrATLen 的调用。
+// 功能：实现 CsrBtHfSendHfCmeeInd：设置、写入或发送数据；调用 strchr、StrATLen、CsrPmemAlloc、memcpy、CsrPmemFree，操作全局量 LAB_00175a2c、LAB_00175a5c，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfSendHfCmeeInd
 // 地址：0x1759c0
 // 组件：libGbtsTask.so

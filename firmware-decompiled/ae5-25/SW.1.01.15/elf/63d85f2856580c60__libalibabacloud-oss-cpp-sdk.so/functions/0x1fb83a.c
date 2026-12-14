@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_copy<AlibabaCloud::OSS::Bucket_const*,AlibabaCloud::OSS::Bucket*>：清理、释放相关资源或注销对象；调用 __addressof<AlibabaCloud::OSS::Bucket>、_Construct<AlibabaCloud::OSS::Bucket,AlibabaCloud::OSS::Bucket_const&>，包含循环遍历。
 // 名称：__uninit_copy<AlibabaCloud::OSS::Bucket_const*,AlibabaCloud::OSS::Bucket*>
 // 地址：0x1fb83a
 // 组件：libalibabacloud-oss-cpp-sdk.so

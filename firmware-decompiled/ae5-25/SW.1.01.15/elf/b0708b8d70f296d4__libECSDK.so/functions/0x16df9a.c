@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qrcodegen_getSize、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 qrcodegen_getSize、FUN_0016e914、FUN_0016eabc、FUN_0016e9a4、__assert_fail，使用字符串 "i == dataLen * 8"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0016df9a
 // 地址：0x16df9a
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003f7164、FUN_003f7182。
+// 功能：构造 __allocated_ptr 守卫：通过 allocator_traits 为 HttpClientStream 分配 1 个元素并保存指针与大小。
 // 名称：FUN_003f7040
 // 地址：0x3f7040
 // 组件：libaws-cpp-sdk-core.so

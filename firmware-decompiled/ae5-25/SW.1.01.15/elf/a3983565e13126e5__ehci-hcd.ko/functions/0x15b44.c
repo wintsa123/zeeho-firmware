@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、warn_slowpath_fmt 的调用。
+// 功能：实现 ehci_endpoint_reset：清理、释放相关资源或注销对象；调用 disableIRQinterrupts、FUN_00014bb8、FUN_00015030、warn_slowpath_fmt，使用字符串 "drivers/usb/host/ehci-hcd.c"，根据条件分支处理，读写参数对象字段。
 // 名称：ehci_endpoint_reset
 // 地址：0x15b44
 // 组件：ehci-hcd.ko

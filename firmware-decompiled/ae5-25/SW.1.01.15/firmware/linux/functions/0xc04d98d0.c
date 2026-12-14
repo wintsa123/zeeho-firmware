@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、fat_bmap 的调用。
+// 功能：FAT get_block 的 bmap 路径：调用 fat_bmap 映射文件块到物理块，失败或未分配时填充边界。
 // 名称：fat_get_block_bmap
 // 地址：0xc04d98d0
 // 组件：Linux

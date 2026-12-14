@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FixForeignFieldsInNestedExtensions、FixForeignFieldsInExtension 的调用。
+// 功能：实现 FixForeignFieldsInNestedExtensions：处理相关业务逻辑；调用 google::protobuf::compiler::python::Generator::FixForeignFieldsInNestedExtensions、FixForeignFieldsInExtension，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FixForeignFieldsInNestedExtensions
 // 地址：0x6b3e8
 // 组件：libprotoc.so.8.0.0

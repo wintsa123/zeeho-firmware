@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_log、FUN_00340694、abort、memcpy、memset，使用字符串 "Audio data doesn\'t fit in frame "，并访问全局量 LAB_000a0df2，根据条件分支处理。
 // 名称：FUN_000a0b50
 // 地址：0xa0b50
 // 组件：libavcodec.so.56.13.100

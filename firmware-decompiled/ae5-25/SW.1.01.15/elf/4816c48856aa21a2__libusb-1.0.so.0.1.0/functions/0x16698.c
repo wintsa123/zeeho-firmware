@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 libusb_transfer_set_stream_id：设置、写入或发送数据；读写参数对象字段。
 // 名称：libusb_transfer_set_stream_id
 // 地址：0x16698
 // 组件：libusb-1.0.so.0.1.0

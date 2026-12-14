@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：在 backlog 上下文接收 skb：保存当前线程标志，置位 0x800 后调用 sk_backlog_rcv 处理 skb，完成后恢复原标志。
 // 名称：__sk_backlog_rcv
 // 地址：0xc0619184
 // 组件：Linux

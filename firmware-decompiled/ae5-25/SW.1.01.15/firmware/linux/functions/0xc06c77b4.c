@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_probe_algs、xfrm_count_pfkey_auth_supported 的调用。
+// 功能：处理 SADB_REGISTER：校验 satype<10，非0时检查并置位套接字的 satype 位图(重复注册返回-EEXIST)；xfrm_probe_algs 探测算法后统计支持的认证/加密算法数，分配 skb 构造 SADB_REGISTER 响应(消息头加每个算法的 sadb_alg 描述)，经 pfkey_broadcast 单播回请求者，返回0或-ENOBUFS。
 // 名称：pfkey_register
 // 地址：0xc06c77b4
 // 组件：Linux

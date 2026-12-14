@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：GetTheLights::LeaveRoom(std::function<void()>)：原子自减计数，结果 <0 触发断言；当计数归零时执行传入回调（最后一盏灯熄灭）。
 // 名称：LeaveRoom
 // 地址：0x349b34
 // 组件：libaws-cpp-sdk-core.so

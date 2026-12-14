@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogicError::LogicError 的调用。
+// 功能：Json::throwLogicError：以给定消息构造 Json::LogicError 异常对象并抛出，用于类型不符或 API 使用不当。
 // 名称：throwLogicError
 // 地址：0x73894
 // 组件：libECSDKFramework.so

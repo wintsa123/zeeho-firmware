@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：针对固定信道 CID 请求发送机会：设置可发送标记并调用 L2CAP 调度器尝试发送。
 // 名称：l2cap_request_can_send_fix_channel_now_event
 // 地址：0x5ea8c
 // 组件：libbt-ipc.so

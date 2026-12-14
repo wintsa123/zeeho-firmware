@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、PropertySet 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000386cc、FUN_0003a7c0、memset、FUN_00021164、pthread_mutex_lock，使用字符串 "src/ServerAppProperty.cpp"，并访问全局量 DAT_0003e11c，根据条件分支处理。
 // 名称：FUN_000215b0
 // 地址：0x215b0
 // 组件：as_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：广播下层设备状态变化通知：携带 lower 状态信息调用通知链，未持 RTNL 时在 net/core/dev.c 位置打印告警并 dump_stack。
 // 名称：netdev_lower_state_changed
 // 地址：0xc0624664
 // 组件：Linux

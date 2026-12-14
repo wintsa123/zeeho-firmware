@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_string_destroy 的调用。
+// 功能：按端点值类型清理其字符串/数组/布尔负载；入参 param_1，主要调用 aws_string_destroy、aws_array_list_deep_clean_up，返回无返回值。
 // 名称：aws_endpoints_value_clean_up
 // 地址：0x5541e8
 // 组件：libaws-cpp-sdk-core.so

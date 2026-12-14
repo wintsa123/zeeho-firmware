@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、strcpy 的调用。
+// 功能：实现 config_init_key：初始化、分配或创建对象并建立所需关联；调用 driver_get_log_level、fprintf、strcpy、pthread_mutex_lock、fopen，使用字符串 "[GOC-E] config_init_key fail%s"，并访问全局量 DAT_00132e24，根据条件分支处理。
 // 名称：config_init_key
 // 地址：0x223d4
 // 组件：libGbtsDriver.so

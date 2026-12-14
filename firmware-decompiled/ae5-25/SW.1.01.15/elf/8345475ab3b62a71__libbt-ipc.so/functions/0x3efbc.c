@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、AT_INDICATE 的调用。
+// 功能：HFP 音频状态指示：配置位允许时先向 mBTPhoneCBK 上报 SCO 采样率(0x4000)与音频状态(0x8000)事件，再输出 0x25 号 AT 指示。
 // 名称：AT_INDICATE_HFP_AUDIO
 // 地址：0x3efbc
 // 组件：libbt-ipc.so

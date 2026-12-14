@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetLineControl::selectWordAtPos、QApplication::doubleClickInterval 的调用。
+// 功能：实现 mouseDoubleClickEvent：处理相关业务逻辑；调用 QLineEdit::mouseDoubleClickEvent、FUN_418e0a30、FUN_4187399e、FUN_418e0f76、QWidgetLineControl::selectWordAtPos，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mouseDoubleClickEvent
 // 地址：0x418e192c
 // 组件：libQt5Widgets.so.5.3.2

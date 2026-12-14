@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 release、calloc 的调用。
+// 功能：按请求大小扩容或清零 ABuffer，并返回其数据指针。
 // 名称：get
 // 地址：0x3e340
 // 组件：libECSDKFramework.so

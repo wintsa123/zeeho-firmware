@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、av_log，使用字符串 "luma_log2_weight_denom %d is out of range "，并访问全局量 DAT_0002afe0，根据条件分支处理。
 // 名称：FUN_00112458
 // 地址：0x112458
 // 组件：libavcodec.so.56.13.100

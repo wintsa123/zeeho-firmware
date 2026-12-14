@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1acd0、FUN_ram_02d19f98。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d1acd0、FUN_ram_02d19f98、FUN_ram_02d1a0f2、FUN_ram_02d7c9a8、FUN_ram_02d1ad52，使用字符串 "PE_IF Semaphor"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02db2532
 // 地址：0x2db2532
 // 组件：eCos

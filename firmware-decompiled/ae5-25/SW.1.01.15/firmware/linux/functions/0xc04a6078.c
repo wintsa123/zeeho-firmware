@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x2a8 处的操作。
+// 功能：只读重挂载准备：若 sb 存在待删除项返回 -EBUSY；遍历 sb->s_mounts 给各 mount 置 MNT_WRITE_HOLD，检查仍有写者的 mount，存在则判忙，成功时设置 sb->s_readonly_remount 并统一清除 HOLD 标志
 // 名称：sb_prepare_remount_readonly
 // 地址：0xc04a6078
 // 组件：Linux

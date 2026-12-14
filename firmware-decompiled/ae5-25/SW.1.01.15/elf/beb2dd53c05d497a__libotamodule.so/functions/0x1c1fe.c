@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QWeakPointer 的调用。
+// 功能：把 QWeakPointer<QObject> 重新绑定到指定 QObject：取得并引用其共享控制块，释放旧控制块，更新对象/控制块指针并清理临时引用。
 // 名称：assign<QObject>
 // 地址：0x1c1fe
 // 组件：libotamodule.so

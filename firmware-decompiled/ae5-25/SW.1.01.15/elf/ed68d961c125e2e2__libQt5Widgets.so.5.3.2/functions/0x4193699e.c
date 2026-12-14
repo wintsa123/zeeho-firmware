@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHeaderView::isSectionHidden 的调用。
+// 功能：实现 isRowHidden：检查条件或比较数据并返回判断结果；调用 QTableView::isRowHidden、QHeaderView::isSectionHidden，读写参数对象字段，返回处理结果。
 // 名称：isRowHidden
 // 地址：0x4193699e
 // 组件：libQt5Widgets.so.5.3.2

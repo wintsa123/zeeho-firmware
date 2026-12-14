@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、adb_request_free_part_0 的调用。
+// 功能：配件功能解绑：关中断遍历 OUT/IN 未完成请求链表，将节点逐个摘链并转交 adb_request_free_part_0 释放缓冲与请求，清空请求状态；随后 hid_unregister_driver 注销配件 HID 驱动，queue_work_on 调度工作队列完成 HID 设备注销，并释放剩余端点资源。
 // 名称：acc_function_unbind
 // 地址：0xc05dfc0c
 // 组件：Linux

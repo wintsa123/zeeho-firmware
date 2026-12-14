@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0x30 处的操作。
+// 功能：实现 rtnl_tc_set_handle：解析输入并执行相应处理流程；读写参数对象字段。
 // 名称：rtnl_tc_set_handle
 // 地址：0x4bac0
 // 组件：libnl-route-3.so.200.26.0

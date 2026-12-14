@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHeaderView::count、QHeaderView::logicalIndex 的调用。
+// 功能：实现 calcLogicalIndices：处理相关业务逻辑；调用 QTreeViewPrivate::calcLogicalIndices、QHeaderView::count、QHeaderView::logicalIndex、QHeaderView::isSectionHidden、FUN_419352fc，操作全局量 LAB_4193d75a、LAB_4193d854，根据条件分支处理，包含循环遍历。
 // 名称：calcLogicalIndices
 // 地址：0x4193d6ec
 // 组件：libQt5Widgets.so.5.3.2

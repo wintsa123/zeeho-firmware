@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、device_initialize 的调用。
+// 功能：分配并初始化 hid_device：slab 分配、device_initialize、初始化锁与等待队列、设置默认总线与 quirks 并初始化报告结构。
 // 名称：hid_allocate_device
 // 地址：0xc0605d64
 // 组件：Linux

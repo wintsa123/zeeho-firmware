@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_loop_cancel_task 的调用。
+// 功能：取消连接回收任务并释放任务数据：断言 cull_task 与 cull_event_loop 非空，调用 aws_event_loop_cancel_task 取消任务、释放任务内存并释放 manager 引用计数。
 // 名称：FUN_00426558
 // 地址：0x426558
 // 组件：libaws-cpp-sdk-core.so

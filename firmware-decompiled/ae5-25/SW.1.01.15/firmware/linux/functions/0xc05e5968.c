@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 input_to_handler、del_timer 的调用。
+// 功能：把输入事件传给所有已抓取的 handler：遍历 handle 列表调用 input_to_handler，过滤后统计并通过定时器处理重复键。
 // 名称：input_pass_values.part.0
 // 地址：0xc05e5968
 // 组件：Linux

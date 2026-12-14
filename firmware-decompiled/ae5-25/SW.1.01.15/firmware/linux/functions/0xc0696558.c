@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 csum_partial、strlen 的调用。
+// 功能：构造 unix sockaddr 名称：校验长度，抽象地址计算校验和，返回地址长度/错误码。
 // 名称：unix_mkname
 // 地址：0xc0696558
 // 组件：Linux

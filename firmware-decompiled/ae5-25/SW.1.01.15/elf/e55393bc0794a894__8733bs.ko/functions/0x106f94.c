@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、odm_get_bb_reg 的调用。
+// 功能：实现 _halrf_rpt_tssi_adc_8733b：处理相关业务逻辑；调用 odm_set_bb_reg、odm_get_bb_reg。
 // 名称：_halrf_rpt_tssi_adc_8733b
 // 地址：0x106f94
 // 组件：8733bs.ko

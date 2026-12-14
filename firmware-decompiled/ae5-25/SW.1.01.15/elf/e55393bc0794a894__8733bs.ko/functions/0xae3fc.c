@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_phydm_read_rf_reg_8733b、printk 的调用。
+// 功能：实现 rtl8733b_read_rf_reg：查询、读取或获取所需数据；调用 config_phydm_read_rf_reg_8733b、printk、s，使用字符串 "%s%sRTW: %s(%s): read RF reg path=%d addr=0x%…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8733b_read_rf_reg
 // 地址：0xae3fc
 // 组件：8733bs.ko

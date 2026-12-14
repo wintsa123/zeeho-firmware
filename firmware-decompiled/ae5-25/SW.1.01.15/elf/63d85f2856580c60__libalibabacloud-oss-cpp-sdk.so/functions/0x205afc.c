@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、begin 的调用。
+// 功能：实现 toHeaderCollection[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::ObjectMetaData::toHeaderCollection_abi_cxx11_、map、begin、end、allocator，使用字符串 "x-oss-meta-"，包含循环遍历，返回处理结果。
 // 名称：toHeaderCollection[abi:cxx11]
 // 地址：0x205afc
 // 组件：libalibabacloud-oss-cpp-sdk.so

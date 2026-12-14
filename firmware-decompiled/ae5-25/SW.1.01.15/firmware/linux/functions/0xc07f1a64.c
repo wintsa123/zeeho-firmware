@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_hash_alloc、xfrm_hash_free 的调用。
+// 功能：为网络命名空间初始化 xfrm 状态表：初始化状态链表头并分配三张 xfrm 状态哈希表，失败时释放已分配表并返回 -ENOMEM。
 // 名称：xfrm_state_init
 // 地址：0xc07f1a64
 // 组件：Linux

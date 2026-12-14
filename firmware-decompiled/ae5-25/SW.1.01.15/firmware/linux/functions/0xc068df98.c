@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_seconds、__xfrm_state_delete 的调用。
+// 功能：SA 定时器回调：根据软/硬过期时间推进状态、上报 KM，必要时删除 SA 并重设到期 hrtimer。
 // 名称：xfrm_timer_handler
 // 地址：0xc068df98
 // 组件：Linux

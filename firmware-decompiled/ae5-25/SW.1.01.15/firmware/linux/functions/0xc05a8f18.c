@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_get_unmapped_area 的调用。
+// 功能：拼接 MTD 获取未映射区域：定位目标子设备并将请求偏移映射后转发给 mtd_get_unmapped_area。
 // 名称：concat_get_unmapped_area
 // 地址：0xc05a8f18
 // 组件：Linux

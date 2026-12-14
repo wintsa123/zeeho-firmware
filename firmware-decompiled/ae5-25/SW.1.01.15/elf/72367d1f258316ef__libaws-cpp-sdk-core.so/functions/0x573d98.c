@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、cJSON_free 的调用。
+// 功能：替换 cJSON 字符串值：仅处理可变字符串节点，新串更长时重新复制并释放旧串，较短时直接 strcpy，返回最终字符串或空
 // 名称：cJSON_SetValuestring
 // 地址：0x573d98
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__assert_fail 的调用。
+// 功能：实现 wcstod：中止执行流程或报告断言失败；调用 block、coprocessor_movefromRt、__assert_fail、iswspace_l、towlower_l，使用字符串 "decimal != L\'\\0\'"，并访问全局量 DAT_41e612d4，根据条件分支处理。
 // 名称：wcstod
 // 地址：0x41dd124c
 // 组件：libc-2.30.so

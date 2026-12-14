@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：实现 BN_CTX_get：查询、读取或获取所需数据；调用 CRYPTO_malloc、ERR_put_error、FUN_00090344、BN_set_flags、VectorAdd，使用字符串 "crypto/bn/bn_ctx.c"，并访问全局量 LAB_0008c092，根据条件分支处理。
 // 名称：BN_CTX_get
 // 地址：0x8bfa0
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_clean_all 的调用。
+// 功能：从 FIB 中移除指定设备的首选源地址（prefsrc）路由信息。
 // 名称：rt6_remove_prefsrc
 // 地址：0xc06a6c1c
 // 组件：Linux

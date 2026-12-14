@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcasecmp、s2n_strerror 的调用。
+// 功能：格式化错误名、描述与源码位置供调试输出
 // 名称：s2n_strerror_debug
 // 地址：0x48130c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mutex_lock 的调用。
+// 功能：kernfs 文件 write 实现：从 file 取 kernfs_open_file；无预分配缓冲时限制单次 4KB 并临时 kmalloc，预分配缓冲则校验长度并加锁；把用户数据从 param_2 拷贝到内核缓冲（带范围校验），加 NUL 结尾；锁 of->mutex、取 kn active 引用，调用 kernfs_ops->write(of,buf,len) 写入，成功更新 ppos；释放引用与缓冲并返回写入字节数或 -EFAULT(-14)、-ENOMEM(-12)、-E2BIG(-7)、-ENODEV(-19)、-EINVAL(-22) 等错误。
 // 名称：kernfs_fop_write
 // 地址：0xc04cdfcc
 // 组件：Linux

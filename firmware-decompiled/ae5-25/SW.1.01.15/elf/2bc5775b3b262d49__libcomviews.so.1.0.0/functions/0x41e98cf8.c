@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：来电请求提示框按钮槽：按按钮 ID 分发 OK/取消处理，未知 ID 输出错误日志，最后清理对话框。
 // 名称：ShowCallRequestInfo_btnClickedSlot
 // 地址：0x41e98cf8
 // 组件：libcomviews.so.1.0.0

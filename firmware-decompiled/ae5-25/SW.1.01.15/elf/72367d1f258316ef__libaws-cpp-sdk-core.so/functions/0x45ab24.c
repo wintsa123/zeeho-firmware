@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：注册由事件循环调度的 future 完成回调
 // 名称：aws_future_impl_register_event_loop_callback
 // 地址：0x45ab24
 // 组件：libaws-cpp-sdk-core.so

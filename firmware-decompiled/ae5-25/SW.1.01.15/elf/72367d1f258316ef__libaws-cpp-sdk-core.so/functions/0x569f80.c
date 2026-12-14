@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_fopen 的调用。
+// 功能：初始化无分配日志记录器：分配 0x28 内部结构并保存级别，根据配置选择 stderr、按路径打开的文件或外部提供的 FILE 句柄，记录是否拥有句柄，初始化互斥量并绑定 vtable；打开文件失败释放内存返回 -1。
 // 名称：aws_logger_init_noalloc
 // 地址：0x569f80
 // 组件：libaws-cpp-sdk-core.so

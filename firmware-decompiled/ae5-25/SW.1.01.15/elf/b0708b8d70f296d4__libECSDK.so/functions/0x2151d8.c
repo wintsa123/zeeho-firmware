@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_num、sk_value 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 sk_num、sk_value、i2t_ASN1_OBJECT、X509V3_add_value，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_002151d8
 // 地址：0x2151d8
 // 组件：libECSDK.so

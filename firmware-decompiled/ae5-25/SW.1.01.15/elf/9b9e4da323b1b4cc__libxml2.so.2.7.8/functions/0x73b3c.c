@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 xmlFreeAutomata：清理、释放相关资源或注销对象；调用 FUN_00070e14，根据条件分支处理。
 // 名称：xmlFreeAutomata
 // 地址：0x73b3c
 // 组件：libxml2.so.2.7.8

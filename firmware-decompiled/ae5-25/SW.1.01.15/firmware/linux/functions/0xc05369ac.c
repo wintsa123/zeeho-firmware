@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、match_strlcpy 的调用。
+// 功能：复制匹配到的 token 文本到新分配的内存（带最大长度限制）
 // 名称：match_strdup
 // 地址：0xc05369ac
 // 组件：Linux

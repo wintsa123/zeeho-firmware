@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：解析写入 /proc/slabinfo 的调优命令：读取用户输入行，按缓存名查找并解析 limit/batch/shared 三个数，调用 __do_tune_cpucache 修改
 // 名称：slabinfo_write
 // 地址：0xc048b990
 // 组件：Linux

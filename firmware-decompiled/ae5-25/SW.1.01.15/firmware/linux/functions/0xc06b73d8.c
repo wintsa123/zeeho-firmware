@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_pernet_subsys、inet6_unregister_protosw 的调用。
+// 功能：注销IPv6 TCP模块：注销pernet子系统、inet6 protosw与INET6 PROTO_TCP协议。
 // 名称：tcpv6_exit
 // 地址：0xc06b73d8
 // 组件：Linux

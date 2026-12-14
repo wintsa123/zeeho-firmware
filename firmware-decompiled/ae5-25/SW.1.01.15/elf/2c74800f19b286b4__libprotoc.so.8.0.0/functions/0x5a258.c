@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、std::__cxx11::string::_M_append 的调用。
+// 功能：实现 FieldConstantName[abi:cxx11]：处理相关业务逻辑；调用 google::protobuf::compiler::java::FieldConstantName_abi_cxx11_、std::__cxx11::string::_M_construct<char*>、std::__throw_length_error、operator_delete、__cxa_end_cleanup，使用字符串 "basic_string::append"，根据条件分支处理，包含循环遍历。
 // 名称：FieldConstantName[abi:cxx11]
 // 地址：0x5a258
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_out_leases、locks_dispose_list 的调用。
+// 功能：查询文件当前租约类型供 F_GETLEASE 使用：由 file 取 inode 和 i_flc_ctx（+0xc0），无上下文或租约链表（+0x10）为空返回 2(F_UNLCK)；递增 DAT_c0819ce8 计数并调用 time_out_leases 清理过期租约；遍历租约链表，对 fl_file（+0x3c）等于 file 的租约，若 fl_flags 带 0x200 位返回 2，若 0x100 位清除（<<0x17 非负）则返回其 fl_type 字节，带 0x100 位（正在解除）则返回 2；最后递减计数并 locks_dispose_list 释放待销毁锁
 // 名称：fcntl_getlease
 // 地址：0xc04c02a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_module_text_address 的调用。
+// 功能：判断地址是否属于内核文本：包含 RCU、调度器特殊标志检查，再复用 __kernel_text_address 判断核心与模块文本。
 // 名称：kernel_text_address
 // 地址：0xc042ea28
 // 组件：Linux

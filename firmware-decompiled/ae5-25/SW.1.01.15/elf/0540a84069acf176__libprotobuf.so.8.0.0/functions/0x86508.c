@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExtensionSet::AddInt64、operator_new__ 的调用。
+// 功能：实现 AddInt64：构造异常对象并抛出异常；调用 google::protobuf::internal::GeneratedMessageReflection::AddInt64、FUN_00083f14、FUN_00084040、ExtensionSet::AddInt64、__cxa_throw_bad_array_new_length，使用字符串 "AddInt64"，根据条件分支处理，读写参数对象字段。
 // 名称：AddInt64
 // 地址：0x86508
 // 组件：libprotobuf.so.8.0.0

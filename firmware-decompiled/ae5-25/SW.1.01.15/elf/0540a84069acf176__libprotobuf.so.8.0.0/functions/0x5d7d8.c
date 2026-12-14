@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 InternalFastHexToBuffer：处理相关业务逻辑；调用 google::protobuf::InternalFastHexToBuffer，使用字符串 "0123456789abcdef"，根据条件分支处理，包含循环遍历。
 // 名称：InternalFastHexToBuffer
 // 地址：0x5d7d8
 // 组件：libprotobuf.so.8.0.0

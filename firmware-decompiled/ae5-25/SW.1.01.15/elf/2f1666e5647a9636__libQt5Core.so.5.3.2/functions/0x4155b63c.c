@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::freeNode、QHashData::rehash 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 QProcessEnvironment::remove、FUN_4155cc6c、FUN_4155ce50、FUN_4155cb5a、FUN_4155cf08，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：remove
 // 地址：0x4155b63c
 // 组件：libQt5Core.so.5.3.2

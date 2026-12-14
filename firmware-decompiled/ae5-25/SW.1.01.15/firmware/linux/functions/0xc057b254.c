@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_DestroySignal、gckEVENT_FreeContiguousMemory 的调用。
+// 功能：销毁上下文：遍历上下文下的信号与命令缓冲节点，释放虚拟命令缓冲并删除整个上下文对象。
 // 名称：_DestroyContext
 // 地址：0xc057b254
 // 组件：Linux

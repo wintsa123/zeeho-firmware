@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、FUN_00195738，使用字符串 "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrs…"，并访问全局量 DAT_003624dc，根据条件分支处理。
 // 名称：FUN_001a22d0
 // 地址：0x1a22d0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2[0x16] != 0。
+// 功能：实现 gzungetc：处理相关业务逻辑；调用 FUN_00017ae4、FUN_0001736c，使用字符串 "out of room to push characters"，根据条件分支处理，包含循环遍历。
 // 名称：gzungetc
 // 地址：0x17c8e
 // 组件：libz.so.1.2.8

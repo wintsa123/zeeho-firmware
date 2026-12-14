@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckCOMMAND_Reserve、gckCOMMAND_Execute 的调用。
+// 功能：刷新 GPU 缓存：根据当前管道/特性拼装等待与缓存刷新命令，提交命令缓冲执行。
 // 名称：_FlushCache
 // 地址：0xc057bff0
 // 组件：Linux

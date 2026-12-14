@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按游标添加 int16 header：断言 headers 非空，构造 type=3 的 header 描述，用 FUN_00402d1e 写大端 16 位值后 push_back。
 // 名称：aws_event_stream_add_int16_header_by_cursor
 // 地址：0x404492
 // 组件：libaws-cpp-sdk-core.so

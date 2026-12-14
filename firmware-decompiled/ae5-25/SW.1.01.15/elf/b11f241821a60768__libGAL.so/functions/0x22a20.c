@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoSURF_QueryFormat、memcpy 的调用。
+// 功能：实现 gcoSURF_SetBuffer：设置、写入或发送数据；调用 FUN_0002088c、FUN_0002e84c、gcoSURF_QueryFormat、memcpy、gcoOS_DebugStatus2Name，操作全局量 DAT_00055534、LAB_00022a50，根据条件分支处理，读写参数对象字段。
 // 名称：gcoSURF_SetBuffer
 // 地址：0x22a20
 // 组件：libGAL.so

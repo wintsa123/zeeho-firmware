@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、printk 的调用。
+// 功能：实现 store_usb_sqct_level：设置、写入或发送数据；调用 kstrtouint、printk、down、DataSynchronizationBarrier、up，根据条件分支处理，读写参数对象字段。
 // 名称：store_usb_sqct_level
 // 地址：0x11194
 // 组件：ehci-hcd.ko

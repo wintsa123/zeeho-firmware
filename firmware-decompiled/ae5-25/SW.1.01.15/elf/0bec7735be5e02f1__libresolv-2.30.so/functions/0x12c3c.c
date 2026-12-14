@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ns_initparse 的调用。
+// 功能：实现 __fp_nquery：处理相关业务逻辑；调用 coprocessor_movefromRt、ns_initparse、strerror、fprintf、sprintf，使用字符串 ";; ns_initparse: %s "，并访问全局量 DAT_0002be44，根据条件分支处理。
 // 名称：__fp_nquery
 // 地址：0x12c3c
 // 组件：libresolv-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedMessagePut 的调用。
+// 功能：实现 CsrBtCmDmHciChangeLocalNameCompleteHandler：处理相关业务逻辑；调用 CsrPmemAlloc、CsrSchedMessagePut、CsrBtCmEirUpdateName、CsrPmemFree、CsrBtCmDmLocalQueueHandler，操作全局量 LAB_001a3d54，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmHciChangeLocalNameCompleteHandler
 // 地址：0x1a3ccc
 // 组件：libGbtsTask.so

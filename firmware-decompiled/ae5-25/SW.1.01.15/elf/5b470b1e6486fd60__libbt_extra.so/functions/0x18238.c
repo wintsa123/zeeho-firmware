@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BT_GL_MutexCreate、zeros 的调用。
+// 功能：实现 PlcInit：初始化、分配或创建对象并建立所需关联；调用 BT_GL_MutexCreate、FUN_00018124、zeros、FUN_00018164、logsystem_get_level，使用字符串 "HfuPlc_Mutex"，根据条件分支处理。
 // 名称：PlcInit
 // 地址：0x18238
 // 组件：libbt_extra.so

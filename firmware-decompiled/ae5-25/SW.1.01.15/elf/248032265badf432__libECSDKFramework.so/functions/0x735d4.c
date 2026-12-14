@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ValueIteratorBase::copy：把另一迭代器的节点指针与空标志直接复制到当前对象。
 // 名称：copy
 // 地址：0x735d4
 // 组件：libECSDKFramework.so

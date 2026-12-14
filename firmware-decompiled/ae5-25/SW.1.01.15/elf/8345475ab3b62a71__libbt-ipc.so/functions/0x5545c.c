@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read、little_endian_read_16 的调用。
+// 功能：从 WAV 读取16位采样并做小端转换写入输出缓冲。
 // 名称：wav_reader_read_int16
 // 地址：0x5545c
 // 组件：libbt-ipc.so

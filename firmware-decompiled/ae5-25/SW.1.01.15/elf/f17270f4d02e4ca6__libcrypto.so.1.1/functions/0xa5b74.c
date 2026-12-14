@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DES_encrypt1 的调用。
+// 功能：实现 DES_cfb64_encrypt：转换、编码或序列化数据；调用 DES_encrypt1，操作全局量 LAB_000a5c7c，根据条件分支处理，包含循环遍历。
 // 名称：DES_cfb64_encrypt
 // 地址：0xa5b74
 // 组件：libcrypto.so.1.1

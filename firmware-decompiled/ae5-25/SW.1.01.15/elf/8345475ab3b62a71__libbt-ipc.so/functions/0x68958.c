@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 store_bit、libMessageCancel 的调用。
+// 功能：HFP 服务级连接建立完成：取消定时器、初始化链路设置、置 SLC/功能位并上报 HFP_SLC_CONNECTED 指示。
 // 名称：FUN_00068958
 // 地址：0x68958
 // 组件：libbt-ipc.so

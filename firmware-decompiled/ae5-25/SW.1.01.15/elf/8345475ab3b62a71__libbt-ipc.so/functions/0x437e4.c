@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 8 处的操作。
+// 功能：把已有 cJSON 节点追加到目标数组的子节点链表末尾。
 // 名称：cJSON_AddItemToArray
 // 地址：0x437e4
 // 组件：libbt-ipc.so

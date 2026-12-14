@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、flow_hash_from_keys 的调用。
+// 功能：根据 IPv6 flowi6 计算 skb 流哈希：把 flowi6 的 16 字节源/目的地址、协议、端口写入 flow_keys，调用 flow_hash_from_keys 后写回 skb->hash。
 // 名称：__skb_get_hash_flowi6
 // 地址：0xc0623560
 // 组件：Linux

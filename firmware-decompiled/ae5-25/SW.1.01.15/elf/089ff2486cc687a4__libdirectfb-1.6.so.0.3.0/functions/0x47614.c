@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_font_manager_remove_lru_row、dfb_font_cache_row_create 的调用。
+// 功能：实现 dfb_font_cache_get_row：查询、读取或获取所需数据；调用 dfb_font_manager_remove_lru_row、dfb_font_cache_row_create，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：dfb_font_cache_get_row
 // 地址：0x47614
 // 组件：libdirectfb-1.6.so.0.3.0

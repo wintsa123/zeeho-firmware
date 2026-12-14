@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VideoSessionStopWorkItem::VideoSessionStopWorkItem、OALWorkQueue::queueWork 的调用。
+// 功能：实现 playbackStopCallback：清理、释放相关资源或注销对象；调用 VideoSinkCallbacks::playbackStopCallback、operator_new、VideoSessionStopWorkItem::VideoSessionStopWorkItem、std::shared_ptr<OALWorkItem>::shared_ptr<VideoSessionStopWorkItem,void>、OALWorkQueue::queueWork，返回处理结果。
 // 名称：playbackStopCallback
 // 地址：0x54916
 // 组件：libECSink.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 **(undefined2 **)(param_1 + 0x24) 分派处理分支。
+// 功能：实现 CsrTmBlueCoreBccmdMsgHandler：处理相关业务逻辑；调用 FUN_00297220、FUN_0029736c、FUN_0029737c、FUN_00297148，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrTmBlueCoreBccmdMsgHandler
 // 地址：0x2973f4
 // 组件：libGbtsTask.so

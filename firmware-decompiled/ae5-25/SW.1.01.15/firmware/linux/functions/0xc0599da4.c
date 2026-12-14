@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的检查路径（scsi_prep_state_check），调用 sdev_prefix_printk。
+// 功能：根据 sdev 状态和请求类型决定是否接受请求：dead/offline 拒绝，blocked/quiesced 延后，running 允许。
 // 名称：scsi_prep_state_check
 // 地址：0xc0599da4
 // 组件：Linux

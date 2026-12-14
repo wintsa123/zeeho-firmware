@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_zero_bit_le 的调用。
+// 功能：在 IDR 节点中标记从底部到该层的位图为满
 // 名称：idr_mark_full
 // 地址：0xc052ebc4
 // 组件：Linux

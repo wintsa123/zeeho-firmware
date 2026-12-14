@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper 的调用。
+// 功能：执行 BoardBottomBar 回调列表：遍历 +0x24 各 CCallbacllAdapter 节点并调用其保存的回调。
 // 名称：CallNewList
 // 地址：0x16a8b8
 // 组件：libdashclustoractivity.so

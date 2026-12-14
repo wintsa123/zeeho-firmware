@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：从ping哈希表移除socket：解除hlist、递减协议inuse计数，并释放socket。
 // 名称：ping_unhash
 // 地址：0xc0681dc4
 // 组件：Linux

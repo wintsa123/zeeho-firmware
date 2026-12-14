@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ABS 的调用。
+// 功能：实现 fcvt_r：处理相关业务逻辑；调用 coprocessor_movefromRt、ABS、snprintf、memmove、SBORROW4，使用字符串 "%.*f"，并访问全局量 LAB_41e06596，根据条件分支处理。
 // 名称：fcvt_r
 // 地址：0x41e064d0
 // 组件：libc-2.30.so

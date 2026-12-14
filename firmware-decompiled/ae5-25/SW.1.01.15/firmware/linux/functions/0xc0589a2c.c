@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注册设备 PM QoS 变化通知：必要时分配约束，再用 blocking_notifier_chain_register 加入回调。
 // 名称：dev_pm_qos_add_notifier
 // 地址：0xc0589a2c
 // 组件：Linux

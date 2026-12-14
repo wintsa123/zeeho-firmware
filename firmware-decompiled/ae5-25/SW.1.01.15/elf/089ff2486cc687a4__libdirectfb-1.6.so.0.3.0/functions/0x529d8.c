@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、dfb_layer_context_lock 的调用。
+// 功能：实现 dfb_layer_activate_context：处理相关业务逻辑；调用 fusion_skirmish_prevail、dfb_layer_context_lock、fusion_skirmish_dismiss、dfb_layer_context_activate、dfb_layer_context_deactivate，操作全局量 LAB_00052a08、LAB_00052a2e，根据条件分支处理，包含循环遍历。
 // 名称：dfb_layer_activate_context
 // 地址：0x529d8
 // 组件：libdirectfb-1.6.so.0.3.0

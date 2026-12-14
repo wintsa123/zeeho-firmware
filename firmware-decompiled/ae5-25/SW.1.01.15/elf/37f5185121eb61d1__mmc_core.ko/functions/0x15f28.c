@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_go_idle、mmc_send_if_cond 的调用。
+// 功能：实现 mmc_sd_get_cid：查询、读取或获取所需数据；调用 mmc_go_idle、mmc_send_if_cond、mmc_send_app_op_cond、mmc_send_cid、mmc_all_send_cid，操作全局量 LAB_00016012、LAB_00015f6e，根据条件分支处理，包含循环遍历。
 // 名称：mmc_sd_get_cid
 // 地址：0x15f28
 // 组件：mmc_core.ko

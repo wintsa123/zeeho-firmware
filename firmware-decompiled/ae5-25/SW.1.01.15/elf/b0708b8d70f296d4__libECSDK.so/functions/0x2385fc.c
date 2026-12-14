@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_cxx::__throw_concurrence_lock_error、locale 的调用。
+// 功能：实现 _M_erase：构造异常对象并抛出异常；调用 std::Catalogs::_M_erase、pthread_mutex_lock、__gnu_cxx::__throw_concurrence_lock_error、pthread_mutex_unlock、__cxa_allocate_exception，操作全局量 LAB_00238656、PTR____concurrence_unlock_error_00325eec，根据条件分支处理，包含循环遍历。
 // 名称：_M_erase
 // 地址：0x2385fc
 // 组件：libECSDK.so

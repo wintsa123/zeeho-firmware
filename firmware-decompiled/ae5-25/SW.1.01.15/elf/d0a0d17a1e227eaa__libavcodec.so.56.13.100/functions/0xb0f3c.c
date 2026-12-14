@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_descriptor_next、strcmp 的调用。
+// 功能：实现 avcodec_descriptor_get_by_name：查询、读取或获取所需数据；调用 avcodec_descriptor_next、strcmp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：avcodec_descriptor_get_by_name
 // 地址：0xb0f3c
 // 组件：libavcodec.so.56.13.100

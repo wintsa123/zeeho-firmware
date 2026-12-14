@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、blocking_notifier_call_chain 的调用。
+// 功能：注册 crypto_template：写锁下遍历模板链表检查重名（重名返回 -EEXIST），未重复则头插，并 blocking_notifier_call_chain 发送模板注册通知。
 // 名称：crypto_register_template
 // 地址：0xc0505960
 // 组件：Linux

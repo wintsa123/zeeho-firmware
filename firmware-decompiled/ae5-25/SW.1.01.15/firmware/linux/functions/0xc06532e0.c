@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_defrag、skb_clone 的调用。
+// 功能：把带 Router Alert 选项的报文交付给注册了 IP_ROUTER_ALERT 的原始套接字链：克隆 skb 并逐个 raw_rcv，必要时先分片重组。
 // 名称：ip_call_ra_chain
 // 地址：0xc06532e0
 // 组件：Linux

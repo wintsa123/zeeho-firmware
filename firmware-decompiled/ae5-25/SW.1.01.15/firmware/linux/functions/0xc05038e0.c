@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next 的调用。
+// 功能：用于 /proc/keys 的 seq start 函数：从 key_serial_tree 取最小节点（或按位置继续）返回起始 key 指针，同时初始化遍历位置。
 // 名称：proc_keys_start
 // 地址：0xc05038e0
 // 组件：Linux

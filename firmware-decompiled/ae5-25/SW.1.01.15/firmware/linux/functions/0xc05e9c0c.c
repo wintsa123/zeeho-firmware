@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的更新路径（rtc_update_hrtimer），调用 hrtimer_try_to_cancel、__divsi3、hrtimer_start_range_ns。
+// 功能：重设 RTC 更新中断 hrtimer：先尝试取消定时器，再按 rtc->irq_freq 计算周期并调用 hrtimer_start_range_ns 重新启动。
 // 名称：rtc_update_hrtimer
 // 地址：0xc05e9c0c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：按子系统掩码、cgroup 类型和 v1/v2 规则筛选 cftype，创建或移除对应 kernfs 文件并处理失败回滚。
 // 名称：cgroup_addrm_files
 // 地址：0xc04564ac
 // 组件：Linux

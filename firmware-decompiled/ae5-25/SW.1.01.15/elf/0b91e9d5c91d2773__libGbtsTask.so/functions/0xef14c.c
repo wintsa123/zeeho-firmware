@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_bt_conf_path、fopen 的调用。
+// 功能：实现 config_init：初始化、分配或创建对象并建立所需关联；调用 pthread_mutex_lock、memset、ap_get_bt_conf_path、fopen、pthread_mutex_unlock，操作全局量 DAT_004787f0、DAT_00478808，根据条件分支处理，包含循环遍历。
 // 名称：config_init
 // 地址：0xef14c
 // 组件：libGbtsTask.so

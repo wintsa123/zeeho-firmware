@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar1 分派处理分支。
+// 功能：实现 until：处理相关业务逻辑；调用 QCss::Parser::until，操作全局量 DAT_41bcedc0、DAT_41bcedd9，按多分支选择处理路径，包含循环遍历。
 // 名称：until
 // 地址：0x41b4761a
 // 组件：libQt5Gui.so.5.3.2

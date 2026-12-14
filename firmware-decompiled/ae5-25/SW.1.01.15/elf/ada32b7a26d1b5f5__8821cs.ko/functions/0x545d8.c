@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ies_get_supported_rate、printk 的调用。
+// 功能：实现 rtw_ap_parse_sta_supported_rates：解析输入并执行相应处理流程；调用 rtw_ies_get_supported_rate、printk、s、_rtw_memcpy、UpdateBrateTblForSoftAP，使用字符串 "%s%sRTW: %s(%s) sta %02x:%02x:%02x:%02x:%02x:…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_ap_parse_sta_supported_rates
 // 地址：0x545d8
 // 组件：8821cs.ko

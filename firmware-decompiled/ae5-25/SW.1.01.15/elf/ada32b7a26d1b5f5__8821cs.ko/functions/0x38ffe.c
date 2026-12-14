@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、_rtw_get_passing_time_ms 的调用。
+// 功能：实现 rtw_scan_sparse：解析输入并执行相应处理流程；调用 _rtw_get_current_time、_rtw_get_passing_time_ms、rtw_mi_busy_traffic_check、rtw_mi_check_miracast_enabled、__aeabi_idivmod，操作全局量 DAT_0017f418，根据条件分支处理，包含循环遍历。
 // 名称：rtw_scan_sparse
 // 地址：0x38ffe
 // 组件：8821cs.ko

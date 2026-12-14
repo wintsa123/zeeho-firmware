@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放通过 device_create 创建的设备底层内存：按页描述符修正引用并调用 ___cache_free。
 // 名称：device_create_release
 // 地址：0xc0586d9c
 // 组件：Linux

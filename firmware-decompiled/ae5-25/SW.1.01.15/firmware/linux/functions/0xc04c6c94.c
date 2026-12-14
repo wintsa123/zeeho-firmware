@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xlate_proc_name、strlen 的调用。
+// 功能：分配并初始化 proc_dir_entry：__xlate_proc_name 解析父目录和名字，检查名字长度 1..255，禁止在 /proc 根下手动创建纯数字条目（warn "create '/proc/%s' by hand"），禁止向永久空目录添加子项（warn "attempt to add to permanently empty directory"）；__kmalloc 分配 sizeof+名字长度空间，把名字复制到 +0x55，设置 namelen、mode、nlink、初值计数和子项红黑树空指针。
 // 名称：__proc_create
 // 地址：0xc04c6c94
 // 组件：Linux

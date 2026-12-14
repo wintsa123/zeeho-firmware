@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_task_mm、printk 的调用。
+// 功能：分配、映射或解除 binder proc 缓冲区页面：在 proc 的 mm 中获取/安装页表，映射内核线性地址，失败时回滚并释放页面。
 // 名称：binder_update_page_range
 // 地址：0xc06102c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_pix_fmt_desc_get、VectorSignedToFloat、FUN_0007d5ac、av_expr_parse_and_eval、NAN，使用字符串 "src_format"，并访问全局量 PTR_DAT_000b2c68，根据条件分支处理。
 // 名称：FUN_00079b68
 // 地址：0x79b68
 // 组件：libavfilter.so.5.2.103

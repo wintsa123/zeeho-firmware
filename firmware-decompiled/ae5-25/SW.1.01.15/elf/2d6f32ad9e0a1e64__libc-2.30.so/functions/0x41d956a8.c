@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串、复制字符串并分配存储空间的操作。
+// 功能：实现 textdomain：处理相关业务逻辑；调用 strcmp、strdup、free，使用字符串 "messages"，并访问全局量 DAT_41e619a8，根据条件分支处理。
 // 名称：textdomain
 // 地址：0x41d956a8
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、generic_block_bmap 的调用。
+// 功能：带 inode 读锁的 FAT bmap 包装：down_read 后调用 generic_block_bmap，up_read 返回块号。
 // 名称：_fat_bmap
 // 地址：0xc04d99ec
 // 组件：Linux

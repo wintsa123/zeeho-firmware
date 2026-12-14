@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、cpu_clock_sample 的调用。
+// 功能：重新安排 CPU timer：锁 sighand 采样时间，重算 expiry 后 arm_timer 或挂起该 timer
 // 名称：posix_cpu_timer_schedule
 // 地址：0xc0447828
 // 组件：Linux

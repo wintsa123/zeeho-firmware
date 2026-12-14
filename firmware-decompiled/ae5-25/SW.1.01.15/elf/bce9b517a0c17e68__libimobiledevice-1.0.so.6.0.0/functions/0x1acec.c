@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 afc_file_read：查询、读取或获取所需数据；调用 pthread_mutex_lock、FUN_0001a294、FUN_0001a380、memcpy、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：afc_file_read
 // 地址：0x1acec
 // 组件：libimobiledevice-1.0.so.6.0.0

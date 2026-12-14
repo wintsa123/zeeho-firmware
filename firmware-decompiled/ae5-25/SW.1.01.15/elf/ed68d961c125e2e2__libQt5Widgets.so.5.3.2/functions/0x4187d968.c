@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 activate、activateRecursiveHelper 的调用。
+// 功能：实现 activate：处理相关业务逻辑；调用 QLayout::activate、activateRecursiveHelper、QWidget::minimumSize、totalMinimumSize、totalSizeHint，操作全局量 LAB_4187da30、LAB_4187da88，按多分支选择处理路径，读写参数对象字段。
 // 名称：activate
 // 地址：0x4187d968
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getUuidOfRegisteredChannel、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtScForwardPendingInd：处理相关业务逻辑；调用 getUuidOfRegisteredChannel、CsrPmemAlloc、CsrUtf8StrDup、CsrSchedMessagePut、CsrBtScGetHighestAuthRequirement，操作全局量 LAB_0018ab28、LAB_0018a9f6，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtScForwardPendingInd
 // 地址：0x18a9a8
 // 组件：libGbtsTask.so

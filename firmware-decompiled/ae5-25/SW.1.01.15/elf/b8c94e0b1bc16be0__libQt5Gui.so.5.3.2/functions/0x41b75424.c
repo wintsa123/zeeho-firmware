@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBezier::fromPoints、QBezier::addToPolygon 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QBezier::fromPoints、QBezier::addToPolygon、FUN_41b75c18、FUN_41b75c3e，包含循环遍历，读写参数对象字段。
 // 名称：FUN_41b75424
 // 地址：0x41b75424
 // 组件：libQt5Gui.so.5.3.2

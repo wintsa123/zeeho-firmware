@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、ExclusiveAccess 的调用。
+// 功能：输出 zram 中零页数量统计。
 // 名称：zero_pages_show
 // 地址：0xc05931ec
 // 组件：Linux

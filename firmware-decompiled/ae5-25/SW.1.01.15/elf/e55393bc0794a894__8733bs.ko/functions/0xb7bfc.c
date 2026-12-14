@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset 的调用。
+// 功能：实现 rtw_halmac_query_tx_page_num：查询、读取或获取所需数据；调用 _rtw_memset，操作全局量 LAB_000b7cb0，按多分支选择处理路径，包含循环遍历。
 // 名称：rtw_halmac_query_tx_page_num
 // 地址：0xb7bfc
 // 组件：8733bs.ko

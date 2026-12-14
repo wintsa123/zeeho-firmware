@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：交换两个哈希表的内部状态指针：断言两者不是同一对象，交换各自保存的状态指针。
 // 名称：aws_hash_table_swap
 // 地址：0x5665bc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_p2p_set_role 的调用。
+// 功能：实现 rtw_cfg80211_indicate_disconnect：清理、释放相关资源或注销对象；调用 printk、s、_rtw_p2p_set_role、cfg80211_disconnected、cfg80211_connect_bss，使用字符串 "%s%sRTW: %s(%s) ,reason = %d "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_indicate_disconnect
 // 地址：0x81d04
 // 组件：8821cs.ko

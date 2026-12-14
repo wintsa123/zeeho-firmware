@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__open_nocancel 的调用。
+// 功能：实现 opendir：处理相关业务逻辑；调用 coprocessor_movefromRt、__open_nocancel、__fxstat64、FUN_41de14a0、__close_nocancel，根据条件分支处理，返回处理结果。
 // 名称：opendir
 // 地址：0x41de15bc
 // 组件：libc-2.30.so

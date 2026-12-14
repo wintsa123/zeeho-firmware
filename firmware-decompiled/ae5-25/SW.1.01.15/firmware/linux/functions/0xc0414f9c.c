@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：Cortex-A15 errata 处理：设置辅助控制位并修正 CR 值
 // 名称：__ca15_errata
 // 地址：0xc0414f9c
 // 组件：Linux

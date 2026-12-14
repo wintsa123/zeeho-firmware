@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_net_sysctl、register_pernet_subsys 的调用。
+// 功能：注册IPv6 sysctl：register_net_sysctl挂载表并register_pernet_subsys注册netns操作。
 // 名称：ipv6_sysctl_register
 // 地址：0xc06badc4
 // 组件：Linux

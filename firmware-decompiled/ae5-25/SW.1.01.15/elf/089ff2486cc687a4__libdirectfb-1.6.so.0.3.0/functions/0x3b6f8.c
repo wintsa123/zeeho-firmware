@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_world、fusion_dispatch_cleanup_add 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003b6b0、dfb_core_world、fusion_dispatch_cleanup_add、FUN_0003b470、dfb_gfxcard_lock，操作全局量 DAT_000c0bf8、DAT_000c0bfc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003b6f8
 // 地址：0x3b6f8
 // 组件：libdirectfb-1.6.so.0.3.0

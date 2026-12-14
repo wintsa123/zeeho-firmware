@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将主设备名称与类型回调给上层。
 // 名称：responsePrimaryDevice
 // 地址：0x18e5c
 // 组件：libbt936module.so

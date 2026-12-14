@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的设置路径（fuse_xattr_set），调用 fuse_removexattr、fuse_setxattr。
+// 功能：扩展属性设置分发：当值长度为 0 时调用 fuse_removexattr 删除该属性，否则调用 fuse_setxattr 写入值。
 // 名称：fuse_xattr_set
 // 地址：0xc04e88a8
 // 组件：Linux

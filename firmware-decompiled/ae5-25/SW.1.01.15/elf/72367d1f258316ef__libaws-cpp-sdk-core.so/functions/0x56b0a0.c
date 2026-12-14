@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setenv 的调用。
+// 功能：设置环境变量：取名称与值字符串的 C 串调用 setenv 并以覆盖标志 1 写入，失败上报错误 0x28。
 // 名称：aws_set_environment_value
 // 地址：0x56b0a0
 // 组件：libaws-cpp-sdk-core.so

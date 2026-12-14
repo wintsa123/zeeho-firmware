@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ldsem_down_read_trylock、ldsem_up_read 的调用。
+// 功能：非阻塞获取线路规程引用：trylock ldsem，成功且 ldisc 存在返回 ldisc，否则释放并返回 NULL
 // 名称：tty_ldisc_ref
 // 地址：0xc0557a40
 // 组件：Linux

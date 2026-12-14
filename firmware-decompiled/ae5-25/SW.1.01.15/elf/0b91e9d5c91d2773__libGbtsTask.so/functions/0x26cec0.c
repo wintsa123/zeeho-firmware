@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkGetLength、dm_acl_is_ble 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 CsrMblkGetLength、dm_acl_is_ble、dm_amp_getdatacredits、CsrMblkDuplicateRegion、CsrMemDup，操作全局量 LAB_0026cf2c、LAB_0026cfe0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0026cec0
 // 地址：0x26cec0
 // 组件：libGbtsTask.so

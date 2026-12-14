@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashLookup2、xmlGetDtdElementDesc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlHashLookup2、xmlGetDtdElementDesc、FUN_000554e8，使用字符串 "No declaration for element %s "，并访问全局量 LAB_000585d8，根据条件分支处理。
 // 名称：FUN_00058580
 // 地址：0x58580
 // 组件：libxml2.so.2.9.4

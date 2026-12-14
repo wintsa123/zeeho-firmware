@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 mbedtls_ctr_drbg_reseed：处理相关业务逻辑；调用 memset、memcpy、FUN_00020bd0、FUN_00020d4c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mbedtls_ctr_drbg_reseed
 // 地址：0x20e44
 // 组件：libaiot.so

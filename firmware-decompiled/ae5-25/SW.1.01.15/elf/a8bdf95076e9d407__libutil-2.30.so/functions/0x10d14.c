@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、strncpy 的调用。
+// 功能：实现 logwtmp：处理相关业务逻辑；调用 memset、getpid、strncpy、__gettimeofday、updwtmp，使用字符串 "/var/log/wtmp"，根据条件分支处理，读写参数对象字段。
 // 名称：logwtmp
 // 地址：0x10d14
 // 组件：libutil-2.30.so

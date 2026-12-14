@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 X509_policy_node_get0_policy：查询、读取或获取所需数据；根据条件分支处理，返回处理结果。
 // 名称：X509_policy_node_get0_policy
 // 地址：0x1f159c
 // 组件：libECSDK.so

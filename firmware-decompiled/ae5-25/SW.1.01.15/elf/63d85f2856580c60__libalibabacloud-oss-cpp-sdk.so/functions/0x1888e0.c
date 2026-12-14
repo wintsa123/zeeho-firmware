@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::OssRequest::bucket_abi_cxx11_、AlibabaCloud::OSS::OssRequest::key_abi_cxx11_ 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::OssRequest::bucket_abi_cxx11_、FUN_0019fcda、FUN_0022c010、AlibabaCloud::OSS::OssRequest::key_abi_cxx11_、FUN_0022c208，使用字符串 "client(%p) request(%p) host:%s, path:%s"，并访问全局量 DAT_0027c084，根据条件分支处理。
 // 名称：FUN_001888e0
 // 地址：0x1888e0
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从全局地址族操作链表中摘除一个 rtnl_af_ops 条目，并清空其 next/prev 指针。
 // 名称：__rtnl_af_unregister
 // 地址：0xc0632684
 // 组件：Linux

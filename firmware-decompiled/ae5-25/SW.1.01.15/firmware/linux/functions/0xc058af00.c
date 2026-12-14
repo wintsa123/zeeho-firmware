@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、dev_err 的调用。
+// 功能：设置设备 runtime PM 状态：校验父子状态一致性、取消定时器并更新 status，失败打印告警。
 // 名称：__pm_runtime_set_status
 // 地址：0xc058af00
 // 组件：Linux

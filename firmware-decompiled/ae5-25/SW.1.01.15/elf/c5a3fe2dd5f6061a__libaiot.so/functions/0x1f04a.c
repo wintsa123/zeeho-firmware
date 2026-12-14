@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_md_info_from_type、mbedtls_md_get_size 的调用。
+// 功能：实现 mbedtls_pk_verify：检查条件或比较数据并返回判断结果；调用 mbedtls_md_info_from_type、mbedtls_md_get_size，操作全局量 LAB_0001f05a，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_pk_verify
 // 地址：0x1f04a
 // 组件：libaiot.so

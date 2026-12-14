@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、strlen 的调用。
+// 功能：std::string C 字符串构造辅助函数，按 strlen 申请并复制字符串。
 // 名称：FUN_0006b18c
 // 地址：0x6b18c
 // 组件：libECSDKFramework.so

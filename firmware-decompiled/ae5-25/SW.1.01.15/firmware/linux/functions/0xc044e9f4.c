@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查候选时钟事件设备的 CPU 绑定/PERCPU 特性是否满足当前 tick 设备的替换条件。
 // 名称：tick_check_percpu.constprop.0
 // 地址：0xc044e9f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getECCLength、__errno_location 的调用。
+// 功能：QRinput_setVersionAndErrorCorrectionLevel：标准 QR 校验版本<=40/等级<4，Micro 校验版本 1..4 且 ECC 长度有效，通过后同时写入版本与等级字段。
 // 名称：QRinput_setVersionAndErrorCorrectionLevel
 // 地址：0x17aa40
 // 组件：libdashclustoractivity.so

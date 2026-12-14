@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放ip_mc_list对象：原子递减引用计数，计数归零后call_rcu_sched延迟释放并在设备销毁时释放inet_device。
 // 名称：ip_ma_put
 // 地址：0xc067bcdc
 // 组件：Linux

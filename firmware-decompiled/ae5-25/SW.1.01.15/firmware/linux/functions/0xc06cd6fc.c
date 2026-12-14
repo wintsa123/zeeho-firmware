@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_common 的调用。
+// 功能：可中断等待 completion 完成：调用 wait_for_common(x, 0x7fffffff(MAX_SCHEDULE_TIMEOUT), 1(TASK_INTERRUPTIBLE))；若返回值为 -ERESTARTSYS(-512)则原样返回，否则返回0表示完成。
 // 名称：wait_for_completion_interruptible
 // 地址：0xc06cd6fc
 // 组件：Linux

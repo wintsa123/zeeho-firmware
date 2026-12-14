@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_pkt_create、att_send_error_rsp 的调用。
+// 功能：实现 att_handle_read_multi_req：解析输入并执行相应处理流程；调用 att_pkt_create、att_send_error_rsp、att_attr_find、att_attr_read、att_pkt_write，使用字符串 "att_handle_read_multi_req"，并访问全局量 LAB_0027ac74，根据条件分支处理。
 // 名称：att_handle_read_multi_req
 // 地址：0x27ab80
 // 组件：libGbtsTask.so

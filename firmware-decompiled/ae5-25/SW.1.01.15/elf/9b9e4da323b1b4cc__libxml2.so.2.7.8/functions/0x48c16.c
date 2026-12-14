@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlOutputBufferWrite、xmlStrPrintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 xmlOutputBufferWrite、xmlStrPrintf、FUN_00047c90，使用字符串 "xmlIOHTTPWrite: %s %s \'%s\'. "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00048c16
 // 地址：0x48c16
 // 组件：libxml2.so.2.7.8

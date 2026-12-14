@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zone_batchsize、__udivsi3 的调用。
+// 功能：设置 per-cpu pageset 的 high 与 batch：按 zone 页数计算 batchsize，在内存热插拔场景按 batch 比例设置 high 值。
 // 名称：pageset_set_high_and_batch
 // 地址：0xc0465de8
 // 组件：Linux

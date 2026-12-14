@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNSRandom、DNSTypeName 的调用。
+// 功能：实现 entry：处理相关业务逻辑；调用 mDNSRandom、DNSTypeName、__aeabi_idiv、debugf_、s，使用字符串 "SetLLQTimer setting %##s (%s) to %d %d"，读写参数对象字段。
 // 名称：entry
 // 地址：0xea098
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_handle2str、nl_dump 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_tc_handle2str、nl_dump，使用字符串 "target %s"。
 // 名称：FUN_0002be52
 // 地址：0x2be52
 // 组件：libnl-route-3.so.200.26.0

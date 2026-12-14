@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bitAllocate、calcLevels 的调用。
+// 功能：实现 CsrSbcDecode：解析输入并执行相应处理流程；调用 bitAllocate、calcLevels、FUN_0015010c、polyPhaseSynthesisSB4、polyPhaseSynthesisSB8，操作全局量 LAB_001505a2，根据条件分支处理，包含循环遍历。
 // 名称：CsrSbcDecode
 // 地址：0x150518
 // 组件：libGbtsTask.so

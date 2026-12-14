@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractListModel::index 的调用。
+// 功能：SetupBongioviModel::index：直接返回基类 QAbstractListModel::index(row,column,parent) 生成的模型索引。
 // 名称：index
 // 地址：0x9d4dc
 // 组件：libsetupviews.so.1.0.0

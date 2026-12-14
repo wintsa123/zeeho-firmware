@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：QSharedPointer<DashClustorPlugin> qSharedPointerDynamicCast<DashClustorPlugin,spappframework::Module>：共享指针动态转型；对源 Module 指针 __dynamic_cast 到 DashClustorPlugin，成功则对 QObject 共享引用计数做原子自旋加一（ExternalRefCountData 机制）并构造共享指针，同时释放旧引用（FUN_000fa0fc），失败返回空指针。
 // 名称：qSharedPointerDynamicCast<DashClustorPlugin,spappframework::Module>
 // 地址：0xfa29c
 // 组件：libdashclustoractivity.so

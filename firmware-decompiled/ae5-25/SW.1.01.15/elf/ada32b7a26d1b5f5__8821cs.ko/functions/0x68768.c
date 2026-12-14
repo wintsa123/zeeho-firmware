@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 match_mstat_sniff_rules、printk 的调用。
+// 功能：实现 rtw_malloc2d：初始化、分配或创建对象并建立所需关联；调用 match_mstat_sniff_rules、printk、s、_rtw_zmalloc、rtw_mstat_update，使用字符串 "%s%sRTW: DBG_MEM_ALLOC %s:%d %s(%d) "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_malloc2d
 // 地址：0x68768
 // 组件：8821cs.ko

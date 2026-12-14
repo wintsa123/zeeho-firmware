@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMessage::path、QString::multiArg 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0002a962、FUN_00034710、QDBusMessage::path、QString::multiArg、QDBusMessage::createErrorReply，使用字符串 "Property %1%2%3 was not found in object %4"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00033978
 // 地址：0x33978
 // 组件：libQt5DBus.so.5.3.2

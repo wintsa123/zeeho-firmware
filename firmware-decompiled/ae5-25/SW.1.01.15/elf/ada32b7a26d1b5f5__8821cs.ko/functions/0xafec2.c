@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtl8821c_set_FwPwrMode_cmd 的调用。
+// 功能：实现 rtl8821c_set_FwPwrMode_rfon_ctrl_cmd：设置、写入或发送数据；调用 _rtl8821c_set_FwPwrMode_cmd，读写参数对象字段。
 // 名称：rtl8821c_set_FwPwrMode_rfon_ctrl_cmd
 // 地址：0xafec2
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、configfs_depend_prep 的调用。
+// 功能：递归检查目标 config_item 是否位于当前目录树中：沿 dirent 子链表搜索，找到返回 0，空指针触发断言，未找到返回 -ENOENT。
 // 名称：configfs_depend_prep
 // 地址：0xc04cff04
 // 组件：Linux

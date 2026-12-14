@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socketpair、epoll_create 的调用。
+// 功能：实现 userial_socket_open：初始化、分配或创建对象并建立所需关联；调用 socketpair、epoll_create、epoll_ctl、pthread_attr_init、pthread_attr_setdetachstate，操作全局量 DAT_0003b41c、DAT_0003b424，根据条件分支处理，返回处理结果。
 // 名称：userial_socket_open
 // 地址：0x180cc
 // 组件：libbt-vendor.so

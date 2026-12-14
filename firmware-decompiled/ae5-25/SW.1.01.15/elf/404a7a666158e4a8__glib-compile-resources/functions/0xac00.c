@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_variant_new_variant、g_variant_byteswap 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 g_variant_new_variant、g_variant_byteswap、g_variant_unref、g_variant_get_normal_form、g_variant_get_size，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000ac00
 // 地址：0xac00
 // 组件：glib-compile-resources

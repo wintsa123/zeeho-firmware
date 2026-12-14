@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：实现 dealloc：清理、释放相关资源或注销对象；调用 android::SharedBuffer::dealloc、free，根据条件分支处理，返回处理结果。
 // 名称：dealloc
 // 地址：0x1fa64
 // 组件：libutils.so

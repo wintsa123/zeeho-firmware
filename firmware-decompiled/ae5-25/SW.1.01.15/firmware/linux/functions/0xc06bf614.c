@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __csum_ipv6_magic、tcp_gro_complete 的调用。
+// 功能：完成TCPv6 GRO：计算TCP校验和并调用tcp_gro_complete。
 // 名称：tcp6_gro_complete
 // 地址：0xc06bf614
 // 组件：Linux

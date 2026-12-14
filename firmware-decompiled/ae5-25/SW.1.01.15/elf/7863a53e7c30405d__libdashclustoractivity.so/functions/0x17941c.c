@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：BitStream_append：把源 BitStream 的比特数据拼接到目标尾部，必要时重分配合并缓冲并释放旧缓冲，空源或失败返回 -1。
 // 名称：BitStream_append
 // 地址：0x17941c
 // 组件：libdashclustoractivity.so

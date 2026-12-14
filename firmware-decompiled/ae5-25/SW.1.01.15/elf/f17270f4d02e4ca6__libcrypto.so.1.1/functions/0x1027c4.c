@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_get_data、BIO_next 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_get_data、BIO_next、BIO_ctrl、FUN_0010276c、EVP_DigestInit_ex，按多分支选择处理路径，包含循环遍历，返回处理结果。
 // 名称：FUN_001027c4
 // 地址：0x1027c4
 // 组件：libcrypto.so.1.1

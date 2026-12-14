@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GoogleOnceInitImpl、FunctionClosure0 的调用。
+// 功能：实现 FileOptions_OptimizeMode_descriptor：处理相关业务逻辑；调用 google::protobuf::FileOptions_OptimizeMode_descriptor、GoogleOnceInitImpl、internal::FunctionClosure0::~FunctionClosure0，操作全局量 DAT_000c145c、PTR__FunctionClosure0_000becbc，根据条件分支处理，返回处理结果。
 // 名称：FileOptions_OptimizeMode_descriptor
 // 地址：0x75ac8
 // 组件：libprotobuf.so.8.0.0

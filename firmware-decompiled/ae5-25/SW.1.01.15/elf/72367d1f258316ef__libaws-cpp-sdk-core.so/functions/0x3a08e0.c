@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a08ca、FUN_003a2200。
+// 功能：初始化JSON 响应流解析回调 39b932的 std::function 捕获体：将捕获 JSON 解析上下文指针从源复制/构造到目标 _Any_data，供调用器 0x3a0904 使用。
 // 名称：FUN_003a08e0
 // 地址：0x3a08e0
 // 组件：libaws-cpp-sdk-core.so

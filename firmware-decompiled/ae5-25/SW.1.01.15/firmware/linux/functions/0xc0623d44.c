@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：停止设备的所有发送队列：关中断遍历 dev->_tx 队列数组，对每个队列清除运行状态并挂起发送（设置 QUEUE_STATE_DRV_XOFF 等状态位）。
 // 名称：netif_tx_stop_all_queues
 // 地址：0xc0623d44
 // 组件：Linux

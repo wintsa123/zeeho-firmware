@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：Json::Reader::containsNewLine，检查输入区间是否含换行。
 // 名称：containsNewLine
 // 地址：0x6b240
 // 组件：libECSDKFramework.so

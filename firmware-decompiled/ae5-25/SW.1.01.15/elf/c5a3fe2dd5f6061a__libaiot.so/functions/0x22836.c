@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_calloc、mbedtls_rsa_public 的调用。
+// 功能：实现 mbedtls_rsa_rsassa_pkcs1_v15_verify：检查条件或比较数据并返回判断结果；调用 mbedtls_calloc、FUN_0002129c、mbedtls_rsa_public、mbedtls_rsa_private、mbedtls_platform_zeroize，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_rsa_rsassa_pkcs1_v15_verify
 // 地址：0x22836
 // 组件：libaiot.so

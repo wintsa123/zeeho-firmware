@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：请求 BT936 模块上报设备名称：打印"get name:"，若模块指针 this+0xc8 非空则调用 BT936Module::getName。
 // 名称：get_device_bt960name
 // 地址：0x3a714
 // 组件：libdashclustormodule.so

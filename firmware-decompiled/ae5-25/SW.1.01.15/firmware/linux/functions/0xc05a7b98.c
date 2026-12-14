@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_5 == 0。
+// 功能：MTD 恐慌写封装：清零 oob 统计后检查并调用 mtd->_panic_write 回调，缺少回调时返回 -ENOTSUPP。
 // 名称：mtd_panic_write
 // 地址：0xc05a7b98
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_syslog 的调用。
+// 功能：/proc/kmsg 的 poll 回调：通过 poll_wait 注册等待队列，再调用 do_syslog(9) 查询未读日志字节数；有数据返回 EPOLLIN|EPOLLRDNORM(0x41)，否则返回 0。
 // 名称：kmsg_poll
 // 地址：0xc04cb9c4
 // 组件：Linux

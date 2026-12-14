@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettext、g_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0000ba98、gettext、FUN_0000a738、g_free、g_object_set，使用字符串 "About to finish, preparing next title: %s"，并访问全局量 DAT_0000fbe0，根据条件分支处理。
 // 名称：FUN_0000bd68
 // 地址：0xbd68
 // 组件：gst-play-1.0

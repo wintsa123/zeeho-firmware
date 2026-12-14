@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exp、SUB84 的调用。
+// 功能：实现 _gfortran_erfc_scaled_r8：处理相关业务逻辑；调用 exp、trunc，操作全局量 DAT_000b1ac0、DAT_000b1b28，根据条件分支处理，包含循环遍历。
 // 名称：_gfortran_erfc_scaled_r8
 // 地址：0x9ef68
 // 组件：libgfortran.so.5.0.0

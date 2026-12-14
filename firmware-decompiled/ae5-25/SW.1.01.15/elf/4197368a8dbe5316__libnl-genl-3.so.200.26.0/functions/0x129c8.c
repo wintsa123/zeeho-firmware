@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy 的调用。
+// 功能：实现 genl_op2name：处理相关业务逻辑；调用 strncpy，使用字符串 "unknown"，并访问全局量 DAT_000242f8，根据条件分支处理。
 // 名称：genl_op2name
 // 地址：0x129c8
 // 组件：libnl-genl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、skb_put 的调用。
+// 功能：组装 NCM 发送 NTB：根据发送 skb 构造 NTB 头与 NDP16/NDP32 描述符，计算各帧偏移和包长并写入发送缓冲。
 // 名称：package_for_tx
 // 地址：0xc05db898
 // 组件：Linux

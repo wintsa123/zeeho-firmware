@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、_regmap_raw_write 的调用。
+// 功能：外部 raw 写接口：校验对齐与长度，加锁调用 _regmap_raw_write。
 // 名称：regmap_raw_write
 // 地址：0xc058dfa4
 // 组件：Linux

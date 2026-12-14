@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genl_register_family、nl_cache_mngt_register 的调用。
+// 功能：实现 genl_register：初始化、分配或创建对象并建立所需关联；调用 genl_register_family、nl_cache_mngt_register，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：genl_register
 // 地址：0x12b5c
 // 组件：libnl-genl-3.so.200.26.0

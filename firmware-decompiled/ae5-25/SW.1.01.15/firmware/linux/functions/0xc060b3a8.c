@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hidinput_locate_usage、_clear_bit 的调用。
+// 功能：实现 input_dev 的 setkeycode 回调：定位 HID usage 后改写键项 keycode、更新 keybit 位图并可按调试开关输出映射日志。
 // 名称：hidinput_setkeycode
 // 地址：0xc060b3a8
 // 组件：Linux

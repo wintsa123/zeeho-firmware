@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把任务加入唤醒队列：以原子比较交换设置 task->wake_q.next 并链入队列头，供解锁后批量唤醒。
 // 名称：wake_q_add
 // 地址：0xc0433ad0
 // 组件：Linux

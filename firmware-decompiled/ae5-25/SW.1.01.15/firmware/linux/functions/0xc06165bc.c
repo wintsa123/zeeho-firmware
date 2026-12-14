@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fget、fput 的调用。
+// 功能：按文件描述符查找 socket：fget 取 file，校验 socket_file_ops 且 private_data 非空，失败时设置错误码并释放文件引用。
 // 名称：sockfd_lookup
 // 地址：0xc06165bc
 // 组件：Linux

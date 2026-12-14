@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：分配并构造 n 个 string 元素的数组，返回带 ArrayDeleter 的 unique_ptr。
 // 名称：MakeUniqueArray<std::__cxx11::string>
 // 地址：0x3bbff6
 // 组件：libaws-cpp-sdk-core.so

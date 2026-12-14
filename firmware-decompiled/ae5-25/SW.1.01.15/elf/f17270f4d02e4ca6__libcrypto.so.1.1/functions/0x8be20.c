@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new 的调用。
+// 功能：实现 BN_CTX_secure_new：初始化、分配或创建对象并建立所需关联；调用 BN_CTX_new，根据条件分支处理，读写参数对象字段。
 // 名称：BN_CTX_secure_new
 // 地址：0x8be20
 // 组件：libcrypto.so.1.1

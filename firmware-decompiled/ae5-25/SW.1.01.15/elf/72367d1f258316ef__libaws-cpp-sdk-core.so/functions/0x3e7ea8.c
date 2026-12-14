@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 ApiHandle 内偏移 +0x10 的 4 字节主版本并写入返回结构，同时从 +0x14 拷贝 2 字节次版本，返回该结构指针。
 // 名称：GetCrtVersion
 // 地址：0x3e7ea8
 // 组件：libaws-cpp-sdk-core.so

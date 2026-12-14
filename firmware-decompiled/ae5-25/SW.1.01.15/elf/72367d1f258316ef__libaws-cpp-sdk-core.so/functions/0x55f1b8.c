@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：把整个字节游标内容写入目标字节缓冲区：校验后调用 aws_byte_buf_write。
 // 名称：aws_byte_buf_write_from_whole_cursor
 // 地址：0x55f1b8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_hash_from_flowi6、__aeabi_uidivmod 的调用。
+// 功能：多路径 IPv6 路由选择：按 flowi6 计算哈希，在有序 nexthop 列表中选路并结合 rt6_score_route 决定出口。
 // 名称：rt6_multipath_select
 // 地址：0xc06a3b4c
 // 组件：Linux

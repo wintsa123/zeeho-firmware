@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idivmod、QWidget::update 的调用。
+// 功能：RideDataInfo 元调用分派（qt_static_metacall）：按方法索引执行各槽：0 刷新骑行数据字段（按 InfoType 0..5 对 +0x74 列表项乘系数/100 写 +0x94..0xa8 后 update）、1 加载超时定时处理(15 秒阈值)、3 绑定状态刷新、4 服务到期时间戳更新并刷新、5 调 slot_setItem1_updata、2 调 slot_MCU_SIGNAL_RIDE_INFO_RECORD 记录骑行信息（含 MCU 请求与有效月校验）。
 // 名称：FUN_001823c4
 // 地址：0x1823c4
 // 组件：libdashclustoractivity.so

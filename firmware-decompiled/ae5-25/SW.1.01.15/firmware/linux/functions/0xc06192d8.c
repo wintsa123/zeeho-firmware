@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_to_wait、disableIRQinterrupts 的调用。
+// 功能：等待 socket 数据：设置等待队列和读等待标志，释放 socket 锁，若接收队列为空则 schedule_timeout，收到数据后重新加 sock 锁并返回是否等到数据。
 // 名称：sk_wait_data
 // 地址：0xc06192d8
 // 组件：Linux

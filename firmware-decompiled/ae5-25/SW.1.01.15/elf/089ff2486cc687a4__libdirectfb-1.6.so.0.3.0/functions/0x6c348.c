@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 ImageProvider_Init_Dispatch：解析输入并执行相应处理流程；操作全局量 LAB_000331b0，读写参数对象字段，使用常量 0x6c4cd。
 // 名称：ImageProvider_Init_Dispatch
 // 地址：0x6c348
 // 组件：libdirectfb-1.6.so.0.3.0

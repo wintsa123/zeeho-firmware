@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b3fa9a、FUN_41b4340e。
+// 功能：实现 insertTable：设置、写入或发送数据；调用 QTextCursor::insertTable、FUN_41b3fa9a、FUN_41b4340e、FUN_41b3f8bc，根据条件分支处理，返回处理结果。
 // 名称：insertTable
 // 地址：0x41b3e538
 // 组件：libQt5Gui.so.5.3.2

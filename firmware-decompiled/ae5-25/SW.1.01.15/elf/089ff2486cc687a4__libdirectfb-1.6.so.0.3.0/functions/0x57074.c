@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：实现 dfb_state_set_src_convolution：设置、写入或发送数据；调用 memcmp，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_state_set_src_convolution
 // 地址：0x57074
 // 组件：libdirectfb-1.6.so.0.3.0

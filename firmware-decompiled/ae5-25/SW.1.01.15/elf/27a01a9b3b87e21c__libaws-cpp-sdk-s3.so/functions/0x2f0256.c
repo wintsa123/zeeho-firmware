@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：实现 __make_move_if_noexcept_iterator<Aws::S3::Model::LifecycleRule,std::move_iterator<Aws::S3::Model:…：复制、移动或整理数据；调用 std::move_iterator<Aws::S3::Model::LifecycleRule*> >、std::move_iterator<Aws::S3::Model::LifecycleRule*>>、move_iterator。
 // 名称：__make_move_if_noexcept_iterator<Aws::S3::Model::LifecycleRule,std::move_iterator<Aws::S3::Model::LifecycleRule*>>
 // 地址：0x2f0256
 // 组件：libaws-cpp-sdk-s3.so

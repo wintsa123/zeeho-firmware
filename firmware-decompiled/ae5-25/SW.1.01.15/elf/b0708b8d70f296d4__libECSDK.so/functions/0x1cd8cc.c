@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_find、sk_delete 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sk_find、sk_delete、engine_unlocked_finish，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_001cd8cc
 // 地址：0x1cd8cc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：遍历所有已挂起/已注册 clocksource，调用各自的 suspend 回调，以便系统挂起时保存硬件时钟状态。
 // 名称：clocksource_suspend
 // 地址：0xc044c0ac
 // 组件：Linux

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,582 · 未确认 313 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 1,582 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/spapp/lib/libcomviews.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、keyReleaseEvent、nativeEvent。以下功能依据静态注释推断。
+共享库 · entry、operator&lt;&lt;、keyReleaseEvent。以下功能依据静态注释推断。
 
-- [0x41e94708](functions/0x41e94708.c) 功能未能确认；可见对 qInitResources\_dialogimages、\_\_aeabi\_atexit 的调用。
+- [0x41e94708](functions/0x41e94708.c) 库初始化入口：注册对话框图片资源，并登记进程退出时的静态对象析构。
+- [0x41e94868](functions/0x41e94868.c) QDebug 输出 C 字符串：把 const char\* 按 UTF-8 转成 QString 写入文本流并补空格。
 - [0x41e9492e](functions/0x41e9492e.c) 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92278 尾跳到 BaseControl::keyReleaseEvent(QKeyEvent\*)，本件目标 0x41e97b30。伪代码可能省略透传参数。
-- [0x41e94934](functions/0x41e94934.c) 从首参数 +0x1c 取出转发对象，保留 r1 至 r3，经 0x41e92f5c 尾跳到 BaseControl::nativeEvent(QByteArray const&amp;, void\*, long\*)，本件目标 0x41e987f0。伪代码可能省略透传参数。
 
 ## 调用线索
 

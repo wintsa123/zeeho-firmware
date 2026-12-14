@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy_bits 的调用。
+// 功能：udp 匹配器：解析 skb 的 UDP 头（sport/dport），按配置的端口闭区间 [min,max] 与取反标志判定源/目的端口是否匹配，返回 1/0；不是 UDP 或读取失败返回 0。
 // 名称：udp_mt
 // 地址：0xc064e3ac
 // 组件：Linux

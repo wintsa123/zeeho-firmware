@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPFilePlayerImpl::getCallbackObject、__dynamic_cast 的调用。
+// 功能：实现 FPRmTranCtlFlgCbk：处理相关业务逻辑；调用 spfileplayer::FilePlayerCallback::FPRmTranCtlFlgCbk、SPFilePlayerImpl::getCallbackObject、__dynamic_cast、__android_log_print，使用字符串 "FilePlayerClient"，根据条件分支处理，返回处理结果。
 // 名称：FPRmTranCtlFlgCbk
 // 地址：0x1a1b0
 // 组件：libspfileplayer.so

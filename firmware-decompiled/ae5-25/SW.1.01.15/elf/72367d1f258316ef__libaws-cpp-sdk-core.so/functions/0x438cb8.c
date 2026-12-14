@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：在连接线程发送优雅关闭 GOAWAY：根据是否允许新流选择最后流 ID（取流集合已处理 ID 或最大 31 位值），若已有更小的 GOAWAY 则忽略；否则创建 GOAWAY 帧并入队发送，失败时按写错误关闭连接
 // 名称：FUN_00438cb8
 // 地址：0x438cb8
 // 组件：libaws-cpp-sdk-core.so

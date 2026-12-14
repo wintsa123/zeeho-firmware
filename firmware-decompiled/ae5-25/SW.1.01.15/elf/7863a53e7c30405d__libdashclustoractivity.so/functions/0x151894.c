@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、QByteArray::data 的调用。
+// 功能：按地址移除失败列表项：遍历 QList<_BTAddr> 用 memcmp 比较 6 字节，找到匹配地址后 removeAt。
 // 名称：RemoveFailedByName
 // 地址：0x151894
 // 组件：libdashclustoractivity.so

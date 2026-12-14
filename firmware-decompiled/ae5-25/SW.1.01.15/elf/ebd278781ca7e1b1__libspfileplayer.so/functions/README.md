@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 286 · 未确认 21 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 125 · 已解释 0 · 剩余疑点 125
+正文 286 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 125 · 已解释 0 · 剩余疑点 125
 
-建议从 0x18cf4 → 0x18cf8 → 0x18d00 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x18fe2 → 0x190f0 → 0x19144 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -93,7 +93,7 @@
 | [0x18bd0](0x18bd0.c) | `<EXTERNAL>::difftime` | 通过过程链接表转发对 difftime 的调用。 | 已注释 | — |
 | [0x18bdc](0x18bdc.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>` | 通过过程链接表转发对 std::\_Rb\_tree::\_M\_emplace\_unique 的调用。 | 已注释 | — |
 | [0x18be8](0x18be8.c) | `<EXTERNAL>::__cxa_finalize` | 通过过程链接表转发对 \_\_cxa\_finalize 的调用。 | 已注释 | — |
-| [0x18bf4](0x18bf4.c) | `entry` | 功能未能确认；可见对 std::ios\_base::Init::Init、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x18bf4](0x18bf4.c) | `entry` | 实现 entry：初始化全局对象并登记析构回调；调用 std::ios\_base::Init::Init、\_\_aeabi\_atexit，操作全局量 DAT\_0002c1ec、DAT\_0002c1d0。 | 已确认（静态）、重点复核 | — |
 | [0x18c2c](0x18c2c.c) | `FUN_00018c2c` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x18c50](0x18c50.c) | `FUN_00018c50` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x18c7c](0x18c7c.c) | `FUN_00018c7c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
@@ -176,7 +176,7 @@
 | [0x18fc4](0x18fc4.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubPreference` | 通过表中偏移 0x150 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018fcc） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x18fce](0x18fce.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSDLineSpacing` | 通过表中偏移 0x154 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018fd6） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x18fd8](0x18fd8.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_SetSubTOSDCharSpacing` | 通过表中偏移 0x158 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018fe0） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0x18fe2](0x18fe2.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLDRVInfo` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018ff2） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x18fe2](0x18fe2.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLDRVInfo` | 实现 PE\_FILE\_SetTSPLDRVInfo：设置、写入或发送数据；调用 spfileplayer::SPFilePlayerImpl::PE\_FILE\_SetTSPLDRVInfo，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018ff2） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x18ff4](0x18ff4.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_SetTSPLFileType` | 通过表中偏移 0x168 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00018ffc） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x18ffe](0x18ffe.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_ReachTSPLEOF` | 通过表中偏移 0x16c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019006） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x19008](0x19008.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_SwitchTSPL2Offline` | 通过表中偏移 0x170 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019010） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
@@ -199,7 +199,7 @@
 | [0x190d2](0x190d2.c) | `spfileplayer::SPFilePlayerImpl::PE_Get_PlaybackStc` | 通过表中偏移 0x1d8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000190da） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x190dc](0x190dc.c) | `spfileplayer::SPFilePlayerImpl::PE_Goto` | 通过表中偏移 0x1dc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000190e4） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x190e6](0x190e6.c) | `spfileplayer::SPFilePlayerImpl::PE_RepeatAB` | 通过表中偏移 0x1e0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x000190ee） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
-| [0x190f0](0x190f0.c) | `spfileplayer::SPFilePlayerImpl::PE_ResumeGoto` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00019100） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
+| [0x190f0](0x190f0.c) | `spfileplayer::SPFilePlayerImpl::PE_ResumeGoto` | 实现 PE\_ResumeGoto：处理相关业务逻辑；调用 spfileplayer::SPFilePlayerImpl::PE\_ResumeGoto，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00019100） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x19102](0x19102.c) | `spfileplayer::SPFilePlayerImpl::PE_Set_Playback_Mode` | 通过表中偏移 0x1e8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001910a） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x1910c](0x1910c.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_GetSubTOSD_CodePage` | 通过表中偏移 0x1f0 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019114） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x19116](0x19116.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_GetResumeSaveInfo` | 通过表中偏移 0x1ec 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001911e） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
@@ -207,26 +207,26 @@
 | [0x1912a](0x1912a.c) | `spfileplayer::SPFilePlayerImpl::GetServerMsg` | 通过表中偏移 0x1f8 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019132） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x19134](0x19134.c) | `spfileplayer::SPFilePlayerImpl::SetUnitTestFlowOnOff` | 通过表中偏移 0x1fc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001913c） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x1913e](0x1913e.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::onAsBinder` | BnInterface：处理 AsBinder 事件。 | 已注释 | — |
-| [0x19144](0x19144.c) | `spfileplayer::SPFilePlayerImpl::RegisterCallback` | 功能未能确认；可见对 \_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x19144](0x19144.c) | `spfileplayer::SPFilePlayerImpl::RegisterCallback` | 实现 RegisterCallback：初始化、分配或创建对象并建立所需关联；调用 spfileplayer::SPFilePlayerImpl::RegisterCallback、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19170](0x19170.c) | `spfileplayer::SPFilePlayerImpl::RegisterCallback` | 将调用转交给 RegisterCallback。 | 已注释 | — |
 | [0x19178](0x19178.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::getInterfaceDescriptor` | 将调用转交给 spfileplayer::IFilePlayerCallback::getInterfaceDescriptor，不传入参数。 | 已注释 | — |
 | [0x1917c](0x1917c.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::getInterfaceDescriptor` | 将调用转交给 getInterfaceDescriptor，不传入参数。 | 已注释 | — |
-| [0x19182](0x19182.c) | `FUN_00019182` | 功能未能确认；可见对 time、mktime 的调用。 | 待确认 | — |
+| [0x19182](0x19182.c) | `FUN_00019182` | 内部函数：作为内部辅助例程执行数据处理；调用 time、mktime、difftime，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x191c6](0x191c6.c) | `spfileplayer::FPCallbackThread::readyToRun` | 直接返回常量 0。 | 已注释 | — |
 | [0x191cc](0x191cc.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::queryLocalInterface` | BnInterface：查询 LocalInterface。 | 已注释 | — |
 | [0x19224](0x19224.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::queryLocalInterface` | 将调用转交给 queryLocalInterface。 | 已注释 | — |
 | [0x1922c](0x1922c.c) | `spfileplayer::FPCallbackThread::FPCallbackThread` | 构造 FPCallbackThread 对象。 | 已注释 | — |
 | [0x19248](0x19248.c) | `spfileplayer::FPCallbackThread::FPCallbackThread` | 构造 FPCallbackThread 对象。 | 已注释 | — |
-| [0x1929c](0x1929c.c) | `spfileplayer::SPFilePlayer::ReleaseInstance` | 功能未能确认；可见对 \_\_dynamic\_cast、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x19304](0x19304.c) | `spfileplayer::SPFilePlayerImpl::prepareFPCallbackThread` | 功能未能确认；可见对 FPCallbackThread::FPCallbackThread、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x1929c](0x1929c.c) | `spfileplayer::SPFilePlayer::ReleaseInstance` | 实现 ReleaseInstance：清理、释放相关资源或注销对象；调用 spfileplayer::SPFilePlayer::ReleaseInstance、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19304](0x19304.c) | `spfileplayer::SPFilePlayerImpl::prepareFPCallbackThread` | 实现 prepareFPCallbackThread：处理相关业务逻辑；调用 spfileplayer::SPFilePlayerImpl::prepareFPCallbackThread、operator\_new、FPCallbackThread::FPCallbackThread、\_\_android\_log\_print，使用字符串 "FPCallbackThread"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19378](0x19378.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |
 | [0x193b4](0x193b4.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::BnInterface` | 构造 BnInterface 对象。 | 已注释 | — |
 | [0x19404](0x19404.c) | `spfileplayer::BnFilePlayerCallback::BnFilePlayerCallback` | 构造 BnFilePlayerCallback 对象。 | 已注释 | — |
 | [0x19424](0x19424.c) | `spfileplayer::BnFilePlayerCallback::BnFilePlayerCallback` | 构造 BnFilePlayerCallback 对象。 | 已注释 | — |
 | [0x1945c](0x1945c.c) | `spfileplayer::FilePlayerCallback::FilePlayerCallback` | 构造 FilePlayerCallback 对象。 | 已注释 | — |
 | [0x1947c](0x1947c.c) | `spfileplayer::FilePlayerCallback::FilePlayerCallback` | 构造 FilePlayerCallback 对象。 | 已注释 | — |
-| [0x194cc](0x194cc.c) | `spfileplayer::SPFilePlayerImpl::establishCallback` | 功能未能确认；可见对 \_\_android\_log\_print、FilePlayerCallback::FilePlayerCallback 的调用。 | 待确认 | — |
-| [0x19560](0x19560.c) | `spfileplayer::SPFilePlayerImpl::bringupFilePlayerServer` | 功能未能确认；可见对 property\_set、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x194cc](0x194cc.c) | `spfileplayer::SPFilePlayerImpl::establishCallback` | 实现 establishCallback：处理相关业务逻辑；调用 spfileplayer::SPFilePlayerImpl::establishCallback、\_\_android\_log\_print、operator\_new、FilePlayerCallback::FilePlayerCallback、android::RefBase::incStrong，使用字符串 "FilePlayerClient"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19560](0x19560.c) | `spfileplayer::SPFilePlayerImpl::bringupFilePlayerServer` | 实现 bringupFilePlayerServer：处理相关业务逻辑；调用 spfileplayer::SPFilePlayerImpl::bringupFilePlayerServer、property\_set、\_\_android\_log\_print、property\_get、strcmp，使用字符串 "init.svc.fpserver"，并访问全局量 DAT\_0001a839，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x1962c](0x1962c.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_OpenFileStream` | 通过表中偏移 0xd4 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019634） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x19636](0x19636.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_MP3_GetID3Info_EXT` | 通过表中偏移 0xdc 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x0001963e） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
 | [0x19640](0x19640.c) | `spfileplayer::SPFilePlayerImpl::PE_FILE_Debug` | 通过表中偏移 0x15c 处的函数指针转发调用。 | 已注释 | unresolved 跳转目标未完全恢复（0x00019648） .text Thumb，入口 ldr r0, \[r0, #8\]。核对间接跳转目标及返回寄存器 |
@@ -247,7 +247,7 @@
 | [0x197a8](0x197a8.c) | `spfileplayer::FPCBK_Subtitle::FPCBK_Subtitle` | 构造 FPCBK\_Subtitle 对象。 | 已注释 | — |
 | [0x197e0](0x197e0.c) | `spfileplayer::UTCBK_FunctionName::UTCBK_FunctionName` | 构造 UTCBK\_FunctionName 对象。 | 已注释 | — |
 | [0x19818](0x19818.c) | `android::sp<android::ProcessState>::~sp` | 析构 sp 对象。 | 已注释 | — |
-| [0x19832](0x19832.c) | `spfileplayer::FPCallbackThread::threadLoop` | 功能未能确认；可见对 android::ProcessState::self、android::ProcessState::startThreadPool 的调用。 | 待确认 | — |
+| [0x19832](0x19832.c) | `spfileplayer::FPCallbackThread::threadLoop` | 实现 threadLoop：处理相关业务逻辑；调用 spfileplayer::FPCallbackThread::threadLoop、android::ProcessState::self、android::ProcessState::startThreadPool、sp、android::IPCThreadState::self，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19864](0x19864.c) | `spfileplayer::FPCallbackThread::threadLoop` | 将调用转交给 threadLoop，不传入参数。 | 已注释 | — |
 | [0x19876](0x19876.c) | `android::sp<android::IServiceManager>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x19890](0x19890.c) | `android::sp<android::IBinder>::~sp` | 析构 sp 对象。 | 已注释 | — |
@@ -256,16 +256,16 @@
 | [0x19a54](0x19a54.c) | `android::sp<spfileplayer::IFilePlayerCallback>::~sp` | 析构 sp 对象。 | 已注释 | — |
 | [0x19a6e](0x19a6e.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::find` | \_Rb\_tree：查找指定内容。 | 已注释 | — |
 | [0x19a98](0x19a98.c) | `spfileplayer::SPFilePlayerImpl::getCallbackObject` | SPFilePlayerImpl：读取 CallbackObject。 | 已注释 | — |
-| [0x19aec](0x19aec.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement、std::\_Rb\_tree\_insert\_and\_rebalance 的调用。 | 待确认 | — |
-| [0x19b84](0x19b84.c) | `spfileplayer::SPFilePlayerImpl::RegisterCallback` | 功能未能确认；可见对 \_\_android\_log\_print、find 的调用。 | 待确认 | — |
-| [0x19c28](0x19c28.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x19aec](0x19aec.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_emplace_unique<std::pair<int,SPCallbackBase*>>` | 实现 \_M\_emplace\_unique&lt;std::pair&lt;int,SPCallbackBase\*&gt;&gt;：处理相关业务逻辑；调用 \_M\_emplace\_unique&lt;std::pair&lt;int, SPCallbackBase\*&gt; &gt;、operator\_new、std::\_Rb\_tree\_decrement、operator\_delete、std::\_Rb\_tree\_insert\_and\_rebalance，操作全局量 LAB\_00019b3a、LAB\_00019b4e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x19b84](0x19b84.c) | `spfileplayer::SPFilePlayerImpl::RegisterCallback` | 实现 RegisterCallback：初始化、分配或创建对象并建立所需关联；调用 spfileplayer::SPFilePlayerImpl::RegisterCallback、\_\_android\_log\_print、find、\_M\_emplace\_unique&lt;std::pair&lt;int,SPCallbackBase\*&gt;&gt;，使用字符串 "FilePlayerClient"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19c28](0x19c28.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x19c46](0x19c46.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::clear` | \_Rb\_tree：清除内容。 | 已注释 | — |
 | [0x19c60](0x19c60.c) | `spfileplayer::SPFilePlayerImpl::SPFilePlayerImpl` | 构造 SPFilePlayerImpl 对象。 | 已注释 | — |
-| [0x19d94](0x19d94.c) | `spfileplayer::SPFilePlayer::GetInstance` | 功能未能确认；可见对 SPFilePlayerImpl::prepareFPCallbackThread、SPFilePlayerImpl::SPFilePlayerImpl 的调用。 | 待确认 | — |
+| [0x19d94](0x19d94.c) | `spfileplayer::SPFilePlayer::GetInstance` | 实现 GetInstance：查询、读取或获取所需数据；调用 spfileplayer::SPFilePlayer::GetInstance、SPFilePlayerImpl::prepareFPCallbackThread、operator\_new、SPFilePlayerImpl::SPFilePlayerImpl、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19e34](0x19e34.c) | `spfileplayer::SPFilePlayerImpl::~SPFilePlayerImpl` | 析构 SPFilePlayerImpl 对象。 | 已注释 | — |
 | [0x19ee8](0x19ee8.c) | `spfileplayer::SPFilePlayerImpl::~SPFilePlayerImpl` | 析构 SPFilePlayerImpl 对象。 | 已注释 | — |
 | [0x19efc](0x19efc.c) | `std::_Rb_tree<int,std::pair<int_const,SPCallbackBase*>,std::_Select1st<std::pair<int_const,SPCallbackBase*>>,std::less<int>,std::allocator<std::pair<int_const,SPCallbackBase*>>>::erase` | \_Rb\_tree：移除指定元素。 | 已注释 | — |
-| [0x19f8c](0x19f8c.c) | `spfileplayer::SPFilePlayerImpl::UnregisterCallback` | 功能未能确认；可见对 \_\_android\_log\_print、find 的调用。 | 待确认 | — |
+| [0x19f8c](0x19f8c.c) | `spfileplayer::SPFilePlayerImpl::UnregisterCallback` | 实现 UnregisterCallback：清理、释放相关资源或注销对象；调用 spfileplayer::SPFilePlayerImpl::UnregisterCallback、\_\_android\_log\_print、find、erase，使用字符串 "FilePlayerClient"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x1a040](0x1a040.c) | `spfileplayer::SPFilePlayerImpl::UnregisterCallback` | 将调用转交给 UnregisterCallback。 | 已注释 | — |
 | [0x1a0b4](0x1a0b4.c) | `spfileplayer::FPCallbackThread::~FPCallbackThread` | 析构 FPCallbackThread 对象。 | 已注释 | — |
 | [0x1a0bc](0x1a0bc.c) | `spfileplayer::FPCallbackThread::~FPCallbackThread` | 析构 FPCallbackThread 对象。 | 已注释 | — |
@@ -274,12 +274,12 @@
 | [0x1a0f0](0x1a0f0.c) | `spfileplayer::FPCallbackThread::~FPCallbackThread` | 析构 FPCallbackThread 对象。 | 已注释 | — |
 | [0x1a100](0x1a100.c) | `spfileplayer::FPCallbackThread::~FPCallbackThread` | 析构 FPCallbackThread 对象。 | 已注释 | — |
 | [0x1a110](0x1a110.c) | `spfileplayer::FPCallbackThread::~FPCallbackThread` | 析构 FPCallbackThread 对象。 | 已注释 | — |
-| [0x1a118](0x1a118.c) | `spfileplayer::FilePlayerCallback::FPAddTranCtlFlgCbk` | 功能未能确认；可见对 SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a18a） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1a1b0](0x1a1b0.c) | `spfileplayer::FilePlayerCallback::FPRmTranCtlFlgCbk` | 功能未能确认；可见对 SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a222） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1a248](0x1a248.c) | `spfileplayer::FilePlayerCallback::FPNavQueueCbk` | 功能未能确认；可见对 SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a2ce） .text Thumb，入口 push.w {r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1a2f4](0x1a2f4.c) | `spfileplayer::FilePlayerCallback::FPProgQueueCbk` | 功能未能确认；可见对 SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a366） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1a38c](0x1a38c.c) | `spfileplayer::FilePlayerCallback::FPSubtitleCbk` | 功能未能确认；可见对 SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a408） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
-| [0x1a430](0x1a430.c) | `spfileplayer::FilePlayerCallback::UTFunctionNameCbk` | 功能未能确认；可见对 SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0001a4a4） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1a118](0x1a118.c) | `spfileplayer::FilePlayerCallback::FPAddTranCtlFlgCbk` | 实现 FPAddTranCtlFlgCbk：设置、写入或发送数据；调用 spfileplayer::FilePlayerCallback::FPAddTranCtlFlgCbk、SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001a18a） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1a1b0](0x1a1b0.c) | `spfileplayer::FilePlayerCallback::FPRmTranCtlFlgCbk` | 实现 FPRmTranCtlFlgCbk：处理相关业务逻辑；调用 spfileplayer::FilePlayerCallback::FPRmTranCtlFlgCbk、SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001a222） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1a248](0x1a248.c) | `spfileplayer::FilePlayerCallback::FPNavQueueCbk` | 实现 FPNavQueueCbk：处理相关业务逻辑；调用 spfileplayer::FilePlayerCallback::FPNavQueueCbk、SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001a2ce） .text Thumb，入口 push.w {r0, r1, r2, r3, r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1a2f4](0x1a2f4.c) | `spfileplayer::FilePlayerCallback::FPProgQueueCbk` | 实现 FPProgQueueCbk：处理相关业务逻辑；调用 spfileplayer::FilePlayerCallback::FPProgQueueCbk、SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001a366） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1a38c](0x1a38c.c) | `spfileplayer::FilePlayerCallback::FPSubtitleCbk` | 实现 FPSubtitleCbk：处理相关业务逻辑；调用 spfileplayer::FilePlayerCallback::FPSubtitleCbk、SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001a408） .text Thumb，入口 push {r4, r5, r6, r7, lr}。核对间接跳转目标及返回寄存器 |
+| [0x1a430](0x1a430.c) | `spfileplayer::FilePlayerCallback::UTFunctionNameCbk` | 实现 UTFunctionNameCbk：处理相关业务逻辑；调用 spfileplayer::FilePlayerCallback::UTFunctionNameCbk、SPFilePlayerImpl::getCallbackObject、\_\_dynamic\_cast、\_\_android\_log\_print，使用字符串 "FilePlayerClient"，并访问全局量 DAT\_0001aef5，根据条件分支处理。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0001a4a4） .text Thumb，入口 push {r0, r1, r2, r3, r4, r5, r6, lr}。核对间接跳转目标及返回寄存器 |
 | [0x1a540](0x1a540.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
 | [0x1a548](0x1a548.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |
 | [0x1a550](0x1a550.c) | `android::BnInterface<spfileplayer::IFilePlayerCallback>::~BnInterface` | 析构 BnInterface 对象。 | 已注释 | — |

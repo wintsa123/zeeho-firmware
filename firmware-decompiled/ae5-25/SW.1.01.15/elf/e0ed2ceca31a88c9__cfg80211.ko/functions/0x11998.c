@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 8。
+// 功能：实现 ieee80211_radiotap_iterator_init：初始化、分配或创建对象并建立所需关联；操作全局量 LAB_000119d4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ieee80211_radiotap_iterator_init
 // 地址：0x11998
 // 组件：cfg80211.ko

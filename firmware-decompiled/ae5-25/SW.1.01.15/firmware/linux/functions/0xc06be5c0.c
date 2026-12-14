@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、free_percpu 的调用。
+// 功能：RCU回调释放inet6_dev：free_percpu统计后kfree。
 // 名称：in6_dev_finish_destroy_rcu
 // 地址：0xc06be5c0
 // 组件：Linux

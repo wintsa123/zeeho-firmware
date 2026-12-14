@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getentropy、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_001332ec、FUN_00133434、getentropy、FUN_00133470，操作全局量 DAT_001de1f0、DAT_001d3d78，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00133b98
 // 地址：0x133b98
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把对象插入指定桶的链表头：用原子比较交换处理并发插入，必要时设置重哈希标记并 queue_work_on 调度延迟重哈希，返回 -EEXIST/-ENOMEM/-EBUSY 等错误码。
 // 名称：rhashtable_insert_one
 // 地址：0xc053cc58
 // 组件：Linux

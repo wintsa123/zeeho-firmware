@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 keyReleaseEvent 中可见停止定时器，间接调用目标待核。
+// 功能：BaseWidget::keyReleaseEvent：按键释放事件；电源/锁屏状态（this[0x21c] 或宿主对象 +0x16c）下直接返回；按 this+0x214 保存的定时器对象停止长按定时器并经 vtable+0x488 通知，清 this+0x214；对上下键经 vtable+0xfc/0x104 处理，随后调用 pre_button_click，并在未被拦截且 this[0x1ba]==0 时调用 do_button_click。
 // 名称：keyReleaseEvent
 // 地址：0x10dbc8
 // 组件：libdashclustoractivity.so

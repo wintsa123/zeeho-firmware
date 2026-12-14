@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ListItem::ListItem、CriticalSectionScoped::CriticalSectionScoped 的调用。
+// 功能：实现 PushBack：设置、写入或发送数据；调用 webrtc::ListWrapper::PushBack、operator_new、ListItem::ListItem、CriticalSectionScoped::CriticalSectionScoped、PushBackImpl，返回处理结果。
 // 名称：PushBack
 // 地址：0x419bc
 // 组件：libwapm.so

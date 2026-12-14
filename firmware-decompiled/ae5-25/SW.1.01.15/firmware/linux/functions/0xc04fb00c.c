@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts 的调用。
+// 功能：sysvipc proc 的 show 回调：用 seq_puts 输出对应 IPC 类型（msg/sem/shm）的列标题行。
 // 名称：sysvipc_proc_show
 // 地址：0xc04fb00c
 // 组件：Linux

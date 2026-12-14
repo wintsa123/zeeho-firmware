@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_ldisc_ref、tty_driver_flush_buffer 的调用。
+// 功能：挂断线路规程：取引用调用 close、flush 驱动缓冲，按 TTY_DO_WRITE_WAKEUP 调用 write_wakeup，调用 hangup 回调，唤醒等待队列，然后加 ldisc 锁清理或重初始化 ldisc
 // 名称：tty_ldisc_hangup
 // 地址：0xc0557da8
 // 组件：Linux

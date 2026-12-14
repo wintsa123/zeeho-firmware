@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_MONT_CTX_free、BN_clear_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 BN_MONT_CTX_free、BN_clear_free、FUN_000f711c、BN_MONT_CTX_new、BN_MONT_CTX_copy，操作全局量 LAB_000cdc86，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000cdc3c
 // 地址：0xcdc3c
 // 组件：libcrypto.so.1.1

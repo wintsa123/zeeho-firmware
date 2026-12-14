@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、CARRY4 的调用。
+// 功能：IPv4 TCP 接收主流程：拉取 TCP 头并校验，按四元组查询 established/listener/timewait 套接字；处理校验和、过滤、TIME_WAIT、请求块与状态机分发，异常时回 RST，最终释放 skb/引用。
 // 名称：tcp_v4_rcv
 // 地址：0xc066ce54
 // 组件：Linux

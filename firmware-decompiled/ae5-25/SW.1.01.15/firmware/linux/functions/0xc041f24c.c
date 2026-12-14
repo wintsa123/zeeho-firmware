@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：按 CPU hotplug 状态索引查找回调并执行启动或关闭调用，支持单实例回调与遍历实例链表，失败时回滚已调用实例并返回错误。
 // 名称：cpuhp_issue_call.constprop.0
 // 地址：0xc041f24c
 // 组件：Linux

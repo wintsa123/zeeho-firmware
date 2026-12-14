@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String8::append、__android_log_print 的调用。
+// 功能：实现 printLine：输出日志或调试信息；调用 android::String8Printer::printLine、String8::append、__android_log_print，使用字符串 "%s: NULL string passed in"，根据条件分支处理，返回处理结果。
 // 名称：printLine
 // 地址：0x1baf0
 // 组件：libutils.so

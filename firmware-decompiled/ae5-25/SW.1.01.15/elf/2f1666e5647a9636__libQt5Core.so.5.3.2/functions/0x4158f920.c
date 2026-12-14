@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_2 == 0。
+// 功能：实现 toJson：处理相关业务逻辑；调用 QJsonDocument::toJson、FUN_41592358、FUN_415922cc、FUN_414d7bbc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：toJson
 // 地址：0x4158f920
 // 组件：libQt5Core.so.5.3.2

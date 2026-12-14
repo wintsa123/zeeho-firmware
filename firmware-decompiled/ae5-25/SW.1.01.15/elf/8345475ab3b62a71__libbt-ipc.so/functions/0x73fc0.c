@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：发起主服务发现：校验/绑定目标连接，设置 30 秒超时定时器，保存回调与句柄范围并置状态 1 驱动 GATT 请求状态机。
 // 名称：gatt_client_discover_primary_services
 // 地址：0x73fc0
 // 组件：libbt-ipc.so

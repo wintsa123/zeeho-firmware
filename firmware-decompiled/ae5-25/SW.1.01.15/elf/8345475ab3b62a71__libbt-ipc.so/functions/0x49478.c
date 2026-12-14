@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hfp_sink_audio_stop 的调用。
+// 功能：恢复 HFP 音频：校验 SCO 句柄与静音标志，调用 HAL 恢复接口，返回-10时重启音频否则安排0x23消息。
 // 名称：hfp_sink_audio_resume
 // 地址：0x49478
 // 组件：libbt-ipc.so

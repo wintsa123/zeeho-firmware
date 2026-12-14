@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::firstNode、QHashData::previousNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41890570、QHashData::firstNode、QHashData::previousNode、FUN_418908e0、FUN_4188fa1c，包含循环遍历，返回处理结果。
 // 名称：FUN_418909a0
 // 地址：0x418909a0
 // 组件：libQt5Widgets.so.5.3.2

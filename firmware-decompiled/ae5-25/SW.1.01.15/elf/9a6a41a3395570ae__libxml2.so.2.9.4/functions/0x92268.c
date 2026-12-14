@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlHashCreateDict、xmlHashAddEntry 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0008dcbc、xmlHashCreateDict、xmlHashAddEntry、FUN_0008a0a0、FUN_00089f94，使用字符串 "complex type definition"，并访问全局量 LAB_000922e6，按多分支选择处理路径。
 // 名称：FUN_00092268
 // 地址：0x92268
 // 组件：libxml2.so.2.9.4

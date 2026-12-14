@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、udp_sendmsg 的调用。
+// 功能：UDP sendpage：处理 MSG_MORE，若尚未建立 cork 则先以零长 udp_sendmsg 触发 cork，随后用 ip_append_page 追加页数据，空间不足时回退 sock_no_sendpage，非 MSG_MORE 时提交 cork 帧并返回发送字节数。
 // 名称：udp_sendpage
 // 地址：0xc0674174
 // 组件：Linux

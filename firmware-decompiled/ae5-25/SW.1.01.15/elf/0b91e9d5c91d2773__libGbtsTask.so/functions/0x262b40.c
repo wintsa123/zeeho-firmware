@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_physical_transport_by_flags、dm_acl_find_by_tbdaddr_acl_type 的调用。
+// 功能：实现 dm_acl_open：初始化、分配或创建对象并建立所需关联；调用 dm_acl_find_physical_transport_by_flags、dm_acl_find_by_tbdaddr_acl_type、dm_acl_new、dm_acl_is_ble、dm_acl_lock，操作全局量 LAB_00262be2、LAB_00262bee，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_open
 // 地址：0x262b40
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：控制台下滚回看：按给定行数（0 时取半屏）增加 scrollback 偏移并排队 console 工作。
 // 名称：scrollfront
 // 地址：0xc0561b0c
 // 组件：Linux

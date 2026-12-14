@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isUInt64、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：实现 asUInt64：处理相关业务逻辑；调用 Json::Value::asUInt64、isUInt64、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str、throwLogicError，使用字符串 "LargestInt out of UInt64 range"，按多分支选择处理路径，返回处理结果。
 // 名称：asUInt64
 // 地址：0x17a5a8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSplitQName2、xmlHashLookup2 的调用。
+// 功能：实现 xmlGetDtdElementDesc：查询、读取或获取所需数据；调用 xmlSplitQName2、xmlHashLookup2，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlGetDtdElementDesc
 // 地址：0x58504
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<std::fstream,std::allocator<std::fstream>,std::__cxx11::string_const&,std::_Ios_O…：初始化、分配或创建对象并建立所需关联；调用 std::allocator<std::fstream>,std::__cxx11::string_const&,std::_Ios_Openmode>。
 // 名称：allocate_shared<std::fstream,std::allocator<std::fstream>,std::__cxx11::string_const&,std::_Ios_Openmode>
 // 地址：0x17eb74
 // 组件：libalibabacloud-oss-cpp-sdk.so

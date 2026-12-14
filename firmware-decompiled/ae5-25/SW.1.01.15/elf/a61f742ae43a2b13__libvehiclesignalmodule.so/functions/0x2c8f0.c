@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：把 std::vector<int> 转换为 Qt 顺序可迭代接口：在输出 QSequentialIterableImpl 中填入元素类型、数据指针及 size/at/迭代器回调函数表。
 // 名称：convert
 // 地址：0x2c8f0
 // 组件：libvehiclesignalmodule.so

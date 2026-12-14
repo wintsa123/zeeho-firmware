@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString 的调用。
+// 功能：构造一对 QString 的辅助函数：用两个 C 字符串分别初始化 out 处及 out+4 处的 QString。
 // 名称：FUN_00048e34
 // 地址：0x48e34
 // 组件：libcfeasyconnect.so

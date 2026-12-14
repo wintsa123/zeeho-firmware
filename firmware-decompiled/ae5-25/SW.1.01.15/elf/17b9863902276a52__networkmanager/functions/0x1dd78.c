@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 network::WMServiceNotify::WMServiceNotify、std::__cxx11::string::string 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 network::WMServiceNotify::WMServiceNotify、std::__cxx11::string::string、FUN_0001db54，读写参数对象字段。
 // 名称：FUN_0001dd78
 // 地址：0x1dd78
 // 组件：networkmanager

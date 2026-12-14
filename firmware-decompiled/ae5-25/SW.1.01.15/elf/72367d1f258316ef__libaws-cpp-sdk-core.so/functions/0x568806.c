@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsInvalid、cJSON_IsBool 的调用。
+// 功能：判断 JSON 值是否为布尔值：无效节点返回 false，否则调用 cJSON_IsBool 并返回其判定结果。
 // 名称：aws_json_value_is_boolean
 // 地址：0x568806
 // 组件：libaws-cpp-sdk-core.so

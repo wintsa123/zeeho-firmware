@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、__sbitmap_queue_get 的调用。
+// 功能：从 sbitmap 获取一个 mq 标签：按 hctx 的 CPU/ctx 偏移计算起始位置，调用 __sbitmap_queue_get，成功返回 tag 号，失败返回 -1。
 // 名称：__bt_get
 // 地址：0xc052289c
 // 组件：Linux

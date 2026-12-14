@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、mutex_lock 的调用。
+// 功能：输出 /proc/cgroups 的表头，并遍历 cgroup 子系统打印名称、层级 ID、cgroup 数量和启用状态。
 // 名称：proc_cgroupstats_show
 // 地址：0xc0457090
 // 组件：Linux

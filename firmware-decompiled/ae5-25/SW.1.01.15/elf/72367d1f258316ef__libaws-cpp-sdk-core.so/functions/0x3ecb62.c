@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：填充初始化 unsigned char 向量：对长度为 n 的未初始化字节区调用 uninitialized_fill_n，以给定 byte 值逐字节构造。
 // 名称：_M_fill_initialize
 // 地址：0x3ecb62
 // 组件：libaws-cpp-sdk-core.so

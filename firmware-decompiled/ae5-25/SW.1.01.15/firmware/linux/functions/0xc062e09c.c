@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_del_entry_part_0 的调用。
+// 功能：撤销设备硬件地址列表的同步：遍历已同步条目，必要时调用 unsync 回调并递减 refcount/sync 计数，删除不再使用的项。
 // 名称：__hw_addr_unsync_dev
 // 地址：0xc062e09c
 // 组件：Linux

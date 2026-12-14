@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：扩容协议表 listeners 位图以支持更多组播组：最小 32 组，按所需字节 __kmalloc 新位图并复制旧内容，call_rcu_sched 释放旧位图，更新 table->groups。
 // 名称：__netlink_change_ngroups
 // 地址：0xc064860c
 // 组件：Linux

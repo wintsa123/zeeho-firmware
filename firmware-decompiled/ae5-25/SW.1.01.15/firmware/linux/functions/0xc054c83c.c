@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fb_add_videomode 的调用。
+// 功能：把 fb_videomode 数组转换为模式链表：将链表头初始化为自环，然后按 56 字节步长遍历 count 个模式并逐个调用 fb_add_videomode 加入表头，遇到分配失败提前返回。
 // 名称：fb_videomode_to_modelist
 // 地址：0xc054c83c
 // 组件：Linux

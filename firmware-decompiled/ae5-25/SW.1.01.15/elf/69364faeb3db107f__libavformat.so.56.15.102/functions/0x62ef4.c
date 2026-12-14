@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorShiftRight、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorShiftRight、FUN_0002f26c、avio_seek、av_log、avio_r8，使用字符串 "max resync size reached, could not find sync …"，并访问全局量 LAB_00062faa，根据条件分支处理。
 // 名称：FUN_00062ef4
 // 地址：0x62ef4
 // 组件：libavformat.so.56.15.102

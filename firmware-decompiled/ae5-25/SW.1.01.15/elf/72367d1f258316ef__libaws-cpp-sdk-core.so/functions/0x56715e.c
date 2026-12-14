@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_is_valid、aws_fatal_assert 的调用。
+// 功能：比较两个哈希表是否相等：校验两表及值比较回调，先比较条目总数，再遍历其中一个表按键查找另一方并用值比较回调核对，返回比较结果。
 // 名称：aws_hash_table_eq
 // 地址：0x56715e
 // 组件：libaws-cpp-sdk-core.so

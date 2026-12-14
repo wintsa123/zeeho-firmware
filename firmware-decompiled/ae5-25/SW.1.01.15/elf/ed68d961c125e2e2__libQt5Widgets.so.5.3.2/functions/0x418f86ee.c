@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::layoutDirection、QListData::move 的调用。
+// 功能：实现 moveTab：复制、移动或整理数据；调用 QTabBar::moveTab、FUN_418fa900、FUN_418f716c、FUN_418faa76、QWidget::layoutDirection，操作全局量 LAB_418f89a2、LAB_418f8998，根据条件分支处理，包含循环遍历。
 // 名称：moveTab
 // 地址：0x418f86ee
 // 组件：libQt5Widgets.so.5.3.2

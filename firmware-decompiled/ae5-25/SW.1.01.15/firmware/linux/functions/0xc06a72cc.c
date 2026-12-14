@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：把临时 metrics 提交到 FIB6 路由项，必要时复制新指标块并替换旧指标。
 // 名称：fib6_commit_metrics.part.0
 // 地址：0xc06a72cc
 // 组件：Linux

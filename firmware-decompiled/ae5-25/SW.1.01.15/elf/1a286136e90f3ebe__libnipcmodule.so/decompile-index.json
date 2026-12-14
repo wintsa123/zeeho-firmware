@@ -9,7 +9,7 @@
     "external": 112,
     "entries": 518,
     "functions": 406,
-    "unconfirmed": 86,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2175,9 +2175,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<std::vector<int,std::allocator<int>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<int,std::allocator<int>>>>::convert",
       "relative_path": "functions/0x183b0.c",
-      "sha256": "1a3f56fc40eaf9ece06111aa89fb0fc744f23ef3f20f9c652d46478b571bec19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8aa937ee9988603b9d178b105d2e7a208d7bdb3076a8ab90cef6a39205c102f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "写 param_3+0..+0x34：首字段存 param_2 数据指针，+8 写类型号 2、+0x10 写 7；自 +0x14 起依次填 sizeImpl、atImpl、moveToBeginImpl、moveToEndImpl、advance、getImpl、destroy、equal、assign 共9个函数指针，末尾返回1。"
     },
     {
       "address": "0x18428",
@@ -2186,9 +2187,10 @@
       "mode": "Thumb",
       "qualified_name": "QtPrivate::ConverterFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>,QtMetaTypePrivate::QSequentialIterableImpl,QtMetaTypePrivate::QSequentialIterableConvertFunctor<std::vector<unsigned_char,std::allocator<unsigned_char>>>>::convert",
       "relative_path": "functions/0x18428.c",
-      "sha256": "c8b246a774c760aa9849ea71d6cd5ee48c83899e1f2ac41dbf2d83667ea03317",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62c710108c358c56595ae4b39dbe54433d2a712d1e9e4f9fd9eadb8ff72e1821",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "与 0x183b0 结构相同，+8 写类型号 0x25（uchar），+0x10 写 7，自 +0x14 起填 unsigned char 版 sizeImpl/atImpl/moveToBeginImpl/moveToEndImpl/advance/getImpl/destroy/equal/assign 九个函数指针，返回1。"
     },
     {
       "address": "0x184a0",
@@ -2217,9 +2219,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<int,std::allocator<int>>>",
       "relative_path": "functions/0x184ba.c",
-      "sha256": "d00987db923038b58ccc85748f28a683dea86e9ef46aa01d272e10a55efa1fd2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c8b28187e8d1f91c8ca4058f79f310eee2660bd634a7cb706eb0a61913ac4acd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 **(void***)param_1 作为元素地址，写 *(this)=param_2（类型号）、*(this+4)=该地址、*(this+8)=param_3（索引），无分支直接返回。"
     },
     {
       "address": "0x184c8",
@@ -2248,9 +2251,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::getImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x184e0.c",
-      "sha256": "472581ff551f18f2c89ee5367b5987faafcb128cb61a9a80e342092c1605e92b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1fd692cc127bea051946ac04cd0ab9809c05766125bbf0020ea770354f6df91a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 **(void***)param_1 作为元素地址，写 *(this)=param_2、*(this+4)=元素地址、*(this+8)=param_3，无分支直接返回。"
     },
     {
       "address": "0x184ee",
@@ -2269,9 +2273,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<int_const*,std::vector<int,std::allocator<int>>>>::destroy",
       "relative_path": "functions/0x184f8.c",
-      "sha256": "d94a4c79cd7bc21f4c66eb7b1bbaa0c16311bfe4348461301d662359cdf2a1d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b256644c1feb9f10a97e7a6890edc8b1b9e3959e34b92126a9ff0c9fbe07326",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 *param_1==0 则 return，否则调用 operator_delete(*param_1,4)。"
     },
     {
       "address": "0x18504",
@@ -2280,9 +2285,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::IteratorOwner<__gnu_cxx::__normal_iterator<unsigned_char_const*,std::vector<unsigned_char,std::allocator<unsigned_char>>>>::destroy",
       "relative_path": "functions/0x18504.c",
-      "sha256": "b149b8e888e2d234647a3cdec128d30327150babbf5f707d01519f9e2001b64a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6354692ca04f3e570c4003bd093b2676e1f9228caf84bd6e4ff38fe610afede4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 *param_1==0 则 return，否则调用 operator_delete(*param_1,4)。"
     },
     {
       "address": "0x18510",
@@ -2335,8 +2341,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00018568）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x18568，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x1856a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x18568，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x1856a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x18568，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x1856a；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00018568. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x1856c",
@@ -2349,8 +2363,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00018574）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x18574，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x18576；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x18574，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x18576；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x18574，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x18576；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00018574. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x18578",
@@ -2388,9 +2410,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<int,std::allocator<int>>>",
       "relative_path": "functions/0x185a4.c",
-      "sha256": "bac9b6f4b4e5566a4d704956153382e0e8267817784395f7ce49c5ae0573969c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "66d8d56d0fc2850df77132434c3f6d011914ff5577384e0986af18de2db8982d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "把 this 首字段载入 local_c、param_2 存入栈变量后调用 FUN_00018594 计算元素地址，返回 local_c。"
     },
     {
       "address": "0x185b8",
@@ -2418,9 +2441,10 @@
       "mode": "Thumb",
       "qualified_name": "QtMetaTypePrivate::QSequentialIterableImpl::atImpl<std::vector<unsigned_char,std::allocator<unsigned_char>>>",
       "relative_path": "functions/0x185c6.c",
-      "sha256": "5c759be97f2675aa4128ebc51ffa9c015504571104f22a9d24bc12e5a35c4274",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "869ede880e6c9ff5b01b578a566ecbaf0f31f03ebc506b86fb86aa76061d5e24",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "把 this 首字段载入 local_c、param_2 存入栈变量后调用 FUN_000185b8 计算元素地址，返回 local_c。"
     },
     {
       "address": "0x185da",
@@ -2509,9 +2533,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x186d4.c",
-      "sha256": "9b17d2117e0da7275ea9e41df0327d0723756b064fcd744c621822140a9104ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7b67b6ff8f73481c05c3bd80fdd518745d72c348b4e84e36aeb5bf9c1d252e1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 非0时取字符串 \"true\" 否则取 \"false\"，调用 QTextStream::operator<< 输出后 maybeSpace(this)。"
     },
     {
       "address": "0x186fc",
@@ -2520,9 +2545,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x186fc.c",
-      "sha256": "8d949174cf23ca495e2d49990414a062affcab88bad3fef24e2ce4c613abc7e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "11427195526a043b536104b1d5ac1de30f133938b9648444bfae126152bd1e74",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QTextStream::operator<<(*(QTextStream**)this,param_1)，随后 maybeSpace(this)。"
     },
     {
       "address": "0x18710",
@@ -2531,9 +2557,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x18710.c",
-      "sha256": "25997e80769eac4afd53219ecaee3f08e4ab9a3007bb3a69c226649e4a0b0855",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d852f7e6079bd08670f0ee654744d1e8b41972f3cefb30ff495662f290063946",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QTextStream::operator<<(*(QTextStream**)this,param_1)，随后 maybeSpace(this)。"
     },
     {
       "address": "0x18724",
@@ -2542,9 +2569,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x18724.c",
-      "sha256": "225ed547c432db707009a6d87f662a5ca55f0e92321fc3601050376a0c26b348",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c549dfb21aead8701675c44f27971a08322451639d628a7cdbd9372398b65ecc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "连续调用 QTextStream::operator<< 输出字符 '\"'、param_1、'\"'，随后 maybeSpace(this)。"
     },
     {
       "address": "0x18748",
@@ -2573,9 +2601,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModulePlugin::final",
       "relative_path": "functions/0x18756.c",
-      "sha256": "e137922341b20f9ffc933f93fe124eb9823bcc29422134518e86c2ebf31fc5e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "11bb042e6c485155ba3997e93d91dd8e60a6cd74e99c96f622cd3f99d7826463",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 *(this+0x10)!=0 时调用 IpcModule::final()，函数固定返回0。"
     },
     {
       "address": "0x18764",
@@ -2694,9 +2723,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModulePlugin::getIpcModule",
       "relative_path": "functions/0x1885e.c",
-      "sha256": "c8a7e2b2724d6bd66a741491b23fc7f1edd8df1a9221aaa87afdc9ad0ca269fe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "063567879ffb50f9f415ee26bd4dda3fec4a7f76ace040b27ddf4cd21f61aff5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "输出 *in_r0=*(in_r1+0x10)、in_r0[1]=*(in_r1+0x14)；非空时对控制块及 +4 处计数调用 QBasicAtomicOps<4>::ref。"
     },
     {
       "address": "0x1887c",
@@ -2735,9 +2765,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x188c4.c",
-      "sha256": "81cc662109814c53cb7a20988b5c4cc84f39272204f536b68aafd34799ddd60c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3181b09ff25c2cfaa5b9d3ff8d32d3bbc4c857e74be48b0e623edaf88bf61ec9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 非空时调用 strlen，随后 QString::fromUtf8_helper、QTextStream::operator<<、QString::~QString，末尾 maybeSpace(this)。"
     },
     {
       "address": "0x1890a",
@@ -2745,9 +2776,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1890a.c",
-      "sha256": "d2a7b2641adce9f0c75294bd907621cf779f596b5cbe8457c10c8c007726ae9a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf1f451c0aba9a04ffb7fc0ca2a56811a44bcb5534d8527bb7434d9002cb13e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按 *(param_1+8) 与 *(param_1+0xc) 计算元素范围，循环 QString::~QString(this)，最后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x18936",
@@ -2776,9 +2808,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x189dc.c",
-      "sha256": "4a0af0bdccda4ebb09f1f600316b8faab154d529afbf290a0b78ade706308903",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "00f182e53c1e8dfdad2fdf30df113ea32af5e2b202e88bffaf2ad0944592394b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "puVar2=*(param_1+0xc)，空则返回；QtPrivate::RefCount::deref(*puVar2)==0 时调用 FUN_0001890a 释放列表，之后 operator_delete(puVar2,4)。"
     },
     {
       "address": "0x189fe",
@@ -2786,9 +2819,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x189fe.c",
-      "sha256": "db01ebf0424a510d1b9962d8460f067e39473f35d9fe78c0ab780cf4d4dce48d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e793f409a703fafc973d9a351028b1512e28e65141df310dd6d3a022f56caee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QBasicAtomicOps<4>::deref(param_1+1)==0 时调用 *(param_1+2) 删除器；再 deref(param_1)==0 时 operator_delete(param_1)。"
     },
     {
       "address": "0x18a24",
@@ -2837,9 +2871,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x18a64.c",
-      "sha256": "03b9390088a8b446f2e73b77774f70cb7612159fb07c54212a9b3bca111ba1b8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1397c98becb5c7099b2db441334afdf68a58a10b9b92cc811b78c32d1d5810d3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 this+0xc、this+4 调 QSharedPointer<QStringList>::~QSharedPointer，对 this 调 QString::~QString，之后 operator_delete(this,0x18)。"
     },
     {
       "address": "0x18a8c",
@@ -2848,9 +2883,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x18a8c.c",
-      "sha256": "dbb34339fe7b2175e240dac8af6c312cf77cb1d53b2113592edc2651ebd3b09f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fd13729dd297bd4c51ab83a7dac5444adfdfd16221610560e313c247979a7d34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QListData::detach_grow 后，按新偏移搬移两段元素并对每项 QtPrivate::RefCount::ref；旧数据 deref 为0时调用 FUN_0001890a 释放，返回新元素槽指针。"
     },
     {
       "address": "0x18b2a",
@@ -2868,9 +2904,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x18b7c.c",
-      "sha256": "bcd431429dfc8679dda86bde7738e87c5ad8c0311bf811e35a4de9d3d350bae5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b45a52d42e897700db20b7916f6003b43948235221a07d2a5a7ff5f612de531",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "__dynamic_cast(*in_r1, spappframework::Module::typeinfo, InfoModulePlugin::typeinfo,0) 失败即置空返回；成功时对 QObject 控制块做 ExclusiveAccess/hasExclusiveAccess 自旋与 QBasicAtomicOps<4>::ref，必要时调用 checkQObjectShared，替换旧指针时以 FUN_000189fe 释放。"
     },
     {
       "address": "0x18c24",
@@ -2929,9 +2966,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_set_dataToMCU",
       "relative_path": "functions/0x18cf8.c",
-      "sha256": "bf8e74431c8bd67871731d742bae3e5f097eb0909a24dff846424cde1ddf2b25",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d275aa83af5324f428376888527fb57461725cfcce74d7acaea32dac905e5f95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "vector 大小4：at(0)=*(*(this+0x1c)+0x75)、at(1)=this[0x2a]、at(2..3)=0；*(this+0xc) 非空时调用 MCUCOMModule::mcucom_tx_DownLinkData。"
     },
     {
       "address": "0x18d7a",
@@ -2940,9 +2978,10 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<spappframework::ModuleProperty>::deref",
       "relative_path": "functions/0x18d7a.c",
-      "sha256": "c501c8684d56f998b5b5c0353cb63a2662b49bba091f153ee42faca5cc9eb4ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a24567de008dbd265ec2c4a234ae0e9737558decbdcce249879a8df957e089a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 非空则调用 FUN_000189fe，空则直接返回。"
     },
     {
       "address": "0x18d84",
@@ -2990,9 +3029,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<std::vector<int,std::allocator<int>>>::qt_metatype_id",
       "relative_path": "functions/0x18ed4.c",
-      "sha256": "99db9dfb5c1838f76b5e1557889cd6c8ed6f952e1f2d13b35c71ba269de996ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4f0007e04981f244b6c200252b4c5f415e45a6d0757d3be4a09b5163e8e823c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaType::typeName(2) 取 int 类型名，构造 QByteArray 追加常量串 0x214f1 后调用 qRegisterNormalizedMetaType<std::vector<int>>，写入静态 qt_metatype_id()::metatype_id 并 DataMemoryBarrier(0x1f)。"
     },
     {
       "address": "0x18f80",
@@ -3030,9 +3070,10 @@
       "mode": "Thumb",
       "qualified_name": "QMetaTypeId<std::vector<unsigned_char,std::allocator<unsigned_char>>>::qt_metatype_id",
       "relative_path": "functions/0x190a4.c",
-      "sha256": "359dd89e4b4b86e81d96d4312e7cee25010582885ce672f1f70f023c65e27518",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e26a172c456b1c107f06ffb6e412512899367e75a93414ead556cbd6e1771fa6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaType::typeName(0x25) 取 uchar 类型名，构造 QByteArray 追加常量串 0x214f1 后调用 qRegisterNormalizedMetaType<std::vector<unsigned char>>，写入静态 metatype_id 并 DataMemoryBarrier(0x1f)。"
     },
     {
       "address": "0x19150",
@@ -3051,9 +3092,10 @@
       "mode": "Thumb",
       "qualified_name": "QSharedPointer<IpcModule>::deref",
       "relative_path": "functions/0x1916a.c",
-      "sha256": "5291104b46ab5bb2e956f69b7018dd92e76c1f925f95c23b5dbba3d624b8c32b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "52921658cc77f31ac0b6788d01d69ec5c066da5b2a4cd18431f2b578255bfc28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 非空则调用 FUN_000189fe，空则直接返回。"
     },
     {
       "address": "0x19174",
@@ -3142,9 +3184,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModulePlugin::initial",
       "relative_path": "functions/0x19630.c",
-      "sha256": "2188648b5c58469d129018a7b02a0d94f95c37d61ec231628edce6c8b1915cf5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97e2d481ffa111784e4dd1bbe0d1ff7a02ec22f6cb3e86819a0f574ac4fc9ce2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this+0x10 为0时 operator_new(0x1a4)+IpcModule::IpcModule，分配0x10字节控制块写 ExternalRefCountWithCustomDeleter<IpcModule>::deleter，调用 setQObjectShared，替换 this+0x10/0x14 并用 QSharedPointer<IpcModule>::deref 释放旧控制块。"
     },
     {
       "address": "0x1968c",
@@ -3163,9 +3206,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_getMCUComModule_init",
       "relative_path": "functions/0x19868.c",
-      "sha256": "fca7d42afdeee8738c443b29f9869ef27e26ac5a6c327309860ddbf2d4d12d2e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9d258c42ad38e733572cdebe87acf988f536aa64a2ec4f4c9765eabcb1101618",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ModuleManager::self()->getModule(\"mcucom\")；失败打印 \"mcucom_module not find!\"；成功时 QObject::connect 连接 2mcucom_signal_cfgword/setitem1..4/6、2MCUCOM_SIGNAL_REMAIND_FUEL、2mcucom_signal_update_setitem4_ride_eggs_notice、2MCU_SIGNAL_VEHICLE_SELECTION、2MCUCOM_SIGNAL_VEHICLE_TBOX_CONFIG_LIST，并 *(this+0xc)=MCUCOMModule::getInstance()。"
     },
     {
       "address": "0x19e20",
@@ -3184,9 +3228,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::initial",
       "relative_path": "functions/0x1a138.c",
-      "sha256": "5318e005568f9cf4a99d62831326d54047a455fa903e0927f43e5a2717c04391",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c917825b69e70af00abe771ebf172833625d0991c0d4d59b9216c55736e0ad46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体唯一实质调用 ipc_init(this)，返回0。"
     },
     {
       "address": "0x1a142",
@@ -3195,9 +3240,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModulePlugin::startup",
       "relative_path": "functions/0x1a142.c",
-      "sha256": "b0d889738afde830bae8516e06549ed44a22c122b494e6974d9b14e537f6e5c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67f3ac8dfdcf2de23a55dfa144318353e48fe5342c1c8d8921c90a2ace60e284",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 *(this+0x10)==0 返回 0xffffffff；非空调用 IpcModule::ipc_init(*(this+0x10)) 后返回0。"
     },
     {
       "address": "0x1a150",
@@ -3206,9 +3252,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::moduleStateChanged",
       "relative_path": "functions/0x1a150.c",
-      "sha256": "c58faf285510e0aa9a6f3540071dc48668337cc64f93366f0cd9bd977b72bf0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4041924120e39a97e660f3ed7c0f2cb256f11da1807b0b5bf70791a5662d42c8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::compare_helper(..., \"mcucom\", 0xffffffff,1)==0 且 param_3==2 时调用 ipc_getMCUComModule_init(this)，随后打印 [QT] [ipcModule] moduleStateChanged 日志。"
     },
     {
       "address": "0x1a240",
@@ -3217,9 +3264,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_fuel",
       "relative_path": "functions/0x1a240.c",
-      "sha256": "d0e36ab56e609b7d8e7000f8d079d945efbd87b57fa8dcb81bfc2c7c188e6fcf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32c32c8284f3b9da96e58929ff2049ed7142806ed977b2bb72afa57428c3d95a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 打印 \"ipc_get_fuel :\" 与 param_1；调用 Api_VeData::setFuel(*(this+0x1c),param_1)，随后 m_signal_fuel(this,param_1)。"
     },
     {
       "address": "0x1a32c",
@@ -3228,9 +3276,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_dataFromMCU_cfg",
       "relative_path": "functions/0x1a32c.c",
-      "sha256": "a7867d18d752b52d63e8392d3f03ee2fcefaee1d2aa3162088ba8238def10f35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0db0bdd8625374b4a7f6dbe4088d95d910fefef9f0a6ed727dca2d0deb420086",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "初始化0x18字节缓冲（偏移0x10起写1/0x23，循环内改0x2a等头字段），循环 i<0x10 用 vector::at 复制并打印 i,temp,v_byte；Api_VeData 非空时调用 Api_VeData::api_logic_cfgwordfun(*(this+0x1c),local_4c) 并置 this[0x24]=1；之后 this[0x10]=1、m_signal_get_keyword(this)。"
     },
     {
       "address": "0x1a5bc",
@@ -3239,9 +3288,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_update_cfgword_carsubtype",
       "relative_path": "functions/0x1a5bc.c",
-      "sha256": "cbffb7db872f7fdc79f8cc2c7daa1336f7ed60dfcf2c8eb849557ee41853c274",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f157480f0616a54ff926a4e96ec3e6c583379ed991dabf65bfdc944becdb21d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "日志串 \"ipc_get_update_cfgword_carsubtype cardSubType\"；Api_VeData 非空则调用 Api_VeData::api_logic_carsubtypefun(*(this+0x1c),param_1) 并置 this[0x24]=1。"
     },
     {
       "address": "0x1a6a8",
@@ -3250,9 +3300,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_update_cfgword_tbox_config_list",
       "relative_path": "functions/0x1a6a8.c",
-      "sha256": "ad6bd7283dfa00c6ffa9e363a8df3c81855c97f8ee130cf78d5e6f618924ed5b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8e103354bf66d13064a60d5d169a75d5192512c0e2a41f12997a14dfe366aa1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "vector::at(param_2,0) 取首字节，>>6、&0x3f>>4、&0xf 写入 0x194/0x195/0x196；at(1) >>6 写 0x197；随后调用 Api_VeData::api_logic_tbox_config_list(*(this+0x1c), *(this+0x194), *(this+0x198))。"
     },
     {
       "address": "0x1a7d4",
@@ -3261,9 +3312,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_dataFromMCU_setItem1",
       "relative_path": "functions/0x1a7d4.c",
-      "sha256": "ce0abb397e20f7abd0da7a9b50c8978cd6c5b107ac7b7cb5ec5abbf3a3b67036",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8f5a426a1b9027d0623e286f86c02a05ee06f0374394748c00934229c714287",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "前8字节拷入 local_44，DAT_000364ec=Crc_CalculateCRC32(数据,长度,0,1)；Api_VeData 非空时调用 api_logic_setItem1 并把 +0x11e..+0x128 拷入 this+0x148，首字节>1时清零；CRC!=DAT_000364e8 或 this[0x19d]!=0 时更新 DAT_000364e8、调 m_signal_setItem1 与 m_signal_changeUnitMetric，并打印 \"m_vehsetitem1-...\" 字段日志。"
     },
     {
       "address": "0x1aed0",
@@ -3272,9 +3324,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_dataFromMCU_setItem2",
       "relative_path": "functions/0x1aed0.c",
-      "sha256": "04123e73b23d5da148c78f5716f817b624e445f8b51db3c62b92fe7c88e4c4d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ddd844bd93d3c4ec7f481b9a728a1965be6f60368b97d2974566f4a5b21504c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "前8字节拷入 local_44，CRC 存 DAT_000364f4；调用 api_logic_setItem2 后从 *(this+0x1c)+0x129 复制0x10字节到 this+0x153 并置 this[0x26]=1；调用 m_signal_triggermatch((uchar)this)；CRC!=DAT_000364f0 或 this[0x19e]!=0 时更新 DAT_000364f0、发 m_signal_setItem2。"
     },
     {
       "address": "0x1b4e8",
@@ -3283,9 +3336,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_dataFromMCU_setItem3",
       "relative_path": "functions/0x1b4e8.c",
-      "sha256": "4bad0861b154f954bbd4e65b689a58b44815cc228c8ab4d53a93f77d12d20503",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a46d26d7498af5f9749bc65bf78564778491527e4e723dc1c956af2d15c6934",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按 (len+7)&~7 对齐后清零缓冲区并循环拷贝全部输入字节；DAT_000364fc=Crc_CalculateCRC32(...)；api_logic_setItem3 后从 *(this+0x1c)+0x139 复制0x14字节到 this+0x163 并置 this[0x27]=1；CRC!=DAT_000364f8 或 this[0x19f]!=0 时更新 DAT_000364f8、m_signal_setItem3 并逐字节打印字段。"
     },
     {
       "address": "0x1b828",
@@ -3294,9 +3348,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_dataFromMCU_setItem4",
       "relative_path": "functions/0x1b828.c",
-      "sha256": "22d105db04aec451cc21e505ff807a398458da1c9dc478c097c9251000a03ef7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a695a7a922625d0c701f6e059d966dae8cf564e968c3b32ca1a2ee9a3a278833",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对齐后拷贝输入，CRC 存 DAT_00036504；api_logic_setItem4 后从 *(this+0x1c)+0x14d 复制16字节加2字节和1字节到 this+0x177..0x189，置 this[0x28]=1；CRC!=DAT_00036500 或 this[0x1a0]!=0 时更新 DAT_00036500、m_signal_setItem4，并打印 rear_radar_rcw/rear_radar_bsd/auto_hold 等字段。"
     },
     {
       "address": "0x1c718",
@@ -3305,9 +3360,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_dataFromMCU_setItem6",
       "relative_path": "functions/0x1c718.c",
-      "sha256": "7223ca009ac7f9976ffc43db1183d4c7ef7187e58ee1377acb1ec499b5774720",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bde4cf27ababa7e9da9a4de722406eab321ef9b216fbfd97e7f5fe552ee20f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对齐后拷贝，CRC 存 DAT_0003650c；api_logic_setItem6 后从 *(this+0x1c)+0x160 复制两 dword 与一字到 this+0x18a..0x192，置 this[0x29]=1；CRC!=DAT_00036508 或 this[0x1a1]!=0 时更新 DAT_00036508、m_signal_setItem6 并打印 acrtEnCalCnSet 等字段。"
     },
     {
       "address": "0x1ccec",
@@ -3316,9 +3372,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_set_setItem1",
       "relative_path": "functions/0x1ccec.c",
-      "sha256": "cac905e3fb8f4bc94dd8cba4b0235a98ed21cf6901409405ed3e32afe9af98bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f7d513c9076b43dab58ce154082df3ef35c927b235c651e444068563b6057b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "vector 长度8，字节0..2取 param_2 各8位，字节3..4按位组合 param_2/param_3（含 &3、&0xf 规则），5..7补0；*(this+0xc) 非空时置 this[0x19d]=1、调用 ipc_get_dataFromMCU_setItem1 后清零、再调用 MCUCOMModule::mcucom_tx_setItem1；返回 *(this+0xc)!=0。"
     },
     {
       "address": "0x1d010",
@@ -3327,9 +3384,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_set_setItem2",
       "relative_path": "functions/0x1d010.c",
-      "sha256": "7c2fe660b3f21c9bc9db16a579a4e94399373c0b52289589f4587da245755d3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02b8d827ec7362b245d3807f6040229ccefde5c23c0c1496ecc0f19817b07eb0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "vector 长度8，按 param_2..param_5 的字节/位段填充；置 this[0x19e]=1，调用 ipc_get_dataFromMCU_setItem2 后清零并调用 MCUCOMModule::mcucom_tx_setItem2；打印 \"set setItem2:\" 与 ret 日志。"
     },
     {
       "address": "0x1d360",
@@ -3338,9 +3396,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_set_setItem3",
       "relative_path": "functions/0x1d360.c",
-      "sha256": "0ded5d5d1a7b52d745391b88d84fef55218506b3427f5e2db3e4c4a35a695d50",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6091ab3f2f010618713c35732d01f7df94222368d90f60a29622f28c2ab23b76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "vector 长度0xa，按 param_2..param_6 位段填充；置 this[0x19f]=1，调用 ipc_get_dataFromMCU_setItem3 后清零并调用 MCUCOMModule::mcucom_tx_setItem3；日志含 \"set setItem3:\"。"
     },
     {
       "address": "0x1d67c",
@@ -3349,9 +3408,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_set_setItem4",
       "relative_path": "functions/0x1d67c.c",
-      "sha256": "759ceebb63da2445d1f76b5f7b731e331a3e4755ccfa75b0a0dcfa716473bdbb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b88f149e519b073873bf79a375a561a82ca2616a4cf0c01a104eb57a9fec4cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "vector 长度8，按 param_2..param_6 位段填充；置 this[0x1a0]=1，调用 ipc_get_dataFromMCU_setItem4 后清零并调用 MCUCOMModule::mcucom_tx_setItem4。"
     },
     {
       "address": "0x1d984",
@@ -3360,9 +3420,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_set_setItem6",
       "relative_path": "functions/0x1d984.c",
-      "sha256": "3fddcfc734e9ef31cc723539f848fe9fb42c4ca40239d36f2e182fe27e895980",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bfa95df702d8036d47e7eeaec05178bdb500d168cb170fe7bdc8ba649e34fbca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "vector 长度8，由 param_2、param_3 按位拼出前两字节、其余补0；置 this[0x1a1]=1，调用 ipc_get_dataFromMCU_setItem6 后清零并调用 MCUCOMModule::mcucom_tx_setItem6。"
     },
     {
       "address": "0x1dc08",
@@ -3371,9 +3432,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_set_camera",
       "relative_path": "functions/0x1dc08.c",
-      "sha256": "8b372c0f854be902d0cb16d00d2badecdd9847dbdf4185b9bad9e77bb5c7fb68",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "436528f65d88b48809226a48e5c6b69a3a3c83d6c4d8aeb21609ad0dd5013698",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "日志 \"ipc_set_camera\" 与 param_1；赋值 this[0x2a]=(this[0x2a]==0)，无其他分支。"
     },
     {
       "address": "0x1dce8",
@@ -3382,9 +3444,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_try_dataFromMCU",
       "relative_path": "functions/0x1dce8.c",
-      "sha256": "36457851a5086bec3a159546630e7abb7a3c2878643b3c12427ee51ab17b371e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0dadfeca9f02a443b220eb88db033376b04e234e17977ef73da10ec7c6b9fc3e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(this+0xc) 非空时检查 this[0x24]/[0x25]/[0x26]/[0x27]/[0x28]/[0x29] 是否等于1，否则分别调用 mcucom_send_cfwordfun/setitem1/setitem2/setitem3/setitem4/setitem6，并打印 try0..try6 日志。"
     },
     {
       "address": "0x1e158",
@@ -3393,9 +3456,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_dataFromMCU",
       "relative_path": "functions/0x1e158.c",
-      "sha256": "b2d81772ae8f1c45db5a868f7a7bd9da5f9ecabda901d24972869f646e8b7aa1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50ab4542d7db210fedc51c396c754751a92766cae0a4002c8bdb0d1c3d774552",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 ipc_try_dataFromMCU；mcucom 非空时依次调用 mcucom_get_vehicle_info1/info2、mcucom_get_car_Settings、mcucom_get_indicator_lamp 并拷贝到 this+0xd8..0x144；Api_VeData 非空时调用 api_logic_cool、api_logic_temperature、api_logic_getVehData、api_logic_getVehLight，发射 m_signal_indLight/m_signal_temperature/m_signal_vehLight。"
     },
     {
       "address": "0x1e324",
@@ -3404,9 +3468,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_data",
       "relative_path": "functions/0x1e324.c",
-      "sha256": "07b68e001d720f519bb3eb01ae3cca2491e1a360885bc13c6725921900bca92d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "140d2b82014ce3b542cbe96ae79142e9bfe3f3a135087d0cc8c69b80b893dba3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体只有尾部调用 ipc_get_dataFromMCU(in_r0)，无其他语句。"
     },
     {
       "address": "0x1e328",
@@ -3415,9 +3480,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::get_ipc_cfgwordfun",
       "relative_path": "functions/0x1e328.c",
-      "sha256": "c212452a3205b10fbd53897267160a74da6f4fec1bc6a9e1733dbe270d3e468c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25e0f3ff63afcfe4ab6707bab8b5ac7d916be2acadfa538f824b537748a28a3f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先写输出偏移0..3与+0xc..+0x10 的固定头，再从 *(this+0x1c)+0x16a 拷0x14字节；日志打印 g_cfgword info 及字段拆分（>>7、>>5、>>3、&7）。"
     },
     {
       "address": "0x1e464",
@@ -3426,9 +3492,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::get_ipc_vehData",
       "relative_path": "functions/0x1e464.c",
-      "sha256": "1ab21c78d1c9a274fb23e8ddd8e87fe25aa734bc54093b7e8e55c25f5eab17ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d78188f9587dad9fd0de4e40e5f84e8c2d73228f5f870a6de9a7244f52735c63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "memset(in_r0,0,0x70)；打印 _sTypeInfo_Vehic get_ipc_vehData 日志；*(in_r0+0xc)=0xff，Api_VeData（in_r1+0x1c）非空时调用 api_logic_getVehData。"
     },
     {
       "address": "0x1e59c",
@@ -3437,9 +3504,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::get_ipc_indLight",
       "relative_path": "functions/0x1e59c.c",
-      "sha256": "df8edad8ec98a130b396a9cce0adff382eb8c1600cf3ed6e85ff21ec9aba9119",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e33c9770a326227aa4bddd22b1f7dfedc43cd414abb8bc52d7cffd22b51e0eb2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "日志 _tStr_IndLight get_ipc_indLight；以 do/while 从 in_r1+0x10c 每次8字节复制到 in_r1+0x11c，共16字节。"
     },
     {
       "address": "0x1e6dc",
@@ -3458,9 +3526,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::get_ipc_setItem2",
       "relative_path": "functions/0x1ed20.c",
-      "sha256": "6db2822167e1a937798420393d0de7e700850670694c4af4facb995c0a9c5bd8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3658be0b662d672614d72e08d287f82527798e175108bd1c8fe3bd6ed8d307ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "打印 _tStrInfo_SetIt2 get_ipc_setItem2；从 in_r1+0x153 到 +0x163 每4字节复制到输出。"
     },
     {
       "address": "0x1ee08",
@@ -3469,9 +3538,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::get_ipc_setItem3",
       "relative_path": "functions/0x1ee08.c",
-      "sha256": "5f9f7bc7a56940b174794d276e668cdebb0613e299330cd32e11d70722fca547",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "962da2ab7118d314f78fd922058a33a3bfa374790e2aea02b56c76c55620ef17",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "日志 _tStrInfo_SetIt3 get_ipc_setItem3；循环拷贝 in_r1+0x163 到 +0x177。"
     },
     {
       "address": "0x1eef0",
@@ -3480,9 +3550,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::get_ipc_setItem4",
       "relative_path": "functions/0x1eef0.c",
-      "sha256": "6e7d66546de5df9a4f66f423e084e2e501d6a8c0f39fadc92a50b9e8eebd9fbe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46b53e8f6def23a27c1dbf8a9b7c00a317e667107fbf54fd49a29203b10c8da9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "日志 _tStrInfo_SetIt4 get_ipc_setItem4；循环复制到 +0x187 后补写2字节与1字节。"
     },
     {
       "address": "0x1efe0",
@@ -3491,9 +3562,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::ipc_get_ride_eggs_info_by_setitem4",
       "relative_path": "functions/0x1efe0.c",
-      "sha256": "c7dd5d68067421441e2314729f7a6e4ad28996c3446bfb25fc612f1451866883",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e807d98f0ec40fe7fea8c429c4c815b3c74013c78cbb1fa21daa0e7e42458bda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先调用 get_ipc_setItem4() 取快照，用 CONCAT12((char)param_1,...) 写入结果字段，再调用 ipc_set_setItem4(this,local_50,uStack_4c,uStack_48,local_44,uStack_40)；日志 \"ipc_set_setItem4 set ride_eggs_notice success\"。"
     },
     {
       "address": "0x1f18c",
@@ -3502,9 +3574,10 @@
       "mode": "Thumb",
       "qualified_name": "IpcModule::get_ipc_setItem6",
       "relative_path": "functions/0x1f18c.c",
-      "sha256": "be51d297b269c7908818510ca74e29e4606f9760ea85fe9030446bd7a8990363",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04235cb71ea550540f59c2bc974664614c6e04d6574d245e2ec275199a294534",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "日志 _tStrInfo_SetIt6 get_ipc_setItem6；*out=*(in+0x18a)、out[1]=*(in+0x18e)、*(ushort*)(out+2)=*(ushort*)(in+0x192)。"
     },
     {
       "address": "0x1f274",
@@ -3523,9 +3596,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_time",
       "relative_path": "functions/0x1f294.c",
-      "sha256": "07e412d8817f64ccaa480443e03e8cad636cb0438503616f812a73ddc1298bb9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "99c8e11f9d09e2a7a386b654bc70314303d1c196edad07cfd9b633264369dafb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2<4 且 this[0x123]==1 时，栈入参小时为0则置0xc、>0xc 则减0xc；结果写 param_3+0x3b 与 param_3+0x3c。"
     },
     {
       "address": "0x1f2c4",
@@ -3534,9 +3608,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_temperature",
       "relative_path": "functions/0x1f2c4.c",
-      "sha256": "d9a9c891629f6c7ba1bb91be2cfee950706a38306e986ddd7ba6227b6c11b0d4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b0c631cb0853858d55f2be3af04b58682da9c3264fdb276892e125a1ea9d2c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1<2 时 0xffff→0xff、否则减0x32；param_1 为2或3时直接采用；结果写 *(this+0x6c)，末尾 this[0xdd]=(*(this+0x6c)<6)。"
     },
     {
       "address": "0x1f2f4",
@@ -3545,9 +3620,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_voltage",
       "relative_path": "functions/0x1f2f4.c",
-      "sha256": "1a8045522637bc1c517619e2d22fbe5278d59910fd69299ad536bfdee8838ed4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95672ef9cbf865ba4d3184d1239246ef5f4982e10c8e8a72216bf09f05206c61",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2<4 时 DAT_000366ad 计数满10再判定；*(ushort*)(param_1+0xaa)<0x73 置1、>=0x97 置2，已有状态1/2 时分别在 0x77..0x96、0x74..0x92 区间清零。"
     },
     {
       "address": "0x1f350",
@@ -3556,9 +3632,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_tacho",
       "relative_path": "functions/0x1f350.c",
-      "sha256": "806c48ee8b95d8bf83418da6b2757b54cf1a58de0aafda97a654743382352d83",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e52d9d4bb967336381687d6ae811186f11ef6efe67a5501460ee6cd7f3a71a3f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2!=0xff 直接返回；this+8==0 时递增计数，达到 this+0x34 置1；否则按计数值分段递减（<1置0、1..2减1、>=3减2）；末尾 *(this+0x40)=*(this+0x38)。"
     },
     {
       "address": "0x1f388",
@@ -3567,9 +3644,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_speed",
       "relative_path": "functions/0x1f388.c",
-      "sha256": "3d45607aede0b812330f1f41ac4dca4d5df97885cf889d627c7044dd51bbe754",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc6f89bf90cea6332707c29c81c425a042ee850d399a5e3a341159fcb08b8557",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1<3 时 <0x15f 乘1.1、<0x579 加0x28、否则加0x3c，随后 x/10 余数非0加1 并封顶299；若 this[0x121]==2 再乘0.6213712 换算 mph；param_1 为2或3 时直接按10取整。"
     },
     {
       "address": "0x1f444",
@@ -3588,9 +3666,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_cool",
       "relative_path": "functions/0x1f44c.c",
-      "sha256": "041f447fd091e1b3f964a80bb9b16b09e9e54716aebc6ba6b1eddbb96b3daae7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9ca514bb9106b1e946b1992468dc6c6823bb9bee33b46f37c12cbac4d10b66d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1<2 时按0x37/0x44/0x52/0x60/0x69/0x73 阈值分档0..6，用 this[0x119] 限幅并处理 DAT_000366a9 的0xFE阈值；经 this[0x116] 计数器与 this[0x11b]/[0x11c]/[0x11d] 逐步逼近 this[0x11a]，最终 this[0x118] 置1/0。"
     },
     {
       "address": "0x1f5d8",
@@ -3599,9 +3678,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_gear",
       "relative_path": "functions/0x1f5d8.c",
-      "sha256": "fd5b84d05829cd548b29aac6da126b029436edd1be24cc94e0c83db8b7b7c7ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "344bb399b4849744157a4bccccfd209e775d1b5fdc062d631dc3799c20d5245c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "return CONCAT14(param_2,(uint)param_1)，无分支、无存储访问。"
     },
     {
       "address": "0x1f5da",
@@ -3610,9 +3690,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_light",
       "relative_path": "functions/0x1f5da.c",
-      "sha256": "2617f2ae106afce21ec28fcd8a3ec2ddfbc83bc01dd2a9849820b8882f460701",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2685e690084b05b2088bb129c5d2341bfef8ef1992e88b1ed743d4a08f16d253",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "return CONCAT14(param_2,(uint)param_1)，无分支、无存储访问。"
     },
     {
       "address": "0x1f5dc",
@@ -3621,9 +3702,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_drivermode",
       "relative_path": "functions/0x1f5dc.c",
-      "sha256": "3b197557fbf0c86e5a4283fcf941a9836c2e1796c0a0dccd7ce2140d3ee7cb97",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea0d78eb9edd5f0a8d08fef3a8fd592ada3e58a98a9b7a11500b942c18250eb8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "return CONCAT14(param_2,(uint)param_1)，无分支、无存储访问。"
     },
     {
       "address": "0x1f5de",
@@ -3632,9 +3714,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_setItem1",
       "relative_path": "functions/0x1f5de.c",
-      "sha256": "e2657887ce1cba1b80d1ac02a8ece85a04eb9980ee645dacd66bb2e2b4f7cb3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9608009d5b957375efdacaad44482e2fd4638978367000f47b9e66771fe21142",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 param_1[0..8] 逐字段写 this[0x11e]~[0x128]；2位字段值为3、4位字段值为0xF 时改写为0xFF；param_1[4]/[5] 的位段拆写 this[0x125]/[0x126]。"
     },
     {
       "address": "0x1f6a6",
@@ -3643,9 +3726,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_setItem2",
       "relative_path": "functions/0x1f6a6.c",
-      "sha256": "74f965bebe61a452ea77c152dfccd56733441856140dae229ac477af5e1001f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1185780328a3f549dbcbf9aef968d63ff0a7e8a82d4417676e578fb4e6fed0bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按 param_1[0..7] 的位段写 this[0x129]~[0x138]；多处 (x==0xf)→0xff、((val>>6)==3)→0xff 等归一化判断。"
     },
     {
       "address": "0x1f750",
@@ -3654,9 +3738,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_setItem3",
       "relative_path": "functions/0x1f750.c",
-      "sha256": "bcd1f42dcfb2a7b5cf66ecfa0e9471e7591f8850835867a8be8259817802b940",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5c1ef85367d21e24f0691b5897e893fd62cd06ef1bcbf22c44cd49c5e0b1f8b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 param_1[0..9] 按 >>6、&0x3f>>4、&0xf 等位段写 this[0x139]~[0x14c]；首字节2位值3、4位值0xF 时改写为0xFF。"
     },
     {
       "address": "0x1f816",
@@ -3665,9 +3750,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_setItem4",
       "relative_path": "functions/0x1f816.c",
-      "sha256": "3304b0f27504b6a041edb6aae65663ba21f848dda8cdefa51c5b43a59d7b2799",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d601d802d7bd630eba032de4e618812ebe1f5390b9255b06168505e585cce45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1[0..7] 按位段写 this[0x14d]~[0x15f]；前三个字段的3/4位保留码分别归一到0xFF。"
     },
     {
       "address": "0x1f8d2",
@@ -3676,9 +3762,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_setItem6",
       "relative_path": "functions/0x1f8d2.c",
-      "sha256": "d397117add971003a4e4c68b92151be0904b4e034ee3d1cef440d33f7bc3388d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7974457aec59655600c1eb00bded1da2cc963dc16893aedde5b9780c66e9aeaa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1[0] 依次按 >>6、&0x3f>>4、&0xf>>3、&7>>2、&3 写入 0x160~0x164，param_1[1]>>5 写入 0x165。"
     },
     {
       "address": "0x1f90c",
@@ -3697,9 +3784,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_getVehLight",
       "relative_path": "functions/0x1f91c.c",
-      "sha256": "c6dd4b1beff6fcfe1a223fcc4f5dcdfd687f11bea827c5b5b6c12b2e2922d6d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ebc212dbdd2d84c34d702c7ce815a2b806b5646e5454f68e1699dde2493b38c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从 in_r1+0xd0 到 in_r1+0x108 按8字节循环拷贝，末尾再复制最后4字节（*puVar3=*puVar4），无其他逻辑。"
     },
     {
       "address": "0x1f948",
@@ -3708,9 +3796,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_data_normal",
       "relative_path": "functions/0x1f948.c",
-      "sha256": "dce823b5aed625d78171379d04d6256cce1cb8707039315b07cab5896190c5e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12c07a20ce26477714a076f3e28d65755d52623edb80dfb1229e7d7d91e3fb88",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*param_1=*param_2 后写 param_1[10]=1、[0x14]=1、[0x16]=1、dword +0x20=1000、+0x18=100、+0x30=0xa2c2a。"
     },
     {
       "address": "0x1f968",
@@ -3719,9 +3808,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_data_self",
       "relative_path": "functions/0x1f968.c",
-      "sha256": "2c790ce601ac4a5bea521ef2e271c1e1fa1f4c0e882ddb043e7e4ecb3e260999",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc63d67680e911294ce29e6961c22b81b8197490aac0d0c487766895942fe334",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先取 *param_2 并置 dword +0x20=1000，再写 [10]=1、[0x14]=1、[0x16]=0x64、+0x18=100、+0x30=0xa2c2a。"
     },
     {
       "address": "0x1f988",
@@ -3730,9 +3820,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_data_test",
       "relative_path": "functions/0x1f988.c",
-      "sha256": "b6bca7ae2408c655b60b13010e7b6cbcb7bfa53e1731222c2303ad56a6d6c6ae",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b69eba6ad2353bafc1f2873d09defdec46864109506a3fb30280caccb4116b79",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*param_1=*param_2；[10]=1，[0x14]、[0x16]、+0x20、+0x18 取自 param_2，+0x30=0xa2c2a。"
     },
     {
       "address": "0x1f9b0",
@@ -3741,9 +3832,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_data_demo",
       "relative_path": "functions/0x1f9b0.c",
-      "sha256": "09b5743e7d2008dfe2b7a2451bd4691e4e99ac5cc28a0bed98e6b473cb995f7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "425e053e0599606b3f810c815d620e3a06172eeb1eca78cf58305be55fabe5e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "DAT_000366a0 状态机在 DAT_0003669c 上做 0..0xFB 缓动；DAT_000366a4 自增到700归零；写 *param_2=1、[10]=1、[0x14]=[0x16]=×0x51eb851f 高位折算、+0x30/+0x34=计数值、+0x20=值×0x14、+0x18=×11.96。"
     },
     {
       "address": "0x1fa58",
@@ -3752,9 +3844,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_data_fate",
       "relative_path": "functions/0x1fa58.c",
-      "sha256": "acd0bd5f6471a2308e3641821c8a4ad5c1cd43fd1c21a87bdd63caf94a3ca30b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c025271a790d66dd17f383c21591ffdd0128e92ae0b3f1bacbd10e2ce6b0218",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体赋值 param_2[10]=1，return param_1，无其他访问或分支。"
     },
     {
       "address": "0x1fa60",
@@ -3763,9 +3856,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_get_len",
       "relative_path": "functions/0x1fa60.c",
-      "sha256": "f1a7f8ad89af3f40794b966d2604a7d7dec2d067453dce341979d1bd4e4829d6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d725b2b1f132ec6d7858975aa87d453b23248f1e1102e4f35aee9ffe584620a4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "do-while：cVar2 自增，DAT_00036514=param_1/10，bVar1=9<param_1，param_1=商；返回位数。"
     },
     {
       "address": "0x1fa88",
@@ -3804,9 +3898,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_fuel",
       "relative_path": "functions/0x1fca8.c",
-      "sha256": "2fff7e46779ef1b4f044ab4ed4412419679c744ba0bf9ac907c44683e1b76cca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e7b992694842d72771e121c964a6533b301963d76ea44a30a69e0a566f08600",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1<2 时 (param_2-1)>6 置0xff；param_1 为2/3 时直接把值存 this[0x75]；this[0x10d]==0 分支按 param_1 设倒计时0x5/0x3b，读 this[0x113] 后做 ±1 爬升、0xFE 触发 DAT_000366aa=1 并 this[0x10f]=0xf；最终 this[0x75]=this[0x112] 并打印 fuel_init 日志。"
     },
     {
       "address": "0x1fe88",
@@ -3815,9 +3910,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_carsubtypefun",
       "relative_path": "functions/0x1fe88.c",
-      "sha256": "2b0b73d7005c831b5c4497729ed1e5d355c065917f01b607cb8e5f544b0f2fd0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2775f7ddac3b66bf7e0be2c944b71230037413740432b76b134a718c66b0624",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体只有 QMessageLogger::debug 与 QDebug 输出 \"api_logic_carsubtypefun\"、\"carSubType\" 及 param_1，随后析构日志对象返回。"
     },
     {
       "address": "0x1ff64",
@@ -3826,9 +3922,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_tbox_config_list",
       "relative_path": "functions/0x1ff64.c",
-      "sha256": "ca7519769db5fb35283efc4300c58e1092138bc970c4c70f82d629dcc0c5876c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37de2fd8cb04894e49d47dab10c2eb5e3249b650537e7e0cb76bb11d7a920b91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体只有 QMessageLogger::debug 与 QDebug 打印 \"api_logic_tbox_config_list\"，无参数访问或赋值。"
     },
     {
       "address": "0x20034",
@@ -3837,9 +3934,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_logic_cfgwordfun",
       "relative_path": "functions/0x20034.c",
-      "sha256": "f9d26fdc5433e1ea0dbd594786bd3923941011c3a1d28953dca244bf82ffd3e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4e5617fc91155ce73acabdb6441edcc10e27514481dfb03b46e2294deee960df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先打印 p_cfgword 日志，再对 param_1[0..0xf] 按 >>6/>>5/>>3/>>1 等位段分字段写入 this[0x16a]~[0x179]；末尾 QByteArray::toHex 打印 \"rx cfgword:\" 16字节，并打印 \"cfgword: \" 与4个字段。"
     },
     {
       "address": "0x205fc",
@@ -3848,9 +3946,10 @@
       "mode": "Thumb",
       "qualified_name": "Api_VeData::api_data_update",
       "relative_path": "functions/0x205fc.c",
-      "sha256": "29543fd96c756875eb96702a87a295f1809edae1e9f533705aceb4a0b244a634",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d517940fa5222df68c616b0be755b10f41884c1f22ea6da7841e8d513956da48",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "switch(param_1) 调用 api_data_normal/api_data_self/api_data_test/api_data_demo；case 4 空分支；default 日志 \"mode:\" \"error!\"。"
     },
     {
       "address": "0x206b4",
@@ -4047,9 +4146,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x20f9e.c",
-      "sha256": "360ded0faffc1b147f1ab824ad6c484c38f70cd49a18abb09ceb194dac34d5db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4dffbba6409961f139636536dc262e8dc2b5c0ddc6a06ae3eb73ebe72c114ddd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "非空时 QtSharedPointer::ExternalRefCountData::getAndRef(param_1)；新控制块与当前不同时用 ExclusiveAccess/hasExclusiveAccess 自旋后 *piVar2+=1，旧控制块 QBasicAtomicOps<4>::deref 为0则 operator_delete，并写 this 与 this+4；最后析构临时 QWeakPointer。"
     },
     {
       "address": "0x20ff4",
@@ -4057,9 +4157,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x20ff4.c",
-      "sha256": "a089228c7c7bc23d4b41c45dcadd816b606458cf91b99df5e173a1bb416150ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f64d2bbad454e94434a593bc7cbf06cc08c1f06e43b7016f1b988fb36366b14",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "__cxa_guard_acquire(&DAT_000366b0) 保护初始化，__cxa_guard_release 后以 __aeabi_atexit 注册 QPointer<QObject>::~QPointer；若 DAT_000366b4 为空或其对象已销毁则 operator_new(0x18)+IpcModulePlugin::IpcModulePlugin 并 QWeakPointer<QObject>::assign<QObject>。"
     },
     {
       "address": "0x21098",
@@ -4117,9 +4218,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x2116c.c",
-      "sha256": "0917300eab03e877f3d26b3e2270047ad49180a1c98d27c723717d3c23448a08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc60c8696233887a131622ae903ebbda495a843fee5d4e17eb7a93fa92e628c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "switch(param_2)：case0 memcpy+api_logic_time；1 temperature；2 电压去抖内联；3 tacho；4 speed；5 fuel；6 cool；0xa carsbtype；0xb tbox；0xc cfgword；0xd–0x11 setItem1/2/3/4/6；0x12 api_logic_getVehData+memcpy 0x70；0x13 getVehLight；0x14 内联 api_data_update 分派(0..3)；0x15–0x18 对应 normal/self/test/demo；0x19 置字节+10=1；0x1a api_get_len 写回。"
     },
     {
       "address": "0x213d0",

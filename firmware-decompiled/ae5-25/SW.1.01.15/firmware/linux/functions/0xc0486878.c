@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：统计全部 swap cache 页数：遍历 swapper_spaces 数组，累加各 address_space 的 nrpages，返回总页数。
 // 名称：total_swapcache_pages
 // 地址：0xc0486878
 // 组件：Linux

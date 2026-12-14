@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 class_dev_iter_exit、kfree 的调用。
+// 功能：停止并释放磁盘序列迭代器：退出 class_dev_iter 并 kfree 迭代器。
 // 名称：disk_seqf_stop
 // 地址：0xc0524908
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _INIT_1、property_set 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 _INIT_1、puts、property_set、dispctrl::SPDispControl::GetInstance、__xstat，使用字符串 "please input play file."，并访问全局量 DAT_000119cc，根据条件分支处理。
 // 名称：FUN_0001109c
 // 地址：0x1109c
 // 组件：uirender

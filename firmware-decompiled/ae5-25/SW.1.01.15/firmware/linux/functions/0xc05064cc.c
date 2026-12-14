@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_alg、printk 的调用。
+// 功能：逐个注销步长 0x100 的算法数组元素，单个注销失败时用 printk 输出错误信息后继续处理其余元素。
 // 名称：crypto_unregister_algs
 // 地址：0xc05064cc
 // 组件：Linux

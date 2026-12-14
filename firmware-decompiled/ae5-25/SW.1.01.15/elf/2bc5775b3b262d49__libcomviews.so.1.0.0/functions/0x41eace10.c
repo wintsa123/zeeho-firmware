@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、ComList::itemClicked 的调用。
+// 功能：Qt 信号槽分发器（ComList）：转发 itemClicked(QString,QString) 与 itemClied(QModelIndex) 等调用并处理返回值回写。
 // 名称：FUN_41eace10
 // 地址：0x41eace10
 // 组件：libcomviews.so.1.0.0

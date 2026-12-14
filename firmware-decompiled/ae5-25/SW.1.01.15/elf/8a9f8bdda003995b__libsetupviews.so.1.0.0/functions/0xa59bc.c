@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PlatformControl::getInstance、QtPrivate::RefCount::ref 的调用。
+// 功能：UserUpdateDialog 信号分发器：读取系统语言项与用户升级数据（PlatformControl::getInstance、SetupControl::getItemSetting(SetupStringConst::setupSysLang)、VendorDataControl::getVendorPosOffset 等），完成升级数据校验/显示与 ChecksumVerified 的 Verify Fail/Pass 提示及重启；日志含 system language str、get language error、get user update data error、reboot。
 // 名称：FUN_000a59bc
 // 地址：0xa59bc
 // 组件：libsetupviews.so.1.0.0

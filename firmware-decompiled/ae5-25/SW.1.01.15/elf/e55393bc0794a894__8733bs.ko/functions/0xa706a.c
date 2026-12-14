@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、rtw_register_task_alive 的调用。
+// 功能：实现 halbtcoutsrc_LeaveLowPower：处理相关业务逻辑；调用 _rtw_get_current_time、rtw_register_task_alive、_rtw_get_passing_time_ms、rtw_msleep_os，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：halbtcoutsrc_LeaveLowPower
 // 地址：0xa706a
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、fputs 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000119f4、fwrite、FUN_00010ec4、fputs、putc，使用字符串 "## Error: `-n\' option requires exactly one a…"，并访问全局量 DAT_000241a4，根据条件分支处理。
 // 名称：FUN_00011e6c
 // 地址：0x11e6c
 // 组件：fw_printenv

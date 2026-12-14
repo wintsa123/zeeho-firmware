@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_value_text、sqlite3_context_db_handle 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sqlite3_value_text、FUN_0002ff80、sqlite3_context_db_handle、sqlite3_result_error_toobig、FUN_0001d5c0，使用字符串 "%.16g"，并访问全局量 LAB_000318c2，按多分支选择处理路径。
 // 名称：FUN_000316ac
 // 地址：0x316ac
 // 组件：libsqlite3.so.0.8.6

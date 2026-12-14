@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Threading::WriterLockGuard::WriterLockGuard、WriterLockGuard 的调用。
+// 功能：实现 Put<Aws::S3::S3ExpressIdentity&>：设置、写入或发送数据；调用 Threading::WriterLockGuard::WriterLockGuard、std::forward<Aws::S3::S3ExpressIdentity&>、Threading::WriterLockGuard::~WriterLockGuard，读写参数对象字段。
 // 名称：Put<Aws::S3::S3ExpressIdentity&>
 // 地址：0x2bcc3c
 // 组件：libaws-cpp-sdk-s3.so

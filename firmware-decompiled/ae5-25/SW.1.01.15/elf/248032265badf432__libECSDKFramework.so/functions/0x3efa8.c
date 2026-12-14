@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、memcmp 的调用。
+// 功能：向 AEvent::Item 映射插入唯一键节点，重复键时释放新节点并返回失败。
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,AEvent::Item>>
 // 地址：0x3efa8
 // 组件：libECSDKFramework.so

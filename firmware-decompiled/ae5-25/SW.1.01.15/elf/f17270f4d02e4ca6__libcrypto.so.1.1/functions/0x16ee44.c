@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、CRYPTO_THREAD_write_lock 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 DataMemoryBarrier、CRYPTO_THREAD_write_lock、EVP_sha1、X509_digest、X509_get_version，操作全局量 LAB_0016f044、LAB_0016f366，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0016ee44
 // 地址：0x16ee44
 // 组件：libcrypto.so.1.1

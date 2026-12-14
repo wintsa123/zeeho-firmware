@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、sg_next 的调用。
+// 功能：在 scatter-gather 表中定位偏移对应页并建立原子 kmap 映射，返回可访问的虚拟地址；处理链式 sg。
 // 名称：scsi_kmap_atomic_sg
 // 地址：0xc0599808
 // 组件：Linux

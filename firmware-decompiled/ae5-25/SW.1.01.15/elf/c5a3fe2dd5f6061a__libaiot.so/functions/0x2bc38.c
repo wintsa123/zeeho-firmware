@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_asn1_get_tag、mbedtls_asn1_get_int 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 mbedtls_asn1_get_tag、mbedtls_asn1_get_int、FUN_0002bbe0、mbedtls_pk_info_from_type、mbedtls_pk_setup，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002bc38
 // 地址：0x2bc38
 // 组件：libaiot.so

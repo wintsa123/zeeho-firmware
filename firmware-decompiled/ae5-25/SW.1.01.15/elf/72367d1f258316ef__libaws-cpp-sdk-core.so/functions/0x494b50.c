@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：按操作类型查表并调用表项 +0x10 的 set_output 回调保存结果，成功后置输出就绪位
 // 名称：s2n_async_pkey_op_set_output
 // 地址：0x494b50
 // 组件：libaws-cpp-sdk-core.so

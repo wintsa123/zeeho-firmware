@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__asan_internal_memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 DataMemoryBarrier、__asan_internal_memset、FUN_0002be38、FUN_0002be68、FUN_0002beb4，使用字符串 ".debug_line"，并访问全局量 LAB_0002d320，按多分支选择处理路径。
 // 名称：FUN_0002d124
 // 地址：0x2d124
 // 组件：libubsan.so.1.0.0

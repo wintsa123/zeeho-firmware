@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr、_Reuse_or_alloc_node::operator 的调用。
+// 功能：实现 _M_clone_node<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx1…：查询、读取或获取所需数据；调用 _M_valptr、_Reuse_or_alloc_node::operator，读写参数对象字段。
 // 名称：_M_clone_node<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Reuse_or_alloc_node>
 // 地址：0x19a014
 // 组件：libalibabacloud-oss-cpp-sdk.so

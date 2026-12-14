@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：原子加法内建函数实现：校验内存序后在独占访问循环中读取旧值并加 param_2，返回加法前的旧值
 // 名称：FUN_0044dc10
 // 地址：0x44dc10
 // 组件：libaws-cpp-sdk-core.so

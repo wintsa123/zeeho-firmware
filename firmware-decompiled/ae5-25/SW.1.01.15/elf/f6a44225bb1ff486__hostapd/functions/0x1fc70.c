@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f934、FUN_000337a0、FUN_0001f8e0、FUN_000338a0、FUN_00032964，使用字符串 "%s: Last interface to sync - starting all int…"，并访问全局量 LAB_0001fc7e，根据条件分支处理。
 // 名称：FUN_0001fc70
 // 地址：0x1fc70
 // 组件：hostapd

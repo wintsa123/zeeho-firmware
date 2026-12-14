@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplicationPrivate::gammaTables、QImage::height 的调用。
+// 功能：实现 qGamma_correct_back_to_linear_cs：处理相关业务逻辑；调用 QGuiApplicationPrivate::gammaTables、QImage::height、QImage::width、QImage::scanLine，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：qGamma_correct_back_to_linear_cs
 // 地址：0x41af6248
 // 组件：libQt5Gui.so.5.3.2

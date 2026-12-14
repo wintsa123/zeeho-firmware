@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_tbdaddr_acl_type、CsrPmemAlloc 的调用。
+// 功能：实现 sm_key_request_rsp：处理相关业务逻辑；调用 dm_acl_find_by_tbdaddr_acl_type、CsrPmemAlloc、FUN_0026be6c、__stack_chk_fail、sm_send_hci_long_term_key_request_reply，根据条件分支处理，读写参数对象字段。
 // 名称：sm_key_request_rsp
 // 地址：0x269b38
 // 组件：libGbtsTask.so

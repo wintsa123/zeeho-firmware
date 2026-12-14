@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001aee0、FUN_0001af10。
+// 功能：实现 afc_file_seek：处理相关业务逻辑；调用 FUN_0001aee0、FUN_0001af10、FUN_0001b044、FUN_0001b3ec，根据条件分支处理。
 // 名称：afc_file_seek
 // 地址：0x1bd5c
 // 组件：libimobiledevice.so

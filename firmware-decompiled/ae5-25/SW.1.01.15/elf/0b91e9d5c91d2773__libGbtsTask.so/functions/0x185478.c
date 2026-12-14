@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScBondReqCancelHandlerAllowReset、CsrBtScStopBondTimer 的调用。
+// 功能：实现 CsrBtScDmSmLinkKeyIndRemoteBondingPostLisbonS：设置、写入或发送数据；调用 block、CsrBtScBondReqCancelHandlerAllowReset、CsrBtScStopBondTimer、CsrBtScAclPresent、CsrBtScNotifyUpperBondIndSimple，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtScDmSmLinkKeyIndRemoteBondingPostLisbonS
 // 地址：0x185478
 // 组件：libGbtsTask.so

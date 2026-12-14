@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、curl_msnprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 SBORROW4、curl_msnprintf、FUN_00057c60，使用字符串 "%5lld"，并访问全局量 LAB_0003e284，根据条件分支处理。
 // 名称：FUN_0003e1a8
 // 地址：0x3e1a8
 // 组件：libcurl.so

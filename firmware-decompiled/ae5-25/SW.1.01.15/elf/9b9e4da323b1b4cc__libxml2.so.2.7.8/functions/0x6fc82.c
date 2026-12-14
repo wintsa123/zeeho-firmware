@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlUTF8Strndup 的调用。
+// 功能：实现 xmlUTF8Strsub：处理相关业务逻辑；调用 xmlUTF8Strndup，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlUTF8Strsub
 // 地址：0x6fc82
 // 组件：libxml2.so.2.7.8

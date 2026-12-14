@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spplfctrl::SPPlatformControl::GetInstance、QMessageLogger::debug 的调用。
+// 功能：校验升级文件：取 SPPlatformControl 单例，以参数 0x25 和路径 /media/flash/userdata/GEMINI_PACK.BIN 调用虚表 +0x44 做校验和验证；返回 0 表示成功，-9 表示未找到校验和，其余失败，失败统一返回 -1。
 // 名称：verifyUpdateFile
 // 地址：0x4fc3c
 // 组件：libapis.so.1.0.0

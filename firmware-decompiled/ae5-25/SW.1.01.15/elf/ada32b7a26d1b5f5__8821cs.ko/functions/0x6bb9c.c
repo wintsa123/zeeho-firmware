@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_os_ndevs_alloc、rtw_os_ndevs_register 的调用。
+// 功能：实现 rtw_os_ndevs_init：初始化、分配或创建对象并建立所需关联；调用 rtw_os_ndevs_alloc、rtw_os_ndevs_register、rtw_os_ndevs_free，根据条件分支处理，返回处理结果。
 // 名称：rtw_os_ndevs_init
 // 地址：0x6bb9c
 // 组件：8821cs.ko

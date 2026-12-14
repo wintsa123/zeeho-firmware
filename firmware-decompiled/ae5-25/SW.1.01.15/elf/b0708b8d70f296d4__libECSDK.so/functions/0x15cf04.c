@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_SetupResourceRecord、DomainNameLengthLimit 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 mDNS_SetupResourceRecord、DomainNameLengthLimit、mDNSPlatformMemCopy、mDNS_snprintf、MakeDomainNameFromDNSNameString，使用字符串 "%d.%d.%d.%d.in-addr.arpa."，并访问全局量 LAB_0015cf2a，根据条件分支处理。
 // 名称：FUN_0015cf04
 // 地址：0x15cf04
 // 组件：libECSDK.so

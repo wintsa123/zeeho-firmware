@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_to_timespec、CARRY4 的调用。
+// 功能：将 CPU timer 的纳秒采样值转换为 timespec 结构输出
 // 名称：sample_to_timespec
 // 地址：0xc0447104
 // 组件：Linux

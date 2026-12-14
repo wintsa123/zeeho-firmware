@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_strdup、ERR_put_error 的调用。
+// 功能：实现 X509V3_add_value：设置、写入或发送数据；调用 BUF_strdup、ERR_put_error、CRYPTO_malloc、sk_new_null、sk_push，使用字符串 "v3_utl.c"，并访问全局量 LAB_001e9ef4，根据条件分支处理。
 // 名称：X509V3_add_value
 // 地址：0x1e9e94
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf、strcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 memset、FUN_000495b4、FUN_00023ba0、__isoc99_sscanf、FUN_00020dc4，使用字符串 "Authorization"，并访问全局量 DAT_00061b48，根据条件分支处理。
 // 名称：FUN_00032990
 // 地址：0x32990
 // 组件：libcurl.so

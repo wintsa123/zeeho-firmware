@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfs_rmdir、up_write 的调用。
+// 功能：清理残留 work 目录：对浅层目录尝试 vfs_rmdir，失败则打开目录枚举条目、检查 whiteout 并递归清理子项后再删除目录，过程中释放并重新获取目录写锁。
 // 名称：ovl_workdir_cleanup
 // 地址：0xc04ec090
 // 组件：Linux

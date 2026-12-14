@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 gadget_strings configfs 对象：依次 kfree 序列号、产品名、厂商名三个字符串，把对象从配置项链表摘除并释放结构体内存。
 // 名称：gadget_strings_attr_release
 // 地址：0xc05d10ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、printk 的调用。
+// 功能：实现 _halmac_msg_print：输出日志或调试信息；调用 memset、vsnprintf、printk，使用字符串 "%s%sRTW: [HALMAC]%s"，根据条件分支处理，返回处理结果。
 // 名称：_halmac_msg_print
 // 地址：0xb49bc
 // 组件：8733bs.ko

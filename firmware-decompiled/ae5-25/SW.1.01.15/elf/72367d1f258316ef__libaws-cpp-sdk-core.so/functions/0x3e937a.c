@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把当前 JsonObject 拷贝赋值给另一个 JsonObject 对象（AsObject 重载返回 this），用于在配置/结构中嵌套对象。
 // 名称：AsObject
 // 地址：0x3e937a
 // 组件：libaws-cpp-sdk-core.so

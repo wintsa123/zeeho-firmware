@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_conn_max_background_write），调用 fuse_conn_limit_write_constprop_0、fuse_ctl_file_conn_get、fuse_conn_put。
+// 功能：写入 max_background 控制项：调用连接限制写入函数，成功后获取对应连接并把值写入 fc+0x7c，再释放连接引用。
 // 名称：fuse_conn_max_background_write
 // 地址：0xc04e82dc
 // 组件：Linux

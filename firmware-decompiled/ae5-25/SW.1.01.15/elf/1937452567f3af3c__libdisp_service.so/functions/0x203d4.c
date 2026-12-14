@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_Set_Video_FCA 的调用。
+// 功能：实现 Set_Video_FCA：设置、写入或发送数据；调用 dispctrl::DispControl::Set_Video_FCA、MID_DISP_Set_Video_FCA，返回处理结果。
 // 名称：Set_Video_FCA
 // 地址：0x203d4
 // 组件：libdisp_service.so

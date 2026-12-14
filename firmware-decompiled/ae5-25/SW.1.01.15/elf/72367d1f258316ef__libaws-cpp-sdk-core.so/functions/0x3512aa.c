@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios::operator_cast_to_bool、eof 的调用。
+// 功能：SymmetricCryptoBufSink::overflow：输出缓冲满或写入新字符时先调用 writeOutput 加密并写出当前缓冲，再把字符放入缓冲区；加密或写出失败返回 eof，成功返回写入字符。
 // 名称：overflow
 // 地址：0x3512aa
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：从设备删除 IPv6 地址：停止 DAD 工作、发送删除通知、清理前缀路由与 anycast 成员、从哈希链摘除并按引用释放 inet6_ifaddr。
 // 名称：ipv6_del_addr
 // 地址：0xc06a0040
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_ct_get_cid、lib_avctp_controller_enable_notification 的调用。
+// 功能：处理 AVRCP 浏览事件回调：按连接/断开/操作完成事件更新状态并通知 AT_INDICATE。
 // 名称：browsing_evt_callback
 // 地址：0x488f0
 // 组件：libbt-ipc.so

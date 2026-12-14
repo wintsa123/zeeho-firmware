@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isRelativePath 的调用。
+// 功能：实现 makeAbsolute：处理相关业务逻辑；调用 QDir::makeAbsolute、FUN_4155284c、operator_new、FUN_4155188e、FUN_41552b58，操作全局量 LAB_41551dc8，根据条件分支处理，返回处理结果。
 // 名称：makeAbsolute
 // 地址：0x41551d8c
 // 组件：libQt5Core.so.5.3.2

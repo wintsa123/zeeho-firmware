@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按 move_if_noexcept 语义把 unsigned char 源区间移动/复制构造到未初始化目标区，返回目标末尾指针。
 // 名称：__uninitialized_move_if_noexcept_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>
 // 地址：0x365262
 // 组件：libaws-cpp-sdk-core.so

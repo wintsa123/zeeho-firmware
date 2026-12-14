@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、QMapDataBase::recalcMostLeftNode 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMapDataBase::createData、FUN_419722fe、FUN_4186e0b6、FUN_4197136c、QMapDataBase::recalcMostLeftNode，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41972368
 // 地址：0x41972368
 // 组件：libQt5Widgets.so.5.3.2

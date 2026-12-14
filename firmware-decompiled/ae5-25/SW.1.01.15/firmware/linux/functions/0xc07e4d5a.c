@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、__free_pages 的调用。
+// 功能：将 bootmem 阶段空闲页交还伙伴系统：逐页清除保留标志并设置引用计数，order 大于 0 时拆页，最后调用 __free_pages 释放。
 // 名称：__free_pages_bootmem
 // 地址：0xc07e4d5a
 // 组件：Linux

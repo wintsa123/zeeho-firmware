@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_device_unbusy、scsi_io_completion 的调用。
+// 功能：命令正常完成处理：若还未完成则标记完成，减少设备忙计数并进入 SCSI IO 完成流程。
 // 名称：scsi_finish_command
 // 地址：0xc0595a18
 // 组件：Linux

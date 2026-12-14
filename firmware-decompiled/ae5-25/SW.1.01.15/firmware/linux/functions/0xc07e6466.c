@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、warn_slowpath_null 的调用。
+// 功能：在指定节点分配启动内存的强制版本：slab 可用时 kmalloc，否则回退节点 bootmem 分配，失败打印 Out of memory 并 panic。
 // 名称：__alloc_bootmem_node
 // 地址：0xc07e6466
 // 组件：Linux

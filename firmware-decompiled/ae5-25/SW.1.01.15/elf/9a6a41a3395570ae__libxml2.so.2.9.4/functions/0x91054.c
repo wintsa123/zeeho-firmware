@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、__xmlSimpleError 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 xmlStrEqual、FUN_0008ccec、__xmlSimpleError、FUN_0008aaa4、FUN_00090578，使用字符串 "http://www.w3.org/2001/XMLSchema"，并访问全局量 LAB_000910b4，根据条件分支处理。
 // 名称：FUN_00091054
 // 地址：0x91054
 // 组件：libxml2.so.2.9.4

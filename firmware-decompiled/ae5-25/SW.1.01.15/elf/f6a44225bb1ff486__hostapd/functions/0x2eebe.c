@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002ebbc、FUN_0002ebe2、FUN_000337a0、entry、FUN_0002eb2c，使用字符串 "RSN: removed the oldest PMKSA cache entry (fo…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002eebe
 // 地址：0x2eebe
 // 组件：hostapd

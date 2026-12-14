@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_rearm_rto_part_0、tcp_enter_recovery 的调用。
+// 功能：恢复被标记为 early retransmit 的发送：重新进入恢复、更新计分板并触发重传队列发送。
 // 名称：tcp_resume_early_retransmit
 // 地址：0xc06645d0
 // 组件：Linux

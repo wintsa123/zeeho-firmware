@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 mkstemps：处理相关业务逻辑；调用 coprocessor_movefromRt、FUN_41da72dc，根据条件分支处理，返回处理结果。
 // 名称：mkstemps
 // 地址：0x41e04530
 // 组件：libc-2.30.so

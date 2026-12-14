@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_get_cipher_data、CRYPTO_gcm128_aad 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_CIPHER_CTX_get_cipher_data、CRYPTO_gcm128_aad、CRYPTO_gcm128_decrypt、CRYPTO_gcm128_decrypt_ctr32、CRYPTO_gcm128_encrypt，操作全局量 LAB_00104a42，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00104944
 // 地址：0x104944
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::property 的调用。
+// 功能：实现 internalPropGet：查询、读取或获取所需数据；调用 QDBusAbstractInterface::internalPropGet、QObject::property，返回处理结果。
 // 名称：internalPropGet
 // 地址：0x2e052
 // 组件：libQt5DBus.so.5.3.2

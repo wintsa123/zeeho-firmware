@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value::getOffsetStart、Value::getOffsetLimit 的调用。
+// 功能：实现 pushError：输出日志或调试信息；调用 Json::Reader::pushError、Value::getOffsetStart、Value::getOffsetLimit、std::__cxx11::string::_M_assign、_M_push_back_aux<Json::Reader::ErrorInfo_const&>，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：pushError
 // 地址：0x175018
 // 组件：libECSDK.so

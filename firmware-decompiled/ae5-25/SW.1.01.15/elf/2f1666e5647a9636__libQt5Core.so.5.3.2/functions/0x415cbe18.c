@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 comment、QString::append 的调用。
+// 功能：实现 filterString：处理相关业务逻辑；调用 QMimeType::filterString、FUN_415ca3f8、FUN_415ca486、comment、FUN_415cbfe8，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：filterString
 // 地址：0x415cbe18
 // 组件：libQt5Core.so.5.3.2

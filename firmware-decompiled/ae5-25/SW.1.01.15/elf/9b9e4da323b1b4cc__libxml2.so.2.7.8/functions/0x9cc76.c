@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_000d6dc4 的操作。
+// 功能：实现 xmlSAXDefaultVersion：处理相关业务逻辑；操作全局量 DAT_000d6dc4，根据条件分支处理，返回处理结果。
 // 名称：xmlSAXDefaultVersion
 // 地址：0x9cc76
 // 组件：libxml2.so.2.7.8

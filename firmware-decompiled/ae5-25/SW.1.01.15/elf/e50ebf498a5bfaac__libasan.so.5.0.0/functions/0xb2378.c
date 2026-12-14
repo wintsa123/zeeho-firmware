@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：实现 __sanitizer_syscall_post_impl_utime：设置、写入或发送数据；调用 FUN_000e2c34，根据条件分支处理。
 // 名称：__sanitizer_syscall_post_impl_utime
 // 地址：0xb2378
 // 组件：libasan.so.5.0.0

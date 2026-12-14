@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、config_write 的调用。
+// 功能：实现 config_write_int：设置、写入或发送数据；调用 memset、snprintf、config_write、__stack_chk_fail，使用字符串 "%d"，根据条件分支处理。
 // 名称：config_write_int
 // 地址：0xef764
 // 组件：libGbtsTask.so

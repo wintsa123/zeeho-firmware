@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestInfo::test_suite_name、TestInfo::name 的调用。
+// 功能：Pretty 打印器处理被禁用测试：输出 "[ DISABLED ] 套件.测试名"。
 // 名称：OnTestDisabled
 // 地址：0xacb74
 // 组件：libtesting-resources.so

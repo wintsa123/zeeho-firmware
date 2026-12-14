@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：实现 enter：处理相关业务逻辑；调用 ECRunningState::enter、begin、end、shared_ptr，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：enter
 // 地址：0x52a56
 // 组件：libECSink.so

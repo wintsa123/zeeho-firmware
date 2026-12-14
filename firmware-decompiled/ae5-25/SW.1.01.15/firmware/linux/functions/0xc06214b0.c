@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_unused_fd_flags、__put_user_4 的调用。
+// 功能：把接收到的 SCM_RIGHTS 文件安装到进程 fd 表：在控制缓冲区足够时逐个 get_unused_fd_flags/fd_install 并写 fd 数组到用户空间，失败 put_unused_fd；空间不足把文件列表复制后置 MSG_CTRUNC，最后 __scm_destroy 释放。
 // 名称：scm_detach_fds
 // 地址：0xc06214b0
 // 组件：Linux

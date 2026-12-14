@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::VectorImpl::VectorImpl、android::SortedVectorImpl::SortedVectorImpl 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::VectorImpl::VectorImpl、android::SortedVectorImpl::SortedVectorImpl、fopen64、FUN_00020c10、mxmlLoadFile，使用字符串 "ResourceConfigParser"，并访问全局量 PTR_FUN_00016a88_1_0003dd34，根据条件分支处理。
 // 名称：FUN_000171b4
 // 地址：0x171b4
 // 组件：resourcemanager

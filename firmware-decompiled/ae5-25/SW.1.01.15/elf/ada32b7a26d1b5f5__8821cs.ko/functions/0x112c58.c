@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、snprintf 的调用。
+// 功能：实现 ex_halbtc8821c2ant_bt_info_notify：处理相关业务逻辑；调用 printk、snprintf、FUN_0010b7aa、FUN_0010bbb8、memcpy，使用字符串 "[BTCoex], BT enable detected by bt_info "，并访问全局量 LAB_00112efe，根据条件分支处理。
 // 名称：ex_halbtc8821c2ant_bt_info_notify
 // 地址：0x112c58
 // 组件：8821cs.ko

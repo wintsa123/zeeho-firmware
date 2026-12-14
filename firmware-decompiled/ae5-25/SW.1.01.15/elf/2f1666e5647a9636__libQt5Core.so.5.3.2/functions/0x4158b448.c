@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::allocate、qBadAlloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_4150a048、QArrayData::allocate、qBadAlloc、memcpy、FUN_41509f1e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4158b448
 // 地址：0x4158b448
 // 组件：libQt5Core.so.5.3.2

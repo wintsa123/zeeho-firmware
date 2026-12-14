@@ -9,7 +9,7 @@
     "external": 91,
     "entries": 485,
     "functions": 394,
-    "unconfirmed": 47,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -2210,8 +2210,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x42096f30）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x42096f30，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x42096f32；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x42096f30，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x42096f32；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x42096f30，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x42096f32；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x42096f30. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x42096f34",
@@ -2224,8 +2232,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x42096f3c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0, #0xc]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x42096f3c，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x42096f3e；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x42096f3c，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x42096f3e；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x42096f3c，删除器尾部为 ldr r0, [r0, #0xc]；cbz r0, #0x42096f3e；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象首指针虚表槽 +0x10间接尾跳，目标由运行时对象动态类型决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x42096f3c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x42096f40",
@@ -2254,9 +2270,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x42096f78.c",
-      "sha256": "737bd07c6ae6e3f162868209cf59f3a4e798029c7aa1eecf3d75abb8218b44a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9129b2c949b95774ff6ba9225055d2a90085c0b7d1a65f4674f8aa1d0dadcf2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "根据参数选择字符串 \"true\" 或 \"false\"，调用 QTextStream::operator<< 与 maybeSpace。"
     },
     {
       "address": "0x42096fa0",
@@ -2265,9 +2282,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x42096fa0.c",
-      "sha256": "4e875648c15d916695f6cfc8057d3693682345ee6a694faf4ec927e56d580342",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95dd45cb20c08473c399b8f2771c935d4c834c40c297cc251fc9305971cfe094",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QTextStream::operator<<(int) 后调用 maybeSpace。"
     },
     {
       "address": "0x42096fb4",
@@ -2276,9 +2294,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x42096fb4.c",
-      "sha256": "e160f4a8c2de2298bfb8f2f72a8fbfd5c662fb918a53b78cbbbf1fae44255058",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06094aa7a4a42c2baf979b3fca91f8f8d9a08d894d7b6d662127e5c99964c495",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依次调用 QTextStream::operator<<('\"')、QTextStream::operator<<(QString)、QTextStream::operator<<('\"') 与 maybeSpace。"
     },
     {
       "address": "0x42096fd8",
@@ -2467,9 +2486,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModulePlugin::getInfoModule",
       "relative_path": "functions/0x420970e8.c",
-      "sha256": "82d3b8dd735368f3dfac2d9a93cc9fe8cb0640d4df276292ca06fd2e85d85086",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "318b7d9c9146fad6cb71bfae2b0f4a81aab4029a561698ba7e3dfa58209f2012",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 +0x10/+0x14 字段并调用 QBasicAtomicOps<4>::ref 增加控制块强、弱计数。"
     },
     {
       "address": "0x42097106",
@@ -2508,9 +2528,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x4209714e.c",
-      "sha256": "1ace21dd1b07df17c940697868124a0f898505d76800dc9d0e211610d1abb767",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62df765d1285b708a396e95fdb517837ef09b8d0098d3176db4768b47acf497e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "非空时 strlen 并调用 QString::fromUtf8_helper，再调用 QTextStream::operator<< 与 maybeSpace，最后 QString::~QString。"
     },
     {
       "address": "0x42097194",
@@ -2528,9 +2549,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x420971d2.c",
-      "sha256": "f965cc4c78ce72b43805bcf0a46d7b3f72c5005103e095be0442505436143013",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21c500e3bce38de2a44bbff81487cace6814f8db3be0763e33d6b5e012308cbf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按 +8/+0xc 的 begin/end 倒序调用 QString::~QString，最后调用 QListData::dispose（被 0x420971fe 与 detach_helper_grow 引用）。"
     },
     {
       "address": "0x420971fe",
@@ -2549,9 +2571,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<QStringList,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x42097214.c",
-      "sha256": "d9c3b491f8f5fa84f26e778e423899ab8843d3a1d35886e3e441dcbdd9fc09ec",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a71aa448763ff2ee7c32f4025e6fa12ca8b1c091a9e1b0955e83f7770c0df3c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExternalRefCountWithCustomDeleter<QStringList>::deleter 取 +0xc 的 QStringList，调用 QList<QString>::~QList 后 operator_delete。"
     },
     {
       "address": "0x4209722c",
@@ -2559,9 +2582,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4209722c.c",
-      "sha256": "6cc595f4225a0ad986d01820aa10b5c2ce1e7b75a20fe89fece1e53419644f32",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6fa9eccfc58a430d4f366dc50296a3dbf3d40894e8b6508fa1dec129a5282da6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 +4 与偏移 0 调用 QBasicAtomicOps<4>::deref，+8 处函数指针不为空时调用自定义 deleter，最后 operator_delete。"
     },
     {
       "address": "0x42097254",
@@ -2570,9 +2594,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModulePlugin::initial",
       "relative_path": "functions/0x42097254.c",
-      "sha256": "6d8c1890374658d6dbf51fbb1935ba8ae9ac1a4ab404d5ebe36649085968e6cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0b2f8a5b66d245ef213e8e0986b3ccbd641277fdc4dad078bcb9e9d88a879d2f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this+0x10 为空时 operator_new(0x10) 构造 InfoModule，写入 ExternalRefCountWithCustomDeleter<InfoModule>::deleter 控制块，旧控制块经 FUN_4209722c 释放，返回 0。"
     },
     {
       "address": "0x420972ac",
@@ -2611,9 +2636,10 @@
       "mode": "Thumb",
       "qualified_name": "QtSharedPointer::ExternalRefCountWithCustomDeleter<spappframework::ModuleProperty,QtSharedPointer::NormalDeleter>::deleter",
       "relative_path": "functions/0x4209730e.c",
-      "sha256": "016bcc0a2fdf3dd7c3a2787d79f7dfeaf9a0843e851615a9bfe52e7d5a25f3ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "736e7037bed1765bbc75734b73a1ef964f638a037363d6b1137a3c4f31ce2477",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ExternalRefCountWithCustomDeleter<ModuleProperty>::deleter 析构 +4/+0xc 的 QSharedPointer<QStringList> 与偏移 0 的 QString 后 operator_delete。"
     },
     {
       "address": "0x42097334",
@@ -2642,9 +2668,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x4209747c.c",
-      "sha256": "14e07e46d3f5b020fcde6fc5971854419c22dd1d1ea1d735408b648e5677ff3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "abaecf21155184f71e6b1e387c7515265448bac7b77d08e51ec1e13a7fffda26",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QListData::detach_grow，按两段循环 QtPrivate::RefCount::ref 搬运 QString，deref 归零时调用 FUN_420971d2，返回新插入元素地址。"
     },
     {
       "address": "0x4209751a",
@@ -2683,9 +2710,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModule::initial",
       "relative_path": "functions/0x4209761c.c",
-      "sha256": "e0dce4d564f70e5918ff83e7347c0eaf84db4afd6c09570b7afbb50686f7b95d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35f976d8214b6528db1a022fe10bad53e28c61aac70b8961cc85cd36b46833fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "operator_new(0x2c) 构造 InfoModuleImpl(this)，生成共享控制块存入 this+8/+0xc，旧控制块经 FUN_4209722c 释放；impl 非空时 QObject::connect(\"2entryChangedSig(QString, QVariant)\"→同名信号)，失败日志 \"mImpl is null.\" 返回 -1，成功返回 0。"
     },
     {
       "address": "0x4209778c",
@@ -2694,9 +2722,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModulePlugin::startup",
       "relative_path": "functions/0x4209778c.c",
-      "sha256": "314e96ce19a9833b8dc6c374bfa3a3f72ccd0361fef40a8db4244ee14f242fdb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53bf3c33d80e7021d756a60e05131ae1e4827d2d35561d3cd6ca729cfe46b535",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 this+0x10 模块指针，空返回 -1；否则内联执行与 InfoModule::initial 相同的 InfoModuleImpl 构造、共享控制块安装与 QObject::connect(\"2entryChangedSig(QString, QVariant)\")，返回 0/-1。"
     },
     {
       "address": "0x4209779c",
@@ -2715,9 +2744,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModule::allServiceReady",
       "relative_path": "functions/0x420978a8.c",
-      "sha256": "3233ed1856e8dd727fca7c4010b2cf4ca1a3e491bc2b4bc11bc143390985e6e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4811582d580589bf3afcbdc4cb61e3e6c4273f8c7bd1c984a66fc96f5fc9826d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "记录日志后调用 activityPluginReady(this)（服务就绪广播）。"
     },
     {
       "address": "0x42097920",
@@ -2726,9 +2756,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModule::activityEnable",
       "relative_path": "functions/0x42097920.c",
-      "sha256": "c7a31e19a9703c165bc9b464504218bdadfba58e3b66461ec59536ea7f9360b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08c9ae7b16b8ea937ae099c9f48f6837caad41bd133d00d6f7d92371994ff4c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "impl(this+8) 非空时拷贝活动名并调用 InfoModuleImpl::entryChange(impl,name,bool)；随后构造 QVariant(bool) 调用 entryChangedSig(this,name,variant) 并析构。"
     },
     {
       "address": "0x420979ec",
@@ -2747,9 +2778,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModule::baseKeyEvent",
       "relative_path": "functions/0x42097c88.c",
-      "sha256": "49e6235c4b21c475d833807c3c4f1181a11fe47219801fb1d7b02bf55a476c22",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbb5de65dfaaf474c486857f79edadee33b6e0c511c4b517ecc44f3947d2634a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按键码匹配：0x110022f→eject；0x110023d/0x110023f/0x1100252→keyPlayCtrl；0x110024e<x<0x1100252→keyVolume；0x1100290→keyASRVir；0x1100264→keyASR 并 setBluetoohVisible；其余→sendKey。"
     },
     {
       "address": "0x42097d94",
@@ -2758,9 +2790,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModule::customEvent",
       "relative_path": "functions/0x42097d94.c",
-      "sha256": "737821f2253fd5162be5a8c63e9b32d8bd48a3841e5229c16b0fba997cea7d70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d0ec5975c8f32b0f424c43efc264bb6b14c4c8151b5c4d57b82ad28b51e0edd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先判断 QEvent 类型==UserType，再 switch(SysEvent::getEventIdx())：8→setSysState 成功发 sysStateChanged；9→getSysState 写回 EventPrivateData::setEventData 并 setRetVal；10→setSmartPhoneInfo 成功发 smartPhoneInfoChanged；11→getSysState；12→regActivityDepends；18→checkModuleReady。日志串 \"set sys state failed.\"、\"sys state changed,emit sysStateChanged signal.\"、\"get sys state failed.\" 可证。"
     },
     {
       "address": "0x420987ac",
@@ -2768,9 +2801,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x420987ac.c",
-      "sha256": "aababa6859891028a74c926c8ed7d73a3778f18cfb55eaf998817851b29dc8ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b0309d351308baa213da2ec61b2ca72f297d76feccc1ac18b0baaf065a9d691",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环将 param_3 起的数据指针存入 [param_1,param_2) 并调用 QtPrivate::RefCount::ref。"
     },
     {
       "address": "0x420987c8",
@@ -2788,9 +2822,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x420987ea.c",
-      "sha256": "074c772c3bec0dcd916f5460a23ca142ef5a438076d573c2825a9f18473f0e3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc534b8ed59d9db4ec535095cedce7501b79e56114ea65032a2bda38f66f3647",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QString::compare_helper(数据,长度,param_1,0xffffffff,1=CaseInsensitive)，返回 0 判为真。"
     },
     {
       "address": "0x4209880c",
@@ -2799,9 +2834,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x4209880c.c",
-      "sha256": "d565b44ee96faf2b6589b667957bd4773d5e37f0cb629cc0b089ba955d5a17f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b753cf00f243dcf303de976b8779ac956fe13ad0374c1981bf34b236d9426748",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QTextStream::operator<<(char) 后调用 maybeSpace。"
     },
     {
       "address": "0x42098820",
@@ -2849,9 +2885,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4209886a.c",
-      "sha256": "94097e6d2066c40b3a1af2a46802da431f7e009830037485d15e3fb32b0ac4a6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34e940b94646d61f35ddbe1b03ccc0d23860ad41f3ef1de9c7f278d18b403bbd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按 +8/+0xc 索引倒序 QString::~QString 后 QListData::dispose（被 0x42098896 引用）。"
     },
     {
       "address": "0x42098896",
@@ -2869,9 +2906,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x42098948.c",
-      "sha256": "a3d2e84018e364952117286e4e5daa1c9c23f8ee3db704db34072ded6060f396",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bd9cf19a3a7d19e61259301df9f69cfd90f927b7d62a13e5c6a444ee83eea67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先 deref +4 弱计数为 0 时经 +8 函数指针调用删除器，再 deref 强计数为 0 时 operator_delete（被 0x4209896e、0x4209897e 引用）。"
     },
     {
       "address": "0x4209896e",
@@ -2900,9 +2938,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::moduleAlready",
       "relative_path": "functions/0x4209898e.c",
-      "sha256": "aef7aaa36b278d03bdd8b2ff3360889e0a4f90914be74b2416cbae8f2778a2b6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df1ff94c252b7532d3bfeebae60fa5112aa86e29d65312e14711ee60b84387ed",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QtPrivate::QStringList_contains(this+0xc,name,1)，未命中时调用 QList<QString>::append。"
     },
     {
       "address": "0x420989ae",
@@ -2941,9 +2980,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QStringList>::copy",
       "relative_path": "functions/0x42098a98.c",
-      "sha256": "e1c035a65cb86882a43a68f38d7d34fcf630741f8dd65972c7ad41cdaec7360a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3959717bf2a770fb3ace03fef88971df23d50f0f58e406cbac2172791c2d6510",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapData<QString,QStringList>::createNode 创建节点，保留红黑颜色位，递归 copy 左右子树并回写父节点指针。"
     },
     {
       "address": "0x42098b00",
@@ -2982,9 +3022,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,QVariant>::destroy",
       "relative_path": "functions/0x42098ba6.c",
-      "sha256": "990128b1687c4765187cb08f9196054ef3de2ebe0fcb70e8a6dcb60eb54176d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08e2fcb37e15dc5213870504f9b821fc00ad781b3756b3a6a16f67eb345dad18",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "有根节点时调用 QMapNode<QString,QVariant>::destroySubTree 与 QMapDataBase::freeTree，最后 QMapDataBase::freeData。"
     },
     {
       "address": "0x42098bc6",
@@ -3013,9 +3054,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<QString,QStringList>::destroy",
       "relative_path": "functions/0x42098c00.c",
-      "sha256": "b5243493bc9c5704679977bbef90df94b73839cf82ec7cd7eba7daed4235549e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5c6809dc3a4212444e7103ecc51e694fb98bd29c22356ff90af3b50b5d25f2a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "有根节点时调用 QMapNode<QString,QStringList>::destroySubTree 与 QMapDataBase::freeTree，最后 QMapDataBase::freeData。"
     },
     {
       "address": "0x42098c20",
@@ -3054,9 +3096,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<QString,QStringList>::detach",
       "relative_path": "functions/0x42098cc2.c",
-      "sha256": "a9e79eee6ea31683ea38dd0dd5b608d8b5070220ac7c28cfb41af92d6cc2fa0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "61b9fe753d271328581f3abc67ec0124c3bbdf9555055bd7d142598aaeb62d44",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断引用计数<2 直接返回；否则 QMapDataBase::createData、QMapNode<QString,QStringList>::copy 重建，deref 旧数据归零调 destroy，最后 QMapDataBase::recalcMostLeftNode。"
     },
     {
       "address": "0x42098d0c",
@@ -3065,9 +3108,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<QString,QStringList>::remove",
       "relative_path": "functions/0x42098d0c.c",
-      "sha256": "a4b12957b463b37efd4299b7b4f66c670c93f37e8d4029e60aff0a9a2201e006",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60146714ab62d094de9460d1ad2e5f9595f29ccd727944f2109ff86d4a62796e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "detach 后进行二叉查找（QString operator< 比较节点 +0xc 键），命中后 ~QString/~QList 并 QMapDataBase::freeNodeAndRebalance。"
     },
     {
       "address": "0x42098d76",
@@ -3076,9 +3120,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::regActivityDepends",
       "relative_path": "functions/0x42098d76.c",
-      "sha256": "bf62f9e7526aa76bd9f7c3dfe87f4581fa896c3946c4300bba8dc0f5bcbbcd67",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1bd78dad183c337becf39ed642394eacaba49aa54a97d3c4c58876b6a7d0a14e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 this+0x10 对应容器调用 QMap<QString,QStringList>::detach，查找键：不存在则 QMapData<QString,QStringList>::createNode 插入，存在则用 QList<QString>::QList 交换替换其值。"
     },
     {
       "address": "0x42098e00",
@@ -3087,9 +3132,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,QVariant>::copy",
       "relative_path": "functions/0x42098e00.c",
-      "sha256": "637dd0d730a2ef4a72fd07c2e0b33deb10795c9cfb61e0ee6e025bc0081ad979",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d365cfdaef8aa0397ed0efa3172e880f5ee81bf3ab848cc6e44a49573bdef6e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapData<QString,QVariant>::createNode 创建节点，保留颜色位，递归 copy 左右子树并回写父指针。"
     },
     {
       "address": "0x42098e68",
@@ -3098,9 +3144,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<QString,QVariant>::detach",
       "relative_path": "functions/0x42098e68.c",
-      "sha256": "29fb2cbf92a46930d7496c8d3bf389e42b82d3cc19de40a916e9b92fe2c43944",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4fff0d7e565db1b3229ce60477b3f48f192f7c78660119ef2b3798e0a6917b91",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "引用计数<2 直接返回；否则 createData、QMapNode<QString,QVariant>::copy 重建，deref 旧数据归零 destroy，最后 recalcMostLeftNode。"
     },
     {
       "address": "0x42098eb2",
@@ -3129,9 +3176,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::activityReady",
       "relative_path": "functions/0x420993ac.c",
-      "sha256": "ac3c952ea002567934768c152d4ed4acbadacb818723273bc79af699126a042c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82d0e881e7b2f25af2a2492055dacbd24096d0fc6b77e73ca7ed535519f0bf54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QtPrivate::QStringList_contains(this+8,name,1) 未命中时 QList<QString>::append 追加。"
     },
     {
       "address": "0x42099448",
@@ -3140,9 +3188,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::parserReadyActivity",
       "relative_path": "functions/0x42099448.c",
-      "sha256": "441494fbeddda5a877eeaa7b251e129d054e3e13447424b43fcae9955f21583e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "851bcae55cf7c804762bd977b803363240f4f6fccf9c50ea9879e3ce1aefe8a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "复制 this+0x10 的 QMap<QString,QStringList>（QMap::QMap），QMapNodeBase::nextNode 遍历；依赖列空或逐项 QStringList_contains(this+0xc,name) 全命中时调用 activityReady 与 QMap<QString,QStringList>::remove，否则保留。"
     },
     {
       "address": "0x4209957a",
@@ -3151,9 +3200,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::isActivityReady",
       "relative_path": "functions/0x4209957a.c",
-      "sha256": "8632c7987a524d4d93847d838fce30b47cd2cdb4def7b17594f9a05710ff75e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c00524ced19f9b891337d61ca54ad84de723b3950ea91d02d2adf4dfdcd78eac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先以 this 调用 parserReadyActivity，再调用 QtPrivate::QStringList_contains(this+8,...) 检查就绪列表（Ghidra 未保留返回值表达）。"
     },
     {
       "address": "0x42099594",
@@ -3192,9 +3242,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::entryChange",
       "relative_path": "functions/0x42099910.c",
-      "sha256": "16f1f6dd32a818983042f1ebc5528c0eef9f17f82277ce0801ff0458547c5725",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43a215b3c9355e02fb04b036a6943bbfd85ff92589450add6fd57d24e1911374",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "拷贝活动名并 QVariant(bool) 调用 setSysState；随后 QString operator== 比较常量 \"AndroidAuto\"/\"autolink\"/\"iosmirror\"/\"btphone\" 命中则 checkBTPhoneCallSig，\"carplay\" 命中则 checkCPPhoneCallSig。"
     },
     {
       "address": "0x420999c4",
@@ -3203,9 +3254,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::btSignalChangedSlot",
       "relative_path": "functions/0x420999c4.c",
-      "sha256": "f80f2cbbfec5ed8b0bb31817b4f8f3857b85ec19efbca9dbe87c8c26c440902a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b0a4be1bef731330f3295d3cc9723cbd1ade287c67952508489bbdb29bc2a045",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "构造 \"btSignal\" 与 QVariant(int) 调用 setSysState；this+0x18 模块非空时调用 InfoModule::entryChangedSig(\"btSignal\", QVariant(int))。"
     },
     {
       "address": "0x42099a48",
@@ -3213,9 +3265,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x42099a48.c",
-      "sha256": "1e60da3647a3e82b45658543b7a8ef8e105bbf73838400f43ecae5a9d120ed20",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f5c792165493a181110b913ba388c1c80fbaef3056d431d2b7274d818c4b336",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "保存/恢复 QDebug 流标志(+0x14)，输出 \"QMap(\"，QMapNodeBase::nextNode 遍历调用 \"(\"、QString、\", \"、QVariant 输出、\")\"，收尾 \")\" 与 maybeSpace。"
     },
     {
       "address": "0x42099b10",
@@ -3244,9 +3297,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::btPhoneCallStatesChangedSlot",
       "relative_path": "functions/0x4209a0a8.c",
-      "sha256": "8778f431fa5b6c1e11cc5ec52cc1c01656ddc7f45af475767c8ae7c24c6f4ac5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8f9e812211972ca6f1658a211832e3992303274f22f331cab8bc37b51017126d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3==0x101 时 setSysState(\"btPhoneCallState\",false)；0x102..0x104 时设为 true；其余分支仅写日志。"
     },
     {
       "address": "0x4209a254",
@@ -3255,9 +3309,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::btPhoneCallStatesChangedSlot",
       "relative_path": "functions/0x4209a254.c",
-      "sha256": "38f1c64f91bacfc720f2c3c6730d4b44a18ee966c5a1ed08cb2eb957f20f2a8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "436f494af38d9b3aac927dc4da1199eb4b3b997f88ef0e9371a1943a7fb78e3b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "构造 \"btPhoneCallState\" 与 QVariant(bool) 调用 setSysState。"
     },
     {
       "address": "0x4209a320",
@@ -3266,9 +3321,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::cpPhoneCallStatesChangedSlot",
       "relative_path": "functions/0x4209a320.c",
-      "sha256": "8d0efdf4932ffb315709b540ed5d82fb02395d77304510f2ed07ca748e21d880",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63eb0b8eee33bb61f1e2aa371de59f8595f68233379096e927278928b7605ce1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "构造 \"cpPhoneCallState\" 与 QVariant(bool) 调用 setSysState。"
     },
     {
       "address": "0x4209a3ec",
@@ -3277,9 +3333,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::hcPhoneCallStatesChangedSlot",
       "relative_path": "functions/0x4209a3ec.c",
-      "sha256": "138a847a9ff8cd21193cb54cc2ed0cb1acab8f90e82113de9954a404b380864f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5ffe6e9daebb609368e2f4631d05abfbcf711a1647b18a8e8cf8fff8b04cf90c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "构造 \"hcVoIPCallState\" 与 QVariant(bool) 调用 setSysState。"
     },
     {
       "address": "0x4209a4b8",
@@ -3298,9 +3355,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::moduleFinalBeginhandle",
       "relative_path": "functions/0x4209a584.c",
-      "sha256": "62e2a27d8ff3f46972b979975b89f774f8bab612d4f75d3ee661192e048b3f4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e96c28363e334c8eceb4eaceff0a5b300b5520ed38c31c3001c586b9d2777c63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "日志 \"disconnect all bt device profile\" 后调用 disconnectAllBtProfile(this)。"
     },
     {
       "address": "0x4209a610",
@@ -3309,9 +3367,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::moduleInitialized",
       "relative_path": "functions/0x4209a610.c",
-      "sha256": "cad132a12cb0ecab86feb893e6bacd8542fec34afcd1ad67c2245282036bea67",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bcad852275b639ec7eb82b269796e199ad573aa170a8cd6d52caf9a7b0b81113",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "按 QString::operator== 分支：disc 接 discIsInside→checkDiscIsInsidedSlot、eject→DiscPlayEjectControl；carplay 接 cpCallStateChanged→cpPhoneCallStatesChangedSlot、checkCPPhoneCallSig→getCpCallstate、keyASR/sendKey→keyDispatch、enableCarplaySgl/WifiSgl→enableCarPlay/WirelessCarPlay；hicar 接 hcCallStateChanged→hcPhoneCallStatesChangedSlot；androidauto 接 keyASR→keyDispatch、enableWirelessAndroidAutoSgl→enableWirelessAndroidAuto；autolink 接 enableAutolinkWifiSgl→enableWirelessAutolink；bluetooth 接 btPhoneSignalStatesChange→btSignalChangedSlot、btCallStatesChange→btPhoneCallStatesChangedSlot、checkBTPhoneCallSig→btGetPhoneCallStatus、btSendPhoneCallStatus→bool 槽、btSendPairInfo、ShowCallRequestInfo_ok/nobtnClicked、DialogInVisibleSignal→DialogInVisible、btConnectStatesChange→devcelistview_btConnectStatesChange、setBluetoohVisiblesgl→setBluetoohVisible、disconnectAllBtProfile→btDisConnectAll；经 spappframework::ModuleManager::self()+0x30 取模块、虚表+0x40 取 QObject。"
     },
     {
       "address": "0x4209ae58",
@@ -3320,9 +3379,10 @@
       "mode": "Thumb",
       "qualified_name": "InfoModuleImpl::moduleStateChanged",
       "relative_path": "functions/0x4209ae58.c",
-      "sha256": "82e424dc1d23c2a30a8ffd69560ff30174491752ac0f8843981b915bedb7d232",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "752582dbcf9f9886dde998b44d53ad63fc7495cde79d6fc2417e38b4c11cf201",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "name 为空时仅写日志 \"moduleStateChanged\"；state==1 调 moduleInitialized，state==2 调 moduleAlready，state==0 调 QList<QString>::removeOne(this+0xc,name)。"
     },
     {
       "address": "0x4209af30",
@@ -3710,9 +3770,10 @@
       "mode": "Thumb",
       "qualified_name": "QWeakPointer<QObject>::assign<QObject>",
       "relative_path": "functions/0x4209b5c8.c",
-      "sha256": "dd814fa42cb98463b1754662243026544da0d3e39a21a11db28cd0f6e943d703",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2d1f00fc2b384df3e1a8bf2fa8385656d54fa0c5873b3456b030e3e3719d3b1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QtSharedPointer::ExternalRefCountData::getAndRef，QBasicAtomicOps<4>::ref/deref 与 operator_delete，写入 (data,obj)。"
     },
     {
       "address": "0x4209b610",
@@ -3720,9 +3781,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4209b610.c",
-      "sha256": "5efe951fcbabdc011acc6a0faab02647d95c425e668c8c5ff009bf64eac4f8da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a56730926b139f266f617a24417dde3f97f8590086603228c90a6b51daca3a3d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "__cxa_guard_acquire/release 保护静态 QPointer，__aeabi_atexit 注册 QPointer<QObject>::~QPointer，空时 operator_new(0x18) 构造 InfoModulePlugin 并 QWeakPointer<QObject>::assign。"
     },
     {
       "address": "0x4209b6b0",
@@ -3731,9 +3793,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<QString,int>::copy",
       "relative_path": "functions/0x4209b6b0.c",
-      "sha256": "64437f62464816f58bbb6e5c790861870d0c8890bc6dc0e57c0dcedf00f58b97",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eba1175e4ff1d27f61717a89f945025823bda3591ce9a1734a312fed39f6d88e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QMapDataBase::createNode(节点大小 0x14)，QtPrivate::RefCount::ref 拷贝 QString 键、写入 int 值(节点+0x10)，保留颜色位，递归 copy 左右子树。"
     },
     {
       "address": "0x4209b720",

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：在允许键名列表校验通过后，向 JSON 输出流写出带缩进的字符串类型键值对。
 // 名称：OutputJsonKey
 // 地址：0xb11ec
 // 组件：libtesting-resources.so

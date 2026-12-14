@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_loadlong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00050d64、FUN_00094da8、FUN_0008603c、FUN_000974ee、FUN_0004fb08，使用字符串 "malformed for"，并访问全局量 DAT_000d9a80，根据条件分支处理。
 // 名称：FUN_0004d49c
 // 地址：0x4d49c
 // 组件：busybox

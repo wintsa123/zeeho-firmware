@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 putRef：设置、写入或发送数据；调用 ExclusiveAccess、hasExclusiveAccess、operator_delete，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：putRef
 // 地址：0x16418
 // 组件：libnetwork_pps.so.1.1.2

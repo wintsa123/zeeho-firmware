@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_current_tx_num、phy_get_txpwr_target 的调用。
+// 功能：实现 hal_com_get_txpwr_idx：查询、读取或获取所需数据；调用 phy_get_current_tx_num、phy_get_txpwr_target、phy_get_txpwr_amends、phy_get_pg_txpwr_idx、phy_get_target_txpwr，操作全局量 LAB_000a3bb2、LAB_000a3bb8，根据条件分支处理，读写参数对象字段。
 // 名称：hal_com_get_txpwr_idx
 // 地址：0xa3b2a
 // 组件：8733bs.ko

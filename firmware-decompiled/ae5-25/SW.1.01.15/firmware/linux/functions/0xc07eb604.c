@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kset_create_and_add、kobject_create_and_add 的调用。
+// 功能：初始化设备模型 sysfs 层级：创建设备 kset（devices）及 dev、block 等 kobject 目录，失败时释放已创建对象。
 // 名称：devices_init
 // 地址：0xc07eb604
 // 组件：Linux

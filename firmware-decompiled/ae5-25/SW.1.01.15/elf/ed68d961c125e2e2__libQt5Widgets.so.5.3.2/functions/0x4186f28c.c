@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::QByteArray、QByteArray::startsWith 的调用。
+// 功能：实现 process_cmdline：解析输入并执行相应处理流程；调用 QApplicationPrivate::process_cmdline、QByteArray::QByteArray、QByteArray::startsWith、QByteArray::remove、qstrcmp，使用字符串 "-qdevel"，并访问全局量 LAB_4186f40a，根据条件分支处理。
 // 名称：process_cmdline
 // 地址：0x4186f28c
 // 组件：libQt5Widgets.so.5.3.2

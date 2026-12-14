@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_ti 的调用。
+// 功能：返回 make_shared 标签的 type_info 引用，用于分配器识别 make_shared 构造路径
 // 名称：_S_ti
 // 地址：0x312bfc
 // 组件：libaws-cpp-sdk-core.so

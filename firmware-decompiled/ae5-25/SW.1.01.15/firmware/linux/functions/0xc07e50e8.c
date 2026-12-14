@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：打印内存初始化汇总：输出总内存、可用内存、内核 text/data/bss/init 占用、保留页与 highmem 等统计信息，可选附加说明串。
 // 名称：mem_init_print_info
 // 地址：0xc07e50e8
 // 组件：Linux

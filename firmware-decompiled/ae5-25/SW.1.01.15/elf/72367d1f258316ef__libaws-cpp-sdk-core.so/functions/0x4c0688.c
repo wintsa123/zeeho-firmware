@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：设置 PSK 的身份标识字节块；先检查 param_1、param_2、param_3 是否为空；主要调用 FUN_004f7a94、FUN_004f4544；返回计算结果或状态码。
 // 名称：s2n_psk_set_identity
 // 地址：0x4c0688
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的注册路径（usb_register_dev），调用 mutex_lock、kmem_cache_alloc、mutex_unlock。
+// 功能：为 USB 设备注册 usbmisc 字符设备：按需创建 usbmisc 类、分配空闲 minor 写入 usb_minors，并 device_create 生成设备节点。
 // 名称：usb_register_dev
 // 地址：0xc05c5c8c
 // 组件：Linux

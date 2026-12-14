@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、__android_log_print 的调用。
+// 功能：实现 audioPrint：输出日志或调试信息；调用 pthread_mutex_lock、vsnprintf、FUN_0002b60c、__android_log_print、pthread_mutex_unlock，使用字符串 "AudioService"，并访问全局量 DAT_000436e0，根据条件分支处理。
 // 名称：audioPrint
 // 地址：0x2b67c
 // 组件：libadriver.so.2.14.4

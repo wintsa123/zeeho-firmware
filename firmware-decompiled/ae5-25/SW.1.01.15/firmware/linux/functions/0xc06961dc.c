@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_dgram_peer_wake_me、disableIRQinterrupts 的调用。
+// 功能：unix 数据报 poll：报告读写状态、检查对端状态并加入等待唤醒队列。
 // 名称：unix_dgram_poll
 // 地址：0xc06961dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::getInstance、IpcModule::get_ipc_setItem4 的调用。
+// 功能：LockSet::VHAL_Lockset：IpcModule 存在时读取 setItem4 报文，按名称分发：DAT_0018db24 直接用传入值、DAT_0019f41c 从报文局部字节 local_28 取值、DAT_0019f429 使用传入值，写入 setItem4 对应字节字段后 ipc_set_setItem4 下发；未匹配返回。
 // 名称：VHAL_Lockset
 // 地址：0x13dc64
 // 组件：libdashclustoractivity.so

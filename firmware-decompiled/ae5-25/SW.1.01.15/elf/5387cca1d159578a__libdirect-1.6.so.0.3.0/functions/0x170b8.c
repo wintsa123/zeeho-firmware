@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_messages_warn 的调用。
+// 功能：实现 direct_cleanup_handler_add：清理、释放相关资源或注销对象；调用 direct_calloc、direct_messages_warn、direct_mutex_lock、FUN_00020b60、direct_mutex_unlock，使用字符串 "direct_cleanup_handler_add"，并访问全局量 DAT_000355b4，根据条件分支处理。
 // 名称：direct_cleanup_handler_add
 // 地址：0x170b8
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_mem_qrealloc、memcpy 的调用。
+// 功能：实现 FT_Bitmap_Convert：转换、编码或序列化数据；调用 FUN_00050794、ft_mem_qrealloc、memcpy、ft_gray_for_premultiplied_srgb_bgra，操作全局量 LAB_0001de22，按多分支选择处理路径，包含循环遍历。
 // 名称：FT_Bitmap_Convert
 // 地址：0x1dc00
 // 组件：libfreetype.so.6.11.1

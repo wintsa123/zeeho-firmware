@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 indexOf、QMessageLogger::debug 的调用。
+// 功能：SetupRearFilter::slopeChange：在斜率列表中查找传入斜率值的索引并写回 this+0x34，找不到时打印红色错误日志并重置为 0；随后调用 changeSlope 应用并输出 slopeChange 日志。
 // 名称：slopeChange
 // 地址：0x9b86c
 // 组件：libsetupviews.so.1.0.0

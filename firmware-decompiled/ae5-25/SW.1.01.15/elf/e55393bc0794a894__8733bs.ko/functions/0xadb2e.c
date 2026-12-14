@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memset 的调用。
+// 功能：实现 rtl8733b_set_p2p_ps_offload_cmd：设置、写入或发送数据；调用 printk、_rtw_memset、_rtw_write8、_rtw_write32、rtl8733b_fillh2ccmd，使用字符串 "%s%sRTW: P2P_PS_DISABLE "，按多分支选择处理路径，包含循环遍历。
 // 名称：rtl8733b_set_p2p_ps_offload_cmd
 // 地址：0xadb2e
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、SBORROW4 的调用。
+// 功能：实现 GOMP_loop_ordered_static_start：初始化、分配或创建对象并建立所需关联；调用 coprocessor_movefromRt、FUN_000253f4、SBORROW4、FUN_0001daa8、DataMemoryBarrier，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GOMP_loop_ordered_static_start
 // 地址：0x1b034
 // 组件：libgomp.so.1.0.0

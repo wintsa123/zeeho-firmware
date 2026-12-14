@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、__errno_location 的调用。
+// 功能：实现 mxmlIndexNew：初始化、分配或创建对象并建立所需关联；调用 calloc、__errno_location、strerror、mxml_error、strdup，使用字符串 "Unable to allocate %d bytes for index - %s"，并访问全局量 LAB_00014858，根据条件分支处理。
 // 名称：mxmlIndexNew
 // 地址：0x147f2
 // 组件：libmxml.so.1.6

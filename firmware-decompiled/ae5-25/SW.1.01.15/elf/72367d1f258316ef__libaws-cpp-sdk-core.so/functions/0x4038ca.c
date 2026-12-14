@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_cursor_advance 的调用。
+// 功能：读取 prelude CRC：从消息缓冲偏移 12 字节处用 read_be32 返回 prelude_crc。
 // 名称：aws_event_stream_message_prelude_crc
 // 地址：0x4038ca
 // 组件：libaws-cpp-sdk-core.so

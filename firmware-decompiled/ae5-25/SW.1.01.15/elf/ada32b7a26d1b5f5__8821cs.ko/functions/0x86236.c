@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_amsdu_mode：查询、读取或获取所需数据；调用 printk、seq_printf，使用字符串 "%s%sRTW: amsdu mode: NON-SPP "，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_amsdu_mode
 // 地址：0x86236
 // 组件：8821cs.ko

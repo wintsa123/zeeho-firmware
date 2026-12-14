@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 iVar8 偏移 8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02e40cc0，使用字符串 "[Disp][%s:%d] HD2SD not support scale up. HD …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e40d40
 // 地址：0x2e40d40
 // 组件：eCos

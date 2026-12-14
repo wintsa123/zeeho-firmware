@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、constructors 的调用。
+// 功能：ReflectFactory::constructors：返回保存控件构造器映射的函数内静态 QHash，首次调用时线程安全初始化并注册析构。
 // 名称：constructors
 // 地址：0x115664
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_http_connection_is_client 的调用。
+// 功能：在客户端 HTTP 连接上创建请求流：校验选项、请求消息与连接角色，获取连接引用后调用连接虚表创建流；失败时释放连接引用返回空，选项非法记录日志并报 0x22
 // 名称：aws_http_connection_make_request
 // 地址：0x44fa32
 // 组件：libaws-cpp-sdk-core.so

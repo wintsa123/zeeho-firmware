@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::deleteLater、QMessageLogger::debug 的调用。
+// 功能：SetupMicrophoneTest::reutrnBtnClicked：删除界面并打印退出麦克风测试日志。
 // 名称：reutrnBtnClicked
 // 地址：0x8f304
 // 组件：libsetupviews.so.1.0.0

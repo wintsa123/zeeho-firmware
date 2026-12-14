@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的发送路径（scsi_send_eh_cmnd），调用 scsi_eh_prep_cmnd、jiffies_to_msecs、wait_for_completion_timeout。
+// 功能：在错误处理上下文发送内部 SCSI 命令：准备命令、派发、定时等待完成、检查 sense 并处理队列深度。
 // 名称：scsi_send_eh_cmnd
 // 地址：0xc059760c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 deserialization：处理相关业务逻辑；调用 service_framework::IPCString::deserialization，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：deserialization
 // 地址：0x167be
 // 组件：libservice_framework_2_0.so.1.0.4

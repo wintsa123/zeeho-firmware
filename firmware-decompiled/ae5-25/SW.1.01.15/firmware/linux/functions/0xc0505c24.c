@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read、up_read 的调用。
+// 功能：__crypto_lookup_template：在读锁下遍历 crypto_template 链表按名称匹配，调用 try_module_get 取得模板所属模块引用后返回模板指针，未找到返回 NULL。
 // 名称：__crypto_lookup_template
 // 地址：0xc0505c24
 // 组件：Linux

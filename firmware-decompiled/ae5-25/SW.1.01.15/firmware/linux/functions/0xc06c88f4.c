@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、get_wireless_stats 的调用。
+// 功能：/proc/net/wireless 的 seq_show：位置1输出表头；否则调用 get_wireless_stats 取统计，按 quality 的各有效位决定对应列打印数字或点/空白，用 seq_printf 输出接口名、状态、link/level/noise、各类丢弃包与 missed beacon/WE 计数，最后清 quality 标志位。
 // 名称：wireless_dev_seq_show
 // 地址：0xc06c88f4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 rtnl_link_bond_release_ifindex：清理、释放相关资源或注销对象；操作全局量 LAB_00025b58。
 // 名称：rtnl_link_bond_release_ifindex
 // 地址：0x2fa78
 // 组件：libnl-route-3.so.200.26.0

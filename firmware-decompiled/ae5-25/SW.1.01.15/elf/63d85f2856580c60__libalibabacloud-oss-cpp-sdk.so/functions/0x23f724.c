@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_apply、lambda 的调用。
+// 功能：实现 equal<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator…：检查条件或比较数据并返回判断结果；调用 _M_apply、lambda、_lambda、operator，根据条件分支处理，包含循环遍历。
 // 名称：equal<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::__detail::_Backref_matcher<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::__cxx11::regex_traits<char>>::_M_apply(__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>)::{lambda(char,char)#1}>
 // 地址：0x23f724
 // 组件：libalibabacloud-oss-cpp-sdk.so

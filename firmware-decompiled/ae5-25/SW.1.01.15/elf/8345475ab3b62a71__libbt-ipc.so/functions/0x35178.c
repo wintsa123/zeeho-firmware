@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、a2dp_sink_get_state 的调用。
+// 功能：查询 A2DP 接收（sink）状态是否为 5，输出布尔值。
 // 名称：BTSrv_isA2dpInOn
 // 地址：0x35178
 // 组件：libbt-ipc.so

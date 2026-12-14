@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 4 处的操作。
+// 功能：返回空的响应校验和算法名称容器（三个指针字清零）。
 // 名称：GetResponseChecksumAlgorithmNames[abi:cxx11]
 // 地址：0x30494
 // 组件：libvehiclesignalmodule.so

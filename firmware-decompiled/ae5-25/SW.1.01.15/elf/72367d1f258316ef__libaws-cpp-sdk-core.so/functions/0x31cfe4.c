@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_Delete 的调用。
+// 功能：分配并初始化保存原始 JSON 文本的 raw 节点，复制或引用文本并设置引用标志
 // 名称：cJSON_AS4CPP_CreateRaw
 // 地址：0x31cfe4
 // 组件：libaws-cpp-sdk-core.so

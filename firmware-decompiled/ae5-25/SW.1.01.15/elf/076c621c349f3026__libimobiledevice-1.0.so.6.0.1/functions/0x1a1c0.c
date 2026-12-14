@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockdownd_get_value、plist_get_node_type 的调用。
+// 功能：实现 lockdownd_get_sync_data_classes：执行同步、等待或加解锁操作；调用 lockdownd_get_value、plist_get_node_type、plist_free、plist_array_get_item、plist_get_string_val，使用字符串 "com.apple.mobile.iTunes"，根据条件分支处理，包含循环遍历。
 // 名称：lockdownd_get_sync_data_classes
 // 地址：0x1a1c0
 // 组件：libimobiledevice-1.0.so.6.0.1

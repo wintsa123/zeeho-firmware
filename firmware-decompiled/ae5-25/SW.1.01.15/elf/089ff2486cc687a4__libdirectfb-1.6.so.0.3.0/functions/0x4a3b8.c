@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_gfxcard_start_drawing、dfb_clip_line 的调用。
+// 功能：实现 dfb_gfxcard_drawlines：处理相关业务逻辑；调用 pthread_mutex_lock、dfb_gfxcard_start_drawing、FUN_00048ab8、dfb_clip_line、FUN_000490d0，操作全局量 LAB_0004a53c，根据条件分支处理，包含循环遍历。
 // 名称：dfb_gfxcard_drawlines
 // 地址：0x4a3b8
 // 组件：libdirectfb-1.6.so.0.3.0

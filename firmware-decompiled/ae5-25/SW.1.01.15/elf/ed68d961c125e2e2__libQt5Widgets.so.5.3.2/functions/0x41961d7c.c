@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41961978、FUN_41961bf2。
+// 功能：实现 rotationAt：处理相关业务逻辑；调用 QGraphicsItemAnimation::rotationAt、FUN_41961978、FUN_41961bf2，使用字符串 "rotationAt"，返回处理结果。
 // 名称：rotationAt
 // 地址：0x41961d7c
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：在网络命名空间的 /proc/net 下创建 ping 文件。
 // 名称：ping_v4_proc_init_net
 // 地址：0xc07f00e4
 // 组件：Linux

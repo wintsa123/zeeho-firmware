@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
+// 功能：实现 currentIndex：处理相关业务逻辑；调用 QItemSelectionModel::currentIndex、QPersistentModelIndex::operator_cast_to_QModelIndex_，返回处理结果。
 // 名称：currentIndex
 // 地址：0x41582422
 // 组件：libQt5Core.so.5.3.2

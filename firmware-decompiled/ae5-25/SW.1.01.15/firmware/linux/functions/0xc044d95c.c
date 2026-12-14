@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_add_safe、alarm_start 的调用。
+// 功能：设置相对 alarm：用 ktime_add_safe 将当前时间与相对偏移相加，再调用 alarm_start 启动。
 // 名称：alarm_start_relative
 // 地址：0xc044d95c
 // 组件：Linux

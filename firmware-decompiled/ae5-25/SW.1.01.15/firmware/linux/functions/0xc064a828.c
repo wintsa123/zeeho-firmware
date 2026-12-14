@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nf_queue_entry_release_refs、kfree_skb 的调用。
+// 功能：把用户态裁决后的排队 skb 重新注入 netfilter 钩子链：释放条目引用后按 verdict 恢复执行，NF_ACCEPT 调 okfn 交付、NF_DROP/STOLEN 丢弃、NF_QUEUE 再次入队、NF_REPEAT 重跑当前钩子，最后释放条目。
 // 名称：nf_reinject
 // 地址：0xc064a828
 // 组件：Linux

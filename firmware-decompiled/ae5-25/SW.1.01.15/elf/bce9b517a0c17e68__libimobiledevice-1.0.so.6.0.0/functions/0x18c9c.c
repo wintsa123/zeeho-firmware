@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_receive_plist、strcmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 property_list_service_receive_plist、FUN_00018880、strcmp、plist_array_get_size、plist_array_get_item，使用字符串 "DLMessageProcessMessage"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00018c9c
 // 地址：0x18c9c
 // 组件：libimobiledevice-1.0.so.6.0.0

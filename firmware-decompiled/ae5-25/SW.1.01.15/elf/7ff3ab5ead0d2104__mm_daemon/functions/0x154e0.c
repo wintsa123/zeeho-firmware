@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 clock_gettime、VectorSignedToFloat，返回处理结果。
 // 名称：FUN_000154e0
 // 地址：0x154e0
 // 组件：mm_daemon

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、gov_update_cpu_data 的调用。
+// 功能：sysfs 的 ignore_nice_load 写接口：解析并限制为 0/1，值变化时写入 dbs_data 并刷新 CPU 负载数据。
 // 名称：store_ignore_nice_load
 // 地址：0xc05f3430
 // 组件：Linux

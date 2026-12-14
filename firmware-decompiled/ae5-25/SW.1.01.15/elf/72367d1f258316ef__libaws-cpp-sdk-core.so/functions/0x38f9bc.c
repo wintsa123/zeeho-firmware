@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get、__assert_fail 的调用。
+// 功能：设置 CRT 日志级别：取全局共享日志实例，为空返回 -1，否则校验 p_impl 并把给定级别写入底层 CRT logger。
 // 名称：FUN_0038f9bc
 // 地址：0x38f9bc
 // 组件：libaws-cpp-sdk-core.so

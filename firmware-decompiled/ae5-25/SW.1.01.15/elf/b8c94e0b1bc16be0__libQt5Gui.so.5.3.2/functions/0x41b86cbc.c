@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 worldMatrixEnabled 的调用。
+// 功能：实现 matrixEnabled：处理相关业务逻辑；调用 QPainter::matrixEnabled、worldMatrixEnabled，返回处理结果。
 // 名称：matrixEnabled
 // 地址：0x41b86cbc
 // 组件：libQt5Gui.so.5.3.2

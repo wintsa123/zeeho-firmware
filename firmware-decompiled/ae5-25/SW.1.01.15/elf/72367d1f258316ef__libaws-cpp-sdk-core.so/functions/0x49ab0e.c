@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xa8 处的操作。
+// 功能：设置多证书选择时的 tiebreak 回调
 // 名称：s2n_config_set_cert_tiebreak_callback
 // 地址：0x49ab0e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pm_runtime_set_autosuspend_delay、usb_enable_autosuspend 的调用。
+// 功能：USB hub 驱动探测：读取/校验 hub 描述符、检查层级深度与端口数、分配 hub 结构、设置接口并激活端口。
 // 名称：hub_probe
 // 地址：0xc05be34c
 // 组件：Linux

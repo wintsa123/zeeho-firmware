@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::HttpRequest::GetServiceSpecificParameters、allocator 的调用。
+// 功能：实现 SignRequest：转换、编码或序列化数据；调用 Aws::S3::S3ExpressSigner::SignRequest、Http::HttpRequest::GetServiceSpecificParameters、allocator、std::__cxx11::string::string、Aws::Utils::UUID::RandomUUID，使用字符串 "dedupeId"，并访问全局量 DAT_0034e588，根据条件分支处理。
 // 名称：SignRequest
 // 地址：0x1ca628
 // 组件：libaws-cpp-sdk-s3.so

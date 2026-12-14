@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Config::SsoSessionPropertyAccessFunctions_const、_lambda 的调用。
+// 功能：在 2 项的 sso-session 属性访问函数静态表中按名称查找匹配项，返回地址或空。
 // 名称：FindInStaticArray<Aws::Config::SsoSessionPropertyAccessFunctions,2u>
 // 地址：0x3b2434
 // 组件：libaws-cpp-sdk-core.so

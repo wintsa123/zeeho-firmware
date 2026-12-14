@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 serio_cleanup 的调用。
+// 功能：serio 挂起回调：调用 serio_cleanup 通知驱动清理端口并返回 0。
 // 名称：serio_suspend
 // 地址：0xc05e3524
 // 组件：Linux

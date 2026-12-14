@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 27 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 27 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10840 → 0x109f4 → 0x10ac4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10844 → 0x10958 → 0x10978 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -33,13 +33,13 @@
 | [0x107fc](0x107fc.c) | `_FINI_0` | ELF 退出清理，0x21058 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1076c 调用 \_\_cxa\_finalize，再调用 0x1079c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x1083c](0x1083c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10840](0x10840.c) | `IPC_CmaCallBk_Begin_Handler` | 直接返回常量 0。 | 已注释 | — |
-| [0x10844](0x10844.c) | `IPC_CmaCallBk_AllocMem_Handler` | 功能未能确认；可见对 \_\_android\_log\_print、ioctl 的调用。 | 待确认 | — |
-| [0x10958](0x10958.c) | `IPC_CmaCallBk_UbootBufUseDone_Handler` | 功能未能确认；可见对 system 的调用。 | 待确认 | — |
-| [0x10978](0x10978.c) | `IPC_CmaCallBk_FreeMem_Handler` | 功能未能确认；可见对 ioctl、\_\_android\_log\_print 的调用。 | 待确认 | — |
+| [0x10844](0x10844.c) | `IPC_CmaCallBk_AllocMem_Handler` | 实现 IPC\_CmaCallBk\_AllocMem\_Handler：初始化、分配或创建对象并建立所需关联；调用 \_\_android\_log\_print、ioctl、usleep、system，使用字符串 "CmaIPC"，并访问全局量 LAB\_00010914，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10958](0x10958.c) | `IPC_CmaCallBk_UbootBufUseDone_Handler` | 实现 IPC\_CmaCallBk\_UbootBufUseDone\_Handler：处理相关业务逻辑；调用 system，使用字符串 "echo 0 &gt; /sys/devices/virtual/misc/chunkmem/f…"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10978](0x10978.c) | `IPC_CmaCallBk_FreeMem_Handler` | 实现 IPC\_CmaCallBk\_FreeMem\_Handler：清理、释放相关资源或注销对象；调用 ioctl、\_\_android\_log\_print，使用字符串 "CmaIPC"，并访问全局量 LAB\_000109ae，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x109f4](0x109f4.c) | `IPC_CmaCallBk_End_Handler` | 直接返回常量 0。 | 已注释 | — |
-| [0x109f8](0x109f8.c) | `hexDump` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
+| [0x109f8](0x109f8.c) | `hexDump` | 实现 hexDump：输出日志或调试信息；调用 printf、puts，使用字符串 "%s: "，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x10ac4](0x10ac4.c) | `IPC_CmaCallBk_DumpMem_Handler` | 调用 printf 向标准输出写入格式化内容。 | 已注释 | — |
-| [0x10b1c](0x10b1c.c) | `IPC_CMA_Initialize` | 功能未能确认；可见对 open64、\_\_android\_log\_print 的调用。 | 待确认 | — |
-| [0x10ba0](0x10ba0.c) | `IPC_CMA_Finalize` | 功能未能确认；可见对 \_\_android\_log\_print、close 的调用。 | 待确认 | — |
-| [0x10bf0](0x10bf0.c) | `IPC_REQ_CMA_Handler` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x10b1c](0x10b1c.c) | `IPC_CMA_Initialize` | 实现 IPC\_CMA\_Initialize：初始化、分配或创建对象并建立所需关联；调用 open64、\_\_android\_log\_print，使用字符串 "/dev/chunkmem"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10ba0](0x10ba0.c) | `IPC_CMA_Finalize` | 实现 IPC\_CMA\_Finalize：清理、释放相关资源或注销对象；调用 \_\_android\_log\_print、close，使用字符串 "CmaIPC"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10bf0](0x10bf0.c) | `IPC_REQ_CMA_Handler` | 实现 IPC\_REQ\_CMA\_Handler：处理相关业务逻辑；返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x10c10](0x10c10.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

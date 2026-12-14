@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、strsep 的调用。
+// 功能：实现 tslib_parse_vars：解析输入并执行相应处理流程；调用 strncpy、strsep、strchr、strcasecmp，使用字符串 "\t"，并访问全局量 DAT_000220ac，根据条件分支处理。
 // 名称：tslib_parse_vars
 // 地址：0x10fcc
 // 组件：libts.so.0.7.1

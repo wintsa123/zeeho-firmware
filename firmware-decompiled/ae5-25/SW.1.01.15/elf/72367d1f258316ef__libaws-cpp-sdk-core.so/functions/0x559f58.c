@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 5。
+// 功能：查询 CPU 特性：若未初始化先读取辅助向量，仅特性编号5按全局 HWCAP/HWCAP2 对应位测试是否支持，其余编号返回不支持。
 // 名称：aws_cpu_has_feature
 // 地址：0x559f58
 // 组件：libaws-cpp-sdk-core.so

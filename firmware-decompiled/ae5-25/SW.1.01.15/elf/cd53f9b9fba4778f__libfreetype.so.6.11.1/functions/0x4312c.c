@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_DivFix、SBORROW4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000416ec、FUN_00040fbc、FT_DivFix、FUN_000419f0、SBORROW4，操作全局量 LAB_000431ce、LAB_0004328c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004312c
 // 地址：0x4312c
 // 组件：libfreetype.so.6.11.1

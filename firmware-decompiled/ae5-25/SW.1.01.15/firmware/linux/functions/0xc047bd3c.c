@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 migration_entry_wait、lookup_swap_cache 的调用。
+// 功能：swap 缺页核心：按 PTE 的 swap entry 调 lookup_swap_cache/read_swap_cache_async/swapin_readahead 取页并加锁，建立 anon rmap、设置 PTE，处理 reuse_swap_page 独占优化与 swap 释放，返回 VM_FAULT 结果。
 // 名称：do_swap_page
 // 地址：0xc047bd3c
 // 组件：Linux

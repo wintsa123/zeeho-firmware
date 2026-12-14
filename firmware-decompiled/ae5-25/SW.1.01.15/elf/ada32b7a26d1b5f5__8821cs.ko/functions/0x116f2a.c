@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mpt_to_mgnt_rate、mgn_rate_to_rs 的调用。
+// 功能：实现 mpt_ProQueryCalTxPower：查询、读取或获取所需数据；调用 mpt_to_mgnt_rate、mgn_rate_to_rs、rtw_hal_get_tx_power_index、dump_tx_power_index_inline、hal_mpt_SetTxPower，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mpt_ProQueryCalTxPower
 // 地址：0x116f2a
 // 组件：8821cs.ko

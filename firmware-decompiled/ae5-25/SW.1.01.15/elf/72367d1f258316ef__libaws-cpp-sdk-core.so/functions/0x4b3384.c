@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：不参考对端顺序，按本地 KEM 偏好选择共同支持的算法
 // 名称：FUN_004b3384
 // 地址：0x4b3384
 // 组件：libaws-cpp-sdk-core.so

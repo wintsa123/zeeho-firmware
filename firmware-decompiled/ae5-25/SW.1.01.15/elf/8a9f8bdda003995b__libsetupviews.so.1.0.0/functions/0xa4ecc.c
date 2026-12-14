@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：QList<int>→QSequentialIterableImpl 转换函子：把 QList<int> 数据指针与长度写入迭代器结构以供 Qt 跨线程/属性系统迭代。
 // 名称：convert
 // 地址：0xa4ecc
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mmc_claim_host、mmc_power_up 的调用。
+// 功能：实现 mmc_sdio_runtime_resume：处理相关业务逻辑；调用 __mmc_claim_host、mmc_power_up、mmc_sdio_power_restore、mmc_release_host，读写参数对象字段。
 // 名称：mmc_sdio_runtime_resume
 // 地址：0x17ba0
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hidinput_find_key、input_scancode_to_scalar 的调用。
+// 功能：根据输入 scancode 的编码标志在 HID keymap 中定位对应的 usage 或键记录。
 // 名称：hidinput_locate_usage
 // 地址：0xc060b320
 // 组件：Linux

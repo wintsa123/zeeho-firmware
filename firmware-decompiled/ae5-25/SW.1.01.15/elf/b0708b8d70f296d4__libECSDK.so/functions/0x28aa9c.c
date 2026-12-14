@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *param_2 + 0x10 处的函数指针间接调用。
+// 功能：实现 pubseekoff：处理相关业务逻辑；调用 std::streambuf::pubseekoff，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：pubseekoff
 // 地址：0x28aa9c
 // 组件：libECSDK.so

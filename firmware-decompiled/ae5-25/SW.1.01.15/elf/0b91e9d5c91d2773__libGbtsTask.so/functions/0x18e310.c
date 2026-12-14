@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdSearchClearCodFilter、CsrBtSdSearchInquiryStartFirst 的调用。
+// 功能：实现 CsrBtSdCmSetEventFilterCodCfm：设置、写入或发送数据；调用 CsrBtSdSearchClearCodFilter、CsrBtSdSearchInquiryStartFirst、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "Changing mainInst->processState state from %d…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtSdCmSetEventFilterCodCfm
 // 地址：0x18e310
 // 组件：libGbtsTask.so

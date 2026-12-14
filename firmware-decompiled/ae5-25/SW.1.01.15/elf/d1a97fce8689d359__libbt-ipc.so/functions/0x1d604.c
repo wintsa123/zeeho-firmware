@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BTAddr_t_to_str、snprintf 的调用。
+// 功能：实现 BTRfcommMgr_connect：初始化、分配或创建对象并建立所需关联；调用 BTAddr_t_to_str、snprintf、is_log_enable、get_log_level、__android_log_print，使用字符串 "%s%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02…"，根据条件分支处理。
 // 名称：BTRfcommMgr_connect
 // 地址：0x1d604
 // 组件：libbt-ipc.so

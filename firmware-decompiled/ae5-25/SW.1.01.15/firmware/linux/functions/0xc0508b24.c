@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：ahash setkey：校验密钥地址对齐，必要时分配对齐缓冲拷贝密钥后调用底层 setkey，完成后清零并释放。
 // 名称：crypto_ahash_setkey
 // 地址：0xc0508b24
 // 组件：Linux

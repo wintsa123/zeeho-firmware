@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_app_setting_callback、register_app_callback 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 register_app_setting_callback、register_app_callback、register_audio_a2dp_callback、register_audio_ring_callback、__stack_chk_fail，根据条件分支处理。
 // 名称：FUN_0003d614
 // 地址：0x3d614
 // 组件：gocsdk

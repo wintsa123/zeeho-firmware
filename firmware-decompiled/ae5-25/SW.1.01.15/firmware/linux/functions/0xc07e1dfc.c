@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dma_contiguous_reserve_area 的调用。
+// 功能：为 chunkmem 保留 CMA 连续内存区：打印请求地址/长度/上限，调用 dma_contiguous_reserve_area 申请，成功则把返回基址记入全局变量，失败打印错误。
 // 名称：chunkmem_reserve_cma
 // 地址：0xc07e1dfc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flush_cache_range、walk_page_range 的调用。
+// 功能：MADV_FREE 的区间实现：构造 mm_walk（设置 madvise_free_pte_range 等页表回调并带 vma/tlb 参数），调用 walk_page_range 遍历指定 VMA 范围，处理 TLB batch 与 mm 计数，返回错误码。
 // 名称：madvise_free_page_range
 // 地址：0xc0484ac0
 // 组件：Linux

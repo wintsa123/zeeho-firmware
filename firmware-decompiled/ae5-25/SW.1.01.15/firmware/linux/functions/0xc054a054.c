@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的设置路径（fb_set_suspend），调用 fb_notifier_call_chain。
+// 功能：设置 framebuffer 挂起状态：resume(param_2==0) 时清除 info+0x23c 的挂起标志并发送 notifier 事件 3；suspend 时先发送事件 2，再把 info+0x23c 置 1。
 // 名称：fb_set_suspend
 // 地址：0xc054a054
 // 组件：Linux

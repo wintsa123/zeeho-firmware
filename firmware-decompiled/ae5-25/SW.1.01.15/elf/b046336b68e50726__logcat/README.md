@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 64 · 未确认 9 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 64 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/logcat`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x118cc](functions/0x118cc.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x118fc](functions/0x118fc.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11920](functions/0x11920.c) 直接返回，伪代码中未见其他操作。
+- [0x10fa4](functions/0x10fa4.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 android\_log\_format\_new、strcmp、logprint\_run\_tests、FUN\_000119b8、getopt，使用字符串 "--test"，并访问全局量 DAT\_000230ec，按多分支选择处理路径。
+- [0x1198c](functions/0x1198c.c) 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_000119b2，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x10d44](functions/0x10d44.c) → [0x118fc](functions/0x118fc.c) · [0x10fa4](functions/0x10fa4.c) → [0x119b8](functions/0x119b8.c) · [0x10fa4](functions/0x10fa4.c) → [0x119fc](functions/0x119fc.c) · [0x10fa4](functions/0x10fa4.c) → [0x1198c](functions/0x1198c.c) · [0x10fa4](functions/0x10fa4.c) → [0x11c78](functions/0x11c78.c)
+[0x10fa4](functions/0x10fa4.c) → [0x119b8](functions/0x119b8.c) · [0x10fa4](functions/0x10fa4.c) → [0x119fc](functions/0x119fc.c) · [0x10fa4](functions/0x10fa4.c) → [0x1198c](functions/0x1198c.c) · [0x10fa4](functions/0x10fa4.c) → [0x11c78](functions/0x11c78.c) · [0x10fa4](functions/0x10fa4.c) → [0x11a94](functions/0x11a94.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

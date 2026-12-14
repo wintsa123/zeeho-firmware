@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNodeListGetString、xmlHashLookup 的调用。
+// 功能：实现 xmlRemoveRef：清理、释放相关资源或注销对象；调用 xmlNodeListGetString、xmlHashLookup、xmlListWalk、xmlListEmpty、xmlHashUpdateEntry，操作全局量 LAB_0004c760_1、LAB_0004c720_1，根据条件分支处理，读写参数对象字段。
 // 名称：xmlRemoveRef
 // 地址：0x4e3f8
 // 组件：libxml2.so.2.7.8

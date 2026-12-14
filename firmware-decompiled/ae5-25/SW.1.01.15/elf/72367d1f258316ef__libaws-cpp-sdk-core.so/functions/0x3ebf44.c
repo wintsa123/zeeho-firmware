@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：JsonView 区间整体重定位分派：根据元素类型是否可平凡重定位选择 _S_relocate 路径，返回搬移后的目标末尾。
 // 名称：__relocate_a<Aws::Crt::JsonView*,Aws::Crt::JsonView*,Aws::Crt::StlAllocator<Aws::Crt::JsonView>>
 // 地址：0x3ebf44
 // 组件：libaws-cpp-sdk-core.so

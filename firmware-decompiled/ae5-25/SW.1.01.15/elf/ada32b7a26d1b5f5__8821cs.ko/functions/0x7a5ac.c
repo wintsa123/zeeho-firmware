@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dbg_rtw_skb_copy 的调用。
+// 功能：实现 rtw_os_recvframe_duplicate_skb：处理相关业务逻辑；调用 printk、dbg_rtw_skb_copy，使用字符串 "%s%sRTW: %s [WARN] skb == NULL, drop frag fra…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_os_recvframe_duplicate_skb
 // 地址：0x7a5ac
 // 组件：8821cs.ko

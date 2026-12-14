@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 0x34 处的函数指针间接调用。
+// 功能：实现 heightForWidth：处理相关业务逻辑；调用 QStackedLayout::heightForWidth，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：heightForWidth
 // 地址：0x4187fa54
 // 组件：libQt5Widgets.so.5.3.2

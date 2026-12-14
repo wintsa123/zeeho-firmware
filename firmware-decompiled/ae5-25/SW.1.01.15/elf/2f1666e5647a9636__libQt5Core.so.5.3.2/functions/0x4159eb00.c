@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaEnum::scope、QByteArray::QByteArray 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaEnum::scope、QByteArray::QByteArray、QMetaEnum::name、FUN_4159f31c、FUN_414d7bbc，使用字符串 "::"，返回处理结果。
 // 名称：FUN_4159eb00
 // 地址：0x4159eb00
 // 组件：libQt5Core.so.5.3.2

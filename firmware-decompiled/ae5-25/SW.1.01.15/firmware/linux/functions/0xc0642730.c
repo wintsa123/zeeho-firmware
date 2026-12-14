@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_insert_color 的调用。
+// 功能：把 htb 类插入按类 ID 排序的红黑树（param_3 选择三棵 RB 树之一）：从树根沿节点比较类 ID 决定左右分支，设置节点父指针、左右子为空后链入父节点并调用 rb_insert_color 重新着色平衡。
 // 名称：htb_add_to_id_tree
 // 地址：0xc0642730
 // 组件：Linux

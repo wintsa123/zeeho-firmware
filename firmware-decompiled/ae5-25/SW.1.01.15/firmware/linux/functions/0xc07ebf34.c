@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_register、register_blkdev 的调用。
+// 功能：初始化 zram 压缩内存块设备：注册 zram 类和块设备号，按 num_devices 数量循环加锁调用 zram_add 创建 zram 设备，失败时销毁已建设备。
 // 名称：zram_init
 // 地址：0xc07ebf34
 // 组件：Linux

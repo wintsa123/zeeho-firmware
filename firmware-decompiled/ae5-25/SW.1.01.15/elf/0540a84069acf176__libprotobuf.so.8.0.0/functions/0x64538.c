@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_construct、strings::SubstituteAndAppend 的调用。
+// 功能：实现 DebugString：输出日志或调试信息；调用 google::protobuf::MethodDescriptor::DebugString、std::__cxx11::string::_M_construct、strings::SubstituteAndAppend、$1、FUN_0006439c，使用字符串 "$0rpc $1(.$2) returns (.$3)"，根据条件分支处理，读写参数对象字段。
 // 名称：DebugString
 // 地址：0x64538
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：重建模块对话框：复用/新建 ComDialog(this+0xc) 并更新消息按钮，创建并启动超时定时器连接 dialogTimeSlot。
 // 名称：reinitializesModuledialog
 // 地址：0x41e99030
 // 组件：libcomviews.so.1.0.0

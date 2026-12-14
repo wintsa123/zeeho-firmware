@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::indexOf、QString::remove 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00029e70、FUN_00029c28、FUN_00021d28、FUN_00021dbe、FUN_00029e32，使用字符串 "The XML entity "%1" expands to a string that …"，并访问全局量 LAB_00023ef0，根据条件分支处理。
 // 名称：FUN_00023b10
 // 地址：0x23b10
 // 组件：libQt5Xml.so.5.3.2

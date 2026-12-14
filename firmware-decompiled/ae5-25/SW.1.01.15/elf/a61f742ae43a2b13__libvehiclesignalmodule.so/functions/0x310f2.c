@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::compare 的调用。
+// 功能：按 std::less<string> 向 std::_Rb_tree<string,pair<string,string>> 插入唯一键值对：分配并拷贝节点，比较定位，冲突则释放新节点，成功则插入重平衡并返回插入结果。
 // 名称：_M_emplace_unique<std::pair<std::__cxx11::string,std::__cxx11::string>>
 // 地址：0x310f2
 // 组件：libvehiclesignalmodule.so

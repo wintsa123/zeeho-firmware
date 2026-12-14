@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::QImage、qt_imageForBrush 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、QImage::QImage、qt_imageForBrush、FUN_41b82b14、QImage::~QImage，操作全局量 LAB_41b82f30、LAB_41b82f74，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_41b82edc
 // 地址：0x41b82edc
 // 组件：libQt5Gui.so.5.3.2

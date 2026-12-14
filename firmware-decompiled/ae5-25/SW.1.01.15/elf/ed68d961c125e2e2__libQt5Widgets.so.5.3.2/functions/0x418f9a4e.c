@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QApplication::globalStrut 的调用。
+// 功能：实现 sizeHint：检查条件或比较数据并返回判断结果；调用 QTabBar::sizeHint、FUN_418f7a80、FUN_418fa8f6、FUN_418fa91c、QApplication::globalStrut，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：sizeHint
 // 地址：0x418f9a4e
 // 组件：libQt5Widgets.so.5.3.2

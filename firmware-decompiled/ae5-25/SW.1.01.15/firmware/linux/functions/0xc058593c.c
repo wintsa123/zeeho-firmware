@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_device_probe 的调用。
+// 功能：禁止新的设备探测：设置全局 probing 阻塞标志并等待当前探测结束。
 // 名称：device_block_probing
 // 地址：0xc058593c
 // 组件：Linux

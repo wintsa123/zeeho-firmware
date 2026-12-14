@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QLocale::QLocale、QCollatorPrivate::cleanup 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QLocale::QLocale、QCollatorPrivate::cleanup，读写参数对象字段，返回处理结果。
 // 名称：FUN_414e57bc
 // 地址：0x414e57bc
 // 组件：libQt5Core.so.5.3.2

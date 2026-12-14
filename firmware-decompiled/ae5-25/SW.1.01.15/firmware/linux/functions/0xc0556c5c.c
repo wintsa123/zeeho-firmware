@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的变更路径（tty_change_softcar），调用 down_write、up_write。
+// 功能：切换 tty 软载波（CLOCAL，termios+0x78 的 0x800 位）：持 termios 写锁修改 c_cflag 并调用驱动 set_termios 回调，验证驱动接受该设置否则返回 -EINVAL
 // 名称：tty_change_softcar
 // 地址：0xc0556c5c
 // 组件：Linux

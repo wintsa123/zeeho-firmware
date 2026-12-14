@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::__advance 对 string::iterator 的随机访问版：调用迭代器 operator+= 前进 param_2 位。
 // 名称：__advance<__gnu_cxx::__normal_iterator<char*,std::__cxx11::string>,int>
 // 地址：0xc9294
 // 组件：libtesting-resources.so

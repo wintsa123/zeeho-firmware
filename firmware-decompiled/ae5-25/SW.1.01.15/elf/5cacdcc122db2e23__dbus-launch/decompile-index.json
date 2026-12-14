@@ -9,7 +9,7 @@
     "external": 43,
     "entries": 101,
     "functions": 58,
-    "unconfirmed": 8,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -450,9 +450,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d34.c",
-      "sha256": "4a365ffd2d1e1892d4a5e8c0b59e145b1bd9228ecc534f5f2e221d285fa62081",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9e4962ee17bcb4429cfa2c1254d7e7078b8cc4c4e1df6c14faa539f75ed7a4c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、fwrite、exit、printf、nCopyright；使用字符串 \"--help\"；并访问全局量 LAB_0001179a"
     },
     {
       "address": "0x1197c",
@@ -516,9 +517,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a58.c",
-      "sha256": "7c07182487ba2471a8c41a23fb691328a93d4ea3f338c1562653da0e4c45f01b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9da2769d2c45212dae6a7565b2637e48e2115f428e21bda38efa7976f12b1939",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 waitpid、__errno_location；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x11a7c",
@@ -526,9 +528,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a7c.c",
-      "sha256": "c58d2dbed8ccdc8c1f9a83f1c1d1a12a2706fa550338e313d2abfe49f23abbcc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9fe95d885cf5005f7925e42642af9df3da5ff131ee05b81858744b8ce3941a34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、read、__errno_location；操作全局量 LAB_00011ab8；根据条件分支处理"
     },
     {
       "address": "0x11ad0",
@@ -536,9 +539,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ad0.c",
-      "sha256": "345a68644fe6a5cbe35e789dc993c143cc98b592977fa1e458b00500ba2136a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d81a76abf957aea75cfba66327f86eae954c0fff2fc646ec8f8238de5e0a1829",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 write、__errno_location、strerror、fprintf、exit；使用字符串 \"Failed to write data to pipe! %s \"；根据条件分支处理"
     },
     {
       "address": "0x11b50",
@@ -546,9 +550,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b50.c",
-      "sha256": "8927ae77c3a193feda566527b420b311a97469fc1ed56bb2ef89328469308614",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05d5084cbb2960656d11d0c2f646c273d0fe5d38287accc9604e2ff17221279a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、malloc、memcpy；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x11b74",
@@ -556,9 +561,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b74.c",
-      "sha256": "a711795c602d83eefab16fe2042f06ba153f0731bae213d2e3a7c5eab258b21b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa603f6227b7e53431586b64aa9f7412172d731adaf7e37eb9789fe9cc6c9266",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、fprintf、exit、FUN_00011b50；使用字符串 \"machine ID \\'%s\\' looks like it\\'s the wrong …\"；并访问全局量 DAT_000230d8"
     },
     {
       "address": "0x11bb0",
@@ -566,9 +572,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11bb0.c",
-      "sha256": "251c5335bf60f529ad98e1612300ca136a3c3a0cceaa84e0ea9358882b63ad21",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0d06d9fbb42759af51a9bdf3617b083607a19c43bd4a6270fd4704eb4f0468bf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 close、kill、sleep、exit；操作全局量 DAT_000230c4；根据条件分支处理"
     },
     {
       "address": "0x11bf4",
@@ -576,9 +583,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11bf4.c",
-      "sha256": "b6036dcda9133df44c735f1f1b534a647220f64d840d5cf1cac4b3a02d862749",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3a152947b33d5a2417ab20175cfea88ef2de497bba921eea8077830ba0ca936",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11c38",

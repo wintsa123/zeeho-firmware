@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 log1pf32x：输出日志或调试信息；调用 coprocessor_movefromRt、FUN_41f26da0，根据条件分支处理，返回处理结果。
 // 名称：log1pf32x
 // 地址：0x41f32498
 // 组件：libm-2.30.so

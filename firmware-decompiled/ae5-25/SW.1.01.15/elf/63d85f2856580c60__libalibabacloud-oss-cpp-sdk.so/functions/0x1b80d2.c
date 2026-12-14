@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_001b803c、snprintf、allocator、std::__cxx11::string::string，使用字符串 "Line %d, Column %d"，返回处理结果。
 // 名称：FUN_001b80d2
 // 地址：0x1b80d2
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BN_with_flags：处理相关业务逻辑；读写参数对象字段，使用常量 0xfffffffe。
 // 名称：BN_with_flags
 // 地址：0x90a04
 // 组件：libcrypto.so.1.1

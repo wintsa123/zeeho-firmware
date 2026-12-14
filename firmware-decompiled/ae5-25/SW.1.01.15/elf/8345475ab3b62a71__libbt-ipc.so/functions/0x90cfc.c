@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcVad_set_mode_core 的调用。
+// 功能：设置 VAD 检测模式并校验实例魔数。
 // 名称：WebRtcVad_set_mode
 // 地址：0x90cfc
 // 组件：libbt-ipc.so

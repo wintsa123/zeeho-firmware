@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的释放路径（scsi_mq_free_sgtables），调用 sg_free_table_chained。
+// 功能：释放 SCSI 命令的 scatter-gather 表（普通与保护信息）。
 // 名称：scsi_mq_free_sgtables
 // 地址：0xc0599494
 // 组件：Linux

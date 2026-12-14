@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QChar::toUpper 的调用。
+// 功能：实现 codeToScript：处理相关业务逻辑；调用 QLocalePrivate::codeToScript、FUN_414fcef2、QChar::toUpper、FUN_414fceea，使用字符串 "ZzzzArabCyrlDsrtGuruHansHantLatnMongTfngArmnB…"，根据条件分支处理，包含循环遍历。
 // 名称：codeToScript
 // 地址：0x414fd080
 // 组件：libQt5Core.so.5.3.2

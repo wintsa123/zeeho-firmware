@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、getpid 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000303a8、FUN_000351f8、FUN_00030e24、strdup、getpid，使用字符串 "loop/backing_file"，并访问全局量 DAT_0004f8a4，根据条件分支处理。
 // 名称：FUN_00030f50
 // 地址：0x30f50
 // 组件：libblkid.so.1.1.0

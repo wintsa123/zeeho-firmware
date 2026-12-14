@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 access、fopen 的调用。
+// 功能：从 NVM 文件读取 0x290 字节数据库块并用 CRC16-CCITT-FALSE 校验其完整性。
 // 名称：FUN_000321c4
 // 地址：0x321c4
 // 组件：libbt-ipc.so

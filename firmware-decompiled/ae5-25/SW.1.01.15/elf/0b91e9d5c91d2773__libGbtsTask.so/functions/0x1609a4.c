@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 ObexUtilCliAuthenticateResponse：处理相关业务逻辑；调用 CsrPmemFree、FUN_001608a8、__stack_chk_fail，操作全局量 LAB_001609fe、LAB_00160a4c，根据条件分支处理，读写参数对象字段。
 // 名称：ObexUtilCliAuthenticateResponse
 // 地址：0x1609a4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、builtin_strncpy 的调用。
+// 功能：实现 inet_neta：处理相关业务逻辑；调用 sprintf、builtin_strncpy、coprocessor_movefromRt，使用字符串 "%u"，并访问全局量 LAB_000163c0，根据条件分支处理。
 // 名称：inet_neta
 // 地址：0x16358
 // 组件：libresolv-2.30.so

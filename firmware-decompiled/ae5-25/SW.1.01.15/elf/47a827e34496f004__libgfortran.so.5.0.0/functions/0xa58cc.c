@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 log10f、SUB84 的调用。
+// 功能：实现 _gfortran_f2c_specific__log10_r4：输出日志或调试信息；调用 log10f，返回处理结果。
 // 名称：_gfortran_f2c_specific__log10_r4
 // 地址：0xa58cc
 // 组件：libgfortran.so.5.0.0

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 146 · 未确认 89 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 146 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/rootfs/lib/libnss_files-2.30.so`
 
@@ -16,13 +16,13 @@
 
 共享库。以下功能依据静态注释推断。
 
-- [0x11a70](functions/0x11a70.c) 直接返回，伪代码中未见其他操作。
-- [0x11a9c](functions/0x11a9c.c) 直接返回，伪代码中未见其他操作。
-- [0x11b10](functions/0x11b10.c) 直接返回，伪代码中未见其他操作。
+- [0x11b14](functions/0x11b14.c) 内部函数：作为内部辅助例程执行数据处理；调用 rewind、fopen、coprocessor\_movefromRt，使用字符串 "/etc/protocols"，根据条件分支处理，读写参数对象字段。
+- [0x11b60](functions/0x11b60.c) 实现 \_nss\_files\_parse\_protoent：解析输入并执行相应处理流程；调用 strlen、strpbrk、\_\_ctype\_b\_loc、strtoul，使用字符串 "# "，并访问全局量 LAB\_00011baa，根据条件分支处理。
+- [0x11ce0](functions/0x11ce0.c) 内部函数：作为内部辅助例程执行数据处理；调用 \_\_libc\_readline\_unlocked、coprocessor\_movefromRt、\_\_ctype\_b\_loc、\_nss\_files\_parse\_protoent、\_\_fseeko64，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x11804](functions/0x11804.c) → [0x11a4c](functions/0x11a4c.c) · [0x11ad0](functions/0x11ad0.c) → [0x11a70](functions/0x11a70.c) · [0x11ce0](functions/0x11ce0.c) → [0x11b60](functions/0x11b60.c) · [0x11db8](functions/0x11db8.c) → [0x11b14](functions/0x11b14.c) · [0x11e50](functions/0x11e50.c) → [0x11b14](functions/0x11b14.c)
+[0x11ce0](functions/0x11ce0.c) → [0x11b60](functions/0x11b60.c) · [0x11804](functions/0x11804.c) → [0x11a4c](functions/0x11a4c.c) · [0x11ad0](functions/0x11ad0.c) → [0x11a70](functions/0x11a70.c) · [0x11db8](functions/0x11db8.c) → [0x11b14](functions/0x11b14.c) · [0x11e50](functions/0x11e50.c) → [0x11b14](functions/0x11b14.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

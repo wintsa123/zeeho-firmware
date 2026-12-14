@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupPassWord::exit、SetupPassWord::deleteView 的调用。
+// 功能：SetupPassWord 信号分发器：case0 exit、case1 deleteView、case2 inputCorrect、case3 inputErorr、case4 checkFinished(QSharedPointer<SetupItem>,bool)、case5 exitPassword、case6 inputFinished(int)；case10 清理各方法连接记录。
 // 名称：FUN_000a69d0
 // 地址：0xa69d0
 // 组件：libsetupviews.so.1.0.0

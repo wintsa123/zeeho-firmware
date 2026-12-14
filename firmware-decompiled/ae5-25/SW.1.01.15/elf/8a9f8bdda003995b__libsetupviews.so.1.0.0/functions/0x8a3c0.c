@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、QWidget::show 的调用。
+// 功能：SetupUsbTest::refreshMode：根据模式标志 this[0x24] 切换两组控件的显示/隐藏，并设置 UPHY 按钮的禁用状态。
 // 名称：refreshMode
 // 地址：0x8a3c0
 // 组件：libsetupviews.so.1.0.0

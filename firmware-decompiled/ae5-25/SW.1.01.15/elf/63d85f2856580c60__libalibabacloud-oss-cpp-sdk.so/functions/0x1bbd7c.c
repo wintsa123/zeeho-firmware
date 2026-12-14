@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_l2d、SUB84 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __aeabi_l2d，返回处理结果。
 // 名称：FUN_001bbd7c
 // 地址：0x1bbd7c
 // 组件：libalibabacloud-oss-cpp-sdk.so

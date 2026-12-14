@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：配件 SET_STRING 控制请求完成回调：成功时按 string id 选择对应字符串缓冲区，复制主机下发内容并更新长度，必要时唤醒等待者；失败打印错误。
 // 名称：acc_complete_set_string
 // 地址：0xc05db228
 // 组件：Linux

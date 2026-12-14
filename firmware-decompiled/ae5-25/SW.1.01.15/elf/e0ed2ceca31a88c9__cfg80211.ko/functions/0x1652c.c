@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__local_bh_enable_ip 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 warn_slowpath_null、__local_bh_enable_ip、FUN_000164dc、call_rcu_sched、__kmalloc，使用字符串 "net/wireless/scan.c"，并访问全局量 LAB_00016932，根据条件分支处理。
 // 名称：FUN_0001652c
 // 地址：0x1652c
 // 组件：cfg80211.ko

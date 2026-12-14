@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：检查地址是否配置在设备上并匹配 flag 掩码：遍历设备地址链表比较地址与 flags。
 // 名称：ipv6_chk_addr_and_flags
 // 地址：0xc069cdf0
 // 组件：Linux

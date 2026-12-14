@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 early_print、dump_machine_table 的调用。
+// 功能：解析机器类型与 ATAGS/DTB 启动信息(setup_machine_tags)：按 machine_nr(param_2) 在机器描述表 DAT_c07f4890 中查找，未找到则 early_print 错误并 dump_machine_table；找到后根据 param_1(DTB 物理地址)或 machine_desc 中的 ATAGS 物理地址换算虚拟地址，检查 ATAGS 首字魔数 0x54410001，否则打印 "Warning: Neither atags nor dtb found" 并使用默认 tags；调用 machine_desc 的早期解析钩子(+0x38)；若 memblock 已有内存则遍历 ATAGS 删除重复 memory tag(0x54410002)；再遍历各 tag 调用标签处理表 DAT_c07f48f8 中对应回调(未知 tag 打印)；最后把默认命令行 "root=/dev/blockrom8 init=/init" strlcpy 到 saved_command_line(DAT_c07f5010)。
 // 名称：setup_machine_tags
 // 地址：0xc07dfd7e
 // 组件：Linux

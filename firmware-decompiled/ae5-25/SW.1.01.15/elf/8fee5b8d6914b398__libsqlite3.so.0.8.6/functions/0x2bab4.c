@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 puVar1 偏移 2 处的操作。
+// 功能：实现 sqlite3_aggregate_context：处理相关业务逻辑；调用 FUN_00026e98、FUN_0002ba58、memset，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：sqlite3_aggregate_context
 // 地址：0x2bab4
 // 组件：libsqlite3.so.0.8.6

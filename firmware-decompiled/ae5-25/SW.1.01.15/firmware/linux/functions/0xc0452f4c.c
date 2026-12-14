@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 symbol_put_addr_part_0、try_module_get 的调用。
+// 功能：查询模块依赖链是否已引用目标模块，否则 try_module_get 并分配 link 节点将依赖双向挂入两个模块。
 // 名称：ref_module
 // 地址：0xc0452f4c
 // 组件：Linux

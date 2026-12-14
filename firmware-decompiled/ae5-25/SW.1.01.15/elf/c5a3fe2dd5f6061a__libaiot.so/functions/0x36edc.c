@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 aiot_state_set_logcb：设置、写入或发送数据；返回处理结果。
 // 名称：aiot_state_set_logcb
 // 地址：0x36edc
 // 组件：libaiot.so

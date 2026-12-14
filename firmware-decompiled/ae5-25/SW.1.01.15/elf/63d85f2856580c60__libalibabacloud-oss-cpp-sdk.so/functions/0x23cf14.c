@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_pointer、_M_clone 的调用。
+// 功能：实现 _M_manager：处理相关业务逻辑；调用 _Any_data::_M_access<std::type_info_const*>、std::__detail::_CharMatcher<std::__cxx11::regex_traits<char>,false,false>*>、_M_get_pointer、_M_clone、_M_destroy，按多分支选择处理路径，返回处理结果。
 // 名称：_M_manager
 // 地址：0x23cf14
 // 组件：libalibabacloud-oss-cpp-sdk.so

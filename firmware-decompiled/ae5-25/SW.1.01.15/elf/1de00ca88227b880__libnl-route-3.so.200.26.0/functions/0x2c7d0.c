@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_u32_add_key 的调用。
+// 功能：实现 rtnl_u32_add_key_in6_addr：设置、写入或发送数据；调用 rtnl_u32_add_key，操作全局量 LAB_0002c80c，根据条件分支处理，包含循环遍历。
 // 名称：rtnl_u32_add_key_in6_addr
 // 地址：0x2c7d0
 // 组件：libnl-route-3.so.200.26.0

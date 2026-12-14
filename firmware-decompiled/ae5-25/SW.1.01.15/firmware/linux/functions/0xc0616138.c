@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、hidg_bind_config 的调用。
+// 功能：绑定 HID gadget function：调用 hidg_bind_config 把 HID function 挂到配置并返回 0。
 // 名称：hid_function_bind_config
 // 地址：0xc0616138
 // 组件：Linux

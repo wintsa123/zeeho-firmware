@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_is_map_memory 的调用。
+// 功能：判断物理页帧号是否有效：pfn 需在 0..0xfffff 且对应物理地址已由 memblock 标记为映射内存
 // 名称：pfn_valid
 // 地址：0xc0412d10
 // 组件：Linux

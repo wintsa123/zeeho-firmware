@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_packet_get_side_data、SBORROW4 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_packet_get_side_data、FUN_0010fc38、FUN_00112020、SBORROW4、FUN_00110b98，使用字符串 "no frame! "，并访问全局量 LAB_001122f8，根据条件分支处理。
 // 名称：FUN_00112164
 // 地址：0x112164
 // 组件：libavcodec.so.56.13.100

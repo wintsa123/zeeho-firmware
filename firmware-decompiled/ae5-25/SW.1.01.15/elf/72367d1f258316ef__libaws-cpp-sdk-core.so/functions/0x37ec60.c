@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::IsRetryableHttpResponseCode、AWSError 的调用。
+// 功能：CoreErrorsMapper 的 GetErrorForHttpResponseCode 实现：按 HTTP 响应码在核心错误映射表中查找错误码并返回映射结果。
 // 名称：GetErrorForHttpResponseCode
 // 地址：0x37ec60
 // 组件：libaws-cpp-sdk-core.so

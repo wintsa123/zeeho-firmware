@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_halrf_tssi_get_targetpower_8733b 的调用。
+// 功能：实现 halrf_get_online_tssi_de_8733b：查询、读取或获取所需数据；调用 printk、_halrf_tssi_get_targetpower_8733b、phydm_get_tssi_trim_de、odm_get_bb_reg，使用字符串 "%s%sRTW: [RF] [RF][TSSI] ======>%s "，并访问全局量 LAB_00105104，根据条件分支处理。
 // 名称：halrf_get_online_tssi_de_8733b
 // 地址：0x105088
 // 组件：8733bs.ko

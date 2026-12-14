@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 _ITM_cxa_end_catch：处理相关业务逻辑；调用 coprocessor_movefromRt、__cxa_end_catch，读写参数对象字段。
 // 名称：_ITM_cxa_end_catch
 // 地址：0x16180
 // 组件：libitm.so.1.0.0

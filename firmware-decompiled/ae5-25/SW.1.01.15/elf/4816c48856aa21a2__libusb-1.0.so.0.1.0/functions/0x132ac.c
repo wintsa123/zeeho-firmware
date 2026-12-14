@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 libusb_get_port_numbers：查询、读取或获取所需数据；调用 FUN_00013230、memmove，使用字符串 "libusb_get_port_numbers"，根据条件分支处理，包含循环遍历。
 // 名称：libusb_get_port_numbers
 // 地址：0x132ac
 // 组件：libusb-1.0.so.0.1.0

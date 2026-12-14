@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tuple 的调用。
+// 功能：复制 SubmitToThread 的 tuple 包装对象到目标（拷贝/移动 tuple）。
 // 名称：FUN_003a1b2e
 // 地址：0x3a1b2e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_Resample48khzTo8khz、WebRtcVad_CalcVad8khz 的调用。
+// 功能：将 48 kHz 输入分块重采样到 8 kHz 后执行 VAD 判决。
 // 名称：WebRtcVad_CalcVad48khz
 // 地址：0x91788
 // 组件：libbt-ipc.so

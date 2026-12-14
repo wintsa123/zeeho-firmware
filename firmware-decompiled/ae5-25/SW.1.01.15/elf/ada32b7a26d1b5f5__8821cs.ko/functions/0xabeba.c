@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 hal_btcoex_GetAMPDUSize：检查条件或比较数据并返回判断结果；返回处理结果。
 // 名称：hal_btcoex_GetAMPDUSize
 // 地址：0xabeba
 // 组件：8821cs.ko

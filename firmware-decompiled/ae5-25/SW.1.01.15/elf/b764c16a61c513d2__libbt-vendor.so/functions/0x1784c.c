@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 7。
+// 功能：实现 userial_to_tcio_baud：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x1002、0x100f、0x100d，返回处理结果。
 // 名称：userial_to_tcio_baud
 // 地址：0x1784c
 // 组件：libbt-vendor.so

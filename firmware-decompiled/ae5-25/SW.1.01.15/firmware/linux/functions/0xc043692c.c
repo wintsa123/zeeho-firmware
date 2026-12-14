@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、CARRY4 的调用。
+// 功能：__calc_delta 权重比例计算：先以 weight*2^32/NICE_0_LOAD 得到比例，再与 delta 相乘并取高 32 位，得到按权重折算的 CFS 虚拟时间增量。
 // 名称：__calc_delta
 // 地址：0xc043692c
 // 组件：Linux

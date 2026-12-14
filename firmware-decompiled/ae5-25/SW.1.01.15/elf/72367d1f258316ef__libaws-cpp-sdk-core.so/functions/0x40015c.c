@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_tls_ctx_options_set_tls_cipher_preference 的调用。
+// 功能：设置 TLS 密码套件偏好：断言选项已初始化，调用 aws_tls_ctx_options_set_tls_cipher_preference。
 // 名称：SetTlsCipherPreference
 // 地址：0x40015c
 // 组件：libaws-cpp-sdk-core.so

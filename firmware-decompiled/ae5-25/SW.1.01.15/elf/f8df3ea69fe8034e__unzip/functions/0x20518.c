@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、sprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 calloc、FUN_00018c68、sprintf、found、free，使用字符串 "error: expected central file header signatur…"，并访问全局量 DAT_0004186c，按多分支选择处理路径。
 // 名称：FUN_00020518
 // 地址：0x20518
 // 组件：unzip

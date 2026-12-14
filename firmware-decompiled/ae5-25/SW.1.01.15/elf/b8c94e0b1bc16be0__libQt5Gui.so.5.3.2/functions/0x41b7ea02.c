@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b7defe。
+// 功能：实现 brushChanged：处理相关业务逻辑；调用 QRasterPaintEngine::brushChanged、FUN_41b7defe，读写参数对象字段，返回处理结果。
 // 名称：brushChanged
 // 地址：0x41b7ea02
 // 组件：libQt5Gui.so.5.3.2

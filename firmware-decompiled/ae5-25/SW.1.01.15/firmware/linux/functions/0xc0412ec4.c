@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_flush_kern_dcache_area 的调用。
+// 功能：刷新单页 D-cache：计算页对应内核虚拟地址与长度（高阶页取 page 私有字段），执行 v7_flush_kern_dcache_area
 // 名称：__flush_dcache_page
 // 地址：0xc0412ec4
 // 组件：Linux

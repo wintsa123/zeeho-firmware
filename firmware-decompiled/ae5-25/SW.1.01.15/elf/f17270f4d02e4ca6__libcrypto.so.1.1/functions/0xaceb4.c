@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、BN_security_bits 的调用。
+// 功能：实现 DH_security_bits：处理相关业务逻辑；调用 BN_num_bits、BN_security_bits，根据条件分支处理，读写参数对象字段。
 // 名称：DH_security_bits
 // 地址：0xaceb4
 // 组件：libcrypto.so.1.1

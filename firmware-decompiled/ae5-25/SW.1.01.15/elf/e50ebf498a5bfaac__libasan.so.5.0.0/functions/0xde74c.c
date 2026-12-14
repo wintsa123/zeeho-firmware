@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 __sanitizer_acquire_crash_state：查询、读取或获取所需数据；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，操作全局量 DAT_00187974，包含循环遍历，返回处理结果。
 // 名称：__sanitizer_acquire_crash_state
 // 地址：0xde74c
 // 组件：libasan.so.5.0.0

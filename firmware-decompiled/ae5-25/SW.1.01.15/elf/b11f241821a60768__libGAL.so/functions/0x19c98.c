@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00055500 的操作。
+// 功能：实现 gcoDUMP_SetDumpFlag：输出日志或调试信息；操作全局量 DAT_00055500、DAT_000554fc，返回处理结果。
 // 名称：gcoDUMP_SetDumpFlag
 // 地址：0x19c98
 // 组件：libGAL.so

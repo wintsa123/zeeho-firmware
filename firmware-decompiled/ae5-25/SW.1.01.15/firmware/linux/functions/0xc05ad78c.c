@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x280 处的函数指针间接调用。
+// 功能：Micron NAND 读重试配置：按重试模式选择对应寄存器值并写回芯片，返回执行结果。
 // 名称：nand_setup_read_retry_micron
 // 地址：0xc05ad78c
 // 组件：Linux

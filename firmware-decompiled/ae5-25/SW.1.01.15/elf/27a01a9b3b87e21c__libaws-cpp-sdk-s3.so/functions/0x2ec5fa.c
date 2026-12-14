@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Vector_impl_data、_M_copy_data 的调用。
+// 功能：实现 _M_swap_data：复制、移动或整理数据；调用 _Vector_impl_data::_M_swap_data、_Vector_impl_data、_M_copy_data。
 // 名称：_M_swap_data
 // 地址：0x2ec5fa
 // 组件：libaws-cpp-sdk-s3.so

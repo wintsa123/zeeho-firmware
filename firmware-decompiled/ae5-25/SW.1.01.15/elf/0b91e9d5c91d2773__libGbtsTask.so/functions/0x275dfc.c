@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy 的调用。
+// 功能：实现 L2CA_MapFixedCidCfm：处理相关业务逻辑；调用 CsrPmemAlloc、memset、tbdaddr_copy、MCB_FindProtocol、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：L2CA_MapFixedCidCfm
 // 地址：0x275dfc
 // 组件：libGbtsTask.so

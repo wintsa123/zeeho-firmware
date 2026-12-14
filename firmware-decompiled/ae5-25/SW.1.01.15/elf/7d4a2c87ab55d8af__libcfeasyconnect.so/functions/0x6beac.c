@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 refreshTireState 的调用。
+// 功能：后轮蓝牙胎压设备丢失信号处理：转发刷新轮胎状态。
 // 名称：RW_device_lose
 // 地址：0x6beac
 // 组件：libcfeasyconnect.so

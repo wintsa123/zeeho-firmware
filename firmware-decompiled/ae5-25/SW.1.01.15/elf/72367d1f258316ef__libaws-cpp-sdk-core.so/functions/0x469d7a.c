@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_connection_get_ctx、aws_fatal_assert 的调用。
+// 功能：s2n 异步私钥回调：构造密钥操作并交给用户处理器
 // 名称：FUN_00469d7a
 // 地址：0x469d7a
 // 组件：libaws-cpp-sdk-core.so

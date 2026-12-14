@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_release 的调用。
+// 功能：递减 TLS 上下文对象引用计数
 // 名称：aws_tls_ctx_release
 // 地址：0x46efc6
 // 组件：libaws-cpp-sdk-core.so

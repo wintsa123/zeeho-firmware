@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00033fae、FUN_000337a0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00033fae、FUN_000337a0、FUN_00069e9e、FUN_0006b1d4、FUN_00069fe8，使用字符串 "DPP: Reply wait timeout - wait_time=%u diff_m…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0006b204
 // 地址：0x6b204
 // 组件：hostapd

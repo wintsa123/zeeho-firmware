@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_enable_timestamp、ns_to_timeval 的调用。
+// 功能：从套接字读取微秒级收包时间戳并复制给用户：未启用时间戳标志时先调用 sock_enable_timestamp 开启，若时间戳为 0 则用当前实时时钟补齐，随后经 ns_to_timeval 转换并 arm_copy_to_user 拷贝，遇无效时间返回 -ENOENT、拷贝失败返回 -EFAULT。
 // 名称：sock_get_timestamp
 // 地址：0xc061ac28
 // 组件：Linux

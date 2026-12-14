@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 3。
+// 功能：计算微 QR 指定模式/版本的最大字符数。
 // 名称：MQRspec_maximumWords
 // 地址：0x41ea813c
 // 组件：libcomviews.so.1.0.0

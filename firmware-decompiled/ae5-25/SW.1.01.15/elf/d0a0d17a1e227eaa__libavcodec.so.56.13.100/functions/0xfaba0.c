@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000fa8f8、FUN_00340694、memset、SBORROW4、FUN_000fa800，操作全局量 LAB_000fae68、LAB_000fae5a，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000faba0
 // 地址：0xfaba0
 // 组件：libavcodec.so.56.13.100

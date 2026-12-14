@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 move_iterator 的调用。
+// 功能：把 token_pair* 迭代器包成 move_iterator，用于 vector 重新分配时按移动方式遍历。
 // 名称：__make_move_if_noexcept_iterator<aws_cognito_identity_provider_token_pair,std::move_iterator<aws_cognito_identity_provider_token_pair*>>
 // 地址：0x3f0716
 // 组件：libaws-cpp-sdk-core.so

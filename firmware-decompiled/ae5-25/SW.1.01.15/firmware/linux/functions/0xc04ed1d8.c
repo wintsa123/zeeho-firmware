@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_use_file_start、__srcu_read_unlock 的调用。
+// 功能：debugfs 全代理 unlocked_ioctl 回调：持 SRCU 读锁调用底层 fops->unlocked_ioctl，随后释放锁并返回结果。
 // 名称：full_proxy_unlocked_ioctl
 // 地址：0xc04ed1d8
 // 组件：Linux

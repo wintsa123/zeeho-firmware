@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScIoLimitier、CsrBtScGetAssocModel 的调用。
+// 功能：实现 CsrBtScDmSmUserConfirmationRequestIndBondingS：处理相关业务逻辑；调用 CsrBtScIoLimitier、CsrBtScGetAssocModel、__stack_chk_fail、CsrBtScStartUi，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScDmSmUserConfirmationRequestIndBondingS
 // 地址：0x185d08
 // 组件：libGbtsTask.so

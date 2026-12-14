@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：返回 _Sp_counted_deleter<smithy::components::tracing::TelemetryProvider*, Aws::Deleter<smithy::components::tracing::TelemetryProvider>, allocator<void>> 内保存的 Aws::Deleter<smithy::components::tracing::TelemetryProvider> 删除器引用，供控制块销毁 smithy::components::tracing::TelemetryProvider* 时调用。
 // 名称：_M_del
 // 地址：0x3e64fc
 // 组件：libaws-cpp-sdk-core.so

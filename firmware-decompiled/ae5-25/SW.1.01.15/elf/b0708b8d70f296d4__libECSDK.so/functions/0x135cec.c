@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、std::__cxx11::string::append 的调用。
+// 功能：实现 moveOTAResultFile：复制、移动或整理数据；调用 CarbitECSDK::OTAManager::moveOTAResultFile、snprintf、FUN_00135ad8、std::__cxx11::string::append、std::__cxx11::string::_M_append，使用字符串 "%d"，根据条件分支处理，读写参数对象字段。
 // 名称：moveOTAResultFile
 // 地址：0x135cec
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hasAcceptableInput、fixup 的调用。
+// 功能：实现 processKeyEvent：解析输入并执行相应处理流程；调用 QWidgetLineControl::processKeyEvent、hasAcceptableInput、fixup、accepted、editingFinished，操作全局量 LAB_419107bc、LAB_41910874，根据条件分支处理，读写参数对象字段。
 // 名称：processKeyEvent
 // 地址：0x41910792
 // 组件：libQt5Widgets.so.5.3.2

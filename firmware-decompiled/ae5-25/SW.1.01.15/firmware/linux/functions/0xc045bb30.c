@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：pids 计数回退：原子递减 css 的 current 计数并同步 64 位高位，若计数变负则触发一次 WARN。
 // 名称：pids_cancel.constprop.0
 // 地址：0xc045bb30
 // 组件：Linux

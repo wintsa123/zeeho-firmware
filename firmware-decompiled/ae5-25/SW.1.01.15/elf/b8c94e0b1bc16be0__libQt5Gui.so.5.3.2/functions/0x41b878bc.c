@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBrush::gradient、QGradient::coordinateMode 的调用。
+// 功能：实现 brushNeedsResolving：处理相关业务逻辑；调用 QPaintEngineState::brushNeedsResolving、QBrush::gradient、QGradient::coordinateMode，根据条件分支处理，返回处理结果。
 // 名称：brushNeedsResolving
 // 地址：0x41b878bc
 // 组件：libQt5Gui.so.5.3.2

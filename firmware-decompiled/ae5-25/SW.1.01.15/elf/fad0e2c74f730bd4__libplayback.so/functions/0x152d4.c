@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：实现 stateChanged：处理相关业务逻辑；调用 playback::ClientPlayer::stateChanged，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：stateChanged
 // 地址：0x152d4
 // 组件：libplayback.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_lookup 的调用。
+// 功能：在 blkcg 的 blkg radix tree 中查找指定队列的 blkg：radix_tree_lookup 命中后校验队列指针，不匹配则返回 NULL。
 // 名称：blkg_lookup_slowpath
 // 地址：0xc0529c10
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get 的调用。
+// 功能：返回全局默认 ClientBootstrap 共享指针所管理的裸指针
 // 名称：GetDefaultClientBootstrap
 // 地址：0x3194b8
 // 组件：libaws-cpp-sdk-core.so

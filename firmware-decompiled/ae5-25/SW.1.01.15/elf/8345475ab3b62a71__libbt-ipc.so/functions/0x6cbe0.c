@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_can_send_packet_now、l2cap_reserve_packet_buffer 的调用。
+// 功能：发送 RFCOMM 调制解调器状态控制帧（类型 0x3 的短帧），携带 modem status 字节与 FCS。
 // 名称：rfcomm_send_modem_status
 // 地址：0x6cbe0
 // 组件：libbt-ipc.so

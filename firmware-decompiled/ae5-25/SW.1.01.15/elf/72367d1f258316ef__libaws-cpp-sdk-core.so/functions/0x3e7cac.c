@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、ApiAllocator 的调用。
+// 功能：加锁检查 s_static_default_host_resolver，若为空则确保默认 EventLoopGroup、以 1 个通道和 s_host_resolver_default_max_hosts 构造 DefaultHostResolver 并缓存。
 // 名称：GetOrCreateStaticDefaultHostResolver
 // 地址：0x3e7cac
 // 组件：libaws-cpp-sdk-core.so

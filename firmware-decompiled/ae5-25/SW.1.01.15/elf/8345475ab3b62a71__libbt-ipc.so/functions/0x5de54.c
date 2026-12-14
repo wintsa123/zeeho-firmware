@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：构造并上报 L2CAP 打开信道的 Blueware 指示事件，携带状态与通道参数。
 // 名称：FUN_0005de54
 // 地址：0x5de54
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_lengthIndicator、QRinput_estimateBitsModeNum 的调用。
+// 功能：Split_splitStringToQRinput 的分段主循环：按当前字符分类（数字/字母数字/Kanji/8bit），用位长估算决定是否切换到更优模式并追加段，返回 0 成功、-1 失败。
 // 名称：FUN_0017c1f8
 // 地址：0x17c1f8
 // 组件：libdashclustoractivity.so

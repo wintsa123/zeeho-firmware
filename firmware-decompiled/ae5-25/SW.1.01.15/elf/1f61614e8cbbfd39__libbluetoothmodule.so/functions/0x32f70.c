@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：申请电话资源：非 CP 通话时按状态位分别申请通话 UI 源(this+0x18 虚表 +0x18)与通话音频源(this+8 虚表 +0x18)，成功后置位；最后按通话状态启用 HFP 或铃声。
 // 名称：getPhoneSource
 // 地址：0x32f70
 // 组件：libbluetoothmodule.so

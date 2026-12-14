@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put_u8、nla_put 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000337a0、FUN_00049608、FUN_0004a0bc、nla_put_u8、nla_put，使用字符串 "nl80211: add_ts request: tsid=%u admitted_tim…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0004acec
 // 地址：0x4acec
 // 组件：hostapd

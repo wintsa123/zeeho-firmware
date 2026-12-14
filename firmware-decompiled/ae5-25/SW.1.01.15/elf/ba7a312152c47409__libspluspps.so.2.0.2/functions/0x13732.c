@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::_Rb_tree_decrement 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<int,splus_pps::SubscriptionItem>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<int, splus_pps::SubscriptionItem> >、operator_new、std::__cxx11::string::string、FUN_00013550、std::_Rb_tree_decrement，操作全局量 LAB_00013798、LAB_000137b4，根据条件分…
 // 名称：_M_emplace_unique<std::pair<int,splus_pps::SubscriptionItem>>
 // 地址：0x13732
 // 组件：libspluspps.so.2.0.2

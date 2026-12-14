@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、clk_enable 的调用。
+// 功能：恢复设备所有 PM clock：遍历链表 clk_enable，失败打印错误。
 // 名称：pm_clk_resume
 // 地址：0xc058b91c
 // 组件：Linux

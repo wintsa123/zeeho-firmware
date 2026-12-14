@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、HintPreloadData 的调用。
+// 功能：CDC-NCM 通知发送：通知发送计数 +0xbc 为 0 时，按连接标志 +0xc0 填充通知头（含连接状态和速度字段），设置 8 字节通知长度后把通知请求投递到端点；字符串 true/false 用于连接字段。
 // 名称：ncm_do_notify
 // 地址：0xc05dc9e0
 // 组件：Linux

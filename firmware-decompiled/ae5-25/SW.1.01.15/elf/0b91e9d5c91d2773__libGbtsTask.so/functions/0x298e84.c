@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst、CsrCmnListElementAddLast 的调用。
+// 功能：实现 CsrAmAddNewSinkToStreamSinkList：初始化、分配或创建对象并建立所需关联；调用 CsrCmnListElementGetFirst、CsrCmnListElementAddLast、CsrCmnListElementRemove，包含循环遍历，读写参数对象字段。
 // 名称：CsrAmAddNewSinkToStreamSinkList
 // 地址：0x298e84
 // 组件：libGbtsTask.so

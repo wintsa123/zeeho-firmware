@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find、__android_log_print 的调用。
+// 功能：实现 analyzeWifiEvent：解析输入并执行相应处理流程；调用 network_pps::NetEventSubscriberImpl::SubscriberNotifier::analyzeWifiEvent、FUN_000157c4、std::__cxx11::string::find、__android_log_print、FUN_0001571e，使用字符串 "NetEventSubscriber"，并访问全局量 DAT_00016add，根据条件分支处理。
 // 名称：analyzeWifiEvent
 // 地址：0x15c64
 // 组件：libnetwork_pps.so.1.1.2

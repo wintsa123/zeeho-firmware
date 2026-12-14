@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_pop_front_aux 的调用。
+// 功能：deque<DirectoryEntry>::pop_front：若起始节点已到缓冲区末尾则调用 _M_pop_front_aux 切到下一节点，否则销毁首元素并前移 start 迭代器。
 // 名称：pop_front
 // 地址：0x34411c
 // 组件：libaws-cpp-sdk-core.so

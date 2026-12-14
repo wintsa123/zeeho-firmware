@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 map、allocator 的调用。
+// 功能：实现 specialParameters[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::GetLiveChannelStatRequest::specialParameters_abi_cxx11_、map、allocator、std::__cxx11::string::string、std::__cxx11::string::~string，使用字符串 "live"，返回处理结果。
 // 名称：specialParameters[abi:cxx11]
 // 地址：0x1f1a64
 // 组件：libalibabacloud-oss-cpp-sdk.so

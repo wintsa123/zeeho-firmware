@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取 header 值长度：断言 header 非空，按 header 类型调用 aws_event_stream_header_value_length 返回编码后值字节数。
 // 名称：aws_event_stream_header_value_length
 // 地址：0x405030
 // 组件：libaws-cpp-sdk-core.so

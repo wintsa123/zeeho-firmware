@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_get_data、skb_get_data_length 的调用。
+// 功能：实现 hci_h5_int_read_data：查询、读取或获取所需数据；调用 FUN_00019070、skb_get_data、skb_get_data_length、memcpy、skb_pull，使用字符串 "hci_h5_int_read_data need_size = %d"，并访问全局量 DAT_0003d2c8，根据条件分支处理。
 // 名称：hci_h5_int_read_data
 // 地址：0x19590
 // 组件：libbt-vendor.so

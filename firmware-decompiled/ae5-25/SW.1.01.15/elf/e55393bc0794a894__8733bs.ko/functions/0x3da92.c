@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(byte *)(param_1 + uVar1) & 0x7f 分派处理分支。
+// 功能：实现 UpdateBrateTblForSoftAP：设置、写入或发送数据；按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：UpdateBrateTblForSoftAP
 // 地址：0x3da92
 // 组件：8733bs.ko

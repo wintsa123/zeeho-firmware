@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：解析端点规则表达式节点：读取 value 字段并调用 0x54ff30 递归构建表达式；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054fe68
 // 地址：0x54fe68
 // 组件：libaws-cpp-sdk-core.so

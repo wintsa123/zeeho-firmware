@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_buf 的调用。
+// 功能：从已有缓冲区解析 event stream 消息：用 aws_byte_cursor_from_buf 与 aws_byte_cursor_read_be32 读取 prelude，校验 CRC 与长度后把 payload 指针指向缓冲剩余部分，不复制数据。
 // 名称：aws_event_stream_message_from_buffer
 // 地址：0x403624
 // 组件：libaws-cpp-sdk-core.so

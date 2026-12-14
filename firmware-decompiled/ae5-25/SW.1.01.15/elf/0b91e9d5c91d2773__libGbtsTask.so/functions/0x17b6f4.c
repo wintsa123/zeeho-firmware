@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sendCindStatus、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtHfCommonAtCmdPrimReqHandler：处理相关业务逻辑；调用 block、sendCindStatus、CsrPmemAlloc、__stack_chk_fail、ap_is_log_enable，使用字符串 "GocBtHfXStateHfCopsReqHandler state:%d,linkty…"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：CsrBtHfCommonAtCmdPrimReqHandler
 // 地址：0x17b6f4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、software_udf 的调用。
+// 功能：为 slab 缓存分配并初始化节点元数据：从 kmalloc-node 缓存取对象，复制模板字段并初始化三组部分/空/满链表头为自环，再挂入缓存的节点结构，失败触发异常。
 // 名称：init_list.constprop.0
 // 地址：0xc07e6cbc
 // 组件：Linux

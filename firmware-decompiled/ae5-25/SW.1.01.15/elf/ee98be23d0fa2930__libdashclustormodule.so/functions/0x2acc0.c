@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::get_btPhone_LocalConnectStatus、QMessageLogger::debug 的调用。
+// 功能：处理蓝牙音频播放控制命令：取本地连接设备地址，命令码小于 4 且设备状态字大于 0 时调用 api_btphone_AudioPlayControl，否则打印 fail 日志。
 // 名称：dashclutorModule_btAudioPlayControl
 // 地址：0x2acc0
 // 组件：libdashclustormodule.so

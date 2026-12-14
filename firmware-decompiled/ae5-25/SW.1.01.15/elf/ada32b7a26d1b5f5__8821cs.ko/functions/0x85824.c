@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、dbg_rtw_malloc 的调用。
+// 功能：实现 rtw_regd_change_complete_async：处理相关业务逻辑；调用 software_udf、dbg_rtw_malloc、dbg_rtw_vmfree、_rtw_init_listhead、mutex_lock_interruptible，使用字符串 "rtw_regd_change_complete_async"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_regd_change_complete_async
 // 地址：0x85824
 // 组件：8821cs.ko

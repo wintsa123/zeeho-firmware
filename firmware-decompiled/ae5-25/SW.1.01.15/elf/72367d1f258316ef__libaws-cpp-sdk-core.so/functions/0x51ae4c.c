@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：生成默认 PQ 密钥共享：查询 PQ 偏好和可用 KEM 组，在 HRR 时选择服务端指定组，写出 KEM 公钥项；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0051ae4c
 // 地址：0x51ae4c
 // 组件：libaws-cpp-sdk-core.so

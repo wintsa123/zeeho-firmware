@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock 的调用。
+// 功能：实现 ENGINE_get_last：查询、读取或获取所需数据；调用 CRYPTO_lock，使用字符串 "eng_list.c"，并访问全局量 DAT_003727a4，根据条件分支处理。
 // 名称：ENGINE_get_last
 // 地址：0x1cce34
 // 组件：libECSDK.so

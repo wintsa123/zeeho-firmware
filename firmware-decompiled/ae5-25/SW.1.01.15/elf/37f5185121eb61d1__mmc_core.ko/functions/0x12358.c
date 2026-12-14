@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy 的调用。
+// 功能：实现 type_show：处理相关业务逻辑；调用 builtin_strncpy，使用字符串 "MMC "，按多分支选择处理路径，读写参数对象字段。
 // 名称：type_show
 // 地址：0x12358
 // 组件：mmc_core.ko

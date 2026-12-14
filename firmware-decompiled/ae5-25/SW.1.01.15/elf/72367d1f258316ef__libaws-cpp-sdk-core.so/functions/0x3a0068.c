@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a0052、FUN_003a1aa4。
+// 功能：初始化 SubmitToThread 闭包捕获体：通过 3a0052/3a1aa4 复制并包装 tuple<std::function<void()>> 后存入 _Any_data。
 // 名称：FUN_003a0068
 // 地址：0x3a0068
 // 组件：libaws-cpp-sdk-core.so

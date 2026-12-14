@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dentry_kill、dput_part_0 的调用。
+// 功能：d_prune_aliases：清理 inode 的 alias dentry：遍历 i_dentry，对引用计数为 0 的节点调用 __dentry_kill（若可）或 dput 释放，目的是释放未使用的别名。
 // 名称：d_prune_aliases
 // 地址：0xc04a0ffc
 // 组件：Linux

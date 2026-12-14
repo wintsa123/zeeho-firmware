@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取事件循环当前时钟时间戳
 // 名称：aws_event_loop_current_clock_time
 // 地址：0x4592bc
 // 组件：libaws-cpp-sdk-core.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 258 · 未确认 19 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 32 · 已解释 0 · 剩余疑点 32
+正文 258 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 32 · 已解释 0 · 剩余疑点 32
 
 原件路径 `filesystems/spsdk/lib/libusb_manager.so.2.9.0`
 
@@ -16,9 +16,9 @@
 
 USB 服务。以下功能依据静态注释推断。
 
-- [0x16984](functions/0x16984.c) 将调用转交给 startup。
-- [0x16996](functions/0x16996.c) 通过表中偏移 4 处的函数指针转发调用。
-- [0x1699e](functions/0x1699e.c) 将调用转交给 shutdown。
+- [0x1697c](functions/0x1697c.c) 实现 startup：处理相关业务逻辑；调用 sp\_usb::SPUsbManagerImpl::startup，返回处理结果。
+- [0x16b46](functions/0x16b46.c) 实现 requestHiCarNcmSwitch：处理相关业务逻辑；调用 sp\_usb::SPUsbManagerImpl::requestHiCarNcmSwitch，返回处理结果。
+- [0x16b58](functions/0x16b58.c) 实现 getUsbSerialNumber\[abi:cxx11\]：查询、读取或获取所需数据；调用 sp\_usb::SPUsbManagerImpl::getUsbSerialNumber\_abi\_cxx11\_，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_type_new、ASN1_STRING_set 的调用。
+// 功能：实现 X509_ATTRIBUTE_set1_data：设置、写入或发送数据；调用 ASN1_STRING_type_new、ASN1_STRING_set、OBJ_obj2nid、ASN1_STRING_set_by_NID、ERR_put_error，使用字符串 "x509_att.c"，并访问全局量 LAB_001e6d6c，根据条件分支处理。
 // 名称：X509_ATTRIBUTE_set1_data
 // 地址：0x1e6cec
 // 组件：libECSDK.so

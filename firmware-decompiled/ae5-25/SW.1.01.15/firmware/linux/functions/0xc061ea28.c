@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_clone、pskb_carve 的调用。
+// 功能：从 skb 中截取指定偏移与长度的数据：先克隆 skb，用 pskb_carve 切掉偏移前内容，再裁剪到给定长度，失败时释放克隆并返回 NULL。
 // 名称：pskb_extract
 // 地址：0xc061ea28
 // 组件：Linux

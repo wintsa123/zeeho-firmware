@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::_M_dispose 的调用。
+// 功能：实现 publish：设置、写入或发送数据；调用 service_framework::Announcer::publish、FUN_0001631c、FUN_000170f4、std::__cxx11::string::string、FUN_000172cc，使用字符串 "[ServiceFramework]"，根据条件分支处理，读写参数对象字段。
 // 名称：publish
 // 地址：0x16e8c
 // 组件：libservice_framework_2_0.so.1.0.4

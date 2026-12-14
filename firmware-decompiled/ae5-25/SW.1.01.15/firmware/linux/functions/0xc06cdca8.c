@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_q_add、wake_up_q 的调用。
+// 功能：互斥锁解锁慢路径(__mutex_unlock_slowpath)：把锁计数置为1(无等待者状态)，若等待队列非空则用 wake_q_add 把队首等待者加入唤醒队列，最后 wake_up_q 唤醒该任务。
 // 名称：__mutex_unlock_slowpath
 // 地址：0xc06cdca8
 // 组件：Linux

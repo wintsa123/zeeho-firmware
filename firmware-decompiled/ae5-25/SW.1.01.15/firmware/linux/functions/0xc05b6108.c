@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：处理 CDROMPLAYBLK：从用户态拷贝起始逻辑块地址与播放长度，发送播放音频块命令。
 // 名称：mmc_ioctl_cdrom_play_blk
 // 地址：0xc05b6108
 // 组件：Linux

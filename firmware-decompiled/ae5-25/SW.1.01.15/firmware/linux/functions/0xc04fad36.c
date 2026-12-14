@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_mount_point、kobject_put 的调用。
+// 功能：清理 FUSE sysfs 接口：移除挂载点 kobject 并调用 kobject_put 释放连接对象。
 // 名称：fuse_sysfs_cleanup
 // 地址：0xc04fad36
 // 组件：Linux

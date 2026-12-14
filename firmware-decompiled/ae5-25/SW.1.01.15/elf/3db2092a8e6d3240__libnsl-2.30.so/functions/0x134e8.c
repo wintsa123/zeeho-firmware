@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pthread_mutex_lock、__pthread_mutex_unlock 的调用。
+// 功能：实现 yp_unbind：清理、释放相关资源或注销对象；调用 block、__pthread_mutex_lock、FUN_00013294、__pthread_mutex_unlock，操作全局量 DAT_0002c1f0。
 // 名称：yp_unbind
 // 地址：0x134e8
 // 组件：libnsl-2.30.so

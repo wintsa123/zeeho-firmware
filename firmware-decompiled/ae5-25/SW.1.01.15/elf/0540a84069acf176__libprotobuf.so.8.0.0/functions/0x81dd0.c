@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 CrossLinkPrototypes：处理相关业务逻辑；调用 google::protobuf::DynamicMessage::CrossLinkPrototypes、internal::LogMessage::LogMessage、is_prototype、internal::LogMessage::~LogMessage、DynamicMessageFactory::GetPrototypeNoLock，使用字符串 "google/protobuf/dynamic_message.cc"，根据条…
 // 名称：CrossLinkPrototypes
 // 地址：0x81dd0
 // 组件：libprotobuf.so.8.0.0

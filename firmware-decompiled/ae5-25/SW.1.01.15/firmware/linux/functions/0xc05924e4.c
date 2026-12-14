@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 loop_lookup_part_0、idr_find_slowpath 的调用。
+// 功能：按编号查找 loop 设备，编号为负时转为查找空闲设备。
 // 名称：loop_lookup
 // 地址：0xc05924e4
 // 组件：Linux

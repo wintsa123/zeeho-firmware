@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_uevent_var 的调用。
+// 功能：实现 sdio_bus_uevent：处理相关业务逻辑；调用 add_uevent_var，使用字符串 "SDIO_CLASS=%02X"，根据条件分支处理，读写参数对象字段。
 // 名称：sdio_bus_uevent
 // 地址：0x18608
 // 组件：mmc_core.ko

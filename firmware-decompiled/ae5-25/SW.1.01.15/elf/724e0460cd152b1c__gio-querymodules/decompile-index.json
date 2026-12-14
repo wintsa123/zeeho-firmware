@@ -9,7 +9,7 @@
     "external": 29,
     "entries": 66,
     "functions": 37,
-    "unconfirmed": 4,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -337,9 +337,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x8d5c.c",
-      "sha256": "71eac9b98cbe8711422d14009d6c45fcf51845de142be8369ce6fca656658c81",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "60a9797abb1c2aacda031fee6cee60df09fcdb683a891b9a582d6ea343a85836",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_str_has_prefix、g_str_has_suffix；操作全局量 DAT_000091b0、DAT_000091b4；根据条件分支处理"
     },
     {
       "address": "0x8dbc",
@@ -347,9 +348,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x8dbc.c",
-      "sha256": "f1e5262c92b528215ef213813a72e42761ab98f0e89a96e058ffcabaf37c8190",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e4227af1c28ef22f43c04f95b15d0109016e3214b912e0005ef0e250dd55fce",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_module_supported、g_dir_open、g_printerr、g_error_free、g_string_new；使用字符串 \"Unable to open directory %s: %s \"；并访问全局量 DAT_000091dc"
     },
     {
       "address": "0x90a0",
@@ -357,9 +359,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x90a0.c",
-      "sha256": "301d5712d5bec97545505901352d358a3fa419fa82dd43826ebbadde297d0d4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c12a16721cfaf969af0f2d8fed4d534b08519aa7c2da0eb60de9c4225b853942",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 g_print、g_type_ensure、FUN_00008dbc；使用字符串 \"Usage: gio-querymodules <directory1> [<direct…\"；根据条件分支处理"
     },
     {
       "address": "0x913c",
@@ -367,9 +370,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x913c.c",
-      "sha256": "443d12ee538c559fe5e999f78fb919ec4e8c424168dc3f16acdc9f1017b5baa2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67c93ca0616ac6229f353e8770059471ee6a47934d6cf12a69dc19afe308e9a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_init；包含循环遍历"
     },
     {
       "address": "0x91a4",

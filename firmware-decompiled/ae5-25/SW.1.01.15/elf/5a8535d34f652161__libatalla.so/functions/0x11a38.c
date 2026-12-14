@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_get_next_error_library、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ERR_get_next_error_library、ERR_put_error、FUN_00011678，使用字符串 "e_atalla.c"，并访问全局量 DAT_0001a44c，根据条件分支处理。
 // 名称：FUN_00011a38
 // 地址：0x11a38
 // 组件：libatalla.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_init_crypto、CRYPTO_THREAD_get_local 的调用。
+// 功能：实现 ASYNC_start_job：初始化、分配或创建对象并建立所需关联；调用 OPENSSL_init_crypto、FUN_00076e88、CRYPTO_THREAD_get_local、ASYNC_init_thread、OPENSSL_sk_pop，使用字符串 "crypto/async/async.c"，并访问全局量 LAB_0007717e，根据条件分支处理。
 // 名称：ASYNC_start_job
 // 地址：0x7714c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（__blk_mq_run_hw_queue），调用 warn_slowpath_null、_find_next_bit_le、_clear_bit。
+// 功能：mq 硬件队列派发主循环：扫描 ctx_map 位图，将各待派发队列的请求经 queue_rq 提交驱动；遇驱动返回忙则重新入队并延迟重试，同时处理错误完成。
 // 名称：__blk_mq_run_hw_queue
 // 地址：0xc052191c
 // 组件：Linux

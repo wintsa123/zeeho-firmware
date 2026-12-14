@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、setClientDisconnected 的调用。
+// 功能：实现 listenerCbkFuc：处理相关业务逻辑；调用 TransCaller::listenerCbkFuc、LogPrint、TransCaller、Client、setClientDisconnected，使用字符串 "<3>[xrpc-serve][%s %s %s %d] ERR:"，按多分支选择处理路径，读写参数对象字段。
 // 名称：listenerCbkFuc
 // 地址：0x15b20
 // 组件：libxrpc.so

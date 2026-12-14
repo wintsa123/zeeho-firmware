@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、nla_put 的调用。
+// 功能：构造 givcipher 类型的 netlink 报告，填入生成 IV 相关参数与算法名（缺省 "<built-in>"）并上报。
 // 名称：crypto_givcipher_report
 // 地址：0xc050741c
 // 组件：Linux

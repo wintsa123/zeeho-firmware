@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 pointer_to：处理相关业务逻辑；调用 std::pair<std::__cxx11::string_const,std::__cxx11::string>,true>>，返回处理结果。
 // 名称：pointer_to
 // 地址：0x2fc37a
 // 组件：libaws-cpp-sdk-s3.so

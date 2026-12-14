@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_002a5d88、FUN_0021d148。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 FUN_002a5d88、std::forward<Aws::S3::Model::SelectObjectContentInitialResponse_const&>、FUN_0021d148。
 // 名称：FUN_0029ba10
 // 地址：0x29ba10
 // 组件：libaws-cpp-sdk-s3.so

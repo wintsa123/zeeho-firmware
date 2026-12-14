@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 0x14 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d63586、FUN_ram_02d1adfc、FUN_ram_02d10b6c、FUN_ram_02d10ba6、FUN_ram_02d637d6，使用字符串 "[NFB] adjust block error, next data block rea…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d63ca6
 // 地址：0x2d63ca6
 // 组件：eCos

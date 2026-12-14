@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_array、plist_new_string 的调用。
+// 功能：实现 mobilesync_clear_all_records_on_device：清理、释放相关资源或注销对象；调用 plist_new_array、plist_new_string、plist_array_append_item、mobilesync_send、plist_free，使用字符串 "SDMessageClearAllRecordsOnDevice"，并访问全局量 LAB_0001e0ac，根据条件分支处理。
 // 名称：mobilesync_clear_all_records_on_device
 // 地址：0x1e050
 // 组件：libimobiledevice-1.0.so.6.0.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferAdd、xmlBufferCreate 的调用。
+// 功能：实现 xmlOutputBufferWrite：设置、写入或发送数据；调用 xmlBufferAdd、xmlBufferCreate、xmlCharEncOutFunc、FUN_00047c90、xmlBufferShrink，操作全局量 LAB_00048b2e、LAB_00048c02，根据条件分支处理，包含循环遍历。
 // 名称：xmlOutputBufferWrite
 // 地址：0x48b22
 // 组件：libxml2.so.2.7.8

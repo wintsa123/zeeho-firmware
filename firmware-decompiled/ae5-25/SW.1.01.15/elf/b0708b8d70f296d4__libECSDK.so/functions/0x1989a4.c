@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 + 0xc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001af5c4、FUN_001af598、FUN_0019c0ac，使用字符串 "IwESaIwEE7replaceEN9__gnu_cxx17__normal_itera…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001989a4
 // 地址：0x1989a4
 // 组件：libECSDK.so

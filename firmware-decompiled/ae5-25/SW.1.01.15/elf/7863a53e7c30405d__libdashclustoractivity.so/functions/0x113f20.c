@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFont::QFont、QFont::setFamily 的调用。
+// 功能：构造并返回指定字体：依次设置字体族名、像素大小与字重。
 // 名称：MakeFont
 // 地址：0x113f20
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfer_secondary_pool、software_udf 的调用。
+// 功能：/dev/random 读取核心：等待熵计数充足，转移/提取熵，扣减计数并把结果分批复制到用户态，支持信号中断。
 // 名称：_random_read.part.0
 // 地址：0xc0568ea4
 // 组件：Linux

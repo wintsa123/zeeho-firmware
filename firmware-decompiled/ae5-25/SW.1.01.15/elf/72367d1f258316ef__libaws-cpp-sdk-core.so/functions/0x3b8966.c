@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：析构 pair<string, shared_ptr<Hash>> 数组区间内的元素，逐个销毁字符串与共享哈希对象引用。
 // 名称：_Destroy<std::pair<std::__cxx11::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>*,std::pair<std::__cxx11::string,std::shared_ptr<Aws::Utils::Crypto::Hash>>>
 // 地址：0x3b8966
 // 组件：libaws-cpp-sdk-core.so

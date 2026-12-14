@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<QSharedPointer<OperatorWidget>>::detach_helper_grow：写时复制扩容列表并分两段 node_copy 搬移节点，旧块引用归零时释放。
 // 名称：detach_helper_grow
 // 地址：0x114546
 // 组件：libdashclustoractivity.so

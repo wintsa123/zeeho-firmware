@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_byte_buf_reserve 的调用。
+// 功能：在现有长度基础上相对扩充字节缓冲区容量：先做加法溢出检查，再调用 aws_byte_buf_reserve 预留所需容量。
 // 名称：aws_byte_buf_reserve_relative
 // 地址：0x55d880
 // 组件：libaws-cpp-sdk-core.so

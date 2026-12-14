@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu_gfp、dst_cache_init 的调用。
+// 功能：初始化IP隧道netdev：分配per-cpu统计、dst_cache、encap并添加napi。
 // 名称：ip_tunnel_init
 // 地址：0xc0684d80
 // 组件：Linux

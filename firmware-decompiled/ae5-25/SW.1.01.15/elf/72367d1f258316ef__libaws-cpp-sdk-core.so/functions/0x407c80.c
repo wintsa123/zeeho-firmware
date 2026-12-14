@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：在指定节点 before 之前插入新节点 to_add，并维护双向链接。
 // 名称：FUN_00407c80
 // 地址：0x407c80
 // 组件：libaws-cpp-sdk-core.so

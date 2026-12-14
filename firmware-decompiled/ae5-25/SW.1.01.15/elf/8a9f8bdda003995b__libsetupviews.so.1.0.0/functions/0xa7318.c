@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::deleteLater 的调用。
+// 功能：析构辅助槽：param_2==0 时调用 QObject::deleteLater，其他值忽略。
 // 名称：FUN_000a7318
 // 地址：0xa7318
 // 组件：libsetupviews.so.1.0.0

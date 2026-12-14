@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0031b92c。
+// 功能：把 cJSON 节点打印到调用方预分配缓冲区：初始化不可扩容 printbuffer，按格式化标志输出并在长度足够时返回成功
 // 名称：cJSON_AS4CPP_PrintPreallocated
 // 地址：0x31b6d0
 // 组件：libaws-cpp-sdk-core.so

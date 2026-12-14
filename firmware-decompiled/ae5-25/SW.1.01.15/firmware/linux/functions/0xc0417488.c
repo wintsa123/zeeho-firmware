@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp_chunk_pa、printk 的调用。
+// 功能：RPC 消息复制：复制 0x50 字节消息头并处理大负载指针，根据长度调用 sp_chunk PA/VA 转换和 DMA map/unmap
 // 名称：rpc_copy
 // 地址：0xc0417488
 // 组件：Linux

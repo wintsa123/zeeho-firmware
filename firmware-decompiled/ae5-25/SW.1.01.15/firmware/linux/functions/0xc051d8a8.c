@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的分配路径（blk_alloc_flush_queue），调用 kmem_cache_alloc、__kmalloc。
+// 功能：分配队列的 flush 辅助结构：按 legacy 或 MQ 模式申请 flush_queue 及 flush_rq 数组，初始化三个请求等待链表，失败返回 NULL。
 // 名称：blk_alloc_flush_queue
 // 地址：0xc051d8a8
 // 组件：Linux

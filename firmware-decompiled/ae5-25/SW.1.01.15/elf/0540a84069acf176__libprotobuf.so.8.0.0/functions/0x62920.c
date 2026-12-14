@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AddError、std::__throw_length_error 的调用。
+// 功能：实现 ValidateSymbolName：检查条件或比较数据并返回判断结果；调用 google::protobuf::DescriptorBuilder::ValidateSymbolName、std::__cxx11::string::_M_construct<char_const*>、AddError、operator_delete、std::__throw_length_error，使用字符串 "Missing name."，并访问全局量 LAB_0006294c，根据条件分支处理。
 // 名称：ValidateSymbolName
 // 地址：0x62920
 // 组件：libprotobuf.so.8.0.0

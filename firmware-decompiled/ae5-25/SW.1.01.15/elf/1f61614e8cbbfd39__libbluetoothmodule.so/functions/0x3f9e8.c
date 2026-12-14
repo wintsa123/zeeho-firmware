@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：进入 AVRCP 浏览树中指定的子文件夹。
 // 名称：BTAudioIMPL_doFolderDown
 // 地址：0x3f9e8
 // 组件：libbluetoothmodule.so

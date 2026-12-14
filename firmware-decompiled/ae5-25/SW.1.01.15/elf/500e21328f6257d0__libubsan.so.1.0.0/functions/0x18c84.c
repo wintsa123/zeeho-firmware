@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *puVar1 与掩码 1 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002a528、getType、isUnsignedIntegerTy，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00018c84
 // 地址：0x18c84
 // 组件：libubsan.so.1.0.0

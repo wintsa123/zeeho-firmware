@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：为 vector<shared_ptr<Aws::Client::AWSAuthSigner>> 计算扩容长度：取当前大小与新增数的最大值，检查 max_size 并在溢出时抛 length_error。
 // 名称：_M_check_len
 // 地址：0x3c4094
 // 组件：libaws-cpp-sdk-core.so

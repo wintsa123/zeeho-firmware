@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00569378。
+// 功能：无分配日志记录器设置级别：把传入级别交给内部实现中的级别设置辅助 FUN_00569378，固定返回 0。
 // 名称：s_no_alloc_stderr_logger_set_log_level
 // 地址：0x569f5c
 // 组件：libaws-cpp-sdk-core.so

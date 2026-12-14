@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、BN_init 的调用。
+// 功能：实现 BN_CTX_get：查询、读取或获取所需数据；调用 CRYPTO_malloc、BN_init、ERR_put_error、BN_set_word，使用字符串 "bn_ctx.c"，并访问全局量 LAB_001c1fd6，根据条件分支处理。
 // 名称：BN_CTX_get
 // 地址：0x1c1f20
 // 组件：libECSDK.so

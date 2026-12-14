@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Io::ClientBootstrap::GetUnderlyingHandle、Io::TlsContext::GetUnderlyingHandle 的调用。
+// 功能：创建 Profile 凭证提供器：构造 profile options，注入默认 ClientBootstrap 与 TLS 上下文句柄，调用 aws_credentials_provider_new_profile 并包装返回。
 // 名称：CreateCredentialsProviderProfile
 // 地址：0x3ed51c
 // 组件：libaws-cpp-sdk-core.so

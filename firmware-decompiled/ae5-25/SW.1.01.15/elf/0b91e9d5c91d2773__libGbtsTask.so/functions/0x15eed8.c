@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、CsrSchedTimerCancel 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0015be2c、CsrPmemFree、CsrSchedTimerCancel、CsrSchedTimerSet、FUN_0015a2bc，操作全局量 DAT_0015dcfd，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015eed8
 // 地址：0x15eed8
 // 组件：libGbtsTask.so

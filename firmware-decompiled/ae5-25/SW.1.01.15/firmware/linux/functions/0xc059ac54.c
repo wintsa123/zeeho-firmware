@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __scsi_iterate_devices、scsi_run_queue 的调用。
+// 功能：依次运行 host 下所有设备的请求队列。
 // 名称：scsi_run_host_queues
 // 地址：0xc059ac54
 // 组件：Linux

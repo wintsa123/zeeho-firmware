@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：调用 aws_raise_error_private 记录错误并返回 -1 的错误透传桩
 // 名称：FUN_0046f76c
 // 地址：0x46f76c
 // 组件：libaws-cpp-sdk-core.so

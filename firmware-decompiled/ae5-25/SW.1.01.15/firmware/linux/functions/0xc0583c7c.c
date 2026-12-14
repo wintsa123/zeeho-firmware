@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把设备的 devices_kset 链表节点移动到全局设备链表末尾，保证卸载顺序。
 // 名称：devices_kset_move_last
 // 地址：0xc0583c7c
 // 组件：Linux

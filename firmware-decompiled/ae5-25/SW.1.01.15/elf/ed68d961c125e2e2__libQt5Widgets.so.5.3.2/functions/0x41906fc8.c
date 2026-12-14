@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::mapFromGlobal、QRect::contains 的调用。
+// 功能：实现 mouseMoveEvent：复制、移动或整理数据；调用 QWidgetResizeHandler::mouseMoveEvent、FUN_4187399e、QWidget::mapFromGlobal、QRect::contains、QWidget::isMinimized，操作全局量 LAB_41907008、LAB_41907424，按多分支选择处理路径，读写参数对象字段。
 // 名称：mouseMoveEvent
 // 地址：0x41906fc8
 // 组件：libQt5Widgets.so.5.3.2

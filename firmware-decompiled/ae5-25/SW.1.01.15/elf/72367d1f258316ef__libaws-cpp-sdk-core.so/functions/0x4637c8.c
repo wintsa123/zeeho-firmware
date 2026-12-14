@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：初始化 socket 对象，创建底层句柄并保存事件循环与连接参数
 // 名称：aws_socket_init
 // 地址：0x4637c8
 // 组件：libaws-cpp-sdk-core.so

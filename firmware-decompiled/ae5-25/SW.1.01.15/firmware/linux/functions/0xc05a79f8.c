@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、__divsi3 的调用。
+// 功能：MTD 配对信息转 write unit 编号：由组号与组内单元号按配对方案计算全局 write unit 编号。
 // 名称：mtd_pairing_info_to_wunit
 // 地址：0xc05a79f8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_start_plug、wb_over_bg_thresh 的调用。
+// 功能：wb 写回线程主循环：按 writeback_work 的 sync_mode/nr_to_write/oldest 时间决定写回策略；检查后台阈值 wb_over_bg_thresh；调用 queue_io 整理队列，对指定 sb 用 writeback_sb_inodes 或全量 __writeback_inodes_wb 写回；每次迭代更新带宽 wb_update_bandwidth；无进展时在写回队列上 inode_sleep_on_writeback 等待；全程用 blk_start_plug/blk_finish_plug 合并 IO，最后返回已写页数(初始 nr_to_write 减去剩余)。
 // 名称：wb_writeback
 // 地址：0xc04ab68c
 // 组件：Linux

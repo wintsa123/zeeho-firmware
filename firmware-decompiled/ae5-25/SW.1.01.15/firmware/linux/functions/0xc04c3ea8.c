@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_fillattr、nr_processes 的调用。
+// 功能：proc_root_getattr：proc 根目录 getattr；generic_fillattr 填写基本属性后把 nlink 设为 nr_processes()+2，返回 0。
 // 名称：proc_root_getattr
 // 地址：0xc04c3ea8
 // 组件：Linux

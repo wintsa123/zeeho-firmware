@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 ASN1_primitive_free：清理、释放相关资源或注销对象；调用 ASN1_OBJECT_free、CRYPTO_free、ASN1_STRING_free，按多分支选择处理路径，读写参数对象字段，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：ASN1_primitive_free
 // 地址：0x1d9e44
 // 组件：libECSDK.so

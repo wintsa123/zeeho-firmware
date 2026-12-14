@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、celt_pitch_xcorr_neon 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000295a4、FUN_00029454、memcpy、FUN_00029fa0、memset，操作全局量 LAB_0002f28e、LAB_0002f270，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002efbc
 // 地址：0x2efbc
 // 组件：libopus.so.0.5.3

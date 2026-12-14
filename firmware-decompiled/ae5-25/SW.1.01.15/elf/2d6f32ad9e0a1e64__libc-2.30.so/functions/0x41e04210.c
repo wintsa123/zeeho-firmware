@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_interrupt、coprocessor_movefromRt 的调用。
+// 功能：实现 sync：执行同步、等待或加解锁操作；调用 software_interrupt、coprocessor_movefromRt，根据条件分支处理。
 // 名称：sync
 // 地址：0x41e04210
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、av_rescale_rnd 的调用。
+// 功能：实现 av_compare_ts：检查条件或比较数据并返回判断结果；调用 SBORROW4、av_rescale_rnd，根据条件分支处理，返回处理结果。
 // 名称：av_compare_ts
 // 地址：0x23a58
 // 组件：libavutil.so.54.15.100

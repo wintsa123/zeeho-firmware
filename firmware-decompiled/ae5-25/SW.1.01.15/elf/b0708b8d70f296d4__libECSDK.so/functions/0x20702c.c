@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_size、CRYPTO_malloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_PKEY_size、CRYPTO_malloc、RSA_private_decrypt、RSA_padding_check_PKCS1_OAEP_mgf1，使用字符串 "rsa_pmeth.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0020702c
 // 地址：0x20702c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fgets 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 fopen、fgets、__isoc99_sscanf、strncasecmp、inet_aton，使用字符串 "%10s %15s"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00011c42
 // 地址：0x11c42
 // 组件：mdnsd

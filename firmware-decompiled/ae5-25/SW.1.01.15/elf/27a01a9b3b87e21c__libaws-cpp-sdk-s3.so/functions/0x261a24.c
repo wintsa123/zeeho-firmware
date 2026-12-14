@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter 的调用。
+// 功能：实现 ListBucketIntelligentTieringConfigurations：处理相关业务逻辑；调用 Aws::S3::S3Client::ListBucketIntelligentTieringConfigurations、std::atomic::operator_cast_to_bool、Aws::Utils::RAIICounter::RAIICounter、Aws::Utils::RAIICounter::~RAIICounter、Aws::Utils::Logging::GetLog…
 // 名称：ListBucketIntelligentTieringConfigurations
 // 地址：0x261a24
 // 组件：libaws-cpp-sdk-s3.so

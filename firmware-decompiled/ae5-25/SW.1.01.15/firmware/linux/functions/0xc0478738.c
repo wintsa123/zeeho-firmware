@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __rb_erase_color 的调用。
+// 功能：从 interval tree 删除 VMA 节点：执行红黑树删除重平衡并更新受影响节点的 rb_subtree_last 聚合值。
 // 名称：vma_interval_tree_remove
 // 地址：0xc0478738
 // 组件：Linux

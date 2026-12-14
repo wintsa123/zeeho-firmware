@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength、std::__cxx11::string::string 的调用。
+// 功能：计算编码后长度并分配输出数组，按每 3 字节转 4 字符的 Base64 规则编码，末尾补 '='，写入 Aws::Utils::Array 返回。
 // 名称：Encode[abi:cxx11]
 // 地址：0x38bf20
 // 组件：libaws-cpp-sdk-core.so

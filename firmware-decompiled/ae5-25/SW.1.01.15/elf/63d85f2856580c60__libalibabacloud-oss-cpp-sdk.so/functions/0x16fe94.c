@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetBucketWebsiteRequest::GetBucketWebsiteRequest、GetBucketWebsiteRequest 的调用。
+// 功能：实现 GetBucketWebsite：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketWebsite、FUN_0017cf3a、GetBucketWebsiteRequest::GetBucketWebsiteRequest、FUN_0018ab0c、GetBucketWebsiteRequest::~GetBucketWebsiteRequest，返回处理结果。
 // 名称：GetBucketWebsite
 // 地址：0x16fe94
 // 组件：libalibabacloud-oss-cpp-sdk.so

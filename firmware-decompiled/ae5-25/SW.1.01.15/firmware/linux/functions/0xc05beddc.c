@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：标记 USB 端口恢复结束：清除恢复标志并递减计数。
 // 名称：usb_hcd_end_port_resume
 // 地址：0xc05beddc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DVD_GetSerial 的调用。
+// 功能：实现 DVD_Get_Serial：查询、读取或获取所需数据；调用 spdiscplayer::DiscPlayer::DVD_Get_Serial、DVD_GetSerial，返回处理结果。
 // 名称：DVD_Get_Serial
 // 地址：0x373b8
 // 组件：libdiscplayer_service.so

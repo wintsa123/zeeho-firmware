@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、halrf_cmn_info_get 的调用。
+// 功能：实现 MPT_PwrCtlDM：处理相关业务逻辑；调用 printk、halrf_cmn_info_get、halrf_cmn_info_set、halrf_set_pwr_track、_rtw_memset，使用字符串 "%s%sRTW: in Thermal tracking off "，根据条件分支处理，读写参数对象字段。
 // 名称：MPT_PwrCtlDM
 // 地址：0x115552
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<Aws::S3::Model::InventoryConfiguration,Aws::S3::Model::InventoryConfiguration…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::InventoryConfiguration> >、std::allocator<Aws::S3::Model::InventoryConfiguration>>、move<Aws::S3::Model::Inventory…
 // 名称：__relocate_object_a<Aws::S3::Model::InventoryConfiguration,Aws::S3::Model::InventoryConfiguration,std::allocator<Aws::S3::Model::InventoryConfiguration>>
 // 地址：0x30268e
 // 组件：libaws-cpp-sdk-s3.so

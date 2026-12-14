@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::selectionModel、QItemSelectionModel::isSelected 的调用。
+// 功能：实现 isItemSelected：检查条件或比较数据并返回判断结果；调用 QListWidget::isItemSelected、FUN_4194af5c、FUN_41948f12、QAbstractItemView::selectionModel、QItemSelectionModel::isSelected，返回处理结果。
 // 名称：isItemSelected
 // 地址：0x41949138
 // 组件：libQt5Widgets.so.5.3.2

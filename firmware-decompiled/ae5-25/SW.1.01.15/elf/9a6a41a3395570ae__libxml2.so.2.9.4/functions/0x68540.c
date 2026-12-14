@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compute_minrun、VectorShiftRight 的调用。
+// 功能：实现 libxml_domnode_tim_sort：复制、移动或整理数据；调用 FUN_00066338、compute_minrun、VectorShiftRight、FUN_000664ec、SBORROW4，操作全局量 LAB_000682b2、LAB_000683e2，根据条件分支处理，包含循环遍历。
 // 名称：libxml_domnode_tim_sort
 // 地址：0x68540
 // 组件：libxml2.so.2.9.4

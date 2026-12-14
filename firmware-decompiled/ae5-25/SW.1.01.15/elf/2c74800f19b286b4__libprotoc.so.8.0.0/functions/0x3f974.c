@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pipe、google::protobuf::internal::LogMessage::LogMessage 的调用。
+// 功能：实现 Start：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::compiler::Subprocess::Start、pipe、google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage、strdup，使用字符串 "google/protobuf/compiler/subprocess.cc"，根据条件分支处理，读写参数对象字段。
 // 名称：Start
 // 地址：0x3f974
 // 组件：libprotoc.so.8.0.0

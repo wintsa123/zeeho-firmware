@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::state、QRect::contains 的调用。
+// 功能：实现 mouseDoubleClickEvent：处理相关业务逻辑；调用 QTreeView::mouseDoubleClickEvent、QAbstractItemView::state、FUN_4187399e、QRect::contains、QTreeViewPrivate::itemDecorationAt，操作全局量 LAB_41941424、LAB_419414cc，根据条件分支处理，包含循环遍历。
 // 名称：mouseDoubleClickEvent
 // 地址：0x41941350
 // 组件：libQt5Widgets.so.5.3.2

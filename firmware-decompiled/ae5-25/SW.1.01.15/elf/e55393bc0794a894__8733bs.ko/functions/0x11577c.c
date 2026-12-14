@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 rtw_btc_ex_wl_fwdbginfo_notify：处理相关业务逻辑；调用 snprintf、d、printk、FUN_0010eaf4，使用字符串 "[BTCoex], WiFi Fw Dbg info = %d %d %d %d %d %…"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_btc_ex_wl_fwdbginfo_notify
 // 地址：0x11577c
 // 组件：8733bs.ko

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 310 · 未确认 45 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 310 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libsplog.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · logCMD、flushLogBufAll、asInterface。以下功能依据静态注释推断。
 
-- [0x16cc4](functions/0x16cc4.c) ILogService：读取 InterfaceDescriptor。
-- [0x16ce0](functions/0x16ce0.c) BpInterface：处理 AsBinder 事件。
-- [0x16ce4](functions/0x16ce4.c) BnInterface：处理 AsBinder 事件。
+- [0x16cf2](functions/0x16cf2.c) 实现 logCMD：输出日志或调试信息；调用 BpLogService::logCMD、android::Parcel::Parcel、splog::ILogService::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x16dd2](functions/0x16dd2.c) 实现 flushLogBufAll：复制、移动或整理数据；调用 BpLogService::flushLogBufAll、android::Parcel::Parcel、splog::ILogService::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32，返回处理结果。
+- [0x172dc](functions/0x172dc.c) 实现 asInterface：处理相关业务逻辑；调用 splog::ILogService::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Iter_pred 的调用。
+// 功能：按迭代器类别分派，转调 TestProperty 随机访问版 __find_if 查找第一个满足 TestPropertyKeyIs 谓词的元素。
 // 名称：__find_if<__gnu_cxx::__normal_iterator<testing::TestProperty*,std::vector<testing::TestProperty,std::allocator<testing::TestProperty>>>,__gnu_cxx::__ops::_Iter_pred<testing::internal::TestPropertyKeyIs>>
 // 地址：0xc6960
 // 组件：libtesting-resources.so

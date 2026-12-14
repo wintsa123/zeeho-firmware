@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_S_left 的调用。
+// 功能：实现 _M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::str…：查询、读取或获取所需数据；调用 _S_right、_S_left，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,std::__cxx11::string>,std::_Select1st<std::pair<std::__cxx11::string_const,std::__cxx11::string>>,AlibabaCloud::OSS::caseInsensitiveLess,std::allocator<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>::_Reuse_or_alloc_node>
 // 地址：0x198d88
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：随机数生成：从 /dev/urandom 读取熵数据；先检查 param_1 是否为空；主要调用 read；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_004fa628
 // 地址：0x4fa628
 // 组件：libaws-cpp-sdk-core.so

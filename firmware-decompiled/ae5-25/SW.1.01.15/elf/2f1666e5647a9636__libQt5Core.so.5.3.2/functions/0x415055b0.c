@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 freeData：清理、释放相关资源或注销对象；调用 QContiguousCacheData::freeData，操作全局量 LAB_414d1a68，返回处理结果。
 // 名称：freeData
 // 地址：0x415055b0
 // 组件：libQt5Core.so.5.3.2

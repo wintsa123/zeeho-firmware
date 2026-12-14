@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：cap_capget 回调：把当前凭据中的能力集合复制给用户：依次输出 inheritable、permitted、effective 三组位图到三个输出指针。
 // 名称：cap_capget
 // 地址：0xc0503b2c
 // 组件：Linux

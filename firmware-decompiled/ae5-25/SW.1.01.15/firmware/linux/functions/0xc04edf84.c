@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、software_udf 的调用。
+// 功能：debugfs 全代理层 release：调用底层 release 回调，module_put 释放模块，恢复原始 fops，释放代理结构与模块引用。
 // 名称：full_proxy_release
 // 地址：0xc04edf84
 // 组件：Linux

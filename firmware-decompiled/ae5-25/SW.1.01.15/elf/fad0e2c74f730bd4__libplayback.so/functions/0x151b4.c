@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 positionChanged 的调用。
+// 功能：实现 positionChanged：处理相关业务逻辑；调用 playback::ClientPlayer::positionChanged，返回处理结果。
 // 名称：positionChanged
 // 地址：0x151b4
 // 组件：libplayback.so

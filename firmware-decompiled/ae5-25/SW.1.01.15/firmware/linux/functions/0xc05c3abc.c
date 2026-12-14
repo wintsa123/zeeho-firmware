@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：仅递减接口 PM 使用计数，不触发运行时挂起。
 // 名称：usb_autopm_put_interface_no_suspend
 // 地址：0xc05c3abc
 // 组件：Linux

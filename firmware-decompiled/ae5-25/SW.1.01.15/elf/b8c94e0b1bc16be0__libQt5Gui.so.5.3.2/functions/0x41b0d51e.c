@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 0xa0 处的函数指针间接调用。
+// 功能：实现 getGlyphBearings：查询、读取或获取所需数据；调用 QFontEngineMulti::getGlyphBearings、FUN_41b0f908，根据条件分支处理，返回处理结果，反编译提示：通过 *piVar2 + 0xa0 处的函数指针间接调用。
 // 名称：getGlyphBearings
 // 地址：0x41b0d51e
 // 组件：libQt5Gui.so.5.3.2

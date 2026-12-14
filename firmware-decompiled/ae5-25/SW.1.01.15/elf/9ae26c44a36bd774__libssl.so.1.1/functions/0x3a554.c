@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 param_1 偏移 0xfc 处的操作。
+// 功能：实现 SSL_SESSION_set_cipher：设置、写入或发送数据；读写参数对象字段，返回处理结果。
 // 名称：SSL_SESSION_set_cipher
 // 地址：0x3a554
 // 组件：libssl.so.1.1

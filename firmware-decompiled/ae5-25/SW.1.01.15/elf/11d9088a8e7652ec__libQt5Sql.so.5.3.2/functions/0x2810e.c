@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord::QSqlRecord、QSqlRecord 的调用。
+// 功能：实现 data：处理相关业务逻辑；调用 QSqlTableModel::data、FUN_00025d70、QSqlRecord::QSqlRecord、FUN_00028704、FUN_000287b2，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：data
 // 地址：0x2810e
 // 组件：libQt5Sql.so.5.3.2

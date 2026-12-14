@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_fast、ip_flush_pending_frames 的调用。
+// 功能：UDP destroy 回调：以 lock_sock_fast 加锁，存在 pending 数据时清零 cork 状态并调用 ip_flush_pending_frames，随后按加锁方式释放套接字锁并恢复 bh。
 // 名称：udp_destroy_sock
 // 地址：0xc067411c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：移动 DER 解码器游标到下一个 TLV 并返回状态；入参 param_1，并更新 p1+0x18 指针对应字段，返回布尔判断结果。
 // 名称：aws_der_decoder_next
 // 地址：0x5494b8
 // 组件：libaws-cpp-sdk-core.so

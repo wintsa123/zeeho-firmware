@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_for_each 的调用。
+// 功能：判断 IDR 是否为空（没有任何已分配 ID）
 // 名称：idr_is_empty
 // 地址：0xc052eb14
 // 组件：Linux

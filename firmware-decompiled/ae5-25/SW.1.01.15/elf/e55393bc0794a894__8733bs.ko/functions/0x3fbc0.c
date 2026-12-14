@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_bw_offset_by_op_class_ch、printk 的调用。
+// 功能：实现 process_csa_ie：解析输入并执行相应处理流程；调用 rtw_get_bw_offset_by_op_class_ch、printk、rtw_mi_get_ap_mesh_ifbmp、rtw_set_ap_csa_cmd、mod_timer，使用字符串 "%s%sRTW: ECSA: mode=%d, class=%d, ch=%d, cnt=…"，根据条件分支处理，包含循环遍历。
 // 名称：process_csa_ie
 // 地址：0x3fbc0
 // 组件：8733bs.ko

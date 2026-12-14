@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、ap_send_le_client_disconnect 的调用。
+// 功能：实现 gatt_update_disconnectind_except：设置、写入或发送数据；调用 ap_is_log_enable、get_log_level、__android_log_print、ap_send_le_client_disconnect、__stack_chk_fail，使用字符串 "%s connection:%d state:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：gatt_update_disconnectind_except
 // 地址：0x2c9f0c
 // 组件：libGbtsTask.so

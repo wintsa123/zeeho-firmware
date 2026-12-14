@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_strequal、curl_maprintf 的调用。
+// 功能：实现 curl_url_get：查询、读取或获取所需数据；调用 curl_strequal、curl_maprintf、FUN_0004bca8、curl_msnprintf、strlen，使用字符串 "https"，并访问全局量 LAB_0004fb38，按多分支选择处理路径。
 // 名称：curl_url_get
 // 地址：0x4f8d0
 // 组件：libcurl.so

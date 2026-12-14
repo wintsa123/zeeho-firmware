@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x268 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d8b424、FUN_ram_02d8b400、FUN_ram_02e6869e、ongoing，使用字符串 "[FLV ERR]Silent isn\'t ongoing(too long or er…"，并访问全局量 LAB_ram_02e051b0，根据条件分支处理。
 // 名称：FUN_ram_02e050ee
 // 地址：0x2e050ee
 // 组件：eCos

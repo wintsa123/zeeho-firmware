@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_config_set_cipher_preferences 的调用。
+// 功能：给 s2n_config 加载 "default_fips" FIPS 密码套件偏好
 // 名称：FUN_00495400
 // 地址：0x495400
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_isSplittableMode 的调用。
+// 功能：QRspec_maximumWords：返回指定模式与版本下该模式能承载的最大字符数，按长度位宽 2^bits-1 计算，模式 3(Kanji) 再乘 2。
 // 名称：QRspec_maximumWords
 // 地址：0x17b960
 // 组件：libdashclustoractivity.so

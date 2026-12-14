@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_6 写入 puVar2 偏移 0x1c 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、FUN_00033de6，使用字符串 "PASN: Add authentication header. trans_seq=%u"，读写参数对象字段。
 // 名称：FUN_00038134
 // 地址：0x38134
 // 组件：hostapd

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BytesUntilLimit：处理相关业务逻辑；调用 google::protobuf::io::CodedInputStream::BytesUntilLimit，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：BytesUntilLimit
 // 地址：0x22380
 // 组件：libprotobuf-lite.so.8.0.0

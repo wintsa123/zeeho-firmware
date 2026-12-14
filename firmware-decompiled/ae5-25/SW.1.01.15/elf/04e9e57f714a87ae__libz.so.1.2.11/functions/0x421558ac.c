@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 inflateBack：处理相关业务逻辑；调用 FUN_421592e0、FUN_421566ac、memcpy，使用字符串 "invalid code lengths set"，并访问全局量 LAB_42155916，按多分支选择处理路径。
 // 名称：inflateBack
 // 地址：0x421558ac
 // 组件：libz.so.1.2.11

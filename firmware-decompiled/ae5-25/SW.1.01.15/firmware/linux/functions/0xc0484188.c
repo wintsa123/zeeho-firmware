@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vmalloc_node_range、find_vm_area 的调用。
+// 功能：分配物理地址在 32 位范围内、清零且可直接映射给用户的 vmalloc 内存：调用 __vmalloc_node_range 并设置 __GFP_ZERO、PAGE_KERNEL 与 VM_USERMAP。
 // 名称：vmalloc_32_user
 // 地址：0xc0484188
 // 组件：Linux

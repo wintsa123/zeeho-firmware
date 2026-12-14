@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、sit_destroy_tunnels 的调用。
+// 功能：退出 SIT net 命名空间：rtnl_lock 后调用 sit_destroy_tunnels 把所有 SIT 隧道设备收集到本地注销链表，unregister_netdevice_many 批量注销，最后 rtnl_unlock。
 // 名称：sit_exit_net
 // 地址：0xc06ccb78
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cleancache_get_key 的调用。
+// 功能：cleancache 读页：检查后端与 sb 池号，按 inode/i_ino/页偏移构造 key 后调用 ops->get_page 取回缓存页
 // 名称：__cleancache_get_page
 // 地址：0xc048d0d0
 // 组件：Linux

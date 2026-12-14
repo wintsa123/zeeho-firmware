@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_GetDmixPlane 的调用。
+// 功能：实现 GetDmixPlane：查询、读取或获取所需数据；调用 dispctrl::DispControl::GetDmixPlane、MID_DISP_GetDmixPlane，读写参数对象字段，返回处理结果。
 // 名称：GetDmixPlane
 // 地址：0x205c4
 // 组件：libdisp_service.so

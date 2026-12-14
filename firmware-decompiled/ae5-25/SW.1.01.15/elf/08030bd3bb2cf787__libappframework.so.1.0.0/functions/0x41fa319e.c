@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、QMap 的调用。
+// 功能：在嵌套映射中按 key 查找内层 QMap<int,QSharedPointer<ImplicitRule>> 并拷贝构造；key 不存在时使用传入的默认 QMap。
 // 名称：FUN_41fa319e
 // 地址：0x41fa319e
 // 组件：libappframework.so.1.0.0

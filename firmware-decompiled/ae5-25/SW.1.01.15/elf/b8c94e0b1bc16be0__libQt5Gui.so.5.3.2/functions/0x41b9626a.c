@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPainterPath::elementCount、QPainterPath::elementAt 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QPainterPath::elementCount、FUN_41b93b56、FUN_41b9814a、FUN_41b97e7a、QPainterPath::elementAt，操作全局量 LAB_41b96368、LAB_41b9646e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b9626a
 // 地址：0x41b9626a
 // 组件：libQt5Gui.so.5.3.2

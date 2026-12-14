@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _obstack_newchunk、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_41dc1cf4、_obstack_newchunk、__assert_fail、FUN_41dc2a48、obstack_object_size，使用字符串 "size != 0"，并访问全局量 DAT_41e6004c，根据条件分支处理。
 // 名称：FUN_41dbe27c
 // 地址：0x41dbe27c
 // 组件：libc-2.30.so

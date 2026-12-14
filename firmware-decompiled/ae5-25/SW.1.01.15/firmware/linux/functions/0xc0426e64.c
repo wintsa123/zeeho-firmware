@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __set_current_blocked 的调用。
+// 功能：实现 rt_sigprocmask：按 how 计算新的阻塞掩码，调用 __set_current_blocked 应用，并按需把旧掩码回写用户态。
 // 名称：sigprocmask
 // 地址：0xc0426e64
 // 组件：Linux

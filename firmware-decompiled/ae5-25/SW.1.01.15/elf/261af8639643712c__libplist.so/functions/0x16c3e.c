@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 node_list_remove、node_destroy 的调用。
+// 功能：实现 node_destroy：清理、释放相关资源或注销对象；调用 node_list_remove、node_list_destroy、free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：node_destroy
 // 地址：0x16c3e
 // 组件：libplist.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memparse、down_write 的调用。
+// 功能：写 mem_limit：用 memparse 解析容量字符串并换算成页数保存到 zram。
 // 名称：mem_limit_store
 // 地址：0xc0593a38
 // 组件：Linux

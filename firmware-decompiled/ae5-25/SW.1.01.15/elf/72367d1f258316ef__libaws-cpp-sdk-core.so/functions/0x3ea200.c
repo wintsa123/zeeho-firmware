@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Write_abi_cxx11_、SUB41 的调用。
+// 功能：紧凑 JSON 输出重载：调用 Write(this, bool) 并以 formatted=false 选择 aws_byte_buf_append_json_string，返回序列化字符串。
 // 名称：WriteCompact[abi:cxx11]
 // 地址：0x3ea200
 // 组件：libaws-cpp-sdk-core.so

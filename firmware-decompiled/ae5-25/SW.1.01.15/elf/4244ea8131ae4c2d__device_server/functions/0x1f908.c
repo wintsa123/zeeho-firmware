@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 libusb_get_config_descriptor、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 libusb_get_config_descriptor、__android_log_print、libusb_free_config_descriptor、libusb_error_name，使用字符串 "bInterfaceClass [%d] "，并访问全局量 LAB_0001f996，根据条件分支处理。
 // 名称：FUN_0001f908
 // 地址：0x1f908
 // 组件：device_server

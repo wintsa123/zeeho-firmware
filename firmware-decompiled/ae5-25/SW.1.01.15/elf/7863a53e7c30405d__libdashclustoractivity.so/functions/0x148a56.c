@@ -1,4 +1,4 @@
-// 功能：功能未能确认；ProblemFeedback DownOperatorPress 中可见启动定时器。
+// 功能：问题反馈下滚动按下：处于反馈文本模式且方向为 0 时置方向 1，立即滚动并启动定时器。
 // 名称：DownOperatorPress
 // 地址：0x148a56
 // 组件：libdashclustoractivity.so

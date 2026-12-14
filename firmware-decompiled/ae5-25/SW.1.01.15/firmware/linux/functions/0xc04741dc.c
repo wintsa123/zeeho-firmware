@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dointvec 的调用。
+// 功能：overcommit_ratio 的 sysctl 处理器：写入后清零 overcommit_kbytes。
 // 名称：overcommit_ratio_handler
 // 地址：0xc04741dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ProcessState::self、acquire_object 的调用。
+// 功能：实现 acquireObjects：查询、读取或获取所需数据；调用 android::Parcel::acquireObjects、ProcessState::self、acquire_object、sp，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：acquireObjects
 // 地址：0x2af1a
 // 组件：libbinder.so

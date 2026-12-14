@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dfb_wm_begin_updates：处理相关业务逻辑；操作全局量 DAT_000c0f20，读写参数对象字段，使用常量 0x000602ce、0x188。
 // 名称：dfb_wm_begin_updates
 // 地址：0x602b4
 // 组件：libdirectfb-1.6.so.0.3.0

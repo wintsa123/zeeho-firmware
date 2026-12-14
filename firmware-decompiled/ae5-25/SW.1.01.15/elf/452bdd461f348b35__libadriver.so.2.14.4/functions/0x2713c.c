@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioctl、audioPrint 的调用。
+// 功能：实现 plf_mem_free：清理、释放相关资源或注销对象；调用 ioctl、audioPrint、mem、free，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 DAT_00043430，根据条件分支处理。
 // 名称：plf_mem_free
 // 地址：0x2713c
 // 组件：libadriver.so.2.14.4

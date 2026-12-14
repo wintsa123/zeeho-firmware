@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：设置 BYO 加密 MD5 工厂回调；本构建未启用 BYO_CRYPTO，函数只检查 aws_logger 级别并在级别≥3 时以错误码 0x404 记录“...has no effect unless compiled with BYO_CRYPTO”警告。
 // 名称：SetBYOCryptoNewMD5Callback
 // 地址：0x3e79b0
 // 组件：libaws-cpp-sdk-core.so

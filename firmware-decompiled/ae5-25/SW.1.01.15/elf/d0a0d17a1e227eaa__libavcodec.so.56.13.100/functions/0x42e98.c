@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_image_check_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_image_check_size、FUN_00034bbc、FUN_00042ce4、FUN_0004169c、FUN_000417a2，操作全局量 DAT_008c2a74、DAT_005c5c4c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00042e98
 // 地址：0x42e98
 // 组件：libavcodec.so.56.13.100

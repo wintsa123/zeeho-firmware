@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_rq_merge_ok、blk_try_merge 的调用。
+// 功能：在 current plug 的请求中寻找可合并目标：遍历同队列请求并统计匹配数，逐项调用 blk_rq_merge_ok 与 blk_try_merge，命中尾合并或头合并时更新请求并返回接受标记。
 // 名称：blk_attempt_plug_merge
 // 地址：0xc051bddc
 // 组件：Linux

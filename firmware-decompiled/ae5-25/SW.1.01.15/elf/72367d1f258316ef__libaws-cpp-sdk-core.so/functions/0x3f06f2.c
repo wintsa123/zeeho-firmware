@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：整体重定位 token_pair 区间：调用 _S_relocate 将可平凡重定位元素搬到新 buffer 并返回尾地址。
 // 名称：_S_do_relocate
 // 地址：0x3f06f2
 // 组件：libaws-cpp-sdk-core.so

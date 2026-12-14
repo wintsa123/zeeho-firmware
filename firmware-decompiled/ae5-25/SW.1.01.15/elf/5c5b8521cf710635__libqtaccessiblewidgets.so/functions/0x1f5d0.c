@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessibleWidget::QAccessibleWidget 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAccessibleWidget::QAccessibleWidget、FUN_0001b912，操作全局量 PTR_FUN_000207ac_1_000371d4、PTR_LAB_000207cc_1_0003723c，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001f5d0
 // 地址：0x1f5d0
 // 组件：libqtaccessiblewidgets.so

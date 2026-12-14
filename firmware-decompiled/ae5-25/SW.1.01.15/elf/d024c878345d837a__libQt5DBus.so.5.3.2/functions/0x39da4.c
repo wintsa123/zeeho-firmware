@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_iter_open_container、dbus_message_iter_append_fixed_array 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 dbus_message_iter_open_container、dbus_message_iter_append_fixed_array、dbus_message_iter_close_container，使用字符串 "ay"，并访问全局量 DAT_0004525c，根据条件分支处理。
 // 名称：FUN_00039da4
 // 地址：0x39da4
 // 组件：libQt5DBus.so.5.3.2

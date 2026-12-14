@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scrup、atomic_notifier_call_chain 的调用。
+// 功能：换行处理：光标下移一行，在底部时调用 scrup 滚屏，清除 origin 标志并发送 VT_EVENT_COLORMAP?（换行通知链）。
 // 名称：lf
 // 地址：0xc055f8a8
 // 组件：Linux

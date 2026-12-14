@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qRegisterResourceData 的调用。
+// 功能：qInitResources_images：Qt 静态资源初始化函数（images 资源），调用 qRegisterResourceData(1,"","","") 并返回 1。
 // 名称：qInitResources_images
 // 地址：0x17c4b4
 // 组件：libdashclustoractivity.so

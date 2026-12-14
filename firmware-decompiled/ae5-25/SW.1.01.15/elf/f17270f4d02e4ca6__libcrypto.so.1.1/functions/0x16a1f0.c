@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、strncmp 的调用。
+// 功能：实现 X509V3_EXT_nconf_nid：处理相关业务逻辑；调用 strlen、strncmp、FUN_000a5114、FUN_00169ef8、OBJ_nid2sn，使用字符串 "DER:"，并访问全局量 LAB_0016a23a，根据条件分支处理。
 // 名称：X509V3_EXT_nconf_nid
 // 地址：0x16a1f0
 // 组件：libcrypto.so.1.1

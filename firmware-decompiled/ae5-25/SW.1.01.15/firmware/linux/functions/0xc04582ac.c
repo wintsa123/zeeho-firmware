@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：获取指定 cgroup 上某子系统（带 enable 位）的有效 css：若当前 css 未启用则沿父链上溯；取得后递增 css 的在线引用计数，必要时走原子计数路径。
 // 名称：cgroup_get_e_css
 // 地址：0xc04582ac
 // 组件：Linux

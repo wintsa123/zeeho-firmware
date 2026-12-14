@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdInfoGetTag、CsrUtf8StringLengthInBytes 的调用。
+// 功能：实现 CsrBtSdCmReadRemoteNameCfmHandler：查询、读取或获取所需数据；调用 CsrBtSdInfoGetTag、CsrUtf8StringLengthInBytes、memcmp、CsrBtSdUtilInfoRemoveTag、CsrBtSdUtilInfoUpdateTag，使用字符串 "SdCmReadRemoteNameCfmHandler:%d resultCode=0x…"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtSdCmReadRemoteNameCfmHandler
 // 地址：0x18e0c4
 // 组件：libGbtsTask.so

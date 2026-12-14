@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、allocator 的调用。
+// 功能：实现 GetNameForStorageClass[abi:cxx11]：查询、读取或获取所需数据；调用 Aws::S3::Model::StorageClassMapper::GetNameForStorageClass_abi_cxx11_、std::__cxx11::string::string、allocator、Aws::GetEnumOverflowContainer、Aws::Utils::EnumParseOverflowContainer::RetrieveOverflow_abi_cxx1…
 // 名称：GetNameForStorageClass[abi:cxx11]
 // 地址：0x221308
 // 组件：libaws-cpp-sdk-s3.so

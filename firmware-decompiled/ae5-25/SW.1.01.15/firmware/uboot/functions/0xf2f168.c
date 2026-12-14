@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00f1caac、FUN_00f1de08。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_00f1caac、FUN_00f1de08、FUN_00f1dee4、FUN_00f1e588，使用字符串 "logo size large then fb buffer!! "，根据条件分支处理。
 // 名称：FUN_00f2f168
 // 地址：0xf2f168
 // 组件：U-Boot

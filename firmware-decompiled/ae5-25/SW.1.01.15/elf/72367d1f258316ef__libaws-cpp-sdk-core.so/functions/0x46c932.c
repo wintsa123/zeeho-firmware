@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_string_destroy 的调用。
+// 功能：销毁标准重试策略分区桶：释放字符串、互斥锁和内存
 // 名称：FUN_0046c932
 // 地址：0x46c932
 // 组件：libaws-cpp-sdk-core.so

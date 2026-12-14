@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Deregister、debugf_ 的调用。
+// 功能：实现 mDNS_DeregisterService_drt：处理相关业务逻辑；调用 mDNS_Deregister、debugf_、mDNS_Lock_、mDNS_Deregister_internal、mDNS_Unlock_，使用字符串 "Service set for %##s already deregistered"，根据条件分支处理，包含循环遍历。
 // 名称：mDNS_DeregisterService_drt
 // 地址：0x1607c4
 // 组件：libECSDK.so

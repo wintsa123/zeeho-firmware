@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDestroy、CsrPmemFree 的调用。
+// 功能：实现 CsrBtCleanUpCmL2caConnInst：清理、释放相关资源或注销对象；调用 CsrMblkDestroy、FUN_001ac530、CsrPmemFree、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCleanUpCmL2caConnInst
 // 地址：0x1ac9cc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::startsWith、QByteArray::endsWith 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_415736f4、FUN_415739cc、FUN_415736dc、QByteArray::startsWith、FUN_415776a6，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_41577730
 // 地址：0x41577730
 // 组件：libQt5Core.so.5.3.2

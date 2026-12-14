@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSplitQName3、xmlStrdup 的调用。
+// 功能：实现 xmlNewDocElementContent：初始化、分配或创建对象并建立所需关联；调用 FUN_0005544c、xmlSplitQName3、xmlStrdup、xmlDictLookup、xmlStrndup，使用字符串 "xmlNewElementContent : name == NULL ! "，并访问全局量 LAB_00056898，根据条件分支处理。
 // 名称：xmlNewDocElementContent
 // 地址：0x56840
 // 组件：libxml2.so.2.9.4

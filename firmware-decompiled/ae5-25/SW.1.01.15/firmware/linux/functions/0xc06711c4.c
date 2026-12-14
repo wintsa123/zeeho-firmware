@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：从原始套接字协议哈希移除：按协议定位桶并摘除 sk 节点，递减协议 in-use 计数；sock.h 断言校验链表状态。
 // 名称：raw_unhash_sk
 // 地址：0xc06711c4
 // 组件：Linux

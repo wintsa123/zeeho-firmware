@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_hash_table_find 的调用。
+// 功能：统计指定主机在 IPv4/IPv6 缓存中的地址数量
 // 名称：FUN_0045edb8
 // 地址：0x45edb8
 // 组件：libaws-cpp-sdk-core.so

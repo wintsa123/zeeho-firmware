@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：EVP 签名封装：使用 EVP_PKEY 验证摘要签名；先检查 param_1、param_3、param_4 是否为空；主要调用 EVP_PKEY_CTX_new、EVP_PKEY_verify_init、EVP_PKEY_CTX_ctrl、RSA_pkey_ctx_ctrl；失败返回 -1。
 // 名称：FUN_0050d4fc
 // 地址：0x50d4fc
 // 组件：libaws-cpp-sdk-core.so

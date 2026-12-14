@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、func_0x00014b7c 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 software_udf、func_0x00014b7c、__mmc_claim_host、mmc_release_host、mmc_power_up，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_00014c88
 // 地址：0x14c88
 // 组件：mmc_core.ko

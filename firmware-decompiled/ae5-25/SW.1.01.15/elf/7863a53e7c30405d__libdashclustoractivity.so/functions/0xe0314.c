@@ -1,4 +1,4 @@
-// 功能：功能未能确认；KeyDelegate slot_timeout_keyUpLong 中可见停止定时器。
+// 功能：KeyDelegate::slot_timeout_keyUpLong：上键长按 3 秒计时器超时槽；打印 keylong03s 日志，置 this[0xbc]=1 屏蔽后续点击，停止计时器并发出 signal_3sClick(this,0)。
 // 名称：slot_timeout_keyUpLong
 // 地址：0xe0314
 // 组件：libdashclustoractivity.so

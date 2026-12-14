@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_16、memcpy 的调用。
+// 功能：按事件结构模板打包事件字节流：写入事件码与各类型字段，计算长度并返回1。
 // 名称：blueware_create_event
 // 地址：0x55dc0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、SBORROW4 的调用。
+// 功能：批量提交 buffer_head 数组的块读写：逐项加锁，READ 时等现有写完成并解锁，WRITE 时置回调后 submit_bh_wbc，支持 READA/WRITE 操作码
 // 名称：ll_rw_block
 // 地址：0xc04b0fa4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_init_functor 的调用。
+// 功能：用 NoopTelemetryProvider::CreateProvider 的 lambda#1 的右值闭包初始化 std::function 的内部存储：先 std::move 源闭包，再转发到 _M_init_functor 的内部初始化路径，在 _Any_data 槽位就地存放该闭包。
 // 名称：_M_init_functor
 // 地址：0x3ca61a
 // 组件：libaws-cpp-sdk-core.so

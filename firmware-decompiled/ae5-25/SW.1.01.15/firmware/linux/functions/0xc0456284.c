@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：从任务的 nsproxy 获取 cgroup namespace，并原子递增其引用计数；namespace 不存在时返回 NULL。
 // 名称：cgroupns_get
 // 地址：0xc0456284
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 xmlBuildQName：处理相关业务逻辑；调用 strlen、FUN_00040268、memcpy，使用字符串 "building QName"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlBuildQName
 // 地址：0x40508
 // 组件：libxml2.so.2.7.8

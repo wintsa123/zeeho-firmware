@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、ERR_put_error 的调用。
+// 功能：实现 ASN1_mbstring_ncopy：处理相关业务逻辑；调用 strlen、ERR_put_error、UTF8_getc、BIO_snprintf、ERR_add_error_data，使用字符串 "a_mbstr.c"，并访问全局量 LAB_002242c0，按多分支选择处理路径。
 // 名称：ASN1_mbstring_ncopy
 // 地址：0x224124
 // 组件：libECSDK.so

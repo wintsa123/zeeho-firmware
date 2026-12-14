@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_futex_key、hash_futex 的调用。
+// 功能：获取 futex_key 并计算哈希桶，读取用户态 futex 值与期望值比较；不一致返回 -EAGAIN，读取异常时尝试补页并重试，成功时保留哈希队列引用。
 // 名称：futex_wait_setup
 // 地址：0xc0450700
 // 组件：Linux

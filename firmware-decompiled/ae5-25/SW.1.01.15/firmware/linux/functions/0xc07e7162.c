@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：初始化 early ioremap：检查 7 个映射槽位均未被占用（占用则告警），设置 7 个固定虚拟地址（0xffe1f000 起、间隔 0x20000）。
 // 名称：early_ioremap_setup
 // 地址：0xc07e7162
 // 组件：Linux

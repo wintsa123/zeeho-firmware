@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextDocument::documentLayout、QTextBlock::position 的调用。
+// 功能：实现 shape：处理相关业务逻辑；调用 QTextEngine::shape、FUN_41b1dfc0、FUN_41b185d8、QTextDocument::documentLayout、QTextBlock::position，根据条件分支处理，返回处理结果。
 // 名称：shape
 // 地址：0x41b1a3cc
 // 组件：libQt5Gui.so.5.3.2

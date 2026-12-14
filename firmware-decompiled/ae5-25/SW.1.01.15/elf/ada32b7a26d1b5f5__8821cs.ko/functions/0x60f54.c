@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_cmn_info_set、halrf_cmn_info_get 的调用。
+// 功能：实现 rtw_phydm_ability_ops：处理相关业务逻辑；调用 halrf_cmn_info_set、halrf_cmn_info_get，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：rtw_phydm_ability_ops
 // 地址：0x60f54
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calc_global_load 的调用。
+// 功能：推进全局节拍计数并更新负载统计：按传入的 tick 数调整 jiffies 相关全局量，随后调用 calc_global_load。
 // 名称：do_timer
 // 地址：0xc044afec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、ApiAllocator 的调用。
+// 功能：加锁检查 s_static_bootstrap，若为空则获取默认 EventLoopGroup 和 HostResolver，用 ApiAllocator 创建 ClientBootstrap 单例并缓存。
 // 名称：GetOrCreateStaticDefaultClientBootstrap
 // 地址：0x3e7bc4
 // 组件：libaws-cpp-sdk-core.so

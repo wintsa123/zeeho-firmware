@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_isolate_range、memblock_remove_region 的调用。
+// 功能：从 memblock_type 删除 [base,size)：调用 memblock_isolate_range 得到区间索引后，从后往前逐个 memblock_remove_region 删除对应 region。
 // 名称：memblock_remove_range
 // 地址：0xc0485d44
 // 组件：Linux

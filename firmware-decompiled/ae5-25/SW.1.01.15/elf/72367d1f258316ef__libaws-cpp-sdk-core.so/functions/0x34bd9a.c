@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ToLower_abi_cxx11_、string 的调用。
+// 功能：StringUtils::CaselessCompare(const char*, const char*)：把两侧字符串都转小写后比较，返回大小写不敏感的比较结果。
 // 名称：CaselessCompare
 // 地址：0x34bd9a
 // 组件：libaws-cpp-sdk-core.so

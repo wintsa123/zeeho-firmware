@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、QObject::connect 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtSharedPointer::ExternalRefCountData::getAndRef、FUN_414d7b82、FUN_414d552c、operator_delete、FUN_414d5726，使用字符串 "2rowsAboutToBeRemoved(QModelIndex,int,int)"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4158249c
 // 地址：0x4158249c
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、v7_coherent_user_range 的调用。
+// 功能：早期异常向量与 kuser 辅助页初始化(early_trap_init)：将向量页 0x1000 字节用未定义指令 0xe7fddef1 填满，然后用 mmiocpy 拷贝 0x20 字节异常向量代码、0x2ac 字节 kuser helper 代码与 0xa0 字节 __kuser_cmpxchg64 到偏移 0xf60，并复制 0xfe0 偏移处字；最后 v7_coherent_user_range 使向量页指令缓存对用户一致。
 // 名称：early_trap_init
 // 地址：0xc07dfc1c
 // 组件：Linux

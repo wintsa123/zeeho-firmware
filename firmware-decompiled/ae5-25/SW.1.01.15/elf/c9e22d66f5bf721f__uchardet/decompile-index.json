@@ -9,7 +9,7 @@
     "external": 24,
     "entries": 61,
     "functions": 37,
-    "unconfirmed": 4,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -296,9 +296,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d08.c",
-      "sha256": "e9b32805a9fe37ebfe06f265122357f860e6b5b46caa22dad5012a954140e3c0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b2539b3b4f049674154337f12dda982cd1497114216044a4f02492c55b61d26",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 uchardet_new、feof、uchardet_data_end、uchardet_get_charset、puts；使用字符串 \"unknown\"；根据条件分支处理"
     },
     {
       "address": "0x10dba",
@@ -324,9 +325,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e70.c",
-      "sha256": "486dcd5466a79ecdc0c74ac0cba87fce97e6faf82d43ee607f9f55ef18858a2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb3f432ae8b22bc60a74a80cedcd63521159e96a8729c1a05bf2b981f16ac2df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getopt_long、strcmp、detect、fopen、perror；使用字符串 \"--\"；并访问全局量 DAT_000320b4"
     },
     {
       "address": "0x10fce",
@@ -334,9 +336,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10fce.c",
-      "sha256": "b81c2a9f2f7d7c3241bcb4476870b4e6cd4ef463b8e0e9c29a5ba842a27199f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c8d17a780aeacb757bdece60534732a5b8c680684a7eede49d4c57eb12e5b60",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::ios_base::Init::Init、__aeabi_atexit；操作全局量 DAT_000320b0、DAT_0002206c；根据条件分支处理"
     },
     {
       "address": "0x11018",
@@ -353,9 +356,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11028.c",
-      "sha256": "306854d3c64541e3644455b1e541b8dca96c2e1ae7ff567918dd6c17222ec4aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c8f3998bfbd5cc0993cdbc706f0e49f7b85ee23056de161e508b0833411db01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11068",

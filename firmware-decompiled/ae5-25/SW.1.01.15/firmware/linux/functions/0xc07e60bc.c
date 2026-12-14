@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 choose_memblock_flags、memblock_find_in_range_node 的调用。
+// 功能：从 memblock 中分配早期内核内存：遍历内存类型范围并按 chosen flags 调用 memblock_find_in_range_node 查找合适区间，成功后 memblock_reserve 保留并清零返回。
 // 名称：__alloc_memory_core_early
 // 地址：0xc07e60bc
 // 组件：Linux

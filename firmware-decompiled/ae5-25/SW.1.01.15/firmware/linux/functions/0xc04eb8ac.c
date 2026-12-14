@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：分配 readdir 缓存条目：申请 name_len+0x2a 字节，复制文件名到 +0x29 并补 NUL，填写名字长度、ino、d_type、层标记，若为下层条目则挂入缓存链表尾部。
 // 名称：ovl_cache_entry_new
 // 地址：0xc04eb8ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：销毁 signable 对象：对象与 vtable 非空时调用 vtable 的销毁槽。
 // 名称：aws_signable_destroy
 // 地址：0x41ebaa
 // 组件：libaws-cpp-sdk-core.so

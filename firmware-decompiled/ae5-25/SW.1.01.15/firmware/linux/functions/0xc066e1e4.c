@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_twsk_alloc、disableIRQinterrupts 的调用。
+// 功能：进入 TIME_WAIT：分配 timewait_sock，更新 tcp_metrics 并初始化 tw 超时参数，调用 __inet_twsk_hashdance 加入 ehash、调度回收定时器后释放源套接字。
 // 名称：tcp_time_wait
 // 地址：0xc066e1e4
 // 组件：Linux

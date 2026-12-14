@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sp 的调用。
+// 功能：实现 getCbkHandler：查询、读取或获取所需数据；调用 spbt::BTCallbackThread::getCbkHandler、sp，返回处理结果。
 // 名称：getCbkHandler
 // 地址：0x37b6a
 // 组件：libspbluetooth.so

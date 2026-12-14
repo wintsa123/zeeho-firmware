@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next 的调用。
+// 功能：用于 /proc/keys 的 seq next 函数：从当前 key 节点调用 rb_next 取下一个 key 并更新位置计数，返回下一项或 NULL 表示结束。
 // 名称：proc_keys_next
 // 地址：0xc0503968
 // 组件：Linux

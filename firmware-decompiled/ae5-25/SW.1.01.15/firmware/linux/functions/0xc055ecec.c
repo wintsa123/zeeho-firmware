@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、__get_user_1 的调用。
+// 功能：设置旧式 8 位屏幕翻译表：console_lock 下从用户态读取 256 字节表并更新控制台翻译映射。
 // 名称：con_set_trans_old
 // 地址：0xc055ecec
 // 组件：Linux

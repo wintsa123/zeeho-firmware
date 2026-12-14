@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级进度更新：记录日志，把进度值存入字段 0xac 并调用 upgradeProcess 更新进度显示。
 // 名称：upgradeProgress
 // 地址：0x160bc8
 // 组件：libdashclustoractivity.so

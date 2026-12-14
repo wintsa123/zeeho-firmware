@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_set_bb_reg 的调用。
+// 功能：实现 phydm_nbi_enable：初始化、分配或创建对象并建立所需关联；调用 printk、odm_set_bb_reg，使用字符串 "%s%sRTW: [PHYDM] Enable NBI=%d "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_nbi_enable
 // 地址：0xe9300
 // 组件：8821cs.ko

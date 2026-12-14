@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_aes_192_ecb、EVP_aes_256_ecb 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_aes_192_ecb、EVP_aes_256_ecb、EVP_aes_128_ecb、EVP_CIPHER_CTX_new、EVP_CipherInit_ex，操作全局量 PTR_LAB_00131f90_1_001dc0d0，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00131ff8
 // 地址：0x131ff8
 // 组件：libcrypto.so.1.1

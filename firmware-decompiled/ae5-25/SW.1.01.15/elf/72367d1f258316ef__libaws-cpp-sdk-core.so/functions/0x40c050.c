@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验 aws_array_list 是否有效：检查 item_size、容量、长度与数据指针的一致性。
 // 名称：FUN_0040c050
 // 地址：0x40c050
 // 组件：libaws-cpp-sdk-core.so

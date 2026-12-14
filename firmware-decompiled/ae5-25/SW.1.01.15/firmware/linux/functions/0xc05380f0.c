@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、software_udf 的调用。
+// 功能：用单个缓冲区初始化 scatterlist 表项（大小限制为页）
 // 名称：sg_init_one
 // 地址：0xc05380f0
 // 组件：Linux

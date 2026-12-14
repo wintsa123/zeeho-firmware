@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blocking_notifier_call_chain、__usermodehelper_disable 的调用。
+// 功能：重启前的准备：向重启通知链发送通知，禁用 usermodehelper 并调用 device_shutdown 关闭设备。
 // 名称：kernel_restart_prepare
 // 地址：0xc043126c
 // 组件：Linux

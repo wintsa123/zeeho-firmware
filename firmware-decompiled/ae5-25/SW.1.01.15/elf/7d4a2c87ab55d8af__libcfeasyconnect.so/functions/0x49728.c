@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<spappframework::ImplicitRule>::detach_helper：写时复制分离列表，把全部元素 node_copy 到新数组后递减旧数据引用计数。
 // 名称：detach_helper
 // 地址：0x49728
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_ksym_addr、lookup_module_symbol_attrs 的调用。
+// 功能：按地址查询符号属性：内核地址提取大小与名称，模块地址走 lookup_module_symbol_attrs，并填充模块名输出参数。
 // 名称：lookup_symbol_attrs
 // 地址：0xc0455720
 // 组件：Linux

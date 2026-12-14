@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_set_state、iput 的调用。
+// 功能：卸载 FAT 超级块：fat_set_state 清除脏标志，iput 释放根 inode，释放 sb 私有数据。
 // 名称：fat_put_super
 // 地址：0xc04d9df0
 // 组件：Linux

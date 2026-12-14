@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x129a 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d31168、FUN_ram_02d3c978、FUN_ram_02d10ba6、FUN_ram_02d3cabe、FUN_ram_02d3dc16，使用字符串 "assertion failed: buf_len >= psEnc->sCmn.pitc…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d3b3b2
 // 地址：0x2d3b3b2
 // 组件：eCos

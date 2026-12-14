@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::string 的调用。
+// 功能：实现 do_curr_symbol：处理相关业务逻辑；调用 std::string::string，返回处理结果。
 // 名称：do_curr_symbol
 // 地址：0x41cf06f4
 // 组件：libstdc++.so.6.0.28

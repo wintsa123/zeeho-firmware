@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、nlmsg_alloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 snprintf、nlmsg_alloc、FUN_000497fc、nla_put_u32、nlmsg_free，使用字符串 "beacon_set=1 "，并访问全局量 PTR_s_NO_SCAN_000a17dc，根据条件分支处理。
 // 名称：FUN_00049ae8
 // 地址：0x49ae8
 // 组件：hostapd

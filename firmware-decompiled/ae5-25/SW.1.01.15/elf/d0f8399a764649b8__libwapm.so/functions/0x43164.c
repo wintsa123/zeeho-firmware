@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EventPosix、Construct 的调用。
+// 功能：实现 Create：初始化、分配或创建对象并建立所需关联；调用 webrtc::EventPosix::Create、operator_new、EventPosix、Construct，根据条件分支处理，返回处理结果。
 // 名称：Create
 // 地址：0x43164
 // 组件：libwapm.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 != 0。
+// 功能：实现 __ieee_exceptions_MOD_ieee_support_halting：处理相关业务逻辑；调用 thunk_FUN_000240ec，返回处理结果。
 // 名称：__ieee_exceptions_MOD_ieee_support_halting
 // 地址：0xa53ac
 // 组件：libgfortran.so.5.0.0

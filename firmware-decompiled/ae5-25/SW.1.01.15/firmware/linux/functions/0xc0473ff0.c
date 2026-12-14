@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strnlen_user、memdup_user 的调用。
+// 功能：复制用户字符串：strnlen_user 取长度后调用 memdup_user。
 // 名称：strndup_user
 // 地址：0xc0473ff0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Event::Message::WriteEventPayload 的调用。
+// 功能：实现 WriteMessageEventPayload：输出日志或调试信息；调用 Aws::Utils::Event::EventStreamHandler::WriteMessageEventPayload、Aws::Utils::Event::Message::WriteEventPayload，读写参数对象字段，返回处理结果。
 // 名称：WriteMessageEventPayload
 // 地址：0x2b6a58
 // 组件：libaws-cpp-sdk-s3.so

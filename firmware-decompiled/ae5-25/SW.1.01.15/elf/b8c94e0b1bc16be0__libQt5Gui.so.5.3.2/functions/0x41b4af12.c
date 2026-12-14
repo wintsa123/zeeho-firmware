@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 extractFont 的调用。
+// 功能：实现 extractFont：查询、读取或获取所需数据；调用 QCss::ValueExtractor::extractFont，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：extractFont
 // 地址：0x41b4af12
 // 组件：libQt5Gui.so.5.3.2

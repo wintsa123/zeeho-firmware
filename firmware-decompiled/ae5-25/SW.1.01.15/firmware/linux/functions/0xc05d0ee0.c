@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtou16 的调用。
+// 功能：configfs 写设备描述符 idVendor：解析 u16 并写入 gadget 设备描述符的厂商 ID 字段。
 // 名称：gadget_dev_desc_idVendor_store
 // 地址：0xc05d0ee0
 // 组件：Linux

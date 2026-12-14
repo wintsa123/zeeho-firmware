@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、write_linkkey 的调用。
+// 功能：实现 CsrBtScDbWrite：设置、写入或发送数据；调用 FUN_00292740、ap_is_log_enable、get_log_level、__android_log_print、write_linkkey，使用字符串 "GocBtScDbWrite"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtScDbWrite
 // 地址：0x292d48
 // 组件：libGbtsTask.so

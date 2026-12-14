@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、vendor_data_check 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __android_log_print、vendor_data_check、free、memset、fopen64，使用字符串 "VENDORDATA"，并访问全局量 LAB_00011f2e，根据条件分支处理。
 // 名称：FUN_00011dd8
 // 地址：0x11dd8
 // 组件：libspvendordata.so

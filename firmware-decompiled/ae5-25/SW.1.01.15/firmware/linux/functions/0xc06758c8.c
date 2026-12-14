@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：构造 ARP 报文：分配 skb 并预留链路层与 ARP 头空间，填充硬件类型、协议类型、操作码、发送方/目标 MAC 与 IP 地址，调用设备 header_ops->create 生成链路头，失败释放报文。
 // 名称：arp_create
 // 地址：0xc06758c8
 // 组件：Linux

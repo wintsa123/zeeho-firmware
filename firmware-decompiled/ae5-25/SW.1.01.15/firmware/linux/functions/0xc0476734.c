@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_pages_nodemask 的调用。
+// 功能：按 order 分配连续物理页：以 __GFP_COMP 调 __alloc_pages_nodemask 并换算虚拟地址。
 // 名称：kmalloc_order
 // 地址：0xc0476734
 // 组件：Linux

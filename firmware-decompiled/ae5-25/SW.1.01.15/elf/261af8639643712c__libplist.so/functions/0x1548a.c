@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00014a84。
+// 功能：实现 plist_set_bool_val：设置、写入或发送数据；调用 FUN_00014a84。
 // 名称：plist_set_bool_val
 // 地址：0x1548a
 // 组件：libplist.so

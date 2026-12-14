@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_trylock、ExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 block、pthread_mutex_lock、pthread_mutex_unlock、FUN_00097704、pthread_mutex_trylock，操作全局量 DAT_000c4830、DAT_000c4854，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00097790
 // 地址：0x97790
 // 组件：libgfortran.so.5.0.0

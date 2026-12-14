@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_CTX_add_server_custom_ext、SSL_CTX_add_custom_ext 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 SSL_CTX_add_server_custom_ext、SSL_CTX_add_custom_ext，操作全局量 LAB_000384a6、LAB_00037f7c_1，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003847c
 // 地址：0x3847c
 // 组件：libssl.so.1.1

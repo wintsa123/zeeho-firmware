@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41593050、FUN_415939ec。
+// 功能：实现 qRegisterStaticPluginFunction：初始化、分配或创建对象并建立所需关联；调用 FUN_41593050、FUN_415939ec，操作全局量 LAB_41593488，根据条件分支处理，读写参数对象字段。
 // 名称：qRegisterStaticPluginFunction
 // 地址：0x41593460
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：析构 ECIconInfo 区间：按 0x14 字节步长遍历 [param_1, param_2)，释放每个元素 +8 偏移处指向的堆内存。
 // 名称：__destroy<ECSDKFrameWork::ECIconInfo*>
 // 地址：0x27b18
 // 组件：libeasyconnectmodule.so

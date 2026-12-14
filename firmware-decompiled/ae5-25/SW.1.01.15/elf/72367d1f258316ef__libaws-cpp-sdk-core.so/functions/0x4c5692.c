@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断连接是否启用会话票据：连接非空、配置指针偏移 +4 非空且其首字节含 0x1 时返回 1，否则返回 0。
 // 名称：s2n_connection_are_session_tickets_enabled
 // 地址：0x4c5692
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_value_clean_up、aws_endpoints_scope_value_new 的调用。
+// 功能：执行端点赋值语句：求值 rhs，把结果写入作用域变量并覆盖同名键；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054d514
 // 地址：0x54d514
 // 组件：libaws-cpp-sdk-core.so

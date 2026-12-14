@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ea140。
+// 功能：实现 __sanitizer_print_memory_profile：输出日志或调试信息；调用 FUN_000ea140。
 // 名称：__sanitizer_print_memory_profile
 // 地址：0xd2048
 // 组件：libasan.so.5.0.0

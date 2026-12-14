@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::deref、QString 的调用。
+// 功能：QSharedPointer<QStringList> 自定义删除器：deref 其内部 QListData，引用归零时从后向前析构各 QString 元素并 QListData::dispose，最后删除 4 字节的 QStringList 包装对象。
 // 名称：deleter
 // 地址：0x14414
 // 组件：libpowermanagermodule.so

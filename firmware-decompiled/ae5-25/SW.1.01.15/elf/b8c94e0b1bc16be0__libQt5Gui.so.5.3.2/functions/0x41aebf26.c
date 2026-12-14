@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::setRgb、QColor::light 的调用。
+// 功能：实现 qt_fusionPalette：处理相关业务逻辑；调用 QColor::setRgb、QColor::light、QColor::dark、QColor::QColor、QPalette::QPalette，返回处理结果。
 // 名称：qt_fusionPalette
 // 地址：0x41aebf26
 // 组件：libQt5Gui.so.5.3.2

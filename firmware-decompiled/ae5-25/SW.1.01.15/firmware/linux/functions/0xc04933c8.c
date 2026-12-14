@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、CARRY4 的调用。
+// 功能：校验并复制用户 iovec 数组：检查项数上限 1024 与总长度溢出，超过栈缓冲则 __kmalloc，copy_from_user 导入并校验各段地址，返回有效项数或错误
 // 名称：rw_copy_check_uvector
 // 地址：0xc04933c8
 // 组件：Linux

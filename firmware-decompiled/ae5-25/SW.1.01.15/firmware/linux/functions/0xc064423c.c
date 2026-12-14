@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 htb_destroy_class_constprop_0 的调用。
+// 功能：HTB 类引用计数释放：递减类对象 +0x58 处引用计数，归零时调用 htb_destroy_class 释放子 qdisc、过滤器与估算器并回收内存。
 // 名称：htb_put
 // 地址：0xc064423c
 // 组件：Linux

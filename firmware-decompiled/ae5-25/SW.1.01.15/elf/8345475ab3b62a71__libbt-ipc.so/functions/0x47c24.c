@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_ct_set_busy、avrcp_ct_perform_operation 的调用。
+// 功能：AVRCP 上一曲接口：设置忙标志并在已连接时调用 avrcp_ct_perform_operation(0x10)。
 // 名称：btAPI_AVRCP_CT_Backward
 // 地址：0x47c24
 // 组件：libbt-ipc.so

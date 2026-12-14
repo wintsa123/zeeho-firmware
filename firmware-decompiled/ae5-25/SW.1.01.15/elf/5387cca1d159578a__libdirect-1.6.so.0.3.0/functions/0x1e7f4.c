@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_mutex_lock、direct_mutex_unlock 的调用。
+// 功能：实现 __D_direct_thread_call_init_handlers：初始化、分配或创建对象并建立所需关联；调用 direct_mutex_lock、direct_mutex_unlock，操作全局量 DAT_00036464、DAT_0003647c，包含循环遍历。
 // 名称：__D_direct_thread_call_init_handlers
 // 地址：0x1e7f4
 // 组件：libdirect-1.6.so.0.3.0

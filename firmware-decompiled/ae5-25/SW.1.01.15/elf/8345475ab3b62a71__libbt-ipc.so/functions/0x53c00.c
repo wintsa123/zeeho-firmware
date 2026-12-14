@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MessageCancel、MessageCancel2 的调用。
+// 功能：投递指定消息码/参数的延时消息，若已有相同消息则先取消。
 // 名称：MessageSendLater
 // 地址：0x53c00
 // 组件：libbt-ipc.so

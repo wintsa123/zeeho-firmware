@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ecVarCast<bool> 类型转换模板，检查 ECVariant 的动态类型是否为 bool 并返回数据指针。
 // 名称：ecVarCast<bool>
 // 地址：0x5ae80
 // 组件：libECSDKFramework.so

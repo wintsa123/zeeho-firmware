@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_string、xdr_array 的调用。
+// 功能：实现 _xdr_ib_request：处理相关业务逻辑；调用 xdr_string、xdr_array、xdr_u_int、xdr_netobj，操作全局量 DAT_00017539、DAT_000174a5，根据条件分支处理，读写参数对象字段。
 // 名称：_xdr_ib_request
 // 地址：0x17844
 // 组件：libnsl-2.30.so

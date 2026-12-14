@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：将字节游标与 C 字符串比较：校验游标有效且字符串非空后调用 aws_array_eq_c_str。
 // 名称：aws_byte_cursor_eq_c_str
 // 地址：0x55cc60
 // 组件：libaws-cpp-sdk-core.so

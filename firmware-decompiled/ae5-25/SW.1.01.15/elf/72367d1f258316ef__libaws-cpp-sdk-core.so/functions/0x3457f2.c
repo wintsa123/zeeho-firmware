@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __deque_buf_size、allocate 的调用。
+// 功能：_Deque_base 的 _M_allocate_node：按 __deque_buf_size 计算单块字节数，调用分配器 allocate 得到节点缓冲区。
 // 名称：_M_allocate_node
 // 地址：0x3457f2
 // 组件：libaws-cpp-sdk-core.so

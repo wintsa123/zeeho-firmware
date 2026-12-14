@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strerror 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00058300、__errno_location、strerror、FUN_000337a0、FUN_0005866a，使用字符串 "x_snoop: Failed to initialize L2 packet proce…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00083a10
 // 地址：0x83a10
 // 组件：hostapd

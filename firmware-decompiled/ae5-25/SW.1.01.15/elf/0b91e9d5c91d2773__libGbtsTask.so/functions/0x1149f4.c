@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetAudioObjectType、GetBits 的调用。
+// 功能：实现 GetAudioSpecificConfig：查询、读取或获取所需数据；调用 GetAudioObjectType、GetBits、GetGASSpecificConfig、GetCelpSpecificConfig、GetHvxcSpecificConfig，使用字符串 "ERROR: ErrorProtection without direct mapping…"，并访问全局量 DAT_0047b234，按多分支选择处理路径。
 // 名称：GetAudioSpecificConfig
 // 地址：0x1149f4
 // 组件：libGbtsTask.so

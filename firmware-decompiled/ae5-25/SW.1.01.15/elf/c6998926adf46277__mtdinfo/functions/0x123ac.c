@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strlen、sprintf、FUN_000121fc、fprintf、__errno_location，使用字符串 "%s: error!: value %lld read from file "%s" is…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000123ac
 // 地址：0x123ac
 // 组件：mtdinfo

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SSL_CTX_set_cert_verify_callback：检查条件或比较数据并返回判断结果；对传入参数执行基本运算并返回结果。
 // 名称：SSL_CTX_set_cert_verify_callback
 // 地址：0x35298
 // 组件：libssl.so.1.1

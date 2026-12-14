@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord::QSqlRecord、QSqlRecord 的调用。
+// 功能：实现 submitAll：设置、写入或发送数据；调用 QSqlTableModel::submitAll、FUN_000288f0、FUN_00023f60、FUN_000240c4、FUN_00028a50，操作全局量 LAB_00027b2e、LAB_00027c1a，根据条件分支处理，包含循环遍历。
 // 名称：submitAll
 // 地址：0x27a80
 // 组件：libQt5Sql.so.5.3.2

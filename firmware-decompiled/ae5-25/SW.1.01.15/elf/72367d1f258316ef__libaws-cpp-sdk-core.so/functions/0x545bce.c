@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：更新 HMAC 上下文：送入待认证数据；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_hmac_update
 // 地址：0x545bce
 // 组件：libaws-cpp-sdk-core.so

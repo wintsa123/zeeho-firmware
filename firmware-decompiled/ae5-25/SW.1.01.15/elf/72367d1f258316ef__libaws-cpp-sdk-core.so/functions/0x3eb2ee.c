@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回该 unique_ptr 使用的默认删除器：从 __uniq_ptr_impl 的 tuple 第 1 项取出 std::default_delete<string> 引用，供 reset/release 使用。
 // 名称：_M_deleter
 // 地址：0x3eb2ee
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_is_profile_enabled、app_set_transport_mode 的调用。
+// 功能：切换 BLE 外设状态：更新 profile 状态与传输模式并启用/停用 FIFO 事件。
 // 名称：le_peripheral_set_state
 // 地址：0x4c174
 // 组件：libbt-ipc.so

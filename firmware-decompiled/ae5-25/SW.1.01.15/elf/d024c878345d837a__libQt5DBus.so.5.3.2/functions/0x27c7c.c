@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMessage::interface、QString::arg 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDBusMessage::interface、FUN_00022f08、FUN_0002421c、FUN_0002ad54、FUN_0002a962，使用字符串 "any interface"，根据条件分支处理。
 // 名称：FUN_00027c7c
 // 地址：0x27c7c
 // 组件：libQt5DBus.so.5.3.2

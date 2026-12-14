@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_is_host_device、__scsi_iterate_devices 的调用。
+// 功能：对指定 target 下的所有设备调用回调函数。
 // 名称：starget_for_each_device
 // 地址：0xc059560c
 // 组件：Linux

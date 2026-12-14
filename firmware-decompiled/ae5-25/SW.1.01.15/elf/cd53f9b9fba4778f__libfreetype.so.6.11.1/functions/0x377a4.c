@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_glyphslot_alloc_bitmap、FT_Stream_Seek 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ft_glyphslot_alloc_bitmap、FT_Stream_Seek、FT_Stream_Read、ft_synthesize_vertical_metrics，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：FUN_000377a4
 // 地址：0x377a4
 // 组件：libfreetype.so.6.11.1

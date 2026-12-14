@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：QList<BtFoundDeviceInfo> 的节点深拷贝辅助函数，将源区间内每个节点用 operator_new(0x28) 复制出 10 个 32 位字段。
 // 名称：node_copy
 // 地址：0x30ac8
 // 组件：libdashclustormodule.so

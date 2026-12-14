@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_rx_signal：执行同步、等待或加解锁操作；调用 printk、seq_printf，使用字符串 "%s%sRTW: rssi:%d "，并访问全局量 LAB_0001d58a，根据条件分支处理。
 // 名称：proc_get_rx_signal
 // 地址：0x1d2aa
 // 组件：8733bs.ko

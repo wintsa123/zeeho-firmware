@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_last_error 的调用。
+// 功能：向 aws_array_list 尾部追加元素，空间不足时扩容并按元素大小复制
 // 名称：FUN_0046fb68
 // 地址：0x46fb68
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_alloc、__memzero 的调用。
+// 功能：分配并清零 IPv6 目的项 rt6_info 的基础结构。
 // 名称：__ip6_dst_alloc
 // 地址：0xc06a3910
 // 组件：Linux

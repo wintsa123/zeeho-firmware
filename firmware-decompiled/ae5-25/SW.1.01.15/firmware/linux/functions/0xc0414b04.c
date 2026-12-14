@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、warn_slowpath_null 的调用。
+// 功能：非别名高页清零：在禁用缺页计数保护下用 __memzero 清零整页
 // 名称：v6_clear_user_highpage_nonaliasing
 // 地址：0xc0414b04
 // 组件：Linux

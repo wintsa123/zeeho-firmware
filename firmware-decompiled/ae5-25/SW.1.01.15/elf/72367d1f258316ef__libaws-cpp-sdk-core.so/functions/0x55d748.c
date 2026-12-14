@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_byte_buf_init 的调用。
+// 功能：预留字节缓冲区容量到至少目标值：无分配器返回错误0x22；容量不足时若缓冲区为空调用 init，否则重分配并更新容量字段。
 // 名称：aws_byte_buf_reserve
 // 地址：0x55d748
 // 组件：libaws-cpp-sdk-core.so

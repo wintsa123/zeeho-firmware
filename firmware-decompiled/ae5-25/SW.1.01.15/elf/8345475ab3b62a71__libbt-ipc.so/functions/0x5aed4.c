@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、blueware_create_event 的调用。
+// 功能：按句柄断开连接：找到连接后若处于连接中则直接关闭，否则置状态 8 交给状态机断开；找不到连接则上报断开完成事件（原因 0）。
 // 名称：lib_gap_disconnect_by_handle
 // 地址：0x5aed4
 // 组件：libbt-ipc.so

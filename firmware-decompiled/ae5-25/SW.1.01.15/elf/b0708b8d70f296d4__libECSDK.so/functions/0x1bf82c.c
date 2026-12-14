@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_001bf1cc、CRYPTO_lock、sk_num、CRYPTO_malloc、sk_value，使用字符串 "ex_data.c"，并访问全局量 DAT_00372758，根据条件分支处理。
 // 名称：FUN_001bf82c
 // 地址：0x1bf82c
 // 组件：libECSDK.so

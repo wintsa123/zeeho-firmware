@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、createUpdateLogRequest 的调用。
+// 功能：实现 uploadLogFilesByNetwork：输出日志或调试信息；调用 CarbitECSDK::OTAManager::uploadLogFilesByNetwork、ecLog、createUpdateLogRequest、NetworkOTA::uploadOTAupdateReport、operator_delete，使用字符串 "DEBUG"，根据条件分支处理，包含循环遍历。
 // 名称：uploadLogFilesByNetwork
 // 地址：0x139f24
 // 组件：libECSDK.so

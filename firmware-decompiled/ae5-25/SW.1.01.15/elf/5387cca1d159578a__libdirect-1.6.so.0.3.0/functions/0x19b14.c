@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_vsnprintf、direct_log_printf 的调用。
+// 功能：实现 direct_messages_info：处理相关业务逻辑；调用 direct_vsnprintf、direct_log_printf，使用字符串 "(*) %s"。
 // 名称：direct_messages_info
 // 地址：0x19b14
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、__android_log_print 的调用。
+// 功能：实现 pfc_vre_enable：初始化、分配或创建对象并建立所需关联；调用 spplfctrl::PlatformControl::pfc_vre_enable、IPC_FunctionCall、__android_log_print，使用字符串 "PlatformControlImpl"，根据条件分支处理，返回处理结果。
 // 名称：pfc_vre_enable
 // 地址：0x20b0c
 // 组件：libpfc_service.so

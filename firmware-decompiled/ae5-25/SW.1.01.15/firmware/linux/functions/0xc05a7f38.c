@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_get_next 的调用。
+// 功能：遍历下一个 MTD 设备：调用 idr_get_next 从全局 mtd idr 中取出编号不小于指定值的设备并返回指针。
 // 名称：__mtd_next_device
 // 地址：0xc05a7f38
 // 组件：Linux

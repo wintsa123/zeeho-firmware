@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 writeOutput 的调用。
+// 功能：SymmetricCryptoBufSink::FinalizeCiphersAndFlushSink：完成输出 cipher 的 Finalize，把剩余密文写出到底层 ostream 并刷新 sink，随后标记流已最终化。
 // 名称：FinalizeCiphersAndFlushSink
 // 地址：0x350ed6
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断给定 HCD 是否为主 HCD（非共享 HCD）。
 // 名称：usb_hcd_is_primary_hcd
 // 地址：0xc05bed20
 // 组件：Linux

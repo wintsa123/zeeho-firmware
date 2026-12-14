@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的初始化路径（fuse_conn_init），调用 __memzero、__init_rwsem、__init_waitqueue_head。
+// 功能：初始化 FUSE 连接结构：清零 600 字节区域，初始化 killsb 读写信号量、blocked/reserved_req/device 等待队列与各链表头，设置默认队列上限、设备计数和 max_background 等参数，并用 get_random_bytes 生成 16 字节锁种子。
 // 名称：fuse_conn_init
 // 地址：0xc04e6ddc
 // 组件：Linux

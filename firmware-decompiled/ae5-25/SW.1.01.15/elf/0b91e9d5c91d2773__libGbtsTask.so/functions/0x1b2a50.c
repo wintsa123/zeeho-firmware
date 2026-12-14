@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrPmemFree 的调用。
+// 功能：实现 CsrBtCmRfcDataReqHandler：处理相关业务逻辑；调用 CsrCmnListSearch、CsrPmemFree、RfcDatawriteReqSend、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmRfcDataReqHandler
 // 地址：0x1b2a50
 // 组件：libGbtsTask.so

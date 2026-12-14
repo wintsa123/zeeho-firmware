@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在未初始化存储移动构造 token_pair 区间，逐个调用其移动构造并返回目标尾。
 // 名称：__uninitialized_copy_a<std::move_iterator<aws_cognito_identity_provider_token_pair*>,aws_cognito_identity_provider_token_pair*,Aws::Crt::StlAllocator<aws_cognito_identity_provider_token_pair>>
 // 地址：0x3f0734
 // 组件：libaws-cpp-sdk-core.so

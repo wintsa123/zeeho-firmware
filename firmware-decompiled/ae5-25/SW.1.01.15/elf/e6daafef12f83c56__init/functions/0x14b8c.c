@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、strlen、vsnprintf、FUN_00017cdc，使用字符串 "%s: %d:"，读写参数对象字段。
 // 名称：FUN_00014b8c
 // 地址：0x14b8c
 // 组件：init

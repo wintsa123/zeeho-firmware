@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::size、QWindow::geometry 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QImage::size、QWindow::geometry、QRegion::QRegion、QRegion::boundingRect、QWindow::winId，操作全局量 DAT_000304a4，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000196f0
 // 地址：0x196f0
 // 组件：libqoffscreen.so

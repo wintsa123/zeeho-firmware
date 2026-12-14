@@ -9,7 +9,7 @@
     "external": 36,
     "entries": 114,
     "functions": 78,
-    "unconfirmed": 31,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -409,9 +409,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c14.c",
-      "sha256": "b4289f6872cc6e9ead2bb15c3399f9d7e84a33ea13ad9e734641f5286b33c1e2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f69bf6428e272a0dc26405c37782ad9b9fd3697c769d5dc3ee9cb17637763c59",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、FUN_00010e4c、pthread_mutex_unlock；操作全局量 DAT_000230c8；根据条件分支处理"
     },
     {
       "address": "0x10c54",
@@ -419,9 +420,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10c54.c",
-      "sha256": "df6a34a712de5a560b901ce109a9fecb9db1b30cb70b41790be1fa8fcbb3c98a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc7172b0d14719414577acc3f90f96177519f7adaba65fb6b53e9c9dbdb02037",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：返回处理结果"
     },
     {
       "address": "0x10e30",
@@ -429,9 +431,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e30.c",
-      "sha256": "195d5b4ed962f34a22913574be2f10f441beeeeb6fb75fcc6b572f84889ddccf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47c76d577638c83a8072c1b328c60a7793d20dc001fd5bf1c684bcf5cc776424",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_000230e8；包含循环遍历"
     },
     {
       "address": "0x10e4c",
@@ -439,9 +442,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10e4c.c",
-      "sha256": "b1e4721c39bf83d13cca5ea2075d6de0213ee1d506a7e18a65f17ad64d720f26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a619f943ee5f61fad671156ee7622cb9841f8d8162d0d2ffde32bfb05183327",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_000230e8、DAT_000230ec；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x10ea4",
@@ -458,9 +462,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110ec.c",
-      "sha256": "fd4072a95c1757af56555887eeb27e0e9972ad3165393aca3f5a808b938d2636",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9c6782740d5fdc7d5371801a7e5449a27625e6f9cd52ad8d2b5e052e0e467db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sigemptyset、pthread_sigmask、free、__assert_perror_fail、pthread_attr_init；使用字符串 \"../sysdeps/nptl/gai_misc.h\"；根据条件分支处理"
     },
     {
       "address": "0x11134",
@@ -468,9 +473,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11134.c",
-      "sha256": "49b0a8ec1c9043b80a56873ddbc4eb26ce49a1eb228bad5d7530392f2f1b7542",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3b668fff43557755e55c09fc77b00e7a4253b2af8561083c04878904f3ce51d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_attr_init、pthread_attr_setdetachstate、malloc、pthread_create、free；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x111ac",
@@ -478,9 +484,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x111ac.c",
-      "sha256": "3f9259c7602b92adb721f28549e84d02593b62626116669e0b94c41f8ee095cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a14cdd08a63c970188f6b023f793fbf79cfdc9736403868ee2a8caec68a466a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011134、free、FUN_000115e0、__libc_fatal、pthread_mutex_lock；使用字符串 \"The futex facility returned an unexpected err…\"；并访问全局量 DAT_000230c8"
     },
     {
       "address": "0x11210",
@@ -501,9 +508,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x113bc.c",
-      "sha256": "273daf82200c720cd906cc561c6a23ac45894e164283d0f97b79de7ef50d8707",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc9ca908d463b4c12d728d4af18b7f32772f18c0528d904614ed63c6bf1f8137",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、FUN_00010ea4、pthread_mutex_unlock、getpid、FUN_00011134；使用字符串 \"The futex facility returned an unexpected err…\"；并访问全局量 DAT_000230c8"
     },
     {
       "address": "0x115e0",
@@ -520,9 +528,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x115e8.c",
-      "sha256": "733894796c50da4b36fe92adbcb090325af59323d9482bd563d53262b8644970",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7db7908094b7b004a6ee293312d035517ee6f0f25f98eef06d819e85ca4ada15",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x80000000、0x7fffffff"
     },
     {
       "address": "0x115fc",
@@ -530,9 +539,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x115fc.c",
-      "sha256": "b1a5ea419b068ed99c641e07df798048ecf13c9ce2e955d8742ade14c584f72d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c343986ae765fe1c567bd07dc8a79bb2da541e9593dda2fb9d7cad1b1141226",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000115e8；操作全局量 LAB_00011652、LAB_0001164a；根据条件分支处理"
     },
     {
       "address": "0x1165c",
@@ -540,9 +550,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1165c.c",
-      "sha256": "55aef224e0906e6d7c8ea2ee8897624becaffeceb5452667e925e3c5ba4da7d9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4719722c5921877661b3b1574a8675f0b7c1306a22c1e7126be9046569b738c2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00011db0_1、LAB_00011db4_1；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x11690",
@@ -550,9 +561,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11690.c",
-      "sha256": "c9dbaebeeb5c4faa7b0736aabfc2e5229f2d4eff995502adf10b3644eaaf3d7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6545a544b0e16e64bb5ea0f3294269efb1ff0b6f8a26841ba81f3364cb288f92",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、__gnu_Unwind_Find_exidx、FUN_000115fc、FUN_000115e8、FUN_0001165c；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11794",
@@ -560,9 +572,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11794.c",
-      "sha256": "0ecec10e12113b0aa60585cddfd8801c276b996e19f0c34399572b4d87e72817",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b52cda09ad07265e38891de42931085b46f3a017d3240dbc9cc103c39e63e3f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x117a4",
@@ -579,9 +592,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x117a8.c",
-      "sha256": "ff0bc49da1520d961b88ccdb8503a55f7f1595dad2bf32ce5de83eeb60ea531e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3dabb1a8ba2d6b9fead4d2512a13d2805045e62add2f10adecf7985125654201",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00011690、FUN_000117a4、FUN_00012078、abort；操作全局量 LAB_000117de；根据条件分支处理"
     },
     {
       "address": "0x119a8",
@@ -589,9 +603,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119a8.c",
-      "sha256": "45826cfefa1c3f2800da6145d0425631e257425b2a46764b967b77d0287ae4ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "18ffe0379016eb918fee55ac14f13f55f1f9338057825c81a9ce0f5780701237",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x119e0",
@@ -599,9 +614,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119e0.c",
-      "sha256": "373fc9cf9afb1b4e1f317fe14259333842f23f2cd2cdb777782901920f249eb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e57f4e1c8ec00b6999f5e3f7dc10732d0c6e4b8cef67fbda314ca34f36d06d9b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000119a8；返回处理结果"
     },
     {
       "address": "0x119f8",
@@ -609,9 +625,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x119f8.c",
-      "sha256": "fd72521dc23a62b74af75a8079ddd7b3d6d1888513be8a416e0ae77b372bb438",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30d43a10488849dc3ec1636d41a421c166a7609130d26b0a0afc3788041d7f59",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x11a30",
@@ -619,9 +636,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a30.c",
-      "sha256": "173f9f1291888f2fc73265a900b83d121f29302c8c4cfe584937be1a9ea9eeaa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f1cef55325bcbb42316994df48fad30f56dcf20e31925f465ed2f972a12ddde",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000119f8"
     },
     {
       "address": "0x11acc",
@@ -629,9 +647,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11acc.c",
-      "sha256": "37ab1e9020ec87891f80180514b50f2f63aae087cac98ef0d773e38de6bcb7ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "747fb5199210e4b1df539f2bf3418ebf614012a9290851de96f9ea0522943442",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000119e0、FUN_00011794、__cxa_type_match、FUN_000115e8、FUN_00011a30；操作全局量 LAB_00011c6c、LAB_00011c26；根据条件分支处理"
     },
     {
       "address": "0x11db8",
@@ -639,9 +658,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11db8.c",
-      "sha256": "f3936d1e9b581129b4d1fde9f75bda00f82f9f28e76b1d89f3c49b41235656fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa42de2d4ada3ac4df98fda9ddb4fac0c3e2e304e03bf75110fb81690da3a727",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012098、FUN_000120a8、FUN_000120a0、FUN_000120b8、FUN_000120b0；操作全局量 LAB_0001201e、LAB_0001202c；按多分支选择处理路径"
     },
     {
       "address": "0x12078",
@@ -649,9 +669,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12078.c",
-      "sha256": "629f1980d232f006fa920b64fb0f921e6de3bcd39a18c9a81390a352196eed6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4f5cdcc3a7b6d423a0a84141ac3d1d47540758c4d74e9d71ea2213b19a5e9ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x12090",
@@ -668,9 +689,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12098.c",
-      "sha256": "5b4eb67f490cc84ecb385d53c3b738a6e325158e2a4dd4394ae6d7316d563d6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3a7cc7eade9dac4a75448370e1b67497e7e35870c6681b18ca1b50710d12491d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     },
     {
       "address": "0x120a0",
@@ -687,9 +709,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x120a8.c",
-      "sha256": "a2497cb2ca0955626bcaf6dca9754ee686192aa9de094e1756e621983e82fc3a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3739bb828d62add25b9e6032a8f35a1a376d6560082412e71925941d30e7d3bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     },
     {
       "address": "0x120b0",
@@ -706,9 +729,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x120b8.c",
-      "sha256": "7a099c754bc968676dfcce5dbaa7b930152a1528e5e365d6c87514d1d07a46f6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25397fd8d21ba036c08787131e77fc55e1d3095829aefecb73d6e97c0343148e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     },
     {
       "address": "0x120c0",
@@ -716,9 +740,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x120c0.c",
-      "sha256": "683ea128f07e39da2ad1931ada0015d3b24786407a8be21369a529430054bd8d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "76de44bc59e4ab269a7789bf584c7a37880de53f8135ff0a0027c469fe3d69d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 coprocessor_loadlong；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x12104",
@@ -726,9 +751,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12104.c",
-      "sha256": "6e4a2a9898f9750a93ce11dce9ffe0ac08a2716bd69722c11ad13c26c77a47a7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd5e756d729ef9e7e38b5fb27ff60d05471c92c1f85fb7b1d84dffbe8613b11a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 coprocessor_storelong；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x12148",
@@ -736,9 +762,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12148.c",
-      "sha256": "15e975f41bc7c6f94b18a68b1c259a4f903688085715c168dc2298aa6ae78a9f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a1a3bbe41da615907ca9a02feae41ccfc27de60787539c30b4836bd81df9b4f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 coprocessor_load；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1215c",
@@ -746,9 +773,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1215c.c",
-      "sha256": "9d8cd65324267c9ba0c463a1de37470199150af20bcc337010793136db18371e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fff6c864755db1180baa7c8d910454d1eaeed11a0cd317ea42edbff25309ee5a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 coprocessor_store；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x12224",
@@ -756,9 +784,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12224.c",
-      "sha256": "fdb7344eab563b73fe149cd646a689b0082986a4a69713c0d549c0e5563b1c26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ccb990ef1c56fafc965d5f1131fcb5205839569771f22d90e49e26a21a09e42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x1225c",
@@ -766,9 +795,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1225c.c",
-      "sha256": "a1ef05cb024022a7bc9320056e29979b6adc8349f8108a39715e30a3843e8623",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "711063cc83ed82b872a47276f65e06f470ce3c7b029ee15776e39612db1d8926",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000119a8；返回处理结果"
     },
     {
       "address": "0x1227c",
@@ -776,9 +806,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1227c.c",
-      "sha256": "e2fe6f28a724140295e9ab3cb851a104b1a3e44eb59f3010fd81fd47c208507e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d1f997e8f0179d267beedc27931e34e7e876a72ff7a5ae658b7f47bc307e404e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012224、FUN_000119a8、FUN_000119f8、FUN_00011db8；操作全局量 LAB_0001228a、LAB_0001243c；根据条件分支处理"
     },
     {
       "address": "0x125b8",

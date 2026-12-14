@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 power：处理相关业务逻辑；调用 usb::BnUsbManager::power，读写参数对象字段，返回处理结果。
 // 名称：power
 // 地址：0x28aa8
 // 组件：libusb_common.so.2.9.0

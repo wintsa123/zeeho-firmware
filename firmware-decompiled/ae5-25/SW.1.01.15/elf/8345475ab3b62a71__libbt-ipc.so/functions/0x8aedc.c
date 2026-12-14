@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：启用或关闭延迟估计的鲁棒验证功能。
 // 名称：WebRtc_enable_robust_validation
 // 地址：0x8aedc
 // 组件：libbt-ipc.so

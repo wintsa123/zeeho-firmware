@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort 的调用。
+// 功能：实现 qt_message_output：中止执行流程或报告断言失败；调用 FUN_414db11c、FUN_414db038、abort，根据条件分支处理，返回处理结果。
 // 名称：qt_message_output
 // 地址：0x414db674
 // 组件：libQt5Core.so.5.3.2

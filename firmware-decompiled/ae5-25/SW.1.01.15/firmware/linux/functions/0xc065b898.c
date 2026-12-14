@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_reqsk_queue_drop、HintPreloadData 的调用。
+// 功能：请求队列移除并释放的外层包装：先调用 inet_csk_reqsk_queue_drop，再按情况释放 request_sock 内存。
 // 名称：inet_csk_reqsk_queue_drop_and_put
 // 地址：0xc065b898
 // 组件：Linux

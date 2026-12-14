@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 count、__aeabi_l2d 的调用。
+// 功能：Aws::FileSystem::Join(const string&, const string&)：以 '/' 为分隔符调用三参数 Join 重载拼接两段路径并返回。
 // 名称：__cast<long_long,std::ratio<1ll,1000000000ll>>
 // 地址：0x3418c8
 // 组件：libaws-cpp-sdk-core.so

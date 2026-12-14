@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 4。
+// 功能：BPF 辅助函数 bpf_skb_change_type：校验新旧 pkt_type 均小于 PACKET_LOOPBACK，再更新 skb 的 pkt_type 低 3 位，否则返回 -EINVAL。
 // 名称：bpf_skb_change_type
 // 地址：0xc0638af4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：修改设备载波（carrier）状态：校验 rtnl 锁、设备已注册且实现 ndo_change_carrier，调用回调设置载波后更新 carrier/operstate；条件不满足返回 -EOPNOTSUPP/-ENODEV，参数非法返回 -EINVAL。
 // 名称：dev_change_carrier
 // 地址：0xc0623ca8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、__ctype_b_loc 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strdup、FUN_000252ba、__ctype_b_loc、FUN_000c8624、FUN_000204c8，使用字符串 "disconnect"，并访问全局量 DAT_00143d17，根据条件分支处理。
 // 名称：FUN_000c86e0
 // 地址：0xc86e0
 // 组件：wpa_supplicant

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 212 · 未确认 104 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 212 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/bin/wpa_cli`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-用户态程序 · entry、setenv、unsetenv。以下功能依据静态注释推断。
+用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x11bac](functions/0x11bac.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x16f7a](functions/0x16f7a.c) 将调用转发给外部函数 setenv。
-- [0x16f7e](functions/0x16f7e.c) 将调用转发给外部函数 unsetenv。
+- [0x11878](functions/0x11878.c) 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN\_00016f5c、getopt、printf、nCopyright、FUN\_00017344，使用字符串 "a:Bg:G:hi:p:P:rs:v"，并访问全局量 LAB\_0001189a，按多分支选择处理路径。
+- [0x11cc4](functions/0x11cc4.c) 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 puts、snprintf、strlen、FUN\_00015138、printf，使用字符串 "Not connected to wpa\_supplicant - command dro…"，并访问全局量 DAT\_000321e8，根据条件分支处理。
 
 ## 调用线索
 
-[0x113f8](functions/0x113f8.c) → [0x11bdc](functions/0x11bdc.c) · [0x11878](functions/0x11878.c) → [0x16f5c](functions/0x16f5c.c) · [0x11878](functions/0x11878.c) → [0x17344](functions/0x17344.c) · [0x11878](functions/0x11878.c) → [0x144c0](functions/0x144c0.c) · [0x11878](functions/0x11878.c) → [0x17748](functions/0x17748.c)
+[0x11878](functions/0x11878.c) → [0x16f5c](functions/0x16f5c.c) · [0x11878](functions/0x11878.c) → [0x17344](functions/0x17344.c) · [0x11878](functions/0x11878.c) → [0x144c0](functions/0x144c0.c) · [0x11878](functions/0x11878.c) → [0x17748](functions/0x17748.c) · [0x11878](functions/0x11878.c) → [0x17456](functions/0x17456.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：实现 close：清理、释放相关资源或注销对象；调用 CarbitECSDK::NetworkOTA::close、ecLog、pthread_mutex_lock、std::__throw_system_error、FUN_001969d8，使用字符串 "DEBUG"，根据条件分支处理，读写参数对象字段。
 // 名称：close
 // 地址：0x133ca4
 // 组件：libECSDK.so

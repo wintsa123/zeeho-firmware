@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 net_ratelimit、printk 的调用。
+// 功能：为packet发送选择发送队列：读取skb记录的队列映射，异常时限速告警。
 // 名称：packet_pick_tx_queue
 // 地址：0xc06c1280
 // 组件：Linux

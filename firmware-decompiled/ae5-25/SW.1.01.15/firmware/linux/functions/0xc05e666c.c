@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的生成输出路径（input_dev_show_cap_snd），调用 input_print_bitmap。
+// 功能：sysfs 显示设备支持的声音（EV_SND）能力位图，调用 input_print_bitmap 输出。
 // 名称：input_dev_show_cap_snd
 // 地址：0xc05e666c
 // 组件：Linux

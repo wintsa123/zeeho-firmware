@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __percpu_up_read 的调用。
+// 功能：释放文件系统写者计数：若 sb_writers 使用计数则递减，否则对 per-CPU rwsem 调用 __percpu_up_read
 // 名称：__sb_end_write
 // 地址：0xc0493fa4
 // 组件：Linux

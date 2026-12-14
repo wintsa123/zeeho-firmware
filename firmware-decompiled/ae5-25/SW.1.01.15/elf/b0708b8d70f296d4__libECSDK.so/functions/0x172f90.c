@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 good：处理相关业务逻辑；调用 Json::OurReader::good，返回处理结果。
 // 名称：good
 // 地址：0x172f90
 // 组件：libECSDK.so

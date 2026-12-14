@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_mallocz、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_mallocz、av_log、memset、FUN_003e7f94、FUN_00142c34，使用字符串 "Cannot allocate memory. "，并访问全局量 LAB_00111b9c，根据条件分支处理。
 // 名称：FUN_0011196c
 // 地址：0x11196c
 // 组件：libavcodec.so.56.13.100

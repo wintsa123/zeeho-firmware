@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtol、av_image_check_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_002be550、strtol、av_image_check_size、av_log、av_pix_fmt_desc_get，使用字符串 "Invalid maxval: %d "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_002be5f0
 // 地址：0x2be5f0
 // 组件：libavcodec.so.56.13.100

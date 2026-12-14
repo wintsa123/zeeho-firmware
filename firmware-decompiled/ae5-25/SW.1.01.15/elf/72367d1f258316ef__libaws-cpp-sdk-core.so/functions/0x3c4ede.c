@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_uses_single_bucket、_M_deallocate_buckets 的调用。
+// 功能：释放 string→string 哈希表的桶数组：若使用内嵌单桶则不处理，否则按桶数量调用分配器 deallocate 回收桶指针数组。
 // 名称：_M_deallocate_buckets
 // 地址：0x3c4ede
 // 组件：libaws-cpp-sdk-core.so

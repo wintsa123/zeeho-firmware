@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::append 的调用。
+// 功能：实现 payload[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::CreateBucketRequest::payload_abi_cxx11_、std::__cxx11::string::string、std::__cxx11::string::append、FUN_0022c68e、FUN_0022cb74，根据条件分支处理，返回处理结果。
 // 名称：payload[abi:cxx11]
 // 地址：0x1dee90
 // 组件：libalibabacloud-oss-cpp-sdk.so

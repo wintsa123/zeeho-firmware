@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_00009138、FUN_0000d868，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0000e8c8
 // 地址：0xe8c8
 // 组件：rtwpriv

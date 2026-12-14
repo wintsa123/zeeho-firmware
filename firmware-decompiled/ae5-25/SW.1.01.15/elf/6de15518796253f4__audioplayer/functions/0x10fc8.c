@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、dup2 的调用。
+// 功能：实现 _INIT_1：初始化、分配或创建对象并建立所需关联；调用 open、dup2、setvbuf、close，使用字符串 "/dev/log_main"，根据条件分支处理。
 // 名称：_INIT_1
 // 地址：0x10fc8
 // 组件：audioplayer

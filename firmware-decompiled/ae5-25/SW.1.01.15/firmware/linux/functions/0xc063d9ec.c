@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、qdisc_reset 的调用。
+// 功能：停用指定发送队列：取队列当前 qdisc，若其未激活则置队列表/状态标记，把队列 qdisc 替换为 noop_qdisc，并对旧 qdisc 调用 qdisc_reset 清空数据。
 // 名称：dev_deactivate_queue.constprop.0
 // 地址：0xc063d9ec
 // 组件：Linux

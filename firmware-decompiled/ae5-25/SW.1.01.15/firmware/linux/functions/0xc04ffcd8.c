@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、key_user_lookup 的调用。
+// 功能：分配密钥对象：查找 key_user，从 key_jar 缓存分配 key 并清零，填 serial/type/uid/gid/perm，kmemdup 描述串，初始化锁/安全字段和随机序列号，最后插入 key_serial_tree。
 // 名称：key_alloc
 // 地址：0xc04ffcd8
 // 组件：Linux

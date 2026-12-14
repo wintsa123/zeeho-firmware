@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DomainNameLengthLimit、mDNSPlatformMemCopy 的调用。
+// 功能：实现 mDNS_SetupQuestion：处理相关业务逻辑；调用 DomainNameLengthLimit、mDNSPlatformMemCopy，根据条件分支处理，读写参数对象字段。
 // 名称：mDNS_SetupQuestion
 // 地址：0x1527f8
 // 组件：libECSDK.so

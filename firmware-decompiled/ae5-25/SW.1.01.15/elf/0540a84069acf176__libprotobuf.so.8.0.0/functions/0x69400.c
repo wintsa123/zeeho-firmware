@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AddError、std::__cxx11::string::compare 的调用。
+// 功能：实现 InterpretSingleOption：处理相关业务逻辑；调用 google::protobuf::DescriptorBuilder::OptionInterpreter::InterpretSingleOption、std::__cxx11::string::_M_construct<char_const*>、AddError、std::__cxx11::string::compare、FUN_0006b270，使用字符串 "Option must have a name."，并访问全局量 LA…
 // 名称：InterpretSingleOption
 // 地址：0x69400
 // 组件：libprotobuf.so.8.0.0

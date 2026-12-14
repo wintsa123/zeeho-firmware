@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：从 VPD page 0x83 的标识描述符中解析 target port group id 并返回。
 // 名称：scsi_vpd_tpg_id
 // 地址：0xc0598b98
 // 组件：Linux

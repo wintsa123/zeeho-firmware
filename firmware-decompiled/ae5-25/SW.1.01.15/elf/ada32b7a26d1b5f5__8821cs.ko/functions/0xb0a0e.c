@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_wifionly_switchband_notify、rtw_btcoex_switchband_notify 的调用。
+// 功能：实现 phy_switch_wireless_band_8821c：处理相关业务逻辑；调用 rtw_btcoex_wifionly_switchband_notify、rtw_btcoex_switchband_notify、config_phydm_switch_band_8821c、printk、warn_slowpath_null，使用字符串 "%s%sRTW: ERROR %s: config_phydm_switch_band_8…"，根据条件分支处理，读写参数对象字段。
 // 名称：phy_switch_wireless_band_8821c
 // 地址：0xb0a0e
 // 组件：8821cs.ko

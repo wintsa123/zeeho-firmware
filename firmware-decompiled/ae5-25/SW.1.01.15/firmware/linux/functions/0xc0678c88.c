@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：处理 RTM_NEWADDR：解析地址、本地地址、广播、标签、前缀长与寿命属性，查找设备/in_dev 并分配 in_ifaddr，检查重复项并按 NLM_F_REPLACE 或修改寿命处理，设置默认掩码与 127.0.0.1 等，调用 __inet_insert_ifa 添加，失败 RCU 释放并返回错误。
 // 名称：inet_rtm_newaddr
 // 地址：0xc0678c88
 // 组件：Linux

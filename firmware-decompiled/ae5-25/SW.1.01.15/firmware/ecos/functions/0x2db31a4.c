@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x208 处的操作。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_ram_02d1adfc、FUN_ram_02d1ad52、FUN_ram_02db2b40、FUN_ram_02db2ff4、FUN_ram_02db2ede，使用字符串 "[%s], terminate thread fail, line = %d "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02db31a4
 // 地址：0x2db31a4
 // 组件：eCos

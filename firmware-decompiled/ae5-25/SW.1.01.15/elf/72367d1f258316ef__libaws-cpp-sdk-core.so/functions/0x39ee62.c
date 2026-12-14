@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0038455a。
+// 功能：EndpointParameter 析构辅助：调用 38455a 清理 39fdee/39fe4c 查找用临时对象。
 // 名称：FUN_0039ee62
 // 地址：0x39ee62
 // 组件：libaws-cpp-sdk-core.so

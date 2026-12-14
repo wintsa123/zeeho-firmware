@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、png_malloc_warn 的调用。
+// 功能：实现 png_set_iCCP：设置、写入或发送数据；调用 FUN_42057d44、FUN_42057058、FUN_42055688、strlen、png_malloc_warn，使用字符串 "Invalid iCCP compression method"，根据条件分支处理，读写参数对象字段。
 // 名称：png_set_iCCP
 // 地址：0x42065390
 // 组件：libpng16.so.16.37.0

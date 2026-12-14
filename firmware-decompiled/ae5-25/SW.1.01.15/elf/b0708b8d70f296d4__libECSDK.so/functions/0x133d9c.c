@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setCurlTimeout 的调用。
+// 功能：实现 interrupt：处理相关业务逻辑；调用 CarbitECSDK::NetworkOTA::interrupt、setCurlTimeout，返回处理结果。
 // 名称：interrupt
 // 地址：0x133d9c
 // 组件：libECSDK.so

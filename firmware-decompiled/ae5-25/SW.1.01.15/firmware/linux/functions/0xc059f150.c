@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf、warn_slowpath_null 的调用。
+// 功能：在 128 字节缓冲中拼接 SCSI 日志头：可选地写入“[设备名] ”，再按格式化模板追加设备标识信息。
 // 名称：sdev_format_header.constprop.0
 // 地址：0xc059f150
 // 组件：Linux

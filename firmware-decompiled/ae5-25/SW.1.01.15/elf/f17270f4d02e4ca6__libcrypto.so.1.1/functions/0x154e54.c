@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_new、OPENSSL_sk_num 的调用。
+// 功能：实现 TXT_DB_create_index：初始化、分配或创建对象并建立所需关联；调用 OPENSSL_LH_new、OPENSSL_sk_num、OPENSSL_sk_value、OPENSSL_LH_insert、OPENSSL_LH_retrieve，操作全局量 LAB_00154f0c、LAB_00154f28，根据条件分支处理，包含循环遍历。
 // 名称：TXT_DB_create_index
 // 地址：0x154e54
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Send_DM_Mode_Change_Event、CsrPmemAlloc 的调用。
+// 功能：实现 dm_unhandled_command：处理相关业务逻辑；调用 Send_DM_Mode_Change_Event、CsrPmemAlloc、__stack_chk_fail、memset、dm_hci_handle_and_tbdaddr，操作全局量 LAB_000e6acc、LAB_0026080e，根据条件分支处理，读写参数对象字段。
 // 名称：dm_unhandled_command
 // 地址：0x260734
 // 组件：libGbtsTask.so

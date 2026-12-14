@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：对 address_space 的指定范围发起回写：获取 bdi，若 mapping 有待回写 tag 则 do_writepages 并返回错误。
 // 名称：__filemap_fdatawrite_range
 // 地址：0xc0462d8c
 // 组件：Linux

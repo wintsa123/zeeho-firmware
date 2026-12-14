@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QAbstractItemView::setState 的调用。
+// 功能：实现 _q_columnsRemoved：处理相关业务逻辑；调用 QTreeViewPrivate::_q_columnsRemoved、FUN_41924a50、QWidget::isVisible、QAbstractItemView::setState、QAccessible::isActive，操作全局量 PTR_LAB_41929560_1_41a2ce2c，根据条件分支处理，返回处理结果。
 // 名称：_q_columnsRemoved
 // 地址：0x419427fa
 // 组件：libQt5Widgets.so.5.3.2

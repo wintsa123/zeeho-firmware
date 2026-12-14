@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_des_cfb64、EVP_add_cipher 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_des_cfb64、EVP_add_cipher、EVP_des_cfb1、EVP_des_cfb8、EVP_des_ede_cfb64，使用字符串 "DESX"。
 // 名称：FUN_00102f08
 // 地址：0x102f08
 // 组件：libcrypto.so.1.1

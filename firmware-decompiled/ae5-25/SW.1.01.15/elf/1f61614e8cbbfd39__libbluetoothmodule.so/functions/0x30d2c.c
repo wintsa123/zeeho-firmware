@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置自动确认状态：打印 param_1 并写入 this[0xc5]。
 // 名称：SetAutoConfirmState
 // 地址：0x30d2c
 // 组件：libbluetoothmodule.so

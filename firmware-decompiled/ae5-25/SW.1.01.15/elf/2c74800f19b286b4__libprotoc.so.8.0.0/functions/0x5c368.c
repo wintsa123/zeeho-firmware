@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、google::protobuf::io::Printer::Indent 的调用。
+// 功能：实现 GenerateParsingConstructor：初始化、分配或创建对象并建立所需关联；调用 google::protobuf::compiler::java::MessageGenerator::GenerateParsingConstructor、FUN_0005b478、google::protobuf::io::Printer::Print、$classname$、google::protobuf::io::Printer::Indent，使用字符串 "private $classname$…
 // 名称：GenerateParsingConstructor
 // 地址：0x5c368
 // 组件：libprotoc.so.8.0.0

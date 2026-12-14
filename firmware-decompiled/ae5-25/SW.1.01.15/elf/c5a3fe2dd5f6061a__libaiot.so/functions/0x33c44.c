@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_sprintf 的调用。
+// 功能：实现 core_auth_mqtt_clientid：处理相关业务逻辑；调用 core_sprintf，使用字符串 "2524608000000"。
 // 名称：core_auth_mqtt_clientid
 // 地址：0x33c44
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TaskWrapper、aws_mem_release 的调用。
+// 功能：释放 Io::TaskWrapper：调用其析构（清理任务回调与内部状态）后用 aws_mem_release 归还对象内存。
 // 名称：Delete<Aws::Crt::Io::TaskWrapper>
 // 地址：0x401c82
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、kfree_skb 的调用。
+// 功能：metadata dst 的输入回调：首次调用时打印一次警告 Attempting to call input on metadata dst，然后释放 skb 返回 0。
 // 名称：dst_md_discard
 // 地址：0xc062e608
 // 组件：Linux

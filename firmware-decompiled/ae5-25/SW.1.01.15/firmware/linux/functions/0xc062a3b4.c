@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x1a 写入 param_2 偏移 4 处的操作。
+// 功能：默认的时间戳信息回调：填写 SOF_TIMESTAMPING 软件能力掩码（0x1a）并把硬件 PHC 索引置为 -1。
 // 名称：ethtool_op_get_ts_info
 // 地址：0xc062a3b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：读取不受 NTP 调整的 CLOCK_MONOTONIC_RAW 时间
 // 名称：ktime_get_raw
 // 地址：0xc0448704
 // 组件：Linux

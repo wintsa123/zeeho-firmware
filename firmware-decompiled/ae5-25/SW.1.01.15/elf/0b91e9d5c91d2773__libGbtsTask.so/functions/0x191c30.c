@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdSendSearchResultInd、CsrBtSdSearchCompleteHandler 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00190ebc、FUN_00190f58、CsrBtSdSendSearchResultInd、CsrBtSdSearchCompleteHandler、__stack_chk_fail，操作全局量 LAB_00191cba、LAB_00191cc6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00191c30
 // 地址：0x191c30
 // 组件：libGbtsTask.so

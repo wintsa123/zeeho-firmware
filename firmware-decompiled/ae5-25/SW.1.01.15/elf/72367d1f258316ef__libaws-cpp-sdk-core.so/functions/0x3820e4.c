@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Config 的 CleanupConfigAndCredentialsCacheManager 实现：清理全局配置与凭据缓存管理器单例及其缓存内容。
 // 名称：CleanupConfigAndCredentialsCacheManager
 // 地址：0x3820e4
 // 组件：libaws-cpp-sdk-core.so

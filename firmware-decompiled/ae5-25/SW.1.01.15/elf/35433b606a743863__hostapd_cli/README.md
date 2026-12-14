@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 183 · 未确认 87 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 183 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/bin/hostapd_cli`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x11ac0](functions/0x11ac0.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11af0](functions/0x11af0.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11b14](functions/0x11b14.c) 直接返回，伪代码中未见其他操作。
+- [0x11ba0](functions/0x11ba0.c) 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 puts、strlen、FUN\_00013204、printf，使用字符串 "Not connected to hostapd - command dropped."，并访问全局量 DAT\_0002a194，根据条件分支处理。
+- [0x11cc4](functions/0x11cc4.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strchr、FUN\_00015000、FUN\_000145c8、snprintf、FUN\_0001396e，使用字符串 "AP-STA-CONNECTED"，并访问全局量 PTR\_LOOP\_0002a15c，根据条件分支处理。
 
 ## 调用线索
 
-[0x11340](functions/0x11340.c) → [0x11af0](functions/0x11af0.c) · [0x11b64](functions/0x11b64.c) → [0x11b14](functions/0x11b14.c) · [0x11ba0](functions/0x11ba0.c) → [0x13204](functions/0x13204.c) · [0x11c40](functions/0x11c40.c) → [0x11ba0](functions/0x11ba0.c) · [0x11cc4](functions/0x11cc4.c) → [0x15000](functions/0x15000.c)
+[0x11ba0](functions/0x11ba0.c) → [0x13204](functions/0x13204.c) · [0x11cc4](functions/0x11cc4.c) → [0x15000](functions/0x15000.c) · [0x11cc4](functions/0x11cc4.c) → [0x145c8](functions/0x145c8.c) · [0x11cc4](functions/0x11cc4.c) → [0x1396e](functions/0x1396e.c) · [0x11cc4](functions/0x11cc4.c) → [0x13a08](functions/0x13a08.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

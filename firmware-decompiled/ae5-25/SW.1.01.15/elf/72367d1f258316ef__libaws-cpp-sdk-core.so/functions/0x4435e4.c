@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：处理解码 END_STREAM：记录结束时间并计算流耗时，校验已接收数据量与 content-length 一致（有尾部头或非固定长度场景例外），不符则按协议错误重置流；否则转为 CLOSED 或 HALF_CLOSED_REMOTE 并通知连接流关闭
 // 名称：aws_h2_stream_on_decoder_end_stream
 // 地址：0x4435e4
 // 组件：libaws-cpp-sdk-core.so

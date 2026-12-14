@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d13e50、FUN_ram_02d13d84。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d13e50、FUN_ram_02d13d84、FUN_ram_02e6869e、FUN_ram_02e380ca、FUN_ram_02d13f08，使用字符串 "[Disp][%s:%d] Invalid saturation range:=%lf, …"，根据条件分支处理，返回处理结果。
 // 名称：FUN_ram_02e439bc
 // 地址：0x2e439bc
 // 组件：eCos

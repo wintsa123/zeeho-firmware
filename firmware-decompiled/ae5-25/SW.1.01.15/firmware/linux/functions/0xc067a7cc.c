@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 inet ioctl：分派 SIOCGSTAMP/SIOCGSTAMPNS 时间戳、SIOCADDRT/SIOCDELRT 路由操作、SIOCGIF*/SIOCSIF* 接口操作、SIOC*ARP 操作到对应处理函数，其他请求转给协议 ioctl 回调，未支持返回 -EINVAL。
 // 名称：inet_ioctl
 // 地址：0xc067a7cc
 // 组件：Linux

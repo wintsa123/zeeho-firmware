@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_get_local_port_range、prandom_u32 的调用。
+// 功能：分配本地 UDP 端口：未指定端口时在 ip_local_port_range 内随机起点、随机步长扫描，利用端口位图跳过占用并检查冲突；指定端口时直接验证，结合 reuseport 组尝试加入或新建，成功后写入端口并挂入哈希链表。
 // 名称：udp_lib_get_port
 // 地址：0xc0673d60
 // 组件：Linux

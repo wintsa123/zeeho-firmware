@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 GOMP_offload_register_ver：初始化、分配或创建对象并建立所需关联；调用 FUN_00019fd8、offload、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier，使用字符串 "Library too old for offload (version %u < %u)"，并访问全局量 DAT_000423d4，根据条件分支处理。
 // 名称：GOMP_offload_register_ver
 // 地址：0x29df4
 // 组件：libgomp.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_4 与掩码 0x2000 按位与的结果是否为零。
+// 功能：实现 dfb_clip_blit_flipped_rotated：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x3002000、0x2000000、0x2000001。
 // 名称：dfb_clip_blit_flipped_rotated
 // 地址：0x76e84
 // 组件：libdirectfb-1.6.so.0.3.0

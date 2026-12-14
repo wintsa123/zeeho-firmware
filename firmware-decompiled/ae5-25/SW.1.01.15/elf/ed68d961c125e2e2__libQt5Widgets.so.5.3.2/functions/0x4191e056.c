@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::beginRemoveRows、QAbstractItemModel::endRemoveRows 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4191c8f4、FUN_418cd85a、FUN_4191c8d0、QAbstractItemModel::beginRemoveRows、FUN_4192066e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4191e056
 // 地址：0x4191e056
 // 组件：libQt5Widgets.so.5.3.2

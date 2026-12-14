@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、PE_GetState 的调用。
+// 功能：实现 pause：处理相关业务逻辑；调用 playback::PePlayer::pause、LogPrint、PE_GetState、PE_Pause，使用字符串 "<0>[xxxxxxxxxx][%s %s %s %d]"，根据条件分支处理，读写参数对象字段。
 // 名称：pause
 // 地址：0x15e34
 // 组件：libplaybackfunction.so

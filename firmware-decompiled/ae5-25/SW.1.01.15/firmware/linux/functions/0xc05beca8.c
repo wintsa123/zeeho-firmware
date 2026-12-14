@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：释放 USB 端点已分配的流：调用 HCD 的 free_streams 回调。
 // 名称：usb_free_streams
 // 地址：0xc05beca8
 // 组件：Linux

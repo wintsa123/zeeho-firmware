@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把节点追加到 aws_linked_list 尾部，并断言链表尾哨兵的 prev 指向该节点。
 // 名称：FUN_00407e58
 // 地址：0x407e58
 // 组件：libaws-cpp-sdk-core.so

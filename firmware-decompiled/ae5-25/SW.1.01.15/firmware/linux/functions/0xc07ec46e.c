@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __register_mtd_parser 的调用。
+// 功能：初始化 MTD 命令行分区解析：若已有 mtdparts 启动参数则转存到解析器命令缓存，并向 MTD 核心注册命令行解析器。
 // 名称：cmdline_parser_init
 // 地址：0xc07ec46e
 // 组件：Linux

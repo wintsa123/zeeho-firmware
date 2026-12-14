@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_q_add 的调用。
+// 功能：唤醒指定消息队列的接收等待者：遍历 q_receivers 链表，把每个等待者从链表摘除并用 wake_q_add 登记到 wake_q，供后续 wake_up_q 统一唤醒。
 // 名称：ss_wakeup.constprop.0
 // 地址：0xc04fbc78
 // 组件：Linux

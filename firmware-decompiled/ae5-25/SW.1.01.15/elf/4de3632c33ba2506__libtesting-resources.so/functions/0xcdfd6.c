@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取 vector<string> 源/目标底层指针后调用 __relocate_a_1<string> 重定位区间并返回尾指针。
 // 名称：__relocate_a<std::__cxx11::string*,std::__cxx11::string*,std::allocator<std::__cxx11::string>>
 // 地址：0xcdfd6
 // 组件：libtesting-resources.so

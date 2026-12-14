@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_bad_cast、_M_widen_init 的调用。
+// 功能：实现 widen：处理相关业务逻辑；调用 std::ios::widen、__throw_bad_cast、_M_widen_init，根据条件分支处理，返回处理结果。
 // 名称：widen
 // 地址：0x23a0fc
 // 组件：libECSDK.so

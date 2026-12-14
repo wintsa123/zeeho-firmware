@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 66 · 未确认 10 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 66 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libspchannel.so.2.20.4`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · RegisterCallback、UnregisterCallback。以下功能依据静态注释推断。
+共享库 · read、do\_splat、do\_move\_forward。以下功能依据静态注释推断。
 
-- [0x120fc](functions/0x120fc.c) 直接返回常量 0。
-- [0x12100](functions/0x12100.c) 直接返回常量 0。
-- [0x12104](functions/0x12104.c) 原样返回传入的 param\_1。
+- [0x12108](functions/0x12108.c) 实现 read：查询、读取或获取所需数据；调用 spchannel::SPChannelImpl::read，读写参数对象字段，返回处理结果。
+- [0x12124](functions/0x12124.c) 实现 do\_splat：处理相关业务逻辑；包含循环遍历，读写参数对象字段。
+- [0x12140](functions/0x12140.c) 实现 do\_move\_forward：复制、移动或整理数据；操作全局量 LAB\_00011fb0。
 
 ## 调用线索
 

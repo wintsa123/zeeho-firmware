@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 获取会话 ID；入参 param_1、param_2，并写入 p1+0x228 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_client_hello_get_compression_methods_length
 // 地址：0x530d58
 // 组件：libaws-cpp-sdk-core.so

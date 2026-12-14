@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、htb_deactivate_prios 的调用。
+// 功能：子 qdisc 队列变空时的 HTB 通知：若叶子类有活跃优先级则调用 htb_deactivate_prios 将其从活跃红黑树摘除并清零 prio_activity，同时从活动链表解链。
 // 名称：htb_qlen_notify
 // 地址：0xc064319c
 // 组件：Linux

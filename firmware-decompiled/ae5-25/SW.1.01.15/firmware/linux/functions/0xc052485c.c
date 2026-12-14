@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_put 的调用。
+// 功能：减少 gendisk 引用计数：通过 kobject_put 触发磁盘对象释放。
 // 名称：put_disk
 // 地址：0xc052485c
 // 组件：Linux

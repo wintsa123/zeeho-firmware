@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_metatype_id、QMetaType::typeName 的调用。
+// 功能：QMetaTypeId<QList<int>>::qt_metatype_id：构造 "QList<int>" 类型名，查询或动态注册 QList<int> 元类型并返回 ID。
 // 名称：qt_metatype_id
 // 地址：0xa530c
 // 组件：libsetupviews.so.1.0.0

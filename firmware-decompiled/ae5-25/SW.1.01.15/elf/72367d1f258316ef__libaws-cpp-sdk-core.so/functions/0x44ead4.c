@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_string_new_from_cursor 的调用。
+// 功能：替换字符串槽位：输入游标为空时销毁旧字符串并置空，否则按游标创建新字符串、销毁旧值并替换，分配失败返回 -1
 // 名称：FUN_0044ead4
 // 地址：0x44ead4
 // 组件：libaws-cpp-sdk-core.so

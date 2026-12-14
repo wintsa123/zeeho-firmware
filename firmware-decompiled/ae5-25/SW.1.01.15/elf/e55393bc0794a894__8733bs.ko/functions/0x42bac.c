@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_btcoex_IsBtControlLps、_rtw_get_current_time 的调用。
+// 功能：实现 traffic_check_for_leave_lps：检查条件或比较数据并返回判断结果；调用 rtw_btcoex_IsBtControlLps、_rtw_get_current_time、_rtw_get_passing_time_ms、rtw_lps_ctrl_wk_cmd，操作全局量 DAT_001c62b4，根据条件分支处理，读写参数对象字段。
 // 名称：traffic_check_for_leave_lps
 // 地址：0x42bac
 // 组件：8733bs.ko

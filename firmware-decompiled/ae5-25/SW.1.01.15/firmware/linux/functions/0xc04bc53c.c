@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__wake_up_locked_key 的调用。
+// 功能：读取 eventfd 并同时移除等待项：关中断下按 EFD_SEMAPHORE 标志决定读取值为 1 还是全部计数，写回输出后从计数中扣除，把等待项从 ctx->wqh 摘除并毒化；读到非 0 时唤醒其他等待者（key 4）；读值为 0 返回 -EAGAIN，否则 0
 // 名称：eventfd_ctx_remove_wait_queue
 // 地址：0xc04bc53c
 // 组件：Linux

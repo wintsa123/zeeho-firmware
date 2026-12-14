@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、std::terminate 的调用。
+// 功能：实现 __cxa_pure_virtual：处理相关业务逻辑；调用 write、std::terminate，使用字符串 "pure virtual method called "。
 // 名称：__cxa_pure_virtual
 // 地址：0x41c9ce24
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str 的调用。
+// 功能：实现 asCString：处理相关业务逻辑；调用 Json::Value::asCString、std::__cxx11::ostringstream::ostringstream、std::__cxx11::stringbuf::str、throwLogicError、operator_delete，使用字符串 "in Json::Value::asCString(): requires stringV…"，根据条件分支处理，返回处理结果。
 // 名称：asCString
 // 地址：0x179784
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chbw_to_freq_range、rtw_ch2freq 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtw_chbw_to_freq_range、rtw_ch2freq、warn_slowpath_null、_rtw_get_current_time、_rtw_ms_to_systime，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme_e…"，并访问全局量 DAT_001b7740，根据条件分支处理。
 // 名称：FUN_0002b956
 // 地址：0x2b956
 // 组件：8733bs.ko

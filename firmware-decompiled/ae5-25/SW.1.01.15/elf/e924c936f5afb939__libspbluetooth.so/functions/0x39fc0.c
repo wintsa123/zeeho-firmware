@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor 的调用。
+// 功能：实现 btSrvTest_vcoSwitchHop：检查条件或比较数据并返回判断结果；调用 spbt::BpBlueToothImpl::btSrvTest_vcoSwitchHop、android::Parcel::Parcel、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：btSrvTest_vcoSwitchHop
 // 地址：0x39fc0
 // 组件：libspbluetooth.so

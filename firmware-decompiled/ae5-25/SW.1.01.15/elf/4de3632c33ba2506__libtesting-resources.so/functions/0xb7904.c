@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：类型参数化测试的注册辅助：解析套件 SetUp/TearDown 钩子与工厂并调用 MakeAndRegisterTestInfo。
 // 名称：FUN_000b7904
 // 地址：0xb7904
 // 组件：libtesting-resources.so

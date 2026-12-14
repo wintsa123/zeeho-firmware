@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::format、QImage::convertToFormat_helper 的调用。
+// 功能：实现 qt_blurImage：处理相关业务逻辑；调用 QImage::format、QImage::convertToFormat_helper、QImage::~QImage、NAN、QImage::width，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：qt_blurImage
 // 地址：0x41990d20
 // 组件：libQt5Widgets.so.5.3.2

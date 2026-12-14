@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Rb_tree_const_iterator、_M_erase_aux 的调用。
+// 功能：实现 erase[abi:cxx11]：清理、释放相关资源或注销对象；调用 erase_abi_cxx11_、_Rb_tree_const_iterator、_M_erase_aux。
 // 名称：erase[abi:cxx11]
 // 地址：0x2f3598
 // 组件：libaws-cpp-sdk-s3.so

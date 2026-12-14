@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_image_get_buffer_size 的调用。
+// 功能：实现 av_image_copy_to_buffer：复制、移动或整理数据；调用 av_pix_fmt_desc_get、av_image_get_buffer_size、av_image_fill_linesizes、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_image_copy_to_buffer
 // 地址：0x2239c
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar3 与掩码 0x8000 按位与的结果是否为零。
+// 功能：实现 _gfortran_st_inquire：处理相关业务逻辑；调用 FUN_00091a8c、FUN_00099298、FUN_0008bb84、FUN_00099524、FUN_00022a50，使用字符串 "UNDEFINED"，并访问全局量 LAB_0008c632，根据条件分支处理。
 // 名称：_gfortran_st_inquire
 // 地址：0x8c5f8
 // 组件：libgfortran.so.5.0.0

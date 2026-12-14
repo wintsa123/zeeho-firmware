@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：写入 IHU 硬件版本属性：把字符串以 persist.ihu.hardware 为键调用 property_set。
 // 名称：SetSYS_PROP_IHU_HW_VERSION_MENU
 // 地址：0x14c600
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x9d5 处的操作。
+// 功能：实现 map_handle_notification_data：解析输入并执行相应处理流程；调用 __stack_chk_fail、FUN_000ff5fc，操作全局量 LAB_001008d2、LAB_00100866，根据条件分支处理，包含循环遍历。
 // 名称：map_handle_notification_data
 // 地址：0x100838
 // 组件：libGbtsTask.so

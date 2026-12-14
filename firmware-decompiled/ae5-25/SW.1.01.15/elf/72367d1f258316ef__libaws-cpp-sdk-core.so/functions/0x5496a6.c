@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_005494e8、FUN_00547e18。
+// 功能：将当前 TLV 解析为布尔值输出；入参 param_1、param_2，主要调用 FUN_005494e8、FUN_00547e18，返回布尔判断结果。
 // 名称：aws_der_decoder_tlv_boolean
 // 地址：0x5496a6
 // 组件：libaws-cpp-sdk-core.so

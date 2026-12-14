@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x8b8 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0008cde0、FUN_000a77f8、FUN_000912d6、FUN_000204c8、FUN_000912ec，使用字符串 "Could not disable PrivacyInvoked for interfac…"，并访问全局量 DAT_00157976，根据条件分支处理。
 // 名称：FUN_0008a10c
 // 地址：0x8a10c
 // 组件：wpa_supplicant

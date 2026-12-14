@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_dostring、strncpy 的调用。
+// 功能：sysctl 设置 devkmsg 日志级别：proc_dostring 解析写入字符串，成功则调用 __control_devkmsg 更新 devkmsg_log 状态。
 // 名称：devkmsg_sysctl_set_loglvl
 // 地址：0xc043d1d8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_find_device、put_device 的调用。
+// 功能：scsi 设备序列推进：把序列位置加一后通过 bus_find_device 取下一个设备，并释放当前设备引用。
 // 名称：scsi_seq_next
 // 地址：0xc059ebc0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_string、aws_get_platform_directory_separator 的调用。
+// 功能：解析 AWS 配置/凭证路径：展开 ~、环境变量或相对路径，拼接目录分隔符并返回字符串；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054bd3a
 // 地址：0x54bd3a
 // 组件：libaws-cpp-sdk-core.so

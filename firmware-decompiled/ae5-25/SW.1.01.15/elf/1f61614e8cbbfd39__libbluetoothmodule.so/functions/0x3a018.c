@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：断开 A2DP-sink 连接：按 profile 掩码调用底层断开接口，非零返回值记错误日志并作为布尔结果返回。
 // 名称：BTIMPL_Disconnect_Profile_A2dpsink
 // 地址：0x3a018
 // 组件：libbluetoothmodule.so

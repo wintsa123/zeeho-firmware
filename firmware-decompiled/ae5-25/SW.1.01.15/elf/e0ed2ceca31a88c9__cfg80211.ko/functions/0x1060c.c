@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、rtnl_lock 的调用。
+// 功能：实现 wiphy_unregister：清理、释放相关资源或注销对象；调用 software_udf、rtnl_lock、rtnl_unlock、init_wait_entry、prepare_to_wait_event，使用字符串 "net/wireless/core.c"，并访问全局量 LAB_0001072c，根据条件分支处理。
 // 名称：wiphy_unregister
 // 地址：0x1060c
 // 组件：cfg80211.ko

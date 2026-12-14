@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObjectPrivate::QObjectPrivate、QAbstractItemModelPrivate::defaultRoleNames 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObjectPrivate::QObjectPrivate、QAbstractItemModelPrivate::defaultRoleNames、FUN_4186dff2、FUN_41920154、FUN_41948000，操作全局量 PTR_FUN_419200c0_1_41a2cc80、DAT_41a27f78，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41948078
 // 地址：0x41948078
 // 组件：libQt5Widgets.so.5.3.2

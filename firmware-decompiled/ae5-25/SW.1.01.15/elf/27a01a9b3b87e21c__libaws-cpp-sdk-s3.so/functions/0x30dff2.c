@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：实现 __get_helper<0u,std::__cxx11::string*,Aws::ArrayDeleter<std::__cxx11::string>>：查询、读取或获取所需数据；调用 Aws::ArrayDeleter<std::__cxx11::string > >、Aws::ArrayDeleter<std::__cxx11::string>>、_M_head。
 // 名称：__get_helper<0u,std::__cxx11::string*,Aws::ArrayDeleter<std::__cxx11::string>>
 // 地址：0x30dff2
 // 组件：libaws-cpp-sdk-s3.so

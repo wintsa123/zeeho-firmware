@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncmp、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000204c8、strncmp、snprintf、FUN_000e29b8、FUN_000eb010，使用字符串 "nl80211: Re-use existing monitor interface: r…"，并访问全局量 DAT_0017212c，根据条件分支处理。
 // 名称：FUN_000e9788
 // 地址：0xe9788
 // 组件：wpa_supplicant

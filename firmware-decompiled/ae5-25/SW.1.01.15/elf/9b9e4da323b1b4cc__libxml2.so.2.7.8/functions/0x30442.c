@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserPrintFileInfo、__xmlGenericError 的调用。
+// 功能：实现 xmlParserError：输出日志或调试信息；调用 xmlParserPrintFileInfo、__xmlGenericError、__xmlGenericErrorContext、xmlParserPrintFileContext、vsnprintf，使用字符串 "error:"，并访问全局量 LAB_000304f2，根据条件分支处理。
 // 名称：xmlParserError
 // 地址：0x30442
 // 组件：libxml2.so.2.7.8

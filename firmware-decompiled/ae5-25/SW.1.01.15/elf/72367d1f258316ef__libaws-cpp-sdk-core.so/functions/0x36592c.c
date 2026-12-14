@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::fpos::operator_cast_to_long_long、__assert_fail 的调用。
+// 功能：把事件流缓冲的读写位置设置到给定绝对位置，返回位置或失败标记。
 // 名称：seekpos
 // 地址：0x36592c
 // 组件：libaws-cpp-sdk-core.so

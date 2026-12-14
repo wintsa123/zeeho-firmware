@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
+// 功能：实现 bn_mul_mont_fixed_top：处理相关业务逻辑；调用 BN_CTX_start、BN_CTX_get、bn_sqr_fixed_top、bn_mul_fixed_top、FUN_001c63b8，根据条件分支处理。
 // 名称：bn_mul_mont_fixed_top
 // 地址：0x1c68a8
 // 组件：libECSDK.so

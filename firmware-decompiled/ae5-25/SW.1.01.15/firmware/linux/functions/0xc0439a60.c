@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 task_rq_lock、update_rq_clock 的调用。
+// 功能：DL 定时器回调：task_rq_lock 锁 rq、update_rq_clock 更新时钟，检查任务状态并 replenish_dl_entity，必要时重新 enqueue_task_dl、resched_curr，最后释放任务引用。
 // 名称：dl_task_timer
 // 地址：0xc0439a60
 // 组件：Linux

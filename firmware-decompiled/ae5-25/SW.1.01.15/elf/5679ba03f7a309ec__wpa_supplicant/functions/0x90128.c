@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 memcmp、FUN_000204c8、FUN_000b3e40、FUN_00020d64、FUN_000c3126，使用字符串 "hostapd_notif_assoc: Skip event with no addre…"，并访问全局量 LAB_0009013e，按多分支选择处理路径。
 // 名称：FUN_00090128
 // 地址：0x90128
 // 组件：wpa_supplicant

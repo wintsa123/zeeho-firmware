@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__libc_alloca_cutoff 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_41e29fa0、strlen、__libc_alloca_cutoff、malloc、mempcpy，使用字符串 "services"，并访问全局量 DAT_41e64758，根据条件分支处理。
 // 名称：FUN_41e28f18
 // 地址：0x41e28f18
 // 组件：libc-2.30.so

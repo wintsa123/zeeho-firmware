@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、GenerateTypeRegistrations 的调用。
+// 功能：实现 GenerateTypeRegistrations：处理相关业务逻辑；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateTypeRegistrations、google::protobuf::io::Printer::Print、google::protobuf::MessageFactory::InternalRegisterGeneratedMessage、$classname$::default_instance，使用字符串…
 // 名称：GenerateTypeRegistrations
 // 地址：0x49c1c
 // 组件：libprotoc.so.8.0.0

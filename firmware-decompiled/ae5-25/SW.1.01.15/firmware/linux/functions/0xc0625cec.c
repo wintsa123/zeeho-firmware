@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release、kmem_cache_free 的调用。
+// 功能：释放 GRO 过程中被保留的 skb 头：若该 skb 带 dst 则 dst_release，随后用 kmem_cache_free 回收 skb 头到 skbuff 缓存。
 // 名称：napi_skb_free_stolen_head
 // 地址：0xc0625cec
 // 组件：Linux

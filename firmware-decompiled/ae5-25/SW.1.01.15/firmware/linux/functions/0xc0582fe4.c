@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：显示设备的 online 状态：读取 dev->flags 的 bit1 并取反输出 0/1。
 // 名称：online_show
 // 地址：0xc0582fe4
 // 组件：Linux

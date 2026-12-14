@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __msecs_to_jiffies 的调用。
+// 功能：printk 时间限速辅助：用当前 jiffies 与上次打印时间比较，按 __msecs_to_jiffies 换算间隔判断是否允许输出。
 // 名称：printk_timed_ratelimit
 // 地址：0xc043c624
 // 组件：Linux

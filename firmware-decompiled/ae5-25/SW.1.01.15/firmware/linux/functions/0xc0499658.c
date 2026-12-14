@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_cache_page、software_udf 的调用。
+// 功能：读取基于 page cache 的符号链接目标：用 read_cache_page/pagecache_get_page 取 inode 的第 0 页，返回页指针作为 link 对象；失败返回错误指针。
 // 名称：page_get_link
 // 地址：0xc0499658
 // 组件：Linux

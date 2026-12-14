@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、printk 的调用。
+// 功能：实现 phydm_fahm_set_th_reg：设置、写入或发送数据；调用 odm_set_bb_reg、printk，使用字符串 "%s%sRTW: [PHYDM] Update FAHM_th[H->L]=[%d %d …"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_fahm_set_th_reg
 // 地址：0xe548e
 // 组件：8733bs.ko

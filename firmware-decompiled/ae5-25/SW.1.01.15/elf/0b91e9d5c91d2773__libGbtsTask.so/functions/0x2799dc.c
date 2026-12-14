@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy 的调用。
+// 功能：实现 att_dm_sm_data_sign_req：转换、编码或序列化数据；调用 CsrPmemAlloc、memset、tbdaddr_copy、__stack_chk_fail、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：att_dm_sm_data_sign_req
 // 地址：0x2799dc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_acquire 的调用。
+// 功能：递增 PKCS#11 库对象引用计数
 // 名称：aws_pkcs11_lib_acquire
 // 地址：0x473314
 // 组件：libaws-cpp-sdk-core.so

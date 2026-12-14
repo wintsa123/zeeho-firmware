@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、wmemchr 的调用。
+// 功能：实现 getline：处理相关业务逻辑；调用 std::wistream::getline、sentry::sentry、wmemchr、wmemcpy、wios::clear，操作全局量 LAB_41caf324、LAB_41caf4ca，根据条件分支处理，包含循环遍历。
 // 名称：getline
 // 地址：0x41caf2fc
 // 组件：libstdc++.so.6.0.28

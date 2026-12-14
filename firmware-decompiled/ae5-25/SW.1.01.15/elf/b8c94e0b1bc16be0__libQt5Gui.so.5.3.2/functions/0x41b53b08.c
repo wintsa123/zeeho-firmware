@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 verifyHeader：检查条件或比较数据并返回判断结果；调用 QFontEngineQPA::verifyHeader，操作全局量 LAB_41b53b90、DAT_41bcf04c，根据条件分支处理，包含循环遍历。
 // 名称：verifyHeader
 // 地址：0x41b53b08
 // 组件：libQt5Gui.so.5.3.2

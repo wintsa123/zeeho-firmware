@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：在已分配的红黑树结点上用 const string& 拷贝构造 std::set<string> 的结点值。
 // 名称：_M_construct_node<std::__cxx11::string_const&>
 // 地址：0xd1c48
 // 组件：libtesting-resources.so

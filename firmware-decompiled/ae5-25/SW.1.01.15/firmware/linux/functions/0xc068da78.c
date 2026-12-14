@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、__local_bh_enable_ip 的调用。
+// 功能：注销 xfrm 模式：清空 mode 槽位并 module_put 释放模块引用。
 // 名称：xfrm_unregister_mode
 // 地址：0xc068da78
 // 组件：Linux

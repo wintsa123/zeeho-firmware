@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、WithBool 的调用。
+// 功能：Document::WithBool(const string&, bool)：键转 c_str 后委托 char* 键版本写入布尔值。
 // 名称：WithBool
 // 地址：0x346632
 // 组件：libaws-cpp-sdk-core.so

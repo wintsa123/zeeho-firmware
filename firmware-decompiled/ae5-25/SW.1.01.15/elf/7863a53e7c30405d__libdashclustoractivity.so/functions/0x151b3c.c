@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、memcmp 的调用。
+// 功能：移除未配对失败项：detach 后遍历绑定设备列表，与失败地址列表逐项比较，删除未配对成功的项并释放。
 // 名称：RemoveUnPairedFailed
 // 地址：0x151b3c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：网卡启用(ip_mc_up)处理：遍历设备的组播组重新ip_mc_inc_group并ip_mc_filter_add恢复硬件过滤。
 // 名称：ip_mc_up
 // 地址：0xc067c1d8
 // 组件：Linux

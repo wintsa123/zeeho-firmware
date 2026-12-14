@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、X509V3_get_section 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strcmp、X509V3_get_section、X509V3_parse_list、ERR_put_error、v2i_GENERAL_NAMES，使用字符串 "fullname"，并访问全局量 LAB_0016b8f6，根据条件分支处理。
 // 名称：FUN_0016b7f0
 // 地址：0x16b7f0
 // 组件：libcrypto.so.1.1

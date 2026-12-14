@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的查找路径（yaffs_find_or_create_by_number），调用 yaffs_new_obj。
+// 功能：按对象号查找或创建对象：对象号小于 1 时直接创建新对象，否则在哈希桶中查找，已存在且未删除则返回，若已软删或未找到则调用 yaffs_new_obj 创建。
 // 名称：yaffs_find_or_create_by_number
 // 地址：0xc04f1b70
 // 组件：Linux

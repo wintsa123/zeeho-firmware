@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strings::SubstituteAndAppend、DebugString 的调用。
+// 功能：实现 DebugString[abi:cxx11]：输出日志或调试信息；调用 google::protobuf::FieldDescriptor::DebugString_abi_cxx11_、strings::SubstituteAndAppend、DebugString、std::__throw_length_error、std::__cxx11::string::_M_append，使用字符串 "extend .$0 { "，根据条件分支处理，读写参数对象字段。
 // 名称：DebugString[abi:cxx11]
 // 地址：0x65584
 // 组件：libprotobuf.so.8.0.0

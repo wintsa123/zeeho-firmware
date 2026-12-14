@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：获取或创建 inode 的 file_lock_context：从缓存 DAT_c0800a28 分配对象并初始化三组自指链表头（+0、+8、+0x10）；用原子比较交换尝试把 inode->i_flc_ctx（+0xc0）从 0 置为该对象；若已被其他任务抢先设置则释放新对象并返回现有 context，分配失败返回 NULL
 // 名称：locks_get_lock_context.part.0
 // 地址：0xc04bf074
 // 组件：Linux

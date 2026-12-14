@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、QMessageLogger::debug 的调用。
+// 功能：列表项点击：校验索引后打印调试信息，读取该索引文本并调用 itemClicked 处理。
 // 名称：itemClied
 // 地址：0x41ea35e4
 // 组件：libcomviews.so.1.0.0

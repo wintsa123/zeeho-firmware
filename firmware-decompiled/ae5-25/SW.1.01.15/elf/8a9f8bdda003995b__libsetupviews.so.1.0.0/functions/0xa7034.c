@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupFilterArea::slopeChange、SetupFilterArea::adjustPointChange 的调用。
+// 功能：SetupFilterArea 信号分发器：case0 调用 slopeChange(int)，case1 调用 adjustPointChange(int,int)；case10 清理两种方法连接记录。
 // 名称：FUN_000a7034
 // 地址：0xa7034
 // 组件：libsetupviews.so.1.0.0

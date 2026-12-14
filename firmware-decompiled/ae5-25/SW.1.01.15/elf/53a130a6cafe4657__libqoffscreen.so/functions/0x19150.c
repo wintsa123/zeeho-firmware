@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::freeNode、QHashData::rehash 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_000194bc、FUN_0001950c、QHashData::freeNode、QHashData::rehash、QPlatformWindow::~QPlatformWindow，操作全局量 PTR_FUN_00019150_1_0002faac、DAT_000304a8，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00019150
 // 地址：0x19150
 // 组件：libqoffscreen.so

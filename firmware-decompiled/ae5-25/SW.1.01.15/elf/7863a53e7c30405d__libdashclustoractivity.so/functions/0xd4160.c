@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toInt、QString::toStdString_abi_cxx11_ 的调用。
+// 功能：platformtheme::InteractionEggs_updata(QVariant)：取动画当前值转 int，计算帧编号 (v+7)*2，按 "%s%05d.png" 拼接文件名加载 QPixmap，设置到 this+0x3f8 的图形项并输出调试日志。
 // 名称：InteractionEggs_updata
 // 地址：0xd4160
 // 组件：libdashclustoractivity.so

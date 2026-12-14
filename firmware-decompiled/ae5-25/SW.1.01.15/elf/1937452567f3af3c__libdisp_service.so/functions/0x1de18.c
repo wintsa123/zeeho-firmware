@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 GetCodecSize：检查条件或比较数据并返回判断结果；调用 BpDispControl::GetCodecSize、android::Parcel::Parcel、__android_log_print、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "IDispControl"，根据条件分支处理，返回处理结果。
 // 名称：GetCodecSize
 // 地址：0x1de18
 // 组件：libdisp_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_fillattr、set_nlink 的调用。
+// 功能：实现 proc 目录的 getattr：取 inode 的 pde（inode-0x1c），当 pde 存在且其链接计数字段非零时先 set_nlink 更新 inode 链接数，再调用 generic_fillattr 填充 kstat；否则直接 generic_fillattr。
 // 名称：proc_getattr
 // 地址：0xc04c6bc4
 // 组件：Linux

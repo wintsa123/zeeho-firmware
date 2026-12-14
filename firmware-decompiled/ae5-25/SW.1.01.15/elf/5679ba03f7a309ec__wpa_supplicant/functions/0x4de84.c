@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0004ae24、FUN_000204c8、FUN_000257a0、FUN_000256e6、free，使用字符串 "P2P: Requested persistent group is already ru…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004de84
 // 地址：0x4de84
 // 组件：wpa_supplicant

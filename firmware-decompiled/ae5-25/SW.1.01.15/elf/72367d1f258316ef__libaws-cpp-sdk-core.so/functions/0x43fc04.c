@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：驱动帧编码器编码一帧：拒绝在前一帧未完成时切换帧，调用帧操作表的编码回调，按完成标志维护当前帧指针；失败时记录错误并置编码器粘性错误状态
 // 名称：aws_h2_encode_frame
 // 地址：0x43fc04
 // 组件：libaws-cpp-sdk-core.so

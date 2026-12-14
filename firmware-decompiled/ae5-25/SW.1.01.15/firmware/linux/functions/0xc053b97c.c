@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、__kmalloc 的调用。
+// 功能：动态分配缓冲区并初始化 kfifo：把请求 size 向上取整为 2 的幂后用 __kmalloc 分配（0x20 对齐），非法返回 -EINVAL、分配失败返回 -ENOMEM。
 // 名称：__kfifo_alloc
 // 地址：0xc053b97c
 // 组件：Linux

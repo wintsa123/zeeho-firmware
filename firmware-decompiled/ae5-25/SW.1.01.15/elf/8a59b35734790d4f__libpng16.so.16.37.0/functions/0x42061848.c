@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_free、png_malloc_warn 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 png_free、FUN_420617cc、png_malloc_warn、png_chunk_benign_error、FUN_42061734，使用字符串 "unknown chunk exceeds memory limits"，并访问全局量 LAB_420618de，根据条件分支处理。
 // 名称：FUN_42061848
 // 地址：0x42061848
 // 组件：libpng16.so.16.37.0

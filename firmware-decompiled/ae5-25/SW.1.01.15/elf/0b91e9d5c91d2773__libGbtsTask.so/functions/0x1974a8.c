@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmCallbackNew、CsrBtCmCallbackAddFct 的调用。
+// 功能：实现 CsrBtCmCallbackSendSimpleBlock：设置、写入或发送数据；调用 CsrBtCmCallbackNew、CsrBtCmCallbackAddFct、FUN_00197044、CsrSchedMessagePut、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmCallbackSendSimpleBlock
 // 地址：0x1974a8
 // 组件：libGbtsTask.so

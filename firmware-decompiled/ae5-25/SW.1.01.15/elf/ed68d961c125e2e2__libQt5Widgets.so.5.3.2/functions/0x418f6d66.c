@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontMetrics::QFontMetrics、QFontMetrics::height 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QStatusBar::event、QFontMetrics::QFontMetrics、QFontMetrics::height、QFontMetrics::~QFontMetrics、FUN_418f6e9a，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：event
 // 地址：0x418f6d66
 // 组件：libQt5Widgets.so.5.3.2

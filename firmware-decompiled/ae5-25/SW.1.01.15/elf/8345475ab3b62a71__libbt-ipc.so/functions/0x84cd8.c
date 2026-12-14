@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：读取 AEC 回声统计快照：把核心中的 ERL、ERLE、NLP 统计结构逐字段复制到三个输出对象。
 // 名称：WebRtcAec_GetEchoStats
 // 地址：0x84cd8
 // 组件：libbt-ipc.so

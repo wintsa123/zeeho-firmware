@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 External::tinyxml2::XMLNode::GetDocument、__assert_fail 的调用。
+// 功能：检查文档一致性后创建指定名称的同级元素，插入到当前节点之后，返回包装后的 XmlNode。
 // 名称：CreateSiblingElement
 // 地址：0x393c14
 // 组件：libaws-cpp-sdk-core.so

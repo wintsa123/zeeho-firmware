@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 avutil_configuration：处理相关业务逻辑；使用字符串 "--prefix=/home/l.wang/prebuilt_1118/prebuilts…"，返回处理结果。
 // 名称：avutil_configuration
 // 地址：0x3d2cc
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、rb_next 的调用。
+// 功能：销毁 rbtree 缓存：遍历红黑树节点并 rb_erase、kfree 释放。
 // 名称：regcache_rbtree_exit
 // 地址：0xc058f64c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
+// 功能：实现 value：处理相关业务逻辑；调用 QSettings::value、QVariant::QVariant、FUN_4156b3fa、FUN_414d7bdc，读写参数对象字段，返回处理结果。
 // 名称：value
 // 地址：0x4156b504
 // 组件：libQt5Core.so.5.3.2

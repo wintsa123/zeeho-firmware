@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findItem、calculateTabWidth 的调用。
+// 功能：实现 shapeLine：处理相关业务逻辑；调用 QTextEngine::shapeLine、findItem、FUN_41b1dfc0、FUN_41b185d8、calculateTabWidth，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：shapeLine
 // 地址：0x41b1c638
 // 组件：libQt5Gui.so.5.3.2

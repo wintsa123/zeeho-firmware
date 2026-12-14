@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ts_open、direct_messages_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 ts_open、direct_messages_error、ts_config、ts_close、snprintf，使用字符串 "DirectFB/tslib: Error opening `%s\'! "，并访问全局量 DAT_00024100，根据条件分支处理。
 // 名称：FUN_00011284
 // 地址：0x11284
 // 组件：libdirectfb_tslib.so

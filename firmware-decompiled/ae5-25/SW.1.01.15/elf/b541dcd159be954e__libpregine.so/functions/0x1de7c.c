@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreCreate、__android_log_print 的调用。
+// 功能：实现 SOBJ_Initialize：初始化、分配或创建对象并建立所需关联；调用 GL_SemaphoreCreate、__android_log_print，使用字符串 "SOBJ_IF Semaphor"，根据条件分支处理，返回处理结果。
 // 名称：SOBJ_Initialize
 // 地址：0x1de7c
 // 组件：libpregine.so

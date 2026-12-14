@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 生成 PQ 密钥共享；入参 param_1、param_2，主要调用 FUN_005174b4、FUN_0049fb44、FUN_004b4776、FUN_004fbab4，并写入 p1+0x2b0、p1+0x26c 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0051b1d8
 // 地址：0x51b1d8
 // 组件：libaws-cpp-sdk-core.so

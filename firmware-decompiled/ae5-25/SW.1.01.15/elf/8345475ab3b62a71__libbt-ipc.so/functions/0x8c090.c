@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、WebRtcSpl_ComplexBitReverse 的调用。
+// 功能：执行实数逆 FFT：从实数谱恢复复数谱，做位反转和复数 IFFT 后输出实数样本。
 // 名称：WebRtcSpl_RealInverseFFTC
 // 地址：0x8c090
 // 组件：libbt-ipc.so

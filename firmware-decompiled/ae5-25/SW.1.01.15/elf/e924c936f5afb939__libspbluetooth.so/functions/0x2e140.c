@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btPhoneMgr_setPlayRingtoneMode：设置、写入或发送数据；调用 spbt::BpBlueTooth::btPhoneMgr_setPlayRingtoneMode、__android_log_print，使用字符串 "SPBlueTooth"，返回处理结果。
 // 名称：btPhoneMgr_setPlayRingtoneMode
 // 地址：0x2e140
 // 组件：libspbluetooth.so

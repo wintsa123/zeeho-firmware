@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_IsInvalid、cJSON_IsString 的调用。
+// 功能：判断 JSON 值是否为字符串：无效节点直接返回 false，否则调用 cJSON_IsString 并返回其非 0 判定结果。
 // 名称：aws_json_value_is_string
 // 地址：0x568764
 // 组件：libaws-cpp-sdk-core.so

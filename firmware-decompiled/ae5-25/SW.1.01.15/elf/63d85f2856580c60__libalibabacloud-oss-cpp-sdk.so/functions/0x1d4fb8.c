@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 2。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00225d3c、FUN_00225d24、FUN_00225bd0、handle，使用字符串 "handle(%p)=> Send header: %.*s"，并访问全局量 DAT_0027c130，根据条件分支处理。
 // 名称：FUN_001d4fb8
 // 地址：0x1d4fb8
 // 组件：libalibabacloud-oss-cpp-sdk.so

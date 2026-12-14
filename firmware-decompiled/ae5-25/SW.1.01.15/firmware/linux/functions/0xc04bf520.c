@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：设置文件租约的 VFS 分发入口：若 file->f_op->setlease(+0x60) 非空且 inode 未置 0x08000000 标志位，则调用 f_op->setlease(file, cmd, lease, fl) 交给文件系统处理；否则调用本地 generic_setlease(...) 处理
 // 名称：vfs_setlease
 // 地址：0xc04bf520
 // 组件：Linux

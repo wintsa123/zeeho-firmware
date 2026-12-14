@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：查询 HTTP 连接是否打开：断言后调用 vtable 槽 +0x40 并返回结果。
 // 名称：aws_http_connection_is_open
 // 地址：0x4223b4
 // 组件：libaws-cpp-sdk-core.so

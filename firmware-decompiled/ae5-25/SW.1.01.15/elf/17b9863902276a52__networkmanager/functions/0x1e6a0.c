@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 network::WMSReplyCommon::WMSReplyCommon、android::RefBase::incStrong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、operator_new、network::WMSReplyCommon::WMSReplyCommon、android::RefBase::incStrong、std::__cxx11::string::_M_assign，使用字符串 "WifiServiceImpl"，并访问全局量 LAB_0001e742，按多分支选择处理路径。
 // 名称：FUN_0001e6a0
 // 地址：0x1e6a0
 // 组件：networkmanager

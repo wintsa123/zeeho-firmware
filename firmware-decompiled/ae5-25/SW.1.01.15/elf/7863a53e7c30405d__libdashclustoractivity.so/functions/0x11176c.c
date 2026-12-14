@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、std::__throw_logic_error 的调用。
+// 功能：菜单文本翻译辅助：把 QString 转为 UTF-8 的 std::string 后调用 QCoreApplication::translate("TrMenu", 文本) 返回翻译后的 QString。
 // 名称：FUN_0011176c
 // 地址：0x11176c
 // 组件：libdashclustoractivity.so

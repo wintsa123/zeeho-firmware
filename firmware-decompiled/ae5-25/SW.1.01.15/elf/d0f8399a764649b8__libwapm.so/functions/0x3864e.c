@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 Destroy：清理、释放相关资源或注销对象；调用 webrtc::AudioProcessing::Destroy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Destroy
 // 地址：0x3864e
 // 组件：libwapm.so

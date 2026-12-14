@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _kstrtoul、blk_mq_update_nr_requests 的调用。
+// 功能：sysfs 调整队列请求数：确认队列存在 make_request_fn 或 mq_ops，解析 nr_requests 并限制到至少 4，按类型调用 blk_mq_update_nr_requests 或 blk_update_nr_requests，返回写入字节数。
 // 名称：queue_requests_store
 // 地址：0xc051d058
 // 组件：Linux

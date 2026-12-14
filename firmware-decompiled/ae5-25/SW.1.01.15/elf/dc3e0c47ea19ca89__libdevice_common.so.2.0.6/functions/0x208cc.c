@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::add 的调用。
+// 功能：实现 add：设置、写入或发送数据；调用 android::String8::String8、android::SortedVectorImpl::add、key_value_pair_t，返回处理结果。
 // 名称：add
 // 地址：0x208cc
 // 组件：libdevice_common.so.2.0.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 rect：处理相关业务逻辑；调用 QTextLine::rect、FUN_41b22946、VectorSignedToFloat、FUN_41b2279e，返回处理结果。
 // 名称：rect
 // 地址：0x41b1efe8
 // 组件：libQt5Gui.so.5.3.2

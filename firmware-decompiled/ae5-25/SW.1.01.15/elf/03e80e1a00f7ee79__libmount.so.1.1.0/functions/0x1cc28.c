@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：实现 mnt_optstr_deduplicate_option：处理相关业务逻辑；调用 FUN_0001c9a4、strlen、FUN_0001cbbc，操作全局量 LAB_0001ccb0，根据条件分支处理，包含循环遍历。
 // 名称：mnt_optstr_deduplicate_option
 // 地址：0x1cc28
 // 组件：libmount.so.1.1.0

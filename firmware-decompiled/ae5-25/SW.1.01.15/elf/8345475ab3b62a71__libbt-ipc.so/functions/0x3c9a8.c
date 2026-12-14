@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UPRINT、hfp_sink_get_state 的调用。
+// 功能：HFP 状态查询命令：profile 未启用时输出 +HFPSTAT=0，否则查询 HFP sink 状态并输出，通话中通过 CLCC 号码生成 AT 指示。
 // 名称：cmdHFPQueryStatus
 // 地址：0x3c9a8
 // 组件：libbt-ipc.so

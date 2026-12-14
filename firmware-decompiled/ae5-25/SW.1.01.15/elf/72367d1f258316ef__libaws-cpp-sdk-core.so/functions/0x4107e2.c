@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_trim_pred 的调用。
+// 功能：去除 SigV4A 签名尾部填充：用谓词回调裁剪字节游标，返回裁剪后的签名。
 // 名称：aws_trim_padded_sigv4a_signature
 // 地址：0x4107e2
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 btHidMgr_regDesc_ex：处理相关业务逻辑；调用 spbt::BpBlueTooth::btHidMgr_regDesc_ex、__android_log_print，使用字符串 "SPBlueTooth"，返回处理结果。
 // 名称：btHidMgr_regDesc_ex
 // 地址：0x2d538
 // 组件：libspbluetooth.so

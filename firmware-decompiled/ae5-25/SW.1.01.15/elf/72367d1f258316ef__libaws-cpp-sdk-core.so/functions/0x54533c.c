@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：从私钥数据新建 ECC 密钥对对象，内部按曲线分派到具体实现；入参 param_1、param_2、param_3，返回处理结果。
 // 名称：aws_ecc_key_pair_new_from_private_key
 // 地址：0x54533c
 // 组件：libaws-cpp-sdk-core.so

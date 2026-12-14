@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把一段 JsonView 从源区间异常安全地搬到未初始化目标：使用 move_if_noexcept 迭代器逐个构造，返回目标区间末尾。
 // 名称：__uninitialized_move_if_noexcept_a<Aws::Crt::JsonView*,Aws::Crt::JsonView*,Aws::Crt::StlAllocator<Aws::Crt::JsonView>>
 // 地址：0x3eb544
 // 组件：libaws-cpp-sdk-core.so

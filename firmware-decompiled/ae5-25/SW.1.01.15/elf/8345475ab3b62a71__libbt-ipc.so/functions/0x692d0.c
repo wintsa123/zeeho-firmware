@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_hfp_connection_context_for_rfcomm_cid、bw_debug 的调用。
+// 功能：HFP HF 的 AT 响应/指示解析器：按 RFCOMM CID 定位连接上下文，逐行解析 BRSF/指示器/服务状态等键值并更新连接能力位与回调事件。
 // 名称：FUN_000692d0
 // 地址：0x692d0
 // 组件：libbt-ipc.so

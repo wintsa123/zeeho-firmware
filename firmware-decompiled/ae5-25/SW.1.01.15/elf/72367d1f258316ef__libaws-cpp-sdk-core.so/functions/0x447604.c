@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：把 HTTP 状态码转换为标准原因短语：覆盖 1xx、2xx、3xx、4xx、5xx 常见状态码，未知状态码返回空字符串
 // 名称：aws_http_status_text
 // 地址：0x447604
 // 组件：libaws-cpp-sdk-core.so

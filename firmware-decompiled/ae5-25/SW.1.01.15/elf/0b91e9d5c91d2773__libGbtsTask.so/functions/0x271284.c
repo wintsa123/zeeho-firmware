@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemFree、L2CA_FreeConfigPtrs 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrPmemFree、L2CA_FreeConfigPtrs、FUN_00270a2c、FUN_0026fdb4、__stack_chk_fail，操作全局量 LAB_00271338，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00271284
 // 地址：0x271284
 // 组件：libGbtsTask.so

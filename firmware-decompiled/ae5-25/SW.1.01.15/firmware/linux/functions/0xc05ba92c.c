@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hub_ext_port_status、hub_port_warm_reset_required 的调用。
+// 功能：复位 USB hub 端口：按复位类型（普通/热复位）发送端口特性请求并等待完成，处理设备状态与超时。
 // 名称：hub_port_reset
 // 地址：0xc05ba92c
 // 组件：Linux

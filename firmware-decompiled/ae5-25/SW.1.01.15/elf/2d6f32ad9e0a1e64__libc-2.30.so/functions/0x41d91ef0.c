@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 __ctype_get_mb_cur_max：查询、读取或获取所需数据；调用 coprocessor_movefromRt，返回处理结果。
 // 名称：__ctype_get_mb_cur_max
 // 地址：0x41d91ef0
 // 组件：libc-2.30.so

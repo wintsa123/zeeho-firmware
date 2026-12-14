@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QItemSelectionModel::selectedIndexes、QPersistentModelIndex::operator_cast_to_QModelIndex_ 的调用。
+// 功能：实现 selectedIndexes：处理相关业务逻辑；调用 QListView::selectedIndexes、FUN_4186e0fe、QItemSelectionModel::selectedIndexes、FUN_419351da、FUN_418cd89c，操作全局量 LAB_41932dd2，根据条件分支处理，包含循环遍历。
 // 名称：selectedIndexes
 // 地址：0x41932d40
 // 组件：libQt5Widgets.so.5.3.2

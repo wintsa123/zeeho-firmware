@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getloc、locale 的调用。
+// 功能：实现 _M_apply：处理相关业务逻辑；调用 getloc、std::use_facet<std::ctype<char>>、std::locale::~locale、_lambda、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>，根据条件分支处理。
 // 名称：_M_apply
 // 地址：0x239058
 // 组件：libalibabacloud-oss-cpp-sdk.so

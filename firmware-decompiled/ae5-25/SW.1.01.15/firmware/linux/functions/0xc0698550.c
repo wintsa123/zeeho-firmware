@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ac6_get_next、__local_bh_enable_ip 的调用。
+// 功能：seq_file 起始任播地址回调：按设备/位置取得首个任播项。
 // 名称：ac6_seq_start
 // 地址：0xc0698550
 // 组件：Linux

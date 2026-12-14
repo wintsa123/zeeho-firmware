@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：通用基于 get_block 的 fiemap 实现：从 start 逐块调用 inode->i_op->bmap 或 get_block 映射物理块，合并连续块成 extent，通过 fiemap_fill_next_extent 填给用户并处理 delayed/extent 上限与信号。
 // 名称：__generic_block_fiemap
 // 地址：0xc049d6d8
 // 组件：Linux

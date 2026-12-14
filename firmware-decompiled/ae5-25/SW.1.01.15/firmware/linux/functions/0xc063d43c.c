@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查看 pfifo_fast 调度器当前最高优先级队列的首个 skb：根据 qdisc->queue 活动 band 索引映射，返回该 band 链表首 skb，空队列返回 NULL。
 // 名称：pfifo_fast_peek
 // 地址：0xc063d43c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、kmemdup 的调用。
+// 功能：保存 BPF 程序的原始经典过滤器：分配 orig_prog 包装结构，拷贝 sock_filter 指令数组（长度*8 字节）到 prog->orig_prog，失败时回滚释放。
 // 名称：bpf_prog_store_orig_filter
 // 地址：0xc0636bf0
 // 组件：Linux

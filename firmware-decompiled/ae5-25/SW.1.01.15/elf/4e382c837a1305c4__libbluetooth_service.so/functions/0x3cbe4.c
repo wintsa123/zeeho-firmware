@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、ProfileConnectManager::getInstance 的调用。
+// 功能：实现 BTConnectionCbk：处理相关业务逻辑；调用 spbt::BlueTooth::BTConnectionCbk、BlueToothSemWaitAndPost::BlueToothSemWaitAndPost、ProfileConnectManager::getInstance、BlueToothServerToApplicationEventHandler::getInstance、BtDenyListEventHadnlder::getInstance，使用字符串 "BlueTooth.c…
 // 名称：BTConnectionCbk
 // 地址：0x3cbe4
 // 组件：libbluetooth_service.so

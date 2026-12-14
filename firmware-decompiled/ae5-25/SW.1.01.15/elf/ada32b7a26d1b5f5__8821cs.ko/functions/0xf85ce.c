@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、ODM_delay_us 的调用。
+// 功能：实现 phydm_set_gnt_state_8821c：设置、写入或发送数据；调用 odm_set_bb_reg、ODM_delay_us，根据条件分支处理。
 // 名称：phydm_set_gnt_state_8821c
 // 地址：0xf85ce
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toHtmlEscaped、QString::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b172be、FUN_41ae827e、FUN_41b2c654、QString::toHtmlEscaped、QString::append，使用字符串 "=""。
 // 名称：FUN_41b28ef8
 // 地址：0x41b28ef8
 // 组件：libQt5Gui.so.5.3.2

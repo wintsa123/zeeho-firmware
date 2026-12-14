@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 IPv4 路由默认通告 MSS（advmss）：取 dst metrics 的 advmss，未设置时用输出设备 MTU 减 40 字节并限制在 [0x100, 0xffd7] 范围内返回。
 // 名称：ipv4_default_advmss
 // 地址：0xc06505a0
 // 组件：Linux

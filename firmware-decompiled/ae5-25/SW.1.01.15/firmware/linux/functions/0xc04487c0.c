@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：读取 CLOCK_MONOTONIC_RAW 并转换为 timespec64，处理 seqcount 重读
 // 名称：getrawmonotonic64
 // 地址：0xc04487c0
 // 组件：Linux

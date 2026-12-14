@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_fmt 的调用。
+// 功能：创建 sysfs 属性组的核心路径：校验 kobject 与组属性表，创建或复用组目录，遍历普通属性和二进制属性并按 is_visible 计算权限后 sysfs_add_file_mode_ns；任一失败 remove_files 并删除新建目录，最后 kernfs_put。
 // 名称：internal_create_group
 // 地址：0xc04cee78
 // 组件：Linux

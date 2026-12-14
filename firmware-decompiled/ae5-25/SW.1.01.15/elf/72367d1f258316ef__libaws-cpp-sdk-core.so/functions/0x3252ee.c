@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：向 std::multimap<std::string,std::string> 就地构造并插入一个键值对，返回插入结果迭代器
 // 名称：emplace<std::__cxx11::string_const&,std::__cxx11::string_const&>
 // 地址：0x3252ee
 // 组件：libaws-cpp-sdk-core.so

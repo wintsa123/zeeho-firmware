@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、download_patch_brcm 的调用。
+// 功能：实现 download_patch：处理相关业务逻辑；调用 driver_get_module、download_patch_brcm、driver_get_log_level、fprintf、download_patch_qcom，使用字符串 "[GOC-D] download for Goc BA%s"，并访问全局量 LAB_000178ba，根据条件分支处理。
 // 名称：download_patch
 // 地址：0x176d8
 // 组件：libGbtsDriver.so

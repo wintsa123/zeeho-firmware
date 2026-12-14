@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::system_category、canonical 的调用。
+// 功能：实现 canonical：构造异常对象并抛出异常；调用 std::filesystem::canonical、_V2::system_category、__cxa_allocate_exception、FUN_41c9a030、__cxx11::filesystem_error::filesystem_error，使用字符串 "cannot make canonical path"，根据条件分支处理，返回处理结果。
 // 名称：canonical
 // 地址：0x41d22b2c
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x78 处的操作。
+// 功能：BPF 辅助函数 bpf_set_hash_invalid：把 skb 的哈希值清零并标记哈希无效，使后续 bpf_get_hash_recalc 重新计算。
 // 名称：bpf_set_hash_invalid
 // 地址：0xc0638ad8
 // 组件：Linux

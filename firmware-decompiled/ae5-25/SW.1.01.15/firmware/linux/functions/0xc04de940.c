@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up_locked、kill_fasync 的调用。
+// 功能：将请求挂入 fiq 待处理队列：按页参数累加请求长度写入 in.h.len，头插到 fiq 的 pending 链表，唤醒等待者并发送异步 SIGIO。
 // 名称：queue_request
 // 地址：0xc04de940
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_addr_cmp 的调用。
+// 功能：实现 rtnl_route_nh_compare：检查条件或比较数据并返回判断结果；调用 nl_addr_cmp、FUN_00043500，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtnl_route_nh_compare
 // 地址：0x42d30
 // 组件：libnl-route-3.so.200.26.0

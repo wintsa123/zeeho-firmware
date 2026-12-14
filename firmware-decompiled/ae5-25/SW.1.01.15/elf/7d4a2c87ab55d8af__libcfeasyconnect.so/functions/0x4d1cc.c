@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 InitConfigList、detach_helper 的调用。
+// 功能：BoardBottomBar::Init：调用 InitConfigList 构建底栏回调列表，再遍历执行所有控件创建回调。
 // 名称：Init
 // 地址：0x4d1cc
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path::_List::begin、path::_List::end 的调用。
+// 功能：实现 hash_value：处理相关业务逻辑；调用 std::filesystem::hash_value、path::_List::begin、path::_List::end、_Hash_bytes，操作全局量 LAB_41d39a7c、LAB_41d39ab2，根据条件分支处理，包含循环遍历。
 // 名称：hash_value
 // 地址：0x41d39a44
 // 组件：libstdc++.so.6.0.28

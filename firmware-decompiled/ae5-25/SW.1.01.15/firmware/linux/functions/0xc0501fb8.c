@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 groups_search 的调用。
+// 功能：计算调用进程对 key 的权限：按 key->perm 的 user/group/other 位与 cred 的 uid/fsuid 及组列表匹配，结合 possessed 权限集合判断是否满足请求的 KEY_NEED 权限位，返回 0 或 -EACCES。
 // 名称：key_task_permission
 // 地址：0xc0501fb8
 // 组件：Linux

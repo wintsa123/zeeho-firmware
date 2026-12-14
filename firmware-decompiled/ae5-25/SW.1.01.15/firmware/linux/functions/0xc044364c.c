@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：把 jiffies 换算为秒和微秒的 timeval
 // 名称：jiffies_to_timeval
 // 地址：0xc044364c
 // 组件：Linux

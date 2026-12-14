@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 __page_mapcount：对复合页累加头页与各尾页的 _mapcount 得到总映射数。
 // 名称：__page_mapcount
 // 地址：0xc0473ebc
 // 组件：Linux

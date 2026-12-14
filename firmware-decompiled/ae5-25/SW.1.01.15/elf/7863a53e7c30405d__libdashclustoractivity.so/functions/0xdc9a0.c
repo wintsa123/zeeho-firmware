@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StateInputMid::StateInputMid、QObject::deleteLater 的调用。
+// 功能：StateInputFirst::RightOpt：首位输入状态的右键操作；若父控件 this+8 的字段 +500 为 0 则置 1，随后创建 StateInputMid 状态对象替换父控件 this+0x1e0 并 deleteLater 当前状态。
 // 名称：RightOpt
 // 地址：0xdc9a0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：MusicThread::slot_updatePlayingTime：菜单音乐存在且状态为 1/2、时长串非空时处理进度文本：按 '/' 拆成当前时间与总时长；当前时间变化时换算为秒并计算进度值（当前秒*146/总秒）写入 this+0x1c 与 Music+0x7c、保存当前时间串；信息未就绪时清零进度，最后发 signal_update(2)。
 // 名称：slot_updatePlayingTime
 // 地址：0x11e948
 // 组件：libdashclustoractivity.so

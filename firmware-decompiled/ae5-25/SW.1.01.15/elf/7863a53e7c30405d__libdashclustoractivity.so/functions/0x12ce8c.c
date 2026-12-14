@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo slot_setItem1_updata 中可见请求重绘。
+// 功能：RideDataInfo::slot_setItem1_updata：取参数高字节作为单位制设置，与 this[0xe4] 比较，变化则写入并打印 unit_metric 日志后刷新界面。
 // 名称：slot_setItem1_updata
 // 地址：0x12ce8c
 // 组件：libdashclustoractivity.so

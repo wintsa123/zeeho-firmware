@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usbmuxd_send、SSL_write 的调用。
+// 功能：实现 idevice_connection_send：设置、写入或发送数据；调用 usbmuxd_send、FUN_00022ba0、FUN_000228d0、SSL_write、SSL_get_error，操作全局量 LAB_00017ebc、LAB_00017eb0，根据条件分支处理，包含循环遍历。
 // 名称：idevice_connection_send
 // 地址：0x17dd0
 // 组件：libimobiledevice-1.0.so.6.0.0

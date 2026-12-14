@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、__delayacct_tsk_init 的调用。
+// 功能：延迟统计子系统初始化：创建 task_delay_info slab 缓存，并在未禁用统计时为 init 任务分配统计结构。
 // 名称：delayacct_init
 // 地址：0xc045d7e8
 // 组件：Linux

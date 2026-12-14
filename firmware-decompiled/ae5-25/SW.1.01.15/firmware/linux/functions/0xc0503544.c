@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_payload_reserve、call_rcu_sched 的调用。
+// 功能：user 类型密钥的 revoke 回调：取走旧 payload 指针，调用 key_payload_reserve 把配额降为 0，并 call_rcu_sched 延迟释放旧 payload 数据。
 // 名称：user_revoke
 // 地址：0xc0503544
 // 组件：Linux

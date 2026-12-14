@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 crend：处理相关业务逻辑；调用 std::string::crend，返回处理结果。
 // 名称：crend
 // 地址：0x287a1c
 // 组件：libECSDK.so

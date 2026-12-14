@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把原始套接字加入协议哈希：按 sk_protocol 定位 raw_v4_hashinfo 桶，把 sk 节点插入桶链表并递增引用，更新协议 in-use 计数。
 // 名称：raw_hash_sk
 // 地址：0xc0671150
 // 组件：Linux

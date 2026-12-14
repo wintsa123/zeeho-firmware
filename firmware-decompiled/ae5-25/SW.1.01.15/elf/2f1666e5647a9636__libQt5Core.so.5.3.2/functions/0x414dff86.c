@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QThreadPoolPrivate::activeThreadCount 的调用。
+// 功能：实现 activeThreadCount：检查条件或比较数据并返回判断结果；调用 QThreadPool::activeThreadCount、FUN_414de02c、QThreadPoolPrivate::activeThreadCount、FUN_414dfdc0，返回处理结果。
 // 名称：activeThreadCount
 // 地址：0x414dff86
 // 组件：libQt5Core.so.5.3.2

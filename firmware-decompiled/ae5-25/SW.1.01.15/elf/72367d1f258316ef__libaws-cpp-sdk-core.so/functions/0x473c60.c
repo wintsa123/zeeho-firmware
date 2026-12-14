@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：调用 C_FindObjects 查找匹配的私钥对象并输出密钥类型/句柄
 // 名称：aws_pkcs11_lib_find_private_key
 // 地址：0x473c60
 // 组件：libaws-cpp-sdk-core.so

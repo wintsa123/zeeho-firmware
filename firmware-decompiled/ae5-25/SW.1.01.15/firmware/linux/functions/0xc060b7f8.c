@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、printk 的调用。
+// 功能：把 HID usage 编码解析为可读的页面.用途名称，按 usage 表查找并输出到 seq_file，未命中时输出 Undefined 和十六进制。
 // 名称：hid_resolv_usage
 // 地址：0xc060b7f8
 // 组件：Linux

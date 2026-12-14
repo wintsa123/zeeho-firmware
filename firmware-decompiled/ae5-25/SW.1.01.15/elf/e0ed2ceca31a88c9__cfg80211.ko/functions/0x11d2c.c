@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar3 分派处理分支。
+// 功能：实现 ieee80211_chandef_to_operating_class：处理相关业务逻辑；操作全局量 LAB_00011e0a，按多分支选择处理路径，读写参数对象字段，使用常量 0x96c、0x9b4、0x143c。
 // 名称：ieee80211_chandef_to_operating_class
 // 地址：0x11d2c
 // 组件：cfg80211.ko

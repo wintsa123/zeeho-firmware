@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 x_GetParent：查询、读取或获取所需数据；调用 ECSDK_MARKUP::CMarkup::x_GetParent，返回处理结果。
 // 名称：x_GetParent
 // 地址：0x18b620
 // 组件：libECSDK.so

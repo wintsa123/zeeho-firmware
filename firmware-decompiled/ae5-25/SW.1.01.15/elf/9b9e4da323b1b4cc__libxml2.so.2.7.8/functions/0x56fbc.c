@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、fputc 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_0005692c、FUN_000567e8、fputs、fprintf、DTD，使用字符串 "Node is not a DTD"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00056fbc
 // 地址：0x56fbc
 // 组件：libxml2.so.2.7.8

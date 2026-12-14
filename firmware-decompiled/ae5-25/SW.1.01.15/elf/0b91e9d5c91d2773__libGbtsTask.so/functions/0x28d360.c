@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdpExtractDataElementSequence 的调用。
+// 功能：实现 CsrBtUtilSdrGetDataElementSequenceDataAttributeFromAttributeUuid：查询、读取或获取所需数据；调用 FUN_0028d0d4、CsrBtUtilSdpExtractDataElementSequence、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtUtilSdrGetDataElementSequenceDataAttributeFromAttributeUuid
 // 地址：0x28d360
 // 组件：libGbtsTask.so

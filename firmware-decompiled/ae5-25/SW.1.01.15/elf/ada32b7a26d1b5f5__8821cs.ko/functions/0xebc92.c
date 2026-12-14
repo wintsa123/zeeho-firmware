@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_supportability_init、halrf_supportability_init_mp 的调用。
+// 功能：实现 halrf_set_rfsupportability：设置、写入或发送数据；调用 halrf_supportability_init、halrf_supportability_init_mp，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_set_rfsupportability
 // 地址：0xebc92
 // 组件：8821cs.ko

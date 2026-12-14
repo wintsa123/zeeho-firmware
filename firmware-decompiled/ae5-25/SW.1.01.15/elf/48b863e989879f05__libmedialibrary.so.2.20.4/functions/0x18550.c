@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、sprintf 的调用。
+// 功能：实现 db_playlist_update：中止执行流程或报告断言失败；调用 __android_log_print、malloc、sprintf、memset、strcat，使用字符串 "db"，并访问全局量 DAT_0002ec30，根据条件分支处理。
 // 名称：db_playlist_update
 // 地址：0x18550
 // 组件：libmedialibrary.so.2.20.4

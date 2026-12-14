@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、strlcpy 的调用。
+// 功能：实现 ashmem_create_region：初始化、分配或创建对象并建立所需关联；调用 open64、memset、strlcpy、ioctl、close，使用字符串 "/dev/ashmem"，并访问全局量 LAB_42184b2a，根据条件分支处理。
 // 名称：ashmem_create_region
 // 地址：0x42184adc
 // 组件：libcutils.so

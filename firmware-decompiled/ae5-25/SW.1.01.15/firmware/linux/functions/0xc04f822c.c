@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 checkpoint 有效性标记的 4 个 32 位字做字节序交换（16 字节结构）。
 // 名称：yaffs2_do_endian_validity_marker.part.0
 // 地址：0xc04f822c
 // 组件：Linux

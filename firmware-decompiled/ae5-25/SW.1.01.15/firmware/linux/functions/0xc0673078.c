@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__put_user_4 的调用。
+// 功能：通用 UDP 选项读取：按选项号返回 cork 标志、封装类型、NO_CHECK6 TX/RX、GSO 分段大小或 GRO 标志，先回写用户长度再把值拷贝到用户空间。
 // 名称：udp_lib_getsockopt
 // 地址：0xc0673078
 // 组件：Linux

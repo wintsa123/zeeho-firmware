@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 indexOf、mid 的调用。
+// 功能：实现 split：复制、移动或整理数据；调用 QString::split、indexOf、mid、FUN_414dc9cc、FUN_414d7bdc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：split
 // 地址：0x4151182c
 // 组件：libQt5Core.so.5.3.2

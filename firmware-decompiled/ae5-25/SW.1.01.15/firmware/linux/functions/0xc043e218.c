@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 msg_print_text 的调用。
+// 功能：内部读取 dumper 当前一条日志：用 msg_print_text 把当前游标处记录格式化到缓冲并推进游标，返回写入长度。
 // 名称：kmsg_dump_get_line_nolock
 // 地址：0xc043e218
 // 组件：Linux

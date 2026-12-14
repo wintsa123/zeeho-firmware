@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_copy、skb_clone 的调用。
+// 功能：处理 SADB_X_PROMISC 请求：要求版本2且混杂级别≤1，设置套接字的混杂接收标志(promisc)；若请求带确认/广播标志则复制 skb(按需 skb_copy 以获得可写副本)，把响应消息类型清零后调用 pfkey_broadcast 广播给其他 pfkey 套接字。
 // 名称：pfkey_promisc
 // 地址：0xc06c5370
 // 组件：Linux

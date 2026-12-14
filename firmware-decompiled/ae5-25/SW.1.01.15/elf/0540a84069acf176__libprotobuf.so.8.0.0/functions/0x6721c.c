@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ValidateEnumValueOptions、std::__cxx11::string::_M_assign 的调用。
+// 功能：实现 ValidateEnumOptions：检查条件或比较数据并返回判断结果；调用 google::protobuf::DescriptorBuilder::ValidateEnumOptions、ValidateEnumValueOptions、std::tuple<int&&>,std::tuple<>>、std::__cxx11::string::_M_assign、std::__throw_length_error，使用字符串 "basic_string::append"，并访问全局量 LAB_00…
 // 名称：ValidateEnumOptions
 // 地址：0x6721c
 // 组件：libprotobuf.so.8.0.0

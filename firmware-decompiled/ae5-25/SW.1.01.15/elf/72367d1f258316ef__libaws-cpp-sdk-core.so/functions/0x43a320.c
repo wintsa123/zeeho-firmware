@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：运行 HTTP/2 解码状态机：检查当前状态所需字节数，输入足够时调用状态回调消费数据，不足时把剩余数据写入 scratch 缓冲等待后续输入；状态处理出错时置失败标志并返回对应的 h2 错误
 // 名称：aws_h2_decode
 // 地址：0x43a320
 // 组件：libaws-cpp-sdk-core.so

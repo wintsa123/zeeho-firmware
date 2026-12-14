@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config、strcpy 的调用。
+// 功能：生成/覆盖 RTL 厂商配置文件：读取当前配置和全局参数，拼接 UART、H5、日志与芯片选项并写入文件，同时校验配置。
 // 名称：rtl_override_vendor_setting
 // 地址：0x7ac80
 // 组件：libbt-ipc.so

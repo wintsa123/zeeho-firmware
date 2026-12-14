@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 X509_REQ_add_extensions：设置、写入或发送数据；操作全局量 LAB_000df3e8，返回处理结果。
 // 名称：X509_REQ_add_extensions
 // 地址：0x214460
 // 组件：libECSDK.so

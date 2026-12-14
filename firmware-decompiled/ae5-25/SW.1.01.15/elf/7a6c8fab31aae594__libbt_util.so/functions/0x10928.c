@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、logsystem_get_level 的调用。
+// 功能：实现 cmpbd_t：处理相关业务逻辑；调用 memcmp、logsystem_get_level、puts，使用字符串 "[Bt_Stack][BT_UTIL_BTADDR]src or tgt NULL"，根据条件分支处理，返回处理结果。
 // 名称：cmpbd_t
 // 地址：0x10928
 // 组件：libbt_util.so

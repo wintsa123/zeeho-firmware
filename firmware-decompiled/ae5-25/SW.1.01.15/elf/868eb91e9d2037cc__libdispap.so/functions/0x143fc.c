@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 DispSrv_GetExtScanInfo：解析输入并执行相应处理流程；调用 dispctrl::SPDispControlImpl::DispSrv_GetExtScanInfo、__android_log_print，使用字符串 "SPDispControl"，根据条件分支处理，读写参数对象字段。
 // 名称：DispSrv_GetExtScanInfo
 // 地址：0x143fc
 // 组件：libdispap.so

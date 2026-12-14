@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、_S_max_size 的调用。
+// 功能：vector<Array<uchar>*>::_S_check_init_len：先取分配器 max_size，若 requested 超过上限则抛出 'cannot create std::vector larger than max_size()'，否则返回 requested。
 // 名称：_S_check_init_len
 // 地址：0x351cf8
 // 组件：libaws-cpp-sdk-core.so

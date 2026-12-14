@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、_rtw_down_sema 的调用。
+// 功能：实现 cpwm_int_hdl：处理相关业务逻辑；调用 ATOMIC_READ、_rtw_down_sema、printk、_rtw_up_sema，使用字符串 "%s%sRTW: %s: Redundant CPWM Int. RPWM=0x%02X …"，根据条件分支处理，读写参数对象字段。
 // 名称：cpwm_int_hdl
 // 地址：0x43890
 // 组件：8733bs.ko

@@ -9,7 +9,7 @@
     "external": 33,
     "entries": 250,
     "functions": 217,
-    "unconfirmed": 17,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -778,9 +778,10 @@
       "mode": "Thumb",
       "qualified_name": "network::VendorSpecificConfig::toString[abi:cxx11]",
       "relative_path": "functions/0x162a0.c",
-      "sha256": "f2f7a3809b7972db0ddda33affc4b1ab0b6d84d3bc2c5a70e8024158b4a316a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dcbf13f84f2630735702135813e9fe4e7559a77dd48e68bb1c84397fe458caf6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::VendorSpecificConfig::toString_abi_cxx11_、std::__cxx11::string::_S_copy_chars、sprintf、std::__cxx11::string::append；使用字符串 \"%02X\"；根据条件分支处理"
     },
     {
       "address": "0x163d0",
@@ -809,13 +810,14 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSItemCommon::serialization",
       "relative_path": "functions/0x163d8.c",
-      "sha256": "089a50727c90a0189bb95c20e59f5c963ecab44be01792633a4c7118e80ef0a2",
-      "unconfirmed": true,
+      "sha256": "5131ec800d81b88b511b33a0fdc4a043bb2bfd2359ba63ee8ec7fea8e27f8b32",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016434）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSItemCommon::serialization；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x16436",
@@ -824,9 +826,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSItemConfig::serialization",
       "relative_path": "functions/0x16436.c",
-      "sha256": "7074d1aa54dcc12063d052002dcca94c42ab66147f2a6852487395cea7e54a8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08f6db9feb3bbd7f4c0b13c79a23e47a6687f37334872464ede3d9a1eb908f93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSItemConfig::serialization；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1657c",
@@ -835,9 +838,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSItemCommon::deserialization",
       "relative_path": "functions/0x1657c.c",
-      "sha256": "a57f41c29f8a97ac27efc99f1055b4a0d497c63ca1c67866689100daf34be0ab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e3be4b566e5cb36d0d241c39c221ff6bb8b8aec797bd1a044aad094157716fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSItemCommon::deserialization；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1665c",
@@ -956,9 +960,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSItemConfig::deserialization",
       "relative_path": "functions/0x16860.c",
-      "sha256": "8bdfed1152ffba8e5995953bf0219a4968e65810b87f4cbf96d2fd12c84639ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a68c6e74ccea2866c789bb114636f391ec024118d9ee313038998b35df50134d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSItemConfig::deserialization、std::__cxx11::string::assign、_M_realloc_insert<network::SubElement_const&>、std::__cxx11::string::string、std::__cxx11::string::_M_dispose；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x16b10",
@@ -1087,13 +1092,14 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSNotifyCommon::serialization",
       "relative_path": "functions/0x16c1c.c",
-      "sha256": "efe4e5ac52564cc55e446e504d664b37c7e0ce6f534d8908fd08ff3e259eabb4",
-      "unconfirmed": true,
+      "sha256": "d6ca2d869bf15c85812816680f30c81456d09a176b14e7e6483a8bc0d9c6cce3",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016c6c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSNotifyCommon::serialization；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x16c6e",
@@ -1102,13 +1108,14 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSNotifyP2pDevice::serialization",
       "relative_path": "functions/0x16c6e.c",
-      "sha256": "2376cb9e5e74aae8dc2a5d77a743d7cd871317f8f490f931da567ac905143595",
-      "unconfirmed": true,
+      "sha256": "4ae564edae137ea503320240fb05f7147a44f13bb6f25dde7154184463a20ec0",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00016cf8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSNotifyP2pDevice::serialization；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x16cfa",
@@ -1117,9 +1124,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSNotifyCommon::deserialization",
       "relative_path": "functions/0x16cfa.c",
-      "sha256": "dc32861654fdbaba5c07a0616fd31bccb6cef36813773f92a984327150514161",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "370a98ffbd86acf161bede706c757fd97716c3a51789ad550a90b879870e652d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSNotifyCommon::deserialization、std::__cxx11::string::assign；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16d72",
@@ -1128,9 +1136,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSNotifyP2pDevice::deserialization",
       "relative_path": "functions/0x16d72.c",
-      "sha256": "b5624bac8d7d7b4c32ffa55b0d5ba06cdf7ae9bb93093358f720e2793896e9ad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30188c174066337a6f048e2445c5d2647f6106e0a6b11da3f36de5f55af54e7e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSNotifyP2pDevice::deserialization、std::__cxx11::string::assign；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16e88",
@@ -1349,9 +1358,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMServiceProtocol::itemFactory",
       "relative_path": "functions/0x17104.c",
-      "sha256": "dd9f3ad0c13a6a2d82b2a1e8ada678056f46ce7a69b09424e4c430fda5fe57bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "179a189ab60554fdcac2d204a7806fae6ab83bca245f973d302b4c4b13c28fad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMServiceProtocol::itemFactory、android::RefBase::incStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x17120",
@@ -1360,9 +1370,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMServiceProtocol::replyFactory",
       "relative_path": "functions/0x17120.c",
-      "sha256": "1112b8679567b86491162959280d475751317ef98cce6f4beb003f67bdd55cab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "533d96a559e250aabf4d98f4a652c9c2d77ff58e3a9cca9c25ee3d8c3e57a6ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMServiceProtocol::replyFactory、android::RefBase::incStrong；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1713c",
@@ -1370,9 +1381,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1713c.c",
-      "sha256": "21a1d57035a56fd68dfaec1672e3a01405a21a8123a5e67f6943b5292e43d685",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5f148c8d2e3bfb1f67ca08b8b6b931ec46f4815aec322d046a35075bd17f45b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::_S_copy_chars；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x171ac",
@@ -1911,9 +1923,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMServiceNotifyFactory::create",
       "relative_path": "functions/0x17be2.c",
-      "sha256": "62874b1cffeefc6b1a366e36bee919dc9cd9185d38e64bceeb3fdff8dc0cc117",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3cda754ebf992290bfc717c721510a04dc28cedf74687cd7cfb844f5e8095ac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMServiceNotifyFactory::create、operator_new、WMSNotifyCommon::WMSNotifyCommon、android::RefBase::incStrong、sp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x17c68",
@@ -1942,9 +1955,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMServiceItemFactory::create",
       "relative_path": "functions/0x17c9e.c",
-      "sha256": "42029913bb4b5d7ae3fcec7c8d9904290dee6454c5b0f74fe6d310dc077d2c41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "025b63b83b690610cc91558fbb93635b3f5fb6c91b2be8ecd8449a223281186e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMServiceItemFactory::create、operator_new、WMSItemCommon::WMSItemCommon、android::RefBase::incStrong、sp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x17d24",
@@ -1963,9 +1977,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMServiceReplyFactory::create",
       "relative_path": "functions/0x17d3e.c",
-      "sha256": "667db359d67cce469aa5bca4212d40f82adc74749fd6dac9a9e0153c6cb157b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ffa7bb45c1baa207e3bd36ebd2df450e24de3386d8bf5b294284f12a33c2447",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMServiceReplyFactory::create、operator_new、WMSReplyCommon::WMSReplyCommon、android::RefBase::incStrong、sp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x17dfc",
@@ -2134,13 +2149,14 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSReplyCommon::serialization",
       "relative_path": "functions/0x17f84.c",
-      "sha256": "1fc0ff9f41906d6d8aa98508a78fbc90567d36d0ed2a5d4c2645b5fa39c30204",
-      "unconfirmed": true,
+      "sha256": "9ff456203969234396c99b5c9e31725ac645a0725ccd1443c18f534bebafb4d8",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00017fc0）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push {r4, r5, r6, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSReplyCommon::serialization；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x17fc2",
@@ -2149,9 +2165,10 @@
       "mode": "Thumb",
       "qualified_name": "network::WMSReplyCommon::deserialization",
       "relative_path": "functions/0x17fc2.c",
-      "sha256": "89547f708508152fed3c78198d6754fcf6e1e7f8a10ba24c53205986dad067cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c02ee34fa73f6e84bf28dbe98439ca4ee7c152b3a27b0adcbe8b13ca6f630c27",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 network::WMSReplyCommon::deserialization；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18084",

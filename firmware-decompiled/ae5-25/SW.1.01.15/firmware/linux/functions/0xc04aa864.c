@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 filemap_write_and_wait_range、down_write 的调用。
+// 功能：通用文件 fsync 主体：由 file->f_mapping 取 inode，先用 filemap_write_and_wait_range 写回脏页并等待完成；down_write(inode 锁) 后 sync_mapping_buffers 同步缓冲；若 inode 有 I_DIRTY 标志且满足 datasync/时间戳写回条件则 sync_inode_metadata；释放锁并返回首个错误。
 // 名称：__generic_file_fsync
 // 地址：0xc04aa864
 // 组件：Linux

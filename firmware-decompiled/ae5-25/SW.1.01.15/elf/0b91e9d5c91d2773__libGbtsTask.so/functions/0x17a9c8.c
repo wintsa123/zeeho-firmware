@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSendHfGeneralCfmMsg、CsrStrDup 的调用。
+// 功能：实现 CsrBtHfXStateHfSetBvraHandler：设置、写入或发送数据；调用 block、CsrBtHfSendHfGeneralCfmMsg、CsrStrDup、__stack_chk_fail、CsrBtHfHsSendCmDataReq，使用字符串 "AT+BVRA=?\r"，并访问全局量 DAT_0000801a，根据条件分支处理。
 // 名称：CsrBtHfXStateHfSetBvraHandler
 // 地址：0x17a9c8
 // 组件：libGbtsTask.so

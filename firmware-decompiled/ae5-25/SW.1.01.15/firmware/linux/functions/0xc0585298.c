@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、kmem_cache_alloc 的调用。
+// 功能：向总线添加驱动：分配 driver_private 并注册驱动 kobject、加入总线驱动链表，按 autoprobe 触发异步或同步 attach，再创建 uevent/probe/bind/unbind 等 sysfs 文件。
 // 名称：bus_add_driver
 // 地址：0xc0585298
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched 的调用。
+// 功能：删除 radix 树节点子树并释放空节点，使用 RCU 延迟回收
 // 名称：__radix_tree_delete_node
 // 地址：0xc0531dec
 // 组件：Linux

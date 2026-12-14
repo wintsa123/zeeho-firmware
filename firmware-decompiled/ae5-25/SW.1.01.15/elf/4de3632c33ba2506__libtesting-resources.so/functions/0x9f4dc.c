@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：解析命令行参数：扫描 "--aws_resource_prefix=" 前缀并提取其值设置资源前缀。
 // 名称：ParseArgs
 // 地址：0x9f4dc
 // 组件：libtesting-resources.so

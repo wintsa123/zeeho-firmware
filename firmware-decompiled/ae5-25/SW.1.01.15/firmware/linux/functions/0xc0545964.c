@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的获取路径（devm_gpiod_get_array_optional），调用 devm_gpiod_get_array。
+// 功能：可选 GPIO 数组获取：调用 devm_gpiod_get_array 并透传参数，若返回 -ENOENT(-2) 则转换为 0，否则原样返回。
 // 名称：devm_gpiod_get_array_optional
 // 地址：0xc0545964
 // 组件：Linux

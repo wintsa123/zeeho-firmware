@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x71 写入 puVar1 偏移 0x2f 处的操作。
+// 功能：实现 jinit_arith_decoder：处理相关业务逻辑；调用 memset，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：jinit_arith_decoder
 // 地址：0x40318
 // 组件：libjpeg.so.62.2.0

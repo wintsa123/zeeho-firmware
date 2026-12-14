@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strcmp 的调用。
+// 功能：查找 xt match/target 的修订版本：持协议族 xt 锁遍历对应链表，strcmp 匹配名称并比较 revision，选择精确版本或不超过请求版本的最大可用版本，返回版本号、AF_UNSPEC(0) 表示无匹配或负错误码。
 // 名称：xt_find_revision
 // 地址：0xc064d3b8
 // 组件：Linux

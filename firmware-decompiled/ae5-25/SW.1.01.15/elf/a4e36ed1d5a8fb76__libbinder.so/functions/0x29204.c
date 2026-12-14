@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_init、BpBinder::ObjectManager::ObjectManager 的调用。
+// 功能：实现 attachObject：处理相关业务逻辑；调用 android::BBinder::attachObject、operator_new、pthread_mutex_init、BpBinder::ObjectManager::ObjectManager、android_atomic_release_cas，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：attachObject
 // 地址：0x29204
 // 组件：libbinder.so

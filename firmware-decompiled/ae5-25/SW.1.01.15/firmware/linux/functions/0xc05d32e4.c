@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_2 偏移 0x14 处的操作。
+// 功能：解除 usb_request 的 DMA 映射：按请求方向调用对应 dma_unmap 回调清零 dma 字段，并清理请求的 mapped 标志。
 // 名称：usb_gadget_unmap_request_by_dev
 // 地址：0xc05d32e4
 // 组件：Linux

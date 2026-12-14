@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_object_get 的调用。
+// 功能：实现 rtnl_netconf_get_by_idx：查询、读取或获取所需数据；调用 nl_object_get，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：rtnl_netconf_get_by_idx
 // 地址：0x4291c
 // 组件：libnl-route-3.so.200.26.0

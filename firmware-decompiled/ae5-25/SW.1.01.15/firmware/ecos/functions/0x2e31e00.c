@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e2ce82、FUN_ram_02e2cebc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e2ce82、FUN_ram_02e2cebc、FUN_ram_02e2d600、FUN_ram_02d19c30、FUN_ram_02e2d656，使用字符串 "[TCON][%s:%d] addr:%d is %d not %d "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02e31e00
 // 地址：0x2e31e00
 // 组件：eCos

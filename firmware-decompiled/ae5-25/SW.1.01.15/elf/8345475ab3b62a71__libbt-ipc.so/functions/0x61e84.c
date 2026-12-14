@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_get_attribute_value_for_attribute_id、de_get_element_type 的调用。
+// 功能：注册 SDP 服务记录：从属性 0 取 ServiceRecordHandle，校验其类型/大小/范围及唯一性后分配记录项加入服务链表。
 // 名称：FUN_00061e84
 // 地址：0x61e84
 // 组件：libbt-ipc.so

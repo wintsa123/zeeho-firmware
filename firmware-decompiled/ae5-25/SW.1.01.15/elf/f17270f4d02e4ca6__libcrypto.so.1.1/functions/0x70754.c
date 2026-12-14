@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_gets、ERR_put_error 的调用。
+// 功能：实现 a2i_ASN1_INTEGER：处理相关业务逻辑；调用 BIO_gets、ERR_put_error、CRYPTO_free、FUN_000a5114、CRYPTO_clear_realloc，使用字符串 "crypto/asn1/f_int.c"，并访问全局量 LAB_00070850，根据条件分支处理。
 // 名称：a2i_ASN1_INTEGER
 // 地址：0x70754
 // 组件：libcrypto.so.1.1

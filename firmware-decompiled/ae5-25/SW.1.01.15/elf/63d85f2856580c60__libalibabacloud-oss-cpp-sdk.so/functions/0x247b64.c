@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __advance<__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std::allocator<char>>>,int>：处理相关业务逻辑；调用 std::vector<char, std::allocator<char> > >, int>、__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std::allocator<char>>>,int>。
 // 名称：__advance<__gnu_cxx::__normal_iterator<char_const*,std::vector<char,std::allocator<char>>>,int>
 // 地址：0x247b64
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、_dev_info 的调用。
+// 功能：NCM 接收解包：解析 NTB 头与 NDP 描述符，校验签名与 CRC，按数据段长度从接收缓冲拷贝到新建 sk_buff 并上交网络协议栈，非法包丢弃并打印统计。
 // 名称：ncm_unwrap_ntb
 // 地址：0xc05db590
 // 组件：Linux

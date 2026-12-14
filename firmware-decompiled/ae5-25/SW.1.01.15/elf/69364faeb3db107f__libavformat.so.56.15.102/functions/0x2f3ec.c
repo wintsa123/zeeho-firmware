@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ffurl_open、ffurl_close 的调用。
+// 功能：实现 avio_open2：初始化、分配或创建对象并建立所需关联；调用 ffurl_open、FUN_0002e30c、ffurl_close，根据条件分支处理，返回处理结果。
 // 名称：avio_open2
 // 地址：0x2f3ec
 // 组件：libavformat.so.56.15.102

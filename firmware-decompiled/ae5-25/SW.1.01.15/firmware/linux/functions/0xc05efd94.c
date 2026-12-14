@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_del、misc_deregister 的调用。
+// 功能：注销 watchdog 字符设备：删除 cdev/misc 设备、取消延迟喂狗工作、关中断清标志并释放 device 结构。
 // 名称：watchdog_cdev_unregister
 // 地址：0xc05efd94
 // 组件：Linux

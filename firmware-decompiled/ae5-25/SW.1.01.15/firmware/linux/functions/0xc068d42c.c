@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_seconds、xfrm_gen_index_constprop_0 的调用。
+// 功能：安装套接字策略：分配 index、加入策略链并原子加引用，替换旧策略并在有报文时 requeue，最后 kill 旧策略。
 // 名称：xfrm_sk_policy_insert
 // 地址：0xc068d42c
 // 组件：Linux

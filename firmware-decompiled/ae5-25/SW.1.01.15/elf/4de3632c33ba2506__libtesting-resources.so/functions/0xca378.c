@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_h1 的调用。
+// 功能：通过 _M_h1 取得 hash<string> 对象并调用其 operator() 计算字符串哈希值。
 // 名称：_M_hash_code
 // 地址：0xca378
 // 组件：libtesting-resources.so

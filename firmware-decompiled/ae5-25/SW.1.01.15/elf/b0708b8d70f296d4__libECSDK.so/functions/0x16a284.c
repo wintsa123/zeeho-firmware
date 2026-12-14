@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mDNS_Lock_、GetFirstActiveInterface 的调用。
+// 功能：实现 mDNSCoreReadyForSleep：执行同步、等待或加解锁操作；调用 mDNS_Lock_、GetFirstActiveInterface、LogMsgWithLevel、FUN_00167a98、DNSTypeName，使用字符串 "mDNSCoreReadyForSleep"，并访问全局量 LAB_0016a3a4，根据条件分支处理。
 // 名称：mDNSCoreReadyForSleep
 // 地址：0x16a284
 // 组件：libECSDK.so

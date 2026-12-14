@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：向字节缓冲区追加经查找表映射的游标内容：校验参数和查找表非空，容量不足时扩容，再逐字节用 lookup_table 转换后写入。
 // 名称：aws_byte_buf_append_with_lookup
 // 地址：0x55d15c
 // 组件：libaws-cpp-sdk-core.so

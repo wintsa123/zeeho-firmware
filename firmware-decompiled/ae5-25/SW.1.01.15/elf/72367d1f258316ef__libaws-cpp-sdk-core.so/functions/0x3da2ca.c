@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：为 int→std::pair<int const, std::pair<std::string, std::string > > 分配并构造一个红黑树新节点：_M_get_node 取得内存后以给定实参构造值对，异常时回收节点。
 // 名称：_M_create_node<std::pair<int_const,std::pair<std::__cxx11::string,std::__cxx11::string>>const&>
 // 地址：0x3da2ca
 // 组件：libaws-cpp-sdk-core.so

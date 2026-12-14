@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtUtilSdrCreateServiceHandleEntryFromUuid32 的调用。
+// 功能：实现 CsrBtMapcConnectReqHandler：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、CsrBtUtilSdrCreateServiceHandleEntryFromUuid32、CsrBtUtilSdrCreateAndInsertAttribute、CsrBtUtilSdrInsertLocalServerChannel、CsrPmemFree，使用字符串 "Ser"，并访问全局量 DAT_003d0900，根据条件分支处理。
 // 名称：CsrBtMapcConnectReqHandler
 // 地址：0x154ee4
 // 组件：libGbtsTask.so

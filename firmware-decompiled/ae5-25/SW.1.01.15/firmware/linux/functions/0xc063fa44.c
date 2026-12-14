@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_lookup、warn_slowpath_null 的调用。
+// 功能：沿 qdisc 树向上递减积压统计：从当前 qdisc 的父类句柄逐级找到父 qdisc，调用 class_ops->qlen_notify 通知类，然后把父 qdisc 的 qlen、backlog 减去给定值并增加 drops，直到到达根或找不到父 qdisc（触发一次告警）。
 // 名称：qdisc_tree_reduce_backlog
 // 地址：0xc063fa44
 // 组件：Linux

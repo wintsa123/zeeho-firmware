@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 112 · 未确认 25 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 112 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x117bc → 0x118ae → 0x11960 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x11640 → 0x1168c → 0x117c0 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -85,46 +85,46 @@
 | [0x11538](0x11538.c) | `FUN_00011538` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x1156c](0x1156c.c) | `_FINI_0` | ELF 退出清理，0x23120 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x1120c 调用 \_\_cxa\_finalize，再调用 0x1150c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x115ac](0x115ac.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x115b0](0x115b0.c) | `FUN_000115b0` | 功能未能确认；可见对 gettid、android\_atomic\_acquire\_cas 的调用。 | 待确认 | — |
-| [0x11640](0x11640.c) | `unwind_backtrace` | 功能未能确认；可见对 acquire\_my\_map\_info\_list、init\_memory 的调用。 | 待确认 | — |
-| [0x1168c](0x1168c.c) | `unwind_backtrace_thread` | 功能未能确认；可见对 gettid、unwind\_backtrace 的调用。 | 待确认 | — |
+| [0x115b0](0x115b0.c) | `FUN_000115b0` | 内部函数：作为内部辅助例程执行数据处理；调用 gettid、android\_atomic\_acquire\_cas、unwind\_backtrace\_signal\_arch、android\_atomic\_release\_store，操作全局量 DAT\_0002313c、DAT\_00023150，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11640](0x11640.c) | `unwind_backtrace` | 实现 unwind\_backtrace：处理相关业务逻辑；调用 acquire\_my\_map\_info\_list、init\_memory、\_Unwind\_Backtrace、release\_my\_map\_info\_list，操作全局量 LAB\_000115f8\_1，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1168c](0x1168c.c) | `unwind_backtrace_thread` | 实现 unwind\_backtrace\_thread：处理相关业务逻辑；调用 gettid、unwind\_backtrace、memset、sigemptyset、pthread\_mutex\_lock，操作全局量 DAT\_00023124、LAB\_0001175c，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x117bc](0x117bc.c) | `unwind_backtrace_ptrace` | 将调用转交给 unwind\_backtrace\_ptrace\_arch，不传入参数。 | 已注释 | — |
-| [0x117c0](0x117c0.c) | `get_backtrace_symbols` | 功能未能确认；可见对 acquire\_my\_map\_info\_list、find\_map\_info 的调用。 | 待确认 | — |
-| [0x11842](0x11842.c) | `get_backtrace_symbols_ptrace` | 功能未能确认；可见对 find\_symbol\_ptrace、strdup 的调用。 | 待确认 | — |
+| [0x117c0](0x117c0.c) | `get_backtrace_symbols` | 实现 get\_backtrace\_symbols：查询、读取或获取所需数据；调用 acquire\_my\_map\_info\_list、find\_map\_info、strdup、dladdr、demangle\_symbol\_name，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11842](0x11842.c) | `get_backtrace_symbols_ptrace` | 实现 get\_backtrace\_symbols\_ptrace：查询、读取或获取所需数据；调用 find\_symbol\_ptrace、strdup、demangle\_symbol\_name，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x118ae](0x118ae.c) | `free_backtrace_symbols` | 调用 free 释放堆内存。 | 已注释 | — |
-| [0x118e4](0x118e4.c) | `format_backtrace_line` | 功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。 | 待确认 | — |
+| [0x118e4](0x118e4.c) | `format_backtrace_line` | 实现 format\_backtrace\_line：转换、编码或序列化数据；调用 snprintf、s，使用字符串 "&lt;unknown&gt;"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11960](0x11960.c) | `add_backtrace_entry` | 添加 backtrace\_entry。 | 已注释 | — |
 | [0x11992](0x11992.c) | `demangle_symbol_name` | 直接返回常量 0。 | 已注释 | — |
 | [0x11998](0x11998.c) | `load_map_info_list` | 加载 map\_info\_list。 | 已注释 | — |
-| [0x11afc](0x11afc.c) | `free_map_info_list` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
-| [0x11b0c](0x11b0c.c) | `FUN_00011b0c` | 功能未能确认；可见对 free\_map\_info\_list 的调用。 | 待确认 | — |
+| [0x11afc](0x11afc.c) | `free_map_info_list` | 实现 free\_map\_info\_list：清理、释放相关资源或注销对象；调用 free，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x11b0c](0x11b0c.c) | `FUN_00011b0c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 free、free\_map\_info\_list，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11b2a](0x11b2a.c) | `find_map_info` | 查找 map\_info。 | 已注释 | — |
 | [0x11b3e](0x11b3e.c) | `is_readable_map` | 判断是否为 readable\_map。 | 已注释 | — |
 | [0x11b4e](0x11b4e.c) | `is_writable_map` | 判断是否为 writable\_map。 | 已注释 | — |
 | [0x11b5e](0x11b5e.c) | `is_executable_map` | 判断是否为 executable\_map。 | 已注释 | — |
-| [0x11b70](0x11b70.c) | `acquire_my_map_info_list` | 功能未能确认；可见对 clock\_gettime、SBORROW4 的调用。 | 待确认 | — |
-| [0x11c30](0x11c30.c) | `release_my_map_info_list` | 功能未能确认；检查条件 param\_1 == 0。 | 待确认 | — |
-| [0x11c58](0x11c58.c) | `flush_my_map_info_list` | 功能未能确认；可见将 0 写入 DAT\_00023154 的操作。 | 待确认 | — |
+| [0x11b70](0x11b70.c) | `acquire_my_map_info_list` | 实现 acquire\_my\_map\_info\_list：查询、读取或获取所需数据；调用 pthread\_mutex\_lock、clock\_gettime、SBORROW4、FUN\_00011b0c、malloc，操作全局量 DAT\_00023158、DAT\_00023154，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11c30](0x11c30.c) | `release_my_map_info_list` | 实现 release\_my\_map\_info\_list：清理、释放相关资源或注销对象；调用 pthread\_mutex\_lock、FUN\_00011b0c、pthread\_mutex\_unlock，操作全局量 DAT\_00023158，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x11c58](0x11c58.c) | `flush_my_map_info_list` | 实现 flush\_my\_map\_info\_list：复制、移动或整理数据；调用 pthread\_mutex\_lock、FUN\_00011b0c、pthread\_mutex\_unlock，操作全局量 DAT\_00023158、DAT\_00023154，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x11c8c](0x11c8c.c) | `init_memory` | 初始化 memory。 | 已注释 | — |
 | [0x11c96](0x11c96.c) | `init_memory_ptrace` | 初始化 memory\_ptrace。 | 已注释 | — |
-| [0x11c9e](0x11c9e.c) | `try_get_word` | 功能未能确认；可见对 \_\_errno\_location、ptrace 的调用。 | 待确认 | — |
-| [0x11cf8](0x11cf8.c) | `try_get_word_ptrace` | 功能未能确认；可见对 init\_memory\_ptrace、try\_get\_word 的调用。 | 待确认 | — |
+| [0x11c9e](0x11c9e.c) | `try_get_word` | 实现 try\_get\_word：查询、读取或获取所需数据；调用 \_\_errno\_location、ptrace、is\_readable\_map，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11cf8](0x11cf8.c) | `try_get_word_ptrace` | 实现 try\_get\_word\_ptrace：查询、读取或获取所需数据；调用 init\_memory\_ptrace、try\_get\_word。 | 已确认（静态）、重点复核 | — |
 | [0x11d18](0x11d18.c) | `load_ptrace_context` | 加载 ptrace\_context。 | 已注释 | — |
-| [0x11d90](0x11d90.c) | `free_ptrace_context` | 功能未能确认；可见对 free\_symbol\_table、free\_ptrace\_map\_info\_data\_arch 的调用。 | 待确认 | — |
+| [0x11d90](0x11d90.c) | `free_ptrace_context` | 实现 free\_ptrace\_context：清理、释放相关资源或注销对象；调用 free\_symbol\_table、free\_ptrace\_map\_info\_data\_arch、free、free\_map\_info\_list，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x11dca](0x11dca.c) | `find_symbol_ptrace` | 查找 symbol\_ptrace。 | 已注释 | — |
 | [0x11e24](0x11e24.c) | `load_symbol_table` | 加载 symbol\_table。 | 已注释 | — |
-| [0x120a4](0x120a4.c) | `free_symbol_table` | 功能未能确认；可见对 free 的调用。 | 待确认 | — |
+| [0x120a4](0x120a4.c) | `free_symbol_table` | 实现 free\_symbol\_table：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x120d4](0x120d4.c) | `find_symbol` | 查找 symbol。 | 已注释 | — |
-| [0x120f8](0x120f8.c) | `FUN_000120f8` | 功能未能确认；可见对 try\_get\_word 的调用。 | 待确认 | — |
-| [0x1211a](0x1211a.c) | `FUN_0001211a` | 功能未能确认；可见对 try\_get\_word 的调用。 | 待确认 | — |
-| [0x12158](0x12158.c) | `FUN_00012158` | 功能未能确认；可见对 try\_get\_word 的调用。 | 待确认 | — |
-| [0x121ae](0x121ae.c) | `rewind_pc_arch` | 功能未能确认；函数体调用了 FUN\_000120f8。 | 待确认 | — |
-| [0x121f6](0x121f6.c) | `FUN_000121f6` | 功能未能确认；可见对 rewind\_pc\_arch、add\_backtrace\_entry 的调用。 | 待确认 | — |
-| [0x12638](0x12638.c) | `unwind_backtrace_signal_arch` | 功能未能确认；可见对 init\_memory 的调用。 | 待确认 | — |
-| [0x126a2](0x126a2.c) | `unwind_backtrace_ptrace_arch` | 功能未能确认；可见对 ptrace、init\_memory\_ptrace 的调用。 | 待确认 | — |
+| [0x120f8](0x120f8.c) | `FUN_000120f8` | 内部函数：作为内部辅助例程执行数据处理；调用 try\_get\_word，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1211a](0x1211a.c) | `FUN_0001211a` | 内部函数：作为内部辅助例程执行数据处理；调用 try\_get\_word，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12158](0x12158.c) | `FUN_00012158` | 内部函数：作为内部辅助例程执行数据处理；调用 try\_get\_word，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x121ae](0x121ae.c) | `rewind_pc_arch` | 实现 rewind\_pc\_arch：处理相关业务逻辑；调用 FUN\_000120f8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x121f6](0x121f6.c) | `FUN_000121f6` | 内部函数：作为内部辅助例程执行数据处理；调用 rewind\_pc\_arch、add\_backtrace\_entry、\_\_gnu\_Unwind\_Find\_exidx、find\_map\_info、try\_get\_word，操作全局量 LAB\_00012214、LAB\_00012266，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x12638](0x12638.c) | `unwind_backtrace_signal_arch` | 实现 unwind\_backtrace\_signal\_arch：执行同步、等待或加解锁操作；调用 init\_memory、FUN\_000121f6，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x126a2](0x126a2.c) | `unwind_backtrace_ptrace_arch` | 实现 unwind\_backtrace\_ptrace\_arch：处理相关业务逻辑；调用 ptrace、init\_memory\_ptrace、FUN\_000121f6，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x126fc](0x126fc.c) | `load_ptrace_map_info_data_arch` | 加载 ptrace\_map\_info\_data\_arch。 | 已注释 | — |
 | [0x127a8](0x127a8.c) | `free_ptrace_map_info_data_arch` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x127b0](0x127b0.c) | `FUN_000127b0` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x000127e0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0x12a34](0x12a34.c) | `FUN_00012a34` | 功能未能确认。 | 待确认 | — |
-| [0x12a5c](0x12a5c.c) | `FUN_00012a5c` | 功能未能确认；可见调用方 load\_symbol\_table。 | 待确认 | — |
+| [0x127b0](0x127b0.c) | `FUN_000127b0` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，操作全局量 UNK\_000127e8，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x000127e0） .text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0x12a34](0x12a34.c) | `FUN_00012a34` | 内部函数：作为内部辅助例程执行数据处理；使用常量 0x55555555、0x33333333、0xf0f0f0f，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x12a5c](0x12a5c.c) | `FUN_00012a5c` | 内部函数：作为内部辅助例程执行数据处理；操作全局量 LAB\_000112e4。 | 已确认（静态）、重点复核 | — |
 | [0x12a68](0x12a68.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

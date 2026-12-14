@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufContent 的调用。
+// 功能：实现 xmlOutputBufferGetContent：查询、读取或获取所需数据；调用 xmlBufContent，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlOutputBufferGetContent
 // 地址：0x517d8
 // 组件：libxml2.so.2.9.4

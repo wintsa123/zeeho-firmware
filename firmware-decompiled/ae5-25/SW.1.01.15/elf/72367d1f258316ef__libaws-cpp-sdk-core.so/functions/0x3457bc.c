@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_reallocate_map 的调用。
+// 功能：deque<DirectoryEntry>::_M_reserve_map_at_back：若 map 尾部剩余指针槽不足 n+1，则调用 _M_reallocate_map 扩大节点指针数组。
 // 名称：_M_reserve_map_at_back
 // 地址：0x3457bc
 // 组件：libaws-cpp-sdk-core.so

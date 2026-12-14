@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 switch_efuse_bank_87xx、cnv_efuse_state_87xx 的调用。
+// 功能：实现 dump_efuse_map_bt_87xx：输出日志或调试信息；调用 event、FUN_000bd178、cnv_efuse_state_87xx、idle，使用字符串 "[TRACE]%s ===> "，根据条件分支处理，读写参数对象字段。
 // 名称：dump_efuse_map_bt_87xx
 // 地址：0xbd96c
 // 组件：8733bs.ko

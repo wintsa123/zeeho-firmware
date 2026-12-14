@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 static_key_count、static_key_slow_inc 的调用。
+// 功能：启用 UDPv6 封装（FOU/GUE）支持，递增对应静态键计数。
 // 名称：udpv6_encap_enable
 // 地址：0xc06ace68
 // 组件：Linux

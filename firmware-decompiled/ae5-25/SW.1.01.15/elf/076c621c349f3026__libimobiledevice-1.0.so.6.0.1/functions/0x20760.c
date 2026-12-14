@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、分配清零的内存的操作。
+// 功能：实现 debugserver_encode_string：转换、编码或序列化数据；调用 strlen、calloc，使用字符串 "0123456789ABCDEF"，根据条件分支处理，包含循环遍历。
 // 名称：debugserver_encode_string
 // 地址：0x20760
 // 组件：libimobiledevice-1.0.so.6.0.1

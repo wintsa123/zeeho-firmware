@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestProperty::key、allocator 的调用。
+// 功能：TestResult::ValidateTestProperty：取属性键并调用 XML 属性白名单校验函数确认其不是保留键。
 // 名称：ValidateTestProperty
 // 地址：0xaacbc
 // 组件：libtesting-resources.so

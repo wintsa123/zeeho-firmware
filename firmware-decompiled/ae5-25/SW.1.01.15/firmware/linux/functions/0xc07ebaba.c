@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devtmpfs_init、devices_init 的调用。
+// 功能：初始化驱动模型核心：依次调用 devtmpfs_init、devices_init、buses_init、classes_init、firmware_init、platform_bus_init、cpu_dev_init 与 container_dev_init 建立各设备模型子系统。
 // 名称：driver_init
 // 地址：0xc07ebaba
 // 组件：Linux

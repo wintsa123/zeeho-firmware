@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xt_mttg_seq_next_constprop_0、SBORROW4 的调用。
+// 功能：xt target 列表的 seq start 回调：初始化遍历状态为 0，循环调用 xt_mttg_seq_next（target 模式）跳过 *pos 个 target 表项，定位后返回私有描述符或 NULL。
 // 名称：xt_target_seq_start
 // 地址：0xc064e348
 // 组件：Linux

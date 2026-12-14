@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、DataMemoryBarrier 的调用。
+// 功能：实现 selectLoop：查询、读取或获取所需数据；调用 block、CarbitECSDK::WifiManager::selectLoop、ecLog、DataMemoryBarrier、select，使用字符串 "INFO"，并访问全局量 LAB_00145966，根据条件分支处理。
 // 名称：selectLoop
 // 地址：0x145928
 // 组件：libECSDK.so

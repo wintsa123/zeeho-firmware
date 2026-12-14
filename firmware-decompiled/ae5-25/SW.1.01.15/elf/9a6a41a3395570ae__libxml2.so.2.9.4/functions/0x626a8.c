@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlRaiseError 的调用。
+// 功能：实现 default：处理相关业务逻辑；调用 __xmlRaiseError，读写参数对象字段。
 // 名称：default
 // 地址：0x626a8
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::getEventType、ECSDKInitialize 的调用。
+// 功能：ECSDKFrameworkImpl::callECSDKEvent，按事件类型分发框架控制命令。
 // 名称：callECSDKEvent
 // 地址：0x622e4
 // 组件：libECSDKFramework.so

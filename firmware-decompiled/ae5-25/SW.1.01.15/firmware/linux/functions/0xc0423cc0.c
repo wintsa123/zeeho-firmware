@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、ptrace_has_cap 的调用。
+// 功能：ptrace 访问权限核心检查：校验 PTRACE_MODE 标志，比较目标与当前进程的 uid、gid、命名空间，必要时使用 CAP_SYS_PTRACE 判定是否允许访问。
 // 名称：__ptrace_may_access
 // 地址：0xc0423cc0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41aeb29a。
+// 功能：实现 beginNewFrame：初始化、分配或创建对象并建立所需关联；调用 QPaintBuffer::beginNewFrame、FUN_41aeb29a，根据条件分支处理，返回处理结果。
 // 名称：beginNewFrame
 // 地址：0x41ba6efa
 // 组件：libQt5Gui.so.5.3.2

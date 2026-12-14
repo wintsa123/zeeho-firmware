@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：添加全部 BLE 服务的接口占位实现：记录 gattId 日志后返回 0。
 // 名称：BleGattMgr_addAllService
 // 地址：0x382dc
 // 组件：libbt-ipc.so

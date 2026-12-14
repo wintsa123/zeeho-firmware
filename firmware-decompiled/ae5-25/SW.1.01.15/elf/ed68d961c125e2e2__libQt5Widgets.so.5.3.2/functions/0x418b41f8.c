@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyle::visualRect、QFontMetrics::size 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418b4e60、FUN_418ac760、FUN_418a7fe6、FUN_418a79d8、FUN_418b4fa6，操作全局量 LAB_418b4386、LAB_418b443e，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_418b41f8
 // 地址：0x418b41f8
 // 组件：libQt5Widgets.so.5.3.2

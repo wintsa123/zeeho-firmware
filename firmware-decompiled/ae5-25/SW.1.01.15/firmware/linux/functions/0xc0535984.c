@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsscanf 的调用。
+// 功能：可变参数 sscanf 包装：把 va_list 传给 vsscanf
 // 名称：sscanf
 // 地址：0xc0535984
 // 组件：Linux

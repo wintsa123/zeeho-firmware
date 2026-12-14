@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator、_S_check_init_len 的调用。
+// 功能：vector<Array<uchar>*> 区间初始化：计算迭代器距离，按长度分配存储并调用 __uninitialized_copy_a 把 const 指针区间复制到新缓冲区。
 // 名称：_M_range_initialize<Aws::Utils::Array<unsigned_char>*const*>
 // 地址：0x351ad8
 // 组件：libaws-cpp-sdk-core.so

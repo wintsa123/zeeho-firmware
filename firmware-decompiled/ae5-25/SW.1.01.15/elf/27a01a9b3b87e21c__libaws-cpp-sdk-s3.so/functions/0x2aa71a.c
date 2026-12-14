@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_002aaa32、FUN_002aaa64、FUN_002aaab4、allocator、FUN_002956d4，读写参数对象字段。
 // 名称：FUN_002aa71a
 // 地址：0x2aa71a
 // 组件：libaws-cpp-sdk-s3.so

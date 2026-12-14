@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 local_50[0] & 0xffff 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1b476、FUN_ram_02d10b6c、FUN_ram_02d8287a、FUN_ram_02d1b5be、FUN_ram_02d828d6，使用字符串 "------- VCDLowLevelRead Err----- "，并访问全局量 LAB_ram_02dc18b6，按多分支选择处理路径。
 // 名称：FUN_ram_02dc17c0
 // 地址：0x2dc17c0
 // 组件：eCos

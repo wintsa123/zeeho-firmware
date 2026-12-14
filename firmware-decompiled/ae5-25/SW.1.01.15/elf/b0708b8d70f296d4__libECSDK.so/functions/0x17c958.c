@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Json::Value::CZString::CZString、Json::Value::Value 的调用。
+// 功能：实现 _M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<Json::Value::CZString_const&>…：处理相关业务逻辑；调用 std::tuple<Json::Value::CZString const&>, std::tuple<> >、std::tuple<Json::Value::CZString_const&>,std::tuple<>>、operator_new、Json::Value::CZStr…
 // 名称：_M_emplace_hint_unique<std::piecewise_construct_t_const&,std::tuple<Json::Value::CZString_const&>,std::tuple<>>
 // 地址：0x17c958
 // 组件：libECSDK.so

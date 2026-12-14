@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把相对 jiffies 四舍五入到整秒边界后返回
 // 名称：__round_jiffies_relative
 // 地址：0xc0443cfc
 // 组件：Linux

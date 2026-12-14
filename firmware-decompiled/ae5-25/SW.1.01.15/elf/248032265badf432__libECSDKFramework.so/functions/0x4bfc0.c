@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：初始化 APP 管理器，登记事件监听器并下发启动参数；已初始化时返回 0。
 // 名称：initialize
 // 地址：0x4bfc0
 // 组件：libECSDKFramework.so

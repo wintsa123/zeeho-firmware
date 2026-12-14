@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、sscanf 的调用。
+// 功能：sysfs 的 scaling_max_freq 写接口：解析新上限频率，构造策略副本调用 cpufreq_set_policy 校验并应用，成功后回写 policy->max。
 // 名称：store_scaling_max_freq
 // 地址：0xc05f235c
 // 组件：Linux

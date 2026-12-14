@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Bitmap_New、FT_Bitmap_Copy 的调用。
+// 功能：实现 FT_GlyphSlot_Own_Bitmap：处理相关业务逻辑；调用 FT_Bitmap_New、FT_Bitmap_Copy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FT_GlyphSlot_Own_Bitmap
 // 地址：0x1df10
 // 组件：libfreetype.so.6.11.1

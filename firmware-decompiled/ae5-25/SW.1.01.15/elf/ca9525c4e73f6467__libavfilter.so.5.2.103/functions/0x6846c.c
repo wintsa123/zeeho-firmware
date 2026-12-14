@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_pix_fmt_desc_get、av_pix_fmt_count_planes 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_pix_fmt_desc_get、av_pix_fmt_count_planes、FUN_0003fe9c、FUN_00040048，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0006846c
 // 地址：0x6846c
 // 组件：libavfilter.so.5.2.103

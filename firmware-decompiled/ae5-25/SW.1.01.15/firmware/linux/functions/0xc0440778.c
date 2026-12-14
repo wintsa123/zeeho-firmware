@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的获取路径（irq_get_irq_data），调用 irq_to_desc。
+// 功能：把 IRQ 号转换为对应 irq_desc 内嵌的 irq_data 指针，IRQ 无描述符时返回 NULL
 // 名称：irq_get_irq_data
 // 地址：0xc0440778
 // 组件：Linux

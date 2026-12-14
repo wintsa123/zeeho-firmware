@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、QWindowSystemInterface::handleMouseEvent 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001c8b8、FUN_0001b178、FUN_0001b078、FUN_0001c81c、VectorSignedToFloat，读写参数对象字段。
 // 名称：FUN_0001c530
 // 地址：0x1c530
 // 组件：libqdirectfb.so

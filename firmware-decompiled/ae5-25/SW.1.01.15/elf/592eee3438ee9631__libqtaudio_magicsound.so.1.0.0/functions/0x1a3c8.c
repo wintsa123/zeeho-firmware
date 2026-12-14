@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::cast、InputPrivate::trigger 的调用。
+// 功能：实现 deviceReady：处理相关业务逻辑；调用 QMagicsoundAudioInput::deviceReady、QMetaObject::cast、InputPrivate::trigger、read、checkBytesReady，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：deviceReady
 // 地址：0x1a3c8
 // 组件：libqtaudio_magicsound.so.1.0.0

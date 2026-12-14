@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：ECVariant 中 float 类型内容的 type() 实现，返回 float 的运行时类型信息。
 // 名称：type
 // 地址：0x5a520
 // 组件：libECSDKFramework.so

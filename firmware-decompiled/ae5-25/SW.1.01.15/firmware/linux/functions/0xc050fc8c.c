@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __crc32c_le 的调用。
+// 功能：CRC32C update：调用 __crc32c_le 以上下文 +0x40 的当前值继续计算输入数据的 CRC，并把新值写回上下文。
 // 名称：chksum_update
 // 地址：0xc050fc8c
 // 组件：Linux

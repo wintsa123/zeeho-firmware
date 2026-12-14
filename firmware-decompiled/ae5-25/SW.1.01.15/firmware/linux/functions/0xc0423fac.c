@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send_sig_info、__ptrace_unlink 的调用。
+// 功能：进程退出时清理所有被追踪关系：遍历 ptraced 链表，向被追踪者发送 SIGKILL、解除 ptrace 关联并按需 detach 或挂入父进程。
 // 名称：exit_ptrace
 // 地址：0xc0423fac
 // 组件：Linux

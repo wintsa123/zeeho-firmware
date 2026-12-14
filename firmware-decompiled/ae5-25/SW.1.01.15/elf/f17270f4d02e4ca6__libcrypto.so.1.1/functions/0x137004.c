@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_num_bits、OPENSSL_sk_num 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_num_bits、OPENSSL_sk_num、BIO_indent、BIO_printf、ASN1_bn_print，使用字符串 "RSA-PSS"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00137004
 // 地址：0x137004
 // 组件：libcrypto.so.1.1

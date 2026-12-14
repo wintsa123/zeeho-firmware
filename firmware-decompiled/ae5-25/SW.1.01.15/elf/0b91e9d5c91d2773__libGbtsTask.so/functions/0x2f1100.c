@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbc_decoder_extract_sbc_header、sbc_decoder_get_scale_factor_indexs 的调用。
+// 功能：实现 sbc_decoder_bitunpacking：处理相关业务逻辑；调用 sbc_decoder_extract_sbc_header、sbc_decoder_get_scale_factor_indexs、sbc_decoder_derive_bit_allocation、sbc_decoder_reconst_normalization_8、sbc_decoder_reconst_normalization_4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sbc_decoder_bitunpacking
 // 地址：0x2f1100
 // 组件：libGbtsTask.so

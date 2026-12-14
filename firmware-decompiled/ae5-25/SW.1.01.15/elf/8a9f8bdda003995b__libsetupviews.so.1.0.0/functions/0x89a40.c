@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupPassWord::inputFinished：密码修改流程状态机；状态 0 校验当前密码（错误提示并清空），正确则回调 inputCorrect/checkFinished 并退出；状态 1 校验旧密码后切到状态 2；状态 2 记录新密码切到状态 3；状态 3 校验确认密码，一致则保存新密码并退出，否则回到状态 2。
 // 名称：inputFinished
 // 地址：0x89a40
 // 组件：libsetupviews.so.1.0.0

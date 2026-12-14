@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vtime_account_system 的调用。
+// 功能：客户机进入：先结算可能有未计入的系统虚拟时间（__vtime_account_system），随后置当前任务 PF_VCPU(0x10) 标志并更新 vtime 序号锁，使后续时间按 guest 统计。
 // 名称：vtime_guest_enter
 // 地址：0xc04361b4
 // 组件：Linux

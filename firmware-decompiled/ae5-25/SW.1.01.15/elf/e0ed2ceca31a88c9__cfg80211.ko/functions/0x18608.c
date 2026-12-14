@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、nla_memcpy 的调用。
+// 功能：实现 nl80211_update_owe_info：设置、写入或发送数据；调用 __memzero、nla_memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nl80211_update_owe_info
 // 地址：0x18608
 // 组件：cfg80211.ko

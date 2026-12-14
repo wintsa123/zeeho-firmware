@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块接口 btAudioGetPlayerInfo 通过 LAB_00029528 间接转交，实际处理方法待核。
+// 功能：蓝牙音频接口 btAudioGetPlayerInfo 转发：向底层实现传入 (impl, param_1, 1, this+0x94) 获取播放器信息。
 // 名称：btAudioGetPlayerInfo
 // 地址：0x2b91e
 // 组件：libbluetoothmodule.so

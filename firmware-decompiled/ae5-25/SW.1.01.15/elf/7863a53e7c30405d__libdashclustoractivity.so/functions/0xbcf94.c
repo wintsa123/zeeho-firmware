@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、GetInstance 的调用。
+// 功能：CustomFunction::GetInstance(QObject*)：局部静态单例，使用 __cxa_guard_acquire/release 保护构造 CustomFunction(param_1)，构造时传入 QObject 父对象并注册退出析构。
 // 名称：GetInstance
 // 地址：0xbcf94
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：QSharedPointer<_FilterInfo> 数组清理辅助：从尾部逐个析构共享指针并释放 8 字节对象。
 // 名称：FUN_00091a82
 // 地址：0x91a82
 // 组件：libsetupviews.so.1.0.0

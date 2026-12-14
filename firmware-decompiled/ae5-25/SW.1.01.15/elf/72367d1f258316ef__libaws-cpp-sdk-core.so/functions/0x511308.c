@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：哈希抽象层：完成 EVP 摘要并写出结果长度；主要调用 EVP_MD_CTX_md、EVP_MD_size、EVP_DigestFinal_ex；返回计算结果或状态码。
 // 名称：FUN_00511308
 // 地址：0x511308
 // 组件：libaws-cpp-sdk-core.so

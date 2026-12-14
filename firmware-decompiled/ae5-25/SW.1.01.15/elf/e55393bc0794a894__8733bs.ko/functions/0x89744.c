@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 rtw_do_mp_iwdata_len_chk：处理相关业务逻辑；调用 printk、len、RTW_IWD_MAX_LEN，使用字符串 "%s%sRTW: ERROR %s : iw data len(%u) > RTW_IWD…"，根据条件分支处理，返回处理结果。
 // 名称：rtw_do_mp_iwdata_len_chk
 // 地址：0x89744
 // 组件：8733bs.ko

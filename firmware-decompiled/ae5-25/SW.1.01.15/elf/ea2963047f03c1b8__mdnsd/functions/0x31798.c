@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003173c、FUN_000310a8、FUN_0003d4d4、FUN_0003d600、FUN_0003d5b4，使用字符串 "NSEC3HashName: ERROR!! Cannot allocate contex…"，并访问全局量 LAB_000317b6，根据条件分支处理。
 // 名称：FUN_00031798
 // 地址：0x31798
 // 组件：mdnsd

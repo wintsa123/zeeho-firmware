@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::invokeMethod、modelReset 的调用。
+// 功能：实现 endResetModel：清理、释放相关资源或注销对象；调用 QAbstractItemModel::endResetModel、FUN_4157fecc、QMetaObject::invokeMethod、modelReset，使用字符串 "resetInternalData"，返回处理结果。
 // 名称：endResetModel
 // 地址：0x4157d29e
 // 组件：libQt5Core.so.5.3.2

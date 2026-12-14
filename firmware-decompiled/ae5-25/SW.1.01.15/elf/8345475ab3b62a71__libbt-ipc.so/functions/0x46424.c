@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00126510 是否为空。
+// 功能：处理 A2DP 事件回调：按 OPEN/OPENING/START/SUSPEND/CLOSED/CAP_INFO 事件更新状态并记录日志。
 // 名称：a2dp_sink_evt_callback
 // 地址：0x46424
 // 组件：libbt-ipc.so

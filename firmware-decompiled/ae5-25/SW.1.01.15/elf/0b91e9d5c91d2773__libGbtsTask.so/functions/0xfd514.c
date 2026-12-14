@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemAlloc 的调用。
+// 功能：实现 MapcGetConversationList：查询、读取或获取所需数据；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrPmemAlloc、CsrSchedMessagePut，使用字符串 " Getting Conversation Listing...with SRMP: %s…"，并访问全局量 DAT_00300210，根据条件分支处理。
 // 名称：MapcGetConversationList
 // 地址：0xfd514
 // 组件：libGbtsTask.so

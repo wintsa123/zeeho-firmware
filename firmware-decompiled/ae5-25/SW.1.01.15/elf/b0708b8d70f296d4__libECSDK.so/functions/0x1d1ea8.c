@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将一块 Base64 文本解码为字节数据的操作。
+// 功能：实现 EVP_DecodeUpdate：设置、写入或发送数据；调用 EVP_DecodeBlock，操作全局量 LAB_001d1f34、DAT_002df694，根据条件分支处理，包含循环遍历。
 // 名称：EVP_DecodeUpdate
 // 地址：0x1d1ea8
 // 组件：libECSDK.so

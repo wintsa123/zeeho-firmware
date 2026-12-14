@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nfulnl_log_packet 的调用。
+// 功能：xt NFLOG 目标：从配置取 group/snaplen/qthreshold/flags 组装 nfulnl 日志参数，调用 nfulnl_log_packet 把报文交给 nfnetlink_log 记录，返回 XT_CONTINUE。
 // 名称：nflog_tg
 // 地址：0xc064e5e4
 // 组件：Linux

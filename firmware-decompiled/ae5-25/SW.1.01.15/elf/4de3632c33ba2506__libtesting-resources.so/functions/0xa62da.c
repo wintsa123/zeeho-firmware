@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::Test::Test、testing::internal::CodeLocation::CodeLocation 的调用。
+// 功能：构造 gtest 测试用例对象：初始化 Test 基类与 vtable，复制 CodeLocation、名称字符串并保存布尔标志。
 // 名称：FUN_000a62da
 // 地址：0xa62da
 // 组件：libtesting-resources.so

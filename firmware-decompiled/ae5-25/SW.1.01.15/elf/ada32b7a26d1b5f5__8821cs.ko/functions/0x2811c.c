@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、rtw_mi_traffic_statistics 的调用。
+// 功能：实现 rtw_dynamic_check_timer_handlder：检查条件或比较数据并返回判断结果；调用 ATOMIC_READ、rtw_mi_traffic_statistics、dynamic_napi_th_chk、rtw_collect_bcn_info、dump_sta_traffic，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtw_dynamic_check_timer_handlder
 // 地址：0x2811c
 // 组件：8821cs.ko

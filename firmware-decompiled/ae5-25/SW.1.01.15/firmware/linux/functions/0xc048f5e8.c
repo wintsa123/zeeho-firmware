@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dmem_init_pool、HintPreloadData 的调用。
+// 功能：frontswap 后端初始化入口：建立全局 frontswap dmem 池并原子递增初始化计数
 // 名称：gcma_frontswap_init
 // 地址：0xc048f5e8
 // 组件：Linux

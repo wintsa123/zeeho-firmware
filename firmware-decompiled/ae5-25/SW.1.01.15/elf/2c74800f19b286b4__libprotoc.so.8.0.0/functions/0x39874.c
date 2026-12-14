@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CodeGeneratorRequest::CodeGeneratorRequest、CodeGeneratorResponse::CodeGeneratorResponse 的调用。
+// 功能：实现 GeneratePluginOutput：处理相关业务逻辑；调用 google::protobuf::compiler::CommandLineInterface::GeneratePluginOutput、CodeGeneratorRequest::CodeGeneratorRequest、CodeGeneratorResponse::CodeGeneratorResponse、operator_new、std::__cxx11::string::_M_assign，使用字符串 "$0: First …
 // 名称：GeneratePluginOutput
 // 地址：0x39874
 // 组件：libprotoc.so.8.0.0

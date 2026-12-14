@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：光盘块设备事件检查：持锁取得设备引用后调用 cdrom_check_events 查询介质变更事件，释放引用并返回事件结果。
 // 名称：sr_block_check_events
 // 地址：0xc05a3ae0
 // 组件：Linux

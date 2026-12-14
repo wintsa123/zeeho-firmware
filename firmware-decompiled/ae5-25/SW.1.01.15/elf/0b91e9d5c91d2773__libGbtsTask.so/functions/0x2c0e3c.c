@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 default_setting_init、__android_log_print 的调用。
+// 功能：实现 default_setting_parse：解析输入并执行相应处理流程；调用 default_setting_init、ap_is_log_enable、get_log_level、__android_log_print、default_setting_log_debug_level，使用字符串 "init default seting err"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：default_setting_parse
 // 地址：0x2c0e3c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：把 std::vector<unsigned char> 适配为 Qt 顺序可迭代对象，填充类型信息与函数指针表。
 // 名称：convert
 // 地址：0x27af0
 // 组件：libdashclustormodule.so

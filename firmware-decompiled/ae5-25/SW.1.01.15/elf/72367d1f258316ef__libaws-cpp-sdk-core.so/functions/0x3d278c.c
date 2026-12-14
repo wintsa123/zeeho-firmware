@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：uninitialized_copy 的内层实现：对源迭代器区间的 std::string 元素逐个调用 _Construct 拷贝构造到 std::string* 并返回尾指针，异常时回滚已构造对象。
 // 名称：__uninit_copy<std::__cxx11::string_const*,std::__cxx11::string*>
 // 地址：0x3d278c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_string_new、g_string_append 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_string_new、g_string_append、FUN_0000a060、g_string_free、g_variant_parse，操作全局量 DAT_0000f084、DAT_0000f088，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0000b06c
 // 地址：0xb06c
 // 组件：gdbus

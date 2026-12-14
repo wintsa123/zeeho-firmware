@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioThread::join、AudioThread::requestExit 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 AudioThread::join、AudioThread::requestExit、AudioThread::requestExitAndWait、audioPrint、AudioThread::~AudioThread，使用字符串 "<3>[%s %s %s %d] ERR:"，并访问全局量 PTR_FUN_00015918_1_00027e94，根据条件分支处理。
 // 名称：FUN_00015918
 // 地址：0x15918
 // 组件：as_pctool_server

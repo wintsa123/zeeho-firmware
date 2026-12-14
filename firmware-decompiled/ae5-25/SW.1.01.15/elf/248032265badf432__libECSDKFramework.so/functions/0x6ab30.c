@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new 的调用。
+// 功能：ECVariant::Content<ECTouchEventData>::clone 克隆函数，复制触摸事件数据。
 // 名称：clone
 // 地址：0x6ab30
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Flush_Buffer 的调用。
+// 功能：实现 MPEG2_Initialize_Buffer：初始化、分配或创建对象并建立所需关联；调用 MPEG2_Flush_Buffer，读写参数对象字段。
 // 名称：MPEG2_Initialize_Buffer
 // 地址：0x11e10
 // 组件：libidirectfbimageprovider_mpeg2.so

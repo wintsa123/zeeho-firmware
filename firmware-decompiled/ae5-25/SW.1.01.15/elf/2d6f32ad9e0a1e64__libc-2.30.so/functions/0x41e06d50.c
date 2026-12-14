@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、coprocessor_movefromRt 的调用。
+// 功能：实现 hsearch_r：处理相关业务逻辑；调用 strlen、FUN_41e2f064、coprocessor_movefromRt、strcmp，操作全局量 LAB_41e06de6，根据条件分支处理，包含循环遍历。
 // 名称：hsearch_r
 // 地址：0x41e06d50
 // 组件：libc-2.30.so

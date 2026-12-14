@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、migrate_page_move_mapping 的调用。
+// 功能：普通页迁移回调：先尝试替换页映射（migrate_page_move_mapping），成功则复制页内容与元数据回到调用者
 // 名称：migrate_page
 // 地址：0xc048c310
 // 组件：Linux

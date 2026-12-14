@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch 的调用。
+// 功能：实现 CsrBtAvrcpCtUtilMsgGetTLabel：查询、读取或获取所需数据；调用 CsrCmnListSearch、__stack_chk_fail，操作全局量 LAB_00171d40_1，根据条件分支处理。
 // 名称：CsrBtAvrcpCtUtilMsgGetTLabel
 // 地址：0x172174
 // 组件：libGbtsTask.so

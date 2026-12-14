@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造 CRT 凭据对象，转发访问密钥、密钥、会话令牌三个 byte_cursor 及过期时间参数。
 // 名称：allocate_shared<Aws::Crt::Auth::Credentials,std::allocator<Aws::Crt::Auth::Credentials>,aws_byte_cursor,aws_byte_cursor,aws_byte_cursor,long_long>
 // 地址：0x3bb90a
 // 组件：libaws-cpp-sdk-core.so

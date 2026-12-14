@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 35 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 35 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/dfbinspector`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x10ae8](functions/0x10ae8.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x10ad8](functions/0x10ad8.c) 直接返回，伪代码中未见其他操作。
-- [0x10b94](functions/0x10b94.c) 直接返回，伪代码中未见其他操作。
+- [0x109e0](functions/0x109e0.c) 内部函数：作为内部辅助例程执行数据处理；调用 \_\_gnu\_mcount\_nc、DirectFBInit、strcmp、direct\_messages\_error、DirectFBCreate，使用字符串 "-d"，根据条件分支处理，包含循环遍历。
+- [0x10b30](functions/0x10b30.c) 实现 \_\_gmon\_start\_\_：初始化全局对象并登记析构回调；调用 \_\_monstartup、\_\_cxa\_atexit，操作全局量 DAT\_0002208c、DAT\_000110c0，根据条件分支处理。
 
 ## 调用线索
 
-[0x108a4](functions/0x108a4.c) → [0x10b70](functions/0x10b70.c) · [0x109e0](functions/0x109e0.c) → [0x10c00](functions/0x10c00.c) · [0x10be4](functions/0x10be4.c) → [0x10b94](functions/0x10b94.c) · [0x1105c](functions/0x1105c.c) → [0x108a4](functions/0x108a4.c)
+[0x109e0](functions/0x109e0.c) → [0x10c00](functions/0x10c00.c) · [0x108a4](functions/0x108a4.c) → [0x10b70](functions/0x10b70.c) · [0x10be4](functions/0x10be4.c) → [0x10b94](functions/0x10b94.c) · [0x1105c](functions/0x1105c.c) → [0x108a4](functions/0x108a4.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

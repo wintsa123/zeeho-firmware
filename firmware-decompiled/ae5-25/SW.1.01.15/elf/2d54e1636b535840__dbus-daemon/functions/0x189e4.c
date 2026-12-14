@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、SUB41 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00031e30、FUN_000150c0、FUN_0002fb48、VectorSignedToFloat、FUN_0002353c，使用字符串 "Connection has not authenticated soon enough,…"，并访问全局量 DAT_000592e4，根据条件分支处理。
 // 名称：FUN_000189e4
 // 地址：0x189e4
 // 组件：dbus-daemon

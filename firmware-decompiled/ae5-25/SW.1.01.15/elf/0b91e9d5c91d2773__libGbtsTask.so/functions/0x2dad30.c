@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtGattCheckSecurity：检查条件或比较数据并返回判断结果；调用 CsrCmnListSearch、CsrPmemAlloc、tbdaddr_copy、CsrSchedMessagePut、__stack_chk_fail，操作全局量 LAB_002dadce，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattCheckSecurity
 // 地址：0x2dad30
 // 组件：libGbtsTask.so

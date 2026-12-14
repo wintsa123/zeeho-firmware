@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB84、__j0_finite 的调用。
+// 功能：实现 __jn_finite：处理相关业务逻辑；调用 __j0_finite、__j1_finite、ABS、VectorSignedToFloat、logf64，操作全局量 LAB_41f22384，根据条件分支处理，包含循环遍历。
 // 名称：__jn_finite
 // 地址：0x41f22210
 // 组件：libm-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lru_add_drain_all、mmioset 的调用。
+// 功能：sysctl 的压缩触发处理：仅当用户写入（param_2 非 0）时先 lru_add_drain_all，再以当前 fragmentation 阈值/order 构造 compact_control 对各内存节点逐 zone 调用 compact_zone。
 // 名称：sysctl_compaction_handler
 // 地址：0xc0478394
 // 组件：Linux

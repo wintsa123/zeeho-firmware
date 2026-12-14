@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 _rtw_sd_iread32：处理相关业务逻辑；调用 printk、s，使用字符串 "%s%sRTW: ERROR %s(%s) _sd_iread32 callback is…"，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_sd_iread32
 // 地址：0x22104
 // 组件：8821cs.ko

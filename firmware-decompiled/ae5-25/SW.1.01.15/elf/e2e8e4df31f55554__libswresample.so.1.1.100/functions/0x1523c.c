@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、rint 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、rint、NAN，操作全局量 LAB_00015408，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001523c
 // 地址：0x1523c
 // 组件：libswresample.so.1.1.100

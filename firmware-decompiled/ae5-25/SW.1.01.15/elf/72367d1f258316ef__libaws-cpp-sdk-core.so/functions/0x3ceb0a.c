@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：把已构造的新节点挂接到 int→std::pair<int const, std::pair<std::string, std::string > > 的指定插入位置，并更新根/旋转与节点计数。
 // 名称：_M_insert_<std::pair<int_const,std::pair<std::__cxx11::string,std::__cxx11::string>>const&,std::_Rb_tree<int,std::pair<int_const,std::pair<std::__cxx11::string,std::__cxx11::string>>,std::_Select1st<std::pair<int_const,std::pair<std::__cxx11::string,std::__cxx11::string>>>,std::less<int>,std::allocator<std::pair<int_const,std::pair<std::__cxx11::string,std::__cxx11::string>>>>::_Alloc_node>
 // 地址：0x3ceb0a
 // 组件：libaws-cpp-sdk-core.so

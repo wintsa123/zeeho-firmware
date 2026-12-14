@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 disableIRQinterrupts、DataSynchronizationBarrier、enableIRQinterrupts、msleep、usb_hcd_resume_root_hub，操作全局量 LAB_00012b98，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00012a94
 // 地址：0x12a94
 // 组件：ehci-hcd.ko

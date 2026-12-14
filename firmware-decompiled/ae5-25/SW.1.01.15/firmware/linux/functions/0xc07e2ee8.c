@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建 nsproxy 的 slab 缓存，供进程命名空间代理对象复用。
 // 名称：nsproxy_cache_init
 // 地址：0xc07e2ee8
 // 组件：Linux

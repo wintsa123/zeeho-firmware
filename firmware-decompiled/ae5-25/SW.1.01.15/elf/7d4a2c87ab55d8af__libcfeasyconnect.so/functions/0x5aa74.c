@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、QByteArray 的调用。
+// 功能：QString::toStdString[abi:cxx11]：先通过 QString::toUtf8_helper 转出 UTF-8 的 QByteArray，再用其区间构造 std::string 返回。
 // 名称：toStdString[abi:cxx11]
 // 地址：0x5aa74
 // 组件：libcfeasyconnect.so

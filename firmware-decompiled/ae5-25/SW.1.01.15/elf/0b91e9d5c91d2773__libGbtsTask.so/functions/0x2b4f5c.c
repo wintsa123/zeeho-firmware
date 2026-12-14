@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDestruct 的调用。
+// 功能：实现 CsrMblkDiscardHead：处理相关业务逻辑；调用 CsrMblkDestruct、__stack_chk_fail，操作全局量 LAB_002b4fc0，根据条件分支处理，包含循环遍历。
 // 名称：CsrMblkDiscardHead
 // 地址：0x2b4f5c
 // 组件：libGbtsTask.so

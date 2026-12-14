@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PE_Close、android::Mutex::lock 的调用。
+// 功能：实现 Close：清理、释放相关资源或注销对象；调用 spfileplayer::FilePlayer::Close、PE_Close、android::Mutex::lock、__android_log_print、android::Mutex::Autolock::~Autolock，使用字符串 "FilePlayerServer"，并访问全局量 LAB_0002d5c4，根据条件分支处理。
 // 名称：Close
 // 地址：0x2d574
 // 组件：libfileplayer_service.so

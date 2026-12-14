@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_update_features 的调用。
+// 功能：设置旧式 ethtool flags：校验保留位、把 flags 映射为 wanted_features 并检查设备是否支持，可行则更新并刷新 netdev 特性，否则返回 -EINVAL。
 // 名称：__ethtool_set_flags
 // 地址：0xc062a564
 // 组件：Linux

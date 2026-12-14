@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hashmapGet 的调用。
+// 功能：实现 str_parms_has_key：检查条件或比较数据并返回判断结果；调用 hashmapGet，返回处理结果。
 // 名称：str_parms_has_key
 // 地址：0x421840bc
 // 组件：libcutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_cmd_opcode、btMalloc 的调用。
+// 功能：AVCTP/AVRCP 数据包处理器：解析 AV/C 命令与响应操作码，维护事务状态并生成操作完成/状态/通知事件或回复。
 // 名称：FUN_000640a8
 // 地址：0x640a8
 // 组件：libbt-ipc.so

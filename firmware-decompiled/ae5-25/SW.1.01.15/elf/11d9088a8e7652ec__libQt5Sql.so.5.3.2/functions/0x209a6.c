@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlDatabase::QSqlDatabase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f3dc、QSqlDatabase::QSqlDatabase，读写参数对象字段。
 // 名称：FUN_000209a6
 // 地址：0x209a6
 // 组件：libQt5Sql.so.5.3.2

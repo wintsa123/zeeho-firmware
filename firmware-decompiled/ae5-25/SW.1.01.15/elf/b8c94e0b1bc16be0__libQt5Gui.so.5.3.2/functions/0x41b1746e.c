@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 qt_fontdata_from_index。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41ada9e8、FUN_41adc2cc、FUN_41ad6ade，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b1746e
 // 地址：0x41b1746e
 // 组件：libQt5Gui.so.5.3.2

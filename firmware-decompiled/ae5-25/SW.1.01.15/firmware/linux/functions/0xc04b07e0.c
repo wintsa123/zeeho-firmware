@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 block_write_end、CARRY4 的调用。
+// 功能：通用文件写入收尾：调用 block_write_end 完成块提交，若写入超过旧 i_size 则更新 inode 大小并标记 inode 为脏，同时解锁/释放页并扩展 pagecache 页边界
 // 名称：generic_write_end
 // 地址：0xc04b07e0
 // 组件：Linux

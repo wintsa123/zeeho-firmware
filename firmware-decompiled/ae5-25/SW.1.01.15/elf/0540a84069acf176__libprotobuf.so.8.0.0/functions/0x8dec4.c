@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 io::StringOutputStream::StringOutputStream、std::__cxx11::string::resize 的调用。
+// 功能：实现 PrintFieldValueToString：输出日志或调试信息；调用 google::protobuf::TextFormat::Printer::PrintFieldValueToString、io::StringOutputStream::StringOutputStream、std::__cxx11::string::resize、PrintFieldValue、operator_delete，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：PrintFieldValueToString
 // 地址：0x8dec4
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：xt 表名列表的 seq show 回调：若 table 对象 name 非空则 seq_printf('%s\n') 输出表名，否则返回 0。
 // 名称：xt_table_seq_show
 // 地址：0xc064db84
 // 组件：Linux

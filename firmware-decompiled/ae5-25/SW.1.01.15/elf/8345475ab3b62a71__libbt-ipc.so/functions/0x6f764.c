@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_16、big_endian_read_16 的调用。
+// 功能：初始化 OBEX SETPATH 请求（opcode 0x85），写 flags 字节并按需追加 Connection ID 头。
 // 名称：obex_message_builder_request_create_set_path
 // 地址：0x6f764
 // 组件：libbt-ipc.so

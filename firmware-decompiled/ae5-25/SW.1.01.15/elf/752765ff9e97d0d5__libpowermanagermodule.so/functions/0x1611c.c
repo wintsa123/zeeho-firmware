@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModule::runOnStateExit 运行状态退出处理：打印日志并把上一状态字段 this+0x48 置 1。
 // 名称：runOnStateExit
 // 地址：0x1611c
 // 组件：libpowermanagermodule.so

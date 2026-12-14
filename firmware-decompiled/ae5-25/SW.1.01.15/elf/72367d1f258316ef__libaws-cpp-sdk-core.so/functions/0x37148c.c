@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LoadAccessTokenFile、std::unique_ptr::operator_cast_to_bool 的调用。
+// 功能：SSOBearerTokenProvider 的 RefreshFromSso 实现：向 SSO 服务重新请求 bearer token 并更新本地令牌缓存及过期时间。
 // 名称：RefreshFromSso
 // 地址：0x37148c
 // 组件：libaws-cpp-sdk-core.so

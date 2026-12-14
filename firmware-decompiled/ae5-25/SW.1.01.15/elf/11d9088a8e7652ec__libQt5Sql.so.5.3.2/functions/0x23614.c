@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::append 的调用。
+// 功能：实现 positionalToNamedBinding：处理相关业务逻辑；调用 QSqlResultPrivate::positionalToNamedBinding、FUN_00023ecc、FUN_000248f0、FUN_00023f08、FUN_00023274，操作全局量 LAB_000236a0，根据条件分支处理，包含循环遍历。
 // 名称：positionalToNamedBinding
 // 地址：0x23614
 // 组件：libQt5Sql.so.5.3.2

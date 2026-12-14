@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：ECVariant::Content<ECDoorStatus>::clone 克隆函数，深拷贝车门状态对象及其内部向量。
 // 名称：clone
 // 地址：0x5a91c
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy_from_user、vfs_getxattr 的调用。
+// 功能：读取 xattr 值：把属性名拷入内核缓冲，按 size 分配内核缓冲（或 size==0 直接查长度），调用 vfs_getxattr 读取；POSIX ACL 类型属性需做 posix_acl_fix_xattr_to_user 转换后 arm_copy_to_user 给用户，超长返回 -ERANGE
 // 名称：getxattr
 // 地址：0xc04a9068
 // 组件：Linux

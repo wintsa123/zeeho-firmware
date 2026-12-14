@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、__android_log_print 的调用。
+// 功能：实现 acl_af_send_hci_connect_req：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "DM_ACL_SET:0x%x"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：acl_af_send_hci_connect_req
 // 地址：0x2631e0
 // 组件：libGbtsTask.so

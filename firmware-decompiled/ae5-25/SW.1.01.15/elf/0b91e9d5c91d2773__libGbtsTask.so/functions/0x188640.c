@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_1 与掩码 0x20 按位与的结果是否为零。
+// 功能：实现 CsrBtScMapSecInLevel：处理相关业务逻辑；调用 block，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScMapSecInLevel
 // 地址：0x188640
 // 组件：libGbtsTask.so

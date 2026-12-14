@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__ip_route_output_key_hash 的调用。
+// 功能：xfrm4路由查找：根据flowi4调用__ip_route_output_key_hash取得dst，设置源地址与错误码。
 // 名称：xfrm4_dst_lookup
 // 地址：0xc0689098
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_task_by_vpid、__task_pid_nr_ns 的调用。
+// 功能：按 pid 发送特定信号：find_task_by_vpid 查找任务并核对线程组与命名空间，检查 kill 权限后调用 do_send_sig_info。
 // 名称：do_send_specific
 // 地址：0xc04261f4
 // 组件：Linux

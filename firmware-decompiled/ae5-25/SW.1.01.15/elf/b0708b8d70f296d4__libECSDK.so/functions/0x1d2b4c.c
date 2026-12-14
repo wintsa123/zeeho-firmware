@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_DecryptFinal_ex、EVP_EncryptFinal_ex 的调用。
+// 功能：实现 EVP_CipherFinal_ex：处理相关业务逻辑；调用 EVP_DecryptFinal_ex、EVP_EncryptFinal_ex，根据条件分支处理，返回处理结果。
 // 名称：EVP_CipherFinal_ex
 // 地址：0x1d2b4c
 // 组件：libECSDK.so

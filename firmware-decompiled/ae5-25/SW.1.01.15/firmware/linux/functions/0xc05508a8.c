@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、LZCOUNT 的调用。
+// 功能：fractional divider 的 round_rate：通过 rational_best_approximation 求最佳分数逼近并返回对应输出速率，支持 CLK_SET_RATE_PARENT 调整父时钟
 // 名称：clk_fd_round_rate
 // 地址：0xc05508a8
 // 组件：Linux

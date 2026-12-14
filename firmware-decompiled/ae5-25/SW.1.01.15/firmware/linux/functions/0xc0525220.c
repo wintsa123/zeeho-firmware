@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、call_rcu_sched 的调用。
+// 功能：扩展磁盘分区表数组：kmalloc 容纳更多分区项的新表并用 call_rcu_sched 替换旧表，失败返回 -ENOMEM。
 // 名称：disk_expand_part_tbl
 // 地址：0xc0525220
 // 组件：Linux

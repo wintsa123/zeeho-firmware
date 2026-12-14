@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、snprintf 的调用。
+// 功能：实现 halrf_dpk_debug_cmd：输出日志或调试信息；调用 strcmp、snprintf、halrf_dpk_enable_disable、_halrf_display_dpk_info、halrf_dpk_switch，使用字符串 "switch"，根据条件分支处理，包含循环遍历。
 // 名称：halrf_dpk_debug_cmd
 // 地址：0xec528
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 __asan_backtrace_release_view：清理、释放相关资源或注销对象；调用 munmap、__errno_location，使用字符串 "munmap"，根据条件分支处理，读写参数对象字段。
 // 名称：__asan_backtrace_release_view
 // 地址：0xfe52c
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrPmemFree 的调用。
+// 功能：实现 att_check_pending_queue：检查条件或比较数据并返回判断结果；调用 ap_is_log_enable、get_log_level、__android_log_print、CsrPmemFree、att_process_queued_ind，使用字符串 "%s"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：att_check_pending_queue
 // 地址：0x27b95c
 // 组件：libGbtsTask.so

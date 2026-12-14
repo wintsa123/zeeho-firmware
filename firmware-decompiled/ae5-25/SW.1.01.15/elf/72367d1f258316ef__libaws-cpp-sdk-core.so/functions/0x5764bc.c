@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_Delete 的调用。
+// 功能：创建 cJSON 字符串节点：分配节点并复制输入字符串到 value，复制失败删除节点
 // 名称：cJSON_CreateString
 // 地址：0x5764bc
 // 组件：libaws-cpp-sdk-core.so

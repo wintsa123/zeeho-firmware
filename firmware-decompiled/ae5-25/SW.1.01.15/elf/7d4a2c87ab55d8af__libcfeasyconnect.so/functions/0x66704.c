@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：qSharedPointerDynamicCast<DashClustorPlugin,spappframework::Module>：对输入智能指针执行 __dynamic_cast 类型转换，成功时原子增加 QObject 的引用计数并组装返回的 QSharedPointer，失败或引用计数为空时返回空，并释放被替换的旧控制块。
 // 名称：qSharedPointerDynamicCast<DashClustorPlugin,spappframework::Module>
 // 地址：0x66704
 // 组件：libcfeasyconnect.so

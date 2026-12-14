@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02dca53a、FUN_ram_02d959f6。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02dca53a、FUN_ram_02d959f6、FUN_ram_02d8981c、FUN_ram_02e6869e、FUN_ram_02d1aff2，使用字符串 "waiting decoder reset timeount. "，并访问全局量 LAB_ram_02dcd356，根据条件分支处理。
 // 名称：FUN_ram_02dcd2f6
 // 地址：0x2dcd2f6
 // 组件：eCos

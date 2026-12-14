@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_hfp_hf_general_operations 的调用。
+// 功能：获取 HFP 用户号码信息：已有数据时返回，否则在需要时调用 general_operations(0xf) 查询。
 // 名称：hfp_sink_get_subs_num
 // 地址：0x49bb8
 // 组件：libbt-ipc.so

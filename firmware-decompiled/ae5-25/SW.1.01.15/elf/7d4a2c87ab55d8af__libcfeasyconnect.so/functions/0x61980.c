@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::viewShowACCLight：输出带时间戳的 "===|viewShowACCLight" 调试日志（基类默认空实现，用于显示自适应巡航指示灯）。
 // 名称：viewShowACCLight
 // 地址：0x61980
 // 组件：libcfeasyconnect.so

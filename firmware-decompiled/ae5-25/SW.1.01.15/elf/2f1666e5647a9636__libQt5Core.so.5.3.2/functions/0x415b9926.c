@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、__aeabi_uidiv 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __aeabi_uidivmod、__aeabi_uidiv、FUN_415ba036、FUN_415ba088，操作全局量 LAB_415b9978、LAB_415b997e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_415b9926
 // 地址：0x415b9926
 // 组件：libQt5Core.so.5.3.2

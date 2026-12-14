@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getcwd、coprocessor_movefromRt 的调用。
+// 功能：实现 __getwd_chk：处理相关业务逻辑；调用 getcwd、coprocessor_movefromRt、__chk_fail，根据条件分支处理。
 // 名称：__getwd_chk
 // 地址：0x41e11b1c
 // 组件：libc-2.30.so

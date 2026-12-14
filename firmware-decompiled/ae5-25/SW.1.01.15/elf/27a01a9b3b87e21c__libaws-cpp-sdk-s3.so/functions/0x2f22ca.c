@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<Aws::S3::Model::MultipartUpload*>,Aws::S3::Model::Multi…：复制、移动或整理数据；使用常量 0x002f22de。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::S3::Model::MultipartUpload*>,Aws::S3::Model::MultipartUpload*,Aws::S3::Model::MultipartUpload>
 // 地址：0x2f22ca
 // 组件：libaws-cpp-sdk-s3.so

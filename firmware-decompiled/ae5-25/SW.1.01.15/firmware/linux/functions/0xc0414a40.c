@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、coprocessor_moveto 的调用。
+// 功能：DMA unmap 时的 cache 操作：方向为 TO_DEVICE 时直接返回，否则使区间失效
 // 名称：v7_dma_unmap_area
 // 地址：0xc0414a40
 // 组件：Linux

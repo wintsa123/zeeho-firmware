@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rhashtable_walk_stop、rhashtable_walk_exit 的调用。
+// 功能：结束 netlink socket 哈希表遍历：若会话协议号有效则调用 rhashtable_walk_stop 与 rhashtable_walk_exit 释放游标。
 // 名称：netlink_seq_stop
 // 地址：0xc0646240
 // 组件：Linux

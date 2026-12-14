@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_manager 的调用。
+// 功能：std::function 中 NoopTelemetryProvider::CreateProvider lambda#2 的 _Base_manager 操作分派：_Manager_operation 为 0 时把 lambda 的 typeinfo 指针写入目标 _Any_data；为 1 时把源闭包指针（_M_get_pointer）写入目标；为 2 时调用 _M_clone 拷贝闭包；为 3 时调用 _M_destroy 析构闭包；返回 0。
 // 名称：_M_manager
 // 地址：0x3ca748
 // 组件：libaws-cpp-sdk-core.so

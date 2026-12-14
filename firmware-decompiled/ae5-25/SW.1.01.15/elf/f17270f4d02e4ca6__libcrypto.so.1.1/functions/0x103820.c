@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_md4、EVP_add_digest 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_md4、EVP_add_digest、EVP_md5、OBJ_NAME_add、EVP_md5_sha1，使用字符串 "ssl3-md5"。
 // 名称：FUN_00103820
 // 地址：0x103820
 // 组件：libcrypto.so.1.1

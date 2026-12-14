@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_connection_get_delay、aws_channel_current_clock_time 的调用。
+// 功能：调度 s2n 延迟握手超时任务
 // 名称：FUN_00469e94
 // 地址：0x469e94
 // 组件：libaws-cpp-sdk-core.so

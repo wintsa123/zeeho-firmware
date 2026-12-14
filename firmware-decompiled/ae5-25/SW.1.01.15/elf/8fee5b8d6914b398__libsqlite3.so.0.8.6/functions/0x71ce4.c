@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_mutex_leave 的调用。
+// 功能：实现 sqlite3_table_column_metadata：处理相关业务逻辑；调用 sqlite3_mutex_enter、FUN_0001f49c、FUN_0006038c、FUN_00018920、FUN_00020660，使用字符串 "BINARY"，并访问全局量 LAB_00071d10，根据条件分支处理。
 // 名称：sqlite3_table_column_metadata
 // 地址：0x71ce4
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、rb_first 的调用。
+// 功能：打印单个 binder proc 的详细信息：线程列表及其事务栈、待处理工作、节点与（详细模式下）引用项。
 // 名称：print_binder_proc
 // 地址：0xc0610e04
 // 组件：Linux

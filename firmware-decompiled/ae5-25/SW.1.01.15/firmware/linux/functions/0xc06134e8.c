@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：查询传感器类的 flush 回调是否存在，在 sysfs 缓冲区输出 "Flush handler exist/not exist"。
 // 名称：sensors_flush_show
 // 地址：0xc06134e8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_endpoints_ruleset_release、aws_partitions_config_release 的调用。
+// 功能：销毁端点规则引擎：释放规则集与分区配置引用并归还对象；入参 param_1，返回无返回值。
 // 名称：FUN_0054e698
 // 地址：0x54e698
 // 组件：libaws-cpp-sdk-core.so

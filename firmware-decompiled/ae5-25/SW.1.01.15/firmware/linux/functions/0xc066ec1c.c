@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、jiffies_to_msecs 的调用。
+// 功能：填充 tcp_metrics 的 netlink 属性：输出地址、端口、年龄、RTT、RTTVAR、重排序等度量项，并处理属性空间不足时的裁剪与警告。
 // 名称：tcp_metrics_fill_info
 // 地址：0xc066ec1c
 // 组件：Linux

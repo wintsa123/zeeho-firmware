@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QTransform::QTransform 的调用。
+// 功能：实现 itemTransform：转换、编码或序列化数据；调用 block、QGraphicsItem::itemTransform、QMessageLogger::warning、QTransform::QTransform、QGraphicsItemPrivate::combineTransformFromParent，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 LAB_41958a9e，根据条件分支处理。
 // 名称：itemTransform
 // 地址：0x41958a68
 // 组件：libQt5Widgets.so.5.3.2

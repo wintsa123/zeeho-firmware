@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_acl_create、set_cached_acl 的调用。
+// 功能：simple_acl_create：创建 inode 时初始化 ACL；调用 posix_acl_create 得到默认 ACL 和访问 ACL，分别 set_cached_acl 到 0x4000/0x8000 类型，随后通过原子引用计数递减释放临时 ACL，归零时 call_rcu_sched 延迟回收。
 // 名称：simple_acl_create
 // 地址：0xc04c2688
 // 组件：Linux

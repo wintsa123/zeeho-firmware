@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor 的调用。
+// 功能：实现 Get_DispOutputRatio：查询、读取或获取所需数据；调用 BpDispControl::Get_DispOutputRatio、android::Parcel::Parcel、dispctrl::IDispControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::write，返回处理结果。
 // 名称：Get_DispOutputRatio
 // 地址：0x1e104
 // 组件：libdisp_service.so

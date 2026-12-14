@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf、seq_pad 的调用。
+// 功能：/proc/net/route行输出：打印目的地址、网关、掩码、标志、metric、refcnt、use、设备及额外字段，格式化对齐输出。
 // 名称：fib_route_seq_show
 // 地址：0xc067f4a8
 // 组件：Linux

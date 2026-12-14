@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_Pos、FT_Stream_ReadULong 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FT_Stream_Pos、FT_Stream_ReadULong、FT_Stream_ReadUShort、FT_Stream_Skip、FT_Stream_Seek，使用字符串 "type1"，并访问全局量 LAB_0001cc40，根据条件分支处理。
 // 名称：FUN_0001cc04
 // 地址：0x1cc04
 // 组件：libfreetype.so.6.11.1

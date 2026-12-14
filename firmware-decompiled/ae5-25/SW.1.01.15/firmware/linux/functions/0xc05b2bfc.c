@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nand_update_bbt 的调用。
+// 功能：在 BBT 中标记坏块：按块号定位位图并置位，必要时调用 nand_update_bbt 写回。
 // 名称：nand_markbad_bbt
 // 地址：0xc05b2bfc
 // 组件：Linux

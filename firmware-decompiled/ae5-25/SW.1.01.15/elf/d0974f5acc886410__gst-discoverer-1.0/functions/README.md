@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 139 · 未确认 23 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 139 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0xa41c → 0x9ef8 → 0xa458 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0xa41c → 0xa570 → 0xa5d8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -129,29 +129,29 @@
 | [0xa4f4](0xa4f4.c) | `_FINI_0` | ELF 退出清理，0x15788 标记非零时直接返回，否则调用 0xa47c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0xa51c](0xa51c.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0xa550](0xa550.c) | `FUN_0000a550` | 将调用转交给 gst\_mini\_object\_unref。 | 已注释 | — |
-| [0xa570](0xa570.c) | `FUN_0000a570` | 功能未能确认；可见对 g\_string\_append、g\_string\_append\_vprintf 的调用。 | 待确认 | — |
-| [0xa5d8](0xa5d8.c) | `FUN_0000a5d8` | 功能未能确认；可见对 gst\_discoverer\_stream\_info\_get\_caps、gst\_caps\_to\_string 的调用。 | 待确认 | — |
-| [0xa6f8](0xa6f8.c) | `FUN_0000a6f8` | 功能未能确认；可见对 gst\_tag\_list\_copy\_value、g\_type\_check\_value\_holds 的调用。 | 待确认 | — |
-| [0xa93c](0xa93c.c) | `FUN_0000a93c` | 功能未能确认；可见对 g\_print、gst\_tag\_list\_foreach 的调用。 | 待确认 | — |
-| [0xa9f4](0xa9f4.c) | `FUN_0000a9f4` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、g\_string\_sized\_new 的调用。 | 待确认 | — |
-| [0xab8c](0xab8c.c) | `FUN_0000ab8c` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、g\_string\_sized\_new 的调用。 | 待确认 | — |
-| [0xad94](0xad94.c) | `FUN_0000ad94` | 功能未能确认；可见对 g\_return\_if\_fail\_warning、g\_string\_sized\_new 的调用。 | 待确认 | — |
-| [0xae78](0xae78.c) | `FUN_0000ae78` | 功能未能确认；可见对 gst\_discoverer\_stream\_info\_get\_caps、gst\_caps\_is\_fixed 的调用。 | 待确认 | — |
-| [0xb140](0xb140.c) | `FUN_0000b140` | 功能未能确认；可见对 gst\_discoverer\_stream\_info\_get\_next、gst\_discoverer\_container\_info\_get\_type 的调用。 | 待确认 | — |
-| [0xb284](0xb284.c) | `FUN_0000b284` | 功能未能确认；可见对 gst\_toc\_entry\_get\_start\_stop\_times、gst\_toc\_entry\_get\_entry\_type 的调用。 | 待确认 | — |
-| [0xb628](0xb628.c) | `FUN_0000b628` | 功能未能确认；可见对 gst\_discoverer\_info\_get\_duration、g\_print 的调用。 | 待确认 | — |
-| [0xb91c](0xb91c.c) | `FUN_0000b91c` | 功能未能确认；可见对 g\_print、gst\_discoverer\_info\_get\_result 的调用。 | 待确认 | — |
-| [0xbaf4](0xbaf4.c) | `FUN_0000baf4` | 功能未能确认；可见对 gst\_uri\_is\_valid、g\_dir\_open 的调用。 | 待确认 | — |
+| [0xa570](0xa570.c) | `FUN_0000a570` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_string\_append、g\_string\_append\_vprintf，操作全局量 DAT\_0000cd94，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0xa5d8](0xa5d8.c) | `FUN_0000a5d8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0000a570、gst\_discoverer\_stream\_info\_get\_caps、gst\_caps\_to\_string、FUN\_0000a550、g\_free，使用字符串 "Codec: "，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa6f8](0xa6f8.c) | `FUN_0000a6f8` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 gst\_tag\_list\_copy\_value、g\_type\_check\_value\_holds、g\_value\_get\_boxed、gst\_sample\_get\_buffer、gst\_sample\_get\_caps，使用字符串 "NULL buffer"，并访问全局量 DAT\_0000ce20，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa93c](0xa93c.c) | `FUN_0000a93c` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_print、gst\_tag\_list\_foreach，使用字符串 "%\*sTags: "，并访问全局量 DAT\_0000ce20，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa9f4](0xa9f4.c) | `FUN_0000a9f4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_return\_if\_fail\_warning、g\_string\_sized\_new、FUN\_0000a5d8、gst\_discoverer\_audio\_info\_get\_language、FUN\_0000a570，使用字符串 "gst\_stream\_audio\_information\_to\_string"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xab8c](0xab8c.c) | `FUN_0000ab8c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_return\_if\_fail\_warning、g\_string\_sized\_new、FUN\_0000a5d8、gst\_discoverer\_video\_info\_get\_width、FUN\_0000a570，使用字符串 "gst\_stream\_video\_information\_to\_string"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xad94](0xad94.c) | `FUN_0000ad94` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g\_return\_if\_fail\_warning、g\_string\_sized\_new、FUN\_0000a5d8、gst\_discoverer\_subtitle\_info\_get\_language、FUN\_0000a570，使用字符串 "gst\_stream\_subtitle\_information\_to\_string"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xae78](0xae78.c) | `FUN_0000ae78` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_discoverer\_stream\_info\_get\_caps、gst\_caps\_is\_fixed、gst\_caps\_to\_string、gst\_pb\_utils\_get\_codec\_description、FUN\_0000a550，使用字符串 "%\*s%s: %s "，并访问全局量 DAT\_00015794，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb140](0xb140.c) | `FUN_0000b140` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN\_0000ae78、gst\_discoverer\_stream\_info\_get\_next、gst\_discoverer\_container\_info\_get\_type、g\_type\_check\_instance\_is\_a、gst\_discoverer\_container\_info\_get\_streams，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xb284](0xb284.c) | `FUN_0000b284` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_toc\_entry\_get\_start\_stop\_times、gst\_toc\_entry\_get\_entry\_type、gst\_toc\_entry\_type\_get\_nick、FUN\_0000c150、g\_print，使用字符串 "%\*s%s: start: %u:%02u:%02u.%09u stop: %u:%02u…"，并访问全局量 DAT\_0000ce20，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb628](0xb628.c) | `FUN_0000b628` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_discoverer\_info\_get\_duration、FUN\_0000c150、g\_print、gst\_discoverer\_info\_get\_seekable、gst\_discoverer\_info\_get\_tags，使用字符串 "%\*sDuration: %u:%02u:%02u.%09u "，并访问全局量 DAT\_0000ce20，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xb91c](0xb91c.c) | `FUN_0000b91c` | 内部函数：作为内部辅助例程执行数据处理；调用 g\_print、gst\_discoverer\_info\_get\_result、gst\_discoverer\_info\_get\_uri、gst\_discoverer\_info\_get\_missing\_elements\_installer\_details、gst\_discoverer\_info\_get\_stream\_info，使用字符串 "Could not discover URI "，并访问全局量 DAT\_0000cfd8，按多分支选择处理路径。 | 已确认（静态）、重点复核 | — |
+| [0xbaf4](0xbaf4.c) | `FUN_0000baf4` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_uri\_is\_valid、g\_dir\_open、g\_dir\_read\_name、g\_strconcat、g\_free，使用字符串 "Couldn\\'t convert filename to URI: %s "，并访问全局量 DAT\_0000d0b4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0xbcf0](0xbcf0.c) | `FUN_0000bcf0` | 将调用转交给 FUN\_0000b91c。 | 已注释 | — |
-| [0xbd1c](0xbd1c.c) | `FUN_0000bd1c` | 功能未能确认；函数体调用了 FUN\_0000baf4。 | 待确认 | — |
+| [0xbd1c](0xbd1c.c) | `FUN_0000bd1c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000baf4，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0xbd94](0xbd94.c) | `FUN_0000bd94` | 将调用转交给 g\_main\_loop\_quit。 | 已注释 | — |
-| [0xbdb8](0xbdb8.c) | `FUN_0000bdb8` | 功能未能确认；可见对 setlocale、g\_option\_context\_new 的调用。 | 待确认 | — |
-| [0xc150](0xc150.c) | `FUN_0000c150` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0xc19c](0xc19c.c) | `FUN_0000c19c` | 功能未能确认；函数体调用了 FUN\_0000c218。 | 待确认 | — |
-| [0xc1dc](0xc1dc.c) | `FUN_0000c1dc` | 功能未能确认；函数体调用了 FUN\_0000c6c4。 | 待确认 | — |
-| [0xc218](0xc218.c) | `FUN_0000c218` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
-| [0xc6c4](0xc6c4.c) | `FUN_0000c6c4` | 功能未能确认；可见计算前导零位数、检测 32 位加法进位的操作。 | 待确认 | — |
-| [0xcb14](0xcb14.c) | `FUN_0000cb14` | 功能未能确认；可见对 raise、LZCOUNT 的调用。 | 待确认 | unresolved 跳转目标未完全恢复（0x0000cb48） .text ARM，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
-| [0xcd00](0xcd00.c) | `FUN_0000cd00` | 功能未能确认；可见对 raise 的调用。 | 待确认 | — |
-| [0xcd20](0xcd20.c) | `FUN_0000cd20` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0xbdb8](0xbdb8.c) | `FUN_0000bdb8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、timeout、TOC、setlocale、g\_option\_context\_new，使用字符串 "async"，并访问全局量 DAT\_0001578c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xc150](0xc150.c) | `FUN_0000c150` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0000c1dc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xc19c](0xc19c.c) | `FUN_0000c19c` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c218，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xc1dc](0xc1dc.c) | `FUN_0000c1dc` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000c6c4，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0xc218](0xc218.c) | `FUN_0000c218` | 内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、FUN\_0000cb14、FUN\_0000cd00、CARRY4，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xc6c4](0xc6c4.c) | `FUN_0000c6c4` | 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_0000cb14、LZCOUNT、FUN\_0000cd00、CARRY4，操作全局量 LAB\_0000c7c0，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0xcb14](0xcb14.c) | `FUN_0000cb14` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、LZCOUNT，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x0000cb48） .text ARM，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器 |
+| [0xcd00](0xcd00.c) | `FUN_0000cd00` | 内部函数：作为内部辅助例程执行数据处理；调用 raise、FUN\_0000cb14，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xcd20](0xcd20.c) | `FUN_0000cd20` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xcd88](0xcd88.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

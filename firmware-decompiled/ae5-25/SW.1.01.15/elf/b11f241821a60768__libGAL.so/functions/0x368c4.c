@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000554e4 是否为空。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_00036890、gcoOS_DeleteMutex、gcoOS_AtomDestroy、gcoHAL_DestroyEx、FUN_00035a0c，操作全局量 DAT_000554e4、DAT_00055498，根据条件分支处理。
 // 名称：FUN_000368c4
 // 地址：0x368c4
 // 组件：libGAL.so

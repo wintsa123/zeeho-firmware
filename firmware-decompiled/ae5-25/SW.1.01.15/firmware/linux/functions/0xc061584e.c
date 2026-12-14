@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、HintPreloadData 的调用。
+// 功能：打开 ADB gadget 设备：检查 ADB 实例存在，统计打开次数，仅首次打开时设置 file->private_data、清零字段并持锁调用 android_enable；重复打开返回 -EBUSY。
 // 名称：adb_open
 // 地址：0xc061584e
 // 组件：Linux

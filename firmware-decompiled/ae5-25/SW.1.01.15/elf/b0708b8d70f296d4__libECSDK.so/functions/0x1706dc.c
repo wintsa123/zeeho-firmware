@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ecUtil_rand：处理相关业务逻辑；操作全局量 DAT_00361ffc，使用常量 0xadc8、0xbc8f、0xd47。
 // 名称：ecUtil_rand
 // 地址：0x1706dc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::maybeSpace 的调用。
+// 功能：灯/Wi-Fi 控制信号槽：记录日志并按参数切换连接状态显示（setStaState false/true）。
 // 名称：slots_lamp_wificontrol
 // 地址：0x149430
 // 组件：libdashclustoractivity.so

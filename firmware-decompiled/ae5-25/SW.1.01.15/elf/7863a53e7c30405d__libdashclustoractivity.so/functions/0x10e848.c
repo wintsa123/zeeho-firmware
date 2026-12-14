@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 FnClickDialog::FnClickDialog。
+// 功能：Qt 引用计数析构辅助；先对 param_1+1 的原子计数递减，归零时调用 param_1[2] 保存的回调，再对 param_1 处计数递减，归零后 operator_delete 释放对象。
 // 名称：FUN_0010e848
 // 地址：0x10e848
 // 组件：libdashclustoractivity.so

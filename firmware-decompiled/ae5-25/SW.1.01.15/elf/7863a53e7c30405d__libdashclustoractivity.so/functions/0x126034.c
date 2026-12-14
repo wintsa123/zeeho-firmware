@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FirstBaseWidget::SetSelectRow、ShowChildView 的调用。
+// 功能：ZeehoSet::ReInit：选中第 0 行并显示子视图。
 // 名称：ReInit
 // 地址：0x126034
 // 组件：libdashclustoractivity.so

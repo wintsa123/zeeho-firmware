@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、bt_gpio_ctl 的调用。
+// 功能：将配置的 BPIO 引脚拉低以复位连接的外设。
 // 名称：FUN_00031bf4
 // 地址：0x31bf4
 // 组件：libbt-ipc.so

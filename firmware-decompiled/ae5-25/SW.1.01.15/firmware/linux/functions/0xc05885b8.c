@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pset_prop_get、pset_prop_find 的调用。
+// 功能：读取 property set 的 u8 数组属性：检查属性类型和长度后用 mmiocpy 复制到调用者缓冲区。
 // 名称：fwnode_property_read_u8_array
 // 地址：0xc05885b8
 // 组件：Linux

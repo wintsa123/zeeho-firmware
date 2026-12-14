@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、setattr_prepare 的调用。
+// 功能：kernfs inode setattr 实现：取 inode->i_private 对应的 kernfs_node，加全局 kernfs_mutex 后执行 setattr_prepare 权限检查，再调用 __kernfs_setattr 更新节点属性，成功则 setattr_copy 同步 VFS inode；节点缺失返回 -EINVAL(-22)。
 // 名称：kernfs_iop_setattr
 // 地址：0xc04cc22c
 // 组件：Linux

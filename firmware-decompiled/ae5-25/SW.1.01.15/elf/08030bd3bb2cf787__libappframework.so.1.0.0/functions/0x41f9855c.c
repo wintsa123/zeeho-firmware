@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 流式输出 QString：以双引号包裹字符串写入文本流后调用 maybeSpace。
 // 名称：operator<<
 // 地址：0x41f9855c
 // 组件：libappframework.so.1.0.0

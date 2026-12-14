@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、AEvent::setInt32 的调用。
+// 功能：构造 0x1800 手机通知请求事件，以 enable 整型字段发送。
 // 名称：requestPhoneNotification
 // 地址：0x4fb80
 // 组件：libECSDKFramework.so

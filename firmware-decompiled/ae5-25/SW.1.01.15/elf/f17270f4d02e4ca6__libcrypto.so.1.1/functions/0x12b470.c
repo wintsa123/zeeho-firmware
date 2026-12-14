@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_sha1、PKCS12_setup_mac 的调用。
+// 功能：实现 PKCS12_set_mac：设置、写入或发送数据；调用 EVP_sha1、PKCS12_setup_mac、ERR_put_error、FUN_0012b048、X509_SIG_getm，使用字符串 "crypto/pkcs12/p12_mutl.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_set_mac
 // 地址：0x12b470
 // 组件：libcrypto.so.1.1

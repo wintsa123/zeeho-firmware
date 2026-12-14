@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、genlmsg_put 的调用。
+// 功能：实现 nl80211_get_wowlan：查询、读取或获取所需数据；调用 __alloc_skb、genlmsg_put、nla_put、kfree_skb、netlink_unicast，操作全局量 LAB_0001994c、LAB_0001997c，根据条件分支处理，包含循环遍历。
 // 名称：nl80211_get_wowlan
 // 地址：0x196c8
 // 组件：cfg80211.ko

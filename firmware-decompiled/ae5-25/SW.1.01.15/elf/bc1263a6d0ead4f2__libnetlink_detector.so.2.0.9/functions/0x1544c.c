@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __android_log_print、memset、FUN_00015420，使用字符串 "NetlinkDetector"，并访问全局量 LAB_000154f2，根据条件分支处理。
 // 名称：FUN_0001544c
 // 地址：0x1544c
 // 组件：libnetlink_detector.so.2.0.9

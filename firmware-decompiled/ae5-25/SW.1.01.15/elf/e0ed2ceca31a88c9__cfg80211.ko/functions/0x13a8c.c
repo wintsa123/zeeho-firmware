@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、software_udf 的调用。
+// 功能：实现 reg_check_chans_work：检查条件或比较数据并返回判断结果；调用 rtnl_lock、software_udf、rtnl_is_locked、printk、dump_stack，使用字符串 "net/wireless/reg.c"，并访问全局量 LAB_00013bb0，按多分支选择处理路径。
 // 名称：reg_check_chans_work
 // 地址：0x13a8c
 // 组件：cfg80211.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 bVar1 与掩码 1 按位与的结果是否为零。
+// 功能：RTC sysfs 属性可见性判定：对 wakealarm 属性，当 rtc 的闹钟能力被禁用或驱动未实现 alarm_irq_enable 时返回不可见；对 offset 属性，驱动未实现 set_offset 时返回不可见；其余属性按默认权限显示。
 // 名称：rtc_attr_is_visible
 // 地址：0xc05eb188
 // 组件：Linux

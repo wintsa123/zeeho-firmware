@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __chk_fail、ptsname_r 的调用。
+// 功能：实现 __ptsname_r_chk：处理相关业务逻辑；调用 __chk_fail、ptsname_r，根据条件分支处理。
 // 名称：__ptsname_r_chk
 // 地址：0x41e2bd20
 // 组件：libc-2.30.so

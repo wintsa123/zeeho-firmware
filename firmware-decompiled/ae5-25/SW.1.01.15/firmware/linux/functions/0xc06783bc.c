@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：在套接字上加入或离开 IPv4 组播组：验证 RTNL 锁并加套接字锁，按 ip_mreqn 构造组地址、接口索引与设备地址，param_2 非零时 ip_mc_join_group，否则 ip_mc_leave_group。
 // 名称：ip_mc_config
 // 地址：0xc06783bc
 // 组件：Linux

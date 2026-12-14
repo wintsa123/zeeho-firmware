@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_async_pkey_op_free、aws_channel_release_hold 的调用。
+// 功能：释放 TLS 密钥操作状态，并释放通道引用与输入缓冲区
 // 名称：FUN_004695d2
 // 地址：0x4695d2
 // 组件：libaws-cpp-sdk-core.so

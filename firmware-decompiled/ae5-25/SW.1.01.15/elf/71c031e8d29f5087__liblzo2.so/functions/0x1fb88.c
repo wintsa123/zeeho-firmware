@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 lzo1y_optimize：处理相关业务逻辑；调用 memmove，操作全局量 LAB_0001fcf2、LAB_0001fbfc，根据条件分支处理，包含循环遍历。
 // 名称：lzo1y_optimize
 // 地址：0x1fb88
 // 组件：liblzo2.so

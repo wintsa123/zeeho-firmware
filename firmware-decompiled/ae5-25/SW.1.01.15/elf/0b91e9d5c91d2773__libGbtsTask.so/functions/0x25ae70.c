@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00259b64、FUN_00259fb8。
+// 功能：实现 dm_sync_acl_closed：执行同步、等待或加解锁操作；调用 FUN_00259b64、FUN_00259fb8、FUN_00259d8c、__stack_chk_fail，操作全局量 LAB_0025aeb4，根据条件分支处理，包含循环遍历。
 // 名称：dm_sync_acl_closed
 // 地址：0x25ae70
 // 组件：libGbtsTask.so

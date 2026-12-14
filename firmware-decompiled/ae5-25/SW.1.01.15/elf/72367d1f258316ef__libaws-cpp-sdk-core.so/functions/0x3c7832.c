@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：以 const 方式获取 string→string 哈希节点的分配器（_S_cget 路径），用于只读节点释放等操作。
 // 名称：_M_node_allocator
 // 地址：0x3c7832
 // 组件：libaws-cpp-sdk-core.so

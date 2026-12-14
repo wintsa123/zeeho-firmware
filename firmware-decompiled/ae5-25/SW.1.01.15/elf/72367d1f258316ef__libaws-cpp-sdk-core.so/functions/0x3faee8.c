@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_S_get 的调用。
+// 功能：返回 StdIOStreamInputStream MakeShared lambda 的 EBO 存储地址：_S_get 直接返回 this 供控制块删除器引用。
 // 名称：_S_get
 // 地址：0x3faee8
 // 组件：libaws-cpp-sdk-core.so

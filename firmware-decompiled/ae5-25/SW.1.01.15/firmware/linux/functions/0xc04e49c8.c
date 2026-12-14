@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 complete、HintPreloadData 的调用。
+// 功能：FUSE AIO 完成汇总：累计成功字节数或首个错误码，待请求数归零时处理错误优先级并回调文件 AIO 完成函数，随后递减完成对象引用。
 // 名称：fuse_aio_complete
 // 地址：0xc04e49c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_malloc、FUN_00042048、memcpy，使用字符串 "ssl/statem/statem_clnt.c"，并访问全局量 LAB_0004592a，根据条件分支处理。
 // 名称：FUN_000458fc
 // 地址：0x458fc
 // 组件：libssl.so.1.1

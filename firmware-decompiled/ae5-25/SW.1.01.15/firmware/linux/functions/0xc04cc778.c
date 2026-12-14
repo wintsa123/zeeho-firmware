@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：kernfs_node 引用计数递增：空指针直接返回；计数为 0 时 warn_slowpath_null 报告 fs/kernfs/dir.c:0x1e3；用 ExclusiveAccess/hasExclusiveAccess 原子序列自增 *node。
 // 名称：kernfs_get
 // 地址：0xc04cc778
 // 组件：Linux

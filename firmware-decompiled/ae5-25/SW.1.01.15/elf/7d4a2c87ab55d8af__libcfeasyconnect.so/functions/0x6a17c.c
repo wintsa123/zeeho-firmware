@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 app_keyFnLong10s 中可见停止定时器。
+// 功能：BaseWidget::app_keyFnLong10s：FN 键长按 10 秒处理——打印带时间戳的调试日志（含 "keylong10s: 14"）后停止定时器。
 // 名称：app_keyFnLong10s
 // 地址：0x6a17c
 // 组件：libcfeasyconnect.so

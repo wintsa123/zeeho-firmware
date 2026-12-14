@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：实现 RAND_DRBG_new：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_zalloc、ERR_put_error、RAND_DRBG_set、FUN_001329ec、FUN_001329f8，使用字符串 "crypto/rand/drbg_lib.c"，并访问全局量 DAT_001df5b8，根据条件分支处理。
 // 名称：RAND_DRBG_new
 // 地址：0x132b58
 // 组件：libcrypto.so.1.1

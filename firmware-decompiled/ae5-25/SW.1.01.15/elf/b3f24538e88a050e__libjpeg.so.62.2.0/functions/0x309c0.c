@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：实现 jinit_phuff_decoder：处理相关业务逻辑；调用 memset，操作全局量 LAB_0002fed0_1，根据条件分支处理，包含循环遍历。
 // 名称：jinit_phuff_decoder
 // 地址：0x309c0
 // 组件：libjpeg.so.62.2.0

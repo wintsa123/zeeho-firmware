@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、strcmp 的调用。
+// 功能：实现 phydm_set_txagc_dbg：设置、写入或发送数据；调用 memset、sscanf、strcmp、snprintf、D，使用字符串 "%x"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_set_txagc_dbg
 // 地址：0xcdad4
 // 组件：8821cs.ko

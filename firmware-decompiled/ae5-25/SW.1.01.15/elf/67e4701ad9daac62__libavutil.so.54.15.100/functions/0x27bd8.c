@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_find、av_opt_get_int 的调用。
+// 功能：实现 av_opt_flag_is_set：设置、写入或发送数据；调用 av_opt_find、av_opt_get_int，根据条件分支处理，返回处理结果。
 // 名称：av_opt_flag_is_set
 // 地址：0x27bd8
 // 组件：libavutil.so.54.15.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_net_sysctl_table、remove_proc_entry 的调用。
+// 功能：退出 nf_log net 命名空间：注销 net+0x49c 的 nf_log sysctl 表并 remove_proc_entry("nf_log", net+0x460) 删除日志 proc 条目。
 // 名称：nf_log_net_exit
 // 地址：0xc06cc410
 // 组件：Linux

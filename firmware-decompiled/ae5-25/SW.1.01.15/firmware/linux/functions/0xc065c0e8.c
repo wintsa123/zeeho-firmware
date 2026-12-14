@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_current_mss、SBORROW4 的调用。
+// 功能：发送路径计算当前 MSS 与是否允许 GSO 分段：调用 tcp_current_mss 并读取 TSO 相关套接字选项与标志。
 // 名称：tcp_send_mss
 // 地址：0xc065c0e8
 // 组件：Linux

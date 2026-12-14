@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_addr_set_prefixlen 的调用。
+// 功能：实现 rtnl_addr_set_prefixlen：设置、写入或发送数据；调用 nl_addr_set_prefixlen，根据条件分支处理，读写参数对象字段。
 // 名称：rtnl_addr_set_prefixlen
 // 地址：0x28ae8
 // 组件：libnl-route-3.so.200.26.0

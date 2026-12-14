@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many 的调用。
+// 功能：创建 HTTP 连接监控统计处理器：一次分配 0xc 字节处理器头与 0x30 字节私有上下文，复制传入选项的 6 个字段到上下文，写入 vtable 与 allocator 指针并返回处理器头，分配失败返回空。
 // 名称：aws_crt_statistics_handler_new_http_connection_monitor
 // 地址：0x4287aa
 // 组件：libaws-cpp-sdk-core.so

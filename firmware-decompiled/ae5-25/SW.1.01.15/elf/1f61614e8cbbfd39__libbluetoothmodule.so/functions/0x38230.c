@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：RFCOMM 事件回调：记录事件日志，收到数据时打印负载并向对端发送 0x8877 应答，失败时记日志。
 // 名称：BTRfcommCBK
 // 地址：0x38230
 // 组件：libbluetoothmodule.so

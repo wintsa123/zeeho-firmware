@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_destroy_tfm 的调用。
+// 功能：销毁ESP状态：释放AEAD/加密tfm等crypto资源。
 // 名称：esp_destroy
 // 地址：0xc0685e28
 // 组件：Linux

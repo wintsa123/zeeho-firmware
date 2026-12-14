@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_module_text_address 的调用。
+// 功能：判断函数指针是否指向内核文本：依次检查 core_kernel_text 与模块文本地址，返回布尔结果。
 // 名称：func_ptr_is_kernel_text
 // 地址：0xc042ea70
 // 组件：Linux

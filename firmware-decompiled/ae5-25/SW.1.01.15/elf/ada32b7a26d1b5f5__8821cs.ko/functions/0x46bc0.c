@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、dbg_rtw_zmalloc 的调用。
+// 功能：实现 rtw_regd_exc_add_with_nlen：设置、写入或发送数据；调用 warn_slowpath_null、dbg_rtw_zmalloc、_rtw_init_listhead、_rtw_memcpy、mutex_lock_interruptible，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_rf.c"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_regd_exc_add_with_nlen
 // 地址：0x46bc0
 // 组件：8821cs.ko

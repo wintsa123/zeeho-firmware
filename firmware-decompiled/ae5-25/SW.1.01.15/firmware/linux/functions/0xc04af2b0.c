@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、unlock_buffer 的调用。
+// 功能：缓冲头读结束回调(不触碰访问时间)：按传入结果设置 BH_Uptodate(位 0)：结果为 0 时清零该位，非 0 时置位；关中断更新 b_state 后调用 unlock_buffer 唤醒等待该缓冲头的进程。
 // 名称：__end_buffer_read_notouch
 // 地址：0xc04af2b0
 // 组件：Linux

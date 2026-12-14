@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DeviceControl 的调用。
+// 功能：实现 gcoOS_FreeNonPagedMemory：清理、释放相关资源或注销对象；调用 gcoOS_DeviceControl。
 // 名称：gcoOS_FreeNonPagedMemory
 // 地址：0x36a34
 // 组件：libGAL.so

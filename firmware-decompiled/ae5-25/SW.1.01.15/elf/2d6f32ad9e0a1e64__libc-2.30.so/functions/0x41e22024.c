@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netname2user 的调用。
+// 功能：实现 authdes_getucred：处理相关业务逻辑；调用 FUN_41e25938、netname2user、free、malloc，操作全局量 LAB_41e220be，根据条件分支处理，包含循环遍历。
 // 名称：authdes_getucred
 // 地址：0x41e22024
 // 组件：libc-2.30.so

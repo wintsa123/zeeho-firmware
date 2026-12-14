@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 gammaTables：处理相关业务逻辑；调用 QGuiApplicationPrivate::gammaTables、operator_new、FUN_41b70f84、DataMemoryBarrier、ExclusiveAccess，操作全局量 DAT_41bf7cfc，根据条件分支处理，包含循环遍历。
 // 名称：gammaTables
 // 地址：0x41adf544
 // 组件：libQt5Gui.so.5.3.2

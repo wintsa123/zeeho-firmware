@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_dump_rsvd_page 的调用。
+// 功能：实现 proc_dump_rsvd_page：输出日志或调试信息；调用 rtw_dump_rsvd_page，读写参数对象字段，返回处理结果。
 // 名称：proc_dump_rsvd_page
 // 地址：0x87160
 // 组件：8733bs.ko

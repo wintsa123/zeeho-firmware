@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、Api_BtPhone::getBtPhoneState 的调用。
+// 功能：Music::GetMusicInitState：从 Api_BtPhone 实例拷贝 BtMusicInfo（0x40c 字节）与 BtPlaybackTime（+0x49c/+0x4a0 字段）到输出参数并日志打印标题/艺人；按蓝牙电话状态码 7→1、6/8→2、其他→3 返回。
 // 名称：GetMusicInitState
 // 地址：0x11ffa4
 // 组件：libdashclustoractivity.so

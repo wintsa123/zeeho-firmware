@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：context tracking 递归进入：per-cpu 递归计数加一，若递归值异常（不等于 1 或小于 1）在一次性告警后回退计数并返回假。
 // 名称：context_tracking_recursion_enter
 // 地址：0xc046068c
 // 组件：Linux

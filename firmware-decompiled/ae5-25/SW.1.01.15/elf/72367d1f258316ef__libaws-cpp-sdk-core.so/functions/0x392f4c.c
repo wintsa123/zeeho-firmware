@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、size 的调用。
+// 功能：将任务加入池化执行器的共享任务队列并 notify_one 唤醒一个空闲工作线程。
 // 名称：SubmitToThread
 // 地址：0x392f4c
 // 组件：libaws-cpp-sdk-core.so

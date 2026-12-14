@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、Utils::Json::JsonView::JsonView 的调用。
+// 功能：分配含指定元素数的 JsonView 连续数组并默认构造各元素，返回裸数组指针。
 // 名称：NewArray<Aws::Utils::Json::JsonView>
 // 地址：0x36a7b8
 // 组件：libaws-cpp-sdk-core.so

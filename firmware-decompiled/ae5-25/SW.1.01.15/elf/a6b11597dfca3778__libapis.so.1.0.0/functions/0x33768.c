@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 maybeSpace 的调用。
+// 功能：QDebug 输出 const void* 指针重载：写指针表示并 maybeSpace。
 // 名称：operator<<
 // 地址：0x33768
 // 组件：libapis.so.1.0.0

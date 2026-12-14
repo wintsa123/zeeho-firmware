@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_get_table、fib6_locate 的调用。
+// 功能：按 fib6_config 删除 IPv6 路由：找对应 FIB 表与节点，检查条件后调用 __ip6_del_rt。
 // 名称：ip6_route_del
 // 地址：0xc06a4688
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpenSSLCipher::CheckKeyAndIVLength、EVP_aes_256_ctr 的调用。
+// 功能：AES-CTR InitCipher：创建 EVP_aes_*_ctr 上下文并设置密钥/计数器初值 IV，CTR 模式不使用填充。
 // 名称：InitCipher
 // 地址：0x38e368
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_bsearch_、sk_find 的调用。
+// 功能：实现 ASN1_STRING_TABLE_get：查询、读取或获取所需数据；调用 OBJ_bsearch_、sk_find、sk_value，操作全局量 DAT_002e7868、LAB_00213c74_1，根据条件分支处理，返回处理结果。
 // 名称：ASN1_STRING_TABLE_get
 // 地址：0x213d38
 // 组件：libECSDK.so

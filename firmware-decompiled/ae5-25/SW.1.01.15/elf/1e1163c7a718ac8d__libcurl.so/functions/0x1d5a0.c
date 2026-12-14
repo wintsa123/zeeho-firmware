@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar3 != param_2。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00049440、FUN_0001d204、FUN_00020e30、FUN_0001d4c4、FUN_0004bbcc，使用字符串 "Connection cache is full, closing the oldest …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001d5a0
 // 地址：0x1d5a0
 // 组件：libcurl.so

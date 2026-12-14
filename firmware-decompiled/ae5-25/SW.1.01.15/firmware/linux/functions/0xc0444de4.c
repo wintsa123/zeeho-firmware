@@ -1,4 +1,4 @@
-// 功能：功能未能确认；高精度定时器的初始化路径（hrtimer_init），调用 __memzero、warn_slowpath_fmt。
+// 功能：高精度定时器初始化封装：清零并设置时钟基与模式，非法 clockid 时使用 MONOTONIC
 // 名称：hrtimer_init
 // 地址：0xc0444de4
 // 组件：Linux

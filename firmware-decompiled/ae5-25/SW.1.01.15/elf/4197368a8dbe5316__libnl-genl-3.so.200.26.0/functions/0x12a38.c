@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 genl_register_family：初始化、分配或创建对象并建立所需关联；调用 strcmp，操作全局量 DAT_000242f8、LAB_00012a8a，根据条件分支处理，包含循环遍历。
 // 名称：genl_register_family
 // 地址：0x12a38
 // 组件：libnl-genl-3.so.200.26.0

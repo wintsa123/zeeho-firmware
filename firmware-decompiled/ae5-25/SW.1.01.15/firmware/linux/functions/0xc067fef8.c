@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、tnode_new 的调用。
+// 功能：扩展trie节点(resize)：新建更大tnode，把旧节点子项按位重新分配，put_child挂接后replace替换旧节点并RCU释放。
 // 名称：resize
 // 地址：0xc067fef8
 // 组件：Linux

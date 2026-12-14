@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc_reserve_constprop_0、ksize 的调用。
+// 功能：从指定偏移切开并重建 skb 线性头部：分配新缓冲区，把旧头部偏移之后的数据和 skb_shared_info 复制到新区，必要时转换 ubufs 并增减分片页引用，更新头部偏移字段；失败返回 -ENOMEM。
 // 名称：pskb_carve
 // 地址：0xc061e694
 // 组件：Linux

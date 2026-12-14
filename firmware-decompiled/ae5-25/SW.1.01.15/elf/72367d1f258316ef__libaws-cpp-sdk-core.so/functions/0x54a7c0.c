@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_hash_iter_begin 的调用。
+// 功能：合并配置段：遍历源段每个属性，不存在则复制，存在则合并属性值；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054a7c0
 // 地址：0x54a7c0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：AEAD 记录解密：解密并认证 AEAD 记录，返回明文数据；主要调用 FUN_004f3c00、FUN_00482df8、FUN_00481d3c、FUN_00483862；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_004c6da4
 // 地址：0x4c6da4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmUpdateAndClearCachedParamDirect 的调用。
+// 功能：实现 CsrBtCmDmUpdateAndClearCachedParamReqHandler：设置、写入或发送数据；调用 block、CsrBtCmDmUpdateAndClearCachedParamDirect，读写参数对象字段。
 // 名称：CsrBtCmDmUpdateAndClearCachedParamReqHandler
 // 地址：0x199764
 // 组件：libGbtsTask.so

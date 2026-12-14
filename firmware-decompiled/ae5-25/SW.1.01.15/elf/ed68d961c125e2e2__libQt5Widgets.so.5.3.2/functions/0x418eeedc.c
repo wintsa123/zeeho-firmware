@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::actions、QAction::text 的调用。
+// 功能：实现 actionEvent：处理相关业务逻辑；调用 QMenuBar::actionEvent、FUN_418ed370、FUN_418efafe、QWidget::actions、FUN_4188acdc，使用字符串 "2triggered()"，并访问全局量 LAB_418eef92，根据条件分支处理。
 // 名称：actionEvent
 // 地址：0x418eeedc
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、idr_alloc 的调用。
+// 功能：动态新增 zram 设备：分配结构、申请 idr 编号、初始化锁、块队列和 gendisk，设置块/IO 对齐与 discard 能力并注册 zramN。
 // 名称：zram_add
 // 地址：0xc05947d8
 // 组件：Linux

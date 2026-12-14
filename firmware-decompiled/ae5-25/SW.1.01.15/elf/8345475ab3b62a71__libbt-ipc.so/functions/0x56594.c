@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle 的调用。
+// 功能：返回指定连接当前未完成出包数（句柄不存在返回0）。
 // 名称：hci_number_outgoing_packets
 // 地址：0x56594
 // 组件：libbt-ipc.so

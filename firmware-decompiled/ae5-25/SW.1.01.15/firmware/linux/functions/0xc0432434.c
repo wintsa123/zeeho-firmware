@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、__vmalloc 的调用。
+// 功能：分配组信息结构：按组数计算大小，小对象用 kmalloc、大对象用 vmalloc，初始化 usage、ngroups 字段。
 // 名称：groups_alloc
 // 地址：0xc0432434
 // 组件：Linux

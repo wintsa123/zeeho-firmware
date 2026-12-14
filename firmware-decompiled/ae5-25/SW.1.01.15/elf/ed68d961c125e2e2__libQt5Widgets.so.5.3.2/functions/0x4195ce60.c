@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 parentItem、QMessageLogger::warning 的调用。
+// 功能：实现 stackBefore：处理相关业务逻辑；调用 QGraphicsItem::stackBefore、parentItem、QMessageLogger::warning、FUN_41969ce8、QGraphicsItemPrivate::ensureSequentialSiblingIndex，使用字符串 "default"，并访问全局量 LAB_4195ce92，根据条件分支处理。
 // 名称：stackBefore
 // 地址：0x4195ce60
 // 组件：libQt5Widgets.so.5.3.2

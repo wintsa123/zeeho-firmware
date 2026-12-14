@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SameDomainName、LogMsgWithLevel 的调用。
+// 功能：实现 ConstructServiceName：处理相关业务逻辑；调用 SameDomainName、LogMsgWithLevel、SBORROW4、AppendDomainName，使用字符串 "Service instance name too long"，并访问全局量 DAT_002bcf5c，根据条件分支处理。
 // 名称：ConstructServiceName
 // 地址：0x151ef8
 // 组件：libECSDK.so

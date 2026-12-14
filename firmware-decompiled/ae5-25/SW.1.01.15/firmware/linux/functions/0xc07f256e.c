@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create、register_pernet_subsys 的调用。
+// 功能：初始化 IPv6 路由子系统：创建 ip6_dst_cache、注册 pernet 子系统、初始化 fib6、xfrm6 和路由 rtnetlink 处理器及网络设备通知器，失败时回滚。
 // 名称：ip6_route_init
 // 地址：0xc07f256e
 // 组件：Linux

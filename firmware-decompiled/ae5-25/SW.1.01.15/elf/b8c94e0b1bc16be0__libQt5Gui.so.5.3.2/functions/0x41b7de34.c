@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPen::dashOffset、QPen::dashPattern 的调用。
+// 功能：实现 stroke：处理相关业务逻辑；调用 QBlitterPaintEngine::stroke、FUN_41b7e00a、FUN_41b7defe、FUN_41b861aa、FUN_41b850f4，操作全局量 LAB_41b841ca，根据条件分支处理，包含循环遍历。
 // 名称：stroke
 // 地址：0x41b7de34
 // 组件：libQt5Gui.so.5.3.2

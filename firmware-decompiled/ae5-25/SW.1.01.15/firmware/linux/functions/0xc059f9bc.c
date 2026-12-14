@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、kstrtouint 的调用。
+// 功能：sysfs protection_type 写回调：需 CAP_SYS_ADMIN，解析 0..3 的数值并写入 scsi_disk 的 protection_type 字段。
 // 名称：protection_type_store
 // 地址：0xc059f9bc
 // 组件：Linux

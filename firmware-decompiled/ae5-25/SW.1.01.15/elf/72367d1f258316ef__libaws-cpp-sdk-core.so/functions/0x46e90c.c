@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_tls_ctx_options_init_client_mtls_pkcs12 的调用。
+// 功能：从内存 PKCS#12 数据初始化服务器 TLS 选项
 // 名称：aws_tls_ctx_options_init_server_pkcs12
 // 地址：0x46e90c
 // 组件：libaws-cpp-sdk-core.so

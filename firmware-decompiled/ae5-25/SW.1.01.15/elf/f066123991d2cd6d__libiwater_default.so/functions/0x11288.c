@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_clock_get_millis、direct_thread_self_name 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 direct_clock_get_millis、direct_thread_self_name、direct_gettid、FUN_00019ab8、direct_log_printf，使用字符串 "NO NAME"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00011288
 // 地址：0x11288
 // 组件：libiwater_default.so

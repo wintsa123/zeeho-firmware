@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、metaType 的调用。
+// 功能：设备项绘制：校验 index 并取出 DeviceListItemData，设置渲染提示/画笔/画刷，绘制圆角矩形背景，按状态显隐并定位 loading 图标与标题文本。
 // 名称：paint
 // 地址：0x164cdc
 // 组件：libdashclustoractivity.so

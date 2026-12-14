@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_atomic_add、android::String8::String8 的调用。
+// 功能：实现 makeBinderThreadName：处理相关业务逻辑；调用 android::ProcessState::makeBinderThreadName、android_atomic_add、android::String8::String8、String8::isEmpty、android::String8::appendFormat，使用字符串 "Binder_%X_%s"，根据条件分支处理，返回处理结果。
 // 名称：makeBinderThreadName
 // 地址：0x2c514
 // 组件：libbinder.so

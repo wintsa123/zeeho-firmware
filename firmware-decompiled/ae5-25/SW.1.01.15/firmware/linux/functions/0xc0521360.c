@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的申请路径（blk_mq_end_request），调用 blk_update_request、blk_mq_requeue_request_part_0、blk_account_io_done。
+// 功能：完成 mq 请求：用 blk_update_request 处理已传字节，记录 blk_account_io_done，再交给 rq->end_io 回调或 blk_mq_free_request 释放。
 // 名称：blk_mq_end_request
 // 地址：0xc0521360
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_task_mm、__access_remote_vm 的调用。
+// 功能：远程访问 task 虚拟内存的公开接口：根据 write 标志调用 __access_remote_vm 读写 [addr,addr+len) 并返回字节数，供 ptrace/proc/调试器使用。
 // 名称：access_process_vm
 // 地址：0xc047ca9c
 // 组件：Linux

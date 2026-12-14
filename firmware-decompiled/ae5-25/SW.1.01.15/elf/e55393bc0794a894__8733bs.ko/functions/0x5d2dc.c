@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_p2p_ie、rtw_get_p2p_attr_content 的调用。
+// 功能：实现 process_p2p_ps_ie：解析输入并执行相应处理流程；调用 rtw_get_p2p_ie、rtw_get_p2p_attr_content、_rtw_memcpy、p2p_ps_wk_cmd，操作全局量 LAB_0005d3b8、LAB_0005d4bc，根据条件分支处理，包含循环遍历。
 // 名称：process_p2p_ps_ie
 // 地址：0x5d2dc
 // 组件：8733bs.ko

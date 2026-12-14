@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_printf、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 malloc、wpa_printf、snprintf、syslog、hexdump，使用字符串 "[NULL]"，并访问全局量 DAT_00021c9f，根据条件分支处理。
 // 名称：FUN_00019140
 // 地址：0x19140
 // 组件：libwpa_cli.so

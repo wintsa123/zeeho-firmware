@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _IO_wsetb 的调用。
+// 功能：实现 _IO_wdefault_doallocate：处理相关业务逻辑；调用 malloc、_IO_wsetb，根据条件分支处理，返回处理结果。
 // 名称：_IO_wdefault_doallocate
 // 地址：0x41dbb4a4
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IsTrue、GTestLog::GTestLog 的调用。
+// 功能：校验对象 typeid 等于目标 ValueHolder 类型（否则 GTestLog 报错），再用 __dynamic_cast 转换为 ValueHolder*。
 // 名称：CheckedDowncastToActualType<testing::internal::ThreadLocal<std::vector<testing::internal::TraceInfo,std::allocator<testing::internal::TraceInfo>>>::ValueHolder,testing::internal::ThreadLocalValueHolderBase>
 // 地址：0xc8d08
 // 组件：libtesting-resources.so

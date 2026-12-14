@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btMalloc、blueware_create_event 的调用。
+// 功能：结束当前 SDP 查询并向上层发送 SDP_SEARCH_COMPLETE 指示，逐个通知会话队列中的等待查询节点。
 // 名称：sdp_parser_handle_done
 // 地址：0x62dd4
 // 组件：libbt-ipc.so

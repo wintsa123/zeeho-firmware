@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、direct_util_recursive_pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_calloc、FUN_000112ec、FUN_00010de0、FUN_00012258、FUN_00011274，使用字符串 "ble"，并访问全局量 LAB_00010e30_1，根据条件分支处理。
 // 名称：FUN_000113a4
 // 地址：0x113a4
 // 组件：libidirectfbvideoprovider_gif.so

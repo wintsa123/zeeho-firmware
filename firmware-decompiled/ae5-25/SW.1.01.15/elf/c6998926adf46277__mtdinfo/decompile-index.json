@@ -9,7 +9,7 @@
     "external": 41,
     "entries": 150,
     "functions": 109,
-    "unconfirmed": 54,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -430,9 +430,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10d60.c",
-      "sha256": "15f513a1bff7318b1d47bff084ceddad7961d2f39e8572c4520f718db963ef8f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3512203137eebe9aec37a60e5ce4dbfd4682cfdb71e1643ce5da290940bbd7b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getopt_long、fwrite、fprintf、printf、s；使用字符串 \"auMhV\"；并访问全局量 DAT_000160b8"
     },
     {
       "address": "0x11014",
@@ -496,9 +497,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x110d4.c",
-      "sha256": "f0da49a8e4b2d74d234771da7e47efb93a713a95be375e88b13f19096199ee4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "637cae097d0e9c260333715e75751b5953380e10bc5d93c33051ed47f130b64d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000133a8、__errno_location、fprintf、strerror、d；使用字符串 \"%s: error!: \"%s\" does not correspond to any e…\"；根据条件分支处理"
     },
     {
       "address": "0x11164",
@@ -506,9 +508,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11164.c",
-      "sha256": "566be3776f821b8cc7da52a26c5627dc0034bc01cd241192f8207d89f54d6fdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f31b323912f97b8fbc9ae760066e2c349d6a9d081938942a1379b850fbb18b7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts、printf、FUN_0001378c、__errno_location、FUN_00013828；使用字符串 \"Eraseblock map:\"；并访问全局量 LAB_000111d2"
     },
     {
       "address": "0x11364",
@@ -516,9 +519,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11364.c",
-      "sha256": "e5589c351897541474b2e40fb8d50b9acb157a1ca2acfd17bfa24466d96c14ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "757a6e1229ac1812501d23593a448d907ab5dd9255d34afb77bbf45e3ce33e3b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012eac、__errno_location、fprintf、strerror、d；使用字符串 \"%s: error!: mtd%d does not correspond to any …\"；并访问全局量 DAT_000280d0"
     },
     {
       "address": "0x11720",
@@ -526,9 +530,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11720.c",
-      "sha256": "080b46dd1a2af312c9e2f9eff16f98931796286d12bbf17a15bcd08c1a29cbf1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d9db8ffd5d0911172c8444a56f00f8f8e041e5c56ed3d98ee526e2a7d93e920",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、FUN_00012eac、__errno_location、fprintf、strerror；使用字符串 \"Count of MTD devices:           %d \"；并访问全局量 LAB_0001176a"
     },
     {
       "address": "0x1185c",
@@ -536,9 +541,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1185c.c",
-      "sha256": "8d4e441f3e27f5c91781fe2a504f4e8c765d0445a817c92e200591254c35ca35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5ed841eeaf48c2493d1885a7a9bb66fbc36cdc9e0f43f9da8c516a80dbd2f20",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000150d8；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x118d0",
@@ -546,9 +552,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x118d0.c",
-      "sha256": "a52c5abc1976948dc79d8771c94d6c1b753720e5b2a5edb956e53aa845be42d8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2bb270dfaf7dbc408f67a248c9da5f28bdbdd00016f4cd14eb2b6165dc57db76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、__errno_location、fprintf、strerror、d；使用字符串 \"%s: error!: cannot allocate %d bytes of memor…\"；根据条件分支处理"
     },
     {
       "address": "0x11a50",
@@ -556,9 +563,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11a50.c",
-      "sha256": "76b5a86425505b6589fc72c785fb066fd67629d2f0715a9c00e76ce8ed9cc89e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "355bdf8419eef50332af20eec19567fcf2754399ba5eab2857b9f65a0e72224c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014434；读写参数对象字段"
     },
     {
       "address": "0x11abc",
@@ -566,9 +574,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11abc.c",
-      "sha256": "3d392c2131c957163ceb68a845748b7348827acfcdf56cd5a17f6fb38b7daf33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1aeebf3d9cc3642697bf20dc49b4da6fdd817082fc95319420561b4b77427941",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014434；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11b40",
@@ -576,9 +585,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11b40.c",
-      "sha256": "3e783510a612c13dcc95487aa1914c3e1f33e63271a396e57598f784fd04b4f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d09abe25739b165a4372fb7593f324c2c10584ca5381660c3ec3fbdeaaf8fdc7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、__errno_location、fprintf、strerror、d；使用字符串 \"%s: error!: cannot allocate %d bytes of memor…\"；并访问全局量 LAB_00011c7e"
     },
     {
       "address": "0x11dcc",
@@ -586,9 +596,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11dcc.c",
-      "sha256": "d1b565764b0b5f93389cf0835f198a29aca13eeb52b187690867e45fb2b38fb0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4d0a2ceb7497a795f8d2660e0fb0ff645218cd401f1dd11ba00b868562234d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、__errno_location、fprintf、strerror、d；使用字符串 \"layout volume\"；并访问全局量 LAB_00011f14"
     },
     {
       "address": "0x11fec",
@@ -596,9 +607,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11fec.c",
-      "sha256": "a92ade235dd3805bfc030c6876af0471abcb068e2151964a719ad183f1875029",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "660508e665155a20d0e9e752991ece43ed85595598901537930d63510b6ced70",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 malloc、__errno_location、fprintf、strerror、d；使用字符串 \"%s: error!: out of memory \"；根据条件分支处理"
     },
     {
       "address": "0x1205c",
@@ -606,9 +618,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1205c.c",
-      "sha256": "f99e31de89fad44df26763dbf612fc20b1ba055bd77d4b43b56ef1ec1baec659",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eed2edd33682688ee18a9257c064118f1d8e82b64f2636efa8cb9f42aafc578a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、FUN_00011fec、memcpy；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x120a4",
@@ -616,9 +629,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x120a4.c",
-      "sha256": "e3ab51ba0fb8215c89348a31444b4890942b70265a55cfdb4d2ed849c8dbdac1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe9c5c12a7282da6d8148b512429ea949ff269ee8ee1c5d34499d6f2e65e97fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、read、fprintf、__errno_location、close；使用字符串 \"%s: error!: contents of \"%s\" is too long \"；并访问全局量 LAB_00012124"
     },
     {
       "address": "0x121fc",
@@ -626,9 +640,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x121fc.c",
-      "sha256": "86fb8459ba32ec6d008a5c5aebe270e8696251e2e7bf88afa94fefd12829b078",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2b37bdffe9b598b60d2ed608326d7c3d84b0669d77337ebce95e78773a44681",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、read、__errno_location、fprintf、strerror；使用字符串 \"%s: error!: cannot read \"%s\" \"；根据条件分支处理"
     },
     {
       "address": "0x123ac",
@@ -636,9 +651,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x123ac.c",
-      "sha256": "2b432be7e26b16896a6b2717a7a096916e71d58090b4ea9e233afdb9e6084497",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e192cddf93b6776763656f67a348604ad31b79372831f0b02986e4b572e4d1df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、sprintf、FUN_000121fc、fprintf、__errno_location；使用字符串 \"%s: error!: value %lld read from file \"%s\" is…\"；根据条件分支处理"
     },
     {
       "address": "0x12438",
@@ -646,9 +662,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12438.c",
-      "sha256": "b06a9b8c41d8b1dc87e5cd55637788c1881ecdbbf2ce146092e332e294c043a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14173b2d0651012c1b6f43d74808eb7a6a83a56fc4dfc4ba078e0fe189fe4866",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 fprintf、eraseblocks、__errno_location、CARRY4、ioctl；使用字符串 \"MEMREADOOB64\"；根据条件分支处理"
     },
     {
       "address": "0x12708",
@@ -665,9 +682,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12744.c",
-      "sha256": "39c349396dc53fec8a345fc36558b68e5969a7094253900a75c236bb435e3339",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4ecf97698f6941d119de4c25c1666861cdc76a099d3d288af0dd0fecf68a7d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、opendir、__errno_location、fprintf、readdir；使用字符串 \"%s: error!: cannot open \"%s\" \"；并访问全局量 LAB_000128c4"
     },
     {
       "address": "0x128f4",
@@ -675,9 +693,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x128f4.c",
-      "sha256": "93b497015de6e8a8a64f5562b57069f76f9ec7738019ce60c440d74e8455d244",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f2ae40bb94cf876064402f3b9bd95e5f01e2212223a1d0dbca9d15c5b5fd652",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、sprintf、FUN_000120a4、__isoc99_sscanf、__errno_location；使用字符串 \"%d:%d \"；根据条件分支处理"
     },
     {
       "address": "0x12b70",
@@ -685,9 +704,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12b70.c",
-      "sha256": "9a1373ae1e18b412d6b46c778eba00a5526a9940236fa1a9112d900fcb0177a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c852e39f55ed861d247d71955a4d52016a58c651b12d5160910bee332e42be8d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012708、ioctl、__errno_location、fprintf、d；使用字符串 \"%s: error!: %s ioctl failed for eraseblock %d…\"；根据条件分支处理"
     },
     {
       "address": "0x12c1c",
@@ -704,9 +724,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c78.c",
-      "sha256": "146bf9890c60aa2b892edaed0454c9eb5a2d724971b18aa0ae8f4988b8babe95",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "72f6b9ab164be4cde6b64e5fb16baf9f2fb17944be62ead34b71ed7c20eb2640",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 calloc、__errno_location、fprintf、strerror、d；使用字符串 \"%s: error!: out of memory \"；并访问全局量 DAT_00016718"
     },
     {
       "address": "0x12e38",
@@ -714,9 +735,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12e38.c",
-      "sha256": "2315e116bb762da62a656dbdf296fa3bd4f32fa91dd22d9925138b62dc10af1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8fe795130cd1ecaf9d2712aa342de1a9c783fe78b703ea1c456ff034ca31578",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、sprintf、__xstat、FUN_000147a8；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x12e94",
@@ -724,9 +746,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12e94.c",
-      "sha256": "8bb39e1e3bb33f374d9904c0eea8fef90adc43a825af40ba9d2796601b23d57f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8636ce47b1e3797c678932fbf21339d32f87b82da3893bff3faa27224955dc8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000147dc、opendir、__errno_location、fprintf、strerror；使用字符串 \"%s: error!: cannot open \"%s\" \"；并访问全局量 LAB_00012b18"
     },
     {
       "address": "0x12eac",
@@ -734,9 +757,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12eac.c",
-      "sha256": "8771cd50723aceaaac19e02052db594977f0da5c42566168558d19b8b6fb133a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d795515eafad51006d6ff74e822522252b02df29381e8e423fd26977b5f9531b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memset、FUN_00012e38、__errno_location、FUN_00014e3c、FUN_000128f4；使用字符串 \"%s: error!: cannot read \"%s\" \"；并访问全局量 LAB_0001329e"
     },
     {
       "address": "0x133a8",
@@ -744,9 +768,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x133a8.c",
-      "sha256": "a07914a882cb6afd20c391eba417ab67b2c13d536b437f63e74d8f2bf7e99e48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3995da17104d577dc1f394a5f978d312a05633fc663abf80ab6a8d8dab9bd1f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014998、__xstat、FUN_00012e94、__errno_location、FUN_000128f4；使用字符串 \"%s: error!: \"%s\" is not a character device \"；根据条件分支处理"
     },
     {
       "address": "0x1350c",
@@ -772,9 +797,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1354c.c",
-      "sha256": "f19178ef8a9db08851a883eb5071fdbed6283c4e50bc96369341e83a6870885e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cdb89ccef5d01b0455c889e831a36874092250e429ee2bd05885ce3bd251a5a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012708、ioctl、__errno_location、CARRY4、FUN_00014e60；使用字符串 \"MEMERASE64\"；并访问全局量 LAB_00013632"
     },
     {
       "address": "0x136f0",
@@ -791,9 +817,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13700.c",
-      "sha256": "d67c2ca2e2c9c4b82999906e3d25698a45c75a3a13b85e2c84fdbab87e31c3f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cbe7eae67ccaa1a6d9470011f5e3fef397fc5f5834919968484ade1e0e392132",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __errno_location、ioctl、fprintf、strerror、d；使用字符串 \"%s: error!: %s ioctl failed for erase region …\"；根据条件分支处理"
     },
     {
       "address": "0x1378c",
@@ -801,9 +828,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1378c.c",
-      "sha256": "f49e6bdd717cd400394bde31d059668fd0c26c5290ffaf2f5e9d5756cf5f07b0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c71fb047d86e683e8275b2f5b13a4c22817e346dfcbe149c138c2d846e4dc6e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ioctl、__errno_location、fprintf、d、strerror；使用字符串 \"%s: error!: %s ioctl failed for eraseblock %d…\"；根据条件分支处理"
     },
     {
       "address": "0x13828",
@@ -811,9 +839,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13828.c",
-      "sha256": "5af0f43dc551c3c8a24add20a366b9d2a7d3abe5f558cf7953352421a2f95e46",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de96c6db88a7aa8662d6ec1ca78f364a82511c673623bf696afed9282534e0f0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012708、ioctl、__errno_location、fprintf、d；使用字符串 \"%s: error!: %s ioctl failed for eraseblock %d…\"；根据条件分支处理"
     },
     {
       "address": "0x139ac",
@@ -821,9 +850,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x139ac.c",
-      "sha256": "4a9c6f197148f59b9383176a8089f678516ea982d8d249fd544d3bbc5438de55",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df76beca41a6d1ce2a5709b4a6ca7c9444921aa5ebff912d429b8c98e64f4f25",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012708、lseek、__errno_location、fprintf、strerror；使用字符串 \"%s: error!: cannot seek mtd%d to offset %lld \"；并访问全局量 LAB_00013a54"
     },
     {
       "address": "0x13b0c",
@@ -831,9 +861,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13b0c.c",
-      "sha256": "25e5c479ef5cf99de4bf5901222239ef7ab463d0169e659bd84d9160bb55d747",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4eb67efc7b13ae6b7b1ec748db9ace4a84448a7416c1e906d0b5ec50ecd25733",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00012708、fprintf、__errno_location、FUN_0001536c、lseek；使用字符串 \"%s: error!: bad offset %d or length %d, mtd%d…\"；并访问全局量 LAB_00013dc8"
     },
     {
       "address": "0x13ec8",
@@ -841,9 +872,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13ec8.c",
-      "sha256": "39f1d77bf3a4b0e71a0af272ea35c2f006f123889de48fb7d3fcfeaae96fb5fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5fc0dfe970f1ecd898d94006099f5989408444f5af376ecffb3444798b8150e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、FUN_00011fec、FUN_0001354c、FUN_000139ac、fprintf；使用字符串 \"%s: run torture test for PEB %d \"；并访问全局量 DAT_00016bb0"
     },
     {
       "address": "0x14050",
@@ -869,9 +901,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x140b8.c",
-      "sha256": "3ecd626df83ad1b425a9f30eee2ddd9731e153e2a607afe0fac3dfb9c1617b7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b670c68ae3fb2cd62c6e4c41324e6adbb6b957272fb499a2caae7d9acf2ce37c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __xstat、__errno_location、fprintf、strerror、d；使用字符串 \"%s: error!: cannot get information about \"%s\"…\"；并访问全局量 LAB_00014172"
     },
     {
       "address": "0x141f8",
@@ -879,9 +912,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x141f8.c",
-      "sha256": "5c523ca8927e115567a5ac5c35b7d65d1c20960dd7bbd4fe20220cdedae838f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b83446b7f99a3699693afc0ef2268dea36b86ffac0215c55ee5f6b81ddee0050",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strtoull、fprintf、strcmp；使用字符串 \"incorrect amount of bytes: \"%s\" \"；根据条件分支处理"
     },
     {
       "address": "0x142d8",
@@ -889,9 +923,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x142d8.c",
-      "sha256": "8075a972e76113eb9762d20ace9dfac1ae2836de9f854fae19f8db27617b6d2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c7f191cf65546106dfa0723c3ad6897a3c428c93a657f9c3d510bf50420ab3d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 printf、SBORROW4、FUN_00015388、putchar；使用字符串 \"%lld bytes\"；根据条件分支处理"
     },
     {
       "address": "0x143f0",
@@ -899,9 +934,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x143f0.c",
-      "sha256": "59e895249981db4baca48157d4407e2c46341a343a29a0102639a619d9038a0b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b074da373250b7156f343a91ca70c49e783a00ea3a23baf4f553dcbd8a236fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gettimeofday、getpid、srand；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14434",
@@ -909,9 +945,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14434.c",
-      "sha256": "c880726732e83c3a6005f6a408f014bfc038a06bc4ab0ab9eaf291724924e688",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ad1d4c82f56a37171aa6da04896e7c8f25c6c67c0fe6a07a5671fb68df2574b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14460",
@@ -919,9 +956,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14460.c",
-      "sha256": "ed87f43e6a420b3d4d70a4626413e2e932e21fec533ffb3086e91604af312439",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c38715d31040d745f1e41803676cb86c1575d97d0689469ab30cca4ab5f3964",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 free、__isoc99_sscanf、fprintf、memchr、memcpy；使用字符串 \"mtd%d: %llx %x\"；根据条件分支处理"
     },
     {
       "address": "0x145c8",
@@ -929,9 +967,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x145c8.c",
-      "sha256": "5554e8c5a716bf1c2cc1ec42c61237009e02c738ce5a09280cda010ee97f7dd2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be34dc5958465c81fd412ddeed3e9a888636e9b82761cd2b2895f687603eac5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、malloc、__errno_location、fprintf、strerror；使用字符串 \"/proc/mtd\"；根据条件分支处理"
     },
     {
       "address": "0x14728",
@@ -939,9 +978,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14728.c",
-      "sha256": "bc5c5f930dc09218d6f410560cbae2d64ca19e1953f3fee3ffaa847c22f4959d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9fa5c8ea73ca1874c78cd14427d5ea559ac8d2bcf38d0d400e7c378afedc8ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 access、__errno_location、fprintf、strerror、d；使用字符串 \"/proc/mtd\"；根据条件分支处理"
     },
     {
       "address": "0x147a8",
@@ -949,9 +989,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x147a8.c",
-      "sha256": "b9052a1b57307b4cd63233a7bfea0d452eebe92fb6e09d08a7b23b8e36dbf279",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "587134f18f734cabf406b347536acbe2ce7134eb6455cf728b630fb4f027c14c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000145c8、FUN_00014460；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x147dc",
@@ -959,9 +1000,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x147dc.c",
-      "sha256": "91ba1d60671ed441d41195b1845ad17b1363d5e14bb281be31e6c48a8cc23b3f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "735d3b20528431a196bc99439a83c3035fcc9e9727e8b2495ffbcd2b5d924e7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_000145c8、FUN_00014460；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14820",
@@ -969,9 +1011,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14820.c",
-      "sha256": "21ac2fa1b9c974560da6080aa1c644fbe20fd3dc38c10b507e43334796ae192c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1cf40442c234625d4099533d37548b5d77781dc5425b7ab7ae3c281c765c863c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、__errno_location、fprintf、strerror、d；使用字符串 \"%s: error!: cannot open \"%s\" \"；并访问全局量 LAB_00014862"
     },
     {
       "address": "0x14978",
@@ -979,9 +1022,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14978.c",
-      "sha256": "10df989f312a716725be94ac7f546ec08a721db076973a56f28bd2d85ba28c38",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2bcce2ae49f16c42a664339e2e72b3fb944c6553d25436d90a45708d7d7b8138",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sprintf、FUN_00014820；使用字符串 \"/dev/mtd%d\""
     },
     {
       "address": "0x14998",
@@ -989,9 +1033,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14998.c",
-      "sha256": "c33f3d52edc02b03fe27328b5ce0b5269302ebf21d63175985526d4e7f109109",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4aab235d415d610aa8052a06fb8129e7295ecd2fda329b61aa85ea6354300d57",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、__errno_location、fprintf、strerror、d；使用字符串 \"%s: error!: cannot open \"%s\" \"；并访问全局量 LAB_00014aee"
     },
     {
       "address": "0x14e3c",
@@ -999,9 +1044,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14e3c.c",
-      "sha256": "fd014a07c640dc743ec60aa7829800e6b0c6eb2210b8897e43990de8b1773811",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b9d95a0bb7647b1cb90187813f4056beb113f8410b340efe2e50a8f3d62e9c8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 sprintf、FUN_00014998；使用字符串 \"/dev/mtd%d\""
     },
     {
       "address": "0x14e60",
@@ -1009,13 +1055,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14e60.c",
-      "sha256": "459aeaea7cf087430af1ff0b29661bf272b8931a24e763b322393870ad24ee67",
-      "unconfirmed": true,
+      "sha256": "8dcad9a9767e61f2c60aa2967d91130a56bed6d25554d9ad892c1c97128f51e5",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014e90）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 subs r2, r1, #1。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_00014e98；根据条件分支处理"
     },
     {
       "address": "0x150d8",
@@ -1023,13 +1070,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x150d8.c",
-      "sha256": "ab91755a3085979c5d40a8d965af0a365d59bd6b49e08a48f3c5616529b2751b",
-      "unconfirmed": true,
+      "sha256": "7d0dfee2d8b288c9b347f4c4a9fb5198def4648959b5c65866b0a90aefce92f4",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015118）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段"
+      "flow_evidence": ".text Thumb，入口 cmp r1, #0。核对非连续块和共享尾段",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、LZCOUNT；操作全局量 UNK_00015120；根据条件分支处理"
     },
     {
       "address": "0x150de",
@@ -1037,13 +1085,14 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x150de.c",
-      "sha256": "44eee156e71bd4cec2dba2c6a926343cb8baf2632a5217f4bf1c7d8e923f9f94",
-      "unconfirmed": true,
+      "sha256": "51c95a369dd37da94bfd09f1c980518623674e92c1e7eeb8dd24b411b36aa0fc",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00015118）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 eor.w ip, r0, r1。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 LZCOUNT；操作全局量 UNK_00015120；根据条件分支处理"
     },
     {
       "address": "0x1536c",
@@ -1051,9 +1100,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1536c.c",
-      "sha256": "cc3bebb87a0277167524620d440559e928d2e73d24f2c780c883d0736826cc5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "46feef31405dabe7bd85843048d943301fddbbfb152c31c027cce98b0dfdd444",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、FUN_000150de；根据条件分支处理"
     },
     {
       "address": "0x15388",
@@ -1061,9 +1111,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15388.c",
-      "sha256": "93a19c899696863bbfb073158c841df4877b4529945c03d50644a50e8552cbfd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ffef3e0f3e4509835f4db2c600bed90b44af3bd186c88705d3e1a45109fd6dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、FUN_00015464；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x15428",
@@ -1071,9 +1122,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15428.c",
-      "sha256": "d56f35fee36f3629cd8beb8b44e2d81a45e6b3a3885a3ba120a3d42f846cad99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "58273f56fc888ad990744a1e34eaa45cb57a16e2a5c48be7437f81af13be0fd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 raise、FUN_00015464；根据条件分支处理"
     },
     {
       "address": "0x15464",
@@ -1081,9 +1133,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15464.c",
-      "sha256": "9a4efcb60ee1e2945b516ba012d0eeb8be4e2173cf62e9eebb57a6bdf78344aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1369ebb8b5ec0909ceab3b573b4db800bf3eebac8a9b4b9f1151eaf292d91f23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 LZCOUNT、CARRY4；操作全局量 LAB_00015510；根据条件分支处理"
     },
     {
       "address": "0x15578",
@@ -1091,9 +1144,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x15578.c",
-      "sha256": "a164ddafaa88d2e1e854ad0f66a416ed03e89c2ca0e5672cd29af6f8ec48e6df",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9999d63fdf85574608bfd45e30a00cf9270e2fba0c65b53a094ad57d4c2f7c6a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x155bc",

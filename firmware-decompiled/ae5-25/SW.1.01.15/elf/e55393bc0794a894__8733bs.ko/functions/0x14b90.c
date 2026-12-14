@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0x14。
+// 功能：实现 security_type_str：处理相关业务逻辑；使用字符串 "CCMP_256"，并访问全局量 PTR_s_BIP_CMAC_128_0011ac94，根据条件分支处理，返回处理结果。
 // 名称：security_type_str
 // 地址：0x14b90
 // 组件：8733bs.ko

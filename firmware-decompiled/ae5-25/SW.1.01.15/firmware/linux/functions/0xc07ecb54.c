@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __class_create、kmem_cache_alloc 的调用。
+// 功能：初始化 Android USB 复合设备：创建 android_usb 类，分配并初始化 android_dev 结构与链表，创建 android0 设备及其 sysfs 属性，最后探测 USB 复合设备驱动，失败时清理。
 // 名称：init
 // 地址：0xc07ecb54
 // 组件：Linux

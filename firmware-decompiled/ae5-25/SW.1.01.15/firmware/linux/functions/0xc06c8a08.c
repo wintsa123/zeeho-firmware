@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable_noaudit 的调用。
+// 功能：net 命名空间 sysctl 权限回调：用 ns_capable_noaudit(net->user_ns, CAP_NET_ADMIN) 判断权限，无权限时返回表项原 mode；有权限时把属主权限位复制到组和其他权限位(owner→group/other)，使 netns 内管理员可读写对应 sysctl。
 // 名称：net_ctl_permissions
 // 地址：0xc06c8a08
 // 组件：Linux

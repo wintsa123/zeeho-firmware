@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EventStreamEncoder::EncodeAndSign、Logging::GetLogSystem 的调用。
+// 功能：把事件消息写入事件编码流：编码消息并投递到 EventStreamBuf，返回写入结果。
 // 名称：WriteEvent
 // 地址：0x3636c6
 // 组件：libaws-cpp-sdk-core.so

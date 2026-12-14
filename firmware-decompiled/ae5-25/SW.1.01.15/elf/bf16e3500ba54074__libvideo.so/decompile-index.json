@@ -9,7 +9,7 @@
     "external": 44,
     "entries": 145,
     "functions": 101,
-    "unconfirmed": 11,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -598,9 +598,10 @@
       "mode": "Thumb",
       "qualified_name": "video::ClientDecoder::configFrameBuffer",
       "relative_path": "functions/0x12658.c",
-      "sha256": "35e27543d604733f697c3dc3ef29f279d8b4ad6f0089809bc72f490f19790259",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b70adc14b3191e6d9c6a35e0afe6d8af9bbe77cbc7b4867ed4e00c609a24789",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::ClientDecoder::configFrameBuffer、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[xxxxxxxxxx][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x126f4",
@@ -659,9 +660,10 @@
       "mode": "Thumb",
       "qualified_name": "video::ClientDecoder::decodeFrame",
       "relative_path": "functions/0x12b1c.c",
-      "sha256": "75d7d9b855dbcd95445fb49f284c97a107e5e7bef8a570ffc6425e8a4e188709",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a38fd0e8207d6243a3ce1ac7c3a2337fc6cdbc047a759cbd00bc9efe04f2e1fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::ClientDecoder::decodeFrame、XOSAL::RemoteCall::allocParameter、LogPrint、exit、Parameter::writeInt；使用字符串 \"<4>[xxxxxxxxxx][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x12bd8",
@@ -770,9 +772,10 @@
       "mode": "Thumb",
       "qualified_name": "video::ClientRender::putFrame",
       "relative_path": "functions/0x133ec.c",
-      "sha256": "e250035c6c5ad5e11a1818ddbbf477619825ab8af4be4f93fe8bc2650fbce9e9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be05d4b7b25996af1c9c45de55f98184aafba9ae2a7e54a257eea2428b53ddbc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::ClientRender::putFrame、LogPrint、exit、XOSAL::Mutex::lock、XOSAL::Mutex::unlock；使用字符串 \"<4>[video][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x1350c",
@@ -801,9 +804,10 @@
       "mode": "Thumb",
       "qualified_name": "video::ClientRender::anchor2VirtAddr",
       "relative_path": "functions/0x13778.c",
-      "sha256": "91973fa9eca16598c9224c13baafdf1836fd43c1d482e90657c2bbdf289456c3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a493d9788b02db26ebd6d11f2e2f634977e6c96816886a70d75bb2e7e90e0854",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::ClientRender::anchor2VirtAddr、open64、LogPrint、getpagesize、mmap64；使用字符串 \"/dev/mem\"；根据条件分支处理"
     },
     {
       "address": "0x138dc",
@@ -922,9 +926,10 @@
       "mode": "Thumb",
       "qualified_name": "video::ClientUiRender::control",
       "relative_path": "functions/0x14160.c",
-      "sha256": "8d9723d40072226cb81b026ee7ebb2f94c98f67c70a233fca19f1d6867a49310",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89d14d0ac32831eb43c2edc2974ba8ff51828b24c21a31d4aa047c6114ea5641",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::ClientUiRender::control、XOSAL::Mutex::lock、XOSAL::RemoteCall::allocParameter、LogPrint、exit；使用字符串 \"<4>[video][%s %s %s %d] BUG:\"；根据条件分支处理"
     },
     {
       "address": "0x1427c",
@@ -963,9 +968,10 @@
       "mode": "Thumb",
       "qualified_name": "video::SPVideoDecoder::create",
       "relative_path": "functions/0x14514.c",
-      "sha256": "ab2b85f4c50c8dab295ec47ec4c11b66e0bbdd8f035440431241de362675275a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8a8aaebc695b79098d1ecfc863a1aeff7d8e19db41c5693156e91b71bf872f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::SPVideoDecoder::create、LogPrint、name、type、operator_new；使用字符串 \"<3>[-ldecoder][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x14610",
@@ -974,13 +980,14 @@
       "mode": "Thumb",
       "qualified_name": "video::SPVideoDecoder::destroy",
       "relative_path": "functions/0x14610.c",
-      "sha256": "5b11fbfa33ae65b4a79e30b384ec6efa0ae4b212e0d5557bfc0bf327fea5e781",
-      "unconfirmed": true,
+      "sha256": "e52d2a71eaa8c5c5691626ab4beba378fb764dc0e5584eb4c3e562fbb80caa89",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001464c）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::SPVideoDecoder::destroy、LogPrint；使用字符串 \"<1>[-ldecoder][%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x14688",
@@ -989,9 +996,10 @@
       "mode": "Thumb",
       "qualified_name": "video::SPVideoRender::create",
       "relative_path": "functions/0x14688.c",
-      "sha256": "c3016840b3f6a26450bab7666617ba22b337535e2fe7862b15f50358579c5113",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "12a6166b5e95bd5ba5ab5f615a2524689e382b79160537d876677a29c9ca4494",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::SPVideoRender::create、LogPrint、name、id、mode；使用字符串 \"<3>[-lvideo][%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x1478c",
@@ -1000,13 +1008,14 @@
       "mode": "Thumb",
       "qualified_name": "video::SPVideoRender::destroy",
       "relative_path": "functions/0x1478c.c",
-      "sha256": "84109e6713080a04d55d807cbb62e8baf7b72e9f2d0815655c446cc7502f1db0",
-      "unconfirmed": true,
+      "sha256": "3d6c97508ef036bd90fac4030781232b0b2483b555cf3df487955d8a17477fa8",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000147c8）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::SPVideoRender::destroy、LogPrint；使用字符串 \"<1>[-lvideo][%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x14804",
@@ -1015,9 +1024,10 @@
       "mode": "Thumb",
       "qualified_name": "video::SPVideoUiRender::create",
       "relative_path": "functions/0x14804.c",
-      "sha256": "f346490601b79daf56c6eb3e4ab6abc5090c70e69ac32c5fbb7a2bd05120f531",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca4ffe50443101fd0eae4c989962803d232c9f6b1c127449766150916dffa4f1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::SPVideoUiRender::create、LogPrint、name、operator_new、ClientUiRender::ClientUiRender；使用字符串 \"<2>[-lvideo][%s %s %s %d] WRN:\"；根据条件分支处理"
     },
     {
       "address": "0x1491c",
@@ -1026,13 +1036,14 @@
       "mode": "Thumb",
       "qualified_name": "video::SPVideoUiRender::destroy",
       "relative_path": "functions/0x1491c.c",
-      "sha256": "c7c311a43a7974608090e31940aaa219781dfdd5d3935202f392febe9e142699",
-      "unconfirmed": true,
+      "sha256": "f0508ef666a2a3b329ad9818cb1d4c143928d292c95460aba92b2b219da93d14",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00014958）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 push.w {r4, r5, r6, r7, r8, lr}。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 video::SPVideoUiRender::destroy、LogPrint；使用字符串 \"<1>[-lvideo][%s %s %s %d] INF:\"；根据条件分支处理"
     },
     {
       "address": "0x14994",

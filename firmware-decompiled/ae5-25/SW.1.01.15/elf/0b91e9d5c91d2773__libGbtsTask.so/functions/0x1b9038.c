@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_hci_ulp_read_white_list_size_req、CsrBtCmCallbackSendSimpleBlock 的调用。
+// 功能：实现 CsrBtCmLeGetControllerInfoReqHandler：查询、读取或获取所需数据；调用 FUN_001b7b04、dm_hci_ulp_read_white_list_size_req、CsrBtCmCallbackSendSimpleBlock、__stack_chk_fail，操作全局量 DAT_001b7fe1，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmLeGetControllerInfoReqHandler
 // 地址：0x1b9038
 // 组件：libGbtsTask.so

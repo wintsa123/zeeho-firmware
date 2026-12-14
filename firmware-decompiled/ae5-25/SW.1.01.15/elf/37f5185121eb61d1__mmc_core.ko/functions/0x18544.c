@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_pm_domain_attach、__pm_runtime_resume 的调用。
+// 功能：实现 sdio_bus_probe：处理相关业务逻辑；调用 FUN_00018420、dev_pm_domain_attach、__pm_runtime_resume、sdio_claim_host、sdio_set_block_size，操作全局量 LAB_000185f2，根据条件分支处理，包含循环遍历。
 // 名称：sdio_bus_probe
 // 地址：0x18544
 // 组件：mmc_core.ko

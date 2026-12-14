@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：BPF 辅助函数 bpf_csum_update：在 CHECKSUM_COMPLETE 模式下把 32 位种子累加到 skb->csum 并折叠进位，否则返回 -ENOTSUPP。
 // 名称：bpf_csum_update
 // 地址：0xc0638a08
 // 组件：Linux

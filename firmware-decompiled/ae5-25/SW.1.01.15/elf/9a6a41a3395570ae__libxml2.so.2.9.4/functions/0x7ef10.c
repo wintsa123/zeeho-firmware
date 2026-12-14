@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlMutexLock、xmlMutexUnlock 的调用。
+// 功能：实现 xmlThrDefBufferAllocScheme：初始化、分配或创建对象并建立所需关联；调用 xmlMutexLock、xmlMutexUnlock，操作全局量 DAT_000f7ac8、DAT_000f65d0，返回处理结果。
 // 名称：xmlThrDefBufferAllocScheme
 // 地址：0x7ef10
 // 组件：libxml2.so.2.9.4

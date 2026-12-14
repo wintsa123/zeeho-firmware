@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fwrite、__tls_get_addr 的调用。
+// 功能：把当前记录的堆栈跟踪打印到标准错误
 // 名称：s2n_print_stacktrace
 // 地址：0x481574
 // 组件：libaws-cpp-sdk-core.so

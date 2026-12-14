@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OpensslCtxRAIIGuard::OpensslCtxRAIIGuard、OpensslCtxRAIIGuard::getResource 的调用。
+// 功能：OpenSSL SHA1 Calculate 重载（字节数组输入）：初始化/更新/收尾 EVP_sha1 上下文得到 20 字节摘要。
 // 名称：Calculate
 // 地址：0x38cd32
 // 组件：libaws-cpp-sdk-core.so

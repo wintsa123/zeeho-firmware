@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_state_init、dfb_gfxcard_blit 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 pthread_mutex_lock、dfb_state_init、dfb_gfxcard_blit、dfb_gfxcard_stop_drawing、pthread_mutex_unlock，操作全局量 DAT_000c0f38、DAT_000c0f50，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00077038
 // 地址：0x77038
 // 组件：libdirectfb-1.6.so.0.3.0

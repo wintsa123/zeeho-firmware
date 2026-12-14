@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_malloc 的调用。
+// 功能：实现 avpriv_alloc_fixed_dsp：初始化、分配或创建对象并建立所需关联；调用 av_malloc。
 // 名称：avpriv_alloc_fixed_dsp
 // 地址：0x2042c
 // 组件：libavutil.so.54.15.100

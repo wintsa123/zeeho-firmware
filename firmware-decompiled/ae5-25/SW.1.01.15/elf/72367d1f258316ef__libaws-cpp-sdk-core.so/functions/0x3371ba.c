@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Malloc、Monitoring::DefaultContext::DefaultContext 的调用。
+// 功能：使用 Aws 分配器创建 DefaultMonitoring::DefaultContext 对象并返回裸指针
 // 名称：New<Aws::Monitoring::DefaultContext>
 // 地址：0x3371ba
 // 组件：libaws-cpp-sdk-core.so

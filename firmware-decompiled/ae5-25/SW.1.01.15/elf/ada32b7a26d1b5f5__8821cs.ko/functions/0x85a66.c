@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sscanf 的调用。
+// 功能：实现 rtw_android_set_miracast_mode：设置、写入或发送数据；调用 strlen、sscanf、get_miracast_mode_str、printk，使用字符串 "%hhu"，并访问全局量 DAT_00180b00，根据条件分支处理。
 // 名称：rtw_android_set_miracast_mode
 // 地址：0x85a66
 // 组件：8821cs.ko

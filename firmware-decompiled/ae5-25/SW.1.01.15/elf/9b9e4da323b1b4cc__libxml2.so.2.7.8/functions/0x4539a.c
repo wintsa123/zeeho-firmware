@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferCat、xmlNodeBufGetContent 的调用。
+// 功能：实现 xmlNodeBufGetContent：查询、读取或获取所需数据；调用 xmlBufferCat、xmlGetDocEntity，操作全局量 LAB_000453d0，按多分支选择处理路径，包含循环遍历。
 // 名称：xmlNodeBufGetContent
 // 地址：0x4539a
 // 组件：libxml2.so.2.7.8

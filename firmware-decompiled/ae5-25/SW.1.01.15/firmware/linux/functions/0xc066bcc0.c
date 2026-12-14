@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_create_openreq_child、inet_sk_rx_dst_set 的调用。
+// 功能：SYN-ACK 后创建子套接字：tcp_create_openreq_child 克隆连接，缓存路由与初始拥塞控制，继承端口并插入 ehash；失败路径清理并返回 NULL。
 // 名称：tcp_v4_syn_recv_sock
 // 地址：0xc066bcc0
 // 组件：Linux

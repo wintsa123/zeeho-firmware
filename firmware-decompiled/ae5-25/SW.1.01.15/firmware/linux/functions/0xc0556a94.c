@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x28 处的操作。
+// 功能：把实际输入/输出波特率编码进 termios：保存 c_ispeed/c_ospeed 并在标准波特率表中匹配，匹配不到时选近似值并按 5% 误差修正
 // 名称：tty_termios_encode_baud_rate
 // 地址：0xc0556a94
 // 组件：Linux

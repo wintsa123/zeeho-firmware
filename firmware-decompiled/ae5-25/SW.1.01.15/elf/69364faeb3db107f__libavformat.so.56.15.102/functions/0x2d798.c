@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、av_gettime_relative 的调用。
+// 功能：实现 ffurl_write：设置、写入或发送数据；调用 SBORROW4、FUN_0002d788、av_gettime_relative、CARRY4、av_usleep，操作全局量 LAB_0002d812、LAB_0002d85c，根据条件分支处理，包含循环遍历。
 // 名称：ffurl_write
 // 地址：0x2d798
 // 组件：libavformat.so.56.15.102

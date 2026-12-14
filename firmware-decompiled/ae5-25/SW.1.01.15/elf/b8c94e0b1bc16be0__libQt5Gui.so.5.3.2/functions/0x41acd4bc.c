@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType::registerStreamOperators 的调用。
+// 功能：实现 _INIT_5：初始化、分配或创建对象并建立所需关联；调用 FUN_41baa4b0、QMetaType::registerStreamOperators、FUN_41baa530，操作全局量 LAB_41baa40e_1、LAB_41baa412_1。
 // 名称：_INIT_5
 // 地址：0x41acd4bc
 // 组件：libQt5Gui.so.5.3.2

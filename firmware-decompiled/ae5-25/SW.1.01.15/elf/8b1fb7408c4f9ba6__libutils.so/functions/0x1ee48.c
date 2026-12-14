@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write、__errno_location 的调用。
+// 功能：实现 wake：处理相关业务逻辑；调用 android::Looper::wake、write、__errno_location、__android_log_print，使用字符串 "Looper"，并访问全局量 DAT_00020bb7，根据条件分支处理。
 // 名称：wake
 // 地址：0x1ee48
 // 组件：libutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor 的调用。
+// 功能：实现 pfc_audio_set_mic：设置、写入或发送数据；调用 BpPlatformControl::pfc_audio_set_mic、android::Parcel::Parcel、spplfctrl::IPlatformControl::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeFloat，返回处理结果。
 // 名称：pfc_audio_set_mic
 // 地址：0x1ebc8
 // 组件：libpfc_service.so

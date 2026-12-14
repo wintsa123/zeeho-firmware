@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_smbus_read_byte_data 的调用。
+// 功能：通过 SMBus 字节读接口读取 8 位寄存器并检查寄存器地址越界。
 // 名称：regmap_smbus_byte_reg_read
 // 地址：0xc05906f4
 // 组件：Linux

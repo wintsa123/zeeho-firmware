@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 asInt64 的调用。
+// 功能：实现 asLargestInt：处理相关业务逻辑；调用 Json::Value::asLargestInt、asInt64，返回处理结果。
 // 名称：asLargestInt
 // 地址：0x17a544
 // 组件：libECSDK.so

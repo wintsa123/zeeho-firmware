@@ -1,4 +1,4 @@
-// 功能：功能未能确认；帧缓冲的添加路径（fb_add_videomode），调用 kmem_cache_alloc、fb_mode_is_equal。
+// 功能：向模式链表添加一个 fb_videomode：先遍历链表用 fb_mode_is_equal 查重，已存在直接返回 0；否则从 kmem_cache 分配链表节点（失败返回 -ENOMEM/-12），把模式结构体的 14 个字（宽高、pixclock、边距、同步长度、sync/flags 等）拷贝到节点+8，并插入链表表头，返回 0。
 // 名称：fb_add_videomode
 // 地址：0xc054c7c4
 // 组件：Linux

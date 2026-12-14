@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config、strcpy 的调用。
+// 功能：构造电话本数据库文件路径：以配置目录加设备地址建目录，并拼出 phonebook.db 文件路径。
 // 名称：FUN_00052b70
 // 地址：0x52b70
 // 组件：libbt-ipc.so

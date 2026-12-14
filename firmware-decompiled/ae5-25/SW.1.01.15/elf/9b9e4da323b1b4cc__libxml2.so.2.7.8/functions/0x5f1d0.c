@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePop、xmlXPathCastNodeToNumber 的调用。
+// 功能：实现 xmlXPathCompareValues：检查条件或比较数据并返回判断结果；调用 valuePop、xmlXPathCastNodeToNumber、NAN、xmlXPathFreeObject、FUN_00059b1a，使用字符串 "comparing nodesets "，并访问全局量 LAB_0005f2ae，根据条件分支处理。
 // 名称：xmlXPathCompareValues
 // 地址：0x5f1d0
 // 组件：libxml2.so.2.7.8

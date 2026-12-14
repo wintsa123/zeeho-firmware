@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_index_rcu、inet_select_addr 的调用。
+// 功能：执行 IPv4 输出路由查找：根据 flowi4 的目的地址、设备索引、标记补全源地址与出接口，查 FIB 表并处理异常路由，最后分配并初始化 rtable 目的项返回。
 // 名称：__ip_route_output_key_hash
 // 地址：0xc0650a78
 // 组件：Linux

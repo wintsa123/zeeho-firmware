@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_check_alg、crypto_mod_get 的调用。
+// 功能：校验算法模板后填充模块指针与 0x800 标志，获取模块引用，在写锁下向算法库注册实例并等待测试完成，失败时回滚注销。
 // 名称：crypto_register_instance
 // 地址：0xc05063dc
 // 组件：Linux

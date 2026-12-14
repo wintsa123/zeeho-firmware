@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、orthonormalInverse 的调用。
+// 功能：实现 inverted：处理相关业务逻辑；调用 QMatrix4x4::inverted、FUN_41aee11e、memcpy、orthonormalInverse、FUN_41bb6236，操作全局量 LAB_41bb81ee、LAB_41bb80e2，根据条件分支处理，读写参数对象字段。
 // 名称：inverted
 // 地址：0x41bb8080
 // 组件：libQt5Gui.so.5.3.2

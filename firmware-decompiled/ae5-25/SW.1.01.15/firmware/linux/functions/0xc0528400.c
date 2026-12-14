@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：校验 GPT 分区表头：分配缓冲区读取指定 LBA，检查 GPT 签名与 CRC32，比对 primary/backup 头信息并返回有效头部数据。
 // 名称：is_gpt_valid.part.0
 // 地址：0xc0528400
 // 组件：Linux

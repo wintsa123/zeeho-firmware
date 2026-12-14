@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strcmp 的调用。
+// 功能：kernfs dentry revalidate：若 dentry 带有 DCACHE_NEED_AUTOMOUNT 等标志返回 -EAGAIN(-10)；否则持锁检查 dentry 对应节点的 active_ref、父 inode 是否一致、名字是否相同以及 namespace 是否匹配，全部通过返回 1，需重新查找返回 0。
 // 名称：kernfs_dop_revalidate
 // 地址：0xc04ccc3c
 // 组件：Linux

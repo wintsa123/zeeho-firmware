@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：nativeEvent 处理：仅识别事件名 "FLIP"，命中时发送首帧刷新完成信号。
 // 名称：nativeEvent
 // 地址：0x41e987f0
 // 组件：libcomviews.so.1.0.0

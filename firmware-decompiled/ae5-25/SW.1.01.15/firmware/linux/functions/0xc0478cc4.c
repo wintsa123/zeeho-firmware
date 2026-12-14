@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar2 偏移 4 处的操作。
+// 功能：把 list_lru 中的对象移动到调用者指定链表：list_move 后递减 nr_items，对象仍被引用供 shrinker 后续释放。
 // 名称：list_lru_isolate_move
 // 地址：0xc0478cc4
 // 组件：Linux

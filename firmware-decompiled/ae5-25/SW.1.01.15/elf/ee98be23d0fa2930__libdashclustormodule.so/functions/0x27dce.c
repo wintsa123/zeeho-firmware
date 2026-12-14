@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、将 UTF-8 数据转换为 Qt 字符串数据的操作。
+// 功能：从 UTF-8 C 字符串构造 QString，长度参数为 -1 时先求字符串长度。
 // 名称：fromUtf8
 // 地址：0x27dce
 // 组件：libdashclustormodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_since_epoch 的调用。
+// 功能：std::chrono::operator-(time_point, time_point)：对两个 system_clock 时间点取 epoch 时长并相减，返回 duration。
 // 名称：operator-
 // 地址：0x341536
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 DVDCCBufCtrlCallbackFunc：处理相关业务逻辑；调用 BpDiscPlayerCallback::DVDCCBufCtrlCallbackFunc、android::Parcel::Parcel、spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer…
 // 名称：DVDCCBufCtrlCallbackFunc
 // 地址：0x29cac
 // 组件：libdiscplayer_service.so

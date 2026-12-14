@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAccessibleObject::QAccessibleObject、QMetaObject::cast 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QAccessibleObject::QAccessibleObject、FUN_0002192e、FUN_000240e8、FUN_00024108、QMetaObject::cast，操作全局量 DAT_00037abc、PTR_LAB_00022f2c_1_00037c60，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00022110
 // 地址：0x22110
 // 组件：libqtaccessiblewidgets.so

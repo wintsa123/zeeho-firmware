@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的生成输出路径（blk_mq_sysfs_show），调用 mutex_lock、mutex_unlock。
+// 功能：队列级 sysfs 属性读入口：加锁调用对应 show 回调后解锁并返回结果。
 // 名称：blk_mq_sysfs_show
 // 地址：0xc05231e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ATOMIC_READ、rtw_free_xmitbuf 的调用。
+// 功能：实现 dump_mgntframe_and_wait：执行同步、等待或加解锁操作；调用 ATOMIC_READ、rtw_free_xmitbuf、rtw_free_xmitframe、rtw_sctx_init、rtw_hal_mgnt_xmit，使用字符串 "dump_mgntframe_and_wait"，根据条件分支处理，读写参数对象字段。
 // 名称：dump_mgntframe_and_wait
 // 地址：0x31124
 // 组件：8733bs.ko

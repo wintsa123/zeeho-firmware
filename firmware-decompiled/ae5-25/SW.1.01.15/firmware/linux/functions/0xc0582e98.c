@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放 root device 的 kobject 所占内存，逻辑同 kfree 的页描述符回收路径。
 // 名称：root_device_release
 // 地址：0xc0582e98
 // 组件：Linux

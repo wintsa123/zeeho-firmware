@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire 的调用。
+// 功能：创建 DelegateCredentialsProviderCallbackArgs：aws_mem_acquire 申请对象并 placement 构造初始化成员后返回，失败返回空。
 // 名称：New<Aws::Crt::Auth::DelegateCredentialsProviderCallbackArgs>
 // 地址：0x3eea20
 // 组件：libaws-cpp-sdk-core.so

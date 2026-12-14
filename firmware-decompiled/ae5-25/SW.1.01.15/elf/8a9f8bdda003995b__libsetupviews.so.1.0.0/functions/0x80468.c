@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、read 的调用。
+// 功能：TcTouchConfig::LoadConfig：从 /media/flash/nvm/touch_conf 读取配置到缓冲区，长度一致时调用 checkConfig 校验并返回结果，否则返回 0。
 // 名称：LoadConfig
 // 地址：0x80468
 // 组件：libsetupviews.so.1.0.0

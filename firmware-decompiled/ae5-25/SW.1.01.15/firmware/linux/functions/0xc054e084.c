@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的生成输出路径（clk_summary_show），调用 seq_puts、clk_prepare_lock、clk_summary_show_subtree。
+// 功能：输出 clk_summary 调试表：先 seq_puts 表头（clock、enable_cnt、prepare_cnt、rate、accuracy、phase）和分隔线，持 prepare 锁遍历时钟根链表（含孤儿链表）并对每个顶层 core 调用 clk_summary_show_subtree 输出整棵树，最后解锁返回 0。
 // 名称：clk_summary_show
 // 地址：0xc054e084
 // 组件：Linux

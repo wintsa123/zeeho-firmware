@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_ifdown、fib6_run_gc 的调用。
+// 功能：响应网络设备事件（地址变更、下线等）：发送 NA、使邻居项失效并触发 IPv6 路由 GC。
 // 名称：ndisc_netdev_event
 // 地址：0xc06aaec0
 // 组件：Linux

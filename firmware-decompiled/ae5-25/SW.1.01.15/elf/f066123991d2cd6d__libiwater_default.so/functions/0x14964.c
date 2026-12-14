@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_state_set_destination、direct_clock_get_millis 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 dfb_state_set_destination、direct_clock_get_millis、direct_thread_self_name、direct_gettid、FUN_00019ab8，使用字符串 "NO NAME"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00014964
 // 地址：0x14964
 // 组件：libiwater_default.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mutex_lock 的调用。
+// 功能：实现 cfg80211_mgd_wext_giwessid：处理相关业务逻辑；调用 warn_slowpath_null、mutex_lock、memcpy、ieee80211_bss_get_ie、mutex_unlock，使用字符串 "net/wireless/wext-sme.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_mgd_wext_giwessid
 // 地址：0x2cc50
 // 组件：cfg80211.ko

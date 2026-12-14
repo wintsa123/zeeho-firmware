@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SendLn、string 的调用。
+// 功能：发送携带迭代编号的 "event=TestIterationStart&iteration=..." 行。
 // 名称：OnTestIterationStart
 // 地址：0xbc484
 // 组件：libtesting-resources.so

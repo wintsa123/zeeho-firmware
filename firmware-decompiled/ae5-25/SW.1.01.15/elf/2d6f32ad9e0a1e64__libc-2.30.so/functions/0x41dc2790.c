@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _IO_str_underflow：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xc00、0xfffff7ff、0xffffffff，返回处理结果。
 // 名称：_IO_str_underflow
 // 地址：0x41dc2790
 // 组件：libc-2.30.so

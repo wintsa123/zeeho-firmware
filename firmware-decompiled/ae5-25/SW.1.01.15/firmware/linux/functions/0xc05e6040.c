@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的设置路径（input_set_abs_params），调用 input_alloc_absinfo。
+// 功能：设置绝对轴参数：按需分配 absinfo 并写入 min/max/fuzz/flat 值，重置 fuzz 状态。
 // 名称：input_set_abs_params
 // 地址：0xc05e6040
 // 组件：Linux

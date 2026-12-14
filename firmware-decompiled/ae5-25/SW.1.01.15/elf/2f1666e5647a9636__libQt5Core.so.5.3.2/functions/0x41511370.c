@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toLatin1_helper 的调用。
+// 功能：实现 toLatin1_helper_inplace：处理相关业务逻辑；调用 QString::toLatin1_helper_inplace、FUN_414d7bdc、FUN_4150c460、toLatin1_helper，根据条件分支处理，返回处理结果。
 // 名称：toLatin1_helper_inplace
 // 地址：0x41511370
 // 组件：libQt5Core.so.5.3.2

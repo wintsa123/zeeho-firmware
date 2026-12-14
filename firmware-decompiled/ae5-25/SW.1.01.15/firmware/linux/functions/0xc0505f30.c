@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、blocking_notifier_call_chain 的调用。
+// 功能：将实例从全局算法链表中摘除并标记移除标志，尝试持有算法模块、向 crypto 通知链发送移除事件（2），再遍历其 spawn 调用 crypto_remove_spawns 清理。
 // 名称：crypto_remove_instance
 // 地址：0xc0505f30
 // 组件：Linux

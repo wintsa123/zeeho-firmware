@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uldivmod、HintPreloadData 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __aeabi_uldivmod、HintPreloadData、__asan_internal_memcpy、__asan_internal_memset、FUN_000fbf64，操作全局量 LAB_000fd064、DAT_00116b78，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000fc570
 // 地址：0xfc570
 // 组件：libasan.so.5.0.0

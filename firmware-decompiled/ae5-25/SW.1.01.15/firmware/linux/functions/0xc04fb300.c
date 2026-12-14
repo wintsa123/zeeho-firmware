@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfree、kfree 的调用。
+// 功能：释放 IPC 对象内存：对象由 vmalloc 分配时调用 vfree，否则 kfree。
 // 名称：ipc_free
 // 地址：0xc04fb300
 // 组件：Linux

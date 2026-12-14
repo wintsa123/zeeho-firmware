@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：解除 IRQ 屏蔽：清除 masked 状态并调用芯片 irq_unmask 回调
 // 名称：unmask_irq
 // 地址：0xc0440e88
 // 组件：Linux

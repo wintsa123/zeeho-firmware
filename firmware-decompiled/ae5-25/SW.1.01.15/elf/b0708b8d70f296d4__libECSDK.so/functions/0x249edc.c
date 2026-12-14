@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen 的调用。
+// 功能：实现 falsename：处理相关业务逻辑；调用 wcslen、__cxx11::wstring::_M_construct<wchar_t_const*>，根据条件分支处理，返回处理结果。
 // 名称：falsename
 // 地址：0x249edc
 // 组件：libECSDK.so

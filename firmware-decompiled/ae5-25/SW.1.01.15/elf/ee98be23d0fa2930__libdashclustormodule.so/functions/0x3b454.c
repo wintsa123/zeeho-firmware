@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 BT936 连接模式回调：把模式值 param_1 透传给 m_signal_bt960Connectmode 并记录日志。
 // 名称：rec_device_bt960connmode
 // 地址：0x3b454
 // 组件：libdashclustormodule.so

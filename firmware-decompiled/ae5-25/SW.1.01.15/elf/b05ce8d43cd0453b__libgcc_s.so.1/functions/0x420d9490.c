@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_VRS_Get 的调用。
+// 功能：实现 thunk_FUN_420d9474：处理相关业务逻辑；调用 _Unwind_VRS_Get，返回处理结果。
 // 名称：thunk_FUN_420d9474
 // 地址：0x420d9490
 // 组件：libgcc_s.so.1

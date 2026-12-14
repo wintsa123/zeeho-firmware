@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00022ea8。
+// 功能：实现 service：处理相关业务逻辑；调用 QDBusAbstractInterface::service、FUN_00022ea8，返回处理结果。
 // 名称：service
 // 地址：0x2de92
 // 组件：libQt5DBus.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bio_alloc_bioset、bio_add_pc_page 的调用。
+// 功能：为内核缓冲创建零拷贝 bio：统计页跨度并分配 bio，逐页将内核虚拟地址映射为页段加入 bio，设置内核映射完成回调；分配或添加失败返回 -ENOMEM/-EINVAL。
 // 名称：bio_map_kern
 // 地址：0xc0518574
 // 组件：Linux

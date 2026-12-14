@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、AutoCheckApiTime 的调用。
+// 功能：实现 BLEGattMgr_SetAdvertiseData：中止执行流程或报告断言失败；调用 spbt::SPBlueToothImpl::BLEGattMgr_SetAdvertiseData、AutoCheckApiTime::AutoCheckApiTime、AutoCheckApiTime::~AutoCheckApiTime、__android_log_print、abort，使用字符串 "BLEGattMgr_SetAdvertiseData"，根据条件分支处理，返回处理结果。
 // 名称：BLEGattMgr_SetAdvertiseData
 // 地址：0x36338
 // 组件：libspbluetooth.so

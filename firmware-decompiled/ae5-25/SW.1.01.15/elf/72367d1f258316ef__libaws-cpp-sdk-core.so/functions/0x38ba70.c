@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 readlink、allocator 的调用。
+// 功能：readlink /proc/self/exe 读取可执行文件路径并截取其所在目录，失败时退回当前目录 "./"。
 // 名称：GetExecutableDirectory[abi:cxx11]
 // 地址：0x38ba70
 // 组件：libaws-cpp-sdk-core.so

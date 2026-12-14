@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_proc_entry、sock_release 的调用。
+// 功能：退出 IGMP net 命名空间：删除 /proc/net/igmp 的 "mcfilter" 条目及名称指针 DAT_c0787a20 指向的名称条目，若 net+0x15c 的 igmp 控制套接字存在则 sock_release 其 sk_socket。
 // 名称：igmp_net_exit
 // 地址：0xc06cc664
 // 组件：Linux

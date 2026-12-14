@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _install_special_mapping 的调用。
+// 功能：安装 vdso 映射：建立只读代码页和可执行数据页，记录 vdso 用户地址，失败时清空
 // 名称：arm_install_vdso
 // 地址：0xc0411700
 // 组件：Linux

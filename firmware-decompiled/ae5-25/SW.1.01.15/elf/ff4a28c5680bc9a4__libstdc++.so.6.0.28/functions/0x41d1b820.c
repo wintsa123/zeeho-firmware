@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::generic_category、_M_pop_back_aux 的调用。
+// 功能：实现 pop：处理相关业务逻辑；调用 block、std::filesystem::__cxx11::recursive_directory_iterator::pop、_V2::generic_category、_M_pop_back_aux、path::_List::_Impl_deleter::operator，操作全局量 LAB_41d1b8cc，根据条件分支处理，包含循环遍历。
 // 名称：pop
 // 地址：0x41d1b820
 // 组件：libstdc++.so.6.0.28

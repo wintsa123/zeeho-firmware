@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、mbedtls_oid_get_attr_short_name 的调用。
+// 功能：实现 mbedtls_x509_dn_gets：处理相关业务逻辑；调用 memset、snprintf、mbedtls_oid_get_attr_short_name，使用字符串 "%s="，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_x509_dn_gets
 // 地址：0x25c6c
 // 组件：libaiot.so

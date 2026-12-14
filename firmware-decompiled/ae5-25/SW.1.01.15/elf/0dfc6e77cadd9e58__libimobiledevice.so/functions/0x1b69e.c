@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 afc_get_device_info、strcmp 的调用。
+// 功能：实现 afc_get_device_info_key：查询、读取或获取所需数据；调用 afc_get_device_info、strcmp、strdup、free，操作全局量 LAB_0001b6d6，根据条件分支处理，包含循环遍历。
 // 名称：afc_get_device_info_key
 // 地址：0x1b69e
 // 组件：libimobiledevice.so

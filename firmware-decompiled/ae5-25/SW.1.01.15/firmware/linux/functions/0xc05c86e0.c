@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、usb_get_urb 的调用。
+// 功能：销毁 usbfs 异步请求链表：逐个摘链，usb_kill_urb 取消对应 URB 并释放引用。
 // 名称：destroy_async.constprop.0
 // 地址：0xc05c86e0
 // 组件：Linux

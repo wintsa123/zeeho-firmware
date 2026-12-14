@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、sprintf 的调用。
+// 功能：电话本条目指示：格式化 +PBDATA=<序号>|名称|号码[|标志] 输出到控制台，并把号码、名称、记录类型写入回调结构通知 mBTPhonebookCBK。
 // 名称：AT_INDICATE_PHONEBOOK
 // 地址：0x3f1a4
 // 组件：libbt-ipc.so

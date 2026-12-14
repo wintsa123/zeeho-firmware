@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、strcmp 的调用。
+// 功能：模块终结处理：为 .text/.init.text 等节寻找对应 .ARM.exidx，注册 unwind 表，修正 .pv_table 并拒绝存在 .alt.smp.init 的模块
 // 名称：module_finalize
 // 地址：0xc0410e10
 // 组件：Linux

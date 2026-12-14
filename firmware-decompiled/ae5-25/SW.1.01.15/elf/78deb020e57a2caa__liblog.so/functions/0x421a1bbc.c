@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcspn、__ctype_tolower_loc 的调用。
+// 功能：实现 android_log_addFilterRule：设置、写入或发送数据；调用 strcspn、__ctype_tolower_loc、strncmp、strdup、calloc，操作全局量 LAB_421a1c1e、LAB_421a1c1c，根据条件分支处理，读写参数对象字段。
 // 名称：android_log_addFilterRule
 // 地址：0x421a1bbc
 // 组件：liblog.so

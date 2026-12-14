@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _lzo1b_do_compress 的调用。
+// 功能：实现 lzo1b_compress：转换、编码或序列化数据；调用 _lzo1b_do_compress，操作全局量 PTR__lzo1b_1_compress_func_00033ec8，根据条件分支处理，返回处理结果。
 // 名称：lzo1b_compress
 // 地址：0x16404
 // 组件：liblzo2.so

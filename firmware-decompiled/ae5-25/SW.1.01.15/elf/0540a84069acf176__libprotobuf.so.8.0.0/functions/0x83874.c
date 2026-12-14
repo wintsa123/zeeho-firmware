@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment、Extension::MessageSetItemByteSize 的调用。
+// 功能：实现 MessageSetByteSize：输出日志或调试信息；调用 google::protobuf::internal::ExtensionSet::MessageSetByteSize、std::_Rb_tree_increment、Extension::MessageSetItemByteSize，包含循环遍历，返回处理结果。
 // 名称：MessageSetByteSize
 // 地址：0x83874
 // 组件：libprotobuf.so.8.0.0

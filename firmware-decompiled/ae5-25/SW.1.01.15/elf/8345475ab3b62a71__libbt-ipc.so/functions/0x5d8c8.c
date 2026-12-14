@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：断开除指定地址外的全部非 LE/非连接中链路：遍历连接链表跳过匹配地址和特定状态，将可断开记录置状态 8 或直接关闭，然后驱动状态机。
 // 名称：lib_gap_disconnect_except_address
 // 地址：0x5d8c8
 // 组件：libbt-ipc.so

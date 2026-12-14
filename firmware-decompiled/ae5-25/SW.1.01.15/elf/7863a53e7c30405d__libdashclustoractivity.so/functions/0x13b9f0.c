@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：RideSet::ModeaddOperator：若 param_1[100]!=0，则把 this+0x60 置 1，以空 QSharedPointer 调用虚函数 +0xd4（RightOperator），随后恢复 this+0x60=0。
 // 名称：ModeaddOperator
 // 地址：0x13b9f0
 // 组件：libdashclustoractivity.so

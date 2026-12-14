@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_increment、Extension::SpaceUsedExcludingSelf 的调用。
+// 功能：实现 SpaceUsedExcludingSelf：处理相关业务逻辑；调用 google::protobuf::internal::ExtensionSet::SpaceUsedExcludingSelf、std::_Rb_tree_increment、Extension::SpaceUsedExcludingSelf，包含循环遍历，返回处理结果。
 // 名称：SpaceUsedExcludingSelf
 // 地址：0x82568
 // 组件：libprotobuf.so.8.0.0

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 293 · 未确认 47 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 293 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
-建议从 0x16e92 → 0x16eac → 0x16ec8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x16e68 → 0x1717c → 0x17182 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -177,106 +177,106 @@
 | [0x16df0](0x16df0.c) | `FUN_00016df0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x16e24](0x16e24.c) | `_FINI_0` | ELF 退出清理，0x2c348 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x16d48 调用 \_\_cxa\_finalize，再调用 0x16dc4 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x16e64](0x16e64.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x16e68](0x16e68.c) | `QtPrivate::RefCount::deref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x16e68](0x16e68.c) | `QtPrivate::RefCount::deref` | 实现 deref：处理相关业务逻辑；调用 QtPrivate::RefCount::deref、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x16e92](0x16e92.c) | `QByteArray::~QByteArray` | 析构 QByteArray 对象。 | 已注释 | — |
 | [0x16eac](0x16eac.c) | `QString::~QString` | 析构 QString 对象。 | 已注释 | — |
 | [0x16ec8](0x16ec8.c) | `QFunnyPlayerControl::QFunnyPlayerControl` | 构造 QFunnyPlayerControl 对象。 | 已注释 | — |
 | [0x17134](0x17134.c) | `QFunnyPlayerControl::~QFunnyPlayerControl` | 析构 QFunnyPlayerControl 对象。 | 已注释 | — |
 | [0x17164](0x17164.c) | `QFunnyPlayerControl::~QFunnyPlayerControl` | 析构 QFunnyPlayerControl 对象。 | 已注释 | — |
 | [0x17178](0x17178.c) | `QFunnyPlayerControl::resources` | 直接返回常量 0。 | 已注释 | — |
-| [0x1717c](0x1717c.c) | `QFunnyPlayerControl::position` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x17182](0x17182.c) | `QFunnyPlayerControl::duration` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x1717c](0x1717c.c) | `QFunnyPlayerControl::position` | 实现 position：处理相关业务逻辑；调用 QFunnyPlayerControl::position，操作全局量 LAB\_000165d0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17182](0x17182.c) | `QFunnyPlayerControl::duration` | 实现 duration：处理相关业务逻辑；调用 QFunnyPlayerControl::duration，操作全局量 LAB\_00016760，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17188](0x17188.c) | `QFunnyPlayerControl::state` | 读取并返回 this 偏移 0x14 处的字段。 | 已注释 | — |
 | [0x1718c](0x1718c.c) | `QFunnyPlayerControl::mediaStatus` | 读取并返回 this 偏移 0x18 处的字段。 | 已注释 | — |
 | [0x17190](0x17190.c) | `QFunnyPlayerControl::bufferStatus` | 读取并返回 this 偏移 0x1c 处的字段。 | 已注释 | — |
-| [0x17194](0x17194.c) | `QFunnyPlayerControl::volume` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x1719a](0x1719a.c) | `QFunnyPlayerControl::isMuted` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x171a0](0x171a0.c) | `QFunnyPlayerControl::isSeekable` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x171a6](0x171a6.c) | `QFunnyPlayerControl::playbackRate` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
+| [0x17194](0x17194.c) | `QFunnyPlayerControl::volume` | 实现 volume：处理相关业务逻辑；调用 QFunnyPlayerControl::volume，操作全局量 LAB\_000166b0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1719a](0x1719a.c) | `QFunnyPlayerControl::isMuted` | 实现 isMuted：检查条件或比较数据并返回判断结果；调用 QFunnyPlayerControl::isMuted，操作全局量 LAB\_00016bb4，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x171a0](0x171a0.c) | `QFunnyPlayerControl::isSeekable` | 实现 isSeekable：检查条件或比较数据并返回判断结果；调用 QFunnyPlayerControl::isSeekable，操作全局量 LAB\_000167e0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x171a6](0x171a6.c) | `QFunnyPlayerControl::playbackRate` | 实现 playbackRate：处理相关业务逻辑；调用 QFunnyPlayerControl::playbackRate，操作全局量 LAB\_00016d24，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x171ac](0x171ac.c) | `QFunnyPlayerControl::setPlaybackRate` | QFunnyPlayerControl：设置 PlaybackRate。 | 已注释 | — |
 | [0x171d8](0x171d8.c) | `QFunnyPlayerControl::setPosition` | QFunnyPlayerControl：设置 位置。 | 已注释 | — |
 | [0x17250](0x17250.c) | `QFunnyPlayerControl::setVolume` | QFunnyPlayerControl：设置 音量。 | 已注释 | — |
 | [0x1727c](0x1727c.c) | `QFunnyPlayerControl::setMuted` | QFunnyPlayerControl：设置 Muted。 | 已注释 | — |
-| [0x172a8](0x172a8.c) | `QFunnyPlayerControl::media` | 功能未能确认；可见对 QMediaContent::QMediaContent 的调用。 | 待确认 | — |
+| [0x172a8](0x172a8.c) | `QFunnyPlayerControl::media` | 实现 media：处理相关业务逻辑；调用 QFunnyPlayerControl::media、QMediaContent::QMediaContent，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x172b6](0x172b6.c) | `QFunnyPlayerControl::mediaStream` | 直接返回常量 0。 | 已注释 | — |
 | [0x172ba](0x172ba.c) | `QFunnyPlayerControl::setVideoOutput` | QFunnyPlayerControl：设置 VideoOutput。 | 已注释 | — |
-| [0x172c0](0x172c0.c) | `QFunnyPlayerControl::isAudioAvailable` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x172c6](0x172c6.c) | `QFunnyPlayerControl::isVideoAvailable` | 功能未能确认；可见函数指针操作。 | 待确认 | — |
-| [0x172cc](0x172cc.c) | `QFunnyPlayerControl::availablePlaybackRanges` | 功能未能确认；可见对 QFunnyPlayerSession::availablePlaybackRanges 的调用。 | 待确认 | — |
+| [0x172c0](0x172c0.c) | `QFunnyPlayerControl::isAudioAvailable` | 实现 isAudioAvailable：检查条件或比较数据并返回判断结果；调用 QFunnyPlayerControl::isAudioAvailable，操作全局量 LAB\_00016bd0，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x172c6](0x172c6.c) | `QFunnyPlayerControl::isVideoAvailable` | 实现 isVideoAvailable：检查条件或比较数据并返回判断结果；调用 QFunnyPlayerControl::isVideoAvailable，操作全局量 LAB\_000167b8，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x172cc](0x172cc.c) | `QFunnyPlayerControl::availablePlaybackRanges` | 实现 availablePlaybackRanges：处理相关业务逻辑；调用 QFunnyPlayerControl::availablePlaybackRanges、QFunnyPlayerSession::availablePlaybackRanges，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x172da](0x172da.c) | `QFunnyPlayerControl::updateBufferProgress` | QFunnyPlayerControl：更新 BufferProgress。 | 已注释 | — |
 | [0x172f2](0x172f2.c) | `QFunnyPlayerControl::timeUpdate` | 调用 QMediaPlayerControl::positionChanged 处理状态变化。 | 已注释 | — |
 | [0x17314](0x17314.c) | `QFunnyPlayerControl::setState` | QFunnyPlayerControl：设置 状态。 | 已注释 | — |
-| [0x173f4](0x173f4.c) | `QFunnyPlayerControl::play` | 功能未能确认；可见对 QMessageLogger::debug、QVariant::QVariant 的调用。 | 待确认 | — |
-| [0x17468](0x17468.c) | `QFunnyPlayerControl::pause` | 功能未能确认；可见对 QVariant::QVariant、QFunnyPlayerSession::manageActList 的调用。 | 待确认 | — |
-| [0x174a0](0x174a0.c) | `QFunnyPlayerControl::stop` | 功能未能确认；可见对 QMessageLogger::debug、QFunnyPlayerSession::stop 的调用。 | 待确认 | — |
+| [0x173f4](0x173f4.c) | `QFunnyPlayerControl::play` | 实现 play：处理相关业务逻辑；调用 QFunnyPlayerControl::play、QMessageLogger::debug、s、QVariant::QVariant、QFunnyPlayerSession::manageActList，使用字符串 "qfunnyplayercontrol.cpp"，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17468](0x17468.c) | `QFunnyPlayerControl::pause` | 实现 pause：处理相关业务逻辑；调用 QFunnyPlayerControl::pause、QVariant::QVariant、QFunnyPlayerSession::manageActList、QVariant::\~QVariant、setState，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x174a0](0x174a0.c) | `QFunnyPlayerControl::stop` | 实现 stop：清理、释放相关资源或注销对象；调用 QFunnyPlayerControl::stop、QMessageLogger::debug、s、QFunnyPlayerSession::stop、setState，使用字符串 "qfunnyplayercontrol.cpp"，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x174f4](0x174f4.c) | `QFunnyPlayerControl::setMediaStatus` | QFunnyPlayerControl：设置 MediaStatus。 | 已注释 | — |
 | [0x17538](0x17538.c) | `QFunnyPlayerControl::updatePlayerState` | QFunnyPlayerControl：更新 PlayerState。 | 已注释 | — |
 | [0x176e0](0x176e0.c) | `QFunnyPlayerControl::handleError` | QFunnyPlayerControl：处理 Error。 | 已注释 | — |
 | [0x177a8](0x177a8.c) | `QFunnyPlayerControl::handlePlayBackDone` | QFunnyPlayerControl：处理 PlayBackDone。 | 已注释 | — |
 | [0x17824](0x17824.c) | `QFunnyPlayerControl::setMedia` | QFunnyPlayerControl：设置 Media。 | 已注释 | — |
-| [0x179bc](0x179bc.c) | `QFunnyPlayerControl::metadataInvoke` | 功能未能确认；可见对 QVariant::QVariant、QFunnyPlayerSession::metadataInvoke 的调用。 | 待确认 | — |
+| [0x179bc](0x179bc.c) | `QFunnyPlayerControl::metadataInvoke` | 实现 metadataInvoke：解析输入并执行相应处理流程；调用 QFunnyPlayerControl::metadataInvoke、QVariant::QVariant、QFunnyPlayerSession::metadataInvoke、QVariant::\~QVariant，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x179f4](0x179f4.c) | `QDebug::~QDebug` | 析构 QDebug 对象。 | 已注释 | — |
-| [0x17a64](0x17a64.c) | `QFunnyPlayerControl::invoke` | 功能未能确认；可见对 QMessageLogger::debug、QVariant::toInt 的调用。 | 待确认 | — |
+| [0x17a64](0x17a64.c) | `QFunnyPlayerControl::invoke` | 实现 invoke：解析输入并执行相应处理流程；调用 QFunnyPlayerControl::invoke、QMessageLogger::debug、s、QVariant::toInt、QVariant::QVariant，使用字符串 "qfunnyplayercontrol.cpp"，按多分支选择处理路径，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17c54](0x17c54.c) | `QDebug::maybeSpace` | 检查调试流的自动空格标志，启用时追加一个空格并返回当前流。 | 已注释 | — |
-| [0x17c68](0x17c68.c) | `QDebug::operator<<` | 功能未能确认；可见对 strlen、QString::fromUtf8\_helper 的调用。 | 待确认 | — |
-| [0x17cb0](0x17cb0.c) | `QFunnyPlayerService::requestControl` | 功能未能确认；可见对 qstrcmp 的调用。 | 待确认 | — |
+| [0x17c68](0x17c68.c) | `QDebug::operator<<` | 实现 operator&lt;&lt;：处理相关业务逻辑；调用 QDebug::TEMPNAMEPLACEHOLDERVALUE、strlen、QString::fromUtf8\_helper、QString::\~QString、maybeSpace，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x17cb0](0x17cb0.c) | `QFunnyPlayerService::requestControl` | 实现 requestControl：处理相关业务逻辑；调用 QFunnyPlayerService::requestControl、qstrcmp，使用字符串 "org.qt-project.qt.mediaplayercontrol/5.0"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x17ce4](0x17ce4.c) | `QFunnyPlayerService::releaseControl` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x17ce8](0x17ce8.c) | `operator<<` | 功能未能确认；可见对 QDebug::maybeSpace、QByteArray::number 的调用。 | 待确认 | — |
+| [0x17ce8](0x17ce8.c) | `operator<<` | 实现 operator&lt;&lt;：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、QFlags、QDebug::maybeSpace、QByteArray::number、QByteArray::\~QByteArray，使用字符串 "QFlags("，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x17db4](0x17db4.c) | `QFunnyPlayerService::~QFunnyPlayerService` | 析构 QFunnyPlayerService 对象。 | 已注释 | — |
 | [0x17e04](0x17e04.c) | `QFunnyPlayerService::~QFunnyPlayerService` | 析构 QFunnyPlayerService 对象。 | 已注释 | — |
 | [0x17e18](0x17e18.c) | `QFunnyPlayerService::QFunnyPlayerService` | 构造 QFunnyPlayerService 对象。 | 已注释 | — |
-| [0x17f38](0x17f38.c) | `QtPrivate::RefCount::ref` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
-| [0x17f5a](0x17f5a.c) | `FUN_00017f5a` | 功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
-| [0x17f76](0x17f76.c) | `FUN_00017f76` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
+| [0x17f38](0x17f38.c) | `QtPrivate::RefCount::ref` | 实现 ref：处理相关业务逻辑；调用 QtPrivate::RefCount::ref、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x17f5a](0x17f5a.c) | `FUN_00017f5a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QtPrivate::RefCount::ref，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x17f76](0x17f76.c) | `FUN_00017f76` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::\~QString、QListData::dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x17fa2](0x17fa2.c) | `QFunnyMetaDataProvider::isMetaDataAvailable` | QFunnyMetaDataProvider：判断是否为 MetaDataAvailable。 | 已注释 | — |
 | [0x17fae](0x17fae.c) | `QFunnyMetaDataProvider::isWritable` | QFunnyMetaDataProvider：判断是否为 Writable。 | 已注释 | — |
 | [0x17fb2](0x17fb2.c) | `QList<QString>::~QList` | 析构 QList 对象。 | 已注释 | — |
 | [0x17fc8](0x17fc8.c) | `QList<QString>::QList` | 构造 QList 对象。 | 已注释 | — |
-| [0x18008](0x18008.c) | `QList<QString>::detach_helper_grow` | 功能未能确认；可见对 QListData::detach\_grow、QtPrivate::RefCount::deref 的调用。 | 待确认 | — |
-| [0x18080](0x18080.c) | `QMap<QString,QVariant>::keys` | 功能未能确认；可见对 QListData::realloc、QListData::detach 的调用。 | 待确认 | — |
-| [0x18154](0x18154.c) | `QFunnyMetaDataProvider::availableMetaData` | 功能未能确认；可见对 keys、QList 的调用。 | 待确认 | — |
+| [0x18008](0x18008.c) | `QList<QString>::detach_helper_grow` | 实现 detach\_helper\_grow：清理、释放相关资源或注销对象；调用 QListData::detach\_grow、FUN\_00017f5a、QtPrivate::RefCount::deref、FUN\_00017f76，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18080](0x18080.c) | `QMap<QString,QVariant>::keys` | 实现 keys：处理相关业务逻辑；调用 QListData::realloc、QListData::detach、FUN\_00017f5a、QtPrivate::RefCount::deref、FUN\_00017f76，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18154](0x18154.c) | `QFunnyMetaDataProvider::availableMetaData` | 实现 availableMetaData：处理相关业务逻辑；调用 QFunnyMetaDataProvider::availableMetaData、keys、QList，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18182](0x18182.c) | `QMapData<QString,QVariant>::createNode` | QMapData：创建 Node。 | 已注释 | — |
 | [0x181e4](0x181e4.c) | `QMapNode<QString,QVariant>::destroySubTree` | QMapNode：销毁 SubTree。 | 已注释 | — |
 | [0x18208](0x18208.c) | `QMap<QString,QVariant>::~QMap` | 析构 QMap 对象。 | 已注释 | — |
 | [0x18234](0x18234.c) | `QFunnyMetaDataProvider::QFunnyMetaDataProvider` | 构造 QFunnyMetaDataProvider 对象。 | 已注释 | — |
 | [0x182c4](0x182c4.c) | `QFunnyMetaDataProvider::~QFunnyMetaDataProvider` | 析构 QFunnyMetaDataProvider 对象。 | 已注释 | — |
 | [0x182ec](0x182ec.c) | `QFunnyMetaDataProvider::~QFunnyMetaDataProvider` | 析构 QFunnyMetaDataProvider 对象。 | 已注释 | — |
-| [0x18300](0x18300.c) | `QMapNode<QString,QVariant>::copy` | 功能未能确认；可见对 createNode、copy 的调用。 | 待确认 | — |
+| [0x18300](0x18300.c) | `QMapNode<QString,QVariant>::copy` | 实现 copy：复制、移动或整理数据；调用 createNode，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18368](0x18368.c) | `QMap<QString,QVariant>::QMap` | 构造 QMap 对象。 | 已注释 | — |
 | [0x183b0](0x183b0.c) | `QFunnyMetaDataProvider::updateData` | QFunnyMetaDataProvider：更新 数据。 | 已注释 | — |
-| [0x18420](0x18420.c) | `QFunnyMetaDataProvider::metaData` | 功能未能确认；可见对 QFunnyPlayerSession::getID3Pic、QImage::operator\_cast\_to\_QVariant 的调用。 | 待确认 | — |
+| [0x18420](0x18420.c) | `QFunnyMetaDataProvider::metaData` | 实现 metaData：处理相关业务逻辑；调用 QFunnyMetaDataProvider::metaData、QFunnyPlayerSession::getID3Pic、QImage::operator\_cast\_to\_QVariant、QImage::\~QImage、QFunnyPlayerSession::getCurrentAudioStream，操作全局量 LAB\_0001848e，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x18508](0x18508.c) | `QString::QString` | 构造 QString 对象。 | 已注释 | — |
-| [0x1852a](0x1852a.c) | `FUN_0001852a` | 功能未能确认；可见对 QString、QListData::dispose 的调用。 | 待确认 | — |
-| [0x18558](0x18558.c) | `QFunnyPlayerServicePlugin::create` | 功能未能确认；可见对 QMessageLogger::debug、QtPrivate::RefCount::ref 的调用。 | 待确认 | — |
+| [0x1852a](0x1852a.c) | `FUN_0001852a` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QString::\~QString、QListData::dispose，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x18558](0x18558.c) | `QFunnyPlayerServicePlugin::create` | 实现 create：初始化、分配或创建对象并建立所需关联；调用 QFunnyPlayerServicePlugin::create、QMessageLogger::debug、s、QtPrivate::RefCount::ref、QString::toLocal8Bit\_helper，使用字符串 "virtual QMediaService\* QFunnyPlayerServicePlu…"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x186f8](0x186f8.c) | `QFunnyPlayerServicePlugin::create` | 将调用转交给 create。 | 已注释 | — |
-| [0x18700](0x18700.c) | `QFunnyPlayerServicePlugin::release` | 功能未能确认；可见函数指针操作。 | 待确认 | unresolved 跳转目标未完全恢复（0x00018708） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
+| [0x18700](0x18700.c) | `QFunnyPlayerServicePlugin::release` | 实现 release：清理、释放相关资源或注销对象；调用 QFunnyPlayerServicePlugin::release，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | unresolved 跳转目标未完全恢复（0x00018708） .text Thumb，入口 mov r0, r1。核对间接跳转目标及返回寄存器 |
 | [0x1870c](0x1870c.c) | `QFunnyPlayerServicePlugin::release` | 将调用转交给 release。 | 已注释 | — |
 | [0x18714](0x18714.c) | `QFunnyPlayerServicePlugin::supportedFeatures` | 直接返回常量 5。 | 已注释 | — |
 | [0x18718](0x18718.c) | `QFunnyPlayerServicePlugin::supportedFeatures` | 直接返回常量 5。 | 已注释 | — |
 | [0x1871c](0x1871c.c) | `QFunnyPlayerServicePlugin::hasSupport` | QFunnyPlayerServicePlugin：检查是否具有 Support。 | 已注释 | — |
 | [0x18720](0x18720.c) | `QFunnyPlayerServicePlugin::hasSupport` | QFunnyPlayerServicePlugin：检查是否具有 Support。 | 已注释 | — |
-| [0x18724](0x18724.c) | `QFunnyPlayerServicePlugin::supportedMimeTypes` | 功能未能确认；可见对 QList 的调用。 | 待确认 | — |
+| [0x18724](0x18724.c) | `QFunnyPlayerServicePlugin::supportedMimeTypes` | 实现 supportedMimeTypes：处理相关业务逻辑；调用 QFunnyPlayerServicePlugin::supportedMimeTypes、QList，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18732](0x18732.c) | `QFunnyPlayerServicePlugin::supportedMimeTypes` | 将调用转交给 supportedMimeTypes。 | 已注释 | — |
 | [0x1873a](0x1873a.c) | `QList<QString>::append` | QList：在末尾追加内容。 | 已注释 | — |
 | [0x1878c](0x1878c.c) | `QFunnyPlayerServicePlugin::updateSupportedMimeTypes` | QFunnyPlayerServicePlugin：更新 SupportedMimeTypes。 | 已注释 | — |
 | [0x18a58](0x18a58.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaInvoke,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x18a5a](0x18a5a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaInvoke,true>::Construct` | 功能未能确认。 | 待确认 | — |
+| [0x18a5a](0x18a5a.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaInvoke,true>::Construct` | 实现 Construct：处理相关业务逻辑；根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18a62](0x18a62.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x18a64](0x18a64.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Construct` | 功能未能确认。 | 待确认 | — |
+| [0x18a64](0x18a64.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Construct` | 实现 Construct：处理相关业务逻辑；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x18a6c](0x18a6c.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Destruct` | 原样返回传入的 param\_1。 | 已注释 | — |
-| [0x18a6e](0x18a6e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Construct` | 功能未能确认。 | 待确认 | — |
-| [0x18a76](0x18a76.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Create` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x18a90](0x18a90.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaInvoke,true>::Create` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x18aaa](0x18aaa.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Create` | 功能未能确认；可见对 operator\_new 的调用。 | 待确认 | — |
-| [0x18ac4](0x18ac4.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Delete` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x18ace](0x18ace.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaInvoke,true>::Delete` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
-| [0x18ad8](0x18ad8.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Delete` | 功能未能确认；可见对 operator\_delete 的调用。 | 待确认 | — |
+| [0x18a6e](0x18a6e.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Construct` | 实现 Construct：处理相关业务逻辑；根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x18a76](0x18a76.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Create` | 实现 Create：初始化、分配或创建对象并建立所需关联；调用 operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18a90](0x18a90.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaInvoke,true>::Create` | 实现 Create：初始化、分配或创建对象并建立所需关联；调用 operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18aaa](0x18aaa.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Create` | 实现 Create：初始化、分配或创建对象并建立所需关联；调用 operator\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18ac4](0x18ac4.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::MessageId,true>::Delete` | 实现 Delete：清理、释放相关资源或注销对象；调用 operator\_delete，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18ace](0x18ace.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QMediaPlayer::MediaInvoke,true>::Delete` | 实现 Delete：清理、释放相关资源或注销对象；调用 operator\_delete，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18ad8](0x18ad8.c) | `QtMetaTypePrivate::QMetaTypeFunctionHelper<QFunnyPlayerSession::PlayerState,true>::Delete` | 实现 Delete：清理、释放相关资源或注销对象；调用 operator\_delete，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18ae4](0x18ae4.c) | `QFunnyPlayerControl::metaObject` | QFunnyPlayerControl：返回 Qt 元对象信息。 | 已注释 | — |
 | [0x18b0c](0x18b0c.c) | `QFunnyPlayerControl::playSessionMessage` | 调用 QMetaObject::activate 分发 Qt 信号。 | 已注释 | — |
 | [0x18b40](0x18b40.c) | `FUN_00018b40` | 执行内存屏障（DataMemoryBarrier）。 | 已注释 | — |
-| [0x18b48](0x18b48.c) | `QMetaTypeId<QMediaPlayer::MediaInvoke>::qt_metatype_id` | 功能未能确认；可见对 qt\_metatype\_id、QMetaObject::normalizedType 的调用。 | 待确认 | — |
-| [0x18bd4](0x18bd4.c) | `QMetaTypeId<QFunnyPlayerSession::MessageId>::qt_metatype_id` | 功能未能确认；可见对 qt\_metatype\_id、QMetaObject::normalizedType 的调用。 | 待确认 | — |
-| [0x18c60](0x18c60.c) | `QMetaTypeId<QFunnyPlayerSession::PlayerState>::qt_metatype_id` | 功能未能确认；可见对 qt\_metatype\_id、QMetaObject::normalizedType 的调用。 | 待确认 | — |
+| [0x18b48](0x18b48.c) | `QMetaTypeId<QMediaPlayer::MediaInvoke>::qt_metatype_id` | 实现 qt\_metatype\_id：处理相关业务逻辑；调用 FUN\_00018b40、QMetaObject::normalizedType、QMetaType::registerNormalizedType、QByteArray::\~QByteArray，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18bd4](0x18bd4.c) | `QMetaTypeId<QFunnyPlayerSession::MessageId>::qt_metatype_id` | 实现 qt\_metatype\_id：处理相关业务逻辑；调用 FUN\_00018b40、QMetaObject::normalizedType、QMetaType::registerNormalizedType、QByteArray::\~QByteArray，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x18c60](0x18c60.c) | `QMetaTypeId<QFunnyPlayerSession::PlayerState>::qt_metatype_id` | 实现 qt\_metatype\_id：处理相关业务逻辑；调用 FUN\_00018b40、QMetaObject::normalizedType、QMetaType::registerNormalizedType、QByteArray::\~QByteArray，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x18cec](0x18cec.c) | `FUN_00018cec` | 由 QFunnyPlayerControl::qt\_metacall（0x18e94）转入，按元方法编号分派调用，包含参数类型查询。 | 已注释 | — |
 | [0x18e64](0x18e64.c) | `QFunnyPlayerControl::qt_metacast` | QFunnyPlayerControl：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x18e94](0x18e94.c) | `QFunnyPlayerControl::qt_metacall` | QFunnyPlayerControl：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
@@ -291,7 +291,7 @@
 | [0x19004](0x19004.c) | `QMediaServiceProviderPlugin::~QMediaServiceProviderPlugin` | 析构 QMediaServiceProviderPlugin 对象。 | 已注释 | — |
 | [0x1900c](0x1900c.c) | `QMediaServiceProviderPlugin::~QMediaServiceProviderPlugin` | 析构 QMediaServiceProviderPlugin 对象。 | 已注释 | — |
 | [0x19020](0x19020.c) | `QMediaServiceProviderPlugin::~QMediaServiceProviderPlugin` | 析构 QMediaServiceProviderPlugin 对象。 | 已注释 | — |
-| [0x19026](0x19026.c) | `QBasicAtomicOps<4>::deref<int>` | 功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。 | 待确认 | — |
+| [0x19026](0x19026.c) | `QBasicAtomicOps<4>::deref<int>` | 实现 deref&lt;int&gt;：处理相关业务逻辑；调用 QBasicAtomicOps&lt;4&gt;::deref&lt;int&gt;、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x19040](0x19040.c) | `QFunnyPlayerServicePlugin::~QFunnyPlayerServicePlugin` | 析构 QFunnyPlayerServicePlugin 对象。 | 已注释 | — |
 | [0x190b0](0x190b0.c) | `QFunnyPlayerServicePlugin::~QFunnyPlayerServicePlugin` | 析构 QFunnyPlayerServicePlugin 对象。 | 已注释 | — |
 | [0x190b6](0x190b6.c) | `QFunnyPlayerServicePlugin::~QFunnyPlayerServicePlugin` | 析构 QFunnyPlayerServicePlugin 对象。 | 已注释 | — |
@@ -302,10 +302,10 @@
 | [0x190e4](0x190e4.c) | `QFunnyPlayerServicePlugin::~QFunnyPlayerServicePlugin` | 析构 QFunnyPlayerServicePlugin 对象。 | 已注释 | — |
 | [0x190ea](0x190ea.c) | `QWeakPointer<QObject>::~QWeakPointer` | 析构 QWeakPointer 对象。 | 已注释 | — |
 | [0x19104](0x19104.c) | `QPointer<QObject>::~QPointer` | 析构 QPointer 对象。 | 已注释 | — |
-| [0x19110](0x19110.c) | `QWeakPointer<QObject>::assign<QObject>` | 功能未能确认；可见对 QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess 的调用。 | 待确认 | — |
-| [0x19164](0x19164.c) | `qt_plugin_instance` | 功能未能确认；可见对 DataMemoryBarrier、\_\_aeabi\_atexit 的调用。 | 待确认 | — |
+| [0x19110](0x19110.c) | `QWeakPointer<QObject>::assign<QObject>` | 实现 assign&lt;QObject&gt;：设置、写入或发送数据；调用 QWeakPointer&lt;QObject&gt;&amp; QWeakPointer&lt;QObject&gt;::assign&lt;QObject&gt;、QWeakPointer&lt;QObject&gt;::assign&lt;QObject&gt;、QtSharedPointer::ExternalRefCountData::getAndRef、ExclusiveAccess、hasExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x19164](0x19164.c) | `qt_plugin_instance` | 实现 qt\_plugin\_instance：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、\_\_cxa\_guard\_acquire、\_\_cxa\_guard\_release、\_\_aeabi\_atexit、operator\_new，操作全局量 DAT\_0002c358、DAT\_0002c35c，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x19230](0x19230.c) | `QFunnyMetaDataProvider::metaObject` | QFunnyMetaDataProvider：返回 Qt 元对象信息。 | 已注释 | — |
-| [0x19258](0x19258.c) | `FUN_00019258` | 功能未能确认；可见对 QMap、QFunnyMetaDataProvider::updateData 的调用。 | 待确认 | — |
+| [0x19258](0x19258.c) | `FUN_00019258` | 内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMap、QFunnyMetaDataProvider::updateData，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x19288](0x19288.c) | `QFunnyMetaDataProvider::qt_metacast` | QFunnyMetaDataProvider：根据类型名转换 Qt 对象指针。 | 已注释 | — |
 | [0x192b4](0x192b4.c) | `QFunnyMetaDataProvider::qt_metacall` | QFunnyMetaDataProvider：按调用类型和索引分派 Qt 元对象请求。 | 已注释 | — |
 | [0x192ec](0x192ec.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

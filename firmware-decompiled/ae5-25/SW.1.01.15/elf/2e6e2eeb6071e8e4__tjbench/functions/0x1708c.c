@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jpeg_calc_output_dimensions 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 jpeg_calc_output_dimensions，操作全局量 LAB_00017030_1、LAB_00016ea4_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001708c
 // 地址：0x1708c
 // 组件：tjbench

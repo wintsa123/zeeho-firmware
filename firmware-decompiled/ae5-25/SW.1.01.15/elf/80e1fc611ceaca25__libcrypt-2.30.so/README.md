@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 93 · 未确认 52 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 93 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/rootfs/lib/libcrypt-2.30.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · encrypt、setkey。以下功能依据静态注释推断。
+共享库 · crypt\_r、crypt、encrypt\_r。以下功能依据静态注释推断。
 
-- [0x12dac](functions/0x12dac.c) 将调用转交给 encrypt\_r。
-- [0x12e10](functions/0x12e10.c) 将调用转交给 setkey\_r。
-- [0x10a0c](functions/0x10a0c.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
+- [0x10bd0](functions/0x10bd0.c) 实现 crypt\_r：处理相关业务逻辑；调用 FUN\_00010ad4、FUN\_00010db4、coprocessor\_movefromRt、FUN\_000111c8、FUN\_00011880，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x10d30](functions/0x10d30.c) 实现 crypt：处理相关业务逻辑；调用 FUN\_00010ad4、strlen、FUN\_00010db4、realloc、FUN\_000111c8，操作全局量 DAT\_000270cc、DAT\_000270b8，根据条件分支处理，返回处理结果。
+- [0x12be4](functions/0x12be4.c) 实现 encrypt\_r：转换、编码或序列化数据；调用 FUN\_00012678、FUN\_0001203c、FUN\_000128f8，操作全局量 DAT\_000153a8、UNK\_0001567c，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 
-[0x12dac](functions/0x12dac.c) → [0x12be4](functions/0x12be4.c) · [0x12e10](functions/0x12e10.c) → [0x12dc0](functions/0x12dc0.c) · [0x10890](functions/0x10890.c) → [0x10a0c](functions/0x10a0c.c) · [0x10a90](functions/0x10a90.c) → [0x10a30](functions/0x10a30.c) · [0x10bd0](functions/0x10bd0.c) → [0x10ad4](functions/0x10ad4.c)
+[0x10bd0](functions/0x10bd0.c) → [0x10ad4](functions/0x10ad4.c) · [0x10bd0](functions/0x10bd0.c) → [0x10db4](functions/0x10db4.c) · [0x10bd0](functions/0x10bd0.c) → [0x111c8](functions/0x111c8.c) · [0x10bd0](functions/0x10bd0.c) → [0x11880](functions/0x11880.c) · [0x10bd0](functions/0x10bd0.c) → [0x12678](functions/0x12678.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

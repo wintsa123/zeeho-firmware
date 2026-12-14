@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigprocmask 的调用。
+// 功能：实现 siglongjmp：处理相关业务逻辑；调用 FUN_41d97358、FUN_41d972e0、sigprocmask，操作全局量 LAB_41d972c6，根据条件分支处理，包含循环遍历。
 // 名称：siglongjmp
 // 地址：0x41d972a8
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、rb_next 的调用。
+// 功能：deadline 派发请求：检查写请求饥饿与 fifo 超时，按批量上限从读/写 fifo 取出请求，经 elv_dispatch_add_tail 加入硬件派发队列并返回派发数量。
 // 名称：deadline_dispatch_requests
 // 地址：0xc052b720
 // 组件：Linux

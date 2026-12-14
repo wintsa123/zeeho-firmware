@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_lamp_acc_dest_speed：ACC 自适应巡航目标车速槽；this[0x1d8] 与配置字 bit2 门控通过后，0xff 经 vtable+0x4c8 处理，否则读取灯光/弹窗信息（bits[3:2] 为 1–3 时调 vtable+0x4c4），按配置字段把上限夹到 25/50/299，英里单位时乘以 0.621 向上取整，最后经 vtable+0x434 显示。
 // 名称：slots_lamp_acc_dest_speed
 // 地址：0x1094b8
 // 组件：libdashclustoractivity.so

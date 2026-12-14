@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_filter_uncharge 的调用。
+// 功能：分离 socket 过滤器：在锁保护下取出 sk->sk_filter 并置空，若存在则调用 sk_filter_uncharge 归还内存。
 // 名称：sk_detach_filter
 // 地址：0xc0638768
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0x300c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d493e2、FUN_ram_02d48f66、FUN_ram_02d49904、FUN_ram_02e6869e、FUN_ram_02d48f02，使用字符串 "FS_INFO_SET_ATAPI_LOGICAL_UNIT_SPEED not supp…"，并访问全局量 LAB_ram_02d49ad4，根据条件分支处理。
 // 名称：FUN_ram_02d49a22
 // 地址：0x2d49a22
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、arm_copy_from_user 的调用。
+// 功能：处理 SIOCADDRT/SIOCDELRT IPv6 路由 ioctl：校验权限、从用户态复制 in6_rtmsg，持 RTNL 锁调用 ip6_route_add 或 ip6_route_del。
 // 名称：ipv6_route_ioctl
 // 地址：0xc06a6a78
 // 组件：Linux

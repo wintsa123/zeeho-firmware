@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、FUN_00015a04、__cxa_guard_release、__aeabi_atexit，操作全局量 DAT_0002d1b4、DAT_0002d1bc，根据条件分支处理，返回处理结果。
 // 名称：FUN_000164b4
 // 地址：0x164b4
 // 组件：libspeasyconnect.so.2.3.16

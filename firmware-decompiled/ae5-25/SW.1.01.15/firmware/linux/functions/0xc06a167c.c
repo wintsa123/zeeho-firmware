@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、extract_addr 的调用。
+// 功能：处理 RTM_GETADDR 单条查询：解析地址属性、查找到 inet6_ifaddr 后用 inet6_fill_ifaddr 构造响应并单播给请求方。
 // 名称：inet6_rtm_getaddr
 // 地址：0xc06a167c
 // 组件：Linux

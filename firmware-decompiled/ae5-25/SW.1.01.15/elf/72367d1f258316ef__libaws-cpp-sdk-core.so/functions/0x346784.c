@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Destroy、cJSON_AS4CPP_CreateInt64 的调用。
+// 功能：Document::AsInt64(long long)：释放旧根，用 cJSON_CreateInt64 创建 64 位整数 JSON 并设为文档根。
 // 名称：AsInt64
 // 地址：0x346784
 // 组件：libaws-cpp-sdk-core.so

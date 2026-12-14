@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、warn_slowpath_null 的调用。
+// 功能：解析 skb 网络层协议号：处理 0x5865 特殊类型与多层 VLAN 标签，必要时 pskb_pull_tail 拉取线性头部，返回最终网络层协议并通过参数回写头部偏移，解析失败返回 0。
 // 名称：skb_network_protocol
 // 地址：0xc06283e0
 // 组件：Linux

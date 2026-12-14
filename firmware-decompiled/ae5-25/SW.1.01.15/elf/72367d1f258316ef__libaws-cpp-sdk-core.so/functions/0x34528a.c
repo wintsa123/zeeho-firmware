@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Tp_allocator 的调用。
+// 功能：_Deque_base 的 _M_get_map_allocator：把元素分配器重绑定为节点指针分配器并返回该 allocator 副本。
 // 名称：_M_get_map_allocator
 // 地址：0x34528a
 // 组件：libaws-cpp-sdk-core.so

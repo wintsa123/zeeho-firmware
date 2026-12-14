@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 ABS_close_show 中可见停止定时器，间接调用目标待核。
+// 功能：BaseWidget::ABS_close_show：查询 ConfigWord 标志位 0x20，若未置位则调用仪表对象虚表 +0x2ac 槽并返回；否则调用 +0x2a8 槽传 1 后停止定时器。
 // 名称：ABS_close_show
 // 地址：0x63a80
 // 组件：libcfeasyconnect.so

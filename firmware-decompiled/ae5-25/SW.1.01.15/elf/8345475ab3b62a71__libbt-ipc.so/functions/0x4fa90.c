@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、clock_gettime 的调用。
+// 功能：电话本解码线程：从 FIFO 读取 vCard 流，逐条解析并写入本地电话本数据库、上报联系人事件。
 // 名称：FUN_0004fa90
 // 地址：0x4fa90
 // 组件：libbt-ipc.so

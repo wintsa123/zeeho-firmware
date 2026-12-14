@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、scan_inflight 的调用。
+// 功能：GC 扫描子套接字：监听态遍历对端并收集；数据报直接 scan_inflight，随后扫描收集到的套接字链表。
 // 名称：scan_children
 // 地址：0xc069767c
 // 组件：Linux

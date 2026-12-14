@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、bitmap_set 的调用。
+// 功能：GCMA 分配一段连续区间：在位图中逐页检查/置位，设置页的 GCMA 标志并登记到 CMA 区间，遇到已占用页则回滚
 // 名称：gcma_alloc_contig
 // 地址：0xc049000c
 // 组件：Linux

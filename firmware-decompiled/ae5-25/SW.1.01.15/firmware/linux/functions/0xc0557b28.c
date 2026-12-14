@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的归还路径（tty_ldisc_put），调用 put_ldops、warn_slowpath_null。
+// 功能：释放 tty_ldisc 结构：put_ldops 减少模块引用并 kfree；空指针触发 WARN
 // 名称：tty_ldisc_put
 // 地址：0xc0557b28
 // 组件：Linux

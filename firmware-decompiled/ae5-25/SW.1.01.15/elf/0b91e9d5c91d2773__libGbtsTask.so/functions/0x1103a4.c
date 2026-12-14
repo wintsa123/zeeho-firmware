@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、a2dp_get_connection 的调用。
+// 功能：实现 avrcp_check_a2dp_is_connected_delay：检查条件或比较数据并返回判断结果；调用 ap_is_log_enable、get_log_level、__android_log_print、a2dp_get_connection、avrcp_disconnect，使用字符串 "%s avrcp stack not start"，并访问全局量 LAB_000dff8c，根据条件分支处理。
 // 名称：avrcp_check_a2dp_is_connected_delay
 // 地址：0x1103a4
 // 组件：libGbtsTask.so

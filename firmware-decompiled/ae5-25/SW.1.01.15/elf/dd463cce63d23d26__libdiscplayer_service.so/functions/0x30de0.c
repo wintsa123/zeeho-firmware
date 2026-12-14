@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 CDDA_AddTrack2ChkBxList：设置、写入或发送数据；调用 BpDiscPlayer::CDDA_AddTrack2ChkBxList、android::Parcel::Parcel、spdiscplayer::IDiscPlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer"，根据条件分支处理，读写参数对…
 // 名称：CDDA_AddTrack2ChkBxList
 // 地址：0x30de0
 // 组件：libdiscplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klist_iter_init、klist_prev 的调用。
+// 功能：逆序遍历设备的所有子设备，对每项调用回调并在非零时停止。
 // 名称：device_for_each_child_reverse
 // 地址：0xc0583238
 // 组件：Linux

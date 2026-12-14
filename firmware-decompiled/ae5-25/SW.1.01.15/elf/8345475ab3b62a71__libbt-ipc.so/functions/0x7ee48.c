@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_CreateAec、WebRtcAec_CreateResampler 的调用。
+// 功能：创建 WebRTC AEC 实例：分配 0x68 字节主结构并初始化 AEC 核心、重采样器及 0x1c0×4 远端环形缓冲。
 // 名称：WebRtcAec_Create
 // 地址：0x7ee48
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_thread_sleep、dfb_font_manager_destroy 的调用。
+// 功能：实现 dfb_core_destroy：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、pthread_mutex_unlock、direct_thread_sleep、dfb_font_manager_destroy、direct_signal_handler_remove，使用字符串 "dfb_core_arena_shutdown"，并访问全局量 DAT_000c0c28，根据条件分支处理。
 // 名称：dfb_core_destroy
 // 地址：0x45ca4
 // 组件：libdirectfb-1.6.so.0.3.0

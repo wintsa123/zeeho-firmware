@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、pm_runtime_set_autosuspend_delay 的调用。
+// 功能：设置设备自动挂起延迟（输入秒值换算为毫秒并传给 PM 核心），对范围外的值返回 -EINVAL。
 // 名称：autosuspend_store
 // 地址：0xc05c6c4c
 // 组件：Linux

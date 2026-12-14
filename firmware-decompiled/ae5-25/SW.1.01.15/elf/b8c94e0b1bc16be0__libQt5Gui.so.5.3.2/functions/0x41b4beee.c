@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPalette::QPalette、Declaration::brushValue 的调用。
+// 功能：实现 extractBackground：查询、读取或获取所需数据；调用 QCss::ValueExtractor::extractBackground、QPalette::QPalette、Declaration::brushValue、QBrush::~QBrush、QPalette::~QPalette，操作全局量 LAB_41b4bf8c、LAB_41b4c188，按多分支选择处理路径，包含循环遍历。
 // 名称：extractBackground
 // 地址：0x41b4beee
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：pagemap_release：/proc/pid/pagemap 文件的 release 回调；取 file->private_data 指向的 mm，对 mm+0x2c 引用计数原子减一，归零时 __mmdrop 释放 mm_struct。
 // 名称：pagemap_release
 // 地址：0xc04c2830
 // 组件：Linux

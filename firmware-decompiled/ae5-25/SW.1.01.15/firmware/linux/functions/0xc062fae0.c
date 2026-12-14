@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、neigh_rand_reach_time_part_0 的调用。
+// 功能：分配并初始化邻居参数结构：从父参数或模板复制超时/队列阈值，设置随机可达时间，初始化引用计数并插入表的 parms 链表；支持按设备独立分配。
 // 名称：neigh_parms_alloc
 // 地址：0xc062fae0
 // 组件：Linux

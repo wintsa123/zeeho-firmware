@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __init_waitqueue_head、mutex_lock 的调用。
+// 功能：刷新整个工作队列：创建 flush 颜色，调用 flush_workqueue_prep_pwqs 标记各 pwq，处理并发 flush 的优先级与颜色轮转，等待所有在途工作完成。
 // 名称：flush_workqueue
 // 地址：0xc042ac34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_415cefb8、QListData::dispose，读写参数对象字段。
 // 名称：FUN_415cefe2
 // 地址：0x415cefe2
 // 组件：libQt5Core.so.5.3.2

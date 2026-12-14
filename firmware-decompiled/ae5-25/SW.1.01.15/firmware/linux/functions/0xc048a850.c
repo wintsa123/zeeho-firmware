@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x100 写入 iVar3 偏移 0x14 处的操作。
+// 功能：把一批对象归还到对应 slab：按对象地址定位 page，压低 slab 的 inuse 计数，把未满 slab 回插到 node partial 链表，收集已空 slab 待销毁
 // 名称：free_block.constprop.0
 // 地址：0xc048a850
 // 组件：Linux

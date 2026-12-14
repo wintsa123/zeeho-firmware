@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、cancel_delayed_work 的调用。
+// 功能：实现 mmc_detect_card_removed：处理相关业务逻辑；调用 warn_slowpath_null、FUN_000113bc、cancel_delayed_work、queue_delayed_work_on，使用字符串 "drivers/mmc/core/core.c"，并访问全局量 LAB_0001146c，根据条件分支处理。
 // 名称：mmc_detect_card_removed
 // 地址：0x11410
 // 组件：mmc_core.ko

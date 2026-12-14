@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按键步长 0x10 遍历区间，对每个 std::function<unique_ptr<MonitoringFactory>()> 元素调用 _Destroy 单元素析构。
 // 名称：__destroy<std::function<std::unique_ptr<Aws::Monitoring::MonitoringFactory,Aws::Deleter<Aws::Monitoring::MonitoringFactory>>()>*>
 // 地址：0x9d7f2
 // 组件：libtesting-resources.so

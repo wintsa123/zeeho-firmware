@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_module、goc_vendor_send_hci 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 driver_get_module、goc_vendor_send_hci、driver_CsrPmemFree、CsrH4UartBytesSend、FUN_0002ab8c，使用字符串 "h4 tx overrun"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0002ac14
 // 地址：0x2ac14
 // 组件：libGbtsDriver.so

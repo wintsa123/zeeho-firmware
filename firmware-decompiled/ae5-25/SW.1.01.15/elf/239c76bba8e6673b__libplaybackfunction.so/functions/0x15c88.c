@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、PE_GetState 的调用。
+// 功能：实现 seek：处理相关业务逻辑；调用 playback::PePlayer::seek、LogPrint、PE_GetState、PE_FILE_SetPlaybackMode、memcpy，使用字符串 "<0>[xxxxxxxxxx][%s %s %s %d]"，并访问全局量 LAB_00015d44，根据条件分支处理。
 // 名称：seek
 // 地址：0x15c88
 // 组件：libplaybackfunction.so

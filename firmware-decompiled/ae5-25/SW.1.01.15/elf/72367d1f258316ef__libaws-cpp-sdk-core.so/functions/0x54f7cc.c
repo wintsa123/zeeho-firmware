@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回端点规则引擎支持的标准规则集版本；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_endpoints_get_supported_ruleset_version
 // 地址：0x54f7cc
 // 组件：libaws-cpp-sdk-core.so

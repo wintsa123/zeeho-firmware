@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 module_put、__module_get 的调用。
+// 功能：初始化 VC 显示驱动：绑定 console 驱动、设置模块引用与 unimap，调用驱动的 con_init 并计算字符宽度与屏幕缓冲大小。
 // 名称：visual_init
 // 地址：0xc055f9b8
 // 组件：Linux

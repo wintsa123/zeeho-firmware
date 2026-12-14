@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、strcmp 的调用。
+// 功能：实现 fusion_arena_enter：处理相关业务逻辑；调用 fusion_skirmish_prevail、strcmp、fusion_ref_zero_trylock、direct_messages_error、fusion_ref_unlock，使用字符串 "Fusion/Arena: orphaned arena \'%s\'! "，并访问全局量 LAB_00013744，根据条件分支处理。
 // 名称：fusion_arena_enter
 // 地址：0x13628
 // 组件：libfusion-1.6.so.0.3.0

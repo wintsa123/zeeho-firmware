@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SquashFS的读取路径（squashfs_read_fragment_index_table），调用 squashfs_read_table。
+// 功能：读取 SquashFS fragment 索引表：按数量分配内存并 squashfs_read_table，失败释放并返回错误。
 // 名称：squashfs_read_fragment_index_table
 // 地址：0xc04d3854
 // 组件：Linux

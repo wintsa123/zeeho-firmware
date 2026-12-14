@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvrcpUtilFreeConfigReq、CsrBtAvrcpUtilGo2Idle 的调用。
+// 功能：实现 CsrBtAvrcpCmSdsUnregisterCfmHandler：清理、释放相关资源或注销对象；调用 CsrBtAvrcpUtilFreeConfigReq、CsrBtAvrcpUtilGo2Idle、CsrBtAvrcpConfigCfmSend、CsrBtAvrcpSdpRegisterSR、__stack_chk_fail，操作全局量 LAB_0016b744、LAB_0016b6ec，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpCmSdsUnregisterCfmHandler
 // 地址：0x16b6a4
 // 组件：libGbtsTask.so

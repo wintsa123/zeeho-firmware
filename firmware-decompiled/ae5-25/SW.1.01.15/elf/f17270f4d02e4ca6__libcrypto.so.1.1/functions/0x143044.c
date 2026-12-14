@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_cleanse 的调用。
+// 功能：实现 SHA1_Final：处理相关业务逻辑；调用 memset、FUN_00141c80、OPENSSL_cleanse，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SHA1_Final
 // 地址：0x143044
 // 组件：libcrypto.so.1.1

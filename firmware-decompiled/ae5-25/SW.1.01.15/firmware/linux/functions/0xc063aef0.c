@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备 link_mode：注册状态检查通过后以 %d 输出 netdev+0x14d 处的 link_mode 字节，否则返回 -EINVAL。
 // 名称：link_mode_show
 // 地址：0xc063aef0
 // 组件：Linux

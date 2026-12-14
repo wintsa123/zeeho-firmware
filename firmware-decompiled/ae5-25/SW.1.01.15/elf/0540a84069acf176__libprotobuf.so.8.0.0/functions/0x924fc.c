@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SkipField、io::CodedInputStream::ReadVarint32Fallback 的调用。
+// 功能：实现 ParseAndMergeField：解析输入并执行相应处理流程；调用 google::protobuf::internal::WireFormat::ParseAndMergeField、SkipField、io::CodedInputStream::ReadVarint32Fallback、io::CodedInputStream::PushLimit、io::CodedInputStream::BytesUntilLimit，操作全局量 LAB_00092554、LAB_00092db6，按多分支…
 // 名称：ParseAndMergeField
 // 地址：0x924fc
 // 组件：libprotobuf.so.8.0.0

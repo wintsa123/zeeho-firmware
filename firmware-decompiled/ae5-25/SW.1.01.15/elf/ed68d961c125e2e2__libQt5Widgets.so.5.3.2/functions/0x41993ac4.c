@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemDelegate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QAbstractItemDelegate::~QAbstractItemDelegate，操作全局量 PTR_LAB_41993808_1_41a31004，返回处理结果。
 // 名称：FUN_41993ac4
 // 地址：0x41993ac4
 // 组件：libQt5Widgets.so.5.3.2

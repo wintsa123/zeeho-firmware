@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、Api_BtPhone::setChannelVolume 的调用。
+// 功能：设置蓝牙电话通话音量：按通道名映射到 "phone"/"media" 字符串并调用 Api_BtPhone::setChannelVolume。
 // 名称：SetCurrentVolume
 // 地址：0x140b54
 // 组件：libdashclustoractivity.so

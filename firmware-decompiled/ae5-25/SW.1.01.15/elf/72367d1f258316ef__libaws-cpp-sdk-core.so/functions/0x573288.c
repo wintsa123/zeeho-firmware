@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：遍历 XML 节点子标签：断言节点未被读取为正文，循环定位下一个 <...>，解析标签和属性并回调处理，未消费正文时跳到闭合标签，限制最大深度
 // 名称：aws_xml_node_traverse
 // 地址：0x573288
 // 组件：libaws-cpp-sdk-core.so

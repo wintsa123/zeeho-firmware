@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 local_c - local_1c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::min<int>、FUN_001aafde，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_001aac4e
 // 地址：0x1aac4e
 // 组件：libalibabacloud-oss-cpp-sdk.so

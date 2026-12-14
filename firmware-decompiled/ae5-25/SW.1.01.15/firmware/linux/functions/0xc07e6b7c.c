@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：注册 /proc/swaps 表项，列出当前启用的交换设备与使用情况。
 // 名称：procswaps_init
 // 地址：0xc07e6b7c
 // 组件：Linux

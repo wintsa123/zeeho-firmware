@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、coprocessor_movefromRt 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 SBORROW4、coprocessor_movefromRt、FUN_41da2044、abort、FUN_41da2f24，操作全局量 LAB_41dd4214、LAB_41dd41b6，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41dd4078
 // 地址：0x41dd4078
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_efuse_one_byte_read 的调用。
+// 功能：实现 phydm_get_set_pa_bias_offset_8812f：查询、读取或获取所需数据；调用 printk、odm_efuse_one_byte_read、odm_set_rf_reg，使用字符串 "%s%sRTW: [RF] ======>%s "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_get_set_pa_bias_offset_8812f
 // 地址：0xf9116
 // 组件：8733bs.ko

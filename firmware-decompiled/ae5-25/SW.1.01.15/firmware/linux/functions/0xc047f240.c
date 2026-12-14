@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cap_vm_enough_memory、__vm_enough_memory 的调用。
+// 功能：向 mm 插入 VMA：按地址在 mm_rb 检查是否与已有 VMA 重叠，检查 __vm_enough_memory/RLIMIT，设置 vm_prev/vm_next 并调用 vma_link，返回错误或 0。
 // 名称：insert_vm_struct
 // 地址：0xc047f240
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000d5958、FUN_000d651e、FUN_00020a34、FUN_000cf4ec、FUN_000b3e40，使用字符串 "Failed to get scan results - try scanning aga…"，并访问全局量 UNK_000d673b，根据条件分支处理。
 // 名称：FUN_000d1ea4
 // 地址：0xd1ea4
 // 组件：wpa_supplicant

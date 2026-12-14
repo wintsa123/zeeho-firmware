@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000c923c、FUN_00020a34、strcmp、FUN_000204c8、FUN_00024f92，使用字符串 "Do not parallelize radio work with %s"，并访问全局量 LAB_000caa44，根据条件分支处理。
 // 名称：FUN_000ca954
 // 地址：0xca954
 // 组件：wpa_supplicant

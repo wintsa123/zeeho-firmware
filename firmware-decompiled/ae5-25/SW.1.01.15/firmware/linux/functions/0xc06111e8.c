@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 binder_inc_ref_part_0、printk 的调用。
+// 功能：按强/弱引用类型增加 binder_ref 计数：维护 node 引用计数与链表，处理上下文管理器节点的特殊引用，计数非法时返回 -EINVAL。
 // 名称：binder_inc_ref
 // 地址：0xc06111e8
 // 组件：Linux

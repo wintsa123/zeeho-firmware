@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtl8733b_get_rx_desc_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 printk、rtl8733b_get_rx_desc_size、length、RXDESC_SIZE、rtw_sctx_done，使用字符串 "%s%sRTW: %s: c2h buffer is NULL!! "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000ad408
 // 地址：0xad408
 // 组件：8733bs.ko

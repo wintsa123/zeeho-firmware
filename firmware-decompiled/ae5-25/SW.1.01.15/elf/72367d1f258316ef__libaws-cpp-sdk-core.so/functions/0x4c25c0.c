@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：预共享密钥（PSK）管理：校验会话票据有效期字段是否合法；先检查 param_1 是否为空；主要调用 __aeabi_uldivmod；返回计算结果或状态码。
 // 名称：FUN_004c25c0
 // 地址：0x4c25c0
 // 组件：libaws-cpp-sdk-core.so

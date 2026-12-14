@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d16bb0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d16bb0、FUN_ram_02e393a2、FUN_ram_02e6869e，使用字符串 "set region:0x%x, force transparency:%d "，读写参数对象字段，返回处理结果。
 // 名称：FUN_ram_02d18aae
 // 地址：0x2d18aae
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：判断连接是否满足给定密码套件偏好：先调用 FUN_004d3bd0 取得偏好对象，比较连接协商版本与偏好最低版本，再遍历 IANA 套件号数组与当前套件做 memcmp，匹配返回 1，否则返回 0。
 // 名称：s2n_connection_is_valid_for_cipher_preferences
 // 地址：0x4d51d0
 // 组件：libaws-cpp-sdk-core.so

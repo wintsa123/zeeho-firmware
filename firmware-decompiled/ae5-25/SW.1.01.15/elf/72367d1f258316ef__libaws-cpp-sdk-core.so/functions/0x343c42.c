@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_M_erase 的调用。
+// 功能：_Rb_tree<string, DirectoryEntry>::_M_erase：后序遍历左右子树，递归擦除后用 _M_drop_node 释放每个节点，用于清空整棵树。
 // 名称：_M_erase
 // 地址：0x343c42
 // 组件：libaws-cpp-sdk-core.so

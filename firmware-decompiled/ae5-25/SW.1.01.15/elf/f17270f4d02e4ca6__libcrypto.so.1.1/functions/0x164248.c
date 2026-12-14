@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_zalloc、ERR_put_error、OPENSSL_sk_new_null、OPENSSL_sk_push、OBJ_obj2nid，使用字符串 "crypto/x509v3/pcy_node.c"，并访问全局量 LAB_00164290，根据条件分支处理。
 // 名称：FUN_00164248
 // 地址：0x164248
 // 组件：libcrypto.so.1.1

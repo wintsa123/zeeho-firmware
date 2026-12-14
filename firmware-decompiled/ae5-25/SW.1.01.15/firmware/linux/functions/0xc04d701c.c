@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fat__get_entry 的调用。
+// 功能：读取 FAT 目录项的通用实现：循环读取目录块，解析长文件名与短项，构造名称并 filldir，按需 fat_iget 构造 inode，处理 EOF 与目录尾部分页。
 // 名称：__fat_readdir
 // 地址：0xc04d701c
 // 组件：Linux

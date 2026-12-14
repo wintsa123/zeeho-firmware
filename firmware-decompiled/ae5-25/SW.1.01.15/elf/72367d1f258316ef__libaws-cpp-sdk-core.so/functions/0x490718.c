@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：返回异步私钥动作表：签名类型取 sign 回调表，解密类型取 decrypt 回调表
 // 名称：FUN_00490718
 // 地址：0x490718
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：大页 NAND 的 ECC 布局回调：仅支持首个区段，把 ECC 校验字节区放在 OOB 末尾，长度取 ecc.total。
 // 名称：nand_ooblayout_ecc_lp
 // 地址：0xc05ad174
 // 组件：Linux

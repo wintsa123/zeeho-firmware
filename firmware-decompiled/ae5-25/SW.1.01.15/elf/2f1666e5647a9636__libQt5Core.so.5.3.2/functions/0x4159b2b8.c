@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QEvent::QEvent、QCoreApplication::postEvent 的调用。
+// 功能：实现 deref：处理相关业务逻辑；调用 QCoreApplicationPrivate::deref、FUN_414d552c、operator_new、QEvent::QEvent、QCoreApplication::postEvent，操作全局量 DAT_4178d0f8，根据条件分支处理，读写参数对象字段。
 // 名称：deref
 // 地址：0x4159b2b8
 // 组件：libQt5Core.so.5.3.2

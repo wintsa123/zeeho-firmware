@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_efuse_one_byte_read、printk 的调用。
+// 功能：实现 phydm_get_set_lna_offset_8197g：查询、读取或获取所需数据；调用 odm_efuse_one_byte_read、printk、odm_get_bb_reg、odm_set_rf_reg，使用字符串 "%s%sRTW: [RF] [kfree] 8197g lna trim no pg "，根据条件分支处理，包含循环遍历。
 // 名称：phydm_get_set_lna_offset_8197g
 // 地址：0xf4552
 // 组件：8821cs.ko

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 111 · 未确认 38 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 111 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/spsdk/bin/tjbench`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x11e8c](functions/0x11e8c.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11ebc](functions/0x11ebc.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11ee0](functions/0x11ee0.c) 直接返回，伪代码中未见其他操作。
+- [0x11460](functions/0x11460.c) 内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 tjGetScalingFactors、strrchr、strcasecmp、putchar、strtol，使用字符串 ".bmp"，并访问全局量 DAT\_0002a2ac，按多分支选择处理路径。
+- [0x12060](functions/0x12060.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 log10、ABS、ceil、snprintf，使用字符串 "%%.0f"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 
-[0x11120](functions/0x11120.c) → [0x11ebc](functions/0x11ebc.c) · [0x11460](functions/0x11460.c) → [0x14ab0](functions/0x14ab0.c) · [0x11460](functions/0x11460.c) → [0x150dc](functions/0x150dc.c) · [0x11460](functions/0x11460.c) → [0x129b8](functions/0x129b8.c) · [0x11460](functions/0x11460.c) → [0x133b0](functions/0x133b0.c)
+[0x11460](functions/0x11460.c) → [0x14ab0](functions/0x14ab0.c) · [0x11460](functions/0x11460.c) → [0x150dc](functions/0x150dc.c) · [0x11460](functions/0x11460.c) → [0x129b8](functions/0x129b8.c) · [0x11460](functions/0x11460.c) → [0x133b0](functions/0x133b0.c) · [0x11460](functions/0x11460.c) → [0x13fec](functions/0x13fec.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、disableIRQinterrupts 的调用。
+// 功能：安装 IRQ handler 的核心实现：分配或复用 action、检查共享冲突、配置触发方式与芯片、创建线程、启动 IRQ 并注册 proc
 // 名称：__setup_irq
 // 地址：0xc043faa8
 // 组件：Linux

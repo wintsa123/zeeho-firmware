@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_data、size 的调用。
+// 功能：判断待拷贝字符指针是否落在当前字符串缓冲之外：用于 basic_string 赋值/替换时检测源与目标是否重叠。
 // 名称：_M_disjunct
 // 地址：0x3eb896
 // 组件：libaws-cpp-sdk-core.so

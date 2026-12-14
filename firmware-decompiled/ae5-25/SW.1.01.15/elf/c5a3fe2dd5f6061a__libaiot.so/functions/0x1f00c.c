@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_2 + 0x24 处的函数指针间接调用。
+// 功能：实现 mbedtls_pk_setup：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffc180、0xffffc080，返回处理结果。
 // 名称：mbedtls_pk_setup
 // 地址：0x1f00c
 // 组件：libaiot.so

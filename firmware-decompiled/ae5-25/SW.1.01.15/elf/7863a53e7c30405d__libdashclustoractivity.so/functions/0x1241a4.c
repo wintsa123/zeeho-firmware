@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QMessageLogger::debug 的调用。
+// 功能：CallInfo::RightOperator：若当前选中行号小于模型行数，先输出调试日志，再通过模型 data(role 0x104) 取该行号码字符串；非空时转换 UTF-8 为 std::string 并调用 CallPhone(this,this+0xb4,号码) 拨号。
 // 名称：RightOperator
 // 地址：0x1241a4
 // 组件：libdashclustoractivity.so

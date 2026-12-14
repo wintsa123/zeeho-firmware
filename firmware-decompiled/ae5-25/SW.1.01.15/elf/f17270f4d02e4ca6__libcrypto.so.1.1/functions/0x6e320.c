@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_new、BIO_gets 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_sk_new、BIO_gets、FUN_000a5114、strlen、CARRY4，操作全局量 DAT_0006df41、LAB_0006e34a，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_0006e320
 // 地址：0x6e320
 // 组件：libcrypto.so.1.1

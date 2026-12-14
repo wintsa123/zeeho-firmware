@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、irq_set_chained_handler_and_data 的调用。
+// 功能：安装 GIC 级联中断处理：参数校验不为 0 时触发软件异常，否则调用 irq_set_chained_handler_and_data 把级联 IRQ 绑定到 GIC 级联处理回调并传入芯片数据。
 // 名称：gic_cascade_irq
 // 地址：0xc07e9dc0
 // 组件：Linux

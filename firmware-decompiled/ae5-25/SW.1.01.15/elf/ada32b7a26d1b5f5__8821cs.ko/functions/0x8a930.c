@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dump_sdio_card_info 的调用。
+// 功能：实现 proc_get_sdio_card_info：查询、读取或获取所需数据；调用 dump_sdio_card_info，读写参数对象字段。
 // 名称：proc_get_sdio_card_info
 // 地址：0x8a930
 // 组件：8821cs.ko

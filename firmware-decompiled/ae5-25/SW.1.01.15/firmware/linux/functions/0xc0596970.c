@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、read_dev_sector 的调用。
+// 功能：读取块设备首扇区中的 BIOS 分区表，复制 4 个分区表项到分配缓冲。
 // 名称：scsi_bios_ptable
 // 地址：0xc0596970
 // 组件：Linux

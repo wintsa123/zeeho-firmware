@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_set_down_load、OPENSSL_LH_doall_arg 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 OPENSSL_LH_set_down_load、OPENSSL_LH_doall_arg、OPENSSL_LH_doall、OPENSSL_LH_free，操作全局量 LAB_000a0db8_1、LAB_000a0dc8_1，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a0f6c
 // 地址：0xa0f6c
 // 组件：libcrypto.so.1.1

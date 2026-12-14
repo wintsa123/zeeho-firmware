@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、crypto_has_ahash 的调用。
+// 功能：探测内核可用 xfrm 算法：遍历算法表用 crypto_has_ahash/crypto_has_alg 标记支持状态。
 // 名称：xfrm_probe_algs
 // 地址：0xc06918dc
 // 组件：Linux

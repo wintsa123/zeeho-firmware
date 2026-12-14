@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 26 · 未确认 3 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 26 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/bin/dfbinfo`
 
@@ -17,8 +17,8 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x108e0](functions/0x108e0.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x108d0](functions/0x108d0.c) 直接返回，伪代码中未见其他操作。
-- [0x1098c](functions/0x1098c.c) 直接返回，伪代码中未见其他操作。
+- [0x10928](functions/0x10928.c) 实现 \_\_gmon\_start\_\_：初始化全局对象并登记析构回调；调用 \_\_monstartup、Input、\_\_cxa\_atexit，使用字符串 "Input (%02x) %-30s"，并访问全局量 DAT\_0002306c，根据条件分支处理。
+- [0x10968](functions/0x10968.c) 内部函数：初始化全局对象并登记析构回调；调用 block、\_\_monstartup、Input、\_\_cxa\_atexit，使用字符串 "Input (%02x) %-30s"，并访问全局量 DAT\_0002306c，根据条件分支处理。
 
 ## 调用线索
 

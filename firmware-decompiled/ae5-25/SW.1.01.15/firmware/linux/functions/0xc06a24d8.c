@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addrconf_ifdown、ipv6_add_dev 的调用。
+// 功能：网络设备事件处理：响应注册、注销、UP、DOWN、MTU 改变、地址变更等事件，创建或清理 inet6_dev、地址、路由、组播与 sysctl 配置。
 // 名称：addrconf_notify
 // 地址：0xc06a24d8
 // 组件：Linux

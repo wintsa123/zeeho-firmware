@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4202d0dc、FUN_4201f4a8、FUN_4201f390、FUN_4202c04c、FUN_4201f40c，使用字符串 "You can\'t recurse into an empty array or off…"，并访问全局量 DAT_42048e38，按多分支选择处理路径。
 // 名称：FUN_4201f80c
 // 地址：0x4201f80c
 // 组件：libdbus-1.so.3.8.12

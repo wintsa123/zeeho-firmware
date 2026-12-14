@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__kmalloc 的调用。
+// 功能：实现 wiphy_new_nm：初始化、分配或创建对象并建立所需关联；调用 warn_slowpath_null、__kmalloc、HintPreloadData、ExclusiveAccess、hasExclusiveAccess，使用字符串 "net/wireless/core.c"，并访问全局量 LAB_000102aa，根据条件分支处理。
 // 名称：wiphy_new_nm
 // 地址：0x10140
 // 组件：cfg80211.ko

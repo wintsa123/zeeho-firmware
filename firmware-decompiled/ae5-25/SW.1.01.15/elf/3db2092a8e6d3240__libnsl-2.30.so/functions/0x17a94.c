@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort、nis_lookup 的调用。
+// 功能：实现 nis_ping：中止执行流程或报告断言失败；调用 abort、nis_lookup、FUN_00015ff4、nis_freeresult，使用字符串 "zotypes"，并访问全局量 LAB_00017b06，根据条件分支处理。
 // 名称：nis_ping
 // 地址：0x17a94
 // 组件：libnsl-2.30.so

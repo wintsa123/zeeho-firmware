@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_memory_set 的调用。
+// 功能：实现 phydm_reset_rx_rate_distribution：清理、释放相关资源或注销对象；调用 odm_memory_set，读写参数对象字段。
 // 名称：phydm_reset_rx_rate_distribution
 // 地址：0xc7b80
 // 组件：8733bs.ko

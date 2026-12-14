@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001e480、FUN_0001e5ee。
+// 功能：实现 thunk_FUN_0001e9f0：处理相关业务逻辑；调用 FUN_0001e480、FUN_0001e5ee，使用字符串 "wpa_bss_flush"，根据条件分支处理，包含循环遍历。
 // 名称：thunk_FUN_0001e9f0
 // 地址：0x1ea38
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_initialize、sqlite3_mutex_enter 的调用。
+// 功能：实现 sqlite3_reset_auto_extension：清理、释放相关资源或注销对象；调用 sqlite3_initialize、sqlite3_mutex_enter、sqlite3_free、sqlite3_mutex_leave，操作全局量 DAT_000992fc、DAT_00099348，根据条件分支处理。
 // 名称：sqlite3_reset_auto_extension
 // 地址：0x7c98c
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_malloc、printk 的调用。
+// 功能：实现 efuse_bt_GetCurrentSize：检查条件或比较数据并返回判断结果；调用 dbg_rtw_malloc、printk、hal_ReadEFuse_BT_logic_map、dbg_rtw_mfree，使用字符串 "efuse_bt_GetCurrentSize"，根据条件分支处理，读写参数对象字段。
 // 名称：efuse_bt_GetCurrentSize
 // 地址：0x63028
 // 组件：8821cs.ko

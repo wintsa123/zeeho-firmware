@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：生成全局 acquire 序号：原子递增计数器并跳过 0。
 // 名称：xfrm_get_acqseq
 // 地址：0xc068e320
 // 组件：Linux

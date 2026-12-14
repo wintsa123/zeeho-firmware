@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、get_my_bssid 的调用。
+// 功能：实现 OnAuthClient：处理相关业务逻辑；调用 printk、get_my_bssid、rtw_cached_pmkid、rtw_cfg80211_rx_mframe、_rtw_memcmp，使用字符串 "%s%sRTW: %s "，根据条件分支处理，读写参数对象字段。
 // 名称：OnAuthClient
 // 地址：0x36132
 // 组件：8821cs.ko

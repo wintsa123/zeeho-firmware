@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memblock_alloc_base、panic 的调用。
+// 功能：在限定物理地址下分配 memblock 基础内存：调用 __memblock_alloc_base，失败时 panic 并输出请求大小与地址上限。
 // 名称：memblock_alloc_base
 // 地址：0xc07e67c6
 // 组件：Linux

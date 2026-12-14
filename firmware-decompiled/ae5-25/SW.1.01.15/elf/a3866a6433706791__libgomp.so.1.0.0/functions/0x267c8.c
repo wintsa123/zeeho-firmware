@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 omp_unset_lock_：执行同步、等待或加解锁操作；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_00025a80，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：omp_unset_lock_
 // 地址：0x267c8
 // 组件：libgomp.so.1.0.0

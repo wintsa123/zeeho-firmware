@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __module_address 的调用。
+// 功能：先由 __module_address 找到所属模块，再校验地址位于模块 core 或 init 可执行文本区间内，命中返回模块指针。
 // 名称：__module_text_address
 // 地址：0xc0452f14
 // 组件：Linux

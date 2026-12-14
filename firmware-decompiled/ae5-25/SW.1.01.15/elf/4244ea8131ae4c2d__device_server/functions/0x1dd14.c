@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare、std::_Rb_tree_increment 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 std::__cxx11::string::compare、FUN_0001be9c、FUN_0001d74c、std::_Rb_tree_increment、memcmp，使用字符串 "[UEventPublisher]have no sub system"，并访问全局量 LAB_0001e058，根据条件分支处理。
 // 名称：FUN_0001dd14
 // 地址：0x1dd14
 // 组件：device_server

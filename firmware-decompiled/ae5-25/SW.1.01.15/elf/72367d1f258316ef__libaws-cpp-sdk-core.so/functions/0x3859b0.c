@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty 的调用。
+// 功能：GetAuthSchemePriority 按鉴权方案名返回优先级数值：空名/NullSigner/未知名返回 0，SignatureV4 返回 1，AsymmetricSignatureV4 与 Bearer 返回 2，S3ExpressSigner 返回 3，供端点认证方案排序选择。
 // 名称：GetAuthSchemePriority
 // 地址：0x3859b0
 // 组件：libaws-cpp-sdk-core.so

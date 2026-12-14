@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：按名称查找已注册的 I/O 调度器：遍历全局 elevator 链表，用 strcmp 比较类型名，找到后返回 elevator_type 指针，否则返回空。
 // 名称：elevator_find
 // 地址：0xc0518c3c
 // 组件：Linux

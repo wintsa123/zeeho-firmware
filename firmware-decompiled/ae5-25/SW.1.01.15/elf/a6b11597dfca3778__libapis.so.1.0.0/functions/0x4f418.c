@@ -1,4 +1,4 @@
-// 功能：功能未能确认；apis wallpaperEndMessage 中可见启动定时器。
+// 功能：处理壁纸结束请求：按 this[0x129] 完成标志回包；完整时计算壁纸包 MD5 与 this+0x108 比较，成功则删除旧目录、解压、发出使用壁纸信号并删除 zip，随后发送壁纸校验消息并启动应答定时器。
 // 名称：wallpaperEndMessage
 // 地址：0x4f418
 // 组件：libapis.so.1.0.0

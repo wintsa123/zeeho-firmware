@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_unregister_alg、printk 的调用。
+// 功能：倒序注销 shash 算法数组（每项 0x180 字节，算法位于 +0x80），注销失败时 printk 输出错误。
 // 名称：crypto_unregister_shashes
 // 地址：0xc050934c
 // 组件：Linux

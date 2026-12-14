@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlOutputBufferWriteString 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0006dee8、xmlOutputBufferWriteString，使用字符串 "writing namespaces"，并访问全局量 DAT_000b3034，根据条件分支处理。
 // 名称：FUN_0006e2b4
 // 地址：0x6e2b4
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：计算 skb 流哈希：调用 __skb_flow_dissect 得到 flow_keys，首次初始化全局 siphash 密钥后计算哈希，写入 skb->hash 并标记 l4_hash 状态。
 // 名称：__skb_get_hash
 // 地址：0xc062311c
 // 组件：Linux

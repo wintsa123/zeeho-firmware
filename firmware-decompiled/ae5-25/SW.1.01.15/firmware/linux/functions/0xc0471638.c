@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_time、inc_nlink 的调用。
+// 功能：创建硬链接：检查 seals 与目录限制，更新目标 inode 连接数和父目录时间。
 // 名称：shmem_link
 // 地址：0xc0471638
 // 组件：Linux

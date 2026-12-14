@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 aacEncoder_SetParam：设置、写入或发送数据；调用 FUN_0003bad8，操作全局量 LAB_0002fb76、LAB_0002fe3c，按多分支选择处理路径，读写参数对象字段。
 // 名称：aacEncoder_SetParam
 // 地址：0x2fa68
 // 组件：libfdk-aac.so.2.0.1

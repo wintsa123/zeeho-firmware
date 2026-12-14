@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_destroy、warn_slowpath_null 的调用。
+// 功能：关闭网络设备调度器：遍历各发送队列销毁 qdisc_sleeping 并替换为 noop，销毁设备根 qdisc 并置 noop，检测看门狗定时器是否仍挂起并打印告警。
 // 名称：dev_shutdown
 // 地址：0xc063e1e8
 // 组件：Linux

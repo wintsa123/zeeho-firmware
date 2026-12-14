@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unload_nls、kfree 的调用。
+// 功能：延迟释放 FAT inode 信息：调用 unload_nls 释放磁盘和 IO 字符集，再 kfree。
 // 名称：delayed_free
 // 地址：0xc04d9e24
 // 组件：Linux

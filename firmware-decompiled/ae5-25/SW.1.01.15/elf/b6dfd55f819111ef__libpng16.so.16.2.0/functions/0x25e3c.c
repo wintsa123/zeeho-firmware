@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 png_warning、FUN_0002580a，使用字符串 "Invalid sBIT depth specified"，并访问全局量 LAB_00025e50，根据条件分支处理。
 // 名称：FUN_00025e3c
 // 地址：0x25e3c
 // 组件：libpng16.so.16.2.0

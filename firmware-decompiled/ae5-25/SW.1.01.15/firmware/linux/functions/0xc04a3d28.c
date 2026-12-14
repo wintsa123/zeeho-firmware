@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、inode_newsize_ok_part_0 的调用。
+// 功能：检查 inode 新大小是否合法：包装 inode_newsize_ok_part_0，比较 offset+length 与 sb->s_maxbytes 及进程文件大小限制。
 // 名称：inode_newsize_ok
 // 地址：0xc04a3d28
 // 组件：Linux

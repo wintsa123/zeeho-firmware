@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_attr_init、pthread_attr_setstacksize 的调用。
+// 功能：启动线程：解析选项中的分离/joinable 属性、栈大小（大于 0x4000 时设置）、CPU 亲和性并调用 pthread_attr_setaffinity_np；分配并填充 0x34 字节线程包装（分配器、入口、参数、名称字符串、亲和标记），必要时递增未加入计数并调用 pthread_create；成功后按模式设置状态或分离，失败则记录日志、回滚计数、释放包装，亲和设置失败时回退为不绑定 CPU 重试，最后销毁属性并映射 pthread 错误码。
 // 名称：aws_thread_launch
 // 地址：0x56d23e
 // 组件：libaws-cpp-sdk-core.so

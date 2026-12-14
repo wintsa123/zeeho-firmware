@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：EasyConnectModule::Activate_EasyConnct：记录入口日志；mImpl（this+8）为空时打印 mImpl is NULL 警告，否则把 bool 参数转发给 EasyConnectModuleImpl::Activate_EasyConnctctrl 启用/停用投屏。
 // 名称：Activate_EasyConnct
 // 地址：0x259c0
 // 组件：libeasyconnectmodule.so

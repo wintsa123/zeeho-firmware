@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、memcpy 的调用。
+// 功能：QList<SetupDisplayData*> 写时复制扩容：detach 后以 memcpy 搬移前后两段指针，旧数据归零时释放。
 // 名称：detach_helper_grow
 // 地址：0x83408
 // 组件：libsetupviews.so.1.0.0

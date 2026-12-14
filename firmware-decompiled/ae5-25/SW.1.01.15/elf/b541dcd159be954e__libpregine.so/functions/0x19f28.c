@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、__android_log_print 的调用。
+// 功能：实现 PE_TS_SetDualDSPOpenCondition：初始化、分配或创建对象并建立所需关联；调用 IPC_FunctionCall、__android_log_print，使用字符串 "FilePlayerIPC"，根据条件分支处理。
 // 名称：PE_TS_SetDualDSPOpenCondition
 // 地址：0x19f28
 // 组件：libpregine.so

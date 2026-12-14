@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_read_trylock、_cond_resched 的调用。
+// 功能：shrinker 回收核心：遍历 shrinker 链表，按下压量计算扫描对象数并调用 shrink_slab 回调，带 trylock 重试。
 // 名称：shrink_slab.part.0
 // 地址：0xc046d790
 // 组件：Linux

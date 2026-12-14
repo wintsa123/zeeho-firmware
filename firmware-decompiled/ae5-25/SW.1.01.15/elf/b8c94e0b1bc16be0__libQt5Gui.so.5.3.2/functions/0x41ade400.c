@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBasicDrag 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QBasicDrag::~QBasicDrag，操作全局量 PTR_FUN_41ade400_1_41bf0fb4、PTR_metaObject_41bf0fe8，读写参数对象字段，返回处理结果。
 // 名称：FUN_41ade400
 // 地址：0x41ade400
 // 组件：libQt5Gui.so.5.3.2

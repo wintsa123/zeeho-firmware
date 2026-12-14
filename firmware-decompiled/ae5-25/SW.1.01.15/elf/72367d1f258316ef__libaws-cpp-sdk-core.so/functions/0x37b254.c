@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、strlen 的调用。
+// 功能：Client 的 FilterUserAgentToken 实现：过滤 User-Agent 令牌，仅保留允许的字母、数字和指定标点，替换其他字符以避免头部注入。
 // 名称：FilterUserAgentToken[abi:cxx11]
 // 地址：0x37b254
 // 组件：libaws-cpp-sdk-core.so

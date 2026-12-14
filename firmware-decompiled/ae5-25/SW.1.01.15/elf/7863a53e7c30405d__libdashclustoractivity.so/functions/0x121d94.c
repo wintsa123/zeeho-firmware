@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid、QVariant::QVariant 的调用。
+// 功能：PhoneBookListModel::data：索引有效且行号未越界时按角色返回数据——0x101 从电话类型列表（+0x14）取 int（越界默认 1），0x102/0x103/0x104 分别从 +0x10/+8/+0xc 的 QString 列表取值，0x105/0x107 取对象布尔标志 +0x24/+0x25，0x106 从 +0x1c 列表取字节布尔；其他角色或越界返回无效 QVariant。
 // 名称：data
 // 地址：0x121d94
 // 组件：libdashclustoractivity.so

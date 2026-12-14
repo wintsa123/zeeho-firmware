@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：基于 URI、HttpMethod 和响应体工厂创建 StandardHttpRequest，封装为共享指针返回
 // 名称：CreateHttpRequest
 // 地址：0x31efa0
 // 组件：libaws-cpp-sdk-core.so

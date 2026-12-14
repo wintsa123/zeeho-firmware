@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、havege_tune 的调用。
+// 功能：实现 havege_create：初始化、分配或创建对象并建立所需关联；调用 calloc、havege_tune、strtol、havege_test、malloc，使用字符串 "generic"，并访问全局量 LAB_00011110_1，按多分支选择处理路径。
 // 名称：havege_create
 // 地址：0x1143c
 // 组件：libhavege.so.1.1.0

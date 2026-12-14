@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的写入路径（nand_write_oob），调用 nand_get_device、nand_do_write_oob、nand_do_write_ops。
+// 功能：写 OOB 用户接口：获取 NAND 设备，根据 oob 操作类型调用 nand_do_write_oob 或 nand_do_write_ops，最后释放设备。
 // 名称：nand_write_oob
 // 地址：0xc05af540
 // 组件：Linux

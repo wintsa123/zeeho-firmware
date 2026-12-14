@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar3 + 0x40 处的函数指针间接调用。
+// 功能：实现 controlTypes：处理相关业务逻辑；调用 QLayout::controlTypes，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：controlTypes
 // 地址：0x4187d0b4
 // 组件：libQt5Widgets.so.5.3.2

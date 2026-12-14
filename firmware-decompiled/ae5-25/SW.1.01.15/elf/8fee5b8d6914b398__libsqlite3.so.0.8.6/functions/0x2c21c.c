@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0x204。
+// 功能：实现 sqlite3_result_error_code：输出日志或调试信息；调用 FUN_00021a14、FUN_0002bce4，使用字符串 "abort due to ROLLBACK"，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_result_error_code
 // 地址：0x2c21c
 // 组件：libsqlite3.so.0.8.6

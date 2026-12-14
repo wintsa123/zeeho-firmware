@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注册路径（clk_register），调用 kmem_cache_alloc、kstrdup_const、__kmalloc。
+// 功能：注册时钟核心：从 slab 分配 clk_core，kstrdup_const 复制名称，初始化 hw/ops/flags/parent，挂入 core 链表并注册 debugfs 节点
 // 名称：clk_register
 // 地址：0xc054ec9c
 // 组件：Linux

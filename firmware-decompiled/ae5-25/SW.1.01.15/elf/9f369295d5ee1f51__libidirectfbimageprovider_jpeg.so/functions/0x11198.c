@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、dfb_surface_lock_buffer 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 SBORROW4、dfb_surface_lock_buffer、dfb_scale_linear_32、dfb_surface_unlock_buffer、direct_free，使用字符串 "ImageProvider/JPEG: Error during decoding! "，并访问全局量 DAT_00010f9d，根据条件分支处理。
 // 名称：FUN_00011198
 // 地址：0x11198
 // 组件：libidirectfbimageprovider_jpeg.so

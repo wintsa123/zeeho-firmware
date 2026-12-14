@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_stream_release、aws_http_connection_make_request 的调用。
+// 功能：在代理连接上创建并激活 CONNECT 请求流：填写流回调表（数据回调、状态回调、窗口更新与完成回调），调用 aws_http_connection_make_request，失败销毁上下文，成功激活流
 // 名称：FUN_004493e8
 // 地址：0x4493e8
 // 组件：libaws-cpp-sdk-core.so

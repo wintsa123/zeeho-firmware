@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __is_ios_failure_handler 的调用。
+// 功能：实现 __do_upcast：处理相关业务逻辑；调用 std::__iosfail_type_info::__do_upcast、__is_ios_failure_handler，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：__do_upcast
 // 地址：0x28b4fc
 // 组件：libECSDK.so

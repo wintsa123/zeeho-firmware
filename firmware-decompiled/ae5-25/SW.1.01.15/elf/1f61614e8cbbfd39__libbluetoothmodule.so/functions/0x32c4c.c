@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、IsBtServiceEable 的调用。
+// 功能：通话请求弹窗“取消”：服务未启用时报错；来电状态(0xb4==1)调用 btPhoneRejectCall(this) 拒接。
 // 名称：ShowCallRequestInfo_nobtnClicked
 // 地址：0x32c4c
 // 组件：libbluetoothmodule.so

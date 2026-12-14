@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、QList 的调用。
+// 功能：ZeehoSet::RightOperator：取当前行配置项与其中的 OperatorWidget，按文本分派——CurrentDataInfo(DAT_0019d76d)、LastDataInfo(DAT_0019d792)、PkwhDataInfo(DAT_0019cc9f) 直接调用控件虚函数 +0xd4；RideDataInfo(DAT_0019df54) 调用 +0xd4 后检查 ConfigWord 位、m_noBoundFlag/m_serviceExpireFlag 及 Menu::GetWidget("RideDataInfo") 页面 +0xd8 标志，通过则置 param_1[6]=2、调用虚函数 +0x114、把当前控件写入 Menu 单例 +0x20 后切换页面；StatusDataInfo 未命中（跳到收尾）并输出各分支调试日志。
 // 名称：RightOperator
 // 地址：0x1261d0
 // 组件：libdashclustoractivity.so

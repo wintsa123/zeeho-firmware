@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的释放路径（blk_mq_free_tag_set），调用 blk_mq_free_rq_map。
+// 功能：释放整个 tag 集合：遍历各硬件队列的 tags 调用 blk_mq_free_rq_map，并释放 tags 数组及 tag_set 附加结构。
 // 名称：blk_mq_free_tag_set
 // 地址：0xc0520ce4
 // 组件：Linux

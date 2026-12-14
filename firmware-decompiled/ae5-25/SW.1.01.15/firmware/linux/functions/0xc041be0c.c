@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 _DAT_9c150098 与掩码 1 按位与的结果是否为零。
+// 功能：查询 MIPIDSI PHY 模拟域模式：检查 f0800018 与 9c15003c 的使能位后，按 9c150098 bit0 返回 8 或 12。
 // 名称：psu_display_analog_mipidsi_phy_mode
 // 地址：0xc041be0c
 // 组件：Linux

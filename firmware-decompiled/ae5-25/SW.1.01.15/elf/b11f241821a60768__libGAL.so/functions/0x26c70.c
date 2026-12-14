@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_GetTLS、gcoHAL_QuerySeparated2D 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gcoOS_GetTLS、gcoHAL_QuerySeparated2D、FUN_0001f6e0、FUN_0002700c、FUN_00029c94，操作全局量 DAT_00055540、LAB_00026d18，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00026c70
 // 地址：0x26c70
 // 组件：libGAL.so

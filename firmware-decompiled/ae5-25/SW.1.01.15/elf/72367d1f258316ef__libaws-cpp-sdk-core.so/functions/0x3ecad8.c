@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StlAllocator、_S_max_size 的调用。
+// 功能：检查 vector<unsigned char> 初始化长度：若 n 超过当前分配器的 max_size 则抛 length_error，否则返回 n。
 // 名称：_S_check_init_len
 // 地址：0x3ecad8
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41dc3bdc。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_41dc3bdc，使用字符串 "replaced_arena->attached_threads > 0"。
 // 名称：FUN_41dc4188
 // 地址：0x41dc4188
 // 组件：libc-2.30.so

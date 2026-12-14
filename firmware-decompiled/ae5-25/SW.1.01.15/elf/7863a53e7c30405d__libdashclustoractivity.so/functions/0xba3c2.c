@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：QList<QString> 节点析构函数：逆序对节点数组每个元素调用 QString::~QString，最后 QListData::dispose 释放 QList 数据块。
 // 名称：FUN_000ba3c2
 // 地址：0xba3c2
 // 组件：libdashclustoractivity.so

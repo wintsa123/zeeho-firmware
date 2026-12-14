@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、get_work_pool 的调用。
+// 功能：查询工作项忙闲状态：关中断读取 work 的 pool 和 pending 标志，区分 pending 与正在执行，返回 WORK_BUSY_* 位组合。
 // 名称：work_busy
 // 地址：0xc042a704
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 __aeabi_uidiv、FUN_00033bcc、FUN_000ed6e4、Count、FUN_00034ee0，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 LAB_00034084，根据条件分支处理。
 // 名称：FUN_00034070
 // 地址：0x34070
 // 组件：libasan.so.5.0.0

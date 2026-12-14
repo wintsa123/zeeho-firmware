@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_get_reply_serial、dbus_message_get_destination 的调用。
+// 功能：实现 dbus_connection_dispatch：解析输入并执行相应处理流程；调用 FUN_4202c04c、FUN_42029b3c、FUN_42019408、FUN_4201a944、FUN_420197b4，使用字符串 "dbus_connection_dispatch"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_connection_dispatch
 // 地址：0x4201bc40
 // 组件：libdbus-1.so.3.8.12

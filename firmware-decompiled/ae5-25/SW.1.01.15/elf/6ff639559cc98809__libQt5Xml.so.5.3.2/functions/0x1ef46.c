@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lastChild、isNull 的调用。
+// 功能：实现 lastChildElement：处理相关业务逻辑；调用 QDomNode::lastChildElement、lastChild、isNull、QDomNode、QDomElement::QDomElement，操作全局量 LAB_0001ef9a，根据条件分支处理，包含循环遍历。
 // 名称：lastChildElement
 // 地址：0x1ef46
 // 组件：libQt5Xml.so.5.3.2

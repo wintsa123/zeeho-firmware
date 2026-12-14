@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 keyBindingsForAction：处理相关业务逻辑；调用 QAccessibleWidget::keyBindingsForAction，返回处理结果。
 // 名称：keyBindingsForAction
 // 地址：0x4192293a
 // 组件：libQt5Widgets.so.5.3.2

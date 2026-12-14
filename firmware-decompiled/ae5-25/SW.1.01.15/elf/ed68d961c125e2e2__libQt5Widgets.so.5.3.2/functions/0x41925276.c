@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QScroller::scroller、QScroller::state 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QScroller::scroller、QScroller::state、QAbstractItemView::selectionModel、QItemSelectionModel::selection、FUN_4192972e，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41925276
 // 地址：0x41925276
 // 组件：libQt5Widgets.so.5.3.2

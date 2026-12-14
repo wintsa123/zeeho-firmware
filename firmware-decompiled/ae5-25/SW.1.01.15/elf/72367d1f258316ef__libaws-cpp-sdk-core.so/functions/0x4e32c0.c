@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004e2fbe、FUN_004fbab4。
+// 功能：调用 FUN_004e2fbe 处理 param_1，并把返回值经 FUN_004fbab4 转换为结果后返回。
 // 名称：FUN_004e32c0
 // 地址：0x4e32c0
 // 组件：libaws-cpp-sdk-core.so

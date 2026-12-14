@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_seq_stop_active 的调用。
+// 功能：kernfs seq_file 的 next 回调：取 of 对应 kn 的 kernfs_ops->seq_next；若未提供 next，则按默认单元素 seq 语义递增 *pos 并返回 NULL；否则调用 ops->seq_next(seq, v, pos)，若返回 -0x13 则调用 kernfs_seq_stop_active 并原样返回该错误码。
 // 名称：kernfs_seq_next
 // 地址：0xc04ce218
 // 组件：Linux

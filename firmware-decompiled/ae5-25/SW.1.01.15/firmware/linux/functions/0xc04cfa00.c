@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、simple_read_from_buffer 的调用。
+// 功能：读取 configfs 二进制属性文件：mutex 保护，首次通过 size/get 回调确定长度并 vmalloc 读取内容，之后 simple_read_from_buffer 返回；处理读写模式冲突与 -E2BIG/ENOMEM 错误。
 // 名称：configfs_read_bin_file
 // 地址：0xc04cfa00
 // 组件：Linux

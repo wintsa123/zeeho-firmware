@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched、kmem_freepages 的调用。
+// 功能：销毁单个 slab：释放其页（带 RCU 标志时 call_rcu_sched 延迟归还），若缓存带附加数据结构则归还构造对象
 // 名称：slab_destroy
 // 地址：0xc048b138
 // 组件：Linux

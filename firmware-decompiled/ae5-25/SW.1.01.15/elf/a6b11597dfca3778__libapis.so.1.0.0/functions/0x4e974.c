@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logctrl::tarLog、neb::CJsonObject::CJsonObject 的调用。
+// 功能：处理日志上传请求：调用 logctrl::tarLog 打包日志，打开日志文件取 fileSize，构造 fileName/fileSize JSON 并发送（消息类型 0x80000031）。
 // 名称：logMessage
 // 地址：0x4e974
 // 组件：libapis.so.1.0.0

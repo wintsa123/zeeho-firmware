@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorTranspose 的调用。
+// 功能：初始化 128 点实数 DFT 的旋转因子与数学常量表。
 // 名称：aec_rdft_init
 // 地址：0x81138
 // 组件：libbt-ipc.so

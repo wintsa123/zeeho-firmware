@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Heartbeat_cleanup、RTK_btservice_destroyed 的调用。
+// 功能：实现 userial_vendor_close：清理、释放相关资源或注销对象；调用 Heartbeat_cleanup、RTK_btservice_destroyed、userial_send_close_signal、FUN_00019400、epoll_ctl，使用字符串 "%s unable to unregister fd %d from cpoll set:…"，并访问全局量 DAT_00046f70，根据条件分支处理。
 // 名称：userial_vendor_close
 // 地址：0x19ec4
 // 组件：librtkvnd.so

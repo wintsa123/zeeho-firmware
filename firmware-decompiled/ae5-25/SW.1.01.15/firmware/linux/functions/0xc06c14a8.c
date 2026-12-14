@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、tpacket_get_timestamp 的调用。
+// 功能：TPACKET发送完成回调：取时间戳、置帧状态为发送完成并唤醒等待者，释放sock引用。
 // 名称：tpacket_destruct_skb
 // 地址：0xc06c14a8
 // 组件：Linux

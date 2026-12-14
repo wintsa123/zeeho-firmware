@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b25c2e、FUN_41b25098。
+// 功能：实现 properties：处理相关业务逻辑；调用 QTextFormat::properties、FUN_41b25c2e、FUN_41b25098，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：properties
 // 地址：0x41b23f7e
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AT_INDICATE_AVRC_PLAYBACK_STAT、app_is_profile_enabled 的调用。
+// 功能：刷新 AVRCP 播放状态：根据过滤条件上报 AT_INDICATE_AVRC_PLAYBACK_STAT，安排重试/刷新消息并在未连接时启动连接器。
 // 名称：avrcp_ct_refresh_playback_status
 // 地址：0x47958
 // 组件：libbt-ipc.so

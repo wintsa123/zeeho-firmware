@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_to_timespec64、rtc_time64_to_tm 的调用。
+// 功能：把 ktime_t 转换为 RTC 时间结构：先用 ns_to_timespec64 拆出秒与纳秒，再调用 rtc_time64_to_tm 填充年/月/日/时/分/秒等字段。
 // 名称：rtc_ktime_to_tm
 // 地址：0xc05e9718
 // 组件：Linux

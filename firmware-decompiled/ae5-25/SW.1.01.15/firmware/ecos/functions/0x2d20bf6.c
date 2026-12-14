@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1adfc、FUN_ram_02d1adb8、FUN_ram_02d2b4d2、FUN_ram_02d20132、FUN_ram_02e6869e，使用字符串 "[drv_vin][%s:%d] ERROR unknow source. "，并访问全局量 LAB_ram_02d20c88，根据条件分支处理。
 // 名称：FUN_ram_02d20bf6
 // 地址：0x2d20bf6
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar2 == 0。
+// 功能：判断路径是否存在：把路径转 C 串调用 stat 辅助，返回值为 0 表示存在。
 // 名称：aws_path_exists
 // 地址：0x56b7f4
 // 组件：libaws-cpp-sdk-core.so

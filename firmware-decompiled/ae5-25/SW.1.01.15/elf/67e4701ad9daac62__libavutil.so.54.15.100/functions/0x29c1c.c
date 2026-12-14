@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_isspace、av_isdigit 的调用。
+// 功能：实现 av_small_strptime：处理相关业务逻辑；调用 av_isspace、av_isdigit，操作全局量 LAB_00029c60，按多分支选择处理路径，包含循环遍历。
 // 名称：av_small_strptime
 // 地址：0x29c1c
 // 组件：libavutil.so.54.15.100

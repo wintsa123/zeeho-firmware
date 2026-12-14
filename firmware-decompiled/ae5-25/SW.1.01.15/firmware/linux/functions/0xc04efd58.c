@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_get_obj_inode、yaffs_iget 的调用。
+// 功能：exportfs 的 get_parent 实现：由 inode 取 yaffs_obj 并检查父对象，读取父 inode 号后 yaffs_iget 获取父 inode，再用 d_obtain_alias 生成父目录 dentry 返回。
 // 名称：yaffs2_get_parent
 // 地址：0xc04efd58
 // 组件：Linux

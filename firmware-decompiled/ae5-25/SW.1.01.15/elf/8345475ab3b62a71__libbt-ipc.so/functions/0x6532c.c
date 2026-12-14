@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_request_can_send_now 的调用。
+// 功能：发送 AVRCP VolumeUp 音量增大命令。
 // 名称：lib_avctp_controller_volume_up
 // 地址：0x6532c
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_Delete 的调用。
+// 功能：复制给定字符串创建 type=0x10 的字符串节点，分配 valuestring 并拷贝内容
 // 名称：cJSON_AS4CPP_CreateString
 // 地址：0x31ced8
 // 组件：libaws-cpp-sdk-core.so

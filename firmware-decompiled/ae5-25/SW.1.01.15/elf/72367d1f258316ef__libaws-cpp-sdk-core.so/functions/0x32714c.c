@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、Utils::Logging::GetLogSystem 的调用。
+// 功能：在锁内检查连接池当前大小，按目标并发数批量创建 curl 句柄进行扩容
 // 名称：CheckAndGrowPool
 // 地址：0x32714c
 // 组件：libaws-cpp-sdk-core.so

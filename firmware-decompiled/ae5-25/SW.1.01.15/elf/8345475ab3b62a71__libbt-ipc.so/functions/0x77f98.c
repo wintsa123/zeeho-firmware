@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 btstack_hid_parse_descriptor_item 的调用。
+// 功能：初始化 HID 解析器上下文：清零状态，保存描述符指针/长度、报告类型和 ID 等参数，并调用 FUN_00077d98 预扫描。
 // 名称：btstack_hid_parser_init
 // 地址：0x77f98
 // 组件：libbt-ipc.so

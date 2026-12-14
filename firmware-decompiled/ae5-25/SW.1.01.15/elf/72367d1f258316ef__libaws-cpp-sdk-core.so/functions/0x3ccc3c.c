@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：按 std::__invoke_result 的规则调用可调用对象（函数返回 void，目标 void(Aws::Config::Profile::SsoSession::*&)(std::string_const&)），是 std::function/_Bind 的底层调用实现。
 // 名称：__invoke_impl<void,void(Aws::Config::Profile::SsoSession::*&)(std::__cxx11::string_const&),Aws::Config::Profile::SsoSession&,std::__cxx11::string_const&>
 // 地址：0x3ccc3c
 // 组件：libaws-cpp-sdk-core.so

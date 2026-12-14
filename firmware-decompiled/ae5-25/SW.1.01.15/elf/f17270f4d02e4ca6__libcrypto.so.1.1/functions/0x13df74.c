@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、BN_CTX_free 的调用。
+// 功能：实现 RSA_X931_generate_key_ex：处理相关业务逻辑；调用 BN_CTX_new、BN_CTX_free、BN_CTX_start、BN_CTX_get、BN_X931_generate_Xpq，操作全局量 LAB_0013e008，根据条件分支处理，返回处理结果。
 // 名称：RSA_X931_generate_key_ex
 // 地址：0x13df74
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNextChar、xmlParserInputGrow 的调用。
+// 功能：实现 htmlParseEntityRef：解析输入并执行相应处理流程；调用 xmlNextChar、FUN_0005c7cc、FUN_0005ae40、xmlParserInputGrow、xmlStrEqual，使用字符串 "htmlParseEntityRef: no name "，并访问全局量 LAB_0005de24，根据条件分支处理。
 // 名称：htmlParseEntityRef
 // 地址：0x5dde4
 // 组件：libxml2.so.2.9.4

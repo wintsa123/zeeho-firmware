@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x40 处的函数指针间接调用。
+// 功能：按 map->format.parse_val 回调解析原始寄存器值，未实现回调时返回 -EINVAL。
 // 名称：regmap_parse_val
 // 地址：0xc058c55c
 // 组件：Linux

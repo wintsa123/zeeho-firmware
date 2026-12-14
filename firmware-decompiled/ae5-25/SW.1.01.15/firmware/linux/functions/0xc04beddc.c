@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 percpu_down_write、seq_hlist_start_percpu 的调用。
+// 功能：/proc/locks 迭代器的 start 回调：把起始位置（param_2[0]/[1]）保存到 seq private（+0x48）的 +8/+0xc，调用 percpu_down_write(&DAT_c0819ca0) 获取遍历保护锁，再用 seq_hlist_start_percpu(&DAT_c0819ce4,...) 从全局锁哈希表定位起始节点
 // 名称：locks_start
 // 地址：0xc04beddc
 // 组件：Linux

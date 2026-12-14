@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：查询 GPIO 控制器能否在睡眠上下文操作：校验描述符与芯片后返回 chip 的 can_sleep 字段。
 // 名称：gpiod_cansleep
 // 地址：0xc05471b0
 // 组件：Linux

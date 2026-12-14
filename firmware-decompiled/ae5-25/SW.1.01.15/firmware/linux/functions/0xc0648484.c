@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、__nlmsg_put 的调用。
+// 功能：向请求方回送 netlink ACK/NLMSG_ERROR：按原消息与错误码分配 skb，构造 NLMSG_ERROR 头，拷贝原消息头/部分负载，通过 netlink_unicast 发给原发送者，并在发送失败时调用错误处理回调。
 // 名称：netlink_ack
 // 地址：0xc0648484
 // 组件：Linux

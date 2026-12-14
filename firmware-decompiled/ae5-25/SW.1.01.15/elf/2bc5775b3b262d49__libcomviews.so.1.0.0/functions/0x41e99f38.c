@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、internalSet 的调用。
+// 功能：退出音量列表：置空私有列表弱指针并向 ActivityManager 通知列表关闭，必要时发送 setupmodule 用户事件。
 // 名称：exitListSlot
 // 地址：0x41e99f38
 // 组件：libcomviews.so.1.0.0

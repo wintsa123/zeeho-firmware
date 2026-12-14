@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0004ed58。
+// 功能：实现 dfb_input_device_get_keymap_entry：查询、读取或获取所需数据；调用 FUN_0004ed58，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_input_device_get_keymap_entry
 // 地址：0x50450
 // 组件：libdirectfb-1.6.so.0.3.0

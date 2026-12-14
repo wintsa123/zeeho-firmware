@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、std::_Rb_tree_decrement 的调用。
+// 功能：根据提示迭代器计算 int 分片映射的插入位置：检查提示节点及其前驱/后继键值，合适则直接返回，否则调用唯一插入位置查找。
 // 名称：_M_get_insert_hint_unique_pos
 // 地址：0x3f1e6
 // 组件：libvehiclesignalmodule.so

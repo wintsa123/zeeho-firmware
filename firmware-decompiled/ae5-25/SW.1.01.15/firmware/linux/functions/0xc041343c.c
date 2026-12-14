@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__arm_ioremap_pfn_caller 的调用。
+// 功能：ioremap 包装：把物理地址拆成 pfn 与页内偏移并调用 __arm_ioremap_pfn_caller
 // 名称：__arm_ioremap_caller
 // 地址：0xc041343c
 // 组件：Linux

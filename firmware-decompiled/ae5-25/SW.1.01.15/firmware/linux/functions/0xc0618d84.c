@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 prepare_to_wait_exclusive、__local_bh_enable_ip 的调用。
+// 功能：socket 锁慢路径：在 sk_lock.wq 上排他等待，释放并重新禁用 BH，循环直到 sk_lock.owned 清零后移除等待项。
 // 名称：__lock_sock
 // 地址：0xc0618d84
 // 组件：Linux

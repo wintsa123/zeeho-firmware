@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的入队路径（scsi_queue_rq），调用 scsi_prep_state_check、get_device、__memzero。
+// 功能：SCSI MQ 请求调度核心：检查状态/队列深度/host 忙和预算，启动请求、初始化命令、派发到底层驱动，资源不足时重排队。
 // 名称：scsi_queue_rq
 // 地址：0xc059a074
 // 组件：Linux

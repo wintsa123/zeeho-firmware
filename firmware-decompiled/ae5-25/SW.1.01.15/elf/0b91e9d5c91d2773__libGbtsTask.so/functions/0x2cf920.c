@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch 的调用。
+// 功能：实现 CsrBtGattAppDbFindCharacByValueHandle：解析输入并执行相应处理流程；调用 CsrCmnListSearch、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtGattAppDbFindCharacByValueHandle
 // 地址：0x2cf920
 // 组件：libGbtsTask.so

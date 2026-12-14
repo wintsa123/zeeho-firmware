@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 serio_queue_event 的调用。
+// 功能：serio 恢复回调：把 SERIO_RESUME 事件入队，交由工作队列重新连接驱动。
 // 名称：serio_resume
 // 地址：0xc05e38dc
 // 组件：Linux

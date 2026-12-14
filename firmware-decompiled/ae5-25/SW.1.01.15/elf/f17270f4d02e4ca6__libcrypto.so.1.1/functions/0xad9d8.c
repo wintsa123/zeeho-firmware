@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_new、ERR_put_error 的调用。
+// 功能：实现 DH_new_by_nid：初始化、分配或创建对象并建立所需关联；调用 DH_new、ERR_put_error，使用字符串 "crypto/dh/dh_rfc7919.c"，并访问全局量 DAT_001c6bd4，按多分支选择处理路径。
 // 名称：DH_new_by_nid
 // 地址：0xad9d8
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaCompareValues、xmlRegexpExec 的调用。
+// 功能：实现 xmlSchemaValidateFacetWhtsp：检查条件或比较数据并返回判断结果；调用 xmlSchemaCompareValues、xmlRegexpExec、xmlStrEqual、FUN_0008afa0、xmlUTF8Strlen，使用字符串 "Unimplemented block at %s:%d "，并访问全局量 LAB_0008dce6，按多分支选择处理路径。
 // 名称：xmlSchemaValidateFacetWhtsp
 // 地址：0x8dec6
 // 组件：libxml2.so.2.7.8

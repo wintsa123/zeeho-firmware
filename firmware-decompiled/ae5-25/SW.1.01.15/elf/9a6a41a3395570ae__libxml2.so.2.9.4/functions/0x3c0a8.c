@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserInputGrow、xmlParseName 的调用。
+// 功能：实现 xmlParseStartTag：初始化、分配或创建对象并建立所需关联；调用 xmlParserInputGrow、xmlParseName、FUN_00036bac、xmlSkipBlankChars、FUN_00037af0，使用字符串 "xmlParseStartTag: invalid element name "，并访问全局量 LAB_0003c1de，根据条件分支处理。
 // 名称：xmlParseStartTag
 // 地址：0x3c0a8
 // 组件：libxml2.so.2.9.4

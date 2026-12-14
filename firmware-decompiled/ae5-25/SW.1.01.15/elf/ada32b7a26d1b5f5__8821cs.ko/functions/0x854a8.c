@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、rtw_is_list_empty 的调用。
+// 功能：实现 async_regd_change_work_hdl：处理相关业务逻辑；调用 mutex_lock_interruptible、rtw_is_list_empty、mutex_unlock、rtw_regd_change_complete_sync、dbg_rtw_mfree，使用字符串 "async_regd_change_work_hdl"，根据条件分支处理，包含循环遍历。
 // 名称：async_regd_change_work_hdl
 // 地址：0x854a8
 // 组件：8821cs.ko

@@ -9,7 +9,7 @@
     "external": 6,
     "entries": 15,
     "functions": 9,
-    "unconfirmed": 2,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -69,9 +69,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1063c.c",
-      "sha256": "de1c2547265df6f083a8fc90c4a3499d75511333c3b71760ce0fd42059ea0f4c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "16d1f53e786f18f0d4065084ad71ecaef88d8386c577f61de23e476c3d8024e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_00018710；根据条件分支处理"
     },
     {
       "address": "0x10684",
@@ -88,9 +89,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1068c.c",
-      "sha256": "475f2beaa6a62f3133491f11c15e498d97f154693393d0f0c1c030eb271f9bfd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8b4eacd976592c2bbb12c3ac6d8b7764b6301a4862ef131a1a5a22a2aabf8409",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x20000；返回处理结果"
     },
     {
       "address": "0x1069c",

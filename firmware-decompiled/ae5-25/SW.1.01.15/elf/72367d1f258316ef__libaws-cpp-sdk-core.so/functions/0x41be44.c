@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、s_load_profile 的调用。
+// 功能：解析并加载 STS Web Identity 提供者参数：依次从配置游标、环境变量或 profile 取 region、role_arn、token 文件路径与 session name（为空时生成 UUID），构造 STS 端点并把字符串拷入字节缓冲，缺失时记录日志并清理返回空。
 // 名称：FUN_0041be44
 // 地址：0x41be44
 // 组件：libaws-cpp-sdk-core.so

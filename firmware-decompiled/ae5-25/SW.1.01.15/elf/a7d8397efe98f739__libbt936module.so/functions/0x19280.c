@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vsnprintf、QMessageLogger::debug 的调用。
+// 功能：按格式串格式化 AT 命令并通过控制对象发送。
 // 名称：sent_command
 // 地址：0x19280
 // 组件：libbt936module.so

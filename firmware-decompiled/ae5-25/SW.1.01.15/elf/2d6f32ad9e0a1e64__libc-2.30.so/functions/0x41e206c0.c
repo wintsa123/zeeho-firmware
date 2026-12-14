@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dcgettext、asprintf 的调用。
+// 功能：实现 registerrpc：处理相关业务逻辑；调用 dcgettext、asprintf、FUN_41e25938、svcudp_create、strdup，使用字符串 "can\'t reassign procedure number %ld "，并访问全局量 LAB_41e2074c，根据条件分支处理。
 // 名称：registerrpc
 // 地址：0x41e206c0
 // 组件：libc-2.30.so

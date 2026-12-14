@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：AWSAuthEventStreamV4Signer 的 GenerateSignature 实现：基于待签字符串和派生密钥计算签名，返回签名结果或计算状态。（参数：std::__cxx11::string const&, Aws::Utils::Array<unsigned char> const& const）
 // 名称：GenerateSignature
 // 地址：0x37450c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __copy_skb_header、HintPreloadData 的调用。
+// 功能：初始化 skb 克隆体：复制原 skb 头部状态、复用其共享数据区并递增数据区引用计数，写入 cloned 标记。
 // 名称：__skb_clone
 // 地址：0xc061b8e4
 // 组件：Linux

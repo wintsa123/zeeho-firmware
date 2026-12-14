@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_ctrl 的调用。
+// 功能：实现 BIO_asn1_get_prefix：查询、读取或获取所需数据；调用 BIO_ctrl，根据条件分支处理，返回处理结果。
 // 名称：BIO_asn1_get_prefix
 // 地址：0x234bf0
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mtd_ooblayout_ecc 的调用。
+// 功能：统计 OOB 中 ECC 字节总数：循环调用 mtd_ooblayout_ecc 遍历各区域并累加区域长度，回调出错时返回错误码。
 // 名称：mtd_ooblayout_count_eccbytes
 // 地址：0xc05a82a8
 // 组件：Linux

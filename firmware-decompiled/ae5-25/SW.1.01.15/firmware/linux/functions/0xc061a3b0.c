@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：轻量 skb 写释放：仅从 sk_wmem_alloc 扣减 truesize，归零时调用 __sk_free 释放 socket。
 // 名称：__sock_wfree
 // 地址：0xc061a3b0
 // 组件：Linux

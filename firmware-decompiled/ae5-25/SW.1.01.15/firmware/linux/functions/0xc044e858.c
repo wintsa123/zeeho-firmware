@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_config_part_0 的调用。
+// 功能：对支持周期/单次配置的设备调用 clockevents_config_part_0，重新计算 mult/shift 与最小、最大延迟。
 // 名称：clockevents_config
 // 地址：0xc044e858
 // 组件：Linux

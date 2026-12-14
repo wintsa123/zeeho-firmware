@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_CreateObject、cJSON_AS4CPP_CreateNumber 的调用。
+// 功能：Document::WithDouble(char const*, double)：保证根对象存在，用 cJSON_CreateNumber 创建浮点节点后经插入辅助写入键。
 // 名称：WithDouble
 // 地址：0x3467ae
 // 组件：libaws-cpp-sdk-core.so

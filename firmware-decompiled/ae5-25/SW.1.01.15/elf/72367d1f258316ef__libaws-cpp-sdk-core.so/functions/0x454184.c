@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_schedule_task_now 的调用。
+// 功能：处理程序关闭完成回调，推进通道双向关闭流程并在完成后继续调度关闭
 // 名称：aws_channel_slot_on_handler_shutdown_complete
 // 地址：0x454184
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、end 的调用。
+// 功能：将传入的 header map 逐项写入 HttpRequest，键值均经请求头接口设置。
 // 名称：AddHeadersToRequest
 // 地址：0x3991f0
 // 组件：libaws-cpp-sdk-core.so

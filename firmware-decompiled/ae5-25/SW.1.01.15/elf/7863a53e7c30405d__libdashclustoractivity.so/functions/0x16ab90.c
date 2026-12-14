@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 append 的调用。
+// 功能：注册 BoardTopBar 刷新回调：向 +0x24 列表追加 15 个成员回调（NewTurnLeftLight、NewHighBeamLight、NewTCLight、NewLockLight、NewAbsLight、NewTurnRightLight、NewBtPhoneImg、NewWifiImg、NewSpeedValueTxt、NewSpeedUnitTxt、NewGearTxt、NewReadyTxt、NewDriveModeImg、NewDriveModeTxt、NewCCSLight）。
 // 名称：InitConfigList
 // 地址：0x16ab90
 // 组件：libdashclustoractivity.so

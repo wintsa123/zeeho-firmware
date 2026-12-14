@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size、size 的调用。
+// 功能：vector<TestPartResult>::_M_check_len：校验 max_size-size 足够，否则按 param_2 抛 length_error；返回 max(size,n)+size 并上限截断到 max_size。
 // 名称：_M_check_len
 // 地址：0xc94fe
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QItemSelectionRange::intersects、QItemSelectionRange::intersected 的调用。
+// 功能：实现 merge：复制、移动或整理数据；调用 QItemSelection::merge、FUN_41585700、FUN_415858fa、FUN_41586068、FUN_415860d2，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：merge
 // 地址：0x415838be
 // 组件：libQt5Core.so.5.3.2

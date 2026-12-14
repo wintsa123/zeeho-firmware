@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 if_nametoindex、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000342de、FUN_00057dd0、FUN_000491d8、__errno_location、strerror，使用字符串 "nl80211: Failed to add the bridge interface %…"，并访问全局量 LAB_00049304，根据条件分支处理。
 // 名称：FUN_00049294
 // 地址：0x49294
 // 组件：hostapd

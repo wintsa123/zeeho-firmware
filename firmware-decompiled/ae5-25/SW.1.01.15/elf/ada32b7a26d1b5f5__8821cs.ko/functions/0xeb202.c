@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_iqk_xym_enable、halrf_iqk_xym_show 的调用。
+// 功能：实现 halrf_iqk_debug：输出日志或调试信息；调用 halrf_iqk_xym_enable、halrf_iqk_xym_show、halrf_do_imr_test，根据条件分支处理。
 // 名称：halrf_iqk_debug
 // 地址：0xeb202
 // 组件：8821cs.ko

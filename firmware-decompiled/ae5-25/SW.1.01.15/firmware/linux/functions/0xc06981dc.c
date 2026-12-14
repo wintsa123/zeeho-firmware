@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__local_bh_enable_ip 的调用。
+// 功能：注销 IPv6 协议处理表：摘链并 synchronize_net 等待并发用户。
 // 名称：inet6_unregister_protosw
 // 地址：0xc06981dc
 // 组件：Linux

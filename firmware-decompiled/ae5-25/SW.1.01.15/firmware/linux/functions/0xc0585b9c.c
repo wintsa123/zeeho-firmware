@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_deferred_probe_add、driver_allows_async_probing_part_0 的调用。
+// 功能：设备 attach 的驱动匹配回调：执行总线 match、处理 defer，并依据异步策略调用 driver_probe_device。
 // 名称：__device_attach_driver
 // 地址：0xc0585b9c
 // 组件：Linux

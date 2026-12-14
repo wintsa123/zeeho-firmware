@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Free 的调用。
+// 功能：销毁并释放多态 tinyxml2 XMLDocument：按 vtable 负偏移调整指针，调用虚析构后 Free。
 // 名称：Delete<Aws::External::tinyxml2::XMLDocument>
 // 地址：0x3b5d04
 // 组件：libaws-cpp-sdk-core.so

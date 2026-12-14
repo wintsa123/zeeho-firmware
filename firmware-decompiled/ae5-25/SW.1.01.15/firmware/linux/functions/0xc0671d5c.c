@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __raw_v4_lookup_constprop_0、ipv4_sk_update_pmtu 的调用。
+// 功能：向原始套接字投递 ICMP 错误：按协议和四元组查找 socket，更新 PMTU 与重定向信息，调用 ip_icmp_error 将错误入队并释放查找引用。
 // 名称：raw_icmp_error
 // 地址：0xc0671d5c
 // 组件：Linux

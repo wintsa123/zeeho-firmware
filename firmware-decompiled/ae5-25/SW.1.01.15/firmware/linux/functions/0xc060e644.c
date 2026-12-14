@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、rb_insert_color 的调用。
+// 功能：按 node 指针查找或创建 binder proc 的引用项：在 refs_by_node 红黑树中定位，未命中时分配 binder_ref、设置目标 node 与描述符号、挂入按描述符索引的红黑树。
 // 名称：binder_get_ref_for_node
 // 地址：0xc060e644
 // 组件：Linux

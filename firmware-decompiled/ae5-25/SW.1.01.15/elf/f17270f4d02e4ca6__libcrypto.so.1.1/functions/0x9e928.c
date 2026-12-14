@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_up_ref、EVP_PKEY_free 的调用。
+// 功能：实现 CMS_SignerInfo_set1_signer_cert：设置、写入或发送数据；调用 X509_up_ref、EVP_PKEY_free、X509_get_pubkey、X509_free，根据条件分支处理，读写参数对象字段。
 // 名称：CMS_SignerInfo_set1_signer_cert
 // 地址：0x9e928
 // 组件：libcrypto.so.1.1

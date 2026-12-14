@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QItemSelection::select 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4193505c、FUN_4192fdf4、FUN_418cd85a、QItemSelection::select、FUN_418cdba8，操作全局量 LAB_41930f64、LAB_41930fbe，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41930efc
 // 地址：0x41930efc
 // 组件：libQt5Widgets.so.5.3.2

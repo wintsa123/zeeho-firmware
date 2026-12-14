@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：完成 H2 流并通知上层：根据服务端/客户端及是否错误输出不同完成日志（客户端带响应状态码及原因短语），调用 aws_h2_stream_complete 触发用户完成回调，从活动流哈希表移除并释放流引用及统计
 // 名称：FUN_00437648
 // 地址：0x437648
 // 组件：libaws-cpp-sdk-core.so

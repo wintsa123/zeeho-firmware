@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmScDmUserConfirmationRequestNegRes、CsrBtScSspCompareResBondingS 的调用。
+// 功能：实现 CsrBtScSspCompareResLocalBondingS：检查条件或比较数据并返回判断结果；调用 block、CsrBtCmScDmUserConfirmationRequestNegRes、CsrBtScSspCompareResBondingS，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScSspCompareResLocalBondingS
 // 地址：0x1846f0
 // 组件：libGbtsTask.so

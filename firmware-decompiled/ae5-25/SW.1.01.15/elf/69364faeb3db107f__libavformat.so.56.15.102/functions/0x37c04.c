@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_dv_init_demux、avio_rb32 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 avpriv_dv_init_demux、avio_rb32、avio_feof、av_log、avio_seek，使用字符串 "Cannot find DV header. "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00037c04
 // 地址：0x37c04
 // 组件：libavformat.so.56.15.102

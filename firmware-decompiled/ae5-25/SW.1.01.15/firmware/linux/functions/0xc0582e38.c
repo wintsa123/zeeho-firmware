@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_release_all、warn_slowpath_fmt 的调用。
+// 功能：设备引用计数归零后的释放回调：释放 devres 资源并调用设备提供的 release 回调，最后释放设备容器。
 // 名称：device_release
 // 地址：0xc0582e38
 // 组件：Linux

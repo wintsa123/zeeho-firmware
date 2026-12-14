@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：插入文件锁到阻塞链并登记到全局锁链表：取当前进程相关结构（current→+0x208→+0x224）的 struct pid 引用计数加一并存入 fl+0x30（fl_nspid）；把 fl->fl_list（+4）插到 param_2 链表头前；把 fl+0xc 头插到全局锁链表 DAT_c0819ce4，清 +0x2c
 // 名称：locks_insert_lock_ctx
 // 地址：0xc04be8d8
 // 组件：Linux

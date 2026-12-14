@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：MainMenu::InitWidget 当前为日志占位实现：仅通过 QMessageLogger::debug 输出带模块前缀的调试串，未见实际控件初始化。
 // 名称：InitWidget
 // 地址：0x114a3c
 // 组件：libdashclustoractivity.so

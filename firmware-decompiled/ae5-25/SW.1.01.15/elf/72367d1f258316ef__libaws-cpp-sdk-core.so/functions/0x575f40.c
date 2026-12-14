@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_CreateObject、cJSON_Delete 的调用。
+// 功能：向 cJSON 对象添加子对象成员：创建空对象节点并加入，失败时释放新节点
 // 名称：cJSON_AddObjectToObject
 // 地址：0x575f40
 // 组件：libaws-cpp-sdk-core.so

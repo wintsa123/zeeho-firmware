@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ffurl_read_complete、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ffurl_read_complete、av_log，使用字符串 "Erroneous Message size %d not following stand…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00081940
 // 地址：0x81940
 // 组件：libavformat.so.56.15.102

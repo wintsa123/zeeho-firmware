@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FormatHexUInt32_abi_cxx11_ 的调用。
+// 功能：String::FormatHexInt：把整数格式化为十六进制字符串。
 // 名称：FormatHexInt[abi:cxx11]
 // 地址：0xaa42c
 // 组件：libtesting-resources.so

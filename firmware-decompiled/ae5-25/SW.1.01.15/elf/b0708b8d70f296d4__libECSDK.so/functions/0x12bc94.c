@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MD5、sprintf 的调用。
+// 功能：实现 aesDecryptBase64String：处理相关业务逻辑；调用 CarbitECSDK::LicenseManager::aesDecryptBase64String、memset、MD5、sprintf、strlen，使用字符串 "%02x"，并访问全局量 LAB_0012be2c，根据条件分支处理。
 // 名称：aesDecryptBase64String
 // 地址：0x12bc94
 // 组件：libECSDK.so

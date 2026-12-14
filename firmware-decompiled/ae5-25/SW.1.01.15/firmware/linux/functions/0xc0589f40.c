@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：读取设备用户延迟容忍度请求值，无请求时返回约束默认值。
 // 名称：dev_pm_qos_get_user_latency_tolerance
 // 地址：0xc0589f40
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alloc_pipe_info、do_splice_to 的调用。
+// 功能：splice 直写主循环：先校验输入为常规文件(S_IFMT 判断，否则 -EINVAL)；从 current->splice_pipe(0x43c) 取每任务私有 pipe，没有则 alloc_pipe_info 并置 pipe->?；循环调用 do_splice_to 读入数据、再回调 actor 把 pipe 数据写到目标，累计长度并维护 sd->pos/partial 标志；中途停止时遍历 pipe_buffer 调用 ops->release 释放残余页并清空 pipe；最后按 O_NOATIME 决定是否 touch_atime，返回总字节数。
 // 名称：splice_direct_to_actor
 // 地址：0xc04acc9c
 // 组件：Linux

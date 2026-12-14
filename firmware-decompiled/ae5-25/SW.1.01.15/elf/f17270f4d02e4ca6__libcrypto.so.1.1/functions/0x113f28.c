@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EVP_PBE_scrypt 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_put_error、EVP_PBE_scrypt，使用字符串 "crypto/kdf/scrypt.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00113f28
 // 地址：0x113f28
 // 组件：libcrypto.so.1.1

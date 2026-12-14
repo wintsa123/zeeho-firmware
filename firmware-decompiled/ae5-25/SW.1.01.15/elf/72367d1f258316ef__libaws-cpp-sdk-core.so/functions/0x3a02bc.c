@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a1cc8、FUN_003960dc。
+// 功能：调用器：取捕获上下文并调用 3960dc，读取 Outcome::GetError 后交给 RetryStrategy::ShouldRetry 判断是否续试。
 // 名称：FUN_003a02bc
 // 地址：0x3a02bc
 // 组件：libaws-cpp-sdk-core.so

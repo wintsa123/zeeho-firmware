@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取设备硬件类型 type：注册状态检查通过后以 %d 输出 netdev->type（ARPHRD 枚举），否则返回 -EINVAL。
 // 名称：type_show
 // 地址：0xc063b028
 // 组件：Linux

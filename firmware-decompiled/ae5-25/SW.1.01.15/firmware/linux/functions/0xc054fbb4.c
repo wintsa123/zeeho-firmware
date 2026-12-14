@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clk_hw_get_flags、__udivsi3 的调用。
+// 功能：fixed factor 时钟 round_rate：若设置 CLK_SET_RATE_PARENT 则把目标折算给父时钟并调用 clk_hw_round_rate 回写最佳父速率，最终按 mult/div 计算返回
 // 名称：clk_factor_round_rate
 // 地址：0xc054fbb4
 // 组件：Linux

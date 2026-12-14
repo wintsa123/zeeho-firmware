@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib6_del、__local_bh_enable_ip 的调用。
+// 功能：从 FIB 删除 IPv6 路由并释放目的项引用的内部实现。
 // 名称：__ip6_del_rt
 // 地址：0xc06a45cc
 // 组件：Linux

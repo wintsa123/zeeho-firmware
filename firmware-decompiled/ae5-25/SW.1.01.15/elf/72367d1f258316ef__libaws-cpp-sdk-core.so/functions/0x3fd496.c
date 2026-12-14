@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocate、__allocated_ptr 的调用。
+// 功能：为 _State_baseV2 执行 allocate_guarded：用 std::allocator 分配控制块并用 __allocated_ptr 托管异常安全。
 // 名称：__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<std::__future_base::_State_baseV2,std::allocator<std::__future_base::_State_baseV2>,(__gnu_cxx::_Lock_policy)2>>>
 // 地址：0x3fd496
 // 组件：libaws-cpp-sdk-core.so

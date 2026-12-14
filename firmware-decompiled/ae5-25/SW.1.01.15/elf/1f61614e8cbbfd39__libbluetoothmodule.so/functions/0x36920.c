@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：析构 QList 共享数据块中的所有堆对象元素并释放数据数组本体。
 // 名称：FUN_00036920
 // 地址：0x36920
 // 组件：libbluetoothmodule.so

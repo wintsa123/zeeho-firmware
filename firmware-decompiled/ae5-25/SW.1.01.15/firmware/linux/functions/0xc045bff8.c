@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mmput 的调用。
+// 功能：安排任务地址空间的内存节点迁移：为 mm 分配 cpuset_migrate_mm_work 并 queue_work_on 到迁移工作队列，分配失败则直接 mmput。
 // 名称：cpuset_migrate_mm
 // 地址：0xc045bff8
 // 组件：Linux

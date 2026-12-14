@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_mnt、dput 的调用。
+// 功能：进入当前 dentry 下已挂载的最顶层 mount：循环 lookup_mnt 取 mountpoint 下的 child mount 并切到其根 dentry，直到没有更多挂载；用于目录解析后落到实际挂载内容。
 // 名称：follow_mount
 // 地址：0xc04989d8
 // 组件：Linux

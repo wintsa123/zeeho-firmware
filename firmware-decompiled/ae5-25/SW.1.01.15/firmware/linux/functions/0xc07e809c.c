@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建 dio_cache slab 缓存，用于分配直接 I/O 使用的 dio 请求结构。
 // 名称：dio_init
 // 地址：0xc07e809c
 // 组件：Linux

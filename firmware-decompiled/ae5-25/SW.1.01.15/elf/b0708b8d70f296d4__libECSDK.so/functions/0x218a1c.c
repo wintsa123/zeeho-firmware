@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_get0_SignerInfos、sk_num 的调用。
+// 功能：实现 CMS_get0_signers：查询、读取或获取所需数据；调用 CMS_get0_SignerInfos、sk_num、sk_value、sk_new_null、sk_push，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：CMS_get0_signers
 // 地址：0x218a1c
 // 组件：libECSDK.so

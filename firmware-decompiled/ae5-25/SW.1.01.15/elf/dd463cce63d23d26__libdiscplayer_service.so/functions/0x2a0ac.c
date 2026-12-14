@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor 的调用。
+// 功能：实现 DVDCCCallbackFunc：处理相关业务逻辑；调用 BpDiscPlayerCallback::DVDCCCallbackFunc、android::Parcel::Parcel、spdiscplayer::IDiscPlayerCallback::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "DiscPlayerServer"，并访问全局量 LAB_0…
 // 名称：DVDCCCallbackFunc
 // 地址：0x2a0ac
 // 组件：libdiscplayer_service.so

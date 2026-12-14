@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iacPartFree、CsrPmemFree 的调用。
+// 功能：实现 DM_HCI_WRITE_CURRENT_IAC_LAP_REQ_TSerFree：设置、写入或发送数据；调用 iacPartFree、__stack_chk_fail、CsrPmemFree，根据条件分支处理，读写参数对象字段。
 // 名称：DM_HCI_WRITE_CURRENT_IAC_LAP_REQ_TSerFree
 // 地址：0x21928c
 // 组件：libGbtsTask.so

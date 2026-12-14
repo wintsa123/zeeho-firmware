@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::system_clock::from_time_t 的调用。
+// 功能：返回 DateTime 底层时间对应的 std::chrono::system_clock::time_point：把对象内 time_t 值经 system_clock::from_time_t 转换。
 // 名称：UnderlyingTimestamp
 // 地址：0x3e891e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utf16_to_utf8_length、android::SharedBuffer::alloc 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 utf16_to_utf8_length、android::SharedBuffer::alloc、FUN_0001c160、utf16_to_utf8，根据条件分支处理，返回处理结果。
 // 名称：FUN_0001c1ac
 // 地址：0x1c1ac
 // 组件：libutils.so

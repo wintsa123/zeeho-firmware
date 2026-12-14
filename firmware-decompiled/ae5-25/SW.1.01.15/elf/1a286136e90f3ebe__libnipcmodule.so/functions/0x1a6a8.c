@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：ipc_get_update_cfgword_tbox_config_list：按位拆分 TBOX 配置字节写入 this+0x194..0x197，并调用 api_logic_tbox_config_list。
 // 名称：ipc_get_update_cfgword_tbox_config_list
 // 地址：0x1a6a8
 // 组件：libnipcmodule.so

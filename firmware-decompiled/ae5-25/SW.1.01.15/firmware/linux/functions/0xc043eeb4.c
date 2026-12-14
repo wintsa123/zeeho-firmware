@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_to_desc、disableIRQinterrupts 的调用。
+// 功能：等待指定 IRQ 的硬中断处理退出，再检查线程化处理计数，返回当前是否已无硬中断在执行
 // 名称：synchronize_hardirq
 // 地址：0xc043eeb4
 // 组件：Linux

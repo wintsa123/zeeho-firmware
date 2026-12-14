@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415a99ea。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QMimeData::clear、FUN_415a99ea，返回处理结果。
 // 名称：clear
 // 地址：0x415a8d76
 // 组件：libQt5Core.so.5.3.2

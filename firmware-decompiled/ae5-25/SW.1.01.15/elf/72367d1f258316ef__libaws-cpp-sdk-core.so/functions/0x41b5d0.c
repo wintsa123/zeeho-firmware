@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_c_str 的调用。
+// 功能：构造并发送 AssumeRoleWithWebIdentity 请求：重置上下文，把 Action=AssumeRoleWithWebIdentity&Version=2011-06-15&RoleArn=、ARN、RoleSessionName、会话名、WebIdentityToken 及从文件读入并 URI 编码的令牌依次写入请求缓冲，再调用 0x41b2e0 发送；失败走完成回调。
 // 名称：FUN_0041b5d0
 // 地址：0x41b5d0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_csk_reset_keepalive_timer、printk 的调用。
+// 功能：TCP 保活定时器：被占用时延后重试；FIN_WAIT2 超时按需转 TIME_WAIT 或发 RST；保活连接根据空闲时间与探测计数发送 keepalive，或在超限时 RST/报错，最后重设定时器并释放引用。
 // 名称：tcp_keepalive_timer
 // 地址：0xc066a60c
 // 组件：Linux

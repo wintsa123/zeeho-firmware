@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、mempool_free 的调用。
+// 功能：实现 cfcp_ret_mempool_buff：处理相关业务逻辑；调用 printk、mempool_free，使用字符串 "cfcp_ret_mempool_buff"，根据条件分支处理。
 // 名称：cfcp_ret_mempool_buff
 // 地址：0x1065c
 // 组件：rcar-taurus-cfcp.ko

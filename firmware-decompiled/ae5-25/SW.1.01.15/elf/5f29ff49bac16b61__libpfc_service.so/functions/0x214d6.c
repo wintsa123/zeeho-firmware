@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 runtime_cfg_read_string：查询、读取或获取所需数据；调用 spplfctrl::PlatformControl::runtime_cfg_read_string，操作全局量 LAB_0001c7e8，返回处理结果。
 // 名称：runtime_cfg_read_string
 // 地址：0x214d6
 // 组件：libpfc_service.so

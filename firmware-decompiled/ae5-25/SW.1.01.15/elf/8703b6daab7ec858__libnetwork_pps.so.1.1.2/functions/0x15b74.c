@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::SortedVectorImpl::remove、__android_log_print 的调用。
+// 功能：实现 unregistNetlinkEventListener：处理相关业务逻辑；调用 network_pps::NetEventSubscriberImpl::unregistNetlinkEventListener、FUN_000157c4、android::SortedVectorImpl::remove、__android_log_print、FUN_00014750，使用字符串 "NetEventSubscriber"，根据条件分支处理，读写参数对象字段。
 // 名称：unregistNetlinkEventListener
 // 地址：0x15b74
 // 组件：libnetwork_pps.so.1.1.2

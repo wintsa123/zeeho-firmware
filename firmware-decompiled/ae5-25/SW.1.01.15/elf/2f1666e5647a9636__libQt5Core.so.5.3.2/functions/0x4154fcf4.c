@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QUrl::scheme、QUrl::host 的调用。
+// 功能：实现 qDecodeDataUrl：解析输入并执行相应处理流程；调用 QUrl::scheme、QUrl::host、FUN_414d7bdc、FUN_414dac3c、QUrl::url，使用字符串 "data"，根据条件分支处理，包含循环遍历。
 // 名称：qDecodeDataUrl
 // 地址：0x4154fcf4
 // 组件：libQt5Core.so.5.3.2

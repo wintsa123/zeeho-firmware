@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CryptoBuffer::CryptoBuffer、CryptoBuffer 的调用。
+// 功能：CreateAES_CBCImplementation(CryptoBuffer&&,CryptoBuffer&&)：以右值移动方式把 key/iv 两个 CryptoBuffer 交给 AES-CBC 工厂 FUN_003541e4 的虚表偏移 0x14 重载创建实现。
 // 名称：CreateAES_CBCImplementation
 // 地址：0x355088
 // 组件：libaws-cpp-sdk-core.so

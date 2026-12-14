@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：仅在 stuffer 缓冲指针为空时按指定大小首次分配容量，已有数据时保持原缓冲
 // 名称：FUN_004825b4
 // 地址：0x4825b4
 // 组件：libaws-cpp-sdk-core.so

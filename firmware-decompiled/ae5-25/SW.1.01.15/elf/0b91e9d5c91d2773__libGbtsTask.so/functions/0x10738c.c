@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 syscall、__android_log_print 的调用。
+// 功能：实现 tun_thread：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、syscall、__android_log_print、read，使用字符串 "%s thread tid=%d "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：tun_thread
 // 地址：0x10738c
 // 组件：libGbtsTask.so

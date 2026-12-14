@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_endpoints_expr_clean_up 的调用。
+// 功能：清理端点条件表达式；入参 param_1，主要调用 aws_endpoints_expr_clean_up，返回无返回值。
 // 名称：aws_endpoints_condition_clean_up
 // 地址：0x554010
 // 组件：libaws-cpp-sdk-core.so

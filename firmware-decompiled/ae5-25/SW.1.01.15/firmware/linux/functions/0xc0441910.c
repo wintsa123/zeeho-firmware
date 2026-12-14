@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的查找路径（irq_find_matching_fwspec），调用 mutex_lock、mutex_unlock。
+// 功能：根据 fwnode、bus token 或 ops 匹配查找 irq_domain，并沿父域链递归比较
 // 名称：irq_find_matching_fwspec
 // 地址：0xc0441910
 // 组件：Linux

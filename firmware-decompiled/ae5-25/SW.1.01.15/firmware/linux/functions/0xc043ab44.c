@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 rwsem 读锁：递减读者计数，若等待队列有等待写者且当前无其他读者则调用 rwsem_wake 唤醒。
 // 名称：up_read
 // 地址：0xc043ab44
 // 组件：Linux

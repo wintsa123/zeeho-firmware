@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、wake_up_bit 的调用。
+// 功能：结束 inode 新分配状态：清 I_NEW 位并 wake_up_bit 唤醒在 i_state 上等待的进程，使 iget_locked 调用者可安全读取 inode。
 // 名称：unlock_new_inode
 // 地址：0xc04a2684
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：Reno 拥塞避免入口：若 cwnd 小于 ssthresh 走 tcp_slow_start，否则调用 tcp_cong_avoid_ai 执行加性增。
 // 名称：tcp_reno_cong_avoid
 // 地址：0xc066e410
 // 组件：Linux

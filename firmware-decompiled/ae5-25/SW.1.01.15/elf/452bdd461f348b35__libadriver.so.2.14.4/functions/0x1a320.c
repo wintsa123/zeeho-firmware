@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 audioPrint、AUDIF_AppCmd 的调用。
+// 功能：实现 control：处理相关业务逻辑；调用 SpAudSysController::control、pthread_mutex_lock、audioPrint、AUDIF_AppCmd、AUDIF_GET_MPSIZE，使用字符串 "<4>[%s %s %s %d] BUG:"，并访问全局量 DAT_00043578，按多分支选择处理路径。
 // 名称：control
 // 地址：0x1a320
 // 组件：libadriver.so.2.14.4

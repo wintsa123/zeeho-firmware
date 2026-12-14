@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_new、BN_GENCB_new 的调用。
+// 功能：实现 DH_generate_parameters：处理相关业务逻辑；调用 DH_new、BN_GENCB_new、DH_free、BN_GENCB_set_old、DH_generate_parameters_ex，根据条件分支处理，返回处理结果。
 // 名称：DH_generate_parameters
 // 地址：0xac54c
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrBtBdAddrEq 的调用。
+// 功能：实现 cancelServiceManagerMsg：处理相关业务逻辑；调用 CsrMessageQueuePop、__stack_chk_fail、CsrBtBdAddrEq、CsrPmemFree、CsrMessageQueuePush，操作全局量 LAB_001b6d16、LAB_001b6d10，按多分支选择处理路径，读写参数对象字段。
 // 名称：cancelServiceManagerMsg
 // 地址：0x1b6c9c
 // 组件：libGbtsTask.so

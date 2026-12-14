@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、__memzero 的调用。
+// 功能：HTB 类 netlink 导出：填充类报告的父类句柄与 TCA_HTB_PARMS（rate/ceil/buffer/quantum/level/prio），按需写 64 位速率表 TCA_HTB_RTAB/CTAB，失败时 skb_trim 回滚。
 // 名称：htb_dump_class
 // 地址：0xc0642d38
 // 组件：Linux

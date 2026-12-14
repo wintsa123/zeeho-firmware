@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0003afa0、FUN_00032134。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003afa0、FUN_00032134、FUN_0003afe0、FUN_0002410c，使用字符串 "org.freedesktop.DBus.Error.Failed"，并访问全局量 LAB_0003b994，根据条件分支处理。
 // 名称：FUN_0003b97c
 // 地址：0x3b97c
 // 组件：dbus-daemon

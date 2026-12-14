@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_watch_get_socket 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dbus_watch_get_socket、FUN_4202c04c、FUN_4202b2d0、FUN_42029fac、FUN_4202b2bc，使用字符串 "Tried to handle an invalidated watch; this wa…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4202a238
 // 地址：0x4202a238
 // 组件：libdbus-1.so.3.8.12

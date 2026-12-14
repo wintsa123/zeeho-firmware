@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpagesize、__aeabi_uidivmod 的调用。
+// 功能：实现 __asan_backtrace_get_view：查询、读取或获取所需数据；调用 getpagesize、__aeabi_uidivmod、mmap、__errno_location，使用字符串 "file size too large"，并访问全局量 DAT_000427a0，根据条件分支处理。
 // 名称：__asan_backtrace_get_view
 // 地址：0x3820c
 // 组件：libubsan.so.1.0.0

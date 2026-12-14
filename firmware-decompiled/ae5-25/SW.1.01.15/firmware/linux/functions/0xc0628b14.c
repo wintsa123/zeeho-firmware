@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netdev_pick_tx、net_ratelimit 的调用。
+// 功能：为 skb 选择发送队列：单队列设备直接用 queue 0，否则调用驱动的 ndo_select_queue 或内核默认哈希选队，校验队列号并写入 skb->queue_mapping。
 // 名称：netdev_pick_tx
 // 地址：0xc0628b14
 // 组件：Linux

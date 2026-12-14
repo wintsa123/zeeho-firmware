@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_object_get_path_string、gst_message_parse_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst_object_get_path_string、gst_message_parse_error、gettext、g_printerr、g_clear_error，使用字符串 "ERROR: from element %s: %s "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000ac90
 // 地址：0xac90
 // 组件：gst-launch-1.0

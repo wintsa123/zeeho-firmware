@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：在已分配节点内存中构造 pair<string,JsonView> 值，供红黑树插入。
 // 名称：_M_construct_node<std::pair<std::__cxx11::string,Aws::Utils::Json::JsonView>>
 // 地址：0x36ad9c
 // 组件：libaws-cpp-sdk-core.so

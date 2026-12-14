@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：不需要写回的文件系统脏页标记：仅设置 PG_dirty 与 radix 树脏标签，不增加回写统计。
 // 名称：__set_page_dirty_no_writeback
 // 地址：0xc046a700
 // 组件：Linux

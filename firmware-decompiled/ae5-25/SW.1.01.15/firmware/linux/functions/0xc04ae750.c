@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回当前进程的 umask 值：从 current->fs(任务+0x32c) 取 fs_struct，读取偏移 +8 的 umask 字段返回。
 // 名称：current_umask
 // 地址：0xc04ae750
 // 组件：Linux

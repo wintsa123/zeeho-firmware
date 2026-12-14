@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制字符串并分配存储空间的操作。
+// 功能：实现 OPENSSL_INIT_set_config_appname：初始化、分配或创建对象并建立所需关联；调用 strdup、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：OPENSSL_INIT_set_config_appname
 // 地址：0xa267c
 // 组件：libcrypto.so.1.1

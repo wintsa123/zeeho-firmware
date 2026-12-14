@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QDialog::finished、QMetaObject::activate、QDialog::showExtension，操作全局量 LAB_4185e108，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_41917f2c
 // 地址：0x41917f2c
 // 组件：libQt5Widgets.so.5.3.2

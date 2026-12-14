@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：切换队列 flush 排队能力标志：参数为 0 时置位 QUEUE_FLAG_FLUSH_NQ 禁止排队，非 0 时清除该标志。
 // 名称：blk_queue_flush_queueable
 // 地址：0xc051daf8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fcntl64、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fcntl64、__errno_location、strerror、__android_log_print，使用字符串 "[%s:%d]fcntl F_GETFL failed:%s "，根据条件分支处理，返回处理结果。
 // 名称：FUN_000109a8
 // 地址：0x109a8
 // 组件：libtransport.so.1.0.2

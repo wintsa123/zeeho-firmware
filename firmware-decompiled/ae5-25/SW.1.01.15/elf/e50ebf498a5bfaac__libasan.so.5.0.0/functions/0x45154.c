@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __asan_region_is_poisoned 的调用。
+// 功能：实现 frexpl：处理相关业务逻辑；调用 FUN_000d9ddc、FUN_000e833c、FUN_000dbd74、FUN_000e88fc、FUN_000dab68，使用字符串 "frexpl"，并访问全局量 DAT_0015ea00，根据条件分支处理。
 // 名称：frexpl
 // 地址：0x45154
 // 组件：libasan.so.5.0.0

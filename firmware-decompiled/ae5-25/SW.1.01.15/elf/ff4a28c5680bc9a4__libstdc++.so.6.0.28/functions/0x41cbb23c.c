@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_join、__throw_system_error 的调用。
+// 功能：实现 join：处理相关业务逻辑；调用 std::thread::join、pthread_join、__throw_system_error，根据条件分支处理，返回处理结果。
 // 名称：join
 // 地址：0x41cbb23c
 // 组件：libstdc++.so.6.0.28

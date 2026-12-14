@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：为 socket 过滤器记账：把 filter 长度原子加到 sk_omem_alloc，超过 sysctl_optmem_max 时回滚并返回失败，否则返回成功。
 // 名称：sk_filter_charge
 // 地址：0xc0638794
 // 组件：Linux

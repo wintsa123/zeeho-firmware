@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的复位路径（scsi_try_target_reset），调用 __starget_for_each_device。
+// 功能：尝试目标复位：调用 target 的 eh_target_reset_handler 并汇总各设备结果。
 // 名称：scsi_try_target_reset
 // 地址：0xc0597088
 // 组件：Linux

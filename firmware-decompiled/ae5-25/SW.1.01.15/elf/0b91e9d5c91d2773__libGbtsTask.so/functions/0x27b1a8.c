@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint16、att_attr_find 的调用。
+// 功能：实现 att_handle_prepare_write_req：解析输入并执行相应处理流程；调用 read_uint16、att_attr_find、att_access_ind、att_attr_perm_ext、att_attr_perm，操作全局量 LAB_0027b262、LAB_0027b1f2，根据条件分支处理，包含循环遍历。
 // 名称：att_handle_prepare_write_req
 // 地址：0x27b1a8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getWidth 的调用。
+// 功能：自动选择微 QR 掩膜：遍历 4 种掩膜，按边线黑位分布构造评分并保留最优帧。
 // 名称：MMask_mask
 // 地址：0x41ea7ff0
 // 组件：libcomviews.so.1.0.0

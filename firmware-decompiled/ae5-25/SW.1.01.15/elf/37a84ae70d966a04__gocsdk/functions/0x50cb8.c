@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 webrtc::intelligibility::VarianceArray::BlockedStep。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00050c8c，读写参数对象字段。
 // 名称：FUN_00050cb8
 // 地址：0x50cb8
 // 组件：gocsdk

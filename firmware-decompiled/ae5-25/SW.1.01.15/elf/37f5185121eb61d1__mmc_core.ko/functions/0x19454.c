@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmc_io_rw_direct 的调用。
+// 功能：实现 sdio_f0_writeb：处理相关业务逻辑；调用 mmc_io_rw_direct，操作全局量 LAB_0001948a，根据条件分支处理，读写参数对象字段。
 // 名称：sdio_f0_writeb
 // 地址：0x19454
 // 组件：mmc_core.ko

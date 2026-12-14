@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：__relocate_a 的逐元素实现：对 Aws::Endpoint::EndpointParameter 执行 __relocate_object_a（移动构造到目标并销毁源）并返回目标末指针。
 // 名称：__relocate_a_1<Aws::Endpoint::EndpointParameter*,Aws::Endpoint::EndpointParameter*,std::allocator<Aws::Endpoint::EndpointParameter>>
 // 地址：0x3d9db6
 // 组件：libaws-cpp-sdk-core.so

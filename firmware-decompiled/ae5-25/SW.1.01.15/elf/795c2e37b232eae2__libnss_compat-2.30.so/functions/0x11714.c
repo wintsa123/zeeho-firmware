@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_000251c4 是否为空。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fopen、coprocessor_movefromRt、FUN_000116e0、rewind，使用字符串 "/etc/passwd"，并访问全局量 DAT_000251c4，根据条件分支处理。
 // 名称：FUN_00011714
 // 地址：0x11714
 // 组件：libnss_compat-2.30.so

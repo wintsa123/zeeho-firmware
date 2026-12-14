@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置证书对象类型（如 Leaf/Intermediate/Root）
 // 名称：FUN_00474bb8
 // 地址：0x474bb8
 // 组件：libaws-cpp-sdk-core.so

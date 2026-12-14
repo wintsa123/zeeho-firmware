@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtHfSetCurrentConnIndexFromConnId、CsrBtHfpHandler 的调用。
+// 功能：实现 CsrBtHfActivatedStateCmScoDisconnectIndHandler：清理、释放相关资源或注销对象；调用 CsrBtHfSetCurrentConnIndexFromConnId、CsrBtHfpHandler、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfActivatedStateCmScoDisconnectIndHandler
 // 地址：0x179ff8
 // 组件：libGbtsTask.so

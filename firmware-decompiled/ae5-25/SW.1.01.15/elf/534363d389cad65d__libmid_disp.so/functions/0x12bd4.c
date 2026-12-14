@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、__android_log_print 的调用。
+// 功能：实现 MID_DISP_GetATGFormat：转换、编码或序列化数据；调用 IPC_FunctionCall、__android_log_print，使用字符串 "DispMiddleware"，按多分支选择处理路径，读写参数对象字段。
 // 名称：MID_DISP_GetATGFormat
 // 地址：0x12bd4
 // 组件：libmid_disp.so

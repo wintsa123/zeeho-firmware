@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 secpath_dup、HintPreloadData 的调用。
+// 功能：IPv6 xfrm按地址查找入站状态：遍历地址候选调用xfrm_state_lookup_byaddr，检查过期后返回或释放状态。
 // 名称：xfrm6_input_addr
 // 地址：0xc06bb700
 // 组件：Linux

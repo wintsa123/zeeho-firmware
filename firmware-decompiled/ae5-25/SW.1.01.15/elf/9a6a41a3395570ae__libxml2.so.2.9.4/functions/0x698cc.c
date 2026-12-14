@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathErr 的调用。
+// 功能：实现 valuePop：处理相关业务逻辑；调用 xmlXPathErr，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：valuePop
 // 地址：0x698cc
 // 组件：libxml2.so.2.9.4

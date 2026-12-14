@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：释放设备全部 devres 资源：关中断取设备 devres 链表头并调用 release_nodes 批量释放。
 // 名称：devres_release_all
 // 地址：0xc0587a44
 // 组件：Linux

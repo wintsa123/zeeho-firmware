@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的获取路径（usb_autopm_get_interface_async），调用 __pm_runtime_resume。
+// 功能：异步增加接口 PM 使用计数：先尝试异步 __pm_runtime_resume，处理 -EINPROGRESS 等状态后递减计数。
 // 名称：usb_autopm_get_interface_async
 // 地址：0xc05c3afc
 // 组件：Linux

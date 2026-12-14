@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::stringstream::stringstream 的调用。
+// 功能：构造 JSON 解析错误信息：把输入字符串拼接到“Failed to parse JSON. Invalid input at:”后写出并返回失败状态。
 // 名称：FUN_00368644
 // 地址：0x368644
 // 组件：libaws-cpp-sdk-core.so

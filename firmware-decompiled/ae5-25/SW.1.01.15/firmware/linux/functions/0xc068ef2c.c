@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 queue_work_on 的调用。
+// 功能：检查 SA 数量是否超过阈值，需要时调度哈希扩容工作。
 // 名称：xfrm_hash_grow_check
 // 地址：0xc068ef2c
 // 组件：Linux

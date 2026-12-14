@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_mul_mpi 的调用。
+// 功能：实现 mbedtls_mpi_mul_int：处理相关业务逻辑；调用 mbedtls_mpi_mul_mpi。
 // 名称：mbedtls_mpi_mul_int
 // 地址：0x3006a
 // 组件：libaiot.so

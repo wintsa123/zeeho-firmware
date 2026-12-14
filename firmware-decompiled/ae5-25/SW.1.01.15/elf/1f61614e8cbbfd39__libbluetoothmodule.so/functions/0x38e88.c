@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：构造 8 字节 BLE 结果通知帧（含结果码与校验和）并通过 GATT 发送给 App。
 // 名称：ResponseToAppResult
 // 地址：0x38e88
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_cmp_abs、mbedtls_mpi_init 的调用。
+// 功能：实现 mbedtls_mpi_sub_abs：处理相关业务逻辑；调用 mbedtls_mpi_cmp_abs、mbedtls_mpi_init、mbedtls_mpi_copy、FUN_0002f13e、mbedtls_mpi_free，操作全局量 LAB_0002fe98，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_mpi_sub_abs
 // 地址：0x2fe40
 // 组件：libaiot.so

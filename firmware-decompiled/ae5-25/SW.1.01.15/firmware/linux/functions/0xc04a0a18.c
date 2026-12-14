@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：从 dentry LRU 摘除：持 lru 锁检查 d_flags 的 DCACHE_LRU_LIST 位，若在 LRU 则 list_lru_del 并清位，否则 WARN。
 // 名称：d_lru_del
 // 地址：0xc04a0a18
 // 组件：Linux

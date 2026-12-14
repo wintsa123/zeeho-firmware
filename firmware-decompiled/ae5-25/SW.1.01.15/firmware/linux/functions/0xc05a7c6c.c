@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：获取用户保护区信息封装：转发到 mtd->_get_user_prot_info 回调并返回结果。
 // 名称：mtd_get_user_prot_info
 // 地址：0xc05a7c6c
 // 组件：Linux

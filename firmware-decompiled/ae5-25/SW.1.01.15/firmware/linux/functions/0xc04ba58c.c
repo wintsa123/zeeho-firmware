@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ep_call_nested_constprop_0、mutex_lock 的调用。
+// 功能：释放 epoll 实例：若有 poll_wait 等待者先触发唤醒回调，持 epmutex 遍历红黑树对所有 epitem 调用 ep_unregister_pollwait 并 _cond_resched，再持 ep->mtx 循环 ep_remove 删除所有监视项，解锁后释放 user 引用并 kfree(ep)
 // 名称：ep_free
 // 地址：0xc04ba58c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、send_dm_sm_common 的调用。
+// 功能：实现 dm_sm_handle_add_device_req：解析输入并执行相应处理流程；调用 FUN_0025dd60、FUN_0025da88、FUN_0025dba4、CsrPmemAlloc、memset，根据条件分支处理，读写参数对象字段。
 // 名称：dm_sm_handle_add_device_req
 // 地址：0x25ddd0
 // 组件：libGbtsTask.so

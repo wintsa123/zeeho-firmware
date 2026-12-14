@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_next_socket_constprop_0 的调用。
+// 功能：seq_file 下一个 unix socket 回调：调用遍历辅助取得下一项并递增位置。
 // 名称：unix_seq_next
 // 地址：0xc0696668
 // 组件：Linux

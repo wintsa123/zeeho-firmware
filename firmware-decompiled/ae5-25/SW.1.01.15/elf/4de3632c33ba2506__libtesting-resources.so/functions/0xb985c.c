@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 this 偏移 0xc 处的操作。
+// 功能：读取或设置 ios_base 的格式标志，返回旧值。
 // 名称：flags
 // 地址：0xb985c
 // 组件：libtesting-resources.so

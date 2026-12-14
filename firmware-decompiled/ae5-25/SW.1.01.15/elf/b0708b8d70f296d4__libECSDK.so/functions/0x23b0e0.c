@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_create、memcpy 的调用。
+// 功能：实现 _M_assign：设置、写入或发送数据；调用 std::__cxx11::string::_M_assign、_M_create、operator_delete、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：_M_assign
 // 地址：0x23b0e0
 // 组件：libECSDK.so

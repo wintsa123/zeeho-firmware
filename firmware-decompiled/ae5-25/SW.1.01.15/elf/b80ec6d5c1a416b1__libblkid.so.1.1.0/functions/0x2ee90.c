@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、strcmp 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、strcmp、free，使用字符串 "lib/strv.c"，并访问全局量 LAB_0002eece，根据条件分支处理。
 // 名称：FUN_0002ee90
 // 地址：0x2ee90
 // 组件：libblkid.so.1.1.0

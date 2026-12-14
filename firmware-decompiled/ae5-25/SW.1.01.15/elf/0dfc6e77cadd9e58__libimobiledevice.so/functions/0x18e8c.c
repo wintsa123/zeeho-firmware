@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time、srand 的调用。
+// 功能：实现 generate_uuid：处理相关业务逻辑；调用 malloc、time、srand、rand，使用字符串 "ABCDEF0123456789"，根据条件分支处理，包含循环遍历。
 // 名称：generate_uuid
 // 地址：0x18e8c
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_adapter_proc_replace 的调用。
+// 功能：实现 rtw_ndev_notifier_call：处理相关业务逻辑；调用 FUN_00069a6a、printk、s、rtw_adapter_proc_replace，使用字符串 "%s%sRTW: %s(%s) state:%lu "，根据条件分支处理，返回处理结果。
 // 名称：rtw_ndev_notifier_call
 // 地址：0x69ab4
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 std::ios_base::Init::Init、__aeabi_atexit、Aws::Utils::HashingUtils::HashString，使用字符串 "NoSuchUpload"，并访问全局量 DAT_0034e59c，根据条件分支处理。
 // 名称：FUN_002ab616
 // 地址：0x2ab616
 // 组件：libaws-cpp-sdk-s3.so

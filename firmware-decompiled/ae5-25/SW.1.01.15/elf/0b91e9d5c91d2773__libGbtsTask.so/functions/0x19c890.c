@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 returnAclConnectionElement、dm_sm_write_authenticated_payload_timeout 的调用。
+// 功能：实现 CsrBtCmDmWriteAuthPayloadTimeoutReqHandler：执行同步、等待或加解锁操作；调用 dm_sm_write_authenticated_payload_timeout、CsrPmemAlloc、CsrBtCmDmLocalQueueHandler、CsrSchedMessagePut、__stack_chk_fail，操作全局量 LAB_0019c920、LAB_0019c90a，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmWriteAuthPayloadTimeoutReqHandler
 // 地址：0x19c890
 // 组件：libGbtsTask.so

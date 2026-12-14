@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf 的调用。
+// 功能：获取 TLS 密钥操作的输入数据游标
 // 名称：aws_tls_key_operation_get_input
 // 地址：0x469d10
 // 组件：libaws-cpp-sdk-core.so

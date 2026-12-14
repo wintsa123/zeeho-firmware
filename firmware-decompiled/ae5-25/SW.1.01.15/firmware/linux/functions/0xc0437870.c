@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 enqueue_entity、hrtick_update 的调用。
+// 功能：fair 任务入队：沿任务组链逐级 enqueue_entity，解除限流状态并更新 shares，最后 hrtick_update 重新设置高精度 tick。
 // 名称：enqueue_task_fair
 // 地址：0xc0437870
 // 组件：Linux

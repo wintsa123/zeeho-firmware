@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、strcmp 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 __assert_fail、strcmp，使用字符串 "(cxt->flags & MNT_FL_MOUNTOPTS_FIXED)"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00027490
 // 地址：0x27490
 // 组件：libmount.so.1.1.0

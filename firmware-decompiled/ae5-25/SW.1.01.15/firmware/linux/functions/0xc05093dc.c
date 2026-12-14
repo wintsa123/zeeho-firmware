@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_attr_alg2 的调用。
+// 功能：解析 shash 类型属性中的算法名并返回相对 shash 子结构偏移后的算法对象指针。
 // 名称：shash_attr_alg
 // 地址：0xc05093dc
 // 组件：Linux

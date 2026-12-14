@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc、free 的调用。
+// 功能：实现 libusb_get_active_config_descriptor：查询、读取或获取所需数据；调用 FUN_00019a7c、FUN_00013230、FUN_00014654、malloc、FUN_00014714，使用字符串 "libusb_get_active_config_descriptor"，并访问全局量 DAT_0001c334，根据条件分支处理。
 // 名称：libusb_get_active_config_descriptor
 // 地址：0x14f50
 // 组件：libusb-1.0.so.0.1.0

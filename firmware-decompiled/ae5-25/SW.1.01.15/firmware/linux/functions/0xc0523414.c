@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的注销路径（blk_mq_sysfs_unregister），调用 blk_mq_unregister_hctx_part_0。
+// 功能：注销队列下所有 hctx 的 sysfs 对象。
 // 名称：blk_mq_sysfs_unregister
 // 地址：0xc0523414
 // 组件：Linux

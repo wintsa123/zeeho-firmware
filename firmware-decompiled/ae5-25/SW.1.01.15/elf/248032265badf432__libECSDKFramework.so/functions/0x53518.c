@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：录音线程循环：等待可读数据，读取并上传录音块，按停止标志退出。
 // 名称：uploadRecorderData
 // 地址：0x53518
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QJsonValue::QJsonValue、removeAt 的调用。
+// 功能：实现 takeAt：处理相关业务逻辑；调用 QJsonArray::takeAt、QJsonValue::QJsonValue、FUN_4159117c、removeAt、QJsonValue::~QJsonValue，根据条件分支处理，返回处理结果。
 // 名称：takeAt
 // 地址：0x41590f86
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar4 + 0x30 处的函数指针间接调用。
+// 功能：打开 /dev/mem、/dev/kmem、/dev/port 等内存设备：按次设备号选择操作表并初始化 file 私有数据。
 // 名称：memory_open
 // 地址：0xc0567f28
 // 组件：Linux

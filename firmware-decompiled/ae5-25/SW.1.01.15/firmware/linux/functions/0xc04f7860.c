@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的设置路径（yaffs_set_attribs），调用 yaffs_resize_file、yaffs_update_oh。
+// 功能：按属性掩码更新对象属性：按 attrib 位图更新 mode/uid/gid/ctime/atime/mtime，掩码含大小位时调用 yaffs_resize_file 调整文件长度，最后调用 yaffs_update_oh 写回对象头并返回 1。
 // 名称：yaffs_set_attribs
 // 地址：0xc04f7860
 // 组件：Linux

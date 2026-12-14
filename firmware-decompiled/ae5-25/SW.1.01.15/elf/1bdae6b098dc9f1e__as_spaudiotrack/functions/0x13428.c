@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向文件流写入数据的操作。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_000131cc、fwrite、fprintf、length、FUN_00012940，使用字符串 "[AST][ERR]Failed to parse MP3 data frame head…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00013428
 // 地址：0x13428
 // 组件：as_spaudiotrack

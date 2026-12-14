@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、current_time 的调用。
+// 功能：VFAT 创建目录：加锁校验后 fat_alloc_new_dir 分配新目录，vfat_add_entry 写入目录项，构建 inode、d_instantiate 并增加父目录链接数。
 // 名称：vfat_mkdir
 // 地址：0xc04dd1cc
 // 组件：Linux

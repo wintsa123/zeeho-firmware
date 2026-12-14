@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_v 的调用。
+// 功能：哈希表拷贝构造函数中的节点克隆 lambda：取源节点 value 调用 _M_allocate_node 拷贝分配新节点，用于复制桶表。
 // 名称：operator()
 // 地址：0x3f410e
 // 组件：libaws-cpp-sdk-core.so

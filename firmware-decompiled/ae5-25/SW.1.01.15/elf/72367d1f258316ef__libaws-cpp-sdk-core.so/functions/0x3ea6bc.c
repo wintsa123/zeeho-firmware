@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
+// 功能：重置 unique_ptr<StlAllocator 字符串>：若当前指针非空则调用默认删除器 delete 该 basic_string 并释放其 StlAllocator 缓冲，随后保存新指针，供 JSON 静态消息缓存替换。
 // 名称：reset
 // 地址：0x3ea6bc
 // 组件：libaws-cpp-sdk-core.so

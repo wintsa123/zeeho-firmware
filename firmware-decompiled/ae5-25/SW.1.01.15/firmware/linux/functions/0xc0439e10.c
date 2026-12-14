@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：stop 调度类 pick_next_task：直接返回当前 rq 的 stop 任务（rq->stop）。
 // 名称：pick_next_task_stop
 // 地址：0xc0439e10
 // 组件：Linux

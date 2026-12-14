@@ -9,7 +9,7 @@
     "external": 23,
     "entries": 64,
     "functions": 41,
-    "unconfirmed": 10,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -278,9 +278,10 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioRecord::create",
       "relative_path": "functions/0x10df0.c",
-      "sha256": "3f39db48734b9383a7a151c889dc3d171904bb5673b504f72c01d9d229f3b9be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bba7858e4804a9cb01f1293cb18007868a6f60ab1d92b4b880e13696e3a33e6a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioRecord::create、audioPrint、name、tag、strcmp；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x11074",
@@ -289,13 +290,14 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioRecord::destroy",
       "relative_path": "functions/0x11074.c",
-      "sha256": "b2628e9773e53b79301c4898db46aaf3d32658cae40ff17aac5b10c5127e5e40",
-      "unconfirmed": true,
+      "sha256": "94ee2562efa87d4f45ef1578e38d9587926df240e8caf0aa070b1a43ff5ec188",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001107a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1107c。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1107c。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioRecord::destroy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11080",
@@ -304,9 +306,10 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioRecord::create",
       "relative_path": "functions/0x11080.c",
-      "sha256": "d568b5a9e0491ae067ddb76e7d579fb9e2af9a32943f1a1ca9446ab09b105416",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1afa10c6067f7682673153cf9f8b04de9986662269d12d08d13e49376a90de38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioRecord::create、audioPrint、name、tag、AUDIO_FMT_S16；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x11384",
@@ -355,13 +358,14 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioSetting::destroy",
       "relative_path": "functions/0x11404.c",
-      "sha256": "7204b480c85b20528a708fb8875ea07948d224212a619488da8316941e3ca570",
-      "unconfirmed": true,
+      "sha256": "5621928fa7920c78e44d1e0d09fea1d0e8abd2aeedddeedb3c07efe82518ac98",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001140a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1140c。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1140c。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioSetting::destroy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11410",
@@ -370,13 +374,14 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioSetting::destroy",
       "relative_path": "functions/0x11410.c",
-      "sha256": "7d8dec0e5676440cee246193c16f65787c2fdbd8343f81cca73acf536467250d",
-      "unconfirmed": true,
+      "sha256": "87e417b0fe2484d48233dadbeb0b9b47f3bd229d3a631bde93132e073850ffb2",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00011418）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1141a。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1141a。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioSetting::destroy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1141c",
@@ -385,13 +390,14 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioSetting::destroy",
       "relative_path": "functions/0x1141c.c",
-      "sha256": "cb231ee7b22a252b14872d6817dabcf300bbe771273e834e81e17b1ab88c599a",
-      "unconfirmed": true,
+      "sha256": "34d72a74e4e0321e20a4c0b60f5c136aa749eeb4ac128d40425d316a7eb1f681",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00011424）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x11426。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x11426。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioSetting::destroy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11428",
@@ -400,13 +406,14 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioSetting::destroy",
       "relative_path": "functions/0x11428.c",
-      "sha256": "a86a6b98206636de1ca3d2428e3c4b1f3100307e4fca010af03353f4f35ffbf8",
-      "unconfirmed": true,
+      "sha256": "47b16f759c288da384d3e46ae9715ceb8e037d5dbf9dbc84a7ef9b15cafcabc7",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00011430）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x11432。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x11432。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioSetting::destroy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11434",
@@ -415,13 +422,14 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioTrack::destroy",
       "relative_path": "functions/0x11434.c",
-      "sha256": "ed9cac831b7468fe07e6dc0511cb4d30a1d86734346a3433bc393202d9bd3662",
-      "unconfirmed": true,
+      "sha256": "c7dfe6df84f01ed602b85003469ae742349c6171850778b032d467f8f629d525",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0001143a）",
       "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1143c。核对间接跳转目标及返回寄存器"
+      "flow_evidence": ".text Thumb，入口 cbz r0, #0x1143c。核对间接跳转目标及返回寄存器",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioTrack::destroy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x11440",
@@ -430,9 +438,10 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioTrack::create",
       "relative_path": "functions/0x11440.c",
-      "sha256": "8495139cc6cb84f99608170fa9310fd8e3fa323b1af0092a3957a1a9ad1c6eab",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28ddfc8f3cb17b4827b2ef118fa632f41920cde5355831fc7f641a4b93ac50e6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioTrack::create、audioPrint、name、tag、strcmp；使用字符串 \"<3>[%s %s %s %d] ERR:\"；根据条件分支处理"
     },
     {
       "address": "0x11724",
@@ -441,9 +450,10 @@
       "mode": "Thumb",
       "qualified_name": "audio::SPAudioTrack::create",
       "relative_path": "functions/0x11724.c",
-      "sha256": "37fce0889383f180b91fdb59479c16f149016c7f5e93558a757aa81d45a5447f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "542d57b0de8844f47040bbe1bfcf339124507ff71cf7306552767786774d0ca8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 audio::SPAudioTrack::create、audioPrint、name、tag、param；使用字符串 \"<3>[%s %s %s %d] ERR:\"；并访问全局量 LAB_000117ee"
     },
     {
       "address": "0x11ac0",

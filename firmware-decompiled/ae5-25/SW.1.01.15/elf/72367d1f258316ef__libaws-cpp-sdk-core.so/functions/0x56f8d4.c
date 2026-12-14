@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_task_scheduler_is_valid 的调用。
+// 功能：清理任务调度器：断言非空，若调度器有效则循环检查剩余任务并调用 FUN_0056fd18 以取消状态排空全部任务，然后清理优先级队列并把0x50字节结构清零。
 // 名称：aws_task_scheduler_clean_up
 // 地址：0x56f8d4
 // 组件：libaws-cpp-sdk-core.so

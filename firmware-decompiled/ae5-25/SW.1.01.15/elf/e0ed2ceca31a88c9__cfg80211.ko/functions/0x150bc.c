@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、warn_slowpath_fmt 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 warn_slowpath_null、warn_slowpath_fmt、FUN_000142a0、FUN_00015014、FUN_000138c0，使用字符串 "net/wireless/reg.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000150bc
 // 地址：0x150bc
 // 组件：cfg80211.ko

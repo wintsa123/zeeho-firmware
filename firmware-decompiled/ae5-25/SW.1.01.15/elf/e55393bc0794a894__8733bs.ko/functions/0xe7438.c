@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_nhm_mntr_set 的调用。
+// 功能：实现 phydm_enhance_mntr_trigger：处理相关业务逻辑；调用 printk、phydm_nhm_mntr_set、phydm_clm_mntr_set、phydm_fahm_mntr_set、phydm_ifs_clm_mntr_set，使用字符串 "%s%sRTW: [PHYDM] [%s] ======> "，并访问全局量 LAB_000e7584，根据条件分支处理。
 // 名称：phydm_enhance_mntr_trigger
 // 地址：0xe7438
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pop_front 的调用。
+// 功能：从函数对象指针队列队头移除一个元素，委托 deque::pop_front 完成。
 // 名称：pop
 // 地址：0x3b5af0
 // 组件：libaws-cpp-sdk-core.so

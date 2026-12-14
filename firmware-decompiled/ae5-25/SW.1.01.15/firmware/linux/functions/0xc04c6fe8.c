@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、software_udf 的调用。
+// 功能：创建 /proc 普通文件条目：mode 未带文件类型时补 S_IFREG，类型不是普通文件则 warn_slowpath_null 返回 0；权限位为 0 时补 0x124（只读）；要求 proc_fops 非空，否则触发 software_udf；__proc_create 分配 pde，写入 proc_fops、proc_iops（DAT_c06d5700）和 data，proc_register 注册，失败 kfree。
 // 名称：proc_create_data
 // 地址：0xc04c6fe8
 // 组件：Linux

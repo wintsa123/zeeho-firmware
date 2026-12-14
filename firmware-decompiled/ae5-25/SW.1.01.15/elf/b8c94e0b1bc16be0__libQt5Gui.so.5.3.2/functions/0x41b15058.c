@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b13978、FUN_41ad9c3a。
+// 功能：实现 applicationFontFamilies：处理相关业务逻辑；调用 QFontDatabase::applicationFontFamilies、FUN_41b13978、FUN_41ad9c3a、FUN_41b139e0、FUN_41b174c8，根据条件分支处理，返回处理结果。
 // 名称：applicationFontFamilies
 // 地址：0x41b15058
 // 组件：libQt5Gui.so.5.3.2

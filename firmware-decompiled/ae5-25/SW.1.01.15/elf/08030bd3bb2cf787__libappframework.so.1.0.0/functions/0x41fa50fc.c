@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：批量释放 QList<QSharedPointer<Notify>> 元素：逆序处理 [param_2,param_1) 区间的每个元素指针，非空时析构 QSharedPointer 并释放 8 字节包装对象。
 // 名称：FUN_41fa50fc
 // 地址：0x41fa50fc
 // 组件：libappframework.so.1.0.0

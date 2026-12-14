@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、android::RefBase::incStrong 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00017c9c、__assert_fail、get、network::NetworkManagerImpl::setNetworkMsgListener、android::RefBase::incStrong，使用字符串 "NetworkManagerImpl"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00018eb4
 // 地址：0x18eb4
 // 组件：networkmanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EnumDescriptor::FindValueByNumber、ExtensionSet::GetEnum 的调用。
+// 功能：实现 GetEnum：查询、读取或获取所需数据；调用 google::protobuf::internal::GeneratedMessageReflection::GetEnum、FUN_00083f14、FUN_00084040、EnumDescriptor::FindValueByNumber、ExtensionSet::GetEnum，使用字符串 "GetEnum"，根据条件分支处理，读写参数对象字段。
 // 名称：GetEnum
 // 地址：0x86950
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_sprintrrf 的调用。
+// 功能：实现 ns_sprintrr：处理相关业务逻辑；调用 ns_sprintrrf，操作全局量 DAT_0001a290，根据条件分支处理，返回处理结果。
 // 名称：ns_sprintrr
 // 地址：0x18b4c
 // 组件：libresolv-2.30.so

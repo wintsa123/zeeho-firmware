@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__vunmap 的调用。
+// 功能：释放模块内存：普通上下文调用 __vunmap 释放 vmalloc 区域，原子/中断上下文则挂入 llist 异步工作队列延迟释放。
 // 名称：module_memfree
 // 地址：0xc0453190
 // 组件：Linux

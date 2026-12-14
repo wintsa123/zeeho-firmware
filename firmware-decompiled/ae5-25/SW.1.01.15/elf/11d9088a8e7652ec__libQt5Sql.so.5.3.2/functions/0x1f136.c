@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlError::QSqlError、QSqlError 的调用。
+// 功能：实现 prepare：处理相关业务逻辑；调用 QSqlQuery::prepare、QSqlError::QSqlError、QSqlError::~QSqlError、FUN_0001f4a6、isForwardOnly，使用字符串 "QSqlQuery::prepare: no driver"，并访问全局量 LAB_0001f1c0，根据条件分支处理。
 // 名称：prepare
 // 地址：0x1f136
 // 组件：libQt5Sql.so.5.3.2

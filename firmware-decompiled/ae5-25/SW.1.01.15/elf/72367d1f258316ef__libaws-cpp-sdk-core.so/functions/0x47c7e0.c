@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RSA_private_decrypt、__tls_get_addr 的调用。
+// 功能：用 RSA 私钥解密输入并输出明文
 // 名称：FUN_0047c7e0
 // 地址：0x47c7e0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_new_id、__tls_get_addr 的调用。
+// 功能：ECC 椭圆曲线运算：在 NIST 曲线上生成 ECC 临时密钥对；先检查 param_2 是否为空；主要调用 EVP_PKEY_CTX_new_id、EVP_PKEY_paramgen_init、EVP_PKEY_CTX_ctrl、EVP_PKEY_paramgen；返回计算结果或状态码。
 // 名称：FUN_00507328
 // 地址：0x507328
 // 组件：libaws-cpp-sdk-core.so

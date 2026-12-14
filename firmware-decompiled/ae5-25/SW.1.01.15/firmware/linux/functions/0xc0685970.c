@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put 的调用。
+// 功能：将fib4规则属性填充到netlink消息：输出FRA_*（src/dst/tos/table/priority/gw/oif等）。
 // 名称：fib4_rule_fill
 // 地址：0xc0685970
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
+// 功能：实现 BN_gcd：处理相关业务逻辑；调用 BN_CTX_start、BN_CTX_get、BN_copy、BN_cmp、BN_lshift，操作全局量 LAB_001c49d4、LAB_001c49d6，根据条件分支处理，包含循环遍历。
 // 名称：BN_gcd
 // 地址：0x1c49a4
 // 组件：libECSDK.so

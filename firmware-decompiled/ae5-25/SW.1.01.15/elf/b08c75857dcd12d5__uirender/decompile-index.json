@@ -9,7 +9,7 @@
     "external": 33,
     "entries": 74,
     "functions": 41,
-    "unconfirmed": 5,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -300,9 +300,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11058.c",
-      "sha256": "6ca2edc744993e29194326bce9bed4cc9d91e006cb399396368fdecad02e8297",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "148374e2533fdd3dfb573f887b17d7007c224d435a4f33b058a2aa7647f22e72",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 open、dup2、setvbuf、close；使用字符串 \"/dev/log_main\"；根据条件分支处理"
     },
     {
       "address": "0x1109c",
@@ -310,9 +311,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1109c.c",
-      "sha256": "3a56f76ce467025510b21b279134e19984f783dce52fb6a7e03b7474d068d15f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb28abfada81718765b643ab47827ce2ca1873244724c53f7a12407a2d520d25",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _INIT_1、puts、property_set、dispctrl::SPDispControl::GetInstance、__xstat；使用字符串 \"please input play file.\"；并访问全局量 DAT_000119cc"
     },
     {
       "address": "0x1144c",
@@ -376,9 +378,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1150c.c",
-      "sha256": "516bc6a79da02b89d886678db59f33643e2da7adca3f4104ffd84268f78e49d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab590b37531b26a6e732de0a89c5872e28d72089a36e0ce9d3dba15762210b42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、puts、builtin_strncpy、operator_new、DataMemoryBarrier；使用字符串 \"Error: mH264Playback is NULL\"；并访问全局量 PTR_LAB_000117f4_1_00021e38"
     },
     {
       "address": "0x11830",
@@ -386,9 +389,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11830.c",
-      "sha256": "31817f581d28686e8ec3a168b8f21b99d4482e1dd9cc5192c4f164c3fcef4691",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21a84f9fc0b4ce40cab625380212455d35052f30856b4ebb79c41f2ca4abacd2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 puts、video::SPVideoUiRender::destroy；使用字符串 \"taked\"；读写参数对象字段"
     },
     {
       "address": "0x11878",
@@ -410,9 +414,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x118f0.c",
-      "sha256": "95ace80d1f0de55db8b926ecbac5fcc07f9d8a551b45586a55e7f59d5779f2bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c474382dde25c7950cc3f805af355a96b3410781ff7b67ca9ba9bd9bc61f6d83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _DT_INIT；包含循环遍历"
     },
     {
       "address": "0x11934",

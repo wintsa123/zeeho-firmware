@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、usb_ifnum_to_if 的调用。
+// 功能：usbfs PROC_DISCONNECT_CLAIM：校验接口已被 usbfs 占用且驱动名匹配（空或 usbfs）后释放并重新 claim。
 // 名称：proc_disconnect_claim
 // 地址：0xc05c805c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：注销IPv4隧道协议handler：mutex下摘除并synchronize_net等待。
 // 名称：xfrm4_tunnel_deregister
 // 地址：0xc0686a84
 // 组件：Linux

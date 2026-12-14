@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StateInputFirst::StateInputFirst、PassNumberSeclect::UpdateState 的调用。
+// 功能：StateError::RightOpt：错误状态右键；若错误次数 this+0x1f8<3：置索引 this+0x1f4=0、换用 StateInputFirst，遍历数字控件把索引之后的项 UpdateState(0) 并把各控件数字字段 +0x54 清零；次数==3 时切到 StateStop；结尾 deleteLater 自身。
 // 名称：RightOpt
 // 地址：0xddd18
 // 组件：libdashclustoractivity.so

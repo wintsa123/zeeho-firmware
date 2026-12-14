@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：互联入口状态变化槽：将各入口（carplay/androidauto/home/autolink/iosmirror/btphone/btMusicMode/btSignal/airplay）转为状态位调用 setState 并刷新 ComBar。
 // 名称：entryChangedSlot
 // 地址：0x41e96cf4
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 autoSipEnabled：处理相关业务逻辑；调用 QApplication::autoSipEnabled，返回处理结果。
 // 名称：autoSipEnabled
 // 地址：0x4186ef2c
 // 组件：libQt5Widgets.so.5.3.2

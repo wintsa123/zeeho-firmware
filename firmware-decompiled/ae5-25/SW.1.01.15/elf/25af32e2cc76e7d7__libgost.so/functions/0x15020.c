@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_CTX_get0_pkey、EVP_PKEY_CTX_get_data 的调用。
+// 功能：实现 pkey_GOST01cp_encrypt：转换、编码或序列化数据；调用 EVP_PKEY_CTX_get0_pkey、EVP_PKEY_CTX_get_data、get_encryption_params、EVP_PKEY_CTX_get0_peerkey、RAND_bytes，使用字符串 "gost2001_keyx.c"，并访问全局量 LAB_000152d0，根据条件分支处理。
 // 名称：pkey_GOST01cp_encrypt
 // 地址：0x15020
 // 组件：libgost.so

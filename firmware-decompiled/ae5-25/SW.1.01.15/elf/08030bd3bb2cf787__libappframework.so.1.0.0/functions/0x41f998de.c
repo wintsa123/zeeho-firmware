@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<QString,QSharedPointer<QPluginLoader>>::detach：共享引用数 >1 时深拷贝插件加载器映射并替换旧数据。
 // 名称：detach
 // 地址：0x41f998de
 // 组件：libappframework.so.1.0.0

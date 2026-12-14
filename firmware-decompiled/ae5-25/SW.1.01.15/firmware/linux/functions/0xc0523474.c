@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的映射路径（blk_mq_map_queues），调用 _set_bit。
+// 功能：根据 CPU 拓扑为各 hw 队列建立 CPU 映射，填写 hctx 的 cpumask。
 // 名称：blk_mq_map_queues
 // 地址：0xc0523474
 // 组件：Linux

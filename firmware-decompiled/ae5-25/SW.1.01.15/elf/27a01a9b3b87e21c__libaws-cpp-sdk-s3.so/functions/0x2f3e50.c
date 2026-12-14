@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<Aws::Endpoint::EndpointParameter*>,Aws::Endpoint::Endpo…：复制、移动或整理数据；使用常量 0x002f3e64。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::Endpoint::EndpointParameter*>,Aws::Endpoint::EndpointParameter*,Aws::Endpoint::EndpointParameter>
 // 地址：0x2f3e50
 // 组件：libaws-cpp-sdk-s3.so

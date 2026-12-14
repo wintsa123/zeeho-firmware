@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_estimateBitsModeNum、QRinput_estimateBitsModeAn 的调用。
+// 功能：估算一个输入段编码进 QR 的比特数：按模式取各模式位长，并加模式指示符(4bit)与长度指示符(QRspec_lengthIndicator)所需位数；参数处理支持结构化(剩余位)。
 // 名称：FUN_0017ab88
 // 地址：0x17ab88
 // 组件：libdashclustoractivity.so

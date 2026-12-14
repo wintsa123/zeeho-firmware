@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 symlink、__errno_location 的调用。
+// 功能：实现 _gfortran_symlnk_i4：处理相关业务逻辑；调用 FUN_00022ab8、symlink、free、__errno_location，根据条件分支处理，返回处理结果。
 // 名称：_gfortran_symlnk_i4
 // 地址：0xa4bf0
 // 组件：libgfortran.so.5.0.0

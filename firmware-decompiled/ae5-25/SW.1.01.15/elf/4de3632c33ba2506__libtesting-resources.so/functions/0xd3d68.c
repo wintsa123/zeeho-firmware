@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：在 vector<string> 非尾位置插入 string：先移动构造尾元素并扩展 finish，再 move_backward 后移区间并赋值插入值。
 // 名称：_M_insert_aux<std::__cxx11::string>
 // 地址：0xd3d68
 // 组件：libtesting-resources.so

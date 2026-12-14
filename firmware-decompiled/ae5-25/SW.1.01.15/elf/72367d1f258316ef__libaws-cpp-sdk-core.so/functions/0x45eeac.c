@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire_many 的调用。
+// 功能：创建默认主机解析器，初始化互斥锁、缓存表、事件循环组和共享解析器
 // 名称：aws_host_resolver_new_default
 // 地址：0x45eeac
 // 组件：libaws-cpp-sdk-core.so

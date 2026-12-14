@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 _IO_seekoff：处理相关业务逻辑；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_41dc3328，操作全局量 LAB_41db98da，根据条件分支处理，包含循环遍历。
 // 名称：_IO_seekoff
 // 地址：0x41db98a0
 // 组件：libc-2.30.so

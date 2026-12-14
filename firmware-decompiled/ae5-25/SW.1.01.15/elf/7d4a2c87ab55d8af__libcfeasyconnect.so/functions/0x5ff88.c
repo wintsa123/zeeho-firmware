@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strlen 的调用。
+// 功能：BaseTheme::GetBlackLightFromProperty：读取系统属性 persist.sys.blacklight_level 并 atoi 为整数；超过 0xff 时返回 -2，否则返回该亮度值。
 // 名称：GetBlackLightFromProperty
 // 地址：0x5ff88
 // 组件：libcfeasyconnect.so

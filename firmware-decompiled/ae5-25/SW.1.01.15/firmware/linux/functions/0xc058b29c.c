@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：开关设备 autosuspend：关中断设置 use_autosuspend 标志并更新挂起定时器。
 // 名称：__pm_runtime_use_autosuspend
 // 地址：0xc058b29c
 // 组件：Linux

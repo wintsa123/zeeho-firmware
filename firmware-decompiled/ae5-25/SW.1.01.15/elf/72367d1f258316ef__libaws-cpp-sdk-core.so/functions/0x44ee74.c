@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：增加 HTTP 消息引用计数并返回消息指针
 // 名称：aws_http_message_acquire
 // 地址：0x44ee74
 // 组件：libaws-cpp-sdk-core.so

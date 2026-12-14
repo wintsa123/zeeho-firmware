@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_fragment、ip6_finish_output2 的调用。
+// 功能：IPv6 输出收尾：超 MTU 时调用 ip6_fragment 分片，否则 ip6_finish_output2 发送。
 // 名称：ip6_finish_output
 // 地址：0xc069b8d8
 // 组件：Linux

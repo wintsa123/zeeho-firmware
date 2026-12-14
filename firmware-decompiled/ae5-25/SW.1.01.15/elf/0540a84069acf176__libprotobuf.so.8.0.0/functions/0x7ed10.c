@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 8 处的函数指针间接调用。
+// 功能：实现 FindFileByName：查询、读取或获取所需数据；调用 google::protobuf::MergedDescriptorDatabase::FindFileByName，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FindFileByName
 // 地址：0x7ed10
 // 组件：libprotobuf.so.8.0.0

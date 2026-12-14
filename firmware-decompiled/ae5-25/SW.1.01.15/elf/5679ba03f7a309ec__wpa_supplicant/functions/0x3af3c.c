@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xf88 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00024f92、FUN_00039054、FUN_000204c8、FUN_000c7c1c、FUN_0003a934，使用字符串 "DPP: No response received from responder - st…"，并访问全局量 LAB_000fdf96_1，根据条件分支处理。
 // 名称：FUN_0003af3c
 // 地址：0x3af3c
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_to_bin、plist_new_dict 的调用。
+// 功能：实现 webinspector_send：设置、写入或发送数据；调用 plist_to_bin、plist_new_dict、plist_new_data、plist_dict_set_item、property_list_service_send_binary_plist，使用字符串 "WIRFinalMessageKey"，根据条件分支处理，包含循环遍历。
 // 名称：webinspector_send
 // 地址：0x20cf4
 // 组件：libimobiledevice-1.0.so.6.0.0

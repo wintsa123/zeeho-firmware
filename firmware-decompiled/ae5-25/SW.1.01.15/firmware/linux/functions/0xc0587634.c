@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：创建 devres 资源组：分配组节点、生成组 ID 并加入设备 devres 链表，返回组 ID 供后续按组释放。
 // 名称：devres_open_group
 // 地址：0xc0587634
 // 组件：Linux

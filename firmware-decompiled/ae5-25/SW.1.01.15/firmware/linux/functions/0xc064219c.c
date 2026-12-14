@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 fifo/bfifo 队列上限：未提供属性时取设备 tx_queue_len（bfifo 再乘以 MTU 与链路头长度之和），提供属性时读取 32 位 limit；根据队列类型校验 limit（bfifo 需不小于 MTU 加头长、pfifo 需非 0），有效则置 qdisc 标志位 4，否则清除，属性长度错误返回 -EINVAL。
 // 名称：fifo_init
 // 地址：0xc064219c
 // 组件：Linux

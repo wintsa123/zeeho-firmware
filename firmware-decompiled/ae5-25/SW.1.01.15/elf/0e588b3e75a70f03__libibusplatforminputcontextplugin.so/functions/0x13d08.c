@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPlatformInputContext::commit、QGuiApplication::focusObject 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QPlatformInputContext::commit、QGuiApplication::focusObject、FUN_000147b4、QInputMethodEvent::QInputMethodEvent、QInputMethodEvent::setCommitString，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00013d08
 // 地址：0x13d08
 // 组件：libibusplatforminputcontextplugin.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Config::Profile::IsSsoSessionSet、Aws::Config::Profile::GetSsoStartUrl_abi_cxx11_ 的调用。
+// 功能：SSO 令牌缓存定位辅助：根据 Profile 的 sso_session 或 SSO 配置哈希计算令牌缓存文件名，并读取本地缓存令牌判断状态。
 // 名称：FUN_0036f172
 // 地址：0x36f172
 // 组件：libaws-cpp-sdk-core.so

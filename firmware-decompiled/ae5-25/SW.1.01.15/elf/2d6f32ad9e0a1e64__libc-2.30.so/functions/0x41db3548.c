@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、__libc_scratch_buffer_grow_preserve 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 coprocessor_movefromRt、FUN_41db73e0、__libc_scratch_buffer_grow_preserve、__libc_scratch_buffer_set_array_size、memset，使用字符串 "(mode_flags & PRINTF_FORTIFY) != 0"，并访问全局量 LAB_41db3a76，按多分支选择处理路径。
 // 名称：FUN_41db3548
 // 地址：0x41db3548
 // 组件：libc-2.30.so

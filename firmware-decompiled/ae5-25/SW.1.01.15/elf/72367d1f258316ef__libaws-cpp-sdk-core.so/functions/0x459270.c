@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：判断当前线程是否为事件循环所属线程
 // 名称：aws_event_loop_thread_is_callers_thread
 // 地址：0x459270
 // 组件：libaws-cpp-sdk-core.so

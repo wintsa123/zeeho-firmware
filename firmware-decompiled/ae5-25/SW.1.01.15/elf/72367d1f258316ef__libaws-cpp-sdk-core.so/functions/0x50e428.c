@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：把输入字节与阈值 0x20 比较：param_2 非空时把 *param_2 置为 param_1 大于 0x20 的布尔结果，输入为空返回 -1。
 // 名称：FUN_0050e428
 // 地址：0x50e428
 // 组件：libaws-cpp-sdk-core.so

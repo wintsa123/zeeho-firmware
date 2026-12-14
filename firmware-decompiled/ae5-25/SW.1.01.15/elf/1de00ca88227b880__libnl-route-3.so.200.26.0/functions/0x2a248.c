@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_tc_data、rtnl_act_append 的调用。
+// 功能：实现 rtnl_basic_add_action：设置、写入或发送数据；调用 rtnl_tc_data、rtnl_act_append、rtnl_act_get，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtnl_basic_add_action
 // 地址：0x2a248
 // 组件：libnl-route-3.so.200.26.0

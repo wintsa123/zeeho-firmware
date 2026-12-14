@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database 的调用。
+// 功能：获取指定配对设备的 COD（设备类型）：查槽位映射后返回记录 +0xb8 的 32 位 COD。
 // 名称：app_get_paired_device_cod
 // 地址：0x40894
 // 组件：libbt-ipc.so

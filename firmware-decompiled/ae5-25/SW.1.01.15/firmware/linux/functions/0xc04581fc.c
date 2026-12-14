@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cset_cgroup_from_root、warn_slowpath_null 的调用。
+// 功能：把源 css_set 加入迁移集合：根据 cgroup 根定位目标 root 的 cgroup，做多项链表/计数一致性 WARN 检查后原子递增 css_set 引用并挂入迁移源链表。
 // 名称：cgroup_migrate_add_src.part.0
 // 地址：0xc04581fc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：定时器超时计数处理：递增 this+0x174 的自动关机移除计数，超过 4 次时调用 stopRemoveAutoShutdownTimer 结束等待。
 // 名称：slots_removeAutoShutdownTimeout
 // 地址：0x4b52c
 // 组件：libapis.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：__cxxabiv1::__pbase_type_info::__pointer_catch：通过被指类型的 type_info 虚表槽 +0x10 调用其匹配函数，并增加指针层级 outer+2。
 // 名称：__pointer_catch
 // 地址：0x7ce88
 // 组件：libECSDKFramework.so

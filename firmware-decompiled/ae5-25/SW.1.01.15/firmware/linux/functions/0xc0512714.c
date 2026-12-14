@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、printk 的调用。
+// 功能：销毁单个 cryptodev 会话：加锁从会话列表摘除，调用 cryptodev_cipher_deinit/cryptodev_hash_deinit 释放资源，并 kfree 会话结构；列表为空或锁竞争失败时返回错误。
 // 名称：crypto_finish_session
 // 地址：0xc0512714
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 do_move_forward：复制、移动或整理数据；操作全局量 LAB_00021284。
 // 名称：do_move_forward
 // 地址：0x2473c
 // 组件：libservice_framework_1_0.so.0.0.0

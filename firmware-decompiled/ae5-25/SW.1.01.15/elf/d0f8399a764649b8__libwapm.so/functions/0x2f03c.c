@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x20 写入 iVar5 偏移 0x4332 处的操作。
+// 功能：实现 WebRtcAecm_set_config：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0x150、0xffff、0x17c，返回处理结果。
 // 名称：WebRtcAecm_set_config
 // 地址：0x2f03c
 // 组件：libwapm.so

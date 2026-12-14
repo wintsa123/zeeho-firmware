@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化普通文件 inode 的操作表：设置其文件操作和地址空间操作指向 FUSE 文件实现（fuse_file_operations 与 fuse_file_aops）。
 // 名称：fuse_init_file_inode
 // 地址：0xc04e6d2c
 // 组件：Linux

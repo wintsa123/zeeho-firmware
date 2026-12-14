@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 WebRtcSpl_ResetResample8khzTo22khz：清理、释放相关资源或注销对象；包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_ResetResample8khzTo22khz
 // 地址：0x28afc
 // 组件：libwapm.so

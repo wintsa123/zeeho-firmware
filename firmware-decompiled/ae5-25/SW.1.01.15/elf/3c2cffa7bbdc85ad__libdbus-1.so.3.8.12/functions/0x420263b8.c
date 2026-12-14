@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_free 的调用。
+// 功能：实现 dbus_pending_call_free_data_slot：清理、释放相关资源或注销对象；调用 FUN_4202c04c、FUN_42029ca0、dbus_free、FUN_42029b98，使用字符串 "dbus_pending_call_free_data_slot"，并访问全局量 DAT_42049414，根据条件分支处理。
 // 名称：dbus_pending_call_free_data_slot
 // 地址：0x420263b8
 // 组件：libdbus-1.so.3.8.12

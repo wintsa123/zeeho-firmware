@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、swake_up_locked_part_0 的调用。
+// 功能：关中断加锁调用 swake_up_locked.part.0，唤醒简单等待队列上的一个等待者。
 // 名称：swake_up
 // 地址：0xc043a450
 // 组件：Linux

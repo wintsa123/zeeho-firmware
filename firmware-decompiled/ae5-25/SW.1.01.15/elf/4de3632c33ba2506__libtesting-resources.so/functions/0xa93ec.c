@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AssertionResult::message、Message::Message 的调用。
+// 功能：GetBoolAssertionFailureMessage：由断言结果与表达式/实际值构造布尔断言失败描述文本。
 // 名称：GetBoolAssertionFailureMessage[abi:cxx11]
 // 地址：0xa93ec
 // 组件：libtesting-resources.so

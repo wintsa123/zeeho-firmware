@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clockevents_config_part_0、clockevents_register_device 的调用。
+// 功能：保存 min/max 延迟并在设备支持周期配置时重算缩放参数，随后把该时钟事件设备注册进内核。
 // 名称：clockevents_config_and_register
 // 地址：0xc044e594
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNull 的调用。
+// 功能：判断节点是否为空/null。
 // 名称：IsNull
 // 地址：0x369c34
 // 组件：libaws-cpp-sdk-core.so

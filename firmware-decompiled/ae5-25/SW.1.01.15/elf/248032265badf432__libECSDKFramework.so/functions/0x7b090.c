@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::ios_base、std::ios::init 的调用。
+// 功能：Json::writeString：用给定 StreamWriter::Factory 创建写手，把 Value 序列化写入 ostringstream，随后取回内容作为 std::string 返回。
 // 名称：writeString[abi:cxx11]
 // 地址：0x7b090
 // 组件：libECSDKFramework.so

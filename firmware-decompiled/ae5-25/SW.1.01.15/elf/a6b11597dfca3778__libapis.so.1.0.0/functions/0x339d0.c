@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QJsonValueRef::toValue、QJsonValue::toString 的调用。
+// 功能：QJsonValueRef::toString() const：先 toValue() 得到 QJsonValue，再调用 QJsonValue::toString 生成 QString 返回。
 // 名称：toString
 // 地址：0x339d0
 // 组件：libapis.so.1.0.0

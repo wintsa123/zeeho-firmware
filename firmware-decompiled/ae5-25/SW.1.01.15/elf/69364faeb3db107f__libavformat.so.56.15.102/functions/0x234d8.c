@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avcodec_register_all、av_register_input_format 的调用。
+// 功能：实现 av_register_all：初始化、分配或创建对象并建立所需关联；调用 avcodec_register_all、av_register_input_format、FUN_00085bf8、FUN_0007be58、FUN_0002d25c，操作全局量 DAT_000ec270、DAT_000e5bc0，根据条件分支处理。
 // 名称：av_register_all
 // 地址：0x234d8
 // 组件：libavformat.so.56.15.102

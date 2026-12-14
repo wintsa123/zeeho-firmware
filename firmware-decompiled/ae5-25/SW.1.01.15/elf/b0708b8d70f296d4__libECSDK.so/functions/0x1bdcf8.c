@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 CRYPTO_THREADID_set_callback：设置、写入或发送数据；操作全局量 DAT_00372714，根据条件分支处理，返回处理结果。
 // 名称：CRYPTO_THREADID_set_callback
 // 地址：0x1bdcf8
 // 组件：libECSDK.so

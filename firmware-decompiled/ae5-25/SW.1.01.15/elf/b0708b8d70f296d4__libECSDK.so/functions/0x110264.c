@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 postTTSVRAudio、postTalkieAudio 的调用。
+// 功能：实现 postAudioByType：设置、写入或发送数据；调用 CarbitECSDK::P2CService::postAudioByType、postTTSVRAudio、postTalkieAudio、postMUSICAudio、checkAudioStart，按多分支选择处理路径，返回处理结果。
 // 名称：postAudioByType
 // 地址：0x110264
 // 组件：libECSDK.so

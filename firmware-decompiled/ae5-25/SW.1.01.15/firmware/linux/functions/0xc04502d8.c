@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_add、hrtimer_start_range_ns 的调用。
+// 功能：把调用者自身加入 futex 等待 plist，设置等待优先级，按需启动超时 hrtimer，将任务置为可中断睡眠并调度，返回后恢复运行状态。
 // 名称：futex_wait_queue_me
 // 地址：0xc04502d8
 // 组件：Linux

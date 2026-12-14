@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__rtc_read_time 的调用。
+// 功能：RTC 闹钟定时器工作函数：持 ops 互斥锁读取当前时间，遍历 timerqueue，将已到期节点从队列删除并累加待处理中断次数，重设下一最早闹钟，出错时用 dev_err 输出。
 // 名称：rtc_timer_do_work
 // 地址：0xc05ea56c
 // 组件：Linux

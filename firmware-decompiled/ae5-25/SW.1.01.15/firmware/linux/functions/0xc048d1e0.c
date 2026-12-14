@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cleancache_get_key 的调用。
+// 功能：cleancache 页失效：检查后端与池号后计算文件键与页偏移，调用 ops->invalidate_page 丢弃该页缓存副本
 // 名称：__cleancache_invalidate_page
 // 地址：0xc048d1e0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_sha1、X509_pubkey_digest 的调用。
+// 功能：实现 OCSP_RESPID_match：检查条件或比较数据并返回判断结果；调用 EVP_sha1、X509_pubkey_digest、ASN1_STRING_length、ASN1_STRING_get0_data、memcmp，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：OCSP_RESPID_match
 // 地址：0x124374
 // 组件：libcrypto.so.1.1

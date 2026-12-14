@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、get_bt_nvm_database 的调用。
+// 功能：解析并校验 RTL 蓝牙补丁/配置文件：检查签名、项目 ID、长度与 coexistence 扩展，提取 FW 版本/补丁条目并记录日志。
 // 名称：FUN_0007a790
 // 地址：0x7a790
 // 组件：libbt-ipc.so

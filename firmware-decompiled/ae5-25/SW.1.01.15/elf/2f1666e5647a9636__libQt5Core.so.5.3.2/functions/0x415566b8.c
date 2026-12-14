@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::remove、QByteArray::resize 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41515932、FUN_41515922、FUN_414d7bbc、QListData::remove、FUN_4155669e，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_415566b8
 // 地址：0x415566b8
 // 组件：libQt5Core.so.5.3.2

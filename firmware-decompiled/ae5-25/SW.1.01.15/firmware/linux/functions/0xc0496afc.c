@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_module、try_module_get 的调用。
+// 功能：搜索并调用匹配的二进制格式处理程序：遍历 binfmt 链表尝试 load_binary，失败则按首字节请求 binfmt-XXXX 模块重试，全部失败返回 -ENOEXEC
 // 名称：search_binary_handler.part.0
 // 地址：0xc0496afc
 // 组件：Linux

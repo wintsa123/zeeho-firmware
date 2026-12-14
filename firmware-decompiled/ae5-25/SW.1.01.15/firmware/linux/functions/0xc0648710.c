@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：genetlink 家族 done 回调的加锁包装：若 cb->done 存在则持全局 genl_mutex 调用该回调并解锁，返回其返回值。
 // 名称：genl_lock_done
 // 地址：0xc0648710
 // 组件：Linux

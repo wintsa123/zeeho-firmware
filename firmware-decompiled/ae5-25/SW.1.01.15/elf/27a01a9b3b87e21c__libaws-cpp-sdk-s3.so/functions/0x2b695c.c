@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Message::GetHeadersLength、Message::GetPayloadLength 的调用。
+// 功能：实现 IsMessageCompleted：输出日志或调试信息；调用 Aws::Utils::Event::EventStreamHandler::IsMessageCompleted、Message::GetHeadersLength、Message::GetPayloadLength，根据条件分支处理，返回处理结果。
 // 名称：IsMessageCompleted
 // 地址：0x2b695c
 // 组件：libaws-cpp-sdk-s3.so

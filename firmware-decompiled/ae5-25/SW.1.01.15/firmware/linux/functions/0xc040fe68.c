@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send_sig、arm_notify_die 的调用。
+// 功能：非法系统调用处理：向进程发送 SIGSEGV，或构造 siginfo 通过 arm_notify_die 报告 bad syscall，并返回原 r0
 // 名称：bad_syscall
 // 地址：0xc040fe68
 // 组件：Linux

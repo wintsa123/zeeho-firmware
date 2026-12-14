@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_allocator、vector 的调用。
+// 功能：vector<string>::_M_move_assign：通过 _M_swap_data 交换目标与源的三个指针，把源置为临时空向量并处理分配器传播。
 // 名称：_M_move_assign
 // 地址：0xc53f8
 // 组件：libtesting-resources.so

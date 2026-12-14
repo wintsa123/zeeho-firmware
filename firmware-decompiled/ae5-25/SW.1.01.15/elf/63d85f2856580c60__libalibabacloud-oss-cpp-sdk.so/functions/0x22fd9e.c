@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 match_results 的调用。
+// 功能：实现 regex_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,char,std::__cxx11::reg…：检查条件或比较数据并返回判断结果；调用 std::__cxx11::regex_traits<char> >、std::__cxx11::regex_traits<char>>、match_results。
 // 名称：regex_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,char,std::__cxx11::regex_traits<char>>
 // 地址：0x22fd9e
 // 组件：libalibabacloud-oss-cpp-sdk.so

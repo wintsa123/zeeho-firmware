@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractTextDocumentLayout::document、QTextDocument::lineCount 的调用。
+// 功能：实现 documentSize：检查条件或比较数据并返回判断结果；调用 QPlainTextDocumentLayout::documentSize、QAbstractTextDocumentLayout::document、QTextDocument::lineCount、VectorSignedToFloat，返回处理结果。
 // 名称：documentSize
 // 地址：0x41913982
 // 组件：libQt5Widgets.so.5.3.2

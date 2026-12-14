@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpwm_int_hdl 的调用。
+// 功能：实现 cpwm_event_callback：处理相关业务逻辑；调用 cpwm_int_hdl，读写参数对象字段。
 // 名称：cpwm_event_callback
 // 地址：0x43ea0
 // 组件：8733bs.ko

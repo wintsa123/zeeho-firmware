@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsItemPrivate::effectiveBoundingRect 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QGraphicsItemPrivate::effectiveBoundingRect、FUN_41966762，读写参数对象字段，返回处理结果。
 // 名称：FUN_419667f8
 // 地址：0x419667f8
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupControl::defaultDisableList：清空并重建 gbDisableList，将系统配置给定的默认禁用项（DataDefault::getDisableList）逐项追加进去。
 // 名称：defaultDisableList
 // 地址：0x665e0
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__assert_fail 的调用。
+// 功能：创建 UDP 套接字 socket(family, SOCK_DGRAM, 0x11)，断言 sock != -1；按需用 fcntl 置 O_NONBLOCK，并用 setsockopt 设置 SO_RCVBUF/SO_SNDBUF，失败时写日志，最后经 SetUnderlyingSocket 保存 fd。
 // 名称：CreateSocket
 // 地址：0x33cfb6
 // 组件：libaws-cpp-sdk-core.so

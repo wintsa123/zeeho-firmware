@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_reg_mmap：proc 普通文件 mmap 操作包装；先原子获取 pde 引用，调用 proc_fops+0x2c 的 mmap 回调，无回调返回 -EINVAL，之后 unuse_pde 释放 pde。
 // 名称：proc_reg_mmap
 // 地址：0xc04c3794
 // 组件：Linux

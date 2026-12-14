@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EventWrapper::Create、ThreadWrapper::CreateThread 的调用。
+// 功能：实现 StartTimer：初始化、分配或创建对象并建立所需关联；调用 webrtc::EventPosix::StartTimer、EventWrapper::Create、ThreadWrapper::CreateThread，使用字符串 "WebRtc_event_timer_thread"，根据条件分支处理，读写参数对象字段。
 // 名称：StartTimer
 // 地址：0x43098
 // 组件：libwapm.so

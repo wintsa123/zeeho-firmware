@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_clock_t、__get_user_4 的调用。
+// 功能：SCSI 块设备 ioctl 分发：处理 CDROM 专用命令、SG_IO/SG_GET_*、SCSI_IOCTL_*（发送诊断、复位、超时设置）及时间单位转换。
 // 名称：scsi_cmd_ioctl
 // 地址：0xc0525cfc
 // 组件：Linux

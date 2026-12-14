@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_REQ_get_subject_name、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 X509_REQ_get_subject_name、strlen、X509_NAME_add_entry_by_NID，操作全局量 DAT_000b6674，根据条件分支处理，返回处理结果。
 // 名称：FUN_000768b2
 // 地址：0x768b2
 // 组件：hostapd

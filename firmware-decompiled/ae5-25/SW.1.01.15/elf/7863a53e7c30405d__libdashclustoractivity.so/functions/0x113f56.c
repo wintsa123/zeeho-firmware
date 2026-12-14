@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFontMetrics::QFontMetrics、QFontMetrics::height 的调用。
+// 功能：GetTextRect：用字体度量计算带换行的文本包围矩形，高度为 0 时取字体行高，并把矩形高度向上取整到行高整数倍。
 // 名称：GetTextRect
 // 地址：0x113f56
 // 组件：libdashclustoractivity.so

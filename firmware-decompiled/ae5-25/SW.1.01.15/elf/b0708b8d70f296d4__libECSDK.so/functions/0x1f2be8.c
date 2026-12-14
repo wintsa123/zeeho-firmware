@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 PKCS12_x509crl2certbag：处理相关业务逻辑；操作全局量 LAB_000e01d8，返回处理结果。
 // 名称：PKCS12_x509crl2certbag
 // 地址：0x1f2be8
 // 组件：libECSDK.so

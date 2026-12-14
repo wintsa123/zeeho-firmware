@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Credentials::GetUnderlyingHandle 的调用。
+// 功能：设置静态凭证：从 shared_ptr<Credentials> 经 GetUnderlyingHandle 取 aws_credentials* 并写入签名配置。
 // 名称：SetCredentials
 // 地址：0x3f1d2e
 // 组件：libaws-cpp-sdk-core.so

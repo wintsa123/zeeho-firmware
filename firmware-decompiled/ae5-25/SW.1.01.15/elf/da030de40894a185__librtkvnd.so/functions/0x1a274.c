@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、userial_to_tcio_baud 的调用。
+// 功能：实现 userial_vendor_set_baud：设置、写入或发送数据；调用 bw_debug、userial_to_tcio_baud、cfsetospeed、cfsetispeed、tcsetattr，使用字符串 "userial_vendor_set_baud"，并访问全局量 DAT_00046f90，根据条件分支处理。
 // 名称：userial_vendor_set_baud
 // 地址：0x1a274
 // 组件：librtkvnd.so

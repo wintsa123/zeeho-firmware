@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：QHashData::firstNode：遍历桶数组返回第一个非空节点，无节点时返回哈希数据自身作为哨兵。
 // 名称：firstNode
 // 地址：0x8f7a8
 // 组件：libsetupviews.so.1.0.0

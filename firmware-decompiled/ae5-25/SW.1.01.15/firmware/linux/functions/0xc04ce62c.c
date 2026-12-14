@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_get、kernfs_find_and_get_ns 的调用。
+// 功能：sysfs 属性变更通知：取 kobject 的 kernfs 目录节点 sd；若给定 group 名则先按名字查找 group 节点，再按 attr 名查找目标节点；否则从 sd 直接查找 attr 名；路径构造成功后调用 kernfs_notify 触发 poll 唤醒与 fsnotify，最后 kernfs_put 释放节点引用。
 // 名称：sysfs_notify
 // 地址：0xc04ce62c
 // 组件：Linux

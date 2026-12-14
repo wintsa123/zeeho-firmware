@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的释放路径（irq_domain_free_irqs），调用 irq_get_irq_data、warn_slowpath_fmt、mutex_lock。
+// 功能：释放一段 virq：清映射、同步中断、清 chip/handler、递归释放 domain 资源并释放描述符
 // 名称：irq_domain_free_irqs
 // 地址：0xc044220c
 // 组件：Linux

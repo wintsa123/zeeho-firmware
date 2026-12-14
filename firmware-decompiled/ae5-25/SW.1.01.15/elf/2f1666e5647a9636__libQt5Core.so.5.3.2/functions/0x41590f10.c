@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach 的调用。
+// 功能：实现 compact：处理相关业务逻辑；调用 QJsonArray::compact、detach、FUN_4158f14a，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：compact
 // 地址：0x41590f10
 // 组件：libQt5Core.so.5.3.2

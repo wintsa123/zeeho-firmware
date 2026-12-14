@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcmp、SSL_CTX_up_ref 的调用。
+// 功能：实现 SSL_set_SSL_CTX：设置、写入或发送数据；调用 FUN_0002e070、FUN_0003f3a4、FUN_0002dfc8、memcmp、SSL_CTX_up_ref，根据条件分支处理，返回处理结果。
 // 名称：SSL_set_SSL_CTX
 // 地址：0x35918
 // 组件：libssl.so.1.1

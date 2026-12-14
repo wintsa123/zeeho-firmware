@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::terminate 的调用。
+// 功能：实现 __unexpected：处理相关业务逻辑；调用 __cxxabiv1::__unexpected、std::terminate，返回处理结果。
 // 名称：__unexpected
 // 地址：0x235034
 // 组件：libECSDK.so

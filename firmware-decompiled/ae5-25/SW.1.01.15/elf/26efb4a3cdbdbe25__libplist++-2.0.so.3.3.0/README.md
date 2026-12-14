@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 282 · 未确认 39 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 282 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libplist++-2.0.so.3.3.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · Node。以下功能依据静态注释推断。
+共享库 · GetType、FromPlist、GetSize。以下功能依据静态注释推断。
 
-- [0x15de8](functions/0x15de8.c) 构造 Node 对象。
-- [0x15e08](functions/0x15e08.c) 构造 Node 对象。
-- [0x15e28](functions/0x15e28.c) 构造 Node 对象。
+- [0x15f1c](functions/0x15f1c.c) 实现 GetType：查询、读取或获取所需数据；调用 PList::Node::GetType、plist\_get\_node\_type，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x15f30](functions/0x15f30.c) 实现 FromPlist：处理相关业务逻辑；调用 PList::Node::FromPlist、plist\_get\_node\_type、operator\_new、Boolean::Boolean、Integer::Integer，按多分支选择处理路径，返回处理结果。
+- [0x160e0](functions/0x160e0.c) 实现 GetSize：检查条件或比较数据并返回判断结果；调用 PList::Structure::GetSize、plist\_get\_node\_type、plist\_array\_get\_size、plist\_dict\_get\_size，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的分配路径（platform_device_alloc），调用 __kmalloc、device_initialize、arch_setup_pdev_archdata。
+// 功能：分配平台设备：按名称长度申请带内联名称缓冲的 platform_device，初始化内嵌 device、release 回调与平台架构数据。
 // 名称：platform_device_alloc
 // 地址：0xc0586b98
 // 组件：Linux

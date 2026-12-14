@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0016f8f4、FUN_0016f8cc。
+// 功能：实现 ecMap_remove：清理、释放相关资源或注销对象；调用 FUN_0016f8f4、FUN_0016f8cc，根据条件分支处理，读写参数对象字段。
 // 名称：ecMap_remove
 // 地址：0x16fb24
 // 组件：libECSDK.so

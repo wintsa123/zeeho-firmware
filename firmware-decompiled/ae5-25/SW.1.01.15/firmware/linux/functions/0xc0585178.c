@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_initial_probe、mutex_lock 的调用。
+// 功能：探测总线上的设备：按 autoprobe 设置执行初始探测，并在子系统锁下依次调用总线接口的 add_dev 回调。
 // 名称：bus_probe_device
 // 地址：0xc0585178
 // 组件：Linux

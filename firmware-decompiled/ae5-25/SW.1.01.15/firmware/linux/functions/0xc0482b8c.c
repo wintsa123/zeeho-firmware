@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vunmap_page_range_part_0、__pte_alloc_kernel 的调用。
+// 功能：建立 vmalloc 映射但不刷 TLB：从 addr 起遍历页表，逐页 vmap_pte_range/vmap_pmd_range 安装 PTE（给定 prot 与 page 数组），返回结束地址或错误。
 // 名称：vmap_page_range_noflush
 // 地址：0xc0482b8c
 // 组件：Linux

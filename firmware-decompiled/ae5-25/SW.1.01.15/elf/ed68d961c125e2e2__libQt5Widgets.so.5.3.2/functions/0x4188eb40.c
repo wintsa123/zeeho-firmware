@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGesture::hasHotSpot、software_udf 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4188fb78、QGestureManager::deliverEvents、FUN_41890076、QGesture::hasHotSpot、software_udf，使用字符串 "void QGestureManager::deliverEvents(const QSe…"，并访问全局量 LAB_4188ef3e，根据条件分支处理。
 // 名称：FUN_4188eb40
 // 地址：0x4188eb40
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_alloc_nid、memblock_alloc_base 的调用。
+// 功能：memblock 分配尝试入口：优先在指定节点调用 memblock_alloc_nid，失败则回退到 memblock_alloc_base 在全局范围按上限分配。
 // 名称：memblock_alloc_try_nid
 // 地址：0xc07e67f2
 // 组件：Linux

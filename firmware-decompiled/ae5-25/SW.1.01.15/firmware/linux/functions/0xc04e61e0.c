@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0xa8 处的操作。
+// 功能：填充 FUSE_READ 请求公共字段：设置 opcode、文件句柄、读写偏移、长度、inode 号，并配置输入参数区与期望输出大小。
 // 名称：fuse_read_fill
 // 地址：0xc04e61e0
 // 组件：Linux

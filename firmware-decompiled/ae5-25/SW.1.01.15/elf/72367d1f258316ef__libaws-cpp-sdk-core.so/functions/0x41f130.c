@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：校验新数组列表有效性：检查指针非空、容量计算成功、allocator 与 data 组合一致、current_size 不大于容量且 item_size 非零。
 // 名称：FUN_0041f130
 // 地址：0x41f130
 // 组件：libaws-cpp-sdk-core.so

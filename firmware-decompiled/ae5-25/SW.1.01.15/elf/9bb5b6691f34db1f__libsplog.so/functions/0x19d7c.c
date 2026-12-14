@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、asprintf 的调用。
+// 功能：实现 rotateLogs：处理相关业务逻辑；调用 splog::LogService::rotateLogs、close、asprintf、rename、__errno_location，使用字符串 "%s.%d"，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：rotateLogs
 // 地址：0x19d7c
 // 组件：libsplog.so

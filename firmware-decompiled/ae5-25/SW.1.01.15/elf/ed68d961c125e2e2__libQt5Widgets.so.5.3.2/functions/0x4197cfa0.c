@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegion、QCursor 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QRegion::~QRegion、QCursor::~QCursor、QPixmap::~QPixmap、QBrush::~QBrush、FUN_4186e0b6，操作全局量 PTR_FUN_4197cfa0_1_41a2f864、PTR_FUN_41906cb4_1_41a2c09c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_4197cfa0
 // 地址：0x4197cfa0
 // 组件：libQt5Widgets.so.5.3.2

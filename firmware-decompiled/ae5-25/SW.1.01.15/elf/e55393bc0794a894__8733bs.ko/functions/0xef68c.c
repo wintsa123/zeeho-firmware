@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_move_memory、sscanf 的调用。
+// 功能：实现 halrf_match_iqk_version：检查条件或比较数据并返回判断结果；调用 odm_move_memory、sscanf、odm_get_hw_img_version，使用字符串 "0x01"，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_match_iqk_version
 // 地址：0xef68c
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addr_equal、BTAddr_t_to_str 的调用。
+// 功能：实现 BTPhoneMgr_getProgressCallPhone：查询、读取或获取所需数据；调用 addr_equal、pthread_mutex_lock、BTAddr_t_to_str、is_log_enable、get_log_level，使用字符串 "goc-ipc"，并访问全局量 DAT_00048fc4，根据条件分支处理。
 // 名称：BTPhoneMgr_getProgressCallPhone
 // 地址：0x19068
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的注销路径（clk_unregister_divider），调用 __clk_get_hw、clk_unregister。
+// 功能：注销 divider 时钟：__clk_get_hw 取 hw，调用 clk_unregister 注销后 kfree 释放 divider 结构
 // 名称：clk_unregister_divider
 // 地址：0xc054f5e0
 // 组件：Linux

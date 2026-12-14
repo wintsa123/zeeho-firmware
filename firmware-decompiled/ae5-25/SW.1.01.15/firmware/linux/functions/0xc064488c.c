@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、u32_destroy_hnode 的调用。
+// 功能：销毁整个 u32 过滤器：遍历 tp_c 的 hnode 链，逐桶清理 knode 并延迟释放，删除哈希表与 hnode 链，释放所有分配对象。
 // 名称：u32_destroy
 // 地址：0xc064488c
 // 组件：Linux

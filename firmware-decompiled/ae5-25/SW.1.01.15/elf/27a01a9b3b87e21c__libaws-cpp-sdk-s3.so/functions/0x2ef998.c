@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<Aws::S3::Model::CORSRule*>,Aws::S3::Model::CORSRule*,Aw…：复制、移动或整理数据；调用 std::move_iterator<Aws::S3::Model::CORSRule*>,Aws::S3::Model::CORSRule*>。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::S3::Model::CORSRule*>,Aws::S3::Model::CORSRule*,Aws::S3::Model::CORSRule>
 // 地址：0x2ef998
 // 组件：libaws-cpp-sdk-s3.so

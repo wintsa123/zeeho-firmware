@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、stpcpy 的调用。
+// 功能：实现 duplocale：处理相关业务逻辑；调用 strlen、malloc、stpcpy，操作全局量 DAT_41e612d4、DAT_41e620d0，根据条件分支处理，包含循环遍历。
 // 名称：duplocale
 // 地址：0x41d9239c
 // 组件：libc-2.30.so

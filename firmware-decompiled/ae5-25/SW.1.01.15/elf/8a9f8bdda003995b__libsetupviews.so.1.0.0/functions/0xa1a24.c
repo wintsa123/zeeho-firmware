@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：OnoffHelpWidget::itemDataChanged：当变更的 item 为当前帮助项时，将 QVariant 转 bool 设为开关按钮状态，并按“未启用”设置按钮禁用。
 // 名称：itemDataChanged
 // 地址：0xa1a24
 // 组件：libsetupviews.so.1.0.0

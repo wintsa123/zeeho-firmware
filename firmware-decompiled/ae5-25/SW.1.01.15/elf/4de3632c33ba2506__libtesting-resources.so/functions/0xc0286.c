@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：map<string,TypeParameterizedTestSuiteInfo>::emplace：转发键值参数并调用红黑树 _M_emplace_unique 插入元素。
 // 名称：emplace<std::__cxx11::string,testing::internal::TypeParameterizedTestSuiteRegistry::TypeParameterizedTestSuiteInfo>
 // 地址：0xc0286
 // 组件：libtesting-resources.so

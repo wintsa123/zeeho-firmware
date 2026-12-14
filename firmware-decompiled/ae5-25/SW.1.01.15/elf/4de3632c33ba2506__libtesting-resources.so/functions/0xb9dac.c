@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 toupper 的调用。
+// 功能：调用 toupper 将字符转换为大写。
 // 名称：ToUpper
 // 地址：0xb9dac
 // 组件：libtesting-resources.so

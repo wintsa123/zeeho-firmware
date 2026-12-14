@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_validator_init、_setjmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ft_validator_init、_setjmp、FT_CMap_New，操作全局量 DAT_00075ce0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0003eab0
 // 地址：0x3eab0
 // 组件：libfreetype.so.6.11.1

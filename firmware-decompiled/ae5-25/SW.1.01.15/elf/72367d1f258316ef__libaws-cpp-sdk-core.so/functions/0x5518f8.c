@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：解析端点规则集 JSON：读取 version/serviceId/parameters/rules 并填充规则集对象；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_005518f8
 // 地址：0x5518f8
 // 组件：libaws-cpp-sdk-core.so

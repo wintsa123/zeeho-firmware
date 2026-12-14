@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、_M_manager 的调用。
+// 功能：实现 _M_manager：处理相关业务逻辑；调用 lambda、_Any_data::_M_access<std::type_info_const*>、Aws::S3::S3ClientConfiguration::identityProviderSupplier::_lambda、_M_get_pointer、_M_clone，按多分支选择处理路径。
 // 名称：_M_manager
 // 地址：0x2d2974
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：克隆 skb 并为克隆体持有 socket 引用，设置发送完成析构回调，用于网络发送完成后的归属记录。
 // 名称：skb_clone_sk
 // 地址：0xc061cba8
 // 组件：Linux

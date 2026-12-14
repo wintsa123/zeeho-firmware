@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrMessageQueuePop 的调用。
+// 功能：实现 CsrHciHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrMessageQueuePop、CsrHciRestoreSavedMessages、CsrPmemFree，操作全局量 PTR_CsrHciRegisterEventHandlerReqHandler_00468380，根据条件分支处理，读写参数对象字段。
 // 名称：CsrHciHandler
 // 地址：0x295524
 // 组件：libGbtsTask.so

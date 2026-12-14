@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __addrconf_sysctl_unregister、kfree 的调用。
+// 功能：退出 IPv6 地址自动配置 net 命名空间：对 net+0x328 与 net+0x324 两个 sysctl 表分别调用 __addrconf_sysctl_unregister 注销，随后 kfree 释放这两个表参数结构。
 // 名称：addrconf_exit_net
 // 地址：0xc06cc81c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message::operator<<(char const(&)[12])：把 12 字节字符串常量写入 Message 的内部字符串流。
 // 名称：operator<<
 // 地址：0x9ef18
 // 组件：libtesting-resources.so

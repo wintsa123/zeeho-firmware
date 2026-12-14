@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：清理代理锁等待：若任务未获得锁则 remove_waiter 移除 waiter，并 fixup_rt_mutex_waiters 修正 waiters 状态。
 // 名称：rt_mutex_cleanup_proxy_lock
 // 地址：0xc043b5e4
 // 组件：Linux

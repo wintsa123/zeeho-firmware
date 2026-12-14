@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_atexit 的调用。
+// 功能：注册全局共享指针 ClientBootstrap 与 TlsConnectionOptions 的进程退出析构回调，保证静态对象有序销毁
 // 名称：FUN_00319708
 // 地址：0x319708
 // 组件：libaws-cpp-sdk-core.so

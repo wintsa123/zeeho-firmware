@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_deallocate_nodes 的调用。
+// 功能：_Hashtable<string,...>::_M_move_assign：释放目标节点与桶，接管源表的节点、桶指针、哈希策略字段与大小，并对源调用 _M_reset。
 // 名称：_M_move_assign
 // 地址：0xc548a
 // 组件：libtesting-resources.so

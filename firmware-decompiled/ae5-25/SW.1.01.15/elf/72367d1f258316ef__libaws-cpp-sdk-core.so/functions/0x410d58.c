@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_credentials_new 的调用。
+// 功能：从字符串创建 AWS 凭证：把 access key/secret key/可选 token 转为字节游标后调用 aws_credentials_new。
 // 名称：aws_credentials_new_from_string
 // 地址：0x410d58
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find、std::__cxx11::string::length 的调用。
+// 功能：从 URI 字符串中提取 scheme 后的 authority（主机及可选端口）并设置
 // 名称：ExtractAndSetAuthority
 // 地址：0x3244ac
 // 组件：libaws-cpp-sdk-core.so

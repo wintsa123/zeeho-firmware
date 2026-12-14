@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 UnknownFieldSet、MergeFrom 的调用。
+// 功能：实现 AddField：设置、写入或发送数据；调用 google::protobuf::UnknownFieldSet::AddField、operator_new、_M_realloc_insert<google::protobuf::UnknownField_const&>、UnknownFieldSet、MergeFrom，使用字符串 "basic_string::_M_construct null not valid"，并访问全局量 LAB_000918e0，根据条件分支处理。
 // 名称：AddField
 // 地址：0x918a4
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_get_error、ERR_error_string_n 的调用。
+// 功能：从 OpenSSL ERR_get_error 取最新错误码并用 ERR_error_string_n 转成文本，写入 AWS 错误日志。
 // 名称：LogErrors
 // 地址：0x38d56e
 // 组件：libaws-cpp-sdk-core.so

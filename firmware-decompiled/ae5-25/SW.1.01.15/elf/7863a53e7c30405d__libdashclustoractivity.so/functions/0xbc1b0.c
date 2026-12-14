@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFile::QFile、QFile::exists 的调用。
+// 功能：InstanceElecConsume::ReadAll：若文本文件存在则只读打开并一次性读取，转本地 8 位编码后按分号拆段、每段按逗号拆成两项，解析为两个整数并 append 为 QPoint 到输出列表。
 // 名称：ReadAll
 // 地址：0xbc1b0
 // 组件：libdashclustoractivity.so

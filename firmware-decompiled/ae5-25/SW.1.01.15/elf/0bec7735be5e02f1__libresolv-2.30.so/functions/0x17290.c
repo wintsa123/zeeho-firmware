@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、__ctype_tolower_loc 的调用。
+// 功能：实现 ns_format_ttl：转换、编码或序列化数据；调用 FUN_00017248、__ctype_b_loc、__ctype_tolower_loc，操作全局量 LAB_0001730a、LAB_00017314，根据条件分支处理，包含循环遍历。
 // 名称：ns_format_ttl
 // 地址：0x17290
 // 组件：libresolv-2.30.so

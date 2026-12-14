@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get_with_offset、CARRY4 的调用。
+// 功能：CUBIC ACK处理：用ACK与发送时间更新最小RTT、delay_min和epoch，检测拥塞避免阶段。
 // 名称：bictcp_acked
 // 地址：0xc06885d8
 // 组件：Linux

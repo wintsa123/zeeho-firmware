@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_free、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0001be78、FUN_0001efb0、FUN_00023904、FUN_0001c53c、sqlite3_free，使用字符串 "recovered %d pages from %s"，并访问全局量 LAB_00041420，根据条件分支处理。
 // 名称：FUN_000413f4
 // 地址：0x413f4
 // 组件：libsqlite3.so.0.8.6

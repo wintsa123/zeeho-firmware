@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PutObjectRequest::PutObjectRequest、Runnable::Runnable 的调用。
+// 功能：实现 PutObjectCallable：设置、写入或发送数据；调用 AlibabaCloud::OSS::OssEncryptionClient::PutObjectCallable、PutObjectRequest::PutObjectRequest、FUN_001aeea0、FUN_001ae5e0、FUN_0017cf3a，返回处理结果。
 // 名称：PutObjectCallable
 // 地址：0x1ae656
 // 组件：libalibabacloud-oss-cpp-sdk.so

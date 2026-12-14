@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：cgroup 迁移收尾：关闭中断后遍历待迁移 css_set 列表，逐个清空 cgrp_cset_link 字段并摘链，调用 put_css_set_locked 释放 css_set 引用，最后恢复中断。
 // 名称：cgroup_migrate_finish
 // 地址：0xc0457998
 // 组件：Linux

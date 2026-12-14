@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _bytesUsed、memcpy 的调用。
+// 功能：实现 fillSilentData：处理相关业务逻辑；调用 ClientRecordRt::fillSilentData、_bytesUsed、memcpy、audioPrint、exit，使用字符串 "<4>[%s %s %s %d] BUG:"，并访问全局量 DAT_00030fc8，根据条件分支处理。
 // 名称：fillSilentData
 // 地址：0x23368
 // 组件：libasclient.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020a34、FUN_000c8e34。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 d、FUN_00020a34、FUN_000c8e34，使用字符串 "WPA: Invalid mode %d (not IBSS/ad-hoc) for WP…"，并访问全局量 LAB_000c9344，根据条件分支处理。
 // 名称：FUN_000c932a
 // 地址：0xc932a
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、screenNumber 的调用。
+// 功能：实现 availableGeometry：处理相关业务逻辑；调用 QDesktopWidget::availableGeometry、QMessageLogger::warning、FUN_41891138、screenNumber，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：availableGeometry
 // 地址：0x4189104c
 // 组件：libQt5Widgets.so.5.3.2

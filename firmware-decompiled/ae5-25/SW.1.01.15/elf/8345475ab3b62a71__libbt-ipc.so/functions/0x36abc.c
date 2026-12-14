@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、hfp_sink_get_clcc_info 的调用。
+// 功能：获取保持状态呼叫：遍历 HFP CLCC 列表查找状态为 hold 的呼叫并填充类型、方向、角色、号码和索引。
 // 名称：BTPhoneMgr_BTPhone_getHoldCall
 // 地址：0x36abc
 // 组件：libbt-ipc.so

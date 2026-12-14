@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar5 + 0x5c 处的函数指针间接调用。
+// 功能：应用虚拟功能（VF）配置：解析 IFLA_VFINFO_LIST、IFLA_VF_INFO，按 VF 编号查找并调用驱动的 ndo_set_vf_mac/vlan/tx_rate/spoofchk/trust/link_state 等回调，未实现返回 -EOPNOTSUPP。
 // 名称：do_setvfinfo
 // 地址：0xc0632744
 // 组件：Linux

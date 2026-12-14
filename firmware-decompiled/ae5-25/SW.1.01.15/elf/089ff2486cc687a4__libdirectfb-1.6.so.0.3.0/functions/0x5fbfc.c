@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dfb_wm_post_init：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_000c0f20、DAT_000c0f24，使用常量 0x0005fc0e、0x158。
 // 名称：dfb_wm_post_init
 // 地址：0x5fbfc
 // 组件：libdirectfb-1.6.so.0.3.0

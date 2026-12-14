@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrZero、CsrBtBdAddrEq 的调用。
+// 功能：实现 CsrBtHiddActivateIdleHandler：处理相关业务逻辑；调用 CsrBtBdAddrZero、CsrBtBdAddrEq、CsrPmemFree、FUN_0014bbb8、CsrGeneralExceptionWithInfo，使用字符串 "Wrong bdAddr handle"，并访问全局量 DAT_0030255c，根据条件分支处理。
 // 名称：CsrBtHiddActivateIdleHandler
 // 地址：0x14bfe8
 // 组件：libGbtsTask.so

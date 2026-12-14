@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 n 个 double 值初始化为 0.0 并返回尾指针（__uninitialized_default_n_1 的优化实现）。
 // 名称：__uninit_default_n<double*,unsigned_int>
 // 地址：0xd06ea
 // 组件：libtesting-resources.so

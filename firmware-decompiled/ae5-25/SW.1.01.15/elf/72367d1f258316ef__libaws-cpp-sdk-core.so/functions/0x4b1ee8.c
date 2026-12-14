@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_004a4ae4。
+// 功能：结合 TLS 版本与握手类型判断 TLS1.3 标志条件
 // 名称：FUN_004b1ee8
 // 地址：0x4b1ee8
 // 组件：libaws-cpp-sdk-core.so

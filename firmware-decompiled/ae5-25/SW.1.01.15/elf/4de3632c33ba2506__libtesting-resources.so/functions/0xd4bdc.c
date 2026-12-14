@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：从 std::tuple 的第 0 项取出 const string 引用并返回。
 // 名称：__get_helper<0u,std::__cxx11::string_const&>
 // 地址：0xd4bdc
 // 组件：libtesting-resources.so

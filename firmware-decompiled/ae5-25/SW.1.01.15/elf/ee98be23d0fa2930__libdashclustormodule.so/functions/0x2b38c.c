@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：请求读取本机蓝牙地址。
 // 名称：dashclustorModule_getBtDeviceAddr
 // 地址：0x2b38c
 // 组件：libdashclustormodule.so

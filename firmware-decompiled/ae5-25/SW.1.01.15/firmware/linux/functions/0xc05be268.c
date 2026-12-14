@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_stop、usb_deregister 的调用。
+// 功能：清理 USB hub 子系统：停止 khubd 线程并注销 hub 驱动。
 // 名称：usb_hub_cleanup
 // 地址：0xc05be268
 // 组件：Linux

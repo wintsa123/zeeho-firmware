@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _parse_integer 的调用。
+// 功能：dname_to_vma_addr：解析 /proc/pid/map_files 目录项的 16 进制地址范围；_parse_integer 解析 "start-end" 两段十六进制数，要求中间为 '-' 且结尾 NUL，成功写入起止地址，格式错误返回 -EINVAL。
 // 名称：dname_to_vma_addr
 // 地址：0xc04c55e4
 // 组件：Linux

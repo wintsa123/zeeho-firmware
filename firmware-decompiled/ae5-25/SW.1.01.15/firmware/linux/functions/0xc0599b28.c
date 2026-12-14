@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的恢复路径（scsi_device_resume），调用 scsi_run_queue。
+// 功能：恢复 SCSI 设备到运行状态并运行其请求队列。
 // 名称：scsi_device_resume
 // 地址：0xc0599b28
 // 组件：Linux

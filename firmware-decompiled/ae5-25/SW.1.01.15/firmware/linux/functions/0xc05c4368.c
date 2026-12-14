@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的释放路径（usb_driver_release_interface），调用 device_release_driver、mutex_lock、usb_unbind_interface。
+// 功能：驱动主动释放接口：校验接口确实绑定到该驱动，置 releasing 状态，已绑定驱动时直接调用 usb_unbind_interface，否则走 device_release_driver。
 // 名称：usb_driver_release_interface
 // 地址：0xc05c4368
 // 组件：Linux

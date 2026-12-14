@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::freeNode、QHashData::rehash 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00012a48、FUN_00012a98、FUN_000127f8、QHashData::freeNode、QHashData::rehash，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00012b70
 // 地址：0x12b70
 // 组件：libqevdevmouseplugin.so

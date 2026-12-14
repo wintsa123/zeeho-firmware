@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::signal_btMusic_Play_Status：蓝牙音乐播放状态通知；记录状态到 this+0x1e4，状态为 1 时经宿主 vtable+0x10c 通知界面，状态为 0 或 2 时经 vtable+0x110 通知。
 // 名称：signal_btMusic_Play_Status
 // 地址：0xff3ec
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_pm_qos_add_request 的调用。
+// 功能：为设备父级添加 PM QoS 请求：取父设备后转调 dev_pm_qos_add_request。
 // 名称：dev_pm_qos_add_ancestor_request
 // 地址：0xc05899e8
 // 组件：Linux

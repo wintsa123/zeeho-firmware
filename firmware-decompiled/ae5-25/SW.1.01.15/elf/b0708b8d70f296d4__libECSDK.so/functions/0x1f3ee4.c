@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lh_doall、lh_free 的调用。
+// 功能：实现 OBJ_NAME_cleanup：清理、释放相关资源或注销对象；调用 lh_doall、lh_free、sk_pop_free，操作全局量 DAT_00372c58、DAT_00372c5c，根据条件分支处理。
 // 名称：OBJ_NAME_cleanup
 // 地址：0x1f3ee4
 // 组件：libECSDK.so

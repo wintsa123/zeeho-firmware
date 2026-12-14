@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_chk_bb_rf_pkg_set_valid、printk 的调用。
+// 功能：实现 odm_dm_init：初始化、分配或创建对象并建立所需关联；调用 phydm_chk_bb_rf_pkg_set_valid、printk、halrf_init、phydm_supportability_init、phydm_pause_func_init，使用字符串 "[Warning][%s] Init fail "，根据条件分支处理，返回处理结果。
 // 名称：odm_dm_init
 // 地址：0xd1354
 // 组件：8733bs.ko

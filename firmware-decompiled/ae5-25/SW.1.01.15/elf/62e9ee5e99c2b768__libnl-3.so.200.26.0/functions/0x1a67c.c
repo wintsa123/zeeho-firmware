@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 0。
+// 功能：实现 nl_syserr2nlerr：处理相关业务逻辑；使用字符串 "Attribute max length exceeded"，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nl_syserr2nlerr
 // 地址：0x1a67c
 // 组件：libnl-3.so.200.26.0

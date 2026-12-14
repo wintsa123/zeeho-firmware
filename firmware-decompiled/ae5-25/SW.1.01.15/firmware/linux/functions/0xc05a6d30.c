@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、sg_add_request 的调用。
+// 功能：sg 新写接口：从用户态读取请求头，分配并填充 sg_request，校验 SCSI 命令合法性，设置超时后调用 sg_common_write 提交请求。
 // 名称：sg_new_write
 // 地址：0xc05a6d30
 // 组件：Linux

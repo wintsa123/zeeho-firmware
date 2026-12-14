@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：切换 cache_only 模式：为真时所有访问只走缓存，不访问硬件。
 // 名称：regcache_cache_only
 // 地址：0xc058e77c
 // 组件：Linux

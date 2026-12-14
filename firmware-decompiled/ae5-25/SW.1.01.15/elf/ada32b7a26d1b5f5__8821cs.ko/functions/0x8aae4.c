@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dump_sec_cam_map 的调用。
+// 功能：实现 proc_get_sec_cam：查询、读取或获取所需数据；调用 printk、dump_sec_cam_map、_rtw_read16、seq_printf、dump_sec_cam，使用字符串 "%s%sRTW: sec_cap:0x%02x "，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_sec_cam
 // 地址：0x8aae4
 // 组件：8821cs.ko

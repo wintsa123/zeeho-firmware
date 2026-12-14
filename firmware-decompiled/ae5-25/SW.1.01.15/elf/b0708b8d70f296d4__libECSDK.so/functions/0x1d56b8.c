@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EVP_PKEY_CTX_ctrl_str：处理相关业务逻辑；调用 ERR_put_error、strcmp、EVP_get_digestbyname、EVP_PKEY_CTX_ctrl，使用字符串 "pmeth_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：EVP_PKEY_CTX_ctrl_str
 // 地址：0x1d56b8
 // 组件：libECSDK.so

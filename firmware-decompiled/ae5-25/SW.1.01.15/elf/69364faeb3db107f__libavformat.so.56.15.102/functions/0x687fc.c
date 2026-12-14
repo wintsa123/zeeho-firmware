@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_flush、av_log 的调用。
+// 功能：实现 av_write_frame：中止执行流程或报告断言失败；调用 avio_flush、av_log、FUN_00067794、av_rescale_q、av_rescale_q_rnd，使用字符串 "Invalid packet stream index: %d "，并访问全局量 LAB_00068a40，根据条件分支处理。
 // 名称：av_write_frame
 // 地址：0x687fc
 // 组件：libavformat.so.56.15.102

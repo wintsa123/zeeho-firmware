@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、icmpv6_param_prob 的调用。
+// 功能：处理IPv6 Jumbo Payload选项：校验声明长度，pskb_trim_rcsum裁剪报文长度，非法时发ICMPv6参数问题并释放skb。
 // 名称：ipv6_hop_jumbo
 // 地址：0xc06b7d84
 // 组件：Linux

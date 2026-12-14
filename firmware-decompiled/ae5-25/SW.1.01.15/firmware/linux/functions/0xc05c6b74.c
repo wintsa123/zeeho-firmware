@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、kstrtobool 的调用。
+// 功能：启用或停用 USB2 硬件 LPM：解析 bool、更新标志并调用 HCD 的 enable_usb2_hardware_lpm 开关。
 // 名称：usb2_hardware_lpm_store
 // 地址：0xc05c6b74
 // 组件：Linux

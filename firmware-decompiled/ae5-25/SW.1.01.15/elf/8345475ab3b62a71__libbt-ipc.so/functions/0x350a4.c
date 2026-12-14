@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、app_get_database 的调用。
+// 功能：读取本地配对 PIN 码（数据库偏移 0x62 的字符串）到调用方缓冲。
 // 名称：BTSrv_getLocalPin
 // 地址：0x350a4
 // 组件：libbt-ipc.so

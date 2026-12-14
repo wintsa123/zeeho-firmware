@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：停止 APP 管理器、清空全局监听器并复位初始化标志。
 // 名称：release
 // 地址：0x4c0dc
 // 组件：libECSDKFramework.so

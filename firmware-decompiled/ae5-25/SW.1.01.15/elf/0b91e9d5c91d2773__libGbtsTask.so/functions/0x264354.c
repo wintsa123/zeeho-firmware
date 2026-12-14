@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_client_locks 的调用。
+// 功能：实现 dm_acl_unlock：执行同步、等待或加解锁操作；调用 dm_acl_client_locks、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_unlock
 // 地址：0x264354
 // 组件：libGbtsTask.so

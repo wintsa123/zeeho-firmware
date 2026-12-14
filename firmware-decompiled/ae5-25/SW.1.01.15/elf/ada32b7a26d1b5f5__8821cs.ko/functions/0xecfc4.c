@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ODM_delay_ms、odm_get_bb_reg 的调用。
+// 功能：实现 halrf_mode：处理相关业务逻辑；调用 ODM_delay_ms、odm_get_bb_reg、halrf_compare、halrf_minmax_compare、printk，使用字符串 "%s%sRTW: [RF] [DACK]i_min=0x%x, i_max=0x%x"，并访问全局量 LAB_000ed19a，根据条件分支处理。
 // 名称：halrf_mode
 // 地址：0xecfc4
 // 组件：8821cs.ko

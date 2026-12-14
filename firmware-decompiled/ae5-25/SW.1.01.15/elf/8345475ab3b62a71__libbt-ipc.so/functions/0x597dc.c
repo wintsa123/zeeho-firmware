@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、blueware_create_event 的调用。
+// 功能：请求指定连接的安全等级：已满足时上报当前安全等级事件，不足时记录目标等级并置位连接安全请求标志 0x20，无连接则上报等级 0。
 // 名称：gap_request_security_level
 // 地址：0x597dc
 // 组件：libbt-ipc.so

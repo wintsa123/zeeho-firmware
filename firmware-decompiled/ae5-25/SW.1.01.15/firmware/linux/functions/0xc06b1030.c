@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：igmp6_mc 序列遍历推进：跳过空设备，定位下一个 inet6_dev 及其组播地址项。
 // 名称：igmp6_mc_get_next
 // 地址：0xc06b1030
 // 组件：Linux

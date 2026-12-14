@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtoull_from_user、get_pid_task 的调用。
+// 功能：timerslack_ns_write：/proc/pid/timerslack_ns 写入；kstrtoull_from_user 解析十进制 u64，get_pid_task 取任务，非自身须 capable(0x17) 且 cap_task_setscheduler 通过，值为 0 时恢复默认 task+0x460，否则把新值写到 task+0x458，返回写入长度。
 // 名称：timerslack_ns_write
 // 地址：0xc04c43b4
 // 组件：Linux

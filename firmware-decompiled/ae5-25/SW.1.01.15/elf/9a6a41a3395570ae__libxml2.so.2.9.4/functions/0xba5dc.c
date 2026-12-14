@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrlen、xmlTextWriterWriteRawLen 的调用。
+// 功能：实现 xmlTextWriterWriteRaw：设置、写入或发送数据；调用 xmlStrlen、xmlTextWriterWriteRawLen。
 // 名称：xmlTextWriterWriteRaw
 // 地址：0xba5dc
 // 组件：libxml2.so.2.9.4

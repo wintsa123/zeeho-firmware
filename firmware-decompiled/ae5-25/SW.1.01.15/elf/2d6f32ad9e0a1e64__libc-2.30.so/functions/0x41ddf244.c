@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen、wmemset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_41de101c、wcslen、wmemset、wmemcpy、towupper_l，操作全局量 LAB_41ddf2f4、LAB_41ddf2d0，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_41ddf244
 // 地址：0x41ddf244
 // 组件：libc-2.30.so

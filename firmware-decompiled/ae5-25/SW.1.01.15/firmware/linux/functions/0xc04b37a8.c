@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkdev_put 的调用。
+// 功能：块设备文件 release：从 file->private_data 取 bdev，用 file->f_mode 调用 blkdev_put 关闭设备并返回 0
 // 名称：blkdev_close
 // 地址：0xc04b37a8
 // 组件：Linux

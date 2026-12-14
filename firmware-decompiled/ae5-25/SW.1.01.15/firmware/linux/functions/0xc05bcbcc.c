@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_autoresume_device 的调用。
+// 功能：执行 USB 远程唤醒：获取设备自动恢复锁并完成设备唤醒流程。
 // 名称：usb_remote_wakeup
 // 地址：0xc05bcbcc
 // 组件：Linux

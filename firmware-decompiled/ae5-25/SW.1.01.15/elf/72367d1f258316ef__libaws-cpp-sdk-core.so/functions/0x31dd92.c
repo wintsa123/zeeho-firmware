@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HttpRequest::GetContinueRequestHandler、std::function::operator_cast_to_bool 的调用。
+// 功能：检查请求是否配置 ContinueRequestHandler，若存在则调用并返回其结果，否则默认返回 1 允许继续
 // 名称：ContinueRequest
 // 地址：0x31dd92
 // 组件：libaws-cpp-sdk-core.so

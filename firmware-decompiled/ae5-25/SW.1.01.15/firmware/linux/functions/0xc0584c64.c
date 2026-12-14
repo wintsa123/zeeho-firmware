@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_find_device、put_device 的调用。
+// 功能：sysfs unbind 属性：按名称查找设备，确认其当前驱动就是该驱动后解除绑定。
 // 名称：unbind_store
 // 地址：0xc0584c64
 // 组件：Linux

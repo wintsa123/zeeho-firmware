@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Free 的调用。
+// 功能：Aws::Delete<Aws::FileSystem::Directory>：对多态 Directory 对象执行虚析构并按 vtable 前的对象偏移校正后释放内存。
 // 名称：Delete<Aws::FileSystem::Directory>
 // 地址：0x3654a
 // 组件：libvehiclesignalmodule.so

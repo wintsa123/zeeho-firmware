@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::IsPrintableAscii、std::ios_base::flags 的调用。
+// 功能：将单个字符以可读转义形式输出到流：非可打印字符输出 \\xHH 并返回 1，普通字符直接输出返回 0。
 // 名称：FUN_000b6fce
 // 地址：0xb6fce
 // 组件：libtesting-resources.so

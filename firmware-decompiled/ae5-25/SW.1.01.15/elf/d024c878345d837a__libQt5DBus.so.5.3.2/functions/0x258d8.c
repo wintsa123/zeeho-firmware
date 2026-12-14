@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QThread::currentThread 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMutex::lock、FUN_0002b5e4、FUN_0002b59a、FUN_0002b602、QThread::currentThread，操作全局量 LAB_00025996，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000258d8
 // 地址：0x258d8
 // 组件：libQt5DBus.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 call_rcu_sched 的调用。
+// 功能：从设备异常规则链表中移除权限位：遍历链表匹配 type/major/minor，清除给定访问位；若访问位变为 0 则摘链并 call_rcu_sched 延迟释放该结构。
 // 名称：dev_exception_rm
 // 地址：0xc050482c
 // 组件：Linux

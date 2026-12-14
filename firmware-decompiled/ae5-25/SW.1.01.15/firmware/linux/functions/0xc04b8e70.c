@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fasync_helper 的调用。
+// 功能：fsnotify 异步通知设置：调用 fasync_helper 注册/注销文件 fasync 结构，失败返回 -EINVAL（0xfffffffb），成功返回 0
 // 名称：fsnotify_fasync
 // 地址：0xc04b8e70
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、scnprintf 的调用。
+// 功能：实现 fill_periodic_buffer：处理相关业务逻辑；调用 kmem_cache_alloc、scnprintf、disableIRQinterrupts、kfree，使用字符串 "size = %d "，并访问全局量 LAB_00010aa2，根据条件分支处理。
 // 名称：fill_periodic_buffer
 // 地址：0x109c8
 // 组件：ohci-hcd.ko

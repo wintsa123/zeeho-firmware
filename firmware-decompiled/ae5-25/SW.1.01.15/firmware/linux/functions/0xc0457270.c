@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_putc 的调用。
+// 功能：输出当前 cgroup 的 release_agent 路径，并在末尾追加换行符。
 // 名称：cgroup_release_agent_show
 // 地址：0xc0457270
 // 组件：Linux

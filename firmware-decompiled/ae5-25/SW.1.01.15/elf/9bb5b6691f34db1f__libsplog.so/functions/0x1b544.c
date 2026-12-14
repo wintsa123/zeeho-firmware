@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 klogctl、android_log_format_new 的调用。
+// 功能：实现 logFilterInit：初始化、分配或创建对象并建立所需关联；调用 splog::LogService::logFilterInit、klogctl、android_log_format_new、setLogFormat、__android_log_print，使用字符串 "fail to set format init,format is :%s "，并访问全局量 DAT_0001bc28，根据条件分支处理。
 // 名称：logFilterInit
 // 地址：0x1b544
 // 组件：libsplog.so

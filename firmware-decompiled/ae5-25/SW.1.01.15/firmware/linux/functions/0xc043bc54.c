@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、pm_qos_update_target 的调用。
+// 功能：更新已注册 PM QoS 请求的值：范围检查后调用 pm_qos_update_target 重新计算聚合约束并通知。
 // 名称：pm_qos_update_request
 // 地址：0xc043bc54
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort、audio_recorder_impl_destory 的调用。
+// 功能：实现 bt_audio_record_destory：中止执行流程或报告断言失败；调用 printf、abort、audio_recorder_impl_destory，使用字符串 "[%s][%s][line is %d] CHECK_API is not success…"，根据条件分支处理，返回处理结果。
 // 名称：bt_audio_record_destory
 // 地址：0x14f78
 // 组件：libbt_extra.so

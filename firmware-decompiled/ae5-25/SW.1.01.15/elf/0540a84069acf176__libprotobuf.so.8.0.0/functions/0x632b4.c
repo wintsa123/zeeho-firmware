@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_assign、internal::RepeatedPtrFieldBase::Reserve 的调用。
+// 功能：实现 CopyTo：复制、移动或整理数据；调用 google::protobuf::FileDescriptor::CopyTo、operator_new、std::__cxx11::string::_M_assign、internal::RepeatedPtrFieldBase::Reserve、internal::StringTypeHandlerBase::New_abi_cxx11_，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CopyTo
 // 地址：0x632b4
 // 组件：libprotobuf.so.8.0.0

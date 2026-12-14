@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QPlatformWindow::initialGeometry。
+// 功能：内部函数：设置、写入或发送数据；读写参数对象字段。
 // 名称：FUN_41add15c
 // 地址：0x41add15c
 // 组件：libQt5Gui.so.5.3.2

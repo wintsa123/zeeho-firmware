@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __wake_up_sync_key、sock_wake_async 的调用。
+// 功能：默认可读回调：唤醒 sk_sleep 上的读等待者，启用异步通知时发送读事件。
 // 名称：sock_def_readable
 // 地址：0xc0618d50
 // 组件：Linux

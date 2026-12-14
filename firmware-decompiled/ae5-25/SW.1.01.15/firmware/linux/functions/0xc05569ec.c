@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar3 与掩码 0x1000 按位与的结果是否为零。
+// 功能：解码 termios 输出波特率：根据 c_cflag 的 CBAUD 位域查标准波特率表，BOTHER 时返回 c_ospeed，非法值返回 0
 // 名称：tty_termios_baud_rate
 // 地址：0xc05569ec
 // 组件：Linux

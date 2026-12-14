@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：ChannelHandler C 回调 s_ProcessShutdown：把方向、错误码与关闭标志转发给虚表 process_shutdown（偏移 0x14）。
 // 名称：s_ProcessShutdown
 // 地址：0x4016ca
 // 组件：libaws-cpp-sdk-core.so

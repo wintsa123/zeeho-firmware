@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearch 的调用。
+// 功能：实现 CsrBtCmRfcSetElementCounter：设置、写入或发送数据；调用 CsrCmnListSearch、__stack_chk_fail，操作全局量 DAT_001b2d31、LAB_001b32c8，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmRfcSetElementCounter
 // 地址：0x1b3274
 // 组件：libGbtsTask.so

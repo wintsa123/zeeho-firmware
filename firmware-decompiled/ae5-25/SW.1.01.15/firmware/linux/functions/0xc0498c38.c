@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、lookup_mnt 的调用。
+// 功能：跟随托管 dentry：循环 lookup_mnt 进入挂载点；若 dentry 为需重验证（NEED_REVAL）则返回提示；遇自动挂载标志则调用 d_op->d_automount 并用 finish_automount 完成，统计是否需要重验证。
 // 名称：follow_managed
 // 地址：0xc0498c38
 // 组件：Linux

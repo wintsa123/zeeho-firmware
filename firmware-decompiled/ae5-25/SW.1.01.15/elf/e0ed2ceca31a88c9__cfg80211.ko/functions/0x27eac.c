@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 func_0x00027e80、nl80211_send_assoc_timeout 的调用。
+// 功能：实现 cfg80211_assoc_timeout：执行同步、等待或加解锁操作；调用 func_0x00027e80、nl80211_send_assoc_timeout、cfg80211_sme_assoc_timeout、HintPreloadData、ExclusiveAccess，使用字符串 "net/wireless/core.h"，并访问全局量 LAB_00027ef0，根据条件分支处理。
 // 名称：cfg80211_assoc_timeout
 // 地址：0x27eac
 // 组件：cfg80211.ko

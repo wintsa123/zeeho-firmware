@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、__hid_register_driver 的调用。
+// 功能：配件功能绑定：通过 __hid_register_driver 注册 android HID 驱动，调用 usb_interface_id 申请接口并记录日志，usb_ep_autoconfig_ss 为 IN/OUT 批量端点自动配置，初始化端点描述符与请求链表，分配配件设备结构及请求；失败时注销 HID 驱动、释放请求并返回错误码。
 // 名称：acc_function_bind
 // 地址：0xc05e1094
 // 组件：Linux

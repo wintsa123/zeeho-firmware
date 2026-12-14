@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip_make_skb、udp_send_skb 的调用。
+// 功能：提交 UDP cork 数据：调用 __ip_make_skb 根据 cork 缓冲构造完整 skb，成功则交给 udp_send_skb 发送，随后清零 cork pending 标志与长度。
 // 名称：udp_push_pending_frames
 // 地址：0xc067265c
 // 组件：Linux

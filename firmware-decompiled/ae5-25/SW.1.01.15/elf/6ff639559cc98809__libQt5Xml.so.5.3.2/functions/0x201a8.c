@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDomNode::QDomNode 的调用。
+// 功能：实现 item：处理相关业务逻辑；调用 QDomNodeList::item、QDomNode::QDomNode、FUN_00020170，根据条件分支处理，返回处理结果。
 // 名称：item
 // 地址：0x201a8
 // 组件：libQt5Xml.so.5.3.2

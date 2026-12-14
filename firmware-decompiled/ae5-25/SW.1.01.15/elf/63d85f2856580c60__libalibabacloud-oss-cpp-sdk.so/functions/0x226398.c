@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 run：解析输入并执行相应处理流程；调用 AlibabaCloud::OSS::Runnable::run、operator，返回处理结果。
 // 名称：run
 // 地址：0x226398
 // 组件：libalibabacloud-oss-cpp-sdk.so

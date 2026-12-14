@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 release_my_map_info_list：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、FUN_00011b0c、pthread_mutex_unlock，操作全局量 DAT_00023158，根据条件分支处理，读写参数对象字段。
 // 名称：release_my_map_info_list
 // 地址：0x11c30
 // 组件：libcorkscrew.so

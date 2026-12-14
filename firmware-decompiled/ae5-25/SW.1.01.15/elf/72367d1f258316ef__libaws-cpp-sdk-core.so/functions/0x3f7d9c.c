@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release 的调用。
+// 功能：销毁 HttpStream 包装对象：通过对象虚表首项调用虚析构，再用 aws_mem_release 释放 wrapper 内存。
 // 名称：Delete<Aws::Crt::Http::HttpStream>
 // 地址：0x3f7d9c
 // 组件：libaws-cpp-sdk-core.so

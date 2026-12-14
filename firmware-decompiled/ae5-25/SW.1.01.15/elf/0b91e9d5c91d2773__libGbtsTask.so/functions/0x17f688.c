@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ap_get_module、CsrBtScSetSecInLevel 的调用。
+// 功能：实现 CsrBtSppMapSecurityInLevel：处理相关业务逻辑；调用 ap_get_module、CsrBtScSetSecInLevel、__stack_chk_fail，根据条件分支处理。
 // 名称：CsrBtSppMapSecurityInLevel
 // 地址：0x17f688
 // 组件：libGbtsTask.so

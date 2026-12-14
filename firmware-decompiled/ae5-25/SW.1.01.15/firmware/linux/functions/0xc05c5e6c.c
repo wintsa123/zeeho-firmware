@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 device_destroy、down_write 的调用。
+// 功能：注销 usbmisc 字符设备：销毁 device 节点、清空 usb_minors 对应槽、置 minor 为 -1，类引用计数归零时销毁类。
 // 名称：usb_deregister_dev
 // 地址：0xc05c5e6c
 // 组件：Linux

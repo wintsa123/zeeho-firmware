@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QModelIndex::isValid 的调用。
+// 功能：设备列表模型 flags：index 有效时返回 3（可选且可用），否则返回 0。
 // 名称：flags
 // 地址：0x163184
 // 组件：libdashclustoractivity.so

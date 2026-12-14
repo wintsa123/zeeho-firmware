@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：增加 HTTP 连接引用计数：断言连接非空后对其引用计数原子加 1。
 // 名称：aws_http_connection_acquire
 // 地址：0x422ae4
 // 组件：libaws-cpp-sdk-core.so

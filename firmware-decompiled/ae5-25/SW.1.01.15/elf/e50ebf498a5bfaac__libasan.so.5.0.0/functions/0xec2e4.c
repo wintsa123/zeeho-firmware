@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __sanitizer_get_module_and_offset_for_pc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000e39e4、FUN_000ec26c、FUN_000e3a54、FUN_000eb764，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_000ec2e4
 // 地址：0xec2e4
 // 组件：libasan.so.5.0.0

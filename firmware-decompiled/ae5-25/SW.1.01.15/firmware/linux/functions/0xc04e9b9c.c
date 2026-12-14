@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：枚举 overlay 路径层次：index 0 返回 upper 路径，之后依次返回各 lower 路径，按层数计算下一索引，末层返回 -1，非法索引触发 software_udf。
 // 名称：ovl_path_next
 // 地址：0xc04e9b9c
 // 组件：Linux

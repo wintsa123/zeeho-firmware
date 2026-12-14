@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_create_empty_dir、sysfs_warn_dup 的调用。
+// 功能：在 kobject 的 sysfs 目录下调用 kernfs_create_empty_dir 创建空目录作为挂载点，遇到 -EEXIST 时调用 sysfs_warn_dup 报告重名。
 // 名称：sysfs_create_mount_point
 // 地址：0xc04ceb58
 // 组件：Linux

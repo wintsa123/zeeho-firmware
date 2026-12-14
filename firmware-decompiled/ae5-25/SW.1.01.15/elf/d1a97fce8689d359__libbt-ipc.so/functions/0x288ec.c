@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 str_to_BTAddr_t、str_to_int 的调用。
+// 功能：实现 gatt_command_callback_ancs_dataind：处理相关业务逻辑；调用 str_to_BTAddr_t、memset、str_to_int、is_log_enable、get_log_level，使用字符串 "goc-ipc"，并访问全局量 LAB_00028abc，根据条件分支处理。
 // 名称：gatt_command_callback_ancs_dataind
 // 地址：0x288ec
 // 组件：libbt-ipc.so

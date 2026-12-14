@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_attr_setdetachstate、pthread_attr_setstacksize 的调用。
+// 功能：实现 Start：初始化、分配或创建对象并建立所需关联；调用 webrtc::ThreadPosix::Start、pthread_attr_setdetachstate、pthread_attr_setstacksize、pthread_create、sched_get_priority_min，操作全局量 LAB_00043346、LAB_00043500_1，按多分支选择处理路径，读写参数对象字段。
 // 名称：Start
 // 地址：0x432f0
 // 组件：libwapm.so

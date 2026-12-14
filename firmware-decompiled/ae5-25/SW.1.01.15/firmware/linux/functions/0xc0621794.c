@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gen_estimator_active、nla_put_64bit 的调用。
+// 功能：复制速率估计统计：检查 rate_est 对应估计器是否激活（gen_estimator_active），用 nla_put_64bit 写入 bps/pps 64 位属性，失败 kfree 并返回 -1。
 // 名称：gnet_stats_copy_rate_est
 // 地址：0xc0621794
 // 组件：Linux

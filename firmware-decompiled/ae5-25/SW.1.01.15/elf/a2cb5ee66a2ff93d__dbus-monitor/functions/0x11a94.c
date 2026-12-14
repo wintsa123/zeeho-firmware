@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_get_type、dbus_message_get_sender 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 dbus_message_get_type、dbus_message_get_sender、dbus_message_get_destination、printf、dbus_message_get_serial，使用字符串 "(unknown message type)"，并访问全局量 PTR_s_method_call_00012300，按多分支选择处理路径。
 // 名称：FUN_00011a94
 // 地址：0x11a94
 // 组件：dbus-monitor

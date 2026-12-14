@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：校验指定字节数不超过剩余可读长度后，仅推进读游标而不复制数据
 // 名称：FUN_00482cec
 // 地址：0x482cec
 // 组件：libaws-cpp-sdk-core.so

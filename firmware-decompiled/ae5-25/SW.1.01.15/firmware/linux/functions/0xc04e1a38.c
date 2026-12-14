@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_allow_current_process_part_0、get_jiffies_64 的调用。
+// 功能：FUSE 权限检查：按 allow_other/默认权限标志判断当前进程放行条件，需要时刷新属性并调用 generic_permission；属性过期或访问可缓存时发送 FUSE_ACCESS 请求向守护进程确认权限并计算访问掩码。
 // 名称：fuse_permission
 // 地址：0xc04e1a38
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：geniv 包装的 setauthsize：取内部 AEAD tfm，校验并设置其认证标签长度，成功后同步更新外层 tfm 的状态字段。
 // 名称：aead_geniv_setauthsize
 // 地址：0xc0506a40
 // 组件：Linux

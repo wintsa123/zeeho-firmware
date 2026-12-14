@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、pthread_mutex_init 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 block、android::RefBase::RefBase、operator_new、pthread_mutex_init、android::SortedVectorImpl::SortedVectorImpl，操作全局量 DAT_000412c4、PTR_LAB_0001a754_1_000412e8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001a64a
 // 地址：0x1a64a
 // 组件：device_server

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::VectorImpl::VectorImpl、__aeabi_atexit 的调用。
+// 功能：实现 entry：初始化全局对象并登记析构回调；调用 android::VectorImpl::VectorImpl、__aeabi_atexit、android::BufferedTextOutput::BufferedTextOutput、pthread_mutex_init，操作全局量 PTR__Vector_00045150、DAT_00048760。
 // 名称：entry
 // 地址：0x28a60
 // 组件：libbinder.so

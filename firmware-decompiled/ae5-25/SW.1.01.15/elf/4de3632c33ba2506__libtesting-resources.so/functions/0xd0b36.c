@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 uninitialized_copy，把 move_iterator/const_iterator 源区间搬到未初始化 unsigned int 存储并返回尾指针。
 // 名称：__uninitialized_copy_a<std::move_iterator<unsigned_int*>,unsigned_int*,unsigned_int>
 // 地址：0xd0b36
 // 组件：libtesting-resources.so

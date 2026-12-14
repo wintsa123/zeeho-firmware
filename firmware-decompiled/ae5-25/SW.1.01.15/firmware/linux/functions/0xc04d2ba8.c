@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、kmem_cache_alloc 的调用。
+// 功能：读取 SquashFS 目录：分配临时目录项缓冲并从元数据读取条目，跳过 "."/".." 等首两项，按 dir_context 填充名称、inode 号和类型，处理名缓冲大小与错误。
 // 名称：squashfs_readdir
 // 地址：0xc04d2ba8
 // 组件：Linux

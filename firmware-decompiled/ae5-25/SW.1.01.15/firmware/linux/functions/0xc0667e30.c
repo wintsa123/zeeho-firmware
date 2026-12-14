@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_mtup_init、tcp_sync_mss 的调用。
+// 功能：发起主动 TCP 连接：初始化序号、窗口、选项与 MSS，查找路由、构造 SYN skb、设置重传定时器并发送 SYN，处理快速打开 cookie。
 // 名称：tcp_connect
 // 地址：0xc0667e30
 // 组件：Linux

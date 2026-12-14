@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SPDeviceImpl::SPDeviceImpl、SPDeviceImpl 的调用。
+// 功能：实现 attach：处理相关业务逻辑；调用 sp_device::SPDeviceManagerCallbackWapper::attach、SPDeviceImpl::SPDeviceImpl、pthread_mutex_lock、pthread_mutex_unlock、SPDeviceImpl::~SPDeviceImpl，根据条件分支处理，返回处理结果。
 // 名称：attach
 // 地址：0x15234
 // 组件：libdevice_manager.so.2.0.6

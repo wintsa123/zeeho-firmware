@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lock_timer、posix_cpu_timer_schedule 的调用。
+// 功能：信号投递路径中调度下一个 POSIX timer：锁定时器、按需启动 hrtimer 并处理 CPU timer
 // 名称：do_schedule_next_timer
 // 地址：0xc04462f4
 // 组件：Linux

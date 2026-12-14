@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ActivityManagerImpl::self、QSharedPointer 的调用。
+// 功能：获取活动管理器接口共享指针：调用 ActivityManagerImpl::self() 后把数据指针调整为 ActivityManager 基类子对象（偏移 8 字节），并复制共享引用块返回。
 // 名称：self
 // 地址：0x41fa186c
 // 组件：libappframework.so.1.0.0

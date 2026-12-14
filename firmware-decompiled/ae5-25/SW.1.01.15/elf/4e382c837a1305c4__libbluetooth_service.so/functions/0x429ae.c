@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 p_Var1 偏移 4 处的操作。
+// 功能：实现 _M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vec…：查询、读取或获取所需数据；调用 std::allocator<unsigned char> > const, unsigned int> > >::_Alloc_node>、std::allocator<unsigned_char>>const,unsigned_int>>>::_Alloc_node>、FU…
 // 名称：_M_copy<std::_Rb_tree<std::vector<unsigned_char,std::allocator<unsigned_char>>,std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>,std::_Select1st<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>,std::less<std::vector<unsigned_char,std::allocator<unsigned_char>>>,std::allocator<std::pair<std::vector<unsigned_char,std::allocator<unsigned_char>>const,unsigned_int>>>::_Alloc_node>
 // 地址：0x429ae
 // 组件：libbluetooth_service.so

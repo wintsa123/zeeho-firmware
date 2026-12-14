@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xfrm_policy_check、__pskb_pull_tail 的调用。
+// 功能：ICMPv6 报文主接收：校验长度与校验和，按类型分发给 echo、MLD、NDISC、错误通知和 ping 处理逻辑。
 // 名称：icmpv6_rcv
 // 地址：0xc06b0900
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_put_dev、usb_put_intf 的调用。
+// 功能：释放 usb_hub 结构：释放 hub 的接口与设备引用并 kfree。
 // 名称：hub_release
 // 地址：0xc05b9a70
 // 组件：Linux

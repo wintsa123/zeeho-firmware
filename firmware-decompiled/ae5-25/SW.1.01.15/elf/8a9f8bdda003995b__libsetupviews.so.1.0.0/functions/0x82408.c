@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：TouchCalibration::returnBtnReleased：当前校准点序号为 0 时调用 deleteLater 关闭校准界面，否则序号减 1 并调用 setTouchPostion 回到上一个触摸点。
 // 名称：returnBtnReleased
 // 地址：0x82408
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_strdup、ERR_put_error 的调用。
+// 功能：实现 UI_dup_input_boolean：处理相关业务逻辑；调用 BUF_strdup、ERR_put_error、FUN_002171f8、CRYPTO_free，使用字符串 "ui_lib.c"，根据条件分支处理。
 // 名称：UI_dup_input_boolean
 // 地址：0x21769c
 // 组件：libECSDK.so

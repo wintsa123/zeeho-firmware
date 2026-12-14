@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：CBC 记录解密：解密 CBC 记录、校验填充并移除 MAC；主要调用 __aeabi_uidivmod、FUN_00482df8、FUN_00482e40、FUN_00514ee0；失败返回 -1。
 // 名称：FUN_004c75b0
 // 地址：0x4c75b0
 // 组件：libaws-cpp-sdk-core.so

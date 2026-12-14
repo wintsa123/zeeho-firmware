@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：BaseWidget::slots_charging_time：充电剩余时间显示槽；0x3ff 视为无数据传 (0,0)，否则把 param 按秒除以 60 得到小时与分钟余数，经 vtable+0x1c0 传出。
 // 名称：slots_charging_time
 // 地址：0x102b08
 // 组件：libdashclustoractivity.so

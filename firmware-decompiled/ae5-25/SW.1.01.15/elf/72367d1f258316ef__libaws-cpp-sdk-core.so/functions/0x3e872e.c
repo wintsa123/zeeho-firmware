@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_date_time_as_millis、count 的调用。
+// 功能：DateTime 减去一个毫秒 duration：将当前毫秒值与 duration::count() 相减，用差值构造返回的 DateTime。
 // 名称：operator-
 // 地址：0x3e872e
 // 组件：libaws-cpp-sdk-core.so

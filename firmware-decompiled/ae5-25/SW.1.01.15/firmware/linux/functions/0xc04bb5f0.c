@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：轮询 signalfd：若提供 poll_table 回调则把当前任务的 sighand->signalfd_wqh（偏移 0x504）加入等待；关中断下用 next_signal 检查线程私有 pending（task+0x358）与共享 pending（signal+0x20）中是否有 ctx 掩码内的信号，有则返回 true，否则 false
 // 名称：signalfd_poll
 // 地址：0xc04bb5f0
 // 组件：Linux

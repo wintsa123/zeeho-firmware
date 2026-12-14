@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：EasyConnectManagerService 主动作分发器：首次调用时初始化全局处理器链表，依次用处理器 check 方法匹配动作对象，命中后调用其 execute 方法并返回结果句柄，未命中打印错误并返回空句柄。
 // 名称：FUN_00013fe8
 // 地址：0x13fe8
 // 组件：ec_manager_service

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 txpwr_idx_get_dbm_str、MGN_RATE_STR 的调用。
+// 功能：实现 dump_tx_power_idx_value：输出日志或调试信息；调用 txpwr_idx_get_dbm_str、MGN_RATE_STR、printk、seq_printf，使用字符串 "%s%sRTW: %4c %9s %uT %s %3u(0x%02x) %4d …"，根据条件分支处理，读写参数对象字段。
 // 名称：dump_tx_power_idx_value
 // 地址：0xa09ca
 // 组件：8821cs.ko

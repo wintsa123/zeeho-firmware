@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qEnvironmentVariableIsSet、dbus_shutdown 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 qEnvironmentVariableIsSet、dbus_shutdown，使用字符串 "QDBUS_FORCE_SHUTDOWN"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000400b8
 // 地址：0x400b8
 // 组件：libQt5DBus.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、QMap 的调用。
+// 功能：ModuleManagerImpl::prepareInitList：清空初始化列表，遍历模块映射读取各模块属性得到优先级与依赖，构建优先级/依赖两张 QMap，按优先级排序初始化列表并调用 reorderbyDependency 按依赖调整。
 // 名称：prepareInitList
 // 地址：0x41f9a12c
 // 组件：libappframework.so.1.0.0

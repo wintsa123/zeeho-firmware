@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gcoOS_DeviceControl 的调用。
+// 功能：实现 gcoOS_UnmapSignal：执行同步、等待或加解锁操作；调用 gcoOS_DeviceControl。
 // 名称：gcoOS_UnmapSignal
 // 地址：0x3774c
 // 组件：libGAL.so

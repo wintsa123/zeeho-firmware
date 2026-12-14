@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __compaction_suitable、fragmentation_index 的调用。
+// 功能：判断 zone 当前是否适合压缩：结合水位检查与 fragmentation_index 低于阈值判断。
 // 名称：compaction_suitable
 // 地址：0xc0477b4c
 // 组件：Linux

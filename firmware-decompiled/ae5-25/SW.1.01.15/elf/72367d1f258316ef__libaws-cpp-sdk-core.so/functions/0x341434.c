@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zero 的调用。
+// 功能：std::chrono::duration<long long, nano>::zero：把结果存储的首字段清 0，返回零时长对象。
 // 名称：zero
 // 地址：0x341434
 // 组件：libaws-cpp-sdk-core.so

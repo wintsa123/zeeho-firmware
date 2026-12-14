@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrlen、xmlStringLenDecodeEntities 的调用。
+// 功能：实现 xmlStringDecodeEntities：解析输入并执行相应处理流程；调用 xmlStrlen、xmlStringLenDecodeEntities，根据条件分支处理。
 // 名称：xmlStringDecodeEntities
 // 地址：0x39a40
 // 组件：libxml2.so.2.9.4

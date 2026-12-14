@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：实现 rtw_ethtool_get_sset_count：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0xffffffa1，返回处理结果。
 // 名称：rtw_ethtool_get_sset_count
 // 地址：0x68342
 // 组件：8733bs.ko

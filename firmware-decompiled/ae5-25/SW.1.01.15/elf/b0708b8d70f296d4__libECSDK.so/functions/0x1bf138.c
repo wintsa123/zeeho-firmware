@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_lock、lh_doall_arg 的调用。
+// 功能：实现 CRYPTO_mem_leaks_cb：处理相关业务逻辑；调用 CRYPTO_lock、lh_doall_arg，使用字符串 "mem_dbg.c"，并访问全局量 DAT_00372750，根据条件分支处理。
 // 名称：CRYPTO_mem_leaks_cb
 // 地址：0x1bf138
 // 组件：libECSDK.so

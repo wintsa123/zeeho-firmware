@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Extension::GetSize、DescriptorPool::FindExtensionByNumber 的调用。
+// 功能：实现 AppendToList：设置、写入或发送数据；调用 google::protobuf::internal::ExtensionSet::AppendToList、Extension::GetSize、DescriptorPool::FindExtensionByNumber、_M_realloc_insert<google::protobuf::FieldDescriptor_const*>、std::__throw_length_error，使用字符串 "vector::_M_realloc_ins…
 // 名称：AppendToList
 // 地址：0x838a0
 // 组件：libprotobuf.so.8.0.0

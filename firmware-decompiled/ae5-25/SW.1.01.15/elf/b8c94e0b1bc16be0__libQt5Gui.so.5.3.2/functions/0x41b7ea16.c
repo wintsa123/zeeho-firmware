@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorFloatToSignedFixed 的调用。
+// 功能：实现 opacityChanged：处理相关业务逻辑；调用 QRasterPaintEngine::opacityChanged、FUN_41b7defe、VectorFloatToSignedFixed，读写参数对象字段，返回处理结果。
 // 名称：opacityChanged
 // 地址：0x41b7ea16
 // 组件：libQt5Gui.so.5.3.2

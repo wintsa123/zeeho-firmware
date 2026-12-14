@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMutex::lock、QHashData::freeNode 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QStateMachine::event、FUN_414de02c、FUN_415c12e4、QMutex::lock、FUN_415c77d0，操作全局量 LAB_415c5cc0、LAB_415c5c28，根据条件分支处理，读写参数对象字段。
 // 名称：event
 // 地址：0x415c5be4
 // 组件：libQt5Core.so.5.3.2

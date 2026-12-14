@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、software_udf 的调用。
+// 功能：初始化 flow dissector：清零结构后遍历传入的 key 数组，校验 key_id 范围与重复性，记录各 key 的基本偏移与有效期位图；非法或重复键触发 software_udf 异常。
 // 名称：skb_flow_dissector_init
 // 地址：0xc06232a4
 // 组件：Linux

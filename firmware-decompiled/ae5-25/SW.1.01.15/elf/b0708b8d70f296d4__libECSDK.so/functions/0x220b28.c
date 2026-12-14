@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 DSA_generate_parameters_ex：处理相关业务逻辑；调用 EVP_sha1、EVP_sha256、EVP_MD_size、dsa_builtin_paramgen，根据条件分支处理，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：DSA_generate_parameters_ex
 // 地址：0x220b28
 // 组件：libECSDK.so

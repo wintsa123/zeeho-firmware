@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：解除设备的上层从属关系：校验 RTNL 锁并获取 master upper dev，调用 __netdev_adjacent_dev_unlink_neighbour 与 __netdev_adjacent_dev_unlink 删除邻接项，发送 NETDEV_CHANGEUPPER 通知并清除 master 指针。
 // 名称：netdev_upper_dev_unlink
 // 地址：0xc0625f38
 // 组件：Linux

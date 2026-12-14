@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckOS_WaitSignal、gckOS_GetPhysicalAddress 的调用。
+// 功能：切换命令队列缓冲区：等待下一条队列信号，读取新缓冲地址、转物理地址并通知上一队列。
 // 名称：_NewQueue
 // 地址：0xc057311c
 // 组件：Linux

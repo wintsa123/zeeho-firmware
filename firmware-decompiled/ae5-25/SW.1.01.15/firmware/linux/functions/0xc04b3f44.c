@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bd_acquire、blkdev_get 的调用。
+// 功能：块设备 open：根据 file 的打开标志补充 FMODE_EXCL/FMODE_WRITE/O_DIRECT 等标志，通过 bd_acquire 取得 bdev，失败返回 -ENOMEM，随后把 bdev inode 的映射写入 file->private_data 并调用 blkdev_get 完成打开
 // 名称：blkdev_open
 // 地址：0xc04b3f44
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qUnregisterResourceData 的调用。
+// 功能：Qt 静态图像资源清理：以空数据调用 qUnregisterResourceData 并返回成功。
 // 名称：qCleanupResources_images
 // 地址：0x80108
 // 组件：libcfeasyconnect.so

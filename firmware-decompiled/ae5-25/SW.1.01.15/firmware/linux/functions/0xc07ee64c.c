@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_register 的调用。
+// 功能：注册流量控制动作相关的 rtnetlink 消息处理器（消息号 0x30、0x31、0x32）。
 // 名称：tc_action_init
 // 地址：0xc07ee64c
 // 组件：Linux

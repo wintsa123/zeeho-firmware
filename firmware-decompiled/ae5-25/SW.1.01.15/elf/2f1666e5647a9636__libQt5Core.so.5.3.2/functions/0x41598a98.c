@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、operator_new__ 的调用。
+// 功能：实现 allocateTimerId：构造异常对象并抛出异常；调用 QAbstractEventDispatcherPrivate::allocateTimerId、FUN_4159890a、DataMemoryBarrier、operator_new__、__cxa_throw_bad_array_new_length，操作全局量 DAT_4178d810、DAT_416886c0，根据条件分支处理，包含循环遍历。
 // 名称：allocateTimerId
 // 地址：0x41598a98
 // 组件：libQt5Core.so.5.3.2

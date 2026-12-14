@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUtf8StringLengthInBytes、CsrBtSdUtilDLAdd 的调用。
+// 功能：实现 CsrBtSdUtilDLAddDevicePropertiesType：设置、写入或发送数据；调用 FUN_00192260、CsrUtf8StringLengthInBytes、CsrBtSdUtilDLAdd、FUN_00192408、__stack_chk_fail，操作全局量 LAB_00192ff2、LAB_00192f60，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSdUtilDLAddDevicePropertiesType
 // 地址：0x192f00
 // 组件：libGbtsTask.so

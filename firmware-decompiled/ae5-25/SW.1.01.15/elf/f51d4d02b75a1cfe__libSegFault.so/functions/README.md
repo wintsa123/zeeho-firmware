@@ -4,7 +4,7 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 29 · 未确认 1 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 29 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 建议从 0x10a84 → 0x10aa8 → 0x10ad4 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
@@ -38,7 +38,7 @@
 | [0x106d4](0x106d4.c) | `<EXTERNAL>::__backtrace_symbols_fd` | 通过过程链接表转发对 \_\_backtrace\_symbols\_fd 的调用。 | 已注释 | — |
 | [0x106e0](0x106e0.c) | `<EXTERNAL>::close` | 通过过程链接表转发对 close 的调用。 | 已注释 | — |
 | [0x106ec](0x106ec.c) | `<EXTERNAL>::sigaltstack` | 通过过程链接表转发对 sigaltstack 的调用。 | 已注释 | — |
-| [0x106f8](0x106f8.c) | `entry` | 功能未能确认；可见对 getenv、sigemptyset 的调用。 | 待确认 | — |
+| [0x106f8](0x106f8.c) | `entry` | 实现 entry：处理相关业务逻辑；调用 getenv、sigemptyset、malloc、sigaltstack、sigaction，使用字符串 "SEGFAULT\_SIGNALS"，并访问全局量 LAB\_00010b4c\_1，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x10a84](0x10a84.c) | `FUN_00010a84` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x10aa8](0x10aa8.c) | `FUN_00010aa8` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10ad4](0x10ad4.c) | `FUN_00010ad4` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

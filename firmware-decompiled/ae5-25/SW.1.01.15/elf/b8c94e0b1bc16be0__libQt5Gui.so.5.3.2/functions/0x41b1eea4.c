@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b1d99a。
+// 功能：实现 additionalFormats：处理相关业务逻辑；调用 QTextLayout::additionalFormats、FUN_41b1d99a，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：additionalFormats
 // 地址：0x41b1eea4
 // 组件：libQt5Gui.so.5.3.2

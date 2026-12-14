@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlMutexLock、xmlMutexUnlock 的调用。
+// 功能：实现 xmlThrDefIndentTreeOutput：处理相关业务逻辑；调用 xmlMutexLock、xmlMutexUnlock，操作全局量 DAT_000d7a30、DAT_000d651c，返回处理结果。
 // 名称：xmlThrDefIndentTreeOutput
 // 地址：0x6d820
 // 组件：libxml2.so.2.7.8

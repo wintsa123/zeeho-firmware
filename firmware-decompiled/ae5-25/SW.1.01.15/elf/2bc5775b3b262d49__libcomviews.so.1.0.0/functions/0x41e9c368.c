@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41、updateVolume 的调用。
+// 功能：系统音量变化回调：音量值合法且变化时更新界面并保存，越界时输出错误日志。
 // 名称：systemVolumeChanged
 // 地址：0x41e9c368
 // 组件：libcomviews.so.1.0.0

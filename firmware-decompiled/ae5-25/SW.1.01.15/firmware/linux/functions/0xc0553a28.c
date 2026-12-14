@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的发送路径（tty_send_xchar），调用 tty_write_lock、down_read、start_tty。
+// 功能：发送高优先级字符：优先调用 driver->send_xchar 回调，否则加写锁并直接 write 一个字符，停止状态下先 start_tty 再恢复 stop
 // 名称：tty_send_xchar
 // 地址：0xc0553a28
 // 组件：Linux

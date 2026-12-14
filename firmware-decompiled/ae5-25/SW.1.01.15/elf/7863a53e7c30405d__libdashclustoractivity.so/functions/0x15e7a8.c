@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：升级基类视图下键回调：仅打印调试日志并返回基类默认值（不做处理）。
 // 名称：clickDown
 // 地址：0x15e7a8
 // 组件：libdashclustoractivity.so

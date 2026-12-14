@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_000f6fd0 的操作。
+// 功能：实现 xmlCleanupOutputCallbacks：清理、释放相关资源或注销对象；操作全局量 DAT_000f70c4、DAT_000f6fd0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlCleanupOutputCallbacks
 // 地址：0x51194
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err 的调用。
+// 功能：通用 I2C SCL 恢复流程（与 generic_recovery 同实现）：调用 prepare_recovery、循环翻转 SCL 并检测卡低，最终调用 unprepare_recovery 完成总线解锁。
 // 名称：i2c_generic_scl_recovery
 // 地址：0xc05eb69c
 // 组件：Linux

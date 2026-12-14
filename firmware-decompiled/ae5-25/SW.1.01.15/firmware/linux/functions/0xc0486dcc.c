@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：swap 缺页预读：按 entry 计算预读窗口（cluster/连续偏移并按顺序读入若干页），循环调用 __read_swap_cache_async 预读并释放引用，返回当前请求 entry 的页。
 // 名称：swapin_readahead
 // 地址：0xc0486dcc
 // 组件：Linux

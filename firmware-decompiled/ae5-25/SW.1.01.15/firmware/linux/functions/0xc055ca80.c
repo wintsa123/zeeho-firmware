@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 start_tty、stop_tty 的调用。
+// 功能：Scroll Lock 输出保持切换：根据 tty 的 stopped 标志调用 stop_tty 或 start_tty 暂停/恢复控制台输出。
 // 名称：fn_hold
 // 地址：0xc055ca80
 // 组件：Linux

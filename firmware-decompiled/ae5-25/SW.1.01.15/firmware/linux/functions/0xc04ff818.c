@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__key_instantiate_and_link 的调用。
+// 功能：实例化密钥并链接到 keyring 的公开入口：用 __key_link_begin 预留链接位置，调用 __key_instantiate_and_link 完成实例化与链接，最后 __key_link_end 收尾。
 // 名称：key_instantiate_and_link
 // 地址：0xc04ff818
 // 组件：Linux

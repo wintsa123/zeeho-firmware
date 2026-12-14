@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、write 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 bw_debug、pthread_mutex_lock、write、__errno_location、strerror，使用字符串 "%s data 0x%x total_length 0x%x."，并访问全局量 DAT_000470e8，根据条件分支处理。
 // 名称：FUN_00019304
 // 地址：0x19304
 // 组件：librtkvnd.so

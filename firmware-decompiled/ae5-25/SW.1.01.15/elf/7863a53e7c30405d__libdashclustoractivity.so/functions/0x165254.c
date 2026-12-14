@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime 的调用。
+// 功能：获取时间戳辅助：调用 clock_gettime(7) 写入 timespec，失败时把 tv_sec 与 tv_nsec 置 -1。
 // 名称：FUN_00165254
 // 地址：0x165254
 // 组件：libdashclustoractivity.so

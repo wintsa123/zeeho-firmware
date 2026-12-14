@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0042f6a0。
+// 功能：判断编码器是否在等待 chunk 数据：状态为 3 且待发 chunk 链表为空时返回 1，否则返回 0
 // 名称：aws_h1_encoder_is_waiting_for_chunks
 // 地址：0x431882
 // 组件：libaws-cpp-sdk-core.so

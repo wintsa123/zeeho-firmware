@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avio_seek 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_log、avio_seek、av_get_packet、FUN_000ad060、av_new_packet，使用字符串 "Can not read audio packet beforeaudio codec i…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004c7ec
 // 地址：0x4c7ec
 // 组件：libavformat.so.56.15.102

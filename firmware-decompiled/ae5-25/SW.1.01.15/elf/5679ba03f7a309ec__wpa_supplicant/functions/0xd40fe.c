@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 2 写入 param_1 偏移 0x244 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，读写参数对象字段，使用常量 0xfffffffe、0xfffffebd、0xfffffff7。
 // 名称：FUN_000d40fe
 // 地址：0xd40fe
 // 组件：wpa_supplicant

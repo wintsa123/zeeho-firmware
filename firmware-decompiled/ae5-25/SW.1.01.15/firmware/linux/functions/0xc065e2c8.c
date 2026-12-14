@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_no_sendpage、lock_sock_nested 的调用。
+// 功能：TCP 页发送（sendfile/splice）：加锁后按 MSG 标志处理、分配或填充 skb 页面片段、等待内存与连接建立，通过 tcp_push 或 tcp_push_one 发送。
 // 名称：tcp_sendpage
 // 地址：0xc065e2c8
 // 组件：Linux

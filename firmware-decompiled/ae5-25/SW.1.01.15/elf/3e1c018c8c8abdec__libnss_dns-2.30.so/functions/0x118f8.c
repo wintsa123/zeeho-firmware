@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __res_hnok、__resolv_context_get 的调用。
+// 功能：实现 _nss_dns_gethostbyname4_r：处理相关业务逻辑；调用 __res_hnok、__resolv_context_get、coprocessor_movefromRt、strchr、__res_context_hostalias，操作全局量 LAB_00011a22、LAB_000119d0，根据条件分支处理，读写参数对象字段。
 // 名称：_nss_dns_gethostbyname4_r
 // 地址：0x118f8
 // 组件：libnss_dns-2.30.so

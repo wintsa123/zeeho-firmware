@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：向 bio 追加一段页数据：克隆 bio 被判定为冲突并告警；若与最后一个 bvec 同页且连续则合并长度，否则在向量未满时新增 bvec，成功后累加 bi_size 并返回加入字节数。
 // 名称：bio_add_page
 // 地址：0xc0516db4
 // 组件：Linux

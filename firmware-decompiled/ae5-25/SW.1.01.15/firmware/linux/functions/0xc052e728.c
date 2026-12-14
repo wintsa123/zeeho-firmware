@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、CARRY4 的调用。
+// 功能：按全局 period 刷新 percpu 计数器的旧周期分数
 // 名称：fprop_reflect_period_percpu
 // 地址：0xc052e728
 // 组件：Linux

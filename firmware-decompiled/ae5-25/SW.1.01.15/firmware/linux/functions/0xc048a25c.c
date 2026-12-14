@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devres_alloc_node、dma_pool_create 的调用。
+// 功能：创建受 devres 托管的 DMA 池：分配资源节点后调用 dma_pool_create，失败释放节点，成功登记到设备资源表
 // 名称：dmam_pool_create
 // 地址：0xc048a25c
 // 组件：Linux

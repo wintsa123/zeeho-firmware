@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aes_encrypt_init、_rtw_memcpy 的调用。
+// 功能：实现 aes_ccm_ae：处理相关业务逻辑；调用 aes_encrypt_init、FUN_00065b4c、FUN_00065a38、_rtw_memcpy、FUN_00065aa4，使用字符串 "CCM T"，根据条件分支处理，包含循环遍历。
 // 名称：aes_ccm_ae
 // 地址：0x65c10
 // 组件：8821cs.ko

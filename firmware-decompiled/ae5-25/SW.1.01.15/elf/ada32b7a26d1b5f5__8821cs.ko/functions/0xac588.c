@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EXhalbtcoutsrc_rate_id_to_btc_rate_id、EXhalbtcoutsrc_rx_rate_change_notify 的调用。
+// 功能：实现 hal_btcoex_rx_rate_change_notify：处理相关业务逻辑；调用 EXhalbtcoutsrc_rate_id_to_btc_rate_id、EXhalbtcoutsrc_rx_rate_change_notify。
 // 名称：hal_btcoex_rx_rate_change_notify
 // 地址：0xac588
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的获取路径（__clk_get），调用 try_module_get、warn_slowpath_null。
+// 功能：增加 clk 引用并锁定所属模块：try_module_get(core->owner) 成功后原子递增 core 引用计数，失败返回 0
 // 名称：__clk_get
 // 地址：0xc054f18c
 // 组件：Linux

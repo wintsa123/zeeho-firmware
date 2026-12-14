@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_ReadEFuse_BT_logic_map、rtw_file_efuse_IsMasked 的调用。
+// 功能：实现 rtw_BT_efuse_map_read：查询、读取或获取所需数据；调用 hal_ReadEFuse_BT_logic_map、rtw_file_efuse_IsMasked、printk，使用字符串 "%s%sRTW: data[%x] = %x "，根据条件分支处理，包含循环遍历。
 // 名称：rtw_BT_efuse_map_read
 // 地址：0x630b0
 // 组件：8821cs.ko

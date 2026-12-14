@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、klist_iter_init_node 的调用。
+// 功能：遍历某个 class 下的所有设备：校验 class 已初始化，对每个设备调用回调，返回首个非 0 结果。
 // 名称：class_for_each_device
 // 地址：0xc0586340
 // 组件：Linux

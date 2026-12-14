@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar2 偏移 0x129 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007f2a0、FUN_0007ed9c、FUN_000252ba、FUN_00024f7a、FUN_000204c8，使用字符串 "KaY: Create receive SA(an: %hhu lowest_pn: %u…"，并访问全局量 LAB_00080cc6，根据条件分支处理。
 // 名称：FUN_00080c66
 // 地址：0x80c66
 // 组件：wpa_supplicant

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CONF_imodule_get_value、NCONF_get_section 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CONF_imodule_get_value、NCONF_get_section、ERR_put_error、OPENSSL_sk_num、OPENSSL_sk_value，使用字符串 "crypto/evp/evp_cnf.c"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0010b084
 // 地址：0x10b084
 // 组件：libcrypto.so.1.1

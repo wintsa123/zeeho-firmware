@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按 uid 查找或创建 key_user：在 key_user_tree 红黑树中查找，未命中则从 kmem_cache 分配并初始化 qnkeys/qnbytes 计数与互斥锁，再插入红黑树。
 // 名称：key_user_lookup
 // 地址：0xc04ffbe8
 // 组件：Linux

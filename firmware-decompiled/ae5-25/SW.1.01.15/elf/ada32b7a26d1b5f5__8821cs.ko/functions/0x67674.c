@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ccmp_encrypt、ccmp_256_encrypt 的调用。
+// 功能：实现 _rtw_ccmp_encrypt：转换、编码或序列化数据；调用 ccmp_encrypt、ccmp_256_encrypt、_rtw_memcpy、dbg_rtw_mfree、printk，使用字符串 "_rtw_ccmp_encrypt"，并访问全局量 LAB_000676fc，根据条件分支处理。
 // 名称：_rtw_ccmp_encrypt
 // 地址：0x67674
 // 组件：8821cs.ko

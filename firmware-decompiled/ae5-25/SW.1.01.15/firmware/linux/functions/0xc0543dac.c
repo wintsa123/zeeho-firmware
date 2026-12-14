@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：判断位图区间 [index, index+size) 是否跨越 limit 边界：跨越则返回 true，参数组合非法时由 software_udf 标记为不可达。
 // 名称：iommu_is_span_boundary
 // 地址：0xc0543dac
 // 组件：Linux

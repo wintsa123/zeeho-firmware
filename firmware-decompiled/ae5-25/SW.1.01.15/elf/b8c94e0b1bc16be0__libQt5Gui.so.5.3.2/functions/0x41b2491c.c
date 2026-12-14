@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41b24f20、FUN_41b25e28。
+// 功能：实现 merge：复制、移动或整理数据；调用 QTextFormat::merge、FUN_41b24f20、FUN_41b25e28、FUN_41b2540c、FUN_41b255d0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：merge
 // 地址：0x41b2491c
 // 组件：libQt5Gui.so.5.3.2

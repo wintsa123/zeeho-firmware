@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memchr 的调用。
+// 功能：解析 XML 文档入口：初始化节点栈，跳过 <?...?> 和 <!...> 声明，把根节点压栈后调用 s_node_next_sibling 解析，最终清理栈并返回状态
 // 名称：aws_xml_parse
 // 地址：0x572ba0
 // 组件：libaws-cpp-sdk-core.so

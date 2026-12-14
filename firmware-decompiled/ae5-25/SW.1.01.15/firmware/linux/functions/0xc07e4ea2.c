@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、alloc_node_mem_map_constprop_0 的调用。
+// 功能：初始化内存节点及 zone 的伙伴系统管理：打印节点范围、分配 mem_map，初始化各 zone 的等待队列、lruvec、空闲面积与水位，调用 memmap_init_zone 标记页帧。
 // 名称：free_area_init_node
 // 地址：0xc07e4ea2
 // 组件：Linux

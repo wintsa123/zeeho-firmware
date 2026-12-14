@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、is_bad_inode 的调用。
+// 功能：inode 回收回调：truncate_inode_pages 清页缓存并 clear_inode，若存在 yaffs_obj 则持全局锁 yaffs_del_obj 删除或清除 inode 反向指针并 yaffs_handle_defered_free 处理延迟释放。
 // 名称：yaffs_evict_inode
 // 地址：0xc04ef848
 // 组件：Linux

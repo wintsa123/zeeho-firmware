@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 malloc、free 的调用。
+// 功能：创建环形缓冲：分配元数据结构和元素数组，记录元素数与元素字节宽。
 // 名称：WebRtc_CreateBuffer
 // 地址：0x8b03c
 // 组件：libbt-ipc.so

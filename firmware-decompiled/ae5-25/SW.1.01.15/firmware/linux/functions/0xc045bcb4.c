@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_taskset_first、HintPreloadData 的调用。
+// 功能：pids attach 取消回调：在迁移失败时遍历 taskset，沿任务目标 css 父链撤销 pids_can_attach 所做的计数递增。
 // 名称：pids_cancel_attach
 // 地址：0xc045bcb4
 // 组件：Linux

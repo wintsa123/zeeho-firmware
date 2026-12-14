@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 24 · 未确认 7 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 24 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/interfaces/IDirectFBImageProvider/libidirectfbimageprovider_bmp.so`
 
@@ -16,9 +16,9 @@
 
 DirectFB 图像与媒体。以下功能依据静态注释推断。
 
-- [0x107fc](functions/0x107fc.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10820](functions/0x10820.c) 直接返回，伪代码中未见其他操作。
-- [0x1084c](functions/0x1084c.c) 直接返回，伪代码中未见其他操作。
+- [0x107e4](functions/0x107e4.c) 实现 IDirectFBImageProvider\_BMP\_dtor：处理相关业务逻辑；操作全局量 LAB\_00010770、PTR\_s\_HxDpG\_00022058。
+- [0x107f0](functions/0x107f0.c) 实现 IDirectFBImageProvider\_BMP\_ctor：处理相关业务逻辑；操作全局量 LAB\_000107a4、PTR\_s\_HxDpG\_00022058。
+- [0x108dc](functions/0x108dc.c) 内部函数：作为内部辅助例程执行数据处理；根据条件分支处理，包含循环遍历，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

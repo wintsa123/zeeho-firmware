@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_init 的调用。
+// 功能：按构建选项生成 URI：检查查询参数列表与原始查询串不能同时设置，估算长度后拼接 scheme、authority、port、path 和 query 到字节缓冲，最后调用解析器
 // 名称：aws_uri_init_from_builder_options
 // 地址：0x570e0e
 // 组件：libaws-cpp-sdk-core.so

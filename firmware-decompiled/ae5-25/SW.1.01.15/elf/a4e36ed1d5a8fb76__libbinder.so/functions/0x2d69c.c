@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 talkWithDriver、Parcel::setError 的调用。
+// 功能：实现 waitForResponse：执行同步、等待或加解锁操作；调用 android::IPCThreadState::waitForResponse、talkWithDriver、Parcel::setError、Parcel::errorCheck、Parcel::dataAvail，使用字符串 "%d"，并访问全局量 LAB_0002d6b8，根据条件分支处理。
 // 名称：waitForResponse
 // 地址：0x2d69c
 // 组件：libbinder.so

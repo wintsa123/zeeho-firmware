@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000fbdd4。
+// 功能：实现 __asan_java_demangle_v3：处理相关业务逻辑；调用 FUN_000fbdd4。
 // 名称：__asan_java_demangle_v3
 // 地址：0xfbebc
 // 组件：libasan.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_assert 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002535e、__android_log_assert、valueFor，使用字符串 "VolumeDetector"，并访问全局量 DAT_0002c9ef，根据条件分支处理。
 // 名称：FUN_0002630c
 // 地址：0x2630c
 // 组件：device_server

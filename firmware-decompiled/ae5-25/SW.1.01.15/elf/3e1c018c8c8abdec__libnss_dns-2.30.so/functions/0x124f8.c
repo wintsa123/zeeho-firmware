@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __resolv_context_get、coprocessor_movefromRt 的调用。
+// 功能：实现 _nss_dns_getcanonname_r：处理相关业务逻辑；调用 __resolv_context_get、coprocessor_movefromRt、__res_context_query、free、__dn_skipname，操作全局量 LAB_00012564、LAB_00012634，根据条件分支处理，包含循环遍历。
 // 名称：_nss_dns_getcanonname_r
 // 地址：0x124f8
 // 组件：libnss_dns-2.30.so

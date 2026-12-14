@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MPEG2_Error、MPEG2_Decode_Picture 的调用。
+// 功能：实现 MPEG2_Decode：解析输入并执行相应处理流程；调用 malloc、MPEG2_Error、MPEG2_Decode_Picture、MPEG2_Output_Last_Frame_of_Sequence、free，使用字符串 "backward_reference_frame[] malloc failed "，并访问全局量 DAT_00016f04，根据条件分支处理。
 // 名称：MPEG2_Decode
 // 地址：0x146c0
 // 组件：libidirectfbimageprovider_mpeg2.so

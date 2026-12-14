@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_unregister_log_subject_info_list、aws_unregister_error_info 的调用。
+// 功能：SDK utils 库清理：引用计数减一，归零时注销日志主题和错误信息并清理 common 库。
 // 名称：aws_sdkutils_library_clean_up
 // 地址：0x55713c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_del、unregister_chrdev_region 的调用。
+// 功能：解绑 EAN 接口：字符设备已注册时 cdev_del 移除 ean 节点并归还分配的字符设备号。
 // 名称：ean_unbind_config
 // 地址：0xc05e26f4
 // 组件：Linux

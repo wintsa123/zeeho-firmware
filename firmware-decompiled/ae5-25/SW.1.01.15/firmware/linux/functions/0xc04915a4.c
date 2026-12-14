@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、get_empty_filp 的调用。
+// 功能：由 path 打开文件描述结构：get_empty_filp 分配 file，设置 flags 与 path 后 vfs_open，失败释放并返回错误码
 // 名称：dentry_open
 // 地址：0xc04915a4
 // 组件：Linux

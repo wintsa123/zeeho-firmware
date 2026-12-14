@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 __uninit_copy<std::move_iterator<Aws::S3::Model::MetadataEntry*>,Aws::S3::Model::MetadataEntry*>：清理、释放相关资源或注销对象；调用 __addressof<Aws::S3::Model::MetadataEntry>、_Construct<Aws::S3::Model::MetadataEntry,Aws::S3::Model::MetadataEntry>，包含循环遍历。
 // 名称：__uninit_copy<std::move_iterator<Aws::S3::Model::MetadataEntry*>,Aws::S3::Model::MetadataEntry*>
 // 地址：0x2ff876
 // 组件：libaws-cpp-sdk-s3.so

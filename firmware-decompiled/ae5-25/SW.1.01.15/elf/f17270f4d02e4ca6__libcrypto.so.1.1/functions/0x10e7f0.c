@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get0_EC_KEY、EC_KEY_up_ref 的调用。
+// 功能：实现 EVP_PKEY_get1_EC_KEY：查询、读取或获取所需数据；调用 EVP_PKEY_get0_EC_KEY、EC_KEY_up_ref，根据条件分支处理，返回处理结果。
 // 名称：EVP_PKEY_get1_EC_KEY
 // 地址：0x10e7f0
 // 组件：libcrypto.so.1.1

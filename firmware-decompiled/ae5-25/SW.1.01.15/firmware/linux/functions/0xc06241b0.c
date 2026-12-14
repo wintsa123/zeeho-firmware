@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：按硬件类型查找第一个设备（写路径）：先检查 rtnl 锁已持有（否则 printk+dump_stack 于 net/core/dev.c:0x3a2），遍历设备链表比较 dev->type，返回匹配 dev 或 NULL。
 // 名称：__dev_getfirstbyhwtype
 // 地址：0xc06241b0
 // 组件：Linux

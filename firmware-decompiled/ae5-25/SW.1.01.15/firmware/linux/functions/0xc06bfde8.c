@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __inet6_lookup_established、inet6_lookup_listener 的调用。
+// 功能：IPv6 TCP查找入口：先查已建立套接字，未命中再查监听器。
 // 名称：inet6_lookup
 // 地址：0xc06bfde8
 // 组件：Linux

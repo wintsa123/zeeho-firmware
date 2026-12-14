@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x26c 处的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000d5624、FUN_00020a34、FUN_000ccbc0、FUN_000d5814，使用字符串 "Short-circuit new scan request since there ar…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000cf4ec
 // 地址：0xcf4ec
 // 组件：wpa_supplicant

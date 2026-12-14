@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_release 的调用。
+// 功能：退出 IPv6 TCP net 命名空间：若 net+0x448 的 TCPv6 控制套接字非空则 sock_release 其 sk_socket。
 // 名称：tcpv6_net_exit
 // 地址：0xc06cc9c4
 // 组件：Linux

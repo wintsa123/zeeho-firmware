@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_gross_lock 的调用。
+// 功能：硬链接入口：持全局锁调用 yaffs_link_obj 增加对象链接数（目录类型直接返回 -1），成功后 set_nlink 同步 inode、d_instantiate 绑定新 dentry 并手动递增 i_count，更新时间戳。
 // 名称：yaffs_link
 // 地址：0xc04eeb50
 // 组件：Linux

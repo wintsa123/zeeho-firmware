@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 LE 广播使用的本地地址与地址类型，地址类型取自状态字节 bit2 起的 2 位，随机地址时取 +0x36 私有地址。
 // 名称：lib_gap_le_get_own_advertisements_address
 // 地址：0x56d4c
 // 组件：libbt-ipc.so

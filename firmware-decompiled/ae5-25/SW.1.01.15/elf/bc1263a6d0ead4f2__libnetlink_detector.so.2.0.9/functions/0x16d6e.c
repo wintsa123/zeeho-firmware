@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 key_value_pair_t 的调用。
+// 功能：实现 do_destroy：清理、释放相关资源或注销对象；调用 key_value_pair_t，包含循环遍历，读写参数对象字段。
 // 名称：do_destroy
 // 地址：0x16d6e
 // 组件：libnetlink_detector.so.2.0.9

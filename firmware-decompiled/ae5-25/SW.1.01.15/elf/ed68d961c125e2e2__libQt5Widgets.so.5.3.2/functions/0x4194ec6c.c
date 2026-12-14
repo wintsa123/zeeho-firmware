@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::edit 的调用。
+// 功能：实现 editItem：处理相关业务逻辑；调用 QTableWidget::editItem、FUN_4194f64c、FUN_4194e548、QAbstractItemView::edit，根据条件分支处理，返回处理结果。
 // 名称：editItem
 // 地址：0x4194ec6c
 // 组件：libQt5Widgets.so.5.3.2

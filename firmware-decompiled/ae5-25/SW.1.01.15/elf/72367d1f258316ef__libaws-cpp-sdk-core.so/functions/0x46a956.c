@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_high_res_clock_get_ticks 的调用。
+// 功能：s2n 高精度时钟回调，返回 aws_high_res_clock_get_ticks 时间
 // 名称：FUN_0046a956
 // 地址：0x46a956
 // 组件：libaws-cpp-sdk-core.so

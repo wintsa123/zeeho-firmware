@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_freep 的调用。
+// 功能：实现 av_destruct_packet：处理相关业务逻辑；调用 av_freep，读写参数对象字段。
 // 名称：av_destruct_packet
 // 地址：0x99ab0
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_string_copy 的调用。
+// 功能：configfs 写 gadget 序列号字符串属性：调用 usb_string_copy 更新字符串，成功返回写入长度。
 // 名称：gadget_strings_serialnumber_store
 // 地址：0xc05d121c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 plist_new_dict。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 malloc、FUN_0001821c、printf、FUN_000181e4，使用字符串 "ERROR: %d "Unable to attach nodes" "，根据条件分支处理，返回处理结果。
 // 名称：FUN_00018254
 // 地址：0x18254
 // 组件：libplist-2.0.so.3.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的释放路径（rtc_device_release），调用 ida_simple_remove。
+// 功能：RTC 设备对象释放函数：释放设备使用的 IDA 编号并将 rtc_device 结构通过 kfree 释放。
 // 名称：rtc_device_release
 // 地址：0xc05e97c4
 // 组件：Linux

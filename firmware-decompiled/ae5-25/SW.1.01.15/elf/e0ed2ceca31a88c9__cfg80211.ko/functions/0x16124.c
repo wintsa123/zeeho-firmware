@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、cfg80211_find_ie_match 的调用。
+// 功能：实现 cfg80211_find_vendor_ie：查询、读取或获取所需数据；调用 warn_slowpath_null、cfg80211_find_ie_match，使用字符串 "net/wireless/scan.c"，根据条件分支处理，返回处理结果。
 // 名称：cfg80211_find_vendor_ie
 // 地址：0x16124
 // 组件：cfg80211.ko

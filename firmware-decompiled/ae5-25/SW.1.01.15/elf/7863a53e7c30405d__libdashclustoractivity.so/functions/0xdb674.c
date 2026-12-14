@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：platformtheme::slots_useWallpaper(std::string)：壁纸切换槽，打印日志后用 __gnu_cxx::__stoa(strtol) 把字符串参数转成 int，再调用 slots_Wallpaper_update(this, 编号, true) 应用壁纸。
 // 名称：slots_useWallpaper
 // 地址：0xdb674
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__do_softirq 的调用。
+// 功能：在关中断状态下检查 pending 软中断并调用 __do_softirq 处理。
 // 名称：do_softirq.part.0
 // 地址：0xc0421440
 // 组件：Linux

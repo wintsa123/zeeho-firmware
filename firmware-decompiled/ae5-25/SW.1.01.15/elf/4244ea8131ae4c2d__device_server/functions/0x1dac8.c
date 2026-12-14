@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::_Rb_tree_decrement 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 operator_new、std::__cxx11::string::string、FUN_0001dabe、std::_Rb_tree_decrement、FUN_0001be42，操作全局量 LAB_0001dba2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0001dac8
 // 地址：0x1dac8
 // 组件：device_server

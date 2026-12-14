@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EVP_MD_CTX_init 的调用。
+// 功能：实现 PKCS7_dataFinal：处理相关业务逻辑；调用 ERR_put_error、EVP_MD_CTX_init、OBJ_obj2nid、ASN1_STRING_free、ASN1_STRING_type_new，使用字符串 "pk7_doit.c"，并访问全局量 LAB_001bcf7e，按多分支选择处理路径。
 // 名称：PKCS7_dataFinal
 // 地址：0x1bce70
 // 组件：libECSDK.so

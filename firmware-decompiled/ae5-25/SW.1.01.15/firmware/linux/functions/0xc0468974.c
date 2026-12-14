@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、free_percpu 的调用。
+// 功能：重置 zone 的 per-cpu 页列表，释放非静态分配的 pageset 指针。
 // 名称：zone_pcp_reset
 // 地址：0xc0468974
 // 组件：Linux

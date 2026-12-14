@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：用标准分配器构造自适应重试策略，转发整数最大重试次数给构造函数。
 // 名称：allocate_shared<Aws::Client::AdaptiveRetryStrategy,std::allocator<Aws::Client::AdaptiveRetryStrategy>,int&>
 // 地址：0x3bc266
 // 组件：libaws-cpp-sdk-core.so

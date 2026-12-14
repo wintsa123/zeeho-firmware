@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_unlock 的调用。
+// 功能：结束 PS/2 命令事务：释放 ps2dev->cmd_mutex 锁。
 // 名称：ps2_end_command
 // 地址：0xc05e4484
 // 组件：Linux

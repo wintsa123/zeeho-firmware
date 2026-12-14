@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 service_receive_with_timeout、debug_info_real 的调用。
+// 功能：实现 syslog_relay_receive_with_timeout：查询、读取或获取所需数据；调用 service_receive_with_timeout、debug_info_real，使用字符串 "syslog_relay_receive_with_timeout"，并访问全局量 DAT_0002847e，根据条件分支处理。
 // 名称：syslog_relay_receive_with_timeout
 // 地址：0x22330
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rfc_get_reg_server_chan：查询、读取或获取所需数据；调用 block，包含循环遍历，读写参数对象字段。
 // 名称：rfc_get_reg_server_chan
 // 地址：0x2815e8
 // 组件：libGbtsTask.so

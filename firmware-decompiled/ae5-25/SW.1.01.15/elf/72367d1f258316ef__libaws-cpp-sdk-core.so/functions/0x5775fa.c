@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_release 的调用。
+// 功能：清理日志模块数组列表：断言结构，释放 data 后将 20 字节结构清零
 // 名称：FUN_005775fa
 // 地址：0x5775fa
 // 组件：libaws-cpp-sdk-core.so

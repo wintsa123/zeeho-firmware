@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QString::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b172be、FUN_41ae827e、FUN_41b2c654、QString::number、QString::append，使用字符串 "=""，并访问全局量 DAT_41bccaff，根据条件分支处理。
 // 名称：FUN_41b28f58
 // 地址：0x41b28f58
 // 组件：libQt5Gui.so.5.3.2

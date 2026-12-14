@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_max_mtu、l2cap_create_channel 的调用。
+// 功能：建立 HID 设备连接：保存远端地址/参数，创建 PSM 0x11 的 L2CAP 控制通道并置连接状态为 1。
 // 名称：lib_hid_device_connect
 // 地址：0x7738c
 // 组件：libbt-ipc.so

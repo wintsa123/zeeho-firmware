@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual 的调用。
+// 功能：内部函数：设置、写入或发送数据；调用 xmlStrEqual、FUN_000adce0，操作全局量 LAB_000add90，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000add6c
 // 地址：0xadd6c
 // 组件：libxml2.so.2.9.4

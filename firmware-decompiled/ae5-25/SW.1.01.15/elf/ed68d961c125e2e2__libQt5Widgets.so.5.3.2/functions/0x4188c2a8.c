@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGesture::state 的调用。
+// 功能：实现 canceledGestures：处理相关业务逻辑；调用 QGestureEvent::canceledGestures、FUN_4188cc0c、QGesture::state、FUN_41874390、FUN_41873dbe，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：canceledGestures
 // 地址：0x4188c2a8
 // 组件：libQt5Widgets.so.5.3.2

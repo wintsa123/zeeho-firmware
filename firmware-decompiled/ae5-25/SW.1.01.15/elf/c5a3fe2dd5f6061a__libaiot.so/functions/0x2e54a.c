@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_000559a0 的操作。
+// 功能：实现 mbedtls_aes_setkey_enc：处理相关业务逻辑；调用 FUN_0002e310，操作全局量 DAT_000559a0、DAT_00053778，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_aes_setkey_enc
 // 地址：0x2e54a
 // 组件：libaiot.so

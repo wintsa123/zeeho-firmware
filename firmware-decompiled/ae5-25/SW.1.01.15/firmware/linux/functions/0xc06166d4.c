@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：注册网络协议族：检查 family<43 且 net_families 表项为空，写入 ops 指针；重复注册返回 -EEXIST，越界返回 -EAFNOSUPPORT。
 // 名称：sock_register
 // 地址：0xc06166d4
 // 组件：Linux

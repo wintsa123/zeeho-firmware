@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_get_bb_reg、odm_set_bb_reg 的调用。
+// 功能：实现 halrf_get_iqk_psd_data：查询、读取或获取所需数据；调用 odm_get_bb_reg、odm_set_bb_reg、ODM_delay_us、CARRY4，操作全局量 DAT_001a0001、DAT_001b0001，根据条件分支处理，包含循环遍历。
 // 名称：halrf_get_iqk_psd_data
 // 地址：0xfd07c
 // 组件：8733bs.ko

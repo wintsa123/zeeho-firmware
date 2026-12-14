@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、fwrite 的调用。
+// 功能：默认分配器的 calloc 包装：调用 calloc(num,size)，失败向 stderr 输出错误并 abort。
 // 名称：FUN_00559a0c
 // 地址：0x559a0c
 // 组件：libaws-cpp-sdk-core.so

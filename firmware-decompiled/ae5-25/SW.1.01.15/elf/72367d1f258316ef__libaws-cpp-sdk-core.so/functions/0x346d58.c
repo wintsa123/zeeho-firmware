@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_GetStringValue、std::__cxx11::string::string 的调用。
+// 功能：DocumentView::AsString() const：对当前节点调用 cJSON_GetStringValue，非空则从 C 字符串构造并返回 Aws::String，否则返回空串。
 // 名称：AsString[abi:cxx11]
 // 地址：0x346d58
 // 组件：libaws-cpp-sdk-core.so

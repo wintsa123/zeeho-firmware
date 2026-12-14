@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2n 客户端 PQ KEM 接收；入参 param_1、param_2，主要调用 FUN_005174b4、FUN_00484c16、FUN_00482df8，并写入 p1+0x354 字段，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0051ca34
 // 地址：0x51ca34
 // 组件：libaws-cpp-sdk-core.so

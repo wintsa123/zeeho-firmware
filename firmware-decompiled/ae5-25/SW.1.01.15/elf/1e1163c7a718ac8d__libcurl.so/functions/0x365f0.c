@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_mime_data、curl_mime_filedata 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 curl_mime_data、curl_mime_filedata、curl_mime_data_cb、curl_mime_init、curl_mime_subparts，操作全局量 LAB_00036668、LAB_00036666，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_000365f0
 // 地址：0x365f0
 // 组件：libcurl.so

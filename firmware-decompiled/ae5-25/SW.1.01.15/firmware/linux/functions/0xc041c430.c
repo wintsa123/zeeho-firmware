@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：MIPIDSI PHY 模拟域上下电：参数 4 置 9c15003c bit24 与 9c150098 bit0；参数 8 清这两位；其他打印并返回 1。
 // 名称：psu_display_analog_mipidsi_phy
 // 地址：0xc041c430
 // 组件：Linux

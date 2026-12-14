@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 complete 的调用。
+// 功能：同步 bio 的完成回调：忽略状态参数并唤醒等待该 bio 的完成量。
 // 名称：submit_bio_wait_endio
 // 地址：0xc05170f8
 // 组件：Linux

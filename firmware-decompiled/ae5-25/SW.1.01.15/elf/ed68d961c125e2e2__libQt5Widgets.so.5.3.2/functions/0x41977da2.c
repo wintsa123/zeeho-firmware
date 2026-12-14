@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsViewPrivate::horizontalScroll、QGraphicsViewPrivate::verticalScroll 的调用。
+// 功能：实现 mapFromScene：处理相关业务逻辑；调用 QGraphicsView::mapFromScene、FUN_4188a994、QGraphicsViewPrivate::horizontalScroll、QGraphicsViewPrivate::verticalScroll、__aeabi_l2f，读写参数对象字段，返回处理结果。
 // 名称：mapFromScene
 // 地址：0x41977da2
 // 组件：libQt5Widgets.so.5.3.2

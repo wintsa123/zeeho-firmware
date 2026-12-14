@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_S_copy_chars 的调用。
+// 功能：构造小字符串 "wlan0"（std::string 短串优化路径，长度 5）。
 // 名称：FUN_00075f20
 // 地址：0x75f20
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0xc 处的函数指针间接调用。
+// 功能：CRC32C::Calculate(istream)：取内部 Hash 实现并通过虚表偏移 0xc 的 Calculate(istream&) 委托返回 CRC32C 流校验结果。
 // 名称：Calculate
 // 地址：0x34eea4
 // 组件：libaws-cpp-sdk-core.so

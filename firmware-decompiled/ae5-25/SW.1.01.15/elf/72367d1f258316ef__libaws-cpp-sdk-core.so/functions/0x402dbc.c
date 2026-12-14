@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_unregister_error_info、aws_io_library_clean_up 的调用。
+// 功能：清理 AWS event stream 库：注销错误/日志主题信息并清理 IO 库全局状态。
 // 名称：aws_event_stream_library_clean_up
 // 地址：0x402dbc
 // 组件：libaws-cpp-sdk-core.so

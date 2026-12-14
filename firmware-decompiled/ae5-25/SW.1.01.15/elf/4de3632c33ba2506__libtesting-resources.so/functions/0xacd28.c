@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestSuite::test_to_run_count、std::__cxx11::string::c_str 的调用。
+// 功能：Pretty 打印器处理测试套件结束：输出套件内测试通过/失败数量汇总与实际耗时。
 // 名称：OnTestCaseEnd
 // 地址：0xacd28
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event 的调用。
+// 功能：请求 AVRCP 浏览控制器获取媒体播放器列表，保存回调/上下文并触发待发送。
 // 名称：lib_avbp_ct_get_media_players
 // 地址：0x65d60
 // 组件：libbt-ipc.so

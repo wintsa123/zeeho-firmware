@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlTableModel::database、QSqlDatabase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00028cf8、QSqlTableModel::database、operator_new、FUN_00028d0c、QSqlDatabase::~QSqlDatabase，根据条件分支处理。
 // 名称：FUN_00028d48
 // 地址：0x28d48
 // 组件：libQt5Sql.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 _IO_default_pbackfail：处理相关业务逻辑；调用 FUN_41dc1600、FUN_41dc1704、malloc、memcpy、free，操作全局量 LAB_41dc261e、LAB_41dc268e，根据条件分支处理，返回处理结果。
 // 名称：_IO_default_pbackfail
 // 地址：0x41dc2600
 // 组件：libc-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：实现 uuid_to_string：处理相关业务逻辑；调用 sprintf，使用字符串 "%.8x-%.4x-%.4x-%.4x-%.8x%.4x"，读写参数对象字段。
 // 名称：uuid_to_string
 // 地址：0x10ccc
 // 组件：libbt_util.so

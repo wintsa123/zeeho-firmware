@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、deallocate 的调用。
+// 功能：将红黑树节点内存归还给节点分配器
 // 名称：_M_put_node
 // 地址：0x314dea
 // 组件：libaws-cpp-sdk-core.so

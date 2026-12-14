@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_getDataLength、QRspec_getECCLength 的调用。
+// 功能：计算普通 QR 指定版本/纠错级别的 RS 分块规格（块数、每块数据/ECC 码字数）。
 // 名称：QRspec_getEccSpec
 // 地址：0x41ea9bc0
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 __isoc99_sscanf，操作全局量 DAT_0025203c，返回处理结果。
 // 名称：FUN_001cf4b0
 // 地址：0x1cf4b0
 // 组件：libalibabacloud-oss-cpp-sdk.so

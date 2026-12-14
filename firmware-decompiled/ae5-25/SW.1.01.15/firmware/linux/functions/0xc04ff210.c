@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：回收未使用的密钥：遍历 key_serial_tree 中非活动/未引用节点，执行类型 destroy 回调、归还 key_user 配额并释放描述名与 key 结构。
 // 名称：key_gc_unused_keys.constprop.0
 // 地址：0xc04ff210
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、ap_get_module 的调用。
+// 功能：实现 CsrBtSdInit：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、ap_get_module、ap_is_log_enable、get_log_level，使用字符串 "Changing mainInst->appState state from %d to …"，并访问全局量 LAB_0018f882，按多分支选择处理路径。
 // 名称：CsrBtSdInit
 // 地址：0x18f81c
 // 组件：libGbtsTask.so

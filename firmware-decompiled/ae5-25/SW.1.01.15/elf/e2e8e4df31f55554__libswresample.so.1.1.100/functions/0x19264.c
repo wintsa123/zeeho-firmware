@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NAN、swr_get_delay 的调用。
+// 功能：实现 swr_next_pts：处理相关业务逻辑；调用 NAN、swr_get_delay、VectorShiftRight、FUN_00019ccc、ABS，使用字符串 "Failed to compensate for timestamp delta of %…"，并访问全局量 LAB_0001944c，根据条件分支处理。
 // 名称：swr_next_pts
 // 地址：0x19264
 // 组件：libswresample.so.1.1.100

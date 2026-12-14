@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0004a8e4、FUN_0004a9c0。
+// 功能：实现 FTC_SBitCache_LookupScaler：查询、读取或获取所需数据；调用 FUN_0004a8e4、FUN_0004a9c0、FUN_0004b3a4、FUN_0004aeec、FUN_0004aaac，操作全局量 LAB_0004c26e、LAB_0004c3e4，根据条件分支处理，包含循环遍历。
 // 名称：FTC_SBitCache_LookupScaler
 // 地址：0x4c1dc
 // 组件：libfreetype.so.6.11.1

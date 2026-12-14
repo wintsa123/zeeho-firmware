@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *(undefined4 *)(iVar9 + 0x1dc) 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1b476、FUN_ram_02d10b6c、FUN_ram_02e132f6、FUN_ram_02e13a8e、FUN_ram_02e6c046，使用字符串 "unsupported MJPEG, (%dx%d) is over than suppo…"，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_ram_02e13b94
 // 地址：0x2e13b94
 // 组件：eCos

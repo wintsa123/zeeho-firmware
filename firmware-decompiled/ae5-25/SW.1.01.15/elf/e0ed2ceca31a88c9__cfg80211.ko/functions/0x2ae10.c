@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现 cfg80211_set_monitor_channel：设置、写入或发送数据；调用 rtnl_is_locked、printk、dump_stack，使用字符串 "net/wireless/core.h"，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_set_monitor_channel
 // 地址：0x2ae10
 // 组件：cfg80211.ko

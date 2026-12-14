@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DownloadUpgrade ConnectSignal 中可见建立信号连接，间接调用目标待核。
+// 功能：下载升级页信号连接：取 OTAModule 并连接 downloadProgress、bt960UpgradeProgress、downloadFailed、startUnZIP、finishedUnZIP、progressUnZIP、upgradeBT960Start 等信号到对应槽。
 // 名称：ConnectSignal
 // 地址：0x15e034
 // 组件：libdashclustoractivity.so

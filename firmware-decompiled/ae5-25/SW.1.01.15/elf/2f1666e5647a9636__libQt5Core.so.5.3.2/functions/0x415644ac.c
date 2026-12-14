@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_3 与掩码 0xc00000 按位与的结果是否为零。
+// 功能：实现 fragment：处理相关业务逻辑；调用 QUrl::fragment、FUN_41563d94、FUN_414e76fe、FUN_414d7bdc，操作全局量 DAT_4167f4e2、DAT_4167f4a4，根据条件分支处理，读写参数对象字段。
 // 名称：fragment
 // 地址：0x415644ac
 // 组件：libQt5Core.so.5.3.2

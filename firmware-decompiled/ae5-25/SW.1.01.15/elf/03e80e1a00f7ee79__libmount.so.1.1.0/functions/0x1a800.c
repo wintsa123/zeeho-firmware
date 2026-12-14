@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见查找子串的操作。
+// 功能：实现 mnt_fs_get_propagation：查询、读取或获取所需数据；调用 strstr，使用字符串 "shared:"，根据条件分支处理，读写参数对象字段。
 // 名称：mnt_fs_get_propagation
 // 地址：0x1a800
 // 组件：libmount.so.1.1.0

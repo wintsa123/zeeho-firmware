@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：实现 rtw_btc_ex_scan_notify_without_bt：解析输入并执行相应处理流程；根据条件分支处理，读写参数对象字段，使用常量 0x2e8、0x2f4。
 // 名称：rtw_btc_ex_scan_notify_without_bt
 // 地址：0x114498
 // 组件：8733bs.ko

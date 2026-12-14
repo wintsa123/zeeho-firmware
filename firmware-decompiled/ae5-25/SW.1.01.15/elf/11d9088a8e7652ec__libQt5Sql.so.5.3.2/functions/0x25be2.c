@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、QSqlRecord::count 的调用。
+// 功能：实现 headerData：处理相关业务逻辑；调用 QSqlQueryModel::headerData、FUN_00026110、FUN_0002608a、FUN_00025ec8、QVariant::~QVariant，操作全局量 LAB_00025ca0、LAB_00025c8e，根据条件分支处理，读写参数对象字段。
 // 名称：headerData
 // 地址：0x25be2
 // 组件：libQt5Sql.so.5.3.2

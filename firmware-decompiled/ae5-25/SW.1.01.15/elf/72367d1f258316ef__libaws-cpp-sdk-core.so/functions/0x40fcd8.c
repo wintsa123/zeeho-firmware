@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init、aws_byte_cursor_from_buf 的调用。
+// 功能：设置签名字符串属性：取计算出的签名字节，对特定 SigV4A 模式左侧补 '*' 到 0x90 长度，再写入 signing_result 的 signature 属性。
 // 名称：FUN_0040fcd8
 // 地址：0x40fcd8
 // 组件：libaws-cpp-sdk-core.so

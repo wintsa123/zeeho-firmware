@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4191d778、FUN_4191c8f4。
+// 功能：实现 index：处理相关业务逻辑；调用 QFileSystemModel::index、FUN_4191d778、FUN_4191c8f4、FUN_4191fb78，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：index
 // 地址：0x4191dafc
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：由 TLS KEM 扩展标识查找对应 KEM 组对象
 // 名称：FUN_004b362c
 // 地址：0x4b362c
 // 组件：libaws-cpp-sdk-core.so

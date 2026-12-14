@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、warn_slowpath_null 的调用。
+// 功能：实现 mmc_attach_bus：处理相关业务逻辑；调用 software_udf、warn_slowpath_null、disableIRQinterrupts，使用字符串 "drivers/mmc/core/core.c"，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_attach_bus
 // 地址：0x11cd8
 // 组件：mmc_core.ko

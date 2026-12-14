@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：检查操作对象和输出指针非空后，把 op+0 的操作类型写回
 // 名称：s2n_async_pkey_op_get_op_type
 // 地址：0x493bf4
 // 组件：libaws-cpp-sdk-core.so

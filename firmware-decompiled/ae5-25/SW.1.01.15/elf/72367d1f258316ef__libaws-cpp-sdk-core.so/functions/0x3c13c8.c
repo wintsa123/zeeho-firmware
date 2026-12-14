@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _State_impl 的调用。
+// 功能：为持有 ThreadTask 成员函数绑定对象的 _Invoker 创建线程状态：堆分配 _State_impl 并搬入绑定调用，返回 unique_ptr<std::thread::_State>。
 // 名称：_S_make_state<std::thread::_Invoker<std::tuple<std::_Bind<void(Aws::Utils::Threading::ThreadTask::*(Aws::Utils::Threading::ThreadTask*))()>>>>
 // 地址：0x3c13c8
 // 组件：libaws-cpp-sdk-core.so

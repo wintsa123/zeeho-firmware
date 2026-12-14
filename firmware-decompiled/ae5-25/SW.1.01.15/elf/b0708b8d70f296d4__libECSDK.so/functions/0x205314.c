@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RSA_size、ERR_put_error 的调用。
+// 功能：实现 int_rsa_verify：检查条件或比较数据并返回判断结果；调用 RSA_size、ERR_put_error、RSA_public_decrypt、CRYPTO_malloc、d2i_X509_SIG，使用字符串 "rsa_sign.c"，并访问全局量 LAB_00205380，根据条件分支处理。
 // 名称：int_rsa_verify
 // 地址：0x205314
 // 组件：libECSDK.so

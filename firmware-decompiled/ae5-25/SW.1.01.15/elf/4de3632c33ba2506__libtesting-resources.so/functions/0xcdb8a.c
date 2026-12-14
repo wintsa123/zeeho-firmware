@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_Node_allocator、_M_valptr 的调用。
+// 功能：析构 std::set<string> 红黑树结点中存储的 string 值。
 // 名称：_M_destroy_node
 // 地址：0xcdb8a
 // 组件：libtesting-resources.so

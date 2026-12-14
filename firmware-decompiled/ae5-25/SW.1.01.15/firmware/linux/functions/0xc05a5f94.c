@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_build_indirect、sg_remove_scat_constprop_0 的调用。
+// 功能：分配 sg 保留缓冲：调用 sg_build_indirect 构造散射表，失败时调用 sg_remove_scat 回收。
 // 名称：sg_build_reserve
 // 地址：0xc05a5f94
 // 组件：Linux

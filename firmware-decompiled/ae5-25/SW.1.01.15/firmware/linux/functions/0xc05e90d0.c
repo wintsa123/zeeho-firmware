@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：触控坐标转换辅助：根据 inverted-x/y 标志反转原始坐标，并根据 swapped-x-y 标志交换 X/Y，结果写入给定的 MT 位置短整型数组。
 // 名称：touchscreen_set_mt_pos
 // 地址：0xc05e90d0
 // 组件：Linux

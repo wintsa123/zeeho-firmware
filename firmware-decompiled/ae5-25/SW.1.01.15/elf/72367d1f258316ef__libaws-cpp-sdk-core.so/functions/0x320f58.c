@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、shared_ptr 的调用。
+// 功能：取得请求对象的请求体流共享指针，若流为空则创建名为 HttpRequestConversion 的空 stringstream 返回
 // 名称：FUN_00320f58
 // 地址：0x320f58
 // 组件：libaws-cpp-sdk-core.so

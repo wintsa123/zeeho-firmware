@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::Mutex::Lock、__aeabi_uidivmod 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 google::protobuf::internal::Mutex::Lock、__aeabi_uidivmod、FUN_0005ee34、google::protobuf::DescriptorPool::TryFindSymbolInFallbackDatabase、google::protobuf::internal::Mutex::Unlock，操作全局量 DAT_000c1364、DAT_000c1360，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0006b060
 // 地址：0x6b060
 // 组件：libprotobuf.so.8.0.0

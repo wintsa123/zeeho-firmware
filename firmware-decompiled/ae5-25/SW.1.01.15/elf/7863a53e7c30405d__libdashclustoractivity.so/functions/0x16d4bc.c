@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：仅打印调试日志：输出 BoardTopBar::NewAutoLight，无其他布局动作。
 // 名称：NewAutoLight
 // 地址：0x16d4bc
 // 组件：libdashclustoractivity.so

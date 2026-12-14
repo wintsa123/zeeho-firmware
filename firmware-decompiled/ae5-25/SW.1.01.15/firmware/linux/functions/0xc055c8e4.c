@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_schedule_flip、__tty_insert_flip_char 的调用。
+// 功能：向 tty 注入中断字符（flag=1 的字节 0）并调度 tty flip。
 // 名称：fn_send_intr
 // 地址：0xc055c8e4
 // 组件：Linux

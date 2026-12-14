@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netlink_net_capable、netlink_ack 的调用。
+// 功能：nfnetlink 接收入口：校验发送者能力，解析 nlmsghdr 的子系统 id，处理 NLMSG_BATCH 起止与事务错误回滚，逐条分发子系统消息并回 ACK，最后清理错误链。
 // 名称：nfnetlink_rcv
 // 地址：0xc064ada4
 // 组件：Linux

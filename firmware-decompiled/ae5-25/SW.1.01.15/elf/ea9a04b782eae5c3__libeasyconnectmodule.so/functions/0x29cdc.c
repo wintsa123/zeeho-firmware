@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose、QMessageLogger::debug 的调用。
+// 功能：ECIntegration::uploadGPSInfo：把 GPS 信息字符串转为 std::string 后经 *(this+0xc) 虚表 +0x54 的接口上传，并输出成功/失败日志。
 // 名称：uploadGPSInfo
 // 地址：0x29cdc
 // 组件：libeasyconnectmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq 的调用。
+// 功能：实现 hidd_is_connected：检查条件或比较数据并返回判断结果；调用 CsrBtBdAddrEq、__stack_chk_fail，操作全局量 DAT_0047a838，根据条件分支处理。
 // 名称：hidd_is_connected
 // 地址：0x104204
 // 组件：libGbtsTask.so

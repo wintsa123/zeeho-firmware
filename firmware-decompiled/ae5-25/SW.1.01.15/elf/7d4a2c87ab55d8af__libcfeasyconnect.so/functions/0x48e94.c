@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、QCoreApplication::removeTranslator 的调用。
+// 功能：切换翻译语言：在语言 QMap 中查找目标语言名，卸载旧 QTranslator，新建并加载 /tmp/sp/usr/local/share/%1.qm，最后安装该翻译器。
 // 名称：ChangeLanguage
 // 地址：0x48e94
 // 组件：libcfeasyconnect.so

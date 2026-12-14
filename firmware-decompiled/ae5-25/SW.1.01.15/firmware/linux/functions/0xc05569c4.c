@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：返回 tty 驱动当前输出缓冲中的字节数：调用 driver->ops->chars_in_buffer，无回调返回 0
 // 名称：tty_chars_in_buffer
 // 地址：0xc05569c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_wakeup 的调用。
+// 功能：启动 tty 输出：清除 tty 停止标志位，调用 driver->start 回调（若存在），再 tty_wakeup 唤醒写等待
 // 名称：__start_tty.part.0
 // 地址：0xc0552930
 // 组件：Linux

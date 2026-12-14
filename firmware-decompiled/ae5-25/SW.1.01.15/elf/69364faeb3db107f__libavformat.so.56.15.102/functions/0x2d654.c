@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0002d17c。
+// 功能：实现 avio_find_protocol_name：查询、读取或获取所需数据；调用 FUN_0002d17c，根据条件分支处理，返回处理结果。
 // 名称：avio_find_protocol_name
 // 地址：0x2d654
 // 组件：libavformat.so.56.15.102

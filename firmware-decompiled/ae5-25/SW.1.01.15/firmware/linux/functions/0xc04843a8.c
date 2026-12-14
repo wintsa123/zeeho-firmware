@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_vma、walk_pgd_range 的调用。
+// 功能：按 [start,end) 遍历页表并回调：find_vma 定位首个 VMA，逐段对 VMA 外空洞与 VMA 内范围调用 walk_page_test，决定是否 walk_pgd_range，更新 walk->vma 并累计错误，start>=end 返回 -EINVAL。
 // 名称：walk_page_range
 // 地址：0xc04843a8
 // 组件：Linux

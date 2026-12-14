@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_swap_info、__page_file_index 的调用。
+// 功能：从 swap 读入页：frontswap_load 命中则从前端存储获取数据，否则构造 BIO（bio_alloc、bi_end_io=end_swap_bio_read、bvec 指向页）并 submit_bio 或同步读；处理 I/O 错误并返回结果。
 // 名称：swap_readpage
 // 地址：0xc048676c
 // 组件：Linux

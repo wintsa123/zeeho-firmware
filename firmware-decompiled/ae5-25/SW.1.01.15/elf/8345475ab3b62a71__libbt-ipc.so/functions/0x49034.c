@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avrcp_ct_get_coverart_psm、avrcp_ct_get_connected_device 的调用。
+// 功能：连接 AVRCP 封面远端通道：读取封面 PSM 与已连接设备地址，调用 lib_bip_client_connect。
 // 名称：coverart_connect_remote
 // 地址：0x49034
 // 组件：libbt-ipc.so

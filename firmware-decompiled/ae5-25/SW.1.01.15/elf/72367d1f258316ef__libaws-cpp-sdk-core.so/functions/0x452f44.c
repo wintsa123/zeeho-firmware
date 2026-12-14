@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：递减通道保持计数，归零时在当前或目标事件循环调度最终销毁任务
 // 名称：aws_channel_release_hold
 // 地址：0x452f44
 // 组件：libaws-cpp-sdk-core.so

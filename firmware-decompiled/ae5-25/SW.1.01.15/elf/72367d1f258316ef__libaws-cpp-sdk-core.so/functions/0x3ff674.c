@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：判断 StdIOStreamInputStream 是否有效：检查内部 std::istream shared_ptr 是否非空。
 // 名称：IsValid
 // 地址：0x3ff674
 // 组件：libaws-cpp-sdk-core.so

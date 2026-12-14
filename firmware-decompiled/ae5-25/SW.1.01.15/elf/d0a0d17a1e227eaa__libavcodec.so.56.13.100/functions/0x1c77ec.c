@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 LZCOUNT、av_log，使用字符串 "Invalid value of delta_idx in slice header RP…"，并访问全局量 LAB_001c7cb4，根据条件分支处理。
 // 名称：FUN_001c77ec
 // 地址：0x1c77ec
 // 组件：libavcodec.so.56.13.100

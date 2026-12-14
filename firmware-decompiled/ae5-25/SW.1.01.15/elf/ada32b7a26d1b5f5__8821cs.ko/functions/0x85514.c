@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、rtw_set_rtnl_lock_holder 的调用。
+// 功能：实现 rtw_reg_notifier：处理相关业务逻辑；调用 software_udf、rtw_set_rtnl_lock_holder、printk、s、warn_slowpath_null，使用字符串 "%s%sRTW: %s(%s) "，按多分支选择处理路径，读写参数对象字段。
 // 名称：rtw_reg_notifier
 // 地址：0x85514
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 schedule_timeout 的调用。
+// 功能：空闲态超时睡眠(schedule_timeout_idle)：把当前任务状态置为 TASK_IDLE(0x402，不参与负载统计的可中断空闲等待)，再调用 schedule_timeout 等待超时。
 // 名称：schedule_timeout_idle
 // 地址：0xc06ce8ec
 // 组件：Linux

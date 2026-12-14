@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放硬件 DMA 缓冲：根据地址定位页管理结构，递减引用/标志并调用 ___cache_free 归还
 // 名称：hw_free
 // 地址：0xc0417df0
 // 组件：Linux

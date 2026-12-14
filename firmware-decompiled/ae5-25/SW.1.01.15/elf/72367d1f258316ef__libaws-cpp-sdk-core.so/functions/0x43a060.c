@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire_many 的调用。
+// 功能：创建 HTTP/2 解码器：分配并清零主结构，复制配置项，初始化 HPACK 解码器、状态表和优先级前缀缓冲，配置 9 字节预置输入、设置表与输出字节缓冲，失败时释放已分配资源
 // 名称：aws_h2_decoder_new
 // 地址：0x43a060
 // 组件：libaws-cpp-sdk-core.so

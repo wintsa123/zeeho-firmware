@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_verify_blk_ioctl、scsi_cmd_ioctl 的调用。
+// 功能：SCSI 块设备 ioctl 入口：先调用 scsi_verify_blk_ioctl 做权限检查，通过后转 scsi_cmd_ioctl。
 // 名称：scsi_cmd_blk_ioctl
 // 地址：0xc05260a8
 // 组件：Linux

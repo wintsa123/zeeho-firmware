@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_bt_tdl_instance 的调用。
+// 功能：刷新配对列表：把参数转发给 BT TDL 单例实例的第 0x14 号方法（刷新配对列表回调）。
 // 名称：app_refresh_paired_list
 // 地址：0x409f0
 // 组件：libbt-ipc.so

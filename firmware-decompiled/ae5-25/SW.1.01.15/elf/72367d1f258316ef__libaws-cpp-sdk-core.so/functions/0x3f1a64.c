@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DateTime::Millis、aws_date_time_init_epoch_millis 的调用。
+// 功能：设置签名时间：取 DateTime::Millis 并用 aws_date_time_init_epoch_millis 初始化配置内的 aws_date_time。
 // 名称：SetSigningTimepoint
 // 地址：0x3f1a64
 // 组件：libaws-cpp-sdk-core.so

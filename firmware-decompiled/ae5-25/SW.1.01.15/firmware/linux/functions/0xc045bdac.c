@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：fork 时继承 cpuset 内存节点掩码：若父任务所在 css 带有有效 cpuset，则将父任务的 mems_allowed 复制到子任务。
 // 名称：cpuset_fork
 // 地址：0xc045bdac
 // 组件：Linux

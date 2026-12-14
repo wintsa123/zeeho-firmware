@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00481620、FUN_004fbab4。
+// 功能：跳过 stuffer 中的 PEM 空白与换行字符
 // 名称：FUN_00485ef0
 // 地址：0x485ef0
 // 组件：libaws-cpp-sdk-core.so

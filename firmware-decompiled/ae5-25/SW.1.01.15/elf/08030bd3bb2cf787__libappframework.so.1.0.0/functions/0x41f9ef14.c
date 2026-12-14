@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：以活动名与显示周期构造活动运行信息，生成 UserType/索引 1 的 SysEvent 并投递给自身异步处理，返回 0。
 // 名称：start
 // 地址：0x41f9ef14
 // 组件：libappframework.so.1.0.0

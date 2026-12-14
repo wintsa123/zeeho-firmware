@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arch_pick_mmap_layout、set_dumpable 的调用。
+// 功能：exec 成功后设置新进程执行状态：设置默认信号处理、可 dump 状态、mm 布局与 comm 名，更新 personality 与 argv 内存统计
 // 名称：setup_new_exec
 // 地址：0xc04972cc
 // 组件：Linux

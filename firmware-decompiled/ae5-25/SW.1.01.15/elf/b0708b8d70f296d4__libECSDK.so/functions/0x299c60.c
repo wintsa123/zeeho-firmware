@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ignore、sentry::sentry 的调用。
+// 功能：实现 ignore：处理相关业务逻辑；调用 std::wistream::ignore、sentry::sentry、wmemchr、wios::clear，操作全局量 LAB_00299d1c、LAB_00299db0，根据条件分支处理，包含循环遍历。
 // 名称：ignore
 // 地址：0x299c60
 // 组件：libECSDK.so

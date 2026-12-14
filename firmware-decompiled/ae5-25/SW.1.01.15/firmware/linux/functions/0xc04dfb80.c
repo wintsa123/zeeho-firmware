@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的释放路径（fuse_dev_release），调用 warn_slowpath_null、end_requests、fuse_abort_conn_part_0。
+// 功能：释放 /dev/fuse 设备文件：断言 processing 链表为空，摘出并结束设备上的 pending 请求，再结束连接 pending/interrupts 队列、中止连接并释放 fuse_dev。
 // 名称：fuse_dev_release
 // 地址：0xc04dfb80
 // 组件：Linux

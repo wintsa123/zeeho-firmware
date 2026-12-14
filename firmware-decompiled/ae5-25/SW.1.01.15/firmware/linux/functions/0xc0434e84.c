@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_process_by_pid_part_0、find_task_by_vpid 的调用。
+// 功能：查询进程 CPU 亲和性：按 pid 查找任务，关中断读取 task->cpus_allowed 掩码并写回用户空间，随后释放任务引用。
 // 名称：sched_getaffinity
 // 地址：0xc0434e84
 // 组件：Linux

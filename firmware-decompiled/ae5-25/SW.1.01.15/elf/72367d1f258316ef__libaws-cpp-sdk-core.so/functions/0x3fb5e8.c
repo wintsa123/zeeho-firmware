@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_ptr::operator_cast_to_bool、future_error::future_error 的调用。
+// 功能：中断 promise：若结果已存在则构造 future_error(broken_promise) 并存入异常指针，否则存储该异常，供等待方收到 broken_promise。
 // 名称：_M_break_promise
 // 地址：0x3fb5e8
 // 组件：libaws-cpp-sdk-core.so

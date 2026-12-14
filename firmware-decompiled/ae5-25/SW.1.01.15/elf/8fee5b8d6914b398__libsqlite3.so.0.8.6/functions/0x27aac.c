@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 iVar1 偏移 8 处的操作。
+// 功能：实现 sqlite3_result_error_nomem：输出日志或调试信息；调用 FUN_00026e98、FUN_0001d574，根据条件分支处理，读写参数对象字段。
 // 名称：sqlite3_result_error_nomem
 // 地址：0x27aac
 // 组件：libsqlite3.so.0.8.6

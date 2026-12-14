@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 3。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00020a34、FUN_00020b58、FUN_000519ec、FUN_000204c8、operation，使用字符串 "P2P: PD for p2p_connect-auto failed - fall ba…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00051ba8
 // 地址：0x51ba8
 // 组件：wpa_supplicant

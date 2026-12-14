@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fuse_get_dentry 的调用。
+// 功能：从文件句柄还原 dentry：句柄类型为 0x81 或 0x82 且长度大于 2 时提取 nodeid、generation、attr_version 三元组并调用 fuse_get_dentry。
 // 名称：fuse_fh_to_dentry
 // 地址：0xc04e7884
 // 组件：Linux

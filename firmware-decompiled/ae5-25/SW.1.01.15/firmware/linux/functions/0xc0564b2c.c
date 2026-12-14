@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：解除串口接收节流：发送 XON 并通知驱动 unthrottle，恢复接收。
 // 名称：uart_unthrottle
 // 地址：0xc0564b2c
 // 组件：Linux

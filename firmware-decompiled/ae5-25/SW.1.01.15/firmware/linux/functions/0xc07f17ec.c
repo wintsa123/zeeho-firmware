@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __divsi3、__do_div64 的调用。
+// 功能：注册 CUBIC TCP 拥塞控制算法：预先计算整数/定点常量后调用 tcp_register_congestion_control。
 // 名称：cubictcp_register
 // 地址：0xc07f17ec
 // 组件：Linux

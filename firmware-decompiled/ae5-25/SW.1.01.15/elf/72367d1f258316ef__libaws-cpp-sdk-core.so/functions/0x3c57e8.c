@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：把 CoreErrors 错误映射新建节点链接到指定父/位置并调用 _Rb_tree_insert_and_rebalance 调整红黑树平衡，递增节点计数0x14并返回迭代器。
 // 名称：_M_insert_node
 // 地址：0x3c57e8
 // 组件：libaws-cpp-sdk-core.so

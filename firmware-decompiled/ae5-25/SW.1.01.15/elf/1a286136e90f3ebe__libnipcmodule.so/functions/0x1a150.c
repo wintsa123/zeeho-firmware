@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::compare_helper、ipc_getMCUComModule_init 的调用。
+// 功能：IpcModule::moduleStateChanged：模块名等于 mcucom 且状态值为2 时调用 ipc_getMCUComModule_init 重新建立连接。
 // 名称：moduleStateChanged
 // 地址：0x1a150
 // 组件：libnipcmodule.so

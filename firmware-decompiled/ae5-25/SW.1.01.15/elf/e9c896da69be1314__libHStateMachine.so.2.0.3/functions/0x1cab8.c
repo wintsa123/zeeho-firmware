@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 operator-：处理相关业务逻辑；调用 std::TEMPNAMEPLACEHOLDERVALUE，读写参数对象字段。
 // 名称：operator-
 // 地址：0x1cab8
 // 组件：libHStateMachine.so.2.0.3

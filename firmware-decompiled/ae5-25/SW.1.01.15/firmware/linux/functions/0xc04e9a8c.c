@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 overlay dentry 的 opaque 标志：把给定字节写入 ovl_entry+0x10 字段。
 // 名称：ovl_dentry_set_opaque
 // 地址：0xc04e9a8c
 // 组件：Linux

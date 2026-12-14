@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 DAT_000597c8 的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003096c、FUN_00035630、thunk_FUN_00031c7c、FUN_0002f488、FUN_0001509c，使用字符串 "Couldn\'t read from reload pipe. "，并访问全局量 DAT_000597c8，根据条件分支处理。
 // 名称：FUN_0001f64c
 // 地址：0x1f64c
 // 组件：dbus-daemon

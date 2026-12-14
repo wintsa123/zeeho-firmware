@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_guard、Utils::DateTime::Millis 的调用。
+// 功能：RetryTokenBucket 的 UpdateMeasuredRate 实现：记录本次请求是否被限流并平滑更新测量速率、时间窗口与 CUBIC 参数。
 // 名称：UpdateMeasuredRate
 // 地址：0x37abec
 // 组件：libaws-cpp-sdk-core.so

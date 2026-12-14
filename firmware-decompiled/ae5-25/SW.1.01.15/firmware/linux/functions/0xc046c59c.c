@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：将匿名页降级到非活动 LRU：检查 PG_lru 与 PG_active 后调用 pagevec_lru_move_fn。
 // 名称：deactivate_page
 // 地址：0xc046c59c
 // 组件：Linux

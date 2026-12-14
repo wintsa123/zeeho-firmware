@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __gnu_thumb1_case_si：处理相关业务逻辑；返回处理结果。
 // 名称：__gnu_thumb1_case_si
 // 地址：0x420cf5a8
 // 组件：libgcc_s.so.1

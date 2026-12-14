@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_inode_fast、alloc_inode 的调用。
+// 功能：按 (sb, ino) 获取 inode：find_inode_fast 命中后等其 I_NEW 完成，未命中则 alloc_inode 新建、设 i_ino 并 insert_inode_locked，返回带 I_NEW 的 inode 供文件系统填充。
 // 名称：iget_locked
 // 地址：0xc04a3584
 // 组件：Linux

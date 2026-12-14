@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ___ratelimit、printk 的调用。
+// 功能：非法或未知 IRQ 的兜底处理：限速打印 IRQ 描述符、handle_irq、irq_chip 与 handler 名称以便诊断
 // 名称：ack_bad
 // 地址：0xc0441168
 // 组件：Linux

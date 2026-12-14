@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_call_execute3、direct_messages_derror 的调用。
+// 功能：实现 Flip：处理相关业务逻辑；调用 DirectFB::ISurface_Requestor::Flip、fusion_call_execute3、direct_messages_derror、CoreSurface_Call，使用字符串 "%s: CoreSurface_Call( CoreSurface_Flip ) fail…"，并访问全局量 DAT_0009b4f4，根据条件分支处理。
 // 名称：Flip
 // 地址：0x404a4
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、_find_first_bit_le 的调用。
+// 功能：键盘功能表空项；该地址的反编译体与 do_compute_shiftstate 相同，表现为遍历按下键位图重算修饰键状态，未包含实际字符输出。
 // 名称：fn_null
 // 地址：0xc055cb64
 // 组件：Linux

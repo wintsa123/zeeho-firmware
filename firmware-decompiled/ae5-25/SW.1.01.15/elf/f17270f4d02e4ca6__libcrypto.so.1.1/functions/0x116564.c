@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MDC2_Init、MDC2_Update 的调用。
+// 功能：实现 MDC2：处理相关业务逻辑；调用 MDC2_Init、MDC2_Update、MDC2_Final、OPENSSL_cleanse，根据条件分支处理，返回处理结果。
 // 名称：MDC2
 // 地址：0x116564
 // 组件：libcrypto.so.1.1

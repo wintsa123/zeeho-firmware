@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 msleep、disableIRQinterrupts 的调用。
+// 功能：尝试执行主机复位：调用 host 的 eh_host_reset_handler 并等待完成。
 // 名称：scsi_try_host_reset
 // 地址：0xc0596f54
 // 组件：Linux

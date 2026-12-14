@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的初始化路径（fuse_dentry_init），调用 kmem_cache_alloc。
+// 功能：为 FUSE 目录项分配 fuse_dentry 私有结构并挂到 dentry->d_fsdata；分配失败返回 -ENOMEM。
 // 名称：fuse_dentry_init
 // 地址：0xc04e10b0
 // 组件：Linux

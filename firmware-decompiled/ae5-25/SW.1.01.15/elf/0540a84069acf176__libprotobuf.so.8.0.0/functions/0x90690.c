@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ParseInfoTree::CreateNested、io::Tokenizer::Next 的调用。
+// 功能：实现 ConsumeFieldMessage：输出日志或调试信息；调用 google::protobuf::TextFormat::Parser::ParserImpl::ConsumeFieldMessage、ParseInfoTree::CreateNested、io::Tokenizer::Next、operator_delete、std::__cxx11::string::_M_replace，使用字符串 "Expected ""，并访问全局量 DAT_000a445c，根据条件分支处理。
 // 名称：ConsumeFieldMessage
 // 地址：0x90690
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、LogMsgWithLevel 的调用。
+// 功能：实现 ActivateUnicastRegistration：处理相关业务逻辑；调用 GetRRDisplayString_rdb、LogMsgWithLevel、DNSTypeName、s、mDNS_StopNATOperation_internal，使用字符串 "ActivateUnicastRegistration record %s in regS…"，并访问全局量 LAB_0015c2a8，根据条件分支处理。
 // 名称：ActivateUnicastRegistration
 // 地址：0x15c288
 // 组件：libECSDK.so

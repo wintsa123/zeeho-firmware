@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：解除网络命名空间中指定协议族的 logger 绑定：pf<13 时持锁把 net->nf_loggers[pf] 清零。
 // 名称：nf_log_unbind_pf
 // 地址：0xc064a5dc
 // 组件：Linux

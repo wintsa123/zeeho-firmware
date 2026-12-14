@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 full_name_hash、d_lookup 的调用。
+// 功能：按名字查找 dentry：先 full_name_hash 计算 hash，再调用 d_lookup；供 lookup_one_len 等无锁场景使用。
 // 名称：d_hash_and_lookup
 // 地址：0xc04a1d4c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_net_ns_by_fd、get_net_ns_by_pid 的调用。
+// 功能：实现 nl80211_wiphy_netns：处理相关业务逻辑；调用 get_net_ns_by_fd、get_net_ns_by_pid，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nl80211_wiphy_netns
 // 地址：0x209a4
 // 组件：cfg80211.ko

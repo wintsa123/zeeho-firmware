@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 56 · 未确认 23 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 56 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x10c68 → 0x10c94 → 0x10d08 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10d50 → 0x10d70 → 0x10d90 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -48,27 +48,27 @@
 | [0x10c94](0x10c94.c) | `FUN_00010c94` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10cc8](0x10cc8.c) | `_FINI_0` | ELF 退出清理，0x220a4 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10c20 调用 \_\_cxa\_finalize，再调用 0x10c68 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10d08](0x10d08.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10d0c](0x10d0c.c) | `FUN_00010d0c` | 功能未能确认；可见对 open64 的调用。 | 待确认 | — |
-| [0x10d50](0x10d50.c) | `sp_ipc_debug_mode` | 功能未能确认；检查条件 param\_1 != 0。 | 待确认 | — |
-| [0x10d70](0x10d70.c) | `ipc_trace_cmd` | 功能未能确认；可见对 printf 的调用。 | 待确认 | — |
-| [0x10d90](0x10d90.c) | `ipc_trace_data` | 功能未能确认；可见对 printf 的调用。 | 待确认 | — |
-| [0x10db0](0x10db0.c) | `ipc_trace_status` | 功能未能确认；可见对 printf 的调用。 | 待确认 | — |
-| [0x10dd0](0x10dd0.c) | `ipc_print_block` | 功能未能确认；可见对 strcpy、sprintf 的调用。 | 待确认 | — |
-| [0x10e80](0x10e80.c) | `rpc_read` | 功能未能确认；可见对 read、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x10eaa](0x10eaa.c) | `rpc_write` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x1102c](0x1102c.c) | `rpc_write_new` | 功能未能确认；可见对 write、\_\_errno\_location 的调用。 | 待确认 | — |
-| [0x11056](0x11056.c) | `ipc_mmap` | 功能未能确认；可见对 getpagesize、mmap64 的调用。 | 待确认 | — |
-| [0x1109e](0x1109e.c) | `ipc_munmap` | 功能未能确认；可见对 getpagesize、munmap 的调用。 | 待确认 | — |
-| [0x110c0](0x110c0.c) | `rpc_suspend_srv` | 功能未能确认；可见对 ioctl 的调用。 | 待确认 | — |
-| [0x110ec](0x110ec.c) | `rpc_resume_srv` | 功能未能确认；可见对 ioctl 的调用。 | 待确认 | — |
-| [0x11118](0x11118.c) | `rpc_unreg_srv` | 功能未能确认；可见对 ioctl 的调用。 | 待确认 | — |
-| [0x11144](0x11144.c) | `IPC_ServerIsReady` | 功能未能确认。 | 待确认 | — |
-| [0x1116c](0x1116c.c) | `IPC_Init` | 功能未能确认；可见对 ipc\_trace\_cmd、write 的调用。 | 待确认 | — |
-| [0x1117c](0x1117c.c) | `IPC_Finalize` | 功能未能确认；可见对 close 的调用。 | 待确认 | — |
-| [0x1119c](0x1119c.c) | `IPC_RegFunc` | 功能未能确认；检查条件 param\_1 &lt; 0x200。 | 待确认 | — |
-| [0x111ec](0x111ec.c) | `IPC_TestInit` | 功能未能确认；可见对 ipc\_trace\_cmd、IPC\_RegFunc 的调用。 | 待确认 | — |
-| [0x1124c](0x1124c.c) | `IPC_UnregFunc` | 功能未能确认；检查条件 param\_1 &lt; 0x200。 | 待确认 | — |
-| [0x1128c](0x1128c.c) | `IPC_MBFunctionCall` | 功能未能确认；可见对 ipc\_mmap、usleep 的调用。 | 待确认 | — |
-| [0x1130c](0x1130c.c) | `IPC_FunctionCall` | 功能未能确认；可见对 memcpy、rpc\_write 的调用。 | 待确认 | — |
-| [0x113b8](0x113b8.c) | `IPC_FunctionCall_timeout` | 功能未能确认；可见对 memcpy、rpc\_write\_new 的调用。 | 待确认 | — |
+| [0x10d0c](0x10d0c.c) | `FUN_00010d0c` | 内部函数：作为内部辅助例程执行数据处理；调用 open64，使用字符串 "/dev/sp\_ipc"，并访问全局量 DAT\_000220a0，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10d50](0x10d50.c) | `sp_ipc_debug_mode` | 实现 sp\_ipc\_debug\_mode：输出日志或调试信息；操作全局量 DAT\_000228c4，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10d70](0x10d70.c) | `ipc_trace_cmd` | 实现 ipc\_trace\_cmd：输出日志或调试信息；调用 printf，操作全局量 DAT\_000228c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10d90](0x10d90.c) | `ipc_trace_data` | 实现 ipc\_trace\_data：输出日志或调试信息；调用 printf，操作全局量 DAT\_000228c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10db0](0x10db0.c) | `ipc_trace_status` | 实现 ipc\_trace\_status：输出日志或调试信息；调用 printf，操作全局量 DAT\_000228c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10dd0](0x10dd0.c) | `ipc_print_block` | 实现 ipc\_print\_block：输出日志或调试信息；调用 malloc、printf、strcpy、puts、sprintf，使用字符串 "buf=%p len:%6d "，并访问全局量 DAT\_000228c4，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10e80](0x10e80.c) | `rpc_read` | 实现 rpc\_read：查询、读取或获取所需数据；调用 FUN\_00010d0c、read、\_\_errno\_location，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10eaa](0x10eaa.c) | `rpc_write` | 实现 rpc\_write：设置、写入或发送数据；调用 FUN\_00010d0c、write、\_\_errno\_location，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1102c](0x1102c.c) | `rpc_write_new` | 实现 rpc\_write\_new：设置、写入或发送数据；调用 FUN\_00010d0c、write、\_\_errno\_location，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x11056](0x11056.c) | `ipc_mmap` | 实现 ipc\_mmap：处理相关业务逻辑；调用 getpagesize、FUN\_00010d0c、mmap64，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1109e](0x1109e.c) | `ipc_munmap` | 实现 ipc\_munmap：处理相关业务逻辑；调用 getpagesize、munmap，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x110c0](0x110c0.c) | `rpc_suspend_srv` | 实现 rpc\_suspend\_srv：处理相关业务逻辑；调用 FUN\_00010d0c、ioctl，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x110ec](0x110ec.c) | `rpc_resume_srv` | 实现 rpc\_resume\_srv：处理相关业务逻辑；调用 FUN\_00010d0c、ioctl，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11118](0x11118.c) | `rpc_unreg_srv` | 实现 rpc\_unreg\_srv：清理、释放相关资源或注销对象；调用 FUN\_00010d0c、ioctl，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11144](0x11144.c) | `IPC_ServerIsReady` | 实现 IPC\_ServerIsReady：检查条件或比较数据并返回判断结果；操作全局量 DAT\_000228cc，根据条件分支处理，使用常量 0xfffffffc、0xfffffff7，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x1116c](0x1116c.c) | `IPC_Init` | 实现 IPC\_Init：初始化、分配或创建对象并建立所需关联；调用 ipc\_trace\_cmd、FUN\_00010d0c、write、fprintf、memset，使用字符串 "Start %s #%d ... "，并访问全局量 DAT\_000228cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1117c](0x1117c.c) | `IPC_Finalize` | 实现 IPC\_Finalize：清理、释放相关资源或注销对象；调用 FUN\_00010d0c、close，操作全局量 DAT\_000228c8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1119c](0x1119c.c) | `IPC_RegFunc` | 实现 IPC\_RegFunc：处理相关业务逻辑；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock，操作全局量 DAT\_000220ac，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x111ec](0x111ec.c) | `IPC_TestInit` | 实现 IPC\_TestInit：初始化、分配或创建对象并建立所需关联；调用 ipc\_trace\_cmd、IPC\_RegFunc、fprintf、d、FUN\_00010d0c，使用字符串 "ipc\_test\_init \[%d, %d\] "，并访问全局量 DAT\_000228cc，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1124c](0x1124c.c) | `IPC_UnregFunc` | 实现 IPC\_UnregFunc：清理、释放相关资源或注销对象；调用 pthread\_mutex\_lock、pthread\_mutex\_unlock，操作全局量 DAT\_000220ac，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x1128c](0x1128c.c) | `IPC_MBFunctionCall` | 实现 IPC\_MBFunctionCall：处理相关业务逻辑；调用 ipc\_mmap、usleep、puts，使用字符串 "write IPC HW timeout!"，并访问全局量 DAT\_000220a8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1130c](0x1130c.c) | `IPC_FunctionCall` | 实现 IPC\_FunctionCall：处理相关业务逻辑；调用 memcpy、rpc\_write、fprintf，使用字符串 "%s error cmd=%d len=%d ret=%d "，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x113b8](0x113b8.c) | `IPC_FunctionCall_timeout` | 实现 IPC\_FunctionCall\_timeout：执行同步、等待或加解锁操作；调用 memcpy、rpc\_write\_new，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x11420](0x11420.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

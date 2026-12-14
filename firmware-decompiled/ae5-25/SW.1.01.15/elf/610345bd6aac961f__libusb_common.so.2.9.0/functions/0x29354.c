@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor 的调用。
+// 功能：实现 configAoaEnable：初始化、分配或创建对象并建立所需关联；调用 usb::BpUsbManager::configAoaEnable、android::Parcel::Parcel、IUsbManager::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、__android_log_print，使用字符串 "IUsbManager"，根据条件分支处理，读写参数对象字段。
 // 名称：configAoaEnable
 // 地址：0x29354
 // 组件：libusb_common.so.2.9.0

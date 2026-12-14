@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__detail::_List_node_base::_M_hook 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__throw_logic_error、FUN_000170d6、operator_new、std::__detail::_List_node_base::_M_hook、FUN_000170e6，使用字符串 "basic_string::_M_construct null not valid"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00019fd8
 // 地址：0x19fd8
 // 组件：libservice_framework_2_0.so.1.0.4

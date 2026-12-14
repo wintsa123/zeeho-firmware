@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：按次级设备号查找并引用 fb_info：加全局锁 DAT_c081d4fc，从 registered_fb[minor] 取值，非空时通过原子加循环将其引用计数加 1，解锁后返回该指针，未注册返回 NULL。
 // 名称：get_fb_info.part.0
 // 地址：0xc054b0d8
 // 组件：Linux

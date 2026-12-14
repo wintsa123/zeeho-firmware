@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unshare_files、kmem_cache_alloc 的调用。
+// 功能：execve 主实现：与 do_execveat_common 相同的执行流程封装，解析 filename/argv/envp 后完成打开、参数复制、凭据准备与二进制格式装载
 // 名称：do_execveat
 // 地址：0xc0497280
 // 组件：Linux

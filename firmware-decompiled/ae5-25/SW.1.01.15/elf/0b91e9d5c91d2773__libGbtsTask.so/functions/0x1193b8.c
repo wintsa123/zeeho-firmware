@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 filtersRun：解析输入并执行相应处理流程；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "Filter init:%d Index %i: %s "，并访问全局量 DAT_0030737c，按多分支选择处理路径。
 // 名称：filtersRun
 // 地址：0x1193b8
 // 组件：libGbtsTask.so

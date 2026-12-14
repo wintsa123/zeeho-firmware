@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的加锁路径（tty_buffer_lock_exclusive），调用 mutex_lock。
+// 功能：独占访问 tty buffer：原子增加引用计数并获取 buf->lock 互斥锁
 // 名称：tty_buffer_lock_exclusive
 // 地址：0xc0558040
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlBufferShrink、xmlBufferGrow 的调用。
+// 功能：实现 xmlCharEncOutFunc：处理相关业务逻辑；调用 FUN_00030e60、FUN_00030df0、xmlBufferShrink、xmlBufferGrow、xmlGetUTF8Char，使用字符串 "xmlCharEncOutFunc: no output function ! "，并访问全局量 LAB_00032838，根据条件分支处理。
 // 名称：xmlCharEncOutFunc
 // 地址：0x32790
 // 组件：libxml2.so.2.9.4

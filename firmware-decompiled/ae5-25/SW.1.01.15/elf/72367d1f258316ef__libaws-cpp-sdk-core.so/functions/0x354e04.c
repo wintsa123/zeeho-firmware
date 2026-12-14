@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0035404c。
+// 功能：SetSha1Factory：调用 FUN_0035404c 获取全局 SHA1 工厂槽位并赋值传入的 shared_ptr<HashFactory>。
 // 名称：SetSha1Factory
 // 地址：0x354e04
 // 组件：libaws-cpp-sdk-core.so

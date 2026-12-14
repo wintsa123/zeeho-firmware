@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询通话记录是否正在下载，返回布尔值。
 // 名称：BTPhoneIMPL_isHistoryDownloading
 // 地址：0x3d1a8
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、NextNode 的调用。
+// 功能：接受 std::string 标签名的 NextNode 重载：转 c_str() 后调用 char* 版本。
 // 名称：NextNode
 // 地址：0x393970
 // 组件：libaws-cpp-sdk-core.so

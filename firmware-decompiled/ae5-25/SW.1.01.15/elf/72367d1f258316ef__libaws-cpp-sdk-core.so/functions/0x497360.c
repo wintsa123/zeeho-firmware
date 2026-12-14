@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置用于证书校验的 CA 文件/目录路径
 // 名称：s2n_config_set_verification_ca_location
 // 地址：0x497360
 // 组件：libaws-cpp-sdk-core.so

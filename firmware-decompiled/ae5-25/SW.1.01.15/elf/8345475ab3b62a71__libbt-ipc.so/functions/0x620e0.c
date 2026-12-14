@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16、big_endian_read_32 的调用。
+// 功能：处理 SDP ServiceAttributeRequest：按记录句柄和属性 ID 列表过滤属性并写回 SDP 响应缓冲区。
 // 名称：sdp_handle_service_attribute_request
 // 地址：0x620e0
 // 组件：libbt-ipc.so

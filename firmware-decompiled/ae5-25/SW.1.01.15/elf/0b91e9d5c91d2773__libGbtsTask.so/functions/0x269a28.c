@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_find_by_handle、dm_acl_find_by_handle 的调用。
+// 功能：实现 sm_encryption_changed：处理相关业务逻辑；调用 sm_find_by_handle、dm_acl_find_by_handle、sm_pairing_complete、sm_acl_from_pairing、dm_sm_reset_keys，操作全局量 LAB_00269aca，根据条件分支处理，读写参数对象字段。
 // 名称：sm_encryption_changed
 // 地址：0x269a28
 // 组件：libGbtsTask.so

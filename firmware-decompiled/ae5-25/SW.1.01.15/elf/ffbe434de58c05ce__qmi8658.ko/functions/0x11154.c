@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 qmi8658_initialize：初始化、分配或创建对象并建立所需关联；调用 printk，使用字符串 "qmi8658%s L%d qmi8610 acc init OK. "，读写参数对象字段。
 // 名称：qmi8658_initialize
 // 地址：0x11154
 // 组件：qmi8658.ko

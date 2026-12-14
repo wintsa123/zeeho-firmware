@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：复制哈希表节点分配器：allocator_traits::select_on_container_copy_construction 返回 StlAllocator<_Hash_node> 副本。
 // 名称：select_on_container_copy_construction
 // 地址：0x3f4e42
 // 组件：libaws-cpp-sdk-core.so

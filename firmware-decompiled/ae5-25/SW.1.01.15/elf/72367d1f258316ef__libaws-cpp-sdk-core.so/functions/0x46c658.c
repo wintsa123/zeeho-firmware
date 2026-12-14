@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取 socket 处理器关联的 socket 对象
 // 名称：aws_socket_handler_get_socket
 // 地址：0x46c658
 // 组件：libaws-cpp-sdk-core.so

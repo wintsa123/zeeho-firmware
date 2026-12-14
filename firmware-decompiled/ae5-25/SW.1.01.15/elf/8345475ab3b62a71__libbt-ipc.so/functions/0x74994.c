@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：发起带响应特征值写：保存值句柄、数据长度和数据指针，设置 30 秒超时，置状态 0x17 并驱动 ATT Write Request。
 // 名称：gatt_client_write_value_of_characteristic
 // 地址：0x74994
 // 组件：libbt-ipc.so

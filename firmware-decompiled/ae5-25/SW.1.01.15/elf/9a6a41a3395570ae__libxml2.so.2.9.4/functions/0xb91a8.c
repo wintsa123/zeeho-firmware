@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 xmlSAX2InitDocbDefaultSAXHandler：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0xb84c5、0xb68ed、0xb6911。
 // 名称：xmlSAX2InitDocbDefaultSAXHandler
 // 地址：0xb91a8
 // 组件：libxml2.so.2.9.4

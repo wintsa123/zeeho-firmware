@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 v7_flush_kern_cache_all、vunmap_page_range 的调用。
+// 功能：解除并释放 vmap_area 映射：按配置先 v7_flush_kern_cache_all，再 vunmap_page_range 清页表，最后 free_vmap_area_noflush 延迟回收区域结构。
 // 名称：free_unmap_vmap_area
 // 地址：0xc048308c
 // 组件：Linux

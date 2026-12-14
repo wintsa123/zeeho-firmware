@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<void**,void**,std::allocator<void*>>：复制、移动或整理数据；调用 std::__uninitialized_move_if_noexcept_a<void**, void**, std::allocator<void*> >、std::__uninitialized_move_if_noexcept_a<void**,void**,std::allocator<void*>>、__make_move…
 // 名称：__uninitialized_move_if_noexcept_a<void**,void**,std::allocator<void*>>
 // 地址：0x1d7a88
 // 组件：libalibabacloud-oss-cpp-sdk.so

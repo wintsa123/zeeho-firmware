@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_update、aws_hash_finalize 的调用。
+// 功能：一次性哈希通用实现：新建指定算法哈希对象，update 输入、finalize 输出后销毁上下文；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00545a74
 // 地址：0x545a74
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、abort 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 _gfortran_runtime_error、FUN_000229a8、FUN_000a2024、abort、memcpy，使用字符串 "rank of return array incorrect in RESHAPE int…"，并访问全局量 DAT_000c49cc，根据条件分支处理。
 // 名称：FUN_000a1a50
 // 地址：0xa1a50
 // 组件：libgfortran.so.5.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CriticalSectionScoped::CriticalSectionScoped、memcpy 的调用。
+// 功能：实现 AddMessageToList：输出日志或调试信息；调用 webrtc::TraceImpl::AddMessageToList、CriticalSectionScoped::CriticalSectionScoped、memcpy、strlen、CriticalSectionScoped::~CriticalSectionScoped，使用字符串 "WARNING MISSING TRACE MESSAGES "，并访问全局量 LAB_000422ec，根据条件分支处理。
 // 名称：AddMessageToList
 // 地址：0x422b0
 // 组件：libwapm.so

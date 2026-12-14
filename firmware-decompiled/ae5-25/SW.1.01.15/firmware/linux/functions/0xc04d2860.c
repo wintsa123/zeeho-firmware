@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 squashfs_cache_delete_part_0 的调用。
+// 功能：释放 SquashFS 缓存的包装入口，转调 squashfs_cache_delete.part.0。
 // 名称：squashfs_cache_delete
 // 地址：0xc04d2860
 // 组件：Linux

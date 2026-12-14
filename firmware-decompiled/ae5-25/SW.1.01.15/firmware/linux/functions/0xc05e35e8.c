@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：销毁 serio 端口：移除该端口待处理事件与子端口，调用端口 close 回调，摘除链表节点，device_del 后 put_device 释放引用。
 // 名称：serio_destroy_port
 // 地址：0xc05e35e8
 // 组件：Linux

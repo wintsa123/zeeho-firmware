@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 trx_num_to_rf_type 的调用。
+// 功能：实现 trx_bmp_to_rf_type：处理相关业务逻辑；调用 trx_num_to_rf_type，根据条件分支处理，包含循环遍历。
 // 名称：trx_bmp_to_rf_type
 // 地址：0x46506
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、builtin_strncpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 SBORROW4、builtin_strncpy、VectorSignedToFloat、FUN_0007d5ac、snprintf，使用字符串 "NOPT"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00044bf8
 // 地址：0x44bf8
 // 组件：libavfilter.so.5.2.103

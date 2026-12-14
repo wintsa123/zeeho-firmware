@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 system_error 的调用。
+// 功能：实现 ~failure：清理、释放相关资源或注销对象；调用 failure、system_error::~system_error，操作全局量 PTR__failure_41d64984，返回处理结果。
 // 名称：~failure
 // 地址：0x41cc0104
 // 组件：libstdc++.so.6.0.28

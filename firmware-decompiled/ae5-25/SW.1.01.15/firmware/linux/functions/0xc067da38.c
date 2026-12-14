@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fib_disable_ip、rt_flush_dev 的调用。
+// 功能：处理NETDEV事件以同步FIB：NETDEV_UP时添加/恢复路由和同步上游，DOWN时禁用IP并flush，CHANGE/CHANGEMTU时同步MTU与路由缓存。
 // 名称：fib_netdev_event
 // 地址：0xc067da38
 // 组件：Linux

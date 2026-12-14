@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：实现 rtw_mp_thermal：处理相关业务逻辑；调用 CARRY4、arm_copy_from_user、__memzero、strcmp、efuse_GetavailableSize，使用字符串 "write"，并访问全局量 LAB_0008e40e，根据条件分支处理。
 // 名称：rtw_mp_thermal
 // 地址：0x8e1ec
 // 组件：8821cs.ko

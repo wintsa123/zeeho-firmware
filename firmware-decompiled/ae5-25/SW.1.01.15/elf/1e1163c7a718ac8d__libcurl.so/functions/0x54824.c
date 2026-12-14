@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_s_mem、BIO_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00057120、FUN_000571b4、memset、BIO_s_mem、BIO_new，使用字符串 "BIO_new return NULL, OpenSSL error %s"，并访问全局量 LAB_00054c0e，根据条件分支处理。
 // 名称：FUN_00054824
 // 地址：0x54824
 // 组件：libcurl.so

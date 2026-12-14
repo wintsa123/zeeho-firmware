@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_vm_area_caller、map_vm_area 的调用。
+// 功能：把页面数组映射到内核虚拟地址：get_vm_area_caller 分配区域，map_vm_area 建立映射，失败 vunmap。
 // 名称：dma_common_pages_remap
 // 地址：0xc058bf98
 // 组件：Linux

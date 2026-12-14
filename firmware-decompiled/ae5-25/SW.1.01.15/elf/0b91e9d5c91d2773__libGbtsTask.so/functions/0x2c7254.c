@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_5 写入 DAT_004865ec 的操作。
+// 功能：实现 ancs_registe_callback：处理相关业务逻辑；调用 block，操作全局量 DAT_004865ec、DAT_004865dc。
 // 名称：ancs_registe_callback
 // 地址：0x2c7254
 // 组件：libGbtsTask.so

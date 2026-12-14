@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：实现 dbus_message_type_from_string：输出日志或调试信息；调用 strcmp，使用字符串 "method_call"，根据条件分支处理，返回处理结果。
 // 名称：dbus_message_type_from_string
 // 地址：0x42024eec
 // 组件：libdbus-1.so.3.8.12

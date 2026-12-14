@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __d_alloc、iput 的调用。
+// 功能：为根 inode 创建根 dentry：inode 为空直接返回 NULL；否则 __d_alloc 分配 dentry 并置 d_flags 的 0x80 位，d_instantiate 绑定 inode，失败时 iput 释放 inode 并返回 NULL。
 // 名称：d_make_root
 // 地址：0xc04a178c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：判断 cJSON 节点是否为 raw 类型：节点非空且类型低字节为 0x80 时返回真
 // 名称：cJSON_IsRaw
 // 地址：0x576eae
 // 组件：libaws-cpp-sdk-core.so

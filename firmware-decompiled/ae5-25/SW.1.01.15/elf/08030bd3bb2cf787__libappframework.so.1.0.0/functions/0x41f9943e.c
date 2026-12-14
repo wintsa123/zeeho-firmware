@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<_ModuleInfo>::detach_helper_grow：分离写时复制列表并在 param_1 位置扩容 param_2，搬移 _ModuleInfo 节点并返回插入位置。
 // 名称：detach_helper_grow
 // 地址：0x41f9943e
 // 组件：libappframework.so.1.0.0

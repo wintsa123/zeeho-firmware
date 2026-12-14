@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_get_reply_serial、dbus_message_unref 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42026034、FUN_4202c6b8、dbus_message_get_reply_serial、FUN_4202c658、FUN_420193dc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_4201ac2c
 // 地址：0x4201ac2c
 // 组件：libdbus-1.so.3.8.12

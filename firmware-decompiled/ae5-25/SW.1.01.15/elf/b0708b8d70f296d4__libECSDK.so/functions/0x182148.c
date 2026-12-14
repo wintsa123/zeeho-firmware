@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、DataMemoryBarrier 的调用。
+// 功能：实现 postEvent：设置、写入或发送数据；调用 block、CarbitECSDK::ECHandler::postEvent、pthread_mutex_lock、std::__throw_system_error、_M_push_back_aux<std::shared_ptr<CarbitECSDK::AEvent>const&>，使用字符串 "DEBUG"，根据条件分支处理，包含循环遍历。
 // 名称：postEvent
 // 地址：0x182148
 // 组件：libECSDK.so

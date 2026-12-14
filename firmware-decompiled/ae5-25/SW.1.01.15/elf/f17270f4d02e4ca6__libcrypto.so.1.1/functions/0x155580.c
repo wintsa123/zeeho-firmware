@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free、CRYPTO_free_ex_data 的调用。
+// 功能：实现 UI_free：清理、释放相关资源或注销对象；调用 OPENSSL_sk_pop_free、CRYPTO_free_ex_data、CRYPTO_THREAD_lock_free、CRYPTO_free，操作全局量 LAB_00155280_1，根据条件分支处理。
 // 名称：UI_free
 // 地址：0x155580
 // 组件：libcrypto.so.1.1

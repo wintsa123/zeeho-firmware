@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16、de_store_descriptor_with_len 的调用。
+// 功能：向 SDP 数据元素缓冲区追加指定类型的原始字节数据元素，并更新父序列长度。
 // 名称：de_add_data
 // 地址：0x616f4
 // 组件：libbt-ipc.so

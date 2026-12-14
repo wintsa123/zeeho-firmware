@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy 的调用。
+// 功能：cipher_crypt_unaligned 辅助：当源或目的地址未对齐时，在栈上分配对齐缓冲，mmiocpy 拷贝输入，调用加解密回调处理到临时缓冲，再 mmiocpy 写回输出。
 // 名称：cipher_crypt_unaligned
 // 地址：0xc05055a8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_use_file_start、__srcu_read_unlock 的调用。
+// 功能：debugfs 全代理 write 回调：在 SRCU 读锁保护下转发到底层 fops->write，保证并发删除安全。
 // 名称：full_proxy_write
 // 地址：0xc04ed21c
 // 组件：Linux

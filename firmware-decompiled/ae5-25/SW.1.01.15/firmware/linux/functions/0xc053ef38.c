@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：为挂起的插入操作设置新对象：把对象指针写入编辑记录的 new_object 字段，非插入状态时 software_udf 触发 BUG。
 // 名称：assoc_array_insert_set_object
 // 地址：0xc053ef38
 // 组件：Linux

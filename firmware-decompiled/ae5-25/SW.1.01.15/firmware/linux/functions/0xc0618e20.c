@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_dequeue_err_skb、skb_copy_datagram_iter 的调用。
+// 功能：接收错误队列消息：取出 sk_error_queue 中的 skb，复制数据到用户迭代缓冲并上报时间戳、WiFi 状态和错误队列控制消息。
 // 名称：sock_recv_errqueue
 // 地址：0xc0618e20
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、ERR_put_error 的调用。
+// 功能：实现 RSA_padding_add_PKCS1_type_1：设置、写入或发送数据；调用 memset、memcpy、ERR_put_error，使用字符串 "rsa_pk1.c"，根据条件分支处理，返回处理结果。
 // 名称：RSA_padding_add_PKCS1_type_1
 // 地址：0x1ca1ec
 // 组件：libECSDK.so

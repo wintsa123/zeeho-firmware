@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、netdev_store_constprop_0 的调用。
+// 功能：写入 tx_queue_len 的 sysfs store：检查 CAP_NET_ADMIN 后委托通用 netdev_store 辅助，用 tx_queue_len 设置回调修改发送队列长度。
 // 名称：tx_queue_len_store
 // 地址：0xc063b7e4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::QRegExp、QString::indexOf 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QRegExp::QRegExp、FUN_414d7bdc、QString::indexOf、QRegExp::cap、QString::toInt，操作全局量 DAT_415e1610、DAT_415e172c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_414f2878
 // 地址：0x414f2878
 // 组件：libQt5Core.so.5.3.2

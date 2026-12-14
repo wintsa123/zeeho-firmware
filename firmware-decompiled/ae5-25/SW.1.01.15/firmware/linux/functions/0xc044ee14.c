@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_sched_clock、hrtimer_forward 的调用。
+// 功能：调度时钟 hrtimer 回调：更新调度时钟，读取当前时间并向前推进固定周期，返回 1 请求继续运行。
 // 名称：sched_clock_poll
 // 地址：0xc044ee14
 // 组件：Linux

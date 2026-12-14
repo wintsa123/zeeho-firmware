@@ -9,7 +9,7 @@
     "external": 184,
     "entries": 501,
     "functions": 317,
-    "unconfirmed": 105,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1799,9 +1799,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x14c14.c",
-      "sha256": "2a90b1a104e15a078fecade3b02b460c96d13b7fcff773932ec7a3a82c011c35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "297eaf5691e989732e31c26dcc9f5f593dec6b8afde2d909c2f6d808a9a38fca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、_Jv_RegisterClasses；操作全局量 DAT_0002b008；根据条件分支处理"
     },
     {
       "address": "0x14c5c",
@@ -1809,9 +1810,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x14c5c.c",
-      "sha256": "b2d8820b10677b5155397283cc97351eb99065b8d9aa133f8fc36efa21f3a92b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f548600f3013fa2353b3ffb148c26a3e8e529f956c2b6020b7325a674576fac8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_load_strings；操作全局量 DAT_0002bf18、DAT_0002b63c；根据条件分支处理"
     },
     {
       "address": "0x14cd8",
@@ -1819,9 +1821,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x14cd8.c",
-      "sha256": "1660ca0c6a6793d2a7f7c8d936c3a64f1d1363717ee3a9883cc7924b66b1e365",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a2deed79b78f90e8a4dd20570610b0d4d549ea598703a13bd62cd8e82ca14dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_unload_strings；操作全局量 DAT_0002b63c、DAT_0002bf18；根据条件分支处理"
     },
     {
       "address": "0x14d30",
@@ -1829,9 +1832,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x14d30.c",
-      "sha256": "7904c331687331ec5e77ddc3b74a6243c288a3b47adf66f22b7e9b5ba7da779e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "671d8ae5db54a2c7c174516f18c2781ce3484b8252e0bf850c62ae339ea9f864",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_get_next_error_library、ERR_put_error；操作全局量 DAT_0002bf18；根据条件分支处理"
     },
     {
       "address": "0x14d8c",
@@ -1839,9 +1843,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x14d8c.c",
-      "sha256": "fcfd6f6fc20d44995323b23dff48a31b8f82f0c0b13d6a00be0bfde890fac3c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09a4ba8118d3428c2b94263aaef8cbedb50a3729415d4c1dbb9b3f1906ac9868",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EC_KEY_get0_private_key、EC_KEY_get0_group、EC_POINT_new、BN_CTX_new、BN_CTX_start；包含循环遍历；返回处理结果"
     },
     {
       "address": "0x14f78",
@@ -1849,9 +1854,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x14f78.c",
-      "sha256": "8b176c7a2ddd413ad2b97cab84df2fdb6f7c89b9ead042d33b90f171697bdf2f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33e381d8c92e594451c00225c3b6beedc288f4644c0e4523939a8f6be8cc3ad5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、EVP_PKEY_CTX_get0_peerkey、EVP_PKEY_CTX_get_data、ERR_GOST_error、EVP_PKEY_get0；使用字符串 \"gost2001_keyx.c\"；根据条件分支处理"
     },
     {
       "address": "0x15020",
@@ -1859,9 +1865,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x15020.c",
-      "sha256": "d6bf22268da494eb7169f6dbbbb0e9be400e0ab54f3e64bb5faeccb24e2c991e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79416b6952ee8d12a49ffae96a09a418d24ec8ddac196269e98f16b7e21d6390",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、EVP_PKEY_CTX_get_data、get_encryption_params、EVP_PKEY_CTX_get0_peerkey、RAND_bytes；使用字符串 \"gost2001_keyx.c\"；并访问全局量 LAB_000152d0"
     },
     {
       "address": "0x15440",
@@ -1869,9 +1876,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x15440.c",
-      "sha256": "55750989b7d98bb6c1f0228cac857531898f3c09555f6c23b4600a4c68ccc8de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1bd1aecfcfbb8fa34cb5023d1f151ada8f789bab68e513c9750337841e389e0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、d2i_GOST_KEY_TRANSPORT、ERR_GOST_error、X509_PUBKEY_get、EVP_PKEY_CTX_ctrl；使用字符串 \"gost2001_keyx.c\"；并访问全局量 LAB_00015658"
     },
     {
       "address": "0x15770",
@@ -1879,9 +1887,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x15770.c",
-      "sha256": "ecc13736ac29c4c29fa7b3ad117674817c069c74d04d1456b2c401d554543748",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "381f3f65cd2e259f367353d127af0142c9d75be4d3d2673f524049dae8d7247f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_CTX_new、ERR_GOST_error、BN_CTX_start、BN_CTX_get、BN_hex2bn；使用字符串 \"gost2001.c\"；并访问全局量 LAB_0001583c"
     },
     {
       "address": "0x15af0",
@@ -1889,9 +1898,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x15af0.c",
-      "sha256": "f0a8c1218f11624146f07eca2716cab3fecc721af3dbf9bd4ea9c84651464e3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2af8e553471286dc47098d350b5b9c6b8d43fcbf7a3b3f6d9ebb32fae381436",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 hashsum2bn、BN_CTX_new、ERR_GOST_error、BN_CTX_end、BN_CTX_free；使用字符串 \"gost2001.c\"；并访问全局量 LAB_00015e28"
     },
     {
       "address": "0x16120",
@@ -1899,9 +1909,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x16120.c",
-      "sha256": "2299b9bba91c11fa46ac568a726a8385ace208d77972f4faa7807adb11791be3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "681c3209831f02404e20292e2e6e70ff3a73d00d0f52a5eefea60ce8fc792133",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_CTX_new、EC_KEY_get0_group、ERR_GOST_error、BN_CTX_start、BN_CTX_get；使用字符串 \"gost2001.c\"；并访问全局量 LAB_00016170"
     },
     {
       "address": "0x165bc",
@@ -1909,9 +1920,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x165bc.c",
-      "sha256": "f30ffce95227d796f8454cddac60148aeb8434a459a0c32cfd80010304de04d3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dac76da9503c20f52545a5153a647c97a9fbe61d9e9c6ad9413c0eed9cb51ab5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EC_KEY_get0_group、ERR_GOST_error、BN_CTX_new、BN_CTX_start、EC_KEY_get0_private_key；使用字符串 \"gost2001.c\"；并访问全局量 LAB_00016648"
     },
     {
       "address": "0x16734",
@@ -1919,9 +1931,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x16734.c",
-      "sha256": "a039c5d735f774640e2079aee43c068baba83f07f10bea8af6058629cede4d3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ad29081dd9f6861daa9fd30d3c1e19f692ea50b375fbec54d3101a5d2b17738",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_new、EC_KEY_get0_group、EC_GROUP_get_order、BN_rand_range、EC_KEY_set_private_key；使用字符串 \"gost2001.c\"；并访问全局量 LAB_00016798"
     },
     {
       "address": "0x1685c",
@@ -1929,9 +1942,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1685c.c",
-      "sha256": "7caf0998e9aeec9d079a72994a71ad2dc2ecb0eb45354986ea2b7e3c0d426143",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc5011febc7beea0604be7548f1ffb0a62f6f517d95845a381b3330d040ad32b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；使用常量 0x308、0xffffff、0x108"
     },
     {
       "address": "0x171a4",
@@ -1939,9 +1953,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x171a4.c",
-      "sha256": "5965bbfd1bb8958c5550967d476cdf02d9ccc88232e5628bcf2920c6238dc070",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56950864342d00a2ab6255fbe4381cbf96e69dba78ac42e547dbc574b62dc7d8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；使用常量 0x308、0xffffff、0x108"
     },
     {
       "address": "0x17aec",
@@ -1949,9 +1964,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x17aec.c",
-      "sha256": "e0e9325e3ea9f47f2e3f811591a185a6f9ed98946798e5497dfe0373992574c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "23db0e4bc250f3e09209021113c9a21d55dac68c92a59c37a6b364e773761822",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gostcrypt；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17b30",
@@ -1959,9 +1975,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x17b30.c",
-      "sha256": "a9ccb630b340ad92ea2c37a6343b2d0cca2dac1f884f79815a152e1d6069e66c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d52b1b8de32fd6e108a3dcccd9ffea0947a9c6663e937493bfd45ad154ca5935",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gostdecrypt；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17b74",
@@ -1969,9 +1986,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x17b74.c",
-      "sha256": "967182080f138fc53569bf270bc5b6fb42786f66b69a4b283a4107cd4ac643db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7890c943eba0a01b1bb665a141ade44d7771b641fa889cc9a6d69ad20d2369b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gostcrypt；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17c80",
@@ -1979,9 +1997,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x17c80.c",
-      "sha256": "d989ea0e9c29320330e855ee33d73d423fcf61bef7871e953c275e1313ef6871",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca1dd060aab3fcb2b217363c5c211aba31c7a233d8613c43330c5631eeda3f4c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gostcrypt；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x17d8c",
@@ -1989,9 +2008,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x17d8c.c",
-      "sha256": "bbcda9888eff7cc055479cc7794ae7576d99f7ca9c24fec3cb091367eb561ea6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "912d1a944fbd6579d0c4f16d05e1b7d5c7ae3885a4a75ee998bd56d4936bba7e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     },
     {
       "address": "0x17eb8",
@@ -1999,9 +2019,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x17eb8.c",
-      "sha256": "c875b37204bd0197f57fb44c437273bb7c526901350171a8674e101fec9b99b1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3aa2c980b1f57070d39d48f83f2677eeea70abfaf50a8796d699a9557a824cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gost_key、gostcrypt"
     },
     {
       "address": "0x17ee0",
@@ -2009,9 +2030,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x17ee0.c",
-      "sha256": "3d6fb34fae2132504c0fd344b9fcd26da08565cc01b6f002f1f9bdfb8838cfef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "25b0b387cd9158b106d2ce54534427c8225cc92b2fec219614f68fdce2ae0f31",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段"
     },
     {
       "address": "0x18004",
@@ -2019,9 +2041,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x18004.c",
-      "sha256": "4c4f9fe987934dede8e498ca74f9ff3455e8fd4fb86b6c242a17df55fc9da56f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "91a47078ab7fa66761cea1b36215519d52d467983d08c2d5aa56a89d35a25c0e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x180a0",
@@ -2038,9 +2061,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x180ac.c",
-      "sha256": "de8d92b05d76eefb191a7f9d868a669bac5fdd6cc0a07c54c5f8cabb791acd36",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2080e55b2c873cdd42d337f52fad513508e332cfd45fea49449a12d4e65c15c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；读写参数对象字段；使用常量 0x308、0xffffff、0x108"
     },
     {
       "address": "0x18670",
@@ -2048,9 +2072,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x18670.c",
-      "sha256": "12ded19d900d8ff2324cfec188ba9a10d4e2f23c0fb4205f65840c5c1e1c286e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c1db5c18751cc024776851ed3ebdd66a9312a812bc3cc5bf3988de89841099aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x18768",
@@ -2058,9 +2083,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x18768.c",
-      "sha256": "392ad6a186cf9d083008be29a2a7d991b5bc618ab2b988d0f4d7cae8e5282e33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2dd529769e9480b5edd4812bcc0b0aa214c262efaec5b3a1aafb1ed9cfcef3e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 mac_block、memcpy、get_mac；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x18860",
@@ -2068,9 +2094,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x18860.c",
-      "sha256": "3d8aeb4d42c59ecce64aa66f8c6e284e79ca4970bbed9ad6aa6463ac6c9df522",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9f21a204ad70762014d9f68c5578717871d24f4b74bdbaa08822dd2d020b046",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 mac_block、memcpy、get_mac；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x18960",
@@ -2078,9 +2105,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x18960.c",
-      "sha256": "1b90ae9abefcfb2f988f41f92f7ac5e5be4dc67430a96895d8e67080573bf2ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32d1bddda4c76c5f2900a9ec877904089d6bcac675a84b114149b448ade13ce0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gost_dec、gost_key、gostcrypt；读写参数对象字段"
     },
     {
       "address": "0x189cc",
@@ -2088,9 +2116,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x189cc.c",
-      "sha256": "9778772cad0f9b69f58464f48835929933f6e0b5cc767612ece70ba91ef832fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "216b94567603035c0d094aada99f9b9125602f2c0de63113a831dfb76d042dec",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DH_new、memset、BN_dup、EVP_PKEY_get0、DH_compute_key；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x18af4",
@@ -2098,9 +2127,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x18af4.c",
-      "sha256": "63a271b62031df10630216c5a5293424d1ddb2ea58cdfdfc8bae0b899f957b70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d31e176a2424c31c13f15f32dfd9ee9c0da7bc8757c5251b46f854843254e895",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_peerkey、EVP_PKEY_CTX_get0_pkey、gost_get0_priv_key、FUN_000189cc；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18b40",
@@ -2108,9 +2138,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x18b40.c",
-      "sha256": "8cef959a9817944bb8feeb5b24c0d9688957e6a8bb03f3a6a369bc9089ad1b9c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da942c3de2ef06586cd03b0b3932a446d20381453afb71e3556c96c6da0a59cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 get_encryption_params、EVP_PKEY_CTX_get0_pkey、EVP_PKEY_CTX_get_data、EVP_PKEY_CTX_get0_peerkey、get_gost_engine_param；使用字符串 \"gost94_keyx.c\"；并访问全局量 LAB_00018edc"
     },
     {
       "address": "0x18fa8",
@@ -2118,9 +2149,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x18fa8.c",
-      "sha256": "679ace108d9d62166e00c5ddc1e0cbfbd2195b851ba2c1ab65e56da958935bc1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53f773c8263bc686a200d93e4349de39b7d61c478c9dd285b29b87c2d594c008",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、d2i_GOST_KEY_TRANSPORT、ERR_GOST_error、X509_PUBKEY_get、EVP_PKEY_CTX_ctrl；使用字符串 \"gost94_keyx.c\"；并访问全局量 LAB_000191f0"
     },
     {
       "address": "0x192d0",
@@ -2128,9 +2160,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x192d0.c",
-      "sha256": "22843592c61890c2c1de45ed81f9e8815eedd64a06d36a2336fc31fe7737ab42",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dd84b74e78ca200d7a7308ff8ffe765028c087c58e37e3c6360e4e09a9071038",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、BN_cmp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19338",
@@ -2138,9 +2171,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19338.c",
-      "sha256": "27fb72de5bc272a7e0af58b6626cc21494aa1a3303a7d90b312f57a392a0e956",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87d68b155542bd05cff9d29ca9767031ac247542195c9bf5e8dc97e95c818b82",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、BN_cmp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19368",
@@ -2148,9 +2182,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19368.c",
-      "sha256": "6f24fdec74272d3ee259b72becf7ea70e1f7c24af27ab399858b36c9d3c30b0d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37608a9f52f643cafa7a57dbeb9ee6b23ff839b47a58ded0cd79fbb5a433c11a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x193a0",
@@ -2158,9 +2193,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x193a0.c",
-      "sha256": "838ef3b808766d11083c654d5f9dd9a3fbf67367330dee32917bef98c23f67e1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a0667f52cc74c67fb479aa57de53e48c3c82f330366bbc69e854854fc0ee230",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、EC_KEY_get0_group；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x193c8",
@@ -2168,9 +2204,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x193c8.c",
-      "sha256": "0585c8707382bae0fc6ed7c81b4b558137027475b724c621c71b219daae6436d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a51a2e0477ab7029059d71bc0ca102ee357ae07e7d293a882cb0682b04477134",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、EC_KEY_get0_group、EC_GROUP_get_curve_name；返回处理结果"
     },
     {
       "address": "0x19400",
@@ -2178,9 +2215,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19400.c",
-      "sha256": "f823613524f5701426e09fc2acf3e4386171997ebbc554fe4624e7222cd630ce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a12eace77ddb57d414a5255ecdf0552ceb6de626e2a96ff518b1fc3558fe185d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、EC_KEY_get0_public_key、EC_KEY_get0_group、EC_POINT_cmp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19480",
@@ -2188,9 +2226,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19480.c",
-      "sha256": "e17429c602c7b9add311c235a19b8ce597e7dbb422e157f2c0a300fcdb8546ea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f66310e77504afc994bbe4409fa96bc6b806d697baba6812528bcfe44e372663",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 X509_ALGOR_get0、ERR_GOST_error、OBJ_obj2nid、d2i_GOST_KEY_PARAMS、GOST_KEY_PARAMS_free；使用字符串 \"gost_ameth.c\"；根据条件分支处理"
     },
     {
       "address": "0x19628",
@@ -2198,9 +2237,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19628.c",
-      "sha256": "e674c19a1473efbd4e7941dd2f9196ac3af3526e629d0af940be885653e1dfed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "058fafadf0830fa654291d1b31b88038aa3ac32f228632f6dce537440dd05342",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 X509_PUBKEY_get0_param、OBJ_obj2nid、EVP_PKEY_assign、FUN_00019480、EVP_PKEY_get0；使用字符串 \"gost_ameth.c\"；根据条件分支处理"
     },
     {
       "address": "0x19860",
@@ -2208,9 +2248,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19860.c",
-      "sha256": "3898e0cd00ed8f8528fe3373ebb038b679ad5e94142d6165d03862ff4698a8f4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc0c4f5b53e5e9921b76eacad89dcdc35e58305be58df87d2d7ff6fe19077a4b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、EVP_PKEY_base_id、ERR_GOST_error、EC_KEY_new、EVP_PKEY_assign；使用字符串 \"gost_ameth.c\"；根据条件分支处理"
     },
     {
       "address": "0x199f4",
@@ -2218,9 +2259,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x199f4.c",
-      "sha256": "f980518634d6889d4771d1d9be3bec4778383b2ae70e60a65835da01d83cc270",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8db7a207942ac2fedc6a3f8345fc015a23aa129f1ca7734686509f97611b863d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、d2i_ASN1_OBJECT、OBJ_obj2nid、ASN1_OBJECT_free、EC_KEY_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19a98",
@@ -2228,9 +2270,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19a98.c",
-      "sha256": "2d75cc7cea15d30333a9cd88f4b00005f94837d36ee6e94d2925d04ac02f1eb4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "57407ffb99a97852afd4b0cc85c5e4268c6a373b020c9d9c9dbbe7be5b9f03ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、d2i_ASN1_OBJECT、OBJ_obj2nid、ASN1_OBJECT_free、DSA_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x19b4c",
@@ -2238,9 +2281,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19b4c.c",
-      "sha256": "f6bb75b0ae97c97bfd4121290faa68dd1012a2de62b657c9b5d21f9c36b201a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa0cd5cf53cda0e16c79757d3a87681a56225c9c9b8087e5c7b08756e2fc7164",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 X509_PUBKEY_get0_param、OBJ_obj2nid、EVP_PKEY_assign、FUN_00019480、d2i_ASN1_OCTET_STRING；使用字符串 \"gost_ameth.c\"；根据条件分支处理"
     },
     {
       "address": "0x19cb0",
@@ -2248,9 +2292,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19cb0.c",
-      "sha256": "1dccb6012ee14ad7a978fc07138ab584b5d8268c2a86e17a36e1a140a3a5237e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ab7098b9090e078dfcddd99c131eddffed0f4dd6780ceb6498d0cbdfcca72cc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、EVP_PKEY_base_id、ERR_GOST_error、DSA_new、EVP_PKEY_assign；使用字符串 \"gost_ameth.c\"；根据条件分支处理"
     },
     {
       "address": "0x19dec",
@@ -2258,9 +2303,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x19dec.c",
-      "sha256": "043779ad7a276d0fed24ec31be2c71ebda4cffbded3c1d3fd507dc4d20c5f9dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9b0b743b565f0395ef0ce797ddc972ae8b8983856370114ca5baa413d089b40b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PKCS8_pkey_get0、FUN_00019480、d2i_ASN1_OCTET_STRING、ERR_GOST_error、ASN1_STRING_free；使用字符串 \"gost_ameth.c\"；并访问全局量 LAB_00019ef0"
     },
     {
       "address": "0x1a040",
@@ -2268,9 +2314,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1a040.c",
-      "sha256": "b27c80801bab2b156ea6dfff38c569c81178c3687c3913207a4603619afb1891",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14dc0173311248fb45536f50d8df44759fff6f054e96a35e463716651a2e480b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_new、BN_dec2bn、BN_cmp、BN_free；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1a0d8",
@@ -2278,9 +2325,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1a0d8.c",
-      "sha256": "da151f7682d3719c8fb3c0cd77aea4ccd008784d0b0c4d6a01d85d56595c0092",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13a9b581ab496fe58b764153341ab7664449064941c29fd95c092f5ee7b409e5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ASN1_STRING_new、GOST_KEY_PARAMS_new、ERR_GOST_error、ASN1_STRING_free、EVP_PKEY_base_id；使用字符串 \"gost_ameth.c\"；并访问全局量 LAB_0001a15c"
     },
     {
       "address": "0x1a21c",
@@ -2288,9 +2336,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1a21c.c",
-      "sha256": "cc2bdba664a899d6f7add129d4a652dcbac66462e0c101193fe69897fa98f8c3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed7c5a14471459f5d71728131af91b8e4eece415f2df5455328290794eb0fd89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、EVP_PKEY_base_id、OBJ_nid2obj、FUN_0001a0d8、BN_new；使用字符串 \"gost_ameth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1a6c4",
@@ -2298,9 +2347,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1a6c4.c",
-      "sha256": "bc02dad3e23fa55542d335b5009e3cc70ab6d2f3800d551e5aecebb93fc2215c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1da276e106f7daeefc436e104d26974d1b405eaa9f0021ee7b456b7321bf771",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、EVP_PKEY_base_id、OBJ_nid2obj、FUN_0001a0d8、BN_num_bits；使用字符串 \"gost_ameth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1a818",
@@ -2308,9 +2358,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1a818.c",
-      "sha256": "180e5351473ad1d0747b8130d3ffa5025a08652b96b3116fbdb877d740af8272",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4629fec75c415e50949d0bfa653d4c7477df18be5f6fc65bcaa1873e824abb29",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_base_id、EVP_PKEY_get0、EC_KEY_get0_private_key；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1a878",
@@ -2318,9 +2369,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1a878.c",
-      "sha256": "7c238005cd3ca36433f20d75046593a03b5cef0321a68493f30ea8cc96c94368",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62f25880861655bfd20c33e560c23ad5552ec405ba954dd7276a9654cf41dfc9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BIO_indent、BIO_printf、gost_get0_priv_key、BN_print、BN_CTX_new；使用字符串 \"Private key:\"；根据条件分支处理"
     },
     {
       "address": "0x1aad0",
@@ -2328,9 +2380,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1aad0.c",
-      "sha256": "93a6648a796c45aa070066c31934ce354bcd3e6021bf058ab33b416055b98ded",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0866d93d93379f0819e7d7f51e8cb89bedff0e843c4fe58dc37a699e9a3296a9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BIO_indent、BIO_printf、gost_get0_priv_key、BN_print、EVP_PKEY_get0；使用字符串 \"Private key:\"；根据条件分支处理"
     },
     {
       "address": "0x1abdc",
@@ -2338,9 +2391,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1abdc.c",
-      "sha256": "211d76cd0c4cdb4a33f34c6943b7d019c4070d406128d63213a33f25a4845667",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "09bb48e4ad2b422ea92e1bd3c48f8b2d41a241713a83ec3b738b637dc9904b01",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_base_id、OBJ_nid2obj、FUN_0001a0d8、gost_get0_priv_key、BN_to_ASN1_INTEGER；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1ac6c",
@@ -2348,9 +2402,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ac6c.c",
-      "sha256": "499a8b8d03f0286b4e1ae8aaad133fecf09c001602a946760ae5209243316d76",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e9593541510bcd4fa474761594f89ea830de9345b95b3760be436c4838b4d2e7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、gost94_nid_by_params、BIO_indent、OBJ_nid2ln、BIO_printf；使用字符串 \"Parameter set: %s \"；返回处理结果"
     },
     {
       "address": "0x1acc0",
@@ -2358,9 +2413,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1acc0.c",
-      "sha256": "7ae7e01e9d0ac8df5f00b9cfa2d7bdfaf541b114f7363f3bf563a4702f8400f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "001786b48f87825efff4f44e817cd2737998dcc559a9ff77d70be2898294e758",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、EC_KEY_get0_group、EC_GROUP_get_curve_name、BIO_indent、OBJ_nid2ln；使用字符串 \"Parameter set: %s \"；根据条件分支处理"
     },
     {
       "address": "0x1ad20",
@@ -2368,9 +2424,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ad20.c",
-      "sha256": "f9b43ab7fdfec37f39752cd55ab6bd418f5c18376a7ce214f5a67bed2a11bd18",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5bf131cfca278dd1494f2a123511b9b9972cdf3a5584cde871235f79ad98d45d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_get0、BIO_indent、BIO_printf、BN_print、gost94_nid_by_params；使用字符串 \"Public key:\"；返回处理结果"
     },
     {
       "address": "0x1adc8",
@@ -2378,9 +2435,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1adc8.c",
-      "sha256": "e9977a75a39b83fd36b5747ceb68ac67c01e5938d374542d2c7c09b4e1fb4d61",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ce2183cd628888361450ac76f40229f401f59cd0c23258ec300a2acff79cb5a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_CTX_new、ERR_GOST_error、BN_CTX_start、BN_CTX_get、EVP_PKEY_get0；使用字符串 \"gost_ameth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1afc8",
@@ -2613,9 +2671,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1b50c.c",
-      "sha256": "ef4d62ac3383bab077eb025bca018f7ab6cb799bc356deae3c22cddc556472e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b28a255341f5d6e46651daaec6156102e479aebb46fa4bb6d40ca87aeda2df72",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 GOST_CIPHER_PARAMS_new、ERR_GOST_error、ASN1_OCTET_STRING_set、GOST_CIPHER_PARAMS_free、ASN1_OBJECT_free；使用字符串 \"gost_crypt.c\"；根据条件分支处理"
     },
     {
       "address": "0x1b6c8",
@@ -2623,9 +2682,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1b6c8.c",
-      "sha256": "2fdb6c4cd6debb4dcd038e08eba929b7007800c17c4d035a14673188fb7c59e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7e17ef16bb69af17174bae2ab40a3604c0867467c70136ff482fcb7c64b76de2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 cryptopro_key_meshing、gostcrypt；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1b814",
@@ -2633,9 +2693,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1b814.c",
-      "sha256": "073b7bd0baa10fdc19e28a5c93aae92bc0ad6c5fad71f418c4607eba5a243c06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e39b41e9d4f01b082019d0d9d0659771bf744ce82740f561bbff8fa2dfb60cb5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0001b6c8；操作全局量 LAB_0001bb28；根据条件分支处理"
     },
     {
       "address": "0x1bb78",
@@ -2643,9 +2704,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1bb78.c",
-      "sha256": "8cec8f8e88c520d4237022eb94c1fec4971aaf7f67710ad62478a1ee6cb47ae3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "78b24f48d9eebb7d4eb486d7fd82eaf294f685776c2f15ab6c9c808ad989218d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gost_init、gost_key、EVP_CIPHER_CTX_iv_length、memcpy；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1c6e8",
@@ -2662,9 +2724,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1c7d8.c",
-      "sha256": "3fc51536fbf22032288956d9b1eee290387f55842f65f05c94da2b4db2131f88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94ca849a9d6b38e0a7c89c8afffb08975bc33375d7b39af16b591afaf6baaaf0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 get_encryption_params、gost_init、gost_key、EVP_CIPHER_CTX_iv_length、memcpy；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1c890",
@@ -2672,9 +2735,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1c890.c",
-      "sha256": "00b0aaf657fe7896ced99fc3e815f51a16ed22d0fe766f9b4ea749e523dca9db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bea881c4a94cf22f7584e104ba25594b17b49f35b20e05531b865ef7bec8e09d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ASN1_TYPE_get、d2i_GOST_CIPHER_PARAMS、OBJ_obj2nid、OBJ_nid2obj、get_encryption_params；使用字符串 \"gost_crypt.c\"；根据条件分支处理"
     },
     {
       "address": "0x1c998",
@@ -2682,9 +2746,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1c998.c",
-      "sha256": "1267ffa64b2c9ee07c49925064fca1cd92095b03f3ba3bc8860f17826aea8f16",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a579f69845c13298bbbcd6105f72120404365e8fb2ba0022bd5c216c210c6580",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CRYPTO_free；操作全局量 DAT_0002bf1c；根据条件分支处理"
     },
     {
       "address": "0x1c9c4",
@@ -2701,9 +2766,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ca18.c",
-      "sha256": "d4559ffe6a5670816af1efb9bb5bf5c897407ce7b659f1512e6191faa90950be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca567fc8cc3df54e7ff83f89f74798f62d5530a5188ce5b62e7c22406450004c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getenv、CRYPTO_free、BUF_strdup；使用字符串 \"CRYPT_PARAMS\"；并访问全局量 DAT_0002bf1c"
     },
     {
       "address": "0x1ca90",
@@ -2711,9 +2777,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ca90.c",
-      "sha256": "27f974e39265985a7077314804383510e721333d65492e71bf31c4a8e1f27aca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02aaa37a11de8bb0420ac240d3c002092c8257273944f2dd73cbb57ca1b4bc95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gost_set_default_param；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x1cd08",
@@ -2721,9 +2788,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1cd08.c",
-      "sha256": "5569068efd7f5af68c95939dfa0d71528c6644db1eaa28bf6e778ebcc1ae6e5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b82812fd47a88134a28b053042ca333f125ccaacc68f6748fc58f44c10a35684",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gost_param_free；操作全局量 DAT_0002bf20、DAT_0002bf24；返回处理结果"
     },
     {
       "address": "0x1cd40",
@@ -2731,9 +2799,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1cd40.c",
-      "sha256": "dfd0ba9307d3b1b33ce12f8ab106781913d1e8553730eb5e1c3d43912deb1ed1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6e20ff8a779eaa8899c07345256da63487d8292642465d2e654218974bd03d99",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ENGINE_get_static_state、CRYPTO_set_mem_functions、CRYPTO_set_locking_callback、CRYPTO_set_add_lock_callback、CRYPTO_set_dynlock_create_callback；使用字符串 \"gost\"；并访问全局量 DAT_0002bf2c"
     },
     {
       "address": "0x1d198",
@@ -2741,9 +2810,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1d198.c",
-      "sha256": "303ed863f81ba540a8b3cfa0d531af7c2a8f593d37cd297ca0730c04b35b0798",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3e558b2055aee512662257710a829ebc30030cf63646ba155c20e15053fd26e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；使用常量 0x20000；返回处理结果"
     },
     {
       "address": "0x1d1a8",
@@ -2751,9 +2821,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1d1a8.c",
-      "sha256": "e2ca9962cabf07f446f4d41bc63ad891b4a5f12559ed93c65de8a2418b7f0ab0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c7a80772d1a200408cfab109238d0b9406940f0c76b30ed748c36b3fff5dfb1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gost_enc_with_key、memmove；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1dd98",
@@ -2788,9 +2859,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1de30.c",
-      "sha256": "5e58215165d5dec256282f7985fa0c70c579dfc5783b7ff33fb42d88923ec89a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02dcd4ba107750c424a1ba5c1a9e9f1db2b1af7564820665db93d8393a1fcf54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy、FUN_0001d1a8；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1dfb0",
@@ -2798,9 +2870,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1dfb0.c",
-      "sha256": "ffe55fe1e9262e6209e30bd958f1a2ac3a04c1e057354d3caaa0b9a641c37b9e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0ff0840d80dadfd6296462a2293002002fc5c0fd575dd695a504fcfbe6f38e19",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy、FUN_0001d1a8、CARRY4；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1e188",
@@ -2808,9 +2881,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e188.c",
-      "sha256": "9dd2ce800ff2f15b53551405a2a42c7e4c51eb8b474ea27bd16a66bd1444af17",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e335805748e25d467e1ef096ac99cb9536cc80fbde9e8addd3bbf0d93e0dc5f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 gost_key、gost_enc_cfb；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x1e2bc",
@@ -2818,9 +2892,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e2bc.c",
-      "sha256": "40655008ae312dd1eab5a2d3ee7a53eb969b78f491f2ddb26709b7edd0949d46",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a22af703e93d34c5ac92d6d42e8d9ff12b70519f4b7c235093cdb69561fc6346",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 keyDiversifyCryptoPro、gost_key、gost_enc、gost_mac_iv；读写参数对象字段"
     },
     {
       "address": "0x1e33c",
@@ -2828,9 +2903,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e33c.c",
-      "sha256": "337716b63a742f66ecb5fa83918d80b025307ea5e032ad1343543b3c1830d39d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "07eec60716ca70f0b09a98be7a0a250e1f18ae285f5ccde7c4b2e670c7db7807",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 keyDiversifyCryptoPro、gost_key、gost_dec、gost_mac_iv、memcmp；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e3e0",
@@ -2838,9 +2914,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e3e0.c",
-      "sha256": "a949f98be5d24522ede2e6fb5862c070d4476f8027e5ffa49a788b1758790bfc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5db35beae8605e5b8ad65b5246742cb54c6775b61f74e66968eddc5a314b42b7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcpy；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e490",
@@ -2848,9 +2925,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e490.c",
-      "sha256": "8a93cc1f5b9b188e71a7861f4ec6d5cdfdb39627231c07ca2f90ee8c4a8d64db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f933b4df33eca21ee1da400dc0352993eddd4c762443c14693de39f035bae78",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get_data、CRYPTO_free；根据条件分支处理"
     },
     {
       "address": "0x1e4c8",
@@ -2858,9 +2936,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e4c8.c",
-      "sha256": "0422cdf51ee3ebbbc8f9baf5eb6876a1111e06bfee6605a489a41f07917b7c47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a51a6f308801fef5ec0c95b38cb503c4e3bdb36ef614d211225d16e4234576c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、CRYPTO_malloc、memset、EVP_PKEY_get0、EVP_PKEY_base_id；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1e5cc",
@@ -2868,9 +2947,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e5cc.c",
-      "sha256": "71a0651f5554e5b3944680720af14ee3449624e031ec075c63b41d3cdcd658a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "59c919c174e1f3f4753c88bd15dda659c85322aacd3f55a8eb88cd10b1e998fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_DigestFinal_ex；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e610",
@@ -2878,9 +2958,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e610.c",
-      "sha256": "fb35d7c49d2233072628b3eb6ce9c5802a8534828fcd508b320d5b4edd4b0df5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c64cf71e0efc7449bc21686f813b398a0e38c98c2417b3f848499d32ff0f801",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get_data、EVP_MD_type、ERR_GOST_error、EVP_PKEY_CTX_get0_pkey、EVP_PKEY_get0；使用字符串 \"gost_pmeth.c\"；按多分支选择处理路径"
     },
     {
       "address": "0x1e7e4",
@@ -2888,9 +2969,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e7e4.c",
-      "sha256": "329d50df4b37f7a8b4da69926eecebd5f17197613d280874c6c231fc2896e8fc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "50dc3db8ed012cb21b1f681f7cb15b9497d91469001be2cfbbcbe07f28a691f6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get_data、EVP_MD_type、ERR_GOST_error、CRYPTO_malloc、memcpy；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1e918",
@@ -2898,9 +2980,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e918.c",
-      "sha256": "a326c04793cb1829f899e60a1f1904b0822015e6badf0e464216196b1f93ec41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3055daa69cccff666dce54015731d111a8694b662e0a9187a6132faef637cbae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、unpack_cp_signature、EVP_PKEY_get0、gost2001_do_verify、DSA_SIG_free；根据条件分支处理"
     },
     {
       "address": "0x1e984",
@@ -2908,9 +2991,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e984.c",
-      "sha256": "50a20c883b62529d1fc25fbdbd3d5a9ec41f83f2d196aeea528301984ed9b764",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64505dae5ea847724ba1f6dbc63e65a0942d952e6c3cccc81af88df3bd8dcd84",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、EVP_PKEY_get0、gost2001_do_sign、pack_sign_cp；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1e9f4",
@@ -2918,9 +3002,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1e9f4.c",
-      "sha256": "8a8ccdd84602ff816cf50461b5d9c2ad805be7742712b16678b356d9e2734093",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b03b2288583564411bdd9c9c748d26a0149bc441944217a0fe453bebf55c85de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、unpack_cp_signature、EVP_PKEY_get0、gost_do_verify、DSA_SIG_free；根据条件分支处理"
     },
     {
       "address": "0x1ea60",
@@ -2928,9 +3013,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ea60.c",
-      "sha256": "1f6461d32c0f12464541e4d9cd9ee678c4ff0d52930051b097a20c46c81fe995",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e8c12f6061ad4c4a6285040937ebe6e615ba0f9ee70f68d68bae0d304c06361",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、EVP_PKEY_get0、gost_do_sign、pack_sign_cp；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1ead0",
@@ -2938,9 +3024,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ead0.c",
-      "sha256": "0939f6d03c8929ed99d083460e1cc55e7241316d1d7069996752a38cdc15af06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "553d7d78cac00f24a385363746e5cb04a39e4a6e57e0154abd9cf19f4af9bee1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get_data、ERR_GOST_error、CRYPTO_malloc、EVP_PKEY_assign；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1eb94",
@@ -2948,9 +3035,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1eb94.c",
-      "sha256": "fc4a87427804c8b3173db3f6d4b441c9d2b91f5ffd87c1b7eed345d987861981",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d04eadc2a9293fb8dc1d7040c7e7cdf272958fede298f4e987a8f19e9dac5a9d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get_data、ERR_GOST_error、EC_KEY_new、fill_GOST2001_params、EC_KEY_free；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1ec18",
@@ -2958,9 +3046,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ec18.c",
-      "sha256": "17df2ca174d6f2ea83e640c284e6dfa891574f14bd78b15bf33ebf5c66572c80",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "370656efe33d5e1ae46a02ecbac03010f5cca24d09fd2f508c901ebeec3ce39a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get_data、ERR_GOST_error、DSA_new、fill_GOST94_params、DSA_free；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1ec9c",
@@ -2968,9 +3057,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ec9c.c",
-      "sha256": "faae137b78a35cc6a56d36be9af5f126c682be57a088a4aa7b1d9c2aa63f5c7f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "991457abdba5e04ad51ac7967b5d2ee8bdb642945cb78e048380c4a0c3191034",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、strlen、__ctype_toupper_loc、EVP_PKEY_CTX_get_data、OBJ_txt2nid；使用字符串 \"paramset\"；并访问全局量 LAB_0001ed28"
     },
     {
       "address": "0x1ee1c",
@@ -2978,9 +3068,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ee1c.c",
-      "sha256": "4db8364e892da2468262ec00090561d10bad9a76ad8caf31fc86ebcb2011b9c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2fd776fce2d497fb380f3934a40566c2f7c53860603445839b2259055fb46ed5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcmp、strlen、__ctype_toupper_loc、OBJ_txt2nid、ERR_GOST_error；使用字符串 \"paramset\"；并访问全局量 LAB_0001eea8"
     },
     {
       "address": "0x1efcc",
@@ -2988,9 +3079,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1efcc.c",
-      "sha256": "7e9fddad8ec7a0049573dd5ce348c8afe6ec26bfd3c63ef77bd039de30c75f1f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7532034361ca038da547969c786cc792e481b9a280d14d169ee0a9b913f9c68c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strlen、EVP_PKEY_CTX_get_data、ERR_GOST_error、strcmp、string_to_hex；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1f17c",
@@ -2998,9 +3090,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f17c.c",
-      "sha256": "87f6da5a2b37784745192dc5c8210dd06ca815379950968eb3403068cfe5f2aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "943157df93ddb6b2c5958ab1a0370f9afb2a667aa1d4cffed3420db74c33409a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 CRYPTO_malloc、memset、EVP_PKEY_CTX_set_data、EVP_PKEY_CTX_get_data；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1f200",
@@ -3008,9 +3101,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f200.c",
-      "sha256": "cb22c9c6b1ea8900421ba92ce122c1dfd71a20788bea0d5bccc2c3861fc882c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5bc0cd3fafd3cc02b842de17d405bf6be24df806a69db90aa0582d09732470a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get_data、ERR_GOST_error、DSA_new、fill_GOST94_params、DSA_free；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1f28c",
@@ -3018,9 +3112,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f28c.c",
-      "sha256": "6313a1c8eab21206c2ba7a4878a21048279b808656247e1bc94d228adc0b1ef8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a9a164a181418214e0e64de0db1ff92f7c6bb3536b5f902449f9bf478776608f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get_data、ERR_GOST_error、EC_KEY_new、fill_GOST2001_params、EC_KEY_free；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1f318",
@@ -3028,9 +3123,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f318.c",
-      "sha256": "1d431a49e5456ebcf63f4cb8650c9c303d87449771d34ab371be54b4b7289be8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb05fa533eb276338abc9c5fbcb5369917e35316a030eff0c28d2caf801732de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 EVP_PKEY_CTX_get0_pkey、CRYPTO_malloc、memset、EVP_PKEY_get0、EVP_PKEY_base_id；使用字符串 \"gost_pmeth.c\"；根据条件分支处理"
     },
     {
       "address": "0x1f404",
@@ -3047,9 +3143,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f6f0.c",
-      "sha256": "b874f9d0fbc6527032c6bdbc372f444dbb754036fd767dc2f120b3e2fb38b688",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "292d95e3c6318ee03d5dada65e7d6fb17ac936bd312f4589040e76d7d3708e35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_GOST_error、BN_CTX_new、BN_new、BN_CTX_free、BN_mod_exp；使用字符串 \"gost_sign.c\"；根据条件分支处理"
     },
     {
       "address": "0x1f7c8",
@@ -3057,9 +3154,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f7c8.c",
-      "sha256": "9b7e628983e2dda9d27949726994895dd7d2e2a30f8a850369117e389c939a6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c0a93c155282491611d0d99026d174f4fa7c2847c54030476b8a28183982c40",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ERR_GOST_error、BN_free、BN_dec2bn；使用字符串 \"gost_sign.c\"；并访问全局量 LAB_0001f818"
     },
     {
       "address": "0x1f8bc",
@@ -3067,9 +3165,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f8bc.c",
-      "sha256": "f7b2e713a6ef18876bb07806a7577426059e1a030e992d4afb5426886e47b039",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7d39494513cff567a0dc25f2b02f8f12f527dbcbf48cc18ad41faf82bd834b57",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_new、ERR_GOST_error、BN_rand_range、gost94_compute_public；使用字符串 \"gost_sign.c\"；根据条件分支处理"
     },
     {
       "address": "0x1f910",
@@ -3077,9 +3176,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f910.c",
-      "sha256": "06fce0f5df64dac54aa42dad3f506a1e84c38679176b620bada8b049f234369f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a450ca59ba9c05d0b5ad5c00454a9390932a296a7977ef5b7470ad00b363bc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_bin2bn、BN_new、BN_set_word；操作全局量 LAB_0001f964；根据条件分支处理"
     },
     {
       "address": "0x1f97c",
@@ -3087,9 +3187,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f97c.c",
-      "sha256": "ec5fd240c18ab1e56bb9ed39c22c88330b70fbd99dfb279eb2f5a00eb363e1bb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3bd1cac1ea94935a254e09c3b869fd9fd700776099a765b8c0113aacc6f2d08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DSA_SIG_new、ERR_GOST_error、getbnfrombuf；使用字符串 \"gost_sign.c\"；根据条件分支处理"
     },
     {
       "address": "0x1f9e0",
@@ -3097,9 +3198,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1f9e0.c",
-      "sha256": "e74ab5c2a1a842ec4ed50f12daec40fab40eadea9a72635483e282d48cda1ef1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05c080a687bad5d008a5657dce685f23bc2ec1a003cc3b7536c13cf6c48f5fef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getbnfrombuf；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x1fa18",
@@ -3107,9 +3209,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1fa18.c",
-      "sha256": "111c2e1d05f3f84578bd3b4c3704bc87cc1b4f1e1aa0ff13d18b852dcf0a59a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb76524ac5c72de943b606bf36d3f3754683f42aacd00d3cbc090c3b5b6fc34d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 hashsum2bn、BN_CTX_new、ERR_GOST_error、BN_free、BN_CTX_start；使用字符串 \"gost_sign.c\"；并访问全局量 LAB_0001fb2c"
     },
     {
       "address": "0x1fc8c",
@@ -3117,9 +3220,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1fc8c.c",
-      "sha256": "7b38d04538c6d2012074c34e07e08ebcea223cba06b4aa52e592f0b1e5448e6a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49d9924df6f854fefc89c87767e7319b022e18e1edcaddb3146dafbba2c496cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_CTX_new、ERR_GOST_error、BN_CTX_start、BN_cmp、hashsum2bn；使用字符串 \"gost_sign.c\"；根据条件分支处理"
     },
     {
       "address": "0x1ff78",
@@ -3127,9 +3231,10 @@
       "block": ".text",
       "mode": "ARM",
       "relative_path": "functions/0x1ff78.c",
-      "sha256": "1daf3b94fe0ed40475c0209c3c6de1db08e544673ebee1d02e836441c91e825c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "15df658ff6e9254ff25b85acb1b36d9023b38ee01dcd9fe2f593af9bd58496ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BN_num_bits、memset、BN_bn2bin；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1ffd4",

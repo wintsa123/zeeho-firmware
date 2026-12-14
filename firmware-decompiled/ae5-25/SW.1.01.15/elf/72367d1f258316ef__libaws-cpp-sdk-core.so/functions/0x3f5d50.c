@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compare、_s_compare 的调用。
+// 功能：basic_string_view::compare：先按 min 长度调用 traits::compare，再比较两个长度返回 -1/0/1。
 // 名称：compare
 // 地址：0x3f5d50
 // 组件：libaws-cpp-sdk-core.so

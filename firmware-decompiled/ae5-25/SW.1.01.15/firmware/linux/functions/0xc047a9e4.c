@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfn_valid、print_bad_pte 的调用。
+// 功能：将 PTE 转换为普通 struct page：拒绝 pte_special、无效 pfn 及 VM_PFNMAP/VM_MIXEDMAP 的非普通页，否则返回 pfn_to_page，用于区分真实页与设备映射。
 // 名称：vm_normal_page
 // 地址：0xc047a9e4
 // 组件：Linux

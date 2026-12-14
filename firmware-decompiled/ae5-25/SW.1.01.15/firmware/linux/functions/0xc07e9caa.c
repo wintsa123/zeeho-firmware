@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memblock_virt_alloc_try_nid_nopanic、swiotlb_init_with_tbl 的调用。
+// 功能：初始化 SWIOTLB：按 io_tlb_nslabs 计算缓冲大小并用 memblock 分配连续内存，调用 swiotlb_init_with_tbl 建立槽位元数据；失败时释放缓冲并打印 SWIOTLB 不可用信息与置标志。
 // 名称：swiotlb_init
 // 地址：0xc07e9caa
 // 组件：Linux

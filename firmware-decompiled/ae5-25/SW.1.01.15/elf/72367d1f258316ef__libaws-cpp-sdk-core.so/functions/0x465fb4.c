@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_ref_count_acquire、aws_mem_release 的调用。
+// 功能：socket 可写后刷新待发送队列并触发写完成回调
 // 名称：FUN_00465fb4
 // 地址：0x465fb4
 // 组件：libaws-cpp-sdk-core.so

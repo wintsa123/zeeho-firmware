@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：vector<pair<char const*,string>> 搬移范围内元素到新存储。
 // 名称：__relocate_a<std::pair<char_const*,std::__cxx11::string>*,std::pair<char_const*,std::__cxx11::string>*,std::allocator<std::pair<char_const*,std::__cxx11::string>>>
 // 地址：0xa00e2
 // 组件：libtesting-resources.so

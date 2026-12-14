@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __blockdev_direct_IO 的调用。
+// 功能：块设备直接 IO：调用 __blockdev_direct_IO，传入 bdev inode、对应块设备、结束回调 0xc04b2add 以及 offset_ok 标志 8
 // 名称：blkdev_direct_IO
 // 地址：0xc04b301c
 // 组件：Linux

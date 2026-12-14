@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cgroup_addrm_files 的调用。
+// 功能：清除 css 的控制文件目录：若未处于 populated 状态则标记清理并遍历子系统 cftype，逐个删除文件。
 // 名称：css_clear_dir
 // 地址：0xc0456638
 // 组件：Linux

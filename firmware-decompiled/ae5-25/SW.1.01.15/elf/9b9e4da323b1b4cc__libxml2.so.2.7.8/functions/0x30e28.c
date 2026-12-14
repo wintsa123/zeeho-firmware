@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlRaiseError 的调用。
+// 功能：实现 __xmlSimpleError：输出日志或调试信息；调用 __xmlRaiseError，使用字符串 "Memory allocation failed "，根据条件分支处理。
 // 名称：__xmlSimpleError
 // 地址：0x30e28
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_ldivmod、String::FormatIntWidth2_abi_cxx11_ 的调用。
+// 功能：将毫秒时间戳转换为本地时区的 ISO8601 日期时间字符串，用于测试 XML 报告。
 // 名称：FormatEpochTimeInMillisAsIso8601[abi:cxx11]
 // 地址：0xae2a0
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __system_property_foreach 的调用。
+// 功能：实现 property_list：处理相关业务逻辑；调用 __system_property_foreach。
 // 名称：property_list
 // 地址：0x42185598
 // 组件：libcutils.so

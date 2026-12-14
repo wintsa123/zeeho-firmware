@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__kfifo_in 的调用。
+// 功能：实现 cfcp_enqueue_fifo：设置、写入或发送数据；调用 printk、__kfifo_in，使用字符串 "cfcp_enqueue_fifo"，根据条件分支处理，返回处理结果。
 // 名称：cfcp_enqueue_fifo
 // 地址：0x10e18
 // 组件：rcar-taurus-cfcp.ko

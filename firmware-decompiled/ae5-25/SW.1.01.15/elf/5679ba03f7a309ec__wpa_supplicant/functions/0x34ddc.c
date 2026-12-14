@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、EVP_PKEY_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_000b1f10、FUN_000b25fc、FUN_000b16fc、FUN_000b1798、BN_new，使用字符串 "DPP: Generated random point E-id"，并访问全局量 LAB_00034e7c，根据条件分支处理。
 // 名称：FUN_00034ddc
 // 地址：0x34ddc
 // 组件：wpa_supplicant

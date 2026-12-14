@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：原子递减引用计数：独占访问循环中把计数减一写回，返回递减后计数是否非零。
 // 名称：deref<int>
 // 地址：0x41e94c1c
 // 组件：libcomviews.so.1.0.0

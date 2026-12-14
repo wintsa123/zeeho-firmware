@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 synchronize_sched 的调用。
+// 功能：注销地址族策略操作表：清空 afinfo 槽并同步等待旧读者退出。
 // 名称：xfrm_policy_unregister_afinfo
 // 地址：0xc068aaec
 // 组件：Linux

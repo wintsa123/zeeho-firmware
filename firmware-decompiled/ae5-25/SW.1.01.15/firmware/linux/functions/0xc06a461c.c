@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 icmpv6_send、HintPreloadData 的调用。
+// 功能：链路失效通知：向源端发送 ICMPv6 不可达并删除对应 IPv6 路由目的项。
 // 名称：ip6_link_failure
 // 地址：0xc06a461c
 // 组件：Linux

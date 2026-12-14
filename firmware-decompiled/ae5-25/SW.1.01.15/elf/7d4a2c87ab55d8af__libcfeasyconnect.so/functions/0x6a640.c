@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 pre_button_click 中可见停止定时器。
+// 功能：按键事件预处理：按按键码停止对应数量的 QTimer，并记录 buttonTime 调试日志。
 // 名称：pre_button_click
 // 地址：0x6a640
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示设备描述符 bDeviceSubClass 字段（两位十六进制）。
 // 名称：bDeviceSubClass_show
 // 地址：0xc05c6314
 // 组件：Linux

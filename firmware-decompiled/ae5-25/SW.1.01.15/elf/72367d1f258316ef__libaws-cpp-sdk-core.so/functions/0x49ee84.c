@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置连接的发送 I/O 上下文指针
 // 名称：s2n_connection_set_send_ctx
 // 地址：0x49ee84
 // 组件：libaws-cpp-sdk-core.so

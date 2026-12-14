@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Iter_equals_val 的调用。
+// 功能：构造按值比较的迭代器谓词对象：保存待比较字符串引用供 find_if 使用。
 // 名称：__iter_equals_val<std::__cxx11::string_const>
 // 地址：0x3bb514
 // 组件：libaws-cpp-sdk-core.so

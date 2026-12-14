@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lru_add_drain、__get_free_pages 的调用。
+// 功能：解除区域映射并释放页表：lru_add_drain、tlb_gather_mmu、update_hiwater_rss，unmap_vmas 清除 PTE，free_pgtables 回收页表，最后 tlb_finish_mmu。
 // 名称：unmap_region
 // 地址：0xc047de38
 // 组件：Linux

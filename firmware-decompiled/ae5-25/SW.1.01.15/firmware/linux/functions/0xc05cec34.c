@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 6。
+// 功能：统计 composite 设备的配置数量：按 bDeviceClass 与设备速度遍历配置链表，过滤不符合条件的配置后计数。
 // 名称：count_configs
 // 地址：0xc05cec34
 // 组件：Linux

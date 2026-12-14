@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_EnterFrame、FT_Stream_ExitFrame 的调用。
+// 功能：实现 FT_Stream_ReadFields：查询、读取或获取所需数据；调用 FT_Stream_EnterFrame、FT_Stream_ExitFrame、memcpy，操作全局量 LAB_0001b3ae、LAB_0001b3e6，按多分支选择处理路径，包含循环遍历。
 // 名称：FT_Stream_ReadFields
 // 地址：0x1b390
 // 组件：libfreetype.so.6.11.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_column_text、CARRY4 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sqlite3_column_text、CARRY4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0002fe9c
 // 地址：0x2fe9c
 // 组件：libsqlite3.so.0.8.6

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_group_int、_M_pad 的调用。
+// 功能：实现 _M_insert_int<long_long>：设置、写入或发送数据；调用 std::char_traits<wchar_t> > >::_M_insert_int<long long>、std::char_traits<wchar_t>>>:: _M_insert_int<long_long>、operator、__int_to_char<wchar_t,unsigned_long_long>、_M_group_int，操作全局量 LAB_00275ae0、LAB_00275a60，根据条件分支处理…
 // 名称：_M_insert_int<long_long>
 // 地址：0x2759d4
 // 组件：libECSDK.so

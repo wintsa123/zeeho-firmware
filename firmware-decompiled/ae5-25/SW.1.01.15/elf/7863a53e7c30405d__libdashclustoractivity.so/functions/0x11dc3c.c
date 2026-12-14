@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：AbstractDoubleClickDelegate<Music>::clickEvent：先调用基类 clickEvent；状态 0 时置 1 并启动定时器，状态 1 的第二次点击时停止定时器并调用存储的回调（目标为 Music 对象，this+0x14 函数指针）；0x11dc88 跳转表未恢复。
 // 名称：clickEvent
 // 地址：0x11dc3c
 // 组件：libdashclustoractivity.so

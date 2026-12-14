@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、HintPreloadData 的调用。
+// 功能：生成 socket cookie：若 sk 的 cookie 字段为 0，则在自旋锁保护下从全局单调计数器取值写入，并用比较交换循环保证并发下唯一。
 // 名称：sock_gen_cookie
 // 地址：0xc06390a8
 // 组件：Linux

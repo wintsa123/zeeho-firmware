@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：检测 CD 介质是否变化：向驱动器发送 TEST UNIT READY，解析 sense 数据判断介质状态。
 // 名称：media_changed
 // 地址：0xc05b5a0c
 // 组件：Linux

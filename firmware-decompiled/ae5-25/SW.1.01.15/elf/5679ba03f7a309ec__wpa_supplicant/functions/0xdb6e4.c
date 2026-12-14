@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cb_alloc、nl_cb_set 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nl_cb_alloc、nl_cb_set、FUN_000db670、FUN_000dab18、FUN_000204c8，使用字符串 "connect"，并访问全局量 LAB_000d9e36_1，根据条件分支处理。
 // 名称：FUN_000db6e4
 // 地址：0xdb6e4
 // 组件：wpa_supplicant

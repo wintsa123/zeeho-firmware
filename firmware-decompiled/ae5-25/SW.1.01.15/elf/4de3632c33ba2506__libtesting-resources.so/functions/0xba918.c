@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、std::__cxx11::string::c_str 的调用。
+// 功能：返回 TestPartResult 的文件名 C 字符串，文件名缺失时返回空指针。
 // 名称：file_name
 // 地址：0xba918
 // 组件：libtesting-resources.so

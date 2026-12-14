@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_free、av_malloc 的调用。
+// 功能：实现 audio_resample：处理相关业务逻辑；调用 av_free、av_malloc、av_log、av_audio_convert、VectorSignedToFloat，使用字符串 "Could not allocate buffer "，并访问全局量 LAB_002f5b2c，根据条件分支处理。
 // 名称：audio_resample
 // 地址：0x2f59d4
 // 组件：libavcodec.so.56.13.100

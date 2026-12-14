@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_get_bb_reg 的调用。
+// 功能：实现 _dpk_dump_hwtx_reg_8733b：输出日志或调试信息；调用 printk、odm_get_bb_reg，使用字符串 "%s%sRTW: [RF] [DPK] ************* DUMP PHYREG…"，根据条件分支处理，包含循环遍历。
 // 名称：_dpk_dump_hwtx_reg_8733b
 // 地址：0x1084ea
 // 组件：8733bs.ko

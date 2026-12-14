@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：通知 KM 策略已过期：构造策略过期事件并调用 policy_notify。
 // 名称：km_policy_expired
 // 地址：0xc068d7c4
 // 组件：Linux

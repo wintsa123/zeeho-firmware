@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_trylock、mutex_unlock 的调用。
+// 功能：移除 mtdblock 设备：处理队列删除、sysfs 与 gendisk 清理并释放 MTD 及设备引用。
 // 名称：mtdblock_remove_dev
 // 地址：0xc05acaf4
 // 组件：Linux

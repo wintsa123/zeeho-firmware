@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：安全擦除字节缓冲区内容：校验有效后用 aws_secure_zero 擦除数据区并把已写长度归零，容量不变。
 // 名称：aws_byte_buf_secure_zero
 // 地址：0x55ba2c
 // 组件：libaws-cpp-sdk-core.so

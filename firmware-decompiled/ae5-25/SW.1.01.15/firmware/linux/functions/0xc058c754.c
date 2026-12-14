@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、rb_next 的调用。
+// 功能：释放 regmap 的 range 树节点：rb_first/rb_next 遍历并用 rb_erase、kfree 删除。
 // 名称：regmap_range_exit
 // 地址：0xc058c754
 // 组件：Linux

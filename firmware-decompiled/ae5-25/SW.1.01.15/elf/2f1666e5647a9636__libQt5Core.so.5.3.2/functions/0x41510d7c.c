@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 append、toInt 的调用。
+// 功能：实现 vsprintf：处理相关业务逻辑；调用 QString::vsprintf、FUN_414dabfa、FUN_414f54e2、append、FUN_414d7bdc，操作全局量 DAT_4168a095、LAB_41510dd8，按多分支选择处理路径，包含循环遍历。
 // 名称：vsprintf
 // 地址：0x41510d7c
 // 组件：libQt5Core.so.5.3.2

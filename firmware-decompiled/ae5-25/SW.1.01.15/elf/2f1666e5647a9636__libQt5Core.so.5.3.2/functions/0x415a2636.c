@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4159f8b8、FUN_4159f6ae。
+// 功能：实现 compare：检查条件或比较数据并返回判断结果；调用 QMetaType::compare、FUN_4159f8b8、FUN_4159f6ae、FUN_415a4eba、FUN_4159f6cc，操作全局量 LAB_415a265e，根据条件分支处理，读写参数对象字段。
 // 名称：compare
 // 地址：0x415a2636
 // 组件：libQt5Core.so.5.3.2

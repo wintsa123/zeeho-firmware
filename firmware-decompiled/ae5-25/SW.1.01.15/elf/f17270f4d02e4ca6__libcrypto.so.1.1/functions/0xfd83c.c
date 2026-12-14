@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、CRYPTO_zalloc 的调用。
+// 功能：实现 ENGINE_new：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_THREAD_run_once、CRYPTO_zalloc、ERR_put_error、DataMemoryBarrier、CRYPTO_new_ex_data，使用字符串 "crypto/engine/eng_lib.c"，并访问全局量 DAT_001dca34，根据条件分支处理。
 // 名称：ENGINE_new
 // 地址：0xfd83c
 // 组件：libcrypto.so.1.1

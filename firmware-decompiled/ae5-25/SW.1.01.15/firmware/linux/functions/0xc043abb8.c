@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu、rcu_sync_init 的调用。
+// 功能：初始化 percpu rwsem：__alloc_percpu 分配每 CPU 读者计数，rcu_sync_init 初始化同步状态，__init_rwsem 初始化内部读写信号量并初始化写者等待队列。
 // 名称：__percpu_init_rwsem
 // 地址：0xc043abb8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_rf_reg、ODM_delay_us 的调用。
+// 功能：实现 _dpk_thermal_read_8733b：查询、读取或获取所需数据；调用 odm_set_rf_reg、ODM_delay_us、odm_get_rf_reg，返回处理结果。
 // 名称：_dpk_thermal_read_8733b
 // 地址：0x1082d0
 // 组件：8733bs.ko

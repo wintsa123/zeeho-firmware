@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：实现 MakeShared<Aws::S3::S3ExpressSigner,std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>const&,std…：处理相关业务逻辑；调用 allocator、std::forward<std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>const&>、std::forward<std::shared_ptr<Aws::Auth::AWSCredentialsProvide…
 // 名称：MakeShared<Aws::S3::S3ExpressSigner,std::shared_ptr<Aws::S3::S3ExpressIdentityProvider>const&,std::shared_ptr<Aws::Auth::AWSCredentialsProvider>const&,char_const*,std::__cxx11::string_const&,Aws::Client::AWSAuthV4Signer::PayloadSigningPolicy&,bool&,Aws::Auth::AWSSigningAlgorithm>
 // 地址：0x2bd326
 // 组件：libaws-cpp-sdk-s3.so

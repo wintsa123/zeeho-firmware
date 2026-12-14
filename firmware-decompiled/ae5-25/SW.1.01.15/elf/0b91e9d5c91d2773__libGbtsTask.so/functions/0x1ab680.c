@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmReturnNumOfConnectionsToPeerDevice、CsrBtCmL2caConnectCfmMsgHandler 的调用。
+// 功能：实现 CsrBtCmL2caConnectCancelCleanup：清理、释放相关资源或注销对象；调用 CsrBtCmReturnNumOfConnectionsToPeerDevice、CsrBtCmL2caConnectCfmMsgHandler、CsrBtCmDmLocalQueueHandler、CsrBtCmDmWriteLpSettingsAllMsgSend、__stack_chk_fail，操作全局量 LAB_001ab6f6，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmL2caConnectCancelCleanup
 // 地址：0x1ab680
 // 组件：libGbtsTask.so

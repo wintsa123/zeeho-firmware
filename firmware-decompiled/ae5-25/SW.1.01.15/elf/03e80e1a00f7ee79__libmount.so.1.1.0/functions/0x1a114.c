@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkid_parse_tag_string、mnt_resolve_tag 的调用。
+// 功能：实现 mnt_resolve_spec：解析输入并执行相应处理流程；调用 blkid_parse_tag_string、FUN_000248ac、mnt_resolve_tag、mnt_resolve_path、free，根据条件分支处理，返回处理结果。
 // 名称：mnt_resolve_spec
 // 地址：0x1a114
 // 组件：libmount.so.1.1.0

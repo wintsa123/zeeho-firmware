@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_query_string_next_param 的调用。
+// 功能：收集查询参数：循环调用 aws_query_string_next_param 解析每个参数并追加到数组列表，全部成功返回 0，任一追加失败返回 -1
 // 名称：aws_query_string_params
 // 地址：0x5712c8
 // 组件：libaws-cpp-sdk-core.so

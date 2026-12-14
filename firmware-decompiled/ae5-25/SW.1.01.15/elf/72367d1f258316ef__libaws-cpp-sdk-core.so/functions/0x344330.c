@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：_Rb_tree_node 的 _M_valptr：把节点指针加上 0x10 偏移，返回 pair<const string, DirectoryEntry> 值区地址。
 // 名称：_M_valptr
 // 地址：0x344330
 // 组件：libaws-cpp-sdk-core.so

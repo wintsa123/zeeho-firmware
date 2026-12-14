@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3 的调用。
+// 功能：进入 TCP 快速确认模式：设置 quickack 计数与响应时长，使接收路径立即确认。
 // 名称：tcp_enter_quickack_mode
 // 地址：0xc065f390
 // 组件：Linux

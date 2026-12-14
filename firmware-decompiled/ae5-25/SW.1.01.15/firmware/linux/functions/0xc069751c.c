@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：GC 扫描接收队列中的 skb：筛选 SCM_RIGHTS 传递的 socket 文件，满足条件时回调，并可按参数把 skb 移到临时队列。
 // 名称：scan_inflight
 // 地址：0xc069751c
 // 组件：Linux

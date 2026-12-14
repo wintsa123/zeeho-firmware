@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pair 的调用。
+// 功能：实现 InsertEventHeader：设置、写入或发送数据；调用 Aws::Utils::Event::Message::InsertEventHeader、std::pair<std::__cxx11::string,Aws::Utils::Event::EventHeaderValue>>、pair，返回处理结果。
 // 名称：InsertEventHeader
 // 地址：0x2b66ac
 // 组件：libaws-cpp-sdk-s3.so

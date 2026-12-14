@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_format_mac 的调用。
+// 功能：sysfs 读取设备 MAC 地址：注册状态检查通过后取 dev_addr 指针并按 addr_len 调用 sysfs_format_mac 格式化输出，否则返回 -EINVAL。
 // 名称：address_show
 // 地址：0xc063b168
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_clone_write、__mnt_want_write 的调用。
+// 功能：对已打开的 file 获取 mount 写许可：若 file 带 FMODE_WRITER（可写打开）则走 mnt_clone_write 的写者克隆快速路径，否则调用 __mnt_want_write
 // 名称：__mnt_want_write_file
 // 地址：0xc04a6028
 // 组件：Linux

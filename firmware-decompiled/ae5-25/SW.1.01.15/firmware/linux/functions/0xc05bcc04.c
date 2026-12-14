@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hub_ext_port_status、usb_clear_port_feature 的调用。
+// 功能：端口连接去抖：反复读取扩展端口状态，清除变化位并根据连续采样判断稳定连接状态。
 // 名称：hub_port_debounce
 // 地址：0xc05bcc04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_head 的调用。
+// 功能：tuple<const string&> 的索引 0 访问器：经 _M_head 返回保存的 const string 引用地址。
 // 名称：__get_helper<0u,std::__cxx11::string_const&>
 // 地址：0x346028
 // 组件：libaws-cpp-sdk-core.so

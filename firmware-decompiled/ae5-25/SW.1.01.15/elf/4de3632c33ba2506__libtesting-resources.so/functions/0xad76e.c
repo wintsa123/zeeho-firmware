@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size、begin 的调用。
+// 功能：释放事件转发器持有的全部监听器并清空列表。
 // 名称：Release
 // 地址：0xad76e
 // 组件：libtesting-resources.so

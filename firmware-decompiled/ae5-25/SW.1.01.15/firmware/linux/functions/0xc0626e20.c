@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_valid_name_part_0、dev_valid_name 的调用。
+// 功能：确定并校验设备名：先用 dev_valid_name 检查格式，含 '%' 时调用 __dev_alloc_name 展开编号，否则通过 __dev_get_by_name 检查重名并用 strlcpy/strchr 将名称复制到目标缓冲，返回 0 或错误码。
 // 名称：dev_get_valid_name
 // 地址：0xc0626e20
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ensureSceneTransformRecursive 的调用。
+// 功能：实现 ensureSceneTransformRecursive：转换、编码或序列化数据；调用 QGraphicsItemPrivate::ensureSceneTransformRecursive、FUN_4195fee0、FUN_4195ff1a，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ensureSceneTransformRecursive
 // 地址：0x41956eb4
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、__android_log_print 的调用。
+// 功能：实现 down：处理相关业务逻辑；调用 spnetwork::SPNetworkMsgListenerImpl::down、FUN_000131f4、android::Mutex::lock、__android_log_print、android::Mutex::Autolock::~Autolock，使用字符串 "SPNetworkManagerImpl"，根据条件分支处理，包含循环遍历。
 // 名称：down
 // 地址：0x13a68
 // 组件：libspnetwork_manager.so.1.1.2

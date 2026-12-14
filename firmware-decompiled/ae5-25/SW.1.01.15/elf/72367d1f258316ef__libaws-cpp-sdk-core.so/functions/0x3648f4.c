@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在未初始化存储上逐元素移动构造 unsigned char，并调用 allocator_traits::construct，返回构造后终止指针。
 // 名称：__uninitialized_copy_a<std::move_iterator<unsigned_char*>,unsigned_char*,unsigned_char>
 // 地址：0x3648f4
 // 组件：libaws-cpp-sdk-core.so

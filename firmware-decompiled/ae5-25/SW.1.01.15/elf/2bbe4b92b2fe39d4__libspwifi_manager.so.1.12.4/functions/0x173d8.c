@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Mutex::lock、android::SortedVectorImpl::indexOf 的调用。
+// 功能：实现 unregistStaEventListener：处理相关业务逻辑；调用 spnetwork::SPWifiEventListenerImpl::unregistStaEventListener、FUN_00016324、android::Mutex::lock、android::SortedVectorImpl::indexOf、android::VectorImpl::removeItemsAt，使用字符串 "SPWifiManagerImpl"，根据条件分支处理，返回处理结果。
 // 名称：unregistStaEventListener
 // 地址：0x173d8
 // 组件：libspwifi_manager.so.1.12.4

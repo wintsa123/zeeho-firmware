@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_long 的调用。
+// 功能：选择进程 mmap 布局：根据 personality、栈限制和 mmap_min_addr 决定 mmap_base 与 get_unmapped_area 函数，并加入随机偏移
 // 名称：arch_pick_mmap_layout
 // 地址：0xc0413670
 // 组件：Linux

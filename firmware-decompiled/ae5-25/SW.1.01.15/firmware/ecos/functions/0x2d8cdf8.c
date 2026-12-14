@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x783 写入 iVar9 偏移 0x2d36a 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d7f68a、FUN_ram_02d10ba6、FUN_ram_02d8cd8c，操作全局量 DAT_ram_02e9c4bc、DAT_ram_02e9c4cc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d8cdf8
 // 地址：0x2d8cdf8
 // 组件：eCos

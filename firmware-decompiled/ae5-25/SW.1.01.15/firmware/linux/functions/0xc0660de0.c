@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_enter_cwr_part_0 的调用。
+// 功能：ECN 路径进入 CWR 的外层包装：检查是否允许进入并转调 tcp_enter_cwr_part_0。
 // 名称：tcp_enter_cwr
 // 地址：0xc0660de0
 // 组件：Linux

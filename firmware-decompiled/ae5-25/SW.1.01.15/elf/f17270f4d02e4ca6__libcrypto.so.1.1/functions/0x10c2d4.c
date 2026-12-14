@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_cipher、EVP_CIPHER_flags 的调用。
+// 功能：实现 EVP_CIPHER_param_to_asn1：处理相关业务逻辑；调用 EVP_CIPHER_CTX_cipher、EVP_CIPHER_flags、EVP_CIPHER_CTX_nid、ASN1_TYPE_set、EVP_CIPHER_set_asn1_iv，使用字符串 "crypto/evp/evp_lib.c"，并访问全局量 LAB_0010c2fe，根据条件分支处理。
 // 名称：EVP_CIPHER_param_to_asn1
 // 地址：0x10c2d4
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRegExp::QRegExp、QRegExp 的调用。
+// 功能：实现 QStringList_lastIndexOf：处理相关业务逻辑；调用 QtPrivate::QStringList_lastIndexOf、QRegExp::QRegExp、FUN_41512cf6、QRegExp::~QRegExp，返回处理结果。
 // 名称：QStringList_lastIndexOf
 // 地址：0x41512d34
 // 组件：libQt5Core.so.5.3.2

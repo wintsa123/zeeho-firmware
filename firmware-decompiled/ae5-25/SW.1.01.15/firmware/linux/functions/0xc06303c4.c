@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cancel_delayed_work_sync、del_timer 的调用。
+// 功能：销毁邻居表：取消延迟工作与定时器，清空 proxy 队列并调用 neigh_ifdown 清空所有邻居，RCU 释放哈希表，释放 pneigh 哈希、proc 项和每 CPU 统计。
 // 名称：neigh_table_clear
 // 地址：0xc06303c4
 // 组件：Linux

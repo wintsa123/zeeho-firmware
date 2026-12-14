@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 irq_domain_associate 的调用。
+// 功能：批量建立连续 hwirq 段与 virq 段的关联，逐项调用 irq_domain_associate
 // 名称：irq_domain_associate_many
 // 地址：0xc0441b5c
 // 组件：Linux

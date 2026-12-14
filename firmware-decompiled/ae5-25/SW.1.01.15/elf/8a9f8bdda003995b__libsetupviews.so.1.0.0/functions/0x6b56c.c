@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：SetupView::refreshModel：遍历列表模型中的设计条目，读取 SetupControl 的当前设置值写回对应 QStandardItem 并同步禁用/使能状态。
 // 名称：refreshModel
 // 地址：0x6b56c
 // 组件：libsetupviews.so.1.0.0

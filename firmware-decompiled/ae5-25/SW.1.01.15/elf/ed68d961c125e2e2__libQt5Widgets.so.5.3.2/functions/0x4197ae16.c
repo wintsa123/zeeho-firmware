@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::scale、setTransform 的调用。
+// 功能：实现 scale：处理相关业务逻辑；调用 QGraphicsView::scale、FUN_4188a994、QTransform::scale、setTransform，返回处理结果。
 // 名称：scale
 // 地址：0x4197ae16
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断两个 fb_videomode 是否相等：逐项比较 xres、yres、pixclock、左右边距、上下边距、hsync/vsync 长度、sync、vmode、flag 字段，全部相同返回 true，否则返回 false。
 // 名称：fb_mode_is_equal
 // 地址：0xc054c004
 // 组件：Linux

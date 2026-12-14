@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、dfb_window_set_opacity 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memcpy、FUN_000168c0、FUN_00014d98、dfb_window_set_opacity、direct_messages_bug，使用字符串 "transform_point_in_window"，并访问全局量 LAB_000161a2，根据条件分支处理。
 // 名称：FUN_00016050
 // 地址：0x16050
 // 组件：libdirectfbwm_default.so

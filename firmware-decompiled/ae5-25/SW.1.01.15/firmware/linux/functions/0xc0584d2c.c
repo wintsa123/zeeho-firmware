@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、device_release_driver 的调用。
+// 功能：重新探测设备：若已绑定则先释放驱动，再调用总线重扫辅助函数重新尝试匹配。
 // 名称：device_reprobe
 // 地址：0xc0584d2c
 // 组件：Linux

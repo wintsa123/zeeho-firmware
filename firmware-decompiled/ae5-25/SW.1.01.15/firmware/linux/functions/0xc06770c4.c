@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 icmp_global_allow、inet_getpeer 的调用。
+// 功能：判断是否允许发送该 ICMP 报文：对需分片差错直接放行；当未关闭限速且类型位图允许时，先经 icmp_global_allow 全局限速，再按 inet_peer 做对端限速，超限返回 0。
 // 名称：icmpv4_xrlim_allow.constprop.0
 // 地址：0xc06770c4
 // 组件：Linux

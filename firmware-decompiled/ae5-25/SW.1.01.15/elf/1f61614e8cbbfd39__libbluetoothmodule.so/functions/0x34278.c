@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：插件初始化：若 this+0x10 为空则创建 BlueToothModule 并以 QSharedPointer 保存，返回 -1 表示创建失败，0 表示成功或已存在。
 // 名称：initial
 // 地址：0x34278
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 uVar1 分派处理分支。
+// 功能：实现 translate：转换、编码或序列化数据；调用 QTransform::translate、FUN_41b8ed76，操作全局量 LAB_41ba3dee，按多分支选择处理路径，读写参数对象字段。
 // 名称：translate
 // 地址：0x41ba3da6
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_strstart、strchr 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 av_strstart、strchr、avformat_new_stream、__isoc99_sscanf，使用字符串 "ASMRuleBook:string;"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0007bd7c
 // 地址：0x7bd7c
 // 组件：libavformat.so.56.15.102

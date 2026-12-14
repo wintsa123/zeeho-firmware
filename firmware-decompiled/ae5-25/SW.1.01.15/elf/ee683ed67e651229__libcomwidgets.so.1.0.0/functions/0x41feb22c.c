@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、QtPrivate::RefCount::deref 的调用。
+// 功能：QList<int>::detach_helper_grow：detach_grow 扩容后两次调用 FUN_41feb110 memcpy 搬移 int 节点，旧数据引用归零时 QListData::dispose，返回新插入槽地址。
 // 名称：detach_helper_grow
 // 地址：0x41feb22c
 // 组件：libcomwidgets.so.1.0.0

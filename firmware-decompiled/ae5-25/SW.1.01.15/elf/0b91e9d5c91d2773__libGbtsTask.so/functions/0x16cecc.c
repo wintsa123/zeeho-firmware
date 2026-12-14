@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListSearchOffsetAddr、CsrBtAvrcpUtilGo2Idle 的调用。
+// 功能：实现 CsrBtAvrcpSdpResultHandler：处理相关业务逻辑；调用 CsrCmnListSearchOffsetAddr、CsrBtAvrcpUtilGo2Idle、CsrBtAvrcpConfigRoleNoSupport、CsrBtUtilBllGetNofEntriesEx、CsrBtUtilSdrGetServiceUuid32AndResult，操作全局量 DAT_00000009、LAB_0016d0f2，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvrcpSdpResultHandler
 // 地址：0x16cecc
 // 组件：libGbtsTask.so

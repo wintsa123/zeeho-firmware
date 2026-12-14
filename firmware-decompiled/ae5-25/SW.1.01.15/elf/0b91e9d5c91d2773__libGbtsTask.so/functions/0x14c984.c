@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、memcpy 的调用。
+// 功能：实现 CsrBtHiddCmUnregisterSdpRegisteringHandler：清理、释放相关资源或注销对象；调用 CsrPmemAlloc、memcpy、CsrBtCmSdsRegisterReqExtSend、CsrBtHiddActivateCfmSend、CsrBtHiddStatusIndSend，操作全局量 LAB_0014c9e8、LAB_0014ca82，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHiddCmUnregisterSdpRegisteringHandler
 // 地址：0x14c984
 // 组件：libGbtsTask.so

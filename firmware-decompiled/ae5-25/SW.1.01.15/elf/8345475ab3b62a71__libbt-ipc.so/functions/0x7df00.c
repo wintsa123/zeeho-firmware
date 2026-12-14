@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OI_CODEC_SBC_DecodeFrame 的调用。
+// 功能：SBC 解码帧接口：解码器已初始化时把输入/输出缓冲交给 OI_CODEC_SBC_DecodeFrame 并返回其状态。
 // 名称：lib_sbc_decode_frame
 // 地址：0x7df00
 // 组件：libbt-ipc.so

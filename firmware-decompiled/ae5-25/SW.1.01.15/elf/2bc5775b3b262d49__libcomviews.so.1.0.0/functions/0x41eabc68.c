@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qCleanupResources_res_qr 的调用。
+// 功能：静态析构包装：调用 res_qr 资源清理函数并透传参数。
 // 名称：FUN_41eabc68
 // 地址：0x41eabc68
 // 组件：libcomviews.so.1.0.0

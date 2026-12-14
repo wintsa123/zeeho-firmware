@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen、th_uni2tis_line 的调用。
+// 功能：实现 th_wbrk：处理相关业务逻辑；调用 wcslen、malloc、th_uni2tis_line、free、th_brk，根据条件分支处理，返回处理结果。
 // 名称：th_wbrk
 // 地址：0x13950
 // 组件：libthai.so.0.1.4

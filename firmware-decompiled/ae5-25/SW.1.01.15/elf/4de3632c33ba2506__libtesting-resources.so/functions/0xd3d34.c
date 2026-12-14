@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __normal_iterator 的调用。
+// 功能：返回 vector<string> 迭代器前进 n 个元素后的新迭代器（底层 string* 指针加 n*0x18）。
 // 名称：operator+
 // 地址：0xd3d34
 // 组件：libtesting-resources.so

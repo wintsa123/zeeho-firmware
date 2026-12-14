@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：reverse_iterator 距离计算：取两个迭代器的 base() 后调用 normal_iterator 的 operator- 求元素差。
 // 名称：operator-
 // 地址：0x34d7e8
 // 组件：libaws-cpp-sdk-core.so

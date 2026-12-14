@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：将音乐状态整数回调给上层。
 // 名称：responseMusicStatus
 // 地址：0x1879c
 // 组件：libbt936module.so

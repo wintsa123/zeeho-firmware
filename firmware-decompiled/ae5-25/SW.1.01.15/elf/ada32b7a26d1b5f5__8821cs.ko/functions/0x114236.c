@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、snprintf 的调用。
+// 功能：实现 ex_halbtc8821c2ant_periodical：处理相关业务逻辑；调用 printk、FUN_0010ba1c、snprintf、FUN_0010d14c、FUN_0010dd3c，使用字符串 "[BTCoex], ************* Periodical **********…"，并访问全局量 DAT_001c9378，根据条件分支处理。
 // 名称：ex_halbtc8821c2ant_periodical
 // 地址：0x114236
 // 组件：8821cs.ko

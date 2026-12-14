@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDetectCharEncoding、xmlAllocParserInputBuffer 的调用。
+// 功能：实现 xmlCtxtResetPush：清理、释放相关资源或注销对象；调用 xmlDetectCharEncoding、xmlAllocParserInputBuffer、xmlCtxtReset、xmlErrMemory、xmlParserGetDirectory，使用字符串 "Unsupported encoding %s "，并访问全局量 LAB_0003fe5a，根据条件分支处理。
 // 名称：xmlCtxtResetPush
 // 地址：0x3fdf0
 // 组件：libxml2.so.2.7.8

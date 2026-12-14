@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat__get_entry、fat_parse_long 的调用。
+// 功能：按长文件名搜索目录：遍历目录项，fat_parse_long 组装名称并与目标比较，必要时回落短名比较，返回匹配槽位并释放临时缓冲。
 // 名称：fat_search_long
 // 地址：0xc04d6dc8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABS、infinity 的调用。
+// 功能：DoubleNearPredFormat：判断两个 double 的绝对误差是否不超过 abs_error，失败时生成含差值与误差值的断言消息。
 // 名称：DoubleNearPredFormat
 // 地址：0xa94cc
 // 组件：libtesting-resources.so

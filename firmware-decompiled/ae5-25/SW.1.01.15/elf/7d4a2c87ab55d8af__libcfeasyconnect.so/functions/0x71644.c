@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：ABS 故障灯：参数0或配置字允许时调用 +0x368，否则调用 +0x364。
 // 名称：slots_lamp_abs_fault
 // 地址：0x71644
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 begin、reverse_iterator 的调用。
+// 功能：以 vector<TestSuite*> 的 begin() 迭代器构造 reverse_iterator，实现 rend()。
 // 名称：rend
 // 地址：0xc2f36
 // 组件：libtesting-resources.so

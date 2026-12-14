@@ -1,4 +1,4 @@
-// 功能：功能未能确认；PkwhDataInfo slot_MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME 中可见请求重绘。
+// 功能：PkwhDataInfo::slot_MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME：打印瞬时电耗参数日志后仅刷新界面。
 // 名称：slot_MCUCOM_SIGNAL_INSTANT_ELEC_CONSUME
 // 地址：0x132888
 // 组件：libdashclustoractivity.so

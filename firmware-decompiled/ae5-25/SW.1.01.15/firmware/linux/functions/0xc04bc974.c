@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、eventfd_ctx_get 的调用。
+// 功能：按 fd 获取 eventfd_ctx 并增加引用：__fdget 取得 file，空返回 -EBADF；f_op 为 eventfd_fops 时调用 eventfd_ctx_get(file->private_data)，否则 -EINVAL；若 fdget 带自动 fput 标志则 fput(file)，返回 ctx 或错误
 // 名称：eventfd_ctx_fdget
 // 地址：0xc04bc974
 // 组件：Linux

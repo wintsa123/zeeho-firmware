@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：读取 SAD 统计：汇总当前 SA 数、哈希桶数和哈希上限填入输出结构。
 // 名称：xfrm_sad_getinfo
 // 地址：0xc068d868
 // 组件：Linux

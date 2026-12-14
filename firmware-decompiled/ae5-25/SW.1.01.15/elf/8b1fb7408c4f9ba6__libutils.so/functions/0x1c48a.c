@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SharedBuffer::editResize、memcpy 的调用。
+// 功能：实现 real_append：设置、写入或发送数据；调用 android::String8::real_append、FUN_0001c214、SharedBuffer::editResize、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：real_append
 // 地址：0x1c48a
 // 组件：libutils.so

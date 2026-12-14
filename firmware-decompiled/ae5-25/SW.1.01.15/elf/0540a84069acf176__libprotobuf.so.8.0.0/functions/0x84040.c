@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::internal::LogMessage::LogMessage、LogMessage 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 google::protobuf::internal::LogMessage::LogMessage、google::protobuf::internal::LogMessage::~LogMessage，使用字符串 "google/protobuf/generated_message_reflection.…"，并访问全局量 PTR_s_INVALID_CPPTYPE_000bec40，读写参数对象字段。
 // 名称：FUN_00084040
 // 地址：0x84040
 // 组件：libprotobuf.so.8.0.0

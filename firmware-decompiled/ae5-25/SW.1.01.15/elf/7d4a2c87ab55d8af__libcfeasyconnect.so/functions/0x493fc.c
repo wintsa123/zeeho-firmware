@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QSharedPointer::~QSharedPointer。
+// 功能：QSharedPointer 外部引用计数释放：先递减弱引用（为 0 调用 deleter），再递减强引用，为 0 时释放控制块。
 // 名称：FUN_000493fc
 // 地址：0x493fc
 // 组件：libcfeasyconnect.so

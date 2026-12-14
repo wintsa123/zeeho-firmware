@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示接口的字符串描述（iInterface），来自缓存字符串，无字符串时返回 0。
 // 名称：interface_show
 // 地址：0xc05c65dc
 // 组件：Linux

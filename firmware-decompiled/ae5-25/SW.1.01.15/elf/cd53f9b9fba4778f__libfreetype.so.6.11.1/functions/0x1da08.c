@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 FT_Get_BDF_Property：查询、读取或获取所需数据；操作全局量 DAT_000508f4，根据条件分支处理，读写参数对象字段，使用常量 0x0001da34。
 // 名称：FT_Get_BDF_Property
 // 地址：0x1da08
 // 组件：libfreetype.so.6.11.1

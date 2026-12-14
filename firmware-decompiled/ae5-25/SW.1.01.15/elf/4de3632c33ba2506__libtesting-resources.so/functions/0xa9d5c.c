@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b7ffc。
+// 功能：IsSubstring（wstring 版本）：委托 FUN_000b7ffc 按正匹配标志生成子串断言结果。
 // 名称：IsSubstring
 // 地址：0xa9d5c
 // 组件：libtesting-resources.so

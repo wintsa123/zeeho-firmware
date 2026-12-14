@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_puts、seq_printf 的调用。
+// 功能：以十六进制输出 64 位 sigset_t 位图：seq_puts 打印标签后，从最高 4 位一组到最低组依次组装 4 个信号位为一位十六进制数并用 %x 输出，最后 seq_putc 换行。
 // 名称：render_sigset_t
 // 地址：0xc04c7ee8
 // 组件：Linux

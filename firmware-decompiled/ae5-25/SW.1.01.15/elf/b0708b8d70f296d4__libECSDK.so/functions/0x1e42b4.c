@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、X509_time_adj 的调用。
+// 功能：实现 X509_cmp_time：处理相关业务逻辑；调用 __ctype_b_loc、X509_time_adj、ASN1_TIME_diff、ASN1_TIME_free，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：X509_cmp_time
 // 地址：0x1e42b4
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、memcmp 的调用。
+// 功能：实现 btSrv_getDeviceState：中止执行流程或报告断言失败；调用 spbt::BlueTooth::btSrv_getDeviceState、__android_log_print、pstBtAddr、memcmp、ProfileConnectManager::getInstance，使用字符串 "[%s %s:%d] AssertNotNull is not successfully.…"，并访问全局量 LAB_0003c70a，根据条件分支处理。
 // 名称：btSrv_getDeviceState
 // 地址：0x3c6e4
 // 组件：libbluetooth_service.so

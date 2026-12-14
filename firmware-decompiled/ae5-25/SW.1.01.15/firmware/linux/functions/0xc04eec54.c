@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的写入路径（yaffs_write_end），调用 yaffs_gross_lock、yaffs_wr_file、yaffs_gross_unlock。
+// 功能：写结束回调：持全局锁调用 yaffs_wr_file 写入页数据并更新 inode 大小/块数，置脏标志；解锁后 yaffs_release_space、unlock_page 并释放页引用，短写返回 -EIO。
 // 名称：yaffs_write_end
 // 地址：0xc04eec54
 // 组件：Linux

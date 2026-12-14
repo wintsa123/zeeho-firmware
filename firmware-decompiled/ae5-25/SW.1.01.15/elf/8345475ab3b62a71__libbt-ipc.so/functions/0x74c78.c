@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：按描述符句柄和偏移长读特征描述符：保存句柄与偏移，置状态 0x29 并驱动 Read Blob 请求。
 // 名称：gatt_client_read_long_characteristic_descriptor_using_descriptor_handle_with_offset
 // 地址：0x74c78
 // 组件：libbt-ipc.so

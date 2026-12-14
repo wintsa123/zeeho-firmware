@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffff 写入 DAT_000304b8 的操作。
+// 功能：实现 _INIT_3：初始化、分配或创建对象并建立所需关联；操作全局量 DAT_000304b8、DAT_000304bc，使用常量 0xffffffff、0xff000000。
 // 名称：_INIT_3
 // 地址：0x18bc0
 // 组件：libqoffscreen.so

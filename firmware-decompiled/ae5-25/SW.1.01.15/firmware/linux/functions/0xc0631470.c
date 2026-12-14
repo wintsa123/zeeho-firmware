@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_open、PDE_DATA 的调用。
+// 功能：邻居统计 proc 文件的 open 回调：把 PDE 数据中的 neighbour_table 绑定到 seq_file private，并委托 single_open。
 // 名称：neigh_stat_seq_open
 // 地址：0xc0631470
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、bw_debug 的调用。
+// 功能：音频播放线程：在播放缓冲有数据时取 4KB PCM 块写入 audio track 并处理写失败日志。
 // 名称：FUN_00032b58
 // 地址：0x32b58
 // 组件：libbt-ipc.so

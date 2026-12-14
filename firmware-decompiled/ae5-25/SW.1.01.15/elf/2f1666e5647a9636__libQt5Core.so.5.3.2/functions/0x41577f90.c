@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close、QFile::remove 的调用。
+// 功能：实现 unlock：执行同步、等待或加解锁操作；调用 QLockFile::unlock、close、QFile::remove，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：unlock
 // 地址：0x41577f90
 // 组件：libQt5Core.so.5.3.2

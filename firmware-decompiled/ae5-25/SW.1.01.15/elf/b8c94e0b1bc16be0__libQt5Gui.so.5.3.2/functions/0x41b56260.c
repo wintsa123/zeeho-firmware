@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqrtf、acosf 的调用。
+// 功能：实现 shifted：处理相关业务逻辑；调用 QBezier::shifted、FUN_41b55dc8、sqrtf、FUN_41b55a10、acosf，操作全局量 LAB_41b56362、LAB_41b56368，根据条件分支处理，包含循环遍历。
 // 名称：shifted
 // 地址：0x41b56260
 // 组件：libQt5Gui.so.5.3.2

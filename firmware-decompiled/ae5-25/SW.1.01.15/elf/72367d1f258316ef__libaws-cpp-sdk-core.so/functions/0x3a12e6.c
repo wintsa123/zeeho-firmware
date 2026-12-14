@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a29de。
+// 功能：从 HostResolver 回调捕获区取出保存的上下文指针。
 // 名称：FUN_003a12e6
 // 地址：0x3a12e6
 // 组件：libaws-cpp-sdk-core.so

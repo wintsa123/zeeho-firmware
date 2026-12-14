@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_new_request、aws_http_message_set_request_method 的调用。
+// 功能：构造 Cognito GetCredentialsForIdentity HTTP 请求：创建 POST 消息、设置路径与头、生成 JSON body 与 Content-Length、创建输入流并保存到请求上下文。
 // 名称：FUN_00414230
 // 地址：0x414230
 // 组件：libaws-cpp-sdk-core.so

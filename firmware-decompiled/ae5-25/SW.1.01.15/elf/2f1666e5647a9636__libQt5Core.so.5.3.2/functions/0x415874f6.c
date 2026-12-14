@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4157fc50。
+// 功能：实现 dropMimeData：处理相关业务逻辑；调用 QSortFilterProxyModel::dropMimeData、FUN_4157fc50，根据条件分支处理，返回处理结果。
 // 名称：dropMimeData
 // 地址：0x415874f6
 // 组件：libQt5Core.so.5.3.2

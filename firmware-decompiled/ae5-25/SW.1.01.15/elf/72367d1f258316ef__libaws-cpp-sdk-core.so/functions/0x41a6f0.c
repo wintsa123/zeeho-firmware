@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_reset、aws_http_message_get_body_stream 的调用。
+// 功能：清理 STS Web Identity 请求上下文：重置响应/请求字节缓冲，清状态字段，销毁 HTTP 消息的 body stream 与消息，并销毁三个凭证/令牌字符串。
 // 名称：FUN_0041a6f0
 // 地址：0x41a6f0
 // 组件：libaws-cpp-sdk-core.so

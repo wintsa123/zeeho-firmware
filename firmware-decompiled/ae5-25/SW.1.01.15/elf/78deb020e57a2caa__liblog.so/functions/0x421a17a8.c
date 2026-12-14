@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、snprintf 的调用。
+// 功能：实现 __android_log_assert：处理异常、断言或终止执行流程；调用 strcpy、snprintf、vsnprintf、__android_log_write、software_udf，使用字符串 "Unspecified assertion failed"，根据条件分支处理。
 // 名称：__android_log_assert
 // 地址：0x421a17a8
 // 组件：liblog.so

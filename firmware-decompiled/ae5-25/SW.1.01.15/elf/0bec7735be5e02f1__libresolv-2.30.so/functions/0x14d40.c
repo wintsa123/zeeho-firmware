@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、socket 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00014b6c、coprocessor_movefromRt、socket、connect、__res_iclose，使用字符串 "anscp != NULL || ansp2 == NULL"，并访问全局量 LAB_0001512c，根据条件分支处理。
 // 名称：FUN_00014d40
 // 地址：0x14d40
 // 组件：libresolv-2.30.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；ProblemFeedback Init 中可见建立信号连接，间接调用目标待核。
+// 功能：问题反馈页初始化：构造反馈类型列表项并初始化列表视图，连接 logctrl、WifiControl、MCU 等信号与页面更新槽。
 // 名称：Init
 // 地址：0x149e30
 // 组件：libdashclustoractivity.so

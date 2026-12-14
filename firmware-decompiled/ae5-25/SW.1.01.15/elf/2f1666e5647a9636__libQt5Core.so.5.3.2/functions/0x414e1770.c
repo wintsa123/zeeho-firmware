@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、pthread_self 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 __tls_get_addr、operator_new、FUN_414dfa82、FUN_414e1570、FUN_414dfb68，操作全局量 PTR_4178c034，根据条件分支处理，返回处理结果。
 // 名称：FUN_414e1770
 // 地址：0x414e1770
 // 组件：libQt5Core.so.5.3.2

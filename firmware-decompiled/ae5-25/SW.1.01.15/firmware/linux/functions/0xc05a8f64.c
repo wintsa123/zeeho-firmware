@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、mtd_unlock 的调用。
+// 功能：拼接设备解锁：按偏移与长度定位跨及的子设备，逐个调整区间调用 mtd_unlock 并汇总结果。
 // 名称：concat_unlock
 // 地址：0xc05a8f64
 // 组件：Linux

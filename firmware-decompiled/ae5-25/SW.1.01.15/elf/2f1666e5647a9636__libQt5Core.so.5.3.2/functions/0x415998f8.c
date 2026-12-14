@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 qt_register_signal_spy_callbacks：初始化、分配或创建对象并建立所需关联；读写参数对象字段，返回处理结果。
 // 名称：qt_register_signal_spy_callbacks
 // 地址：0x415998f8
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的设置路径（usb_hub_level_set_show），调用 __memzero、num_to_str、seq_printf。
+// 功能：读取 USB hub 调试级别：清零 64 字节缓冲后用 num_to_str 转成字符串并 seq_printf 输出。
 // 名称：usb_hub_level_set_show
 // 地址：0xc0614bce
 // 组件：Linux

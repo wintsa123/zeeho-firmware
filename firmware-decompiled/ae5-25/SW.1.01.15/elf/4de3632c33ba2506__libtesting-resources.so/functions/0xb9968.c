@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 time_point 的调用。
+// 功能：将 time_t 转换为 system_clock 的 time_point。
 // 名称：from_time_t
 // 地址：0xb9968
 // 组件：libtesting-resources.so

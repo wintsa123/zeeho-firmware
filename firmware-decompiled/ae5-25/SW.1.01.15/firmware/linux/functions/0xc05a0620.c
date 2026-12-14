@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sd_pr_command 的调用。
+// 功能：持久预留抢占封装：按参数选择 PREEMPT 或 PREEMPT_ABORT 服务动作，填充 CDB 字段后调用 sd_pr_command 下发。
 // 名称：sd_pr_preempt
 // 地址：0xc05a0620
 // 组件：Linux

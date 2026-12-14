@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node 的调用。
+// 功能：_Rb_tree 的 _M_create_node(const pair&)：分配节点后用给定键值对拷贝构造其 value 区。
 // 名称：_M_create_node<std::pair<std::__cxx11::string_const,Aws::FileSystem::DirectoryEntry>&>
 // 地址：0x34598e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：重置记录处理状态：对 param_1 偏移 +0x574 和 +0x594 的两个 stuffer 调用 FUN_00482b7a 清理，并把偏移 +0x5d4 的状态字段置 0，失败返回 -1。
 // 名称：FUN_004c6cac
 // 地址：0x4c6cac
 // 组件：libaws-cpp-sdk-core.so

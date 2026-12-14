@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nat25_handle_frame、eth_type_trans 的调用。
+// 功能：实现 rtw_os_recv_indicate_pkt：查询、读取或获取所需数据；调用 nat25_handle_frame、eth_type_trans、rtw_rx_dbg_monitor_ip_statistic、FUN_0007a514、skb_queue_tail，使用字符串 "rtw_os_recv_indicate_pkt"，并访问全局量 LAB_0007ab06，根据条件分支处理。
 // 名称：rtw_os_recv_indicate_pkt
 // 地址：0x7aa76
 // 组件：8821cs.ko

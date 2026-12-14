@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、usb_disabled 的调用。
+// 功能：实现 ohci_platform_probe：处理相关业务逻辑；调用 software_udf、usb_disabled、platform_get_irq、printk、platform_get_resource，使用字符串 "ohci_hcd"，并访问全局量 PTR__LANCHOR0_000153d0，根据条件分支处理。
 // 名称：ohci_platform_probe
 // 地址：0x1443c
 // 组件：ohci-hcd.ko

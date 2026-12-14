@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fuse_allow_current_process 的调用。
+// 功能：FUSE statfs：若当前进程不被允许访问仅填魔数 0x65735546；否则发送 FUSE_STATFS（opcode 0x11）请求获取 block 数、剩余块、文件数等并回填 statfs，失败保留魔数。
 // 名称：fuse_statfs
 // 地址：0xc04e7254
 // 组件：Linux

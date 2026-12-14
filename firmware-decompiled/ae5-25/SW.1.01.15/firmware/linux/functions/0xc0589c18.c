@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、apply_constraint 的调用。
+// 功能：更新已有 PM QoS 请求值：校验请求有效后记录新值并 apply_constraint 传播到目标。
 // 名称：__dev_pm_qos_update_request
 // 地址：0xc0589c18
 // 组件：Linux

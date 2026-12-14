@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 exitSetupSig、QMessageLogger::debug 的调用。
+// 功能：SetupView::delChildeSetting：子设置层级到根时发出 exitSetupSig，且非嵌套时通过 ActivityManager 以 "setup" 结束设置界面；否则删除当前视图。
 // 名称：delChildeSetting
 // 地址：0x6a528
 // 组件：libsetupviews.so.1.0.0

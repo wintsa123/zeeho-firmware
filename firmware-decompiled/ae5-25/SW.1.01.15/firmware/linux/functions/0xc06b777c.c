@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unregister_pernet_subsys、inet6_unregister_protosw 的调用。
+// 功能：注销IPv6 ping模块：注销pernet子系统与inet6 protosw。
 // 名称：pingv6_exit
 // 地址：0xc06b777c
 // 组件：Linux

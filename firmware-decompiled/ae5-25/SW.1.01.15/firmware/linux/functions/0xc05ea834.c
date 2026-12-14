@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、capable 的调用。
+// 功能：RTC 字符设备 ioctl 分发：处理 RTC_ALM_SET/READ、RTC_RD_TIME/SET_TIME、RTC_UIE_ON/OFF、RTC_AIE_ON/OFF、RTC_PIE_ON/OFF、RTC_IRQP_SET/READ、RTC_WKALM_SET/RD、RTC_EPOCH_* 等命令，校验用户缓冲区并调用 rtc_set_alarm/rtc_set_time/rtc_irq_set_state/rtc_alarm_irq_enable 等接口。
 // 名称：rtc_dev_ioctl
 // 地址：0xc05ea834
 // 组件：Linux

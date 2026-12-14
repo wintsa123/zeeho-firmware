@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、std::__cxx11::string::c_str 的调用。
+// 功能：DocumentView::GetBool(const string&) const：断言 m_json 非空，按键取 cJSON 子项并返回其 valueint 字段是否非零；键不存在时按默认 false 处理。
 // 名称：GetBool
 // 地址：0x346dd0
 // 组件：libaws-cpp-sdk-core.so

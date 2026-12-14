@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、nl_cache_mark_all 的调用。
+// 功能：实现 nl_cache_resync：处理相关业务逻辑；调用 __errno_location、fprintf、nl_cache_mark_all、nl_cache_set_arg1、FUN_00017dbc，使用字符串 "DBG<1>%20s:%-4u %s: Resyncing cache %p <%s>..…"，并访问全局量 LAB_00018ea4_1，根据条件分支处理。
 // 名称：nl_cache_resync
 // 地址：0x1900c
 // 组件：libnl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_value_text16 的调用。
+// 功能：实现 sqlite3_column_text16：处理相关业务逻辑；调用 FUN_000278a8、sqlite3_value_text16、FUN_00027860，返回处理结果。
 // 名称：sqlite3_column_text16
 // 地址：0x31188
 // 组件：libsqlite3.so.0.8.6

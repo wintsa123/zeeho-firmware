@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_0001f9a0、FUN_0001f9c8，使用字符串 "\'bool\'"，并访问全局量 LAB_000160ce，根据条件分支处理。
 // 名称：FUN_0001608c
 // 地址：0x1608c
 // 组件：libubsan.so.1.0.0

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 54 · 未确认 17 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
+正文 54 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 4 · 已解释 0 · 剩余疑点 4
 
 原件路径 `filesystems/spsdk/lib/libts.so.0.7.1`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库 · ts\_fd、ts\_read\_mt、ts\_read\_raw\_mt。以下功能依据静态注释推断。
+共享库 · ts\_close、ts\_config、ts\_reconfig。以下功能依据静态注释推断。
 
-- [0x10e80](functions/0x10e80.c) 读取并返回 param\_1 指向的值。
-- [0x1107c](functions/0x1107c.c) 通过表中偏移 4 处的函数指针转发调用。
-- [0x11094](functions/0x11094.c) 通过表中偏移 4 处的函数指针转发调用。
+- [0x10b94](functions/0x10b94.c) 实现 ts\_close：清理、释放相关资源或注销对象；调用 free、dlclose、close，操作全局量 LAB\_00010bb8，根据条件分支处理，包含循环遍历。
+- [0x10c00](functions/0x10c00.c) 实现 ts\_config：处理相关业务逻辑；调用 getenv、strdup、\_\_errno\_location、strerror、FUN\_00010e54，使用字符串 "TSLIB\_CONFFILE"，并访问全局量 LAB\_00010d8c，根据条件分支处理。
+- [0x10df4](functions/0x10df4.c) 实现 ts\_reconfig：处理相关业务逻辑；调用 dlclose、ts\_config，操作全局量 LAB\_00010e18，根据条件分支处理，包含循环遍历。
 
 ## 调用线索
 
-[0x1091c](functions/0x1091c.c) → [0x10a94](functions/0x10a94.c) · [0x10b18](functions/0x10b18.c) → [0x10ab8](functions/0x10ab8.c) · [0x10c00](functions/0x10c00.c) → [0x10e54](functions/0x10e54.c) · [0x10c00](functions/0x10c00.c) → [0x10bd0](functions/0x10bd0.c) · [0x10c00](functions/0x10c00.c) → [0x10f64](functions/0x10f64.c)
+[0x10c00](functions/0x10c00.c) → [0x10e54](functions/0x10e54.c) · [0x10c00](functions/0x10c00.c) → [0x10bd0](functions/0x10bd0.c) · [0x10c00](functions/0x10c00.c) → [0x10f64](functions/0x10f64.c) · [0x1091c](functions/0x1091c.c) → [0x10a94](functions/0x10a94.c) · [0x10b18](functions/0x10b18.c) → [0x10ab8](functions/0x10ab8.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_destroy 的调用。
+// 功能：实现 xmlFreeMutex：执行同步、等待或加解锁操作；调用 pthread_mutex_destroy、free，操作全局量 DAT_000f6780，根据条件分支处理。
 // 名称：xmlFreeMutex
 // 地址：0x7f508
 // 组件：libxml2.so.2.9.4

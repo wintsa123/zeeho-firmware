@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把 HTTP/2 流状态枚举转换为字符串：依次映射 IDLE、RESERVED_LOCAL、RESERVED_REMOTE、OPEN、HALF_CLOSED_LOCAL、HALF_CLOSED_REMOTE、CLOSED，未知值触发断言
 // 名称：aws_h2_stream_state_to_str
 // 地址：0x44095c
 // 组件：libaws-cpp-sdk-core.so

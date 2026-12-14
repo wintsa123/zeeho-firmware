@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_config_free、s2n_cert_chain_and_key_free 的调用。
+// 功能：销毁 TLS 上下文：释放 s2n config、证书链和自定义密钥处理器
 // 名称：FUN_0046a8d0
 // 地址：0x46a8d0
 // 组件：libaws-cpp-sdk-core.so

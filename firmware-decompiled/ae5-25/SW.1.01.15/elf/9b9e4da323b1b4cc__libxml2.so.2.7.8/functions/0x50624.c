@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlValidGetPotentialChildren 的调用。
+// 功能：实现 xmlValidGetPotentialChildren：查询、读取或获取所需数据；调用 xmlStrEqual，使用字符串 "#PCDATA"，并访问全局量 LAB_00050652，根据条件分支处理。
 // 名称：xmlValidGetPotentialChildren
 // 地址：0x50624
 // 组件：libxml2.so.2.7.8

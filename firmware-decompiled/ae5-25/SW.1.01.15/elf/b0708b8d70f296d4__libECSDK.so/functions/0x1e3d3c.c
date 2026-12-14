@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BUF_MEM_new、BUF_MEM_grow 的调用。
+// 功能：实现 X509_NAME_oneline：处理相关业务逻辑；调用 BUF_MEM_new、BUF_MEM_grow、ERR_put_error、BUF_MEM_free、CRYPTO_free，使用字符串 "x509_obj.c"，并访问全局量 LAB_001e3fba，根据条件分支处理。
 // 名称：X509_NAME_oneline
 // 地址：0x1e3d3c
 // 组件：libECSDK.so

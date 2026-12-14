@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::clear 的调用。
+// 功能：实现 reset：清理、释放相关资源或注销对象；调用 QCryptographicHash::reset、FUN_414f0604、FUN_414f0658、FUN_414f07a2、FUN_414f07fa，操作全局量 LAB_414f0af4，按多分支选择处理路径，读写参数对象字段。
 // 名称：reset
 // 地址：0x414f0a1a
 // 组件：libQt5Core.so.5.3.2

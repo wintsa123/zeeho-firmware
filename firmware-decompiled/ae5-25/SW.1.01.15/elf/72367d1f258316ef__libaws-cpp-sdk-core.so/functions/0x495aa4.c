@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_connection_new。
+// 功能：根据 0x4e2ce8 与 0x50dd28 全局标志选择默认配置指针
 // 名称：FUN_00495aa4
 // 地址：0x495aa4
 // 组件：libaws-cpp-sdk-core.so

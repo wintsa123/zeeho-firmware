@@ -1,4 +1,4 @@
-// 功能：功能未能确认；内核线程的停止路径（kthread_freezable_should_stop），调用 freezing_slow_path、__refrigerator。
+// 功能：可冻结内核线程的停止检查：若收到冻结请求则调用 freezing_slow_path/__refrigerator 进入冻结，最后返回停止标志。
 // 名称：kthread_freezable_should_stop
 // 地址：0xc042f6bc
 // 组件：Linux

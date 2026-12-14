@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::rfind、std::__throw_out_of_range_fmt 的调用。
+// 功能：实现 insertBeforeLastOccurrence：设置、写入或发送数据；调用 CarbitECSDK::Util::insertBeforeLastOccurrence、std::__cxx11::string::rfind、FUN_00142554、std::__throw_out_of_range_fmt、__pos，使用字符串 "%s: __pos (which is %zu) > this->size() (whic…"，根据条件分支处理，读写参数对象字段。
 // 名称：insertBeforeLastOccurrence
 // 地址：0x1445a0
 // 组件：libECSDK.so

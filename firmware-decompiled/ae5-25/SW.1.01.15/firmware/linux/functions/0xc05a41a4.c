@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_block_when_processing_errors、__memzero 的调用。
+// 功能：向光驱下发 SCSI CDB 的底层接口：构造命令与 sense 缓冲并调用 scsi_execute，解析 sense 归一化结果，处理未就绪、介质不存在与检测到光盘更换等错误并重试或返回。
 // 名称：sr_do_ioctl
 // 地址：0xc05a41a4
 // 组件：Linux

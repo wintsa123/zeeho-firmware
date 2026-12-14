@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AEvent::AEvent、builtin_strncpy 的调用。
+// 功能：上报驻车制动状态事件（type 6），以 isBrakeOn 布尔字段表示。
 // 名称：uploadParkingBrakeStatus
 // 地址：0x57620
 // 组件：libECSDKFramework.so

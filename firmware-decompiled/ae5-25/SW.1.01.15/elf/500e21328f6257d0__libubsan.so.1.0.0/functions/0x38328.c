@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 __asan_backtrace_free：清理、释放相关资源或注销对象；调用 ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、getpagesize、munmap，操作全局量 LAB_00038352、LAB_00038370，根据条件分支处理，包含循环遍历。
 // 名称：__asan_backtrace_free
 // 地址：0x38328
 // 组件：libubsan.so.1.0.0

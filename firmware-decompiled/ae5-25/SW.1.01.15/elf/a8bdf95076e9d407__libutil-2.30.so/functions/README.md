@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 47 · 未确认 8 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 47 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x109e8 → 0x10a14 → 0x10a88 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x10b10 → 0x10be8 → 0x10c7c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -54,12 +54,12 @@
 | [0x10a14](0x10a14.c) | `FUN_00010a14` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x10a48](0x10a48.c) | `_FINI_0` | ELF 退出清理，0x220a8 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x10844 调用 \_\_cxa\_finalize，再调用 0x109e8 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x10a88](0x10a88.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
-| [0x10a8c](0x10a8c.c) | `FUN_00010a8c` | 功能未能确认；可见对 ttyname\_r、memchr 的调用。 | 待确认 | — |
-| [0x10b10](0x10b10.c) | `login` | 功能未能确认；可见对 memcpy、getpid 的调用。 | 待确认 | — |
-| [0x10be8](0x10be8.c) | `login_tty` | 功能未能确认；可见对 setsid、ioctl 的调用。 | 待确认 | — |
-| [0x10c7c](0x10c7c.c) | `logout` | 功能未能确认；可见对 utmpname、setutent 的调用。 | 待确认 | — |
-| [0x10d14](0x10d14.c) | `logwtmp` | 功能未能确认；可见对 getpid、strncpy 的调用。 | 待确认 | — |
-| [0x10d84](0x10d84.c) | `FUN_00010d84` | 功能未能确认；可见对 ptsname\_r、memchr 的调用。 | 待确认 | — |
-| [0x10e08](0x10e08.c) | `openpty` | 功能未能确认；可见对 getpt、grantpt 的调用。 | 待确认 | — |
-| [0x10f1c](0x10f1c.c) | `forkpty` | 功能未能确认；可见对 openpty、fork 的调用。 | 待确认 | — |
+| [0x10a8c](0x10a8c.c) | `FUN_00010a8c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ttyname\_r、free、memchr、malloc、realloc，操作全局量 LAB\_00010af8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x10b10](0x10b10.c) | `login` | 实现 login：处理相关业务逻辑；调用 memcpy、getpid、FUN\_00010a8c、strncpy、strncmp，使用字符串 "???"，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x10be8](0x10be8.c) | `login_tty` | 实现 login\_tty：处理相关业务逻辑；调用 setsid、ioctl、coprocessor\_movefromRt、dup2、close，根据条件分支处理，包含循环遍历，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10c7c](0x10c7c.c) | `logout` | 实现 logout：处理相关业务逻辑；调用 utmpname、setutent、strncpy、getutline\_r、memset，使用字符串 "/var/run/utmp"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10d14](0x10d14.c) | `logwtmp` | 实现 logwtmp：处理相关业务逻辑；调用 memset、getpid、strncpy、\_\_gettimeofday、updwtmp，使用字符串 "/var/log/wtmp"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x10d84](0x10d84.c) | `FUN_00010d84` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 ptsname\_r、free、memchr、malloc、realloc，操作全局量 LAB\_00010df0，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
+| [0x10e08](0x10e08.c) | `openpty` | 实现 openpty：处理相关业务逻辑；调用 getpt、grantpt、unlockpt、ioctl、FUN\_00010d84，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x10f1c](0x10f1c.c) | `forkpty` | 实现 forkpty：处理相关业务逻辑；调用 openpty、close、login\_tty、\_exit，根据条件分支处理，读写参数对象字段，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x10f80](0x10f80.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

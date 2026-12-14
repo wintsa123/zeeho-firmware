@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、avfilter_link 的调用。
+// 功能：实现 avfilter_insert_filter：设置、写入或发送数据；调用 av_log、avfilter_link、FUN_0004015c、FUN_00040130，使用字符串 "auto-inserting filter \'%s\' between the filt…"，根据条件分支处理，读写参数对象字段。
 // 名称：avfilter_insert_filter
 // 地址：0x38a5c
 // 组件：libavfilter.so.5.2.103

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：读取 time_point 的 time_since_epoch，把内部 8 字节 duration 拷贝到返回对象。
 // 名称：time_since_epoch
 // 地址：0xbe2b8
 // 组件：libtesting-resources.so

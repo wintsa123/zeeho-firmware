@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 realloc、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 realloc、__assert_fail，使用字符串 "newlist"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000155d4
 // 地址：0x155d4
 // 组件：libusbmuxd-2.0.so.6.0.0

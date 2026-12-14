@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 itemize、shape 的调用。
+// 功能：实现 tightBoundingBox：处理相关业务逻辑；调用 QTextEngine::tightBoundingBox、itemize、FUN_41b19dd8、shape、FUN_41b18242，操作全局量 LAB_41b1cac6、LAB_41b1cb62，根据条件分支处理，包含循环遍历。
 // 名称：tightBoundingBox
 // 地址：0x41b1c9f4
 // 组件：libQt5Gui.so.5.3.2

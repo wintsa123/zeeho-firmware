@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_fwnode、device_property_read_u32_array 的调用。
+// 功能：实现 mmc_of_parse：解析输入并执行相应处理流程；调用 dev_fwnode、device_property_read_u32_array、dev_err、device_property_present、mmc_gpiod_request_cd，使用字符串 "bus-width"，并访问全局量 LAB_00012b26，根据条件分支处理。
 // 名称：mmc_of_parse
 // 地址：0x12730
 // 组件：mmc_core.ko

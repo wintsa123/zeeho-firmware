@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cms_EncryptedContent_init_bio、sk_num 的调用。
+// 功能：实现 cms_EnvelopedData_init_bio：初始化、分配或创建对象并建立所需关联；调用 cms_EncryptedContent_init_bio、sk_num、sk_value、CMS_RecipientInfo_encrypt、ERR_put_error，使用字符串 "cms_env.c"，并访问全局量 LAB_0021a620，根据条件分支处理。
 // 名称：cms_EnvelopedData_init_bio
 // 地址：0x21a520
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_get_metrics、get_seconds 的调用。
+// 功能：保存连接度量的时间戳：查找 metrics 条目，写入当前时间及 ca 状态等字段，返回是否更新成功。
 // 名称：tcp_remember_stamp
 // 地址：0xc066f840
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::skipped_test_count 的调用。
+// 功能：返回被跳过的单条测试总数（委托给 UnitTestImpl）。
 // 名称：skipped_test_count
 // 地址：0xb3efc
 // 组件：libtesting-resources.so

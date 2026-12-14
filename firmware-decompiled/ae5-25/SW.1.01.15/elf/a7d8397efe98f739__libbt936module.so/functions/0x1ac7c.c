@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置蓝牙音频模式。
 // 名称：AudioMode
 // 地址：0x1ac7c
 // 组件：libbt936module.so

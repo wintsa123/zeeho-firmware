@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::append、size 的调用。
+// 功能：QList<QPoint>::operator+=：把参数 QList 追加到本列表；列表非空且共享数据只读时走写时复制（detach_helper_grow），否则直接用 QListData::append 增长后 node_copy。
 // 名称：operator+=
 // 地址：0xbaa88
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、std::__cxx11::string::empty 的调用。
+// 功能：检查通用 HTTP 凭据提供器是否有效：共享凭据对象为空返回假；对象可用时若令牌为空返回真，否则从文件加载令牌并判断其非空。
 // 名称：IsValid
 // 地址：0x3a4eae
 // 组件：libaws-cpp-sdk-core.so

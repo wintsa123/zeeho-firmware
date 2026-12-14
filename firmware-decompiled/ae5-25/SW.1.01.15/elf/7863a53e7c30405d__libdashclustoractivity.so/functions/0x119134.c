@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：Menu::SecondInitWidget：输出调试日志；全局标志 DAT_02135d58 非零时获取 Api_BtPhone 单例并一次性连接来电、去电、通话进度三个信号到 Menu 槽，随后清除该标志。
 // 名称：SecondInitWidget
 // 地址：0x119134
 // 组件：libdashclustoractivity.so

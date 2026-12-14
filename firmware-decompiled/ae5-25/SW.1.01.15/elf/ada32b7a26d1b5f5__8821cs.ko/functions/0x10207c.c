@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtc8821c_wifi_only_set_rfe_type、halwifionly_phy_set_bb_reg 的调用。
+// 功能：实现 ex_hal8821c_wifi_only_hw_config：处理相关业务逻辑；调用 halbtc8821c_wifi_only_set_rfe_type、halwifionly_phy_set_bb_reg。
 // 名称：ex_hal8821c_wifi_only_hw_config
 // 地址：0x10207c
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的等待路径（fuse_wait_on_page_writeback），调用 fuse_range_is_writeback、init_wait_entry、prepare_to_wait_event。
+// 功能：等待指定页范围退出写回状态：若 fuse_range_is_writeback 为真则在 inode 等待队列上循环睡眠直到不再写回。
 // 名称：fuse_wait_on_page_writeback
 // 地址：0xc04e3d68
 // 组件：Linux

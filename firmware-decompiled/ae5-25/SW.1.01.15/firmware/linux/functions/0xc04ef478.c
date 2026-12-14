@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_gross_lock 的调用。
+// 功能：statfs 实现：持全局锁按块大小、总块数与空闲 chunk 数计算文件系统总块/空闲块，填充 f_type=0x5941ff53、f_bsize、f_bfree、f_files 等字段。
 // 名称：yaffs_statfs
 // 地址：0xc04ef478
 // 组件：Linux

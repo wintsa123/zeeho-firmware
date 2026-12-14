@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TransferManager、DataMemoryBarrier 的调用。
+// 功能：TransferManager::Create：在带控制块的 in-place 共享对象中构造 TransferManager，并初始化其自引用 weak_ptr/控制块。
 // 名称：Create
 // 地址：0x3b57c
 // 组件：libvehiclesignalmodule.so

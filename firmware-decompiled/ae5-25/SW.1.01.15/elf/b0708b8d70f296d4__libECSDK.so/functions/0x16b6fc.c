@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugf_、uDNS_SetupSearchDomains 的调用。
+// 功能：实现 uDNS_SetupDNSConfig：处理相关业务逻辑；调用 debugf_、uDNS_SetupSearchDomains、mDNS_Lock_、mDNSPlatformSetDNSConfig、mDNSPlatformMemFree，使用字符串 "uDNS_SetupDNSConfig: entry"，并访问全局量 LAB_0016b7b2，根据条件分支处理。
 // 名称：uDNS_SetupDNSConfig
 // 地址：0x16b6fc
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：若 USB2 硬件 LPM 已启用则调用 HCD 回调关闭并清除标志。
 // 名称：usb_disable_usb2_hardware_lpm
 // 地址：0xc05c487c
 // 组件：Linux

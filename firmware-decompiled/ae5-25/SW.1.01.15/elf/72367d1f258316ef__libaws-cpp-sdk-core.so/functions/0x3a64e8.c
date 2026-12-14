@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 V4 签名器名称：非对称模式返回 AsymmetricSignatureV4，普通模式返回 SignatureV4。
 // 名称：GetName
 // 地址：0x3a64e8
 // 组件：libaws-cpp-sdk-core.so

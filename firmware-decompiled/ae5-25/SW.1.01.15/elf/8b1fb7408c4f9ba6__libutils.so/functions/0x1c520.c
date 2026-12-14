@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、SharedBuffer::release 的调用。
+// 功能：实现 append：设置、写入或发送数据；调用 android::String8::append、strlen、FUN_0001c214、FUN_0001c17c、SharedBuffer::release，根据条件分支处理，返回处理结果。
 // 名称：append
 // 地址：0x1c520
 // 组件：libutils.so

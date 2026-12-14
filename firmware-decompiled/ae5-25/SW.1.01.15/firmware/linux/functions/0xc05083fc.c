@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_alg 的调用。
+// 功能：注册 skcipher 算法：校验 blocksize 与 ivsize 不超过 512，补全 ivsize 默认值，设置类型与 flags 后调用 crypto_register_alg。
 // 名称：crypto_register_skcipher
 // 地址：0xc05083fc
 // 组件：Linux

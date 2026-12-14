@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_start、BN_CTX_get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 BN_CTX_start、BN_CTX_get、ERR_put_error、BN_priv_rand_range、BN_is_zero，使用字符串 "crypto/ec/ecp_smpl.c"，并访问全局量 LAB_000f7050，根据条件分支处理。
 // 名称：FUN_000f6ffc
 // 地址：0xf6ffc
 // 组件：libcrypto.so.1.1

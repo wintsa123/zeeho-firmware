@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halbtcoutsrc_WaitLIndirectReg_Ready、halbtcoutsrc_Write4Byte 的调用。
+// 功能：实现 halbtcoutsrc_WriteLIndirectReg：设置、写入或发送数据；调用 halbtcoutsrc_WaitLIndirectReg_Ready、halbtcoutsrc_Write4Byte、halbtcoutsrc_ReadLIndirectReg，操作全局量 LAB_000a8456，根据条件分支处理，包含循环遍历。
 // 名称：halbtcoutsrc_WriteLIndirectReg
 // 地址：0xa83fe
 // 组件：8733bs.ko

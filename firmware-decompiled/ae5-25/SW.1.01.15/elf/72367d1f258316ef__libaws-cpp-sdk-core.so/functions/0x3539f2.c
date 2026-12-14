@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：Sha1::Calculate(string)：通过内部 Hash 实现虚表偏移 8 的 Calculate(const string&) 委托并返回 SHA-1 摘要数组。
 // 名称：Calculate
 // 地址：0x3539f2
 // 组件：libaws-cpp-sdk-core.so

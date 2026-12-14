@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、strlen 的调用。
+// 功能：实现 UI_construct_prompt：处理相关业务逻辑；调用 builtin_strncpy、strlen、CRYPTO_malloc、BUF_strlcpy、BUF_strlcat，使用字符串 "Enter"，并访问全局量 LAB_00217aa2，根据条件分支处理。
 // 名称：UI_construct_prompt
 // 地址：0x217a08
 // 组件：libECSDK.so

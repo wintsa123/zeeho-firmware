@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 setEnabled：设置、写入或发送数据；调用 QSocketNotifier::setEnabled，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：setEnabled
 // 地址：0x415afec4
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：在 workdir 中查找临时名 dentry：原子递增全局计数器并格式化为 #十六进制，lookup_one_len 查找；若该名字已存在（正 inode）则打印告警、dput 并返回 -EIO，否则返回负 dentry。
 // 名称：ovl_lookup_temp
 // 地址：0xc04ea834
 // 组件：Linux

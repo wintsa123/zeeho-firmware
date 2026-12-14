@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_SetSrcPlaneEnable 的调用。
+// 功能：实现 SetSrcPlaneEnable：初始化、分配或创建对象并建立所需关联；调用 dispctrl::DispControl::SetSrcPlaneEnable、MID_DISP_SetSrcPlaneEnable，返回处理结果。
 // 名称：SetSrcPlaneEnable
 // 地址：0x2030c
 // 组件：libdisp_service.so

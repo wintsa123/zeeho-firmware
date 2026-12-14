@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的更新路径（blk_mq_tag_update_depth），调用 sbitmap_queue_resize、sbitmap_queue_wake_all。
+// 功能：调整 mq tags 的深度：调用 sbitmap_queue_resize 修改 sbitmap 大小，并唤醒全部等待者，返回 0 或错误码。
 // 名称：blk_mq_tag_update_depth
 // 地址：0xc0522e58
 // 组件：Linux

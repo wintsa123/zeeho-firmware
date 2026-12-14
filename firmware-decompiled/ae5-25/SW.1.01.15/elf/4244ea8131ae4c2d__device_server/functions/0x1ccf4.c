@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::decStrong、RefBase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、android::RefBase::decStrong、FUN_0001c634、android::RefBase::~RefBase，操作全局量 PTR_LAB_0001aa0c_1_00041a18、PTR_LAB_0001ccfc_1_00041a44，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001ccf4
 // 地址：0x1ccf4
 // 组件：device_server

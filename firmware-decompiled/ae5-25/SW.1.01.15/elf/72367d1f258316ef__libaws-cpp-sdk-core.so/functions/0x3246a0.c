@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::find、std::__cxx11::string::length 的调用。
+// 功能：解析 authority 中冒号后的端口字符串为整数并写入 URI 端口字段
 // 名称：ExtractAndSetPort
 // 地址：0x3246a0
 // 组件：libaws-cpp-sdk-core.so

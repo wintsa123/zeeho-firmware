@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：估计 CVSD PLC 幅度匹配增益：将两段样本转浮点后供丢失帧幅度缩放使用。
 // 名称：cvsd_plc_amplitude_match
 // 地址：0x91f4c
 // 组件：libbt-ipc.so

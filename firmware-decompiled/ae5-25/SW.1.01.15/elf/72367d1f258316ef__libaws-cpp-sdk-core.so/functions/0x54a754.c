@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_find 的调用。
+// 功能：在配置段哈希表中按名称查找属性；入参 param_1、param_2，主要调用 aws_hash_table_find，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_profile_get_property
 // 地址：0x54a754
 // 组件：libaws-cpp-sdk-core.so

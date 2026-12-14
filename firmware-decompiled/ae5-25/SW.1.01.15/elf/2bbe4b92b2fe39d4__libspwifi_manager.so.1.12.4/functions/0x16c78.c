@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00016324、FUN_00016408。
+// 功能：实现 p2pDisconnect：清理、释放相关资源或注销对象；调用 spnetwork::SPWifiManagerImpl::p2pDisconnect、FUN_00016324、FUN_00016408，使用字符串 "SPWifiManagerImpl"，返回处理结果。
 // 名称：p2pDisconnect
 // 地址：0x16c78
 // 组件：libspwifi_manager.so.1.12.4

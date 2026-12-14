@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_CTX_new 的调用。
+// 功能：实现 RSA_generate_key_ex：处理相关业务逻辑；调用 ERR_put_error、BN_CTX_new、BN_CTX_start、BN_CTX_get、BN_new，使用字符串 "rsa_gen.c"，并访问全局量 LAB_0021f7f2，根据条件分支处理。
 // 名称：RSA_generate_key_ex
 // 地址：0x21f6ac
 // 组件：libECSDK.so

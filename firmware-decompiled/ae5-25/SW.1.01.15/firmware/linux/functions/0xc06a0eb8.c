@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_get_lladdr、__local_bh_enable_ip 的调用。
+// 功能：带 BH 保护的接口链路本地地址查询封装，调用 __ipv6_get_lladdr 返回查询结果。
 // 名称：ipv6_get_lladdr
 // 地址：0xc06a0eb8
 // 组件：Linux

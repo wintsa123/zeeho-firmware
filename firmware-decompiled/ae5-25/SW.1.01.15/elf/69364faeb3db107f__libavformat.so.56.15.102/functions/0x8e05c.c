@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_write_trailer、avio_close_dyn_buf 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0007b9b8、FUN_000866dc、av_write_trailer、avio_close_dyn_buf、av_free，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0008e05c
 // 地址：0x8e05c
 // 组件：libavformat.so.56.15.102

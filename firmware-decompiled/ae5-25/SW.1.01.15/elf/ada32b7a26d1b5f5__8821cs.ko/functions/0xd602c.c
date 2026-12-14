@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_get_igi_reg_val、phydm_dig_recorder_reset 的调用。
+// 功能：实现 phydm_dig_init：初始化、分配或创建对象并建立所需关联；调用 phydm_get_igi_reg_val、phydm_dig_recorder_reset，读写参数对象字段。
 // 名称：phydm_dig_init
 // 地址：0xd602c
 // 组件：8821cs.ko

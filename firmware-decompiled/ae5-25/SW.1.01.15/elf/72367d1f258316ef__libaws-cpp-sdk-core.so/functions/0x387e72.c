@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value、XMLUtil::ToBool 的调用。
+// 功能：解析属性文本并调用 XMLUtil::ToBool 写入输出参数，转换成功返回 0、格式不符返回 2。
 // 名称：QueryBoolValue
 // 地址：0x387e72
 // 组件：libaws-cpp-sdk-core.so

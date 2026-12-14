@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_cb_put、close 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、interface、FUN_000ea9b8、FUN_000dab06、FUN_000dab7c，使用字符串 "nl80211: %u interface(s) remain at nl80211_gl…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000db408
 // 地址：0xdb408
 // 组件：wpa_supplicant

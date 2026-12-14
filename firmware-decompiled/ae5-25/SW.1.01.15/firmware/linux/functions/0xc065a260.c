@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、sock_prot_inuse_add 的调用。
+// 功能：将 TIME_WAIT 套接字加入 ehash 与绑定桶：获取桶锁，更新状态与计数，原子地插入 ehash 链表并挂到绑定桶。
 // 名称：__inet_twsk_hashdance
 // 地址：0xc065a260
 // 组件：Linux

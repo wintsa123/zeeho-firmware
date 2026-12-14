@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iconv_close 的调用。
+// 功能：实现 xmlCharEncCloseFunc：清理、释放相关资源或注销对象；调用 iconv_close，操作全局量 DAT_000f6eb0、DAT_000f6eb4，根据条件分支处理，包含循环遍历。
 // 名称：xmlCharEncCloseFunc
 // 地址：0x329a8
 // 组件：libxml2.so.2.9.4

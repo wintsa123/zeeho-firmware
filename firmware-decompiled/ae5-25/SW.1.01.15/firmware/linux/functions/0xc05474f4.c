@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、dev_warn 的调用。
+// 功能：申请 GPIO 描述符并管理芯片引用：校验描述符与芯片，try_module_get 增加模块引用，调用 __gpiod_request 申请成功后 get_device，失败回滚模块引用。
 // 名称：gpiod_request
 // 地址：0xc05474f4
 // 组件：Linux

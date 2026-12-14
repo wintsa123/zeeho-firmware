@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00034ae4、FUN_00034b4c。
+// 功能：实现 gcoOS_DebugTrace：输出日志或调试信息；调用 FUN_00034ae4、FUN_00034b4c，操作全局量 DAT_00055690，根据条件分支处理。
 // 名称：gcoOS_DebugTrace
 // 地址：0x35018
 // 组件：libGAL.so

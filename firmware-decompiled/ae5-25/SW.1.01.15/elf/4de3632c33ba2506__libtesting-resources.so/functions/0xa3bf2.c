@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::length、std::__cxx11::string::c_str 的调用。
+// 功能：判断是否为根目录路径（长度为 1 且字符为 '/'）。
 // 名称：IsRootDirectory
 // 地址：0xa3bf2
 // 组件：libtesting-resources.so

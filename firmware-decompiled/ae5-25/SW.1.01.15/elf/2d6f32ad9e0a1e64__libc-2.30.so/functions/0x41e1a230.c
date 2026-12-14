@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__libc_allocate_once_slow 的调用。
+// 功能：实现 __idna_from_dns_encoding：处理相关业务逻辑；调用 DataMemoryBarrier、__libc_allocate_once_slow、strdup，操作全局量 DAT_41e63afc，根据条件分支处理，读写参数对象字段。
 // 名称：__idna_from_dns_encoding
 // 地址：0x41e1a230
 // 组件：libc-2.30.so

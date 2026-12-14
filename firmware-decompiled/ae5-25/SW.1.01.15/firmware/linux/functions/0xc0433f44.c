@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 update_rq_clock_part_0 的调用。
+// 功能：激活任务：更新 rq 时钟后根据 on_rq 状态把任务入队到对应调度类，增加 nr_running，并触发抢占检查。
 // 名称：activate_task
 // 地址：0xc0433f44
 // 组件：Linux

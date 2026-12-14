@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_STRING_new、ERR_put_error 的调用。
+// 功能：实现 PKCS7_add_attrib_smimecap：设置、写入或发送数据；调用 ASN1_STRING_new、ERR_put_error、ASN1_item_i2d、PKCS7_add_signed_attribute，使用字符串 "pk7_attr.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS7_add_attrib_smimecap
 // 地址：0x1bd9a8
 // 组件：libECSDK.so

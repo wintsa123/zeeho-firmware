@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、rfc_precalc_fcs_values 的调用。
+// 功能：实现 rfc_mux_new：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、rfc_precalc_fcs_values、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_mux_new
 // 地址：0x27f614
 // 组件：libGbtsTask.so

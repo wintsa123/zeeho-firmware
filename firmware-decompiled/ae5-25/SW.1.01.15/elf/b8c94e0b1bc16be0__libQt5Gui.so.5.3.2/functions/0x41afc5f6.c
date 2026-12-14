@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::QObject 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QObject::QObject，操作全局量 DAT_41bf8ba0、PTR_LAB_41afc4ee_1_41bf1850，读写参数对象字段，返回处理结果。
 // 名称：FUN_41afc5f6
 // 地址：0x41afc5f6
 // 组件：libQt5Gui.so.5.3.2

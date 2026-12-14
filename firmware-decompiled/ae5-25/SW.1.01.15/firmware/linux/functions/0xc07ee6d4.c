@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data 的调用。
+// 功能：在网络命名空间的 /proc/net 下创建 netlink 文件。
 // 名称：netlink_net_init
 // 地址：0xc07ee6d4
 // 组件：Linux

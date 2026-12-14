@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、sscanf 的调用。
+// 功能：实现 store_layout_value：设置、写入或发送数据；调用 printk、sscanf、qmi8658_set_layout，使用字符串 "qmi8658%s "，根据条件分支处理，读写参数对象字段。
 // 名称：store_layout_value
 // 地址：0x110f0
 // 组件：qmi8658.ko

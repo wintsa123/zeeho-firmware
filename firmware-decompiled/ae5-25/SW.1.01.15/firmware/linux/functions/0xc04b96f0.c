@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：判断 inotify 新事件能否与已有事件合并：旧事件带 0x8000 标志时不合；掩码、对象指针、name_len 相同且名称一致（name_len 为 0 无需 strcmp）时返回 true，否则 false
 // 名称：inotify_merge
 // 地址：0xc04b96f0
 // 组件：Linux

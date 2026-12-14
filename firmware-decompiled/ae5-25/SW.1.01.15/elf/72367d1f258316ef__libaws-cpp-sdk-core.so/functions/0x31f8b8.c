@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对指向 std::string* 的区间调用析构函数，释放其资源
 // 名称：_Destroy<std::__cxx11::string*>
 // 地址：0x31f8b8
 // 组件：libaws-cpp-sdk-core.so

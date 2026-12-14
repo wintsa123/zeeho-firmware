@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint16、att_send_error_rsp 的调用。
+// 功能：实现 att_handle_find_info_req：解析输入并执行相应处理流程；调用 read_uint16、att_send_error_rsp、att_attr_find、att_pkt_create、write_uint8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：att_handle_find_info_req
 // 地址：0x27a448
 // 组件：libGbtsTask.so

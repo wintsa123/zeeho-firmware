@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crypto::Sha1::Sha1、Crypto::Sha1::Calculate 的调用。
+// 功能：HashingUtils::CalculateSHA1(const string&)：构造 Sha1 对象，对输入字符串计算 SHA-1 摘要并返回结果字节数组。
 // 名称：CalculateSHA1
 // 地址：0x34a59c
 // 组件：libaws-cpp-sdk-core.so

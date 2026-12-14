@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_string_id、kmem_cache_alloc 的调用。
+// 功能：向 USB 复合设备注册 eap_ean 接口：分配 USB 字符串 ID，建立 ean 字符设备和工作队列 eap_dev，初始化读写链表与等待队列，挂接功能回调并 usb_add_function。
 // 名称：ean_bind_config
 // 地址：0xc05e24c0
 // 组件：Linux

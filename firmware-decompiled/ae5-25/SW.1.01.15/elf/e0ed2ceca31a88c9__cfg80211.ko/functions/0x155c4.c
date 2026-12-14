@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、__local_bh_enable_ip 的调用。
+// 功能：实现 regulatory_hint_disconnect：清理、释放相关资源或注销对象；调用 FUN_00013854、FUN_00013d84、kfree、__local_bh_enable_ip，操作全局量 DAT_00035360、DAT_00035368，根据条件分支处理，包含循环遍历。
 // 名称：regulatory_hint_disconnect
 // 地址：0x155c4
 // 组件：cfg80211.ko

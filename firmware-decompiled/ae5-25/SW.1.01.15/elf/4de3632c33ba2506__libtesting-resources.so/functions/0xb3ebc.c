@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::test_suite_to_run_count 的调用。
+// 功能：返回计划运行的测试数量（委托给 UnitTestImpl::test_suite_to_run_count 的兼容旧接口）。
 // 名称：test_case_to_run_count
 // 地址：0xb3ebc
 // 组件：libtesting-resources.so

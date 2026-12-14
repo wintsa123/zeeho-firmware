@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、shared_ptr 的调用。
+// 功能：实现 _M_insert_unique<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>c…：设置、写入或发送数据；调用 HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo> > >、HierarchicalStateMachine::shared_ptr<HierarchicalSta…
 // 名称：_M_insert_unique<std::pair<HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::State>const,HierarchicalStateMachine::shared_ptr<HierarchicalStateMachine::SmHandler::StateInfo>>>
 // 地址：0x19c08
 // 组件：libHStateMachine.so.2.0.2

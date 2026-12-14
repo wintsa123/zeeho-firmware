@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、Ehci_Init_var 的调用。
+// 功能：实现 Test_FEATURE_EHCI：检查条件或比较数据并返回判断结果；调用 printk、Ehci_Init_var、USB_transfer、msleep、kthread_should_stop，使用字符串 "Test_FEATURE_EHCI "，包含循环遍历，读写参数对象字段。
 // 名称：Test_FEATURE_EHCI
 // 地址：0x16e62
 // 组件：ehci-hcd.ko

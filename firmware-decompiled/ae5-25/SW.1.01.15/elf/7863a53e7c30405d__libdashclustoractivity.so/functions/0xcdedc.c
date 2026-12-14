@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug::maybeSpace 的调用。
+// 功能：QDebug 输出 QList<QString>：先写左括号并调用 maybeSpace，遍历列表元素以 ", " 分隔逐个输出 QString，再写右括号，末尾恢复流状态并 maybeSpace。
 // 名称：operator<<
 // 地址：0xcdedc
 // 组件：libdashclustoractivity.so

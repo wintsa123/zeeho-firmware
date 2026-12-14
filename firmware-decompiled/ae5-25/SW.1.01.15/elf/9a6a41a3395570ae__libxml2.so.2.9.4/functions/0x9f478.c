@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDictLookup、xmlHashScan 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0008dcbc、xmlDictLookup、FUN_0008d2a4、FUN_0008caa0、FUN_00098a08，使用字符串 "xmlSchemaValidateElem"，并访问全局量 LAB_0009f6ec，按多分支选择处理路径。
 // 名称：FUN_0009f478
 // 地址：0x9f478
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer、QListData::dispose 的调用。
+// 功能：QList<QSharedPointer<OperatorWidget>> 节点销毁函数：逆序析构每个 QSharedPointer 并释放元素对象，最后 QListData::dispose。
 // 名称：FUN_00181e7a
 // 地址：0x181e7a
 // 组件：libdashclustoractivity.so

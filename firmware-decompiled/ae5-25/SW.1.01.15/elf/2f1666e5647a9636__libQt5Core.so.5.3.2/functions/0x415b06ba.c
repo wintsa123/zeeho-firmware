@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFileInfo::QFileInfo、QFileInfo::isRelative 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QFileInfo::QFileInfo、QFileInfo::isRelative、QFileInfo::~QFileInfo、QString::endsWith、FUN_414e76c0，使用字符串 ".qm"，并访问全局量 LAB_415b0876，根据条件分支处理。
 // 名称：FUN_415b06ba
 // 地址：0x415b06ba
 // 组件：libQt5Core.so.5.3.2

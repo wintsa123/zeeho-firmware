@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_from_this、shared_ptr 的调用。
+// 功能：异步获取凭证：为新请求分配 CredentialsProviderCallbackArgs，把用户 std::function 存入并按提供器的共享生命周期发起 aws_credentials_provider_get_credentials。
 // 名称：GetCredentials
 // 地址：0x3ed352
 // 组件：libaws-cpp-sdk-core.so

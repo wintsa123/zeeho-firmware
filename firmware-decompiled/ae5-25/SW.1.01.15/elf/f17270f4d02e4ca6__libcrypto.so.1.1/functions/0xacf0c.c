@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_free、BN_num_bits 的调用。
+// 功能：实现 DH_set0_pqg：设置、写入或发送数据；调用 BN_free、BN_num_bits，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：DH_set0_pqg
 // 地址：0xacf0c
 // 组件：libcrypto.so.1.1

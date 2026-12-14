@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,083 · 未确认 111 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 1,083 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spapp/lib/libcomwidgets.so.1.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · entry、SpMaskBackground、\~SpMaskBackground。以下功能依据静态注释推断。
+共享库 · entry、qRound、painterColor。以下功能依据静态注释推断。
 
-- [0x41fe6728](functions/0x41fe6728.c) 功能未能确认；可见对 QFont::QFont、\_\_aeabi\_atexit 的调用。
-- [0x41fe68c8](functions/0x41fe68c8.c) 构造 SpMaskBackground 对象。
-- [0x41fe6914](functions/0x41fe6914.c) 析构 SpMaskBackground 对象。
+- [0x41fe6728](functions/0x41fe6728.c) 库加载构造函数：构造两个全局 QFont 并注册进程退出时的析构，同时调用 QColor::invalidate 使颜色缓存失效。
+- [0x41fe6884](functions/0x41fe6884.c) Qt qRound 浮点取整：对输入 float 做四舍五入返回 int，并处理负数与 NaN 边界。
+- [0x41fe6960](functions/0x41fe6960.c) SpMaskBackground::painterColor() const：以值返回偏移 0x18 处保存的掩膜画笔颜色 QColor。
 
 ## 调用线索
 

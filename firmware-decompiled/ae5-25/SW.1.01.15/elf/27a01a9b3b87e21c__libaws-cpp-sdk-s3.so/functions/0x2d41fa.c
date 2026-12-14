@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<Aws::S3::Model::Transition*,Aws::S3::Model::Transition>：清理、释放相关资源或注销对象；调用 std::_Destroy<Aws::S3::Model::Transition*, Aws::S3::Model::Transition>、std::_Destroy<Aws::S3::Model::Transition*,Aws::S3::Model::Transition>、_Destroy<Aws::S3::Model::Trans…
 // 名称：_Destroy<Aws::S3::Model::Transition*,Aws::S3::Model::Transition>
 // 地址：0x2d41fa
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmReturnActualMode、dm_hci_exit_sniff_mode 的调用。
+// 功能：实现 CsrBtCmDmModeChangeRoleSwitchHandler：处理相关业务逻辑；调用 CsrBtCmDmReturnActualMode、dm_hci_exit_sniff_mode、dm_hci_exit_park_mode、CsrBtCmDmWriteLpSettingsForceLinkPolicyMsgSend、CsrBtCmDmLocalQueueHandler，使用字符串 "%s %d CsrBtCmServiceManagerLocalQueueHandler"，并访问全局量 …
 // 名称：CsrBtCmDmModeChangeRoleSwitchHandler
 // 地址：0x1a4ebc
 // 组件：libGbtsTask.so

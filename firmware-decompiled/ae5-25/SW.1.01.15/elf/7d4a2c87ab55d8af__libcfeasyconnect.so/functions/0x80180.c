@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qCleanupResources_res 的调用。
+// 功能：资源清理包装：调用 qCleanupResources_res 后原样返回传入参数。
 // 名称：FUN_00080180
 // 地址：0x80180
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00031ca6、FUN_0002e19c、FUN_000208cc、strlen、FUN_00020e90，使用字符串 "DPP: configurationObject JSON"，并访问全局量 LAB_0002e2de，根据条件分支处理。
 // 名称：FUN_0002e2b0
 // 地址：0x2e2b0
 // 组件：wpa_supplicant

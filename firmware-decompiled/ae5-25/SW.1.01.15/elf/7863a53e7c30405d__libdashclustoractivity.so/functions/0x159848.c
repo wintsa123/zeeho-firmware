@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WifiControl::getInstance、ConnectSignal 的调用。
+// 功能：Wi-Fi 连接页刷新：获取 WifiControl 实例并连接信号，清空 SSID 字符串与网络列表，按当前状态设置 staState 并刷新设备列表。
 // 名称：ReInit
 // 地址：0x159848
 // 组件：libdashclustoractivity.so

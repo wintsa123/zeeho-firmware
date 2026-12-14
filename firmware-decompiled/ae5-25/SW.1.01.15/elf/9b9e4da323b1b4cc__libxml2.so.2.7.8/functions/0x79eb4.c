@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_3 == 0。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00076268、FUN_00077bd4、FUN_00078954、FUN_00079a40、FUN_000761c8，使用字符串 "Skipping pointless attribute use prohibition …"，并访问全局量 LAB_0007a046，根据条件分支处理。
 // 名称：FUN_00079eb4
 // 地址：0x79eb4
 // 组件：libxml2.so.2.7.8

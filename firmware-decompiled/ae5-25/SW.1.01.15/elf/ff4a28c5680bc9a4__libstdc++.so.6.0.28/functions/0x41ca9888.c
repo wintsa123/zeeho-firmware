@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __is_ios_failure_handler：检查条件或比较数据并返回判断结果；调用 std::__is_ios_failure_handler，返回处理结果。
 // 名称：__is_ios_failure_handler
 // 地址：0x41ca9888
 // 组件：libstdc++.so.6.0.28

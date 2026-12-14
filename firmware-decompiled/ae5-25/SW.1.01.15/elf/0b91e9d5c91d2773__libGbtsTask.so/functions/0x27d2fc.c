@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_uint16、CsrPmemAlloc 的调用。
+// 功能：实现 att_handle_read_common_rsp：解析输入并执行相应处理流程；调用 read_uint16、CsrPmemAlloc、memcpy、CsrPmemFree、att_read_cfm，操作全局量 LAB_0027d334，按多分支选择处理路径，读写参数对象字段。
 // 名称：att_handle_read_common_rsp
 // 地址：0x27d2fc
 // 组件：libGbtsTask.so

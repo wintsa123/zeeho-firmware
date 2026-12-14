@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dmem_put 的调用。
+// 功能：使 dmem 池中匹配键的条目失效：在哈希桶/红黑树中遍历，用比较回调找到对应条目后 dmem_put 摘除，未找到返回 -ENOENT
 // 名称：dmem_invalidate_entry
 // 地址：0xc048fdfc
 // 组件：Linux

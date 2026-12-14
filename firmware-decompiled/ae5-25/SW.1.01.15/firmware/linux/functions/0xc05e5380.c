@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的附加路径（input_attach_handler），调用 __bitmap_subset。
+// 功能：尝试把 input handler 挂到设备：检查 id_table 与设备能力位图后分配 handle、注册并调用 handler->connect。
 // 名称：input_attach_handler
 // 地址：0xc05e5380
 // 组件：Linux

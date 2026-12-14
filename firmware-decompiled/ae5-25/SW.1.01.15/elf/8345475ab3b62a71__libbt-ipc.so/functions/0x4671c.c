@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、bw_debug 的调用。
+// 功能：断开 A2DP 音频链路：关闭 FIFO 通道、回调 HAL 停止音频并重置解码帧计数。
 // 名称：a2dp_sink_audio_disconnect
 // 地址：0x4671c
 // 组件：libbt-ipc.so

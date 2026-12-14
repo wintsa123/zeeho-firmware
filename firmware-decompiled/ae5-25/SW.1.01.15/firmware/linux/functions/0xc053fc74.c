@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_shash_update、crc_t10dif_update_part_0 的调用。
+// 功能：计算或延续 T10 DIF 校验和：优先调用 crypto_shash_update（desc 存在时）更新哈希，否则回退到表驱动 CRC-T10DIF 软件更新，返回 16 位结果或错误码。
 // 名称：crc_t10dif_update
 // 地址：0xc053fc74
 // 组件：Linux

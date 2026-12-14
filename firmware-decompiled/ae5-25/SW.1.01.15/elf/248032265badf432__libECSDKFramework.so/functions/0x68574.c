@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKToolKitImpl::forwardToPhone，构造转发到手机事件并投递。
 // 名称：forwardToPhone
 // 地址：0x68574
 // 组件：libECSDKFramework.so

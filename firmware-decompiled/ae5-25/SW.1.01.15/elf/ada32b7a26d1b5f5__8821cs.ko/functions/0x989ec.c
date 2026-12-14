@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_pm_set_lps 的调用。
+// 功能：实现 linked_info_dump：输出日志或调试信息；调用 printk、rtw_pm_set_lps，使用字符串 "enable"，根据条件分支处理，读写参数对象字段。
 // 名称：linked_info_dump
 // 地址：0x989ec
 // 组件：8821cs.ko

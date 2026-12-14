@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_next 的调用。
+// 功能：扩展版 scatterwalk 步进：按给定字节数跨越 scatterlist 项，更新当前 sg 指针与偏移，走到末尾时保留剩余偏移。
 // 名称：scatterwalk_advance_ex
 // 地址：0xc05f4728
 // 组件：Linux

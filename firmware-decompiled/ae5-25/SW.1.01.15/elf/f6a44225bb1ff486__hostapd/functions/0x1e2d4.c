@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、fclose 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、fopen、FUN_000337a0、FUN_00026548、fclose，使用字符串 "Could not open configuration file \'%s\' for …"，并访问全局量 PTR_s_nl80211_000a18d0，根据条件分支处理。
 // 名称：FUN_0001e2d4
 // 地址：0x1e2d4
 // 组件：hostapd

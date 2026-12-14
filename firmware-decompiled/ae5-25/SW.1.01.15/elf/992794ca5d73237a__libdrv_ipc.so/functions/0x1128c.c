@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipc_mmap、usleep 的调用。
+// 功能：实现 IPC_MBFunctionCall：处理相关业务逻辑；调用 ipc_mmap、usleep、puts，使用字符串 "write IPC HW timeout!"，并访问全局量 DAT_000220a8，根据条件分支处理。
 // 名称：IPC_MBFunctionCall
 // 地址：0x1128c
 // 组件：libdrv_ipc.so

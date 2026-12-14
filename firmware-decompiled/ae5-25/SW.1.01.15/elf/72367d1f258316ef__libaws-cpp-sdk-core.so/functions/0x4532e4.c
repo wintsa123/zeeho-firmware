@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_logger_get 的调用。
+// 功能：分配通道槽位对象，初始化相邻槽位、处理程序与窗口字段
 // 名称：aws_channel_slot_new
 // 地址：0x4532e4
 // 组件：libaws-cpp-sdk-core.so

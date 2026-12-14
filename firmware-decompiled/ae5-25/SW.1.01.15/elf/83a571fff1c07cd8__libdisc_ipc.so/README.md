@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 224 · 未确认 206 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 224 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libdisc_ipc.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · DI\_IF\_Initialize、DI\_IF\_Open、DI\_IF\_TrayOut。以下功能依据静态注释推断。
 
-- [0x135c4](functions/0x135c4.c) 直接返回，伪代码中未见其他操作。
-- [0x135f0](functions/0x135f0.c) 直接返回，伪代码中未见其他操作。
-- [0x13664](functions/0x13664.c) 直接返回，伪代码中未见其他操作。
+- [0x13668](functions/0x13668.c) 实现 DI\_IF\_Initialize：初始化、分配或创建对象并建立所需关联；调用 IPC\_FunctionCall，根据条件分支处理，返回处理结果。
+- [0x13690](functions/0x13690.c) 实现 DI\_IF\_Open：初始化、分配或创建对象并建立所需关联；调用 IPC\_FunctionCall，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x136d0](functions/0x136d0.c) 实现 DI\_IF\_TrayOut：处理相关业务逻辑；调用 IPC\_FunctionCall，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

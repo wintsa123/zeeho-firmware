@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_malloc0_n、g_strdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_malloc0_n、g_strdup，返回处理结果。
 // 名称：FUN_0000b398
 // 地址：0xb398
 // 组件：glib-genmarshal

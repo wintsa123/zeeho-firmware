@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、igrab 的调用。
+// 功能：按 i_pos 查找 FAT dentry：igrab 对应 inode 并返回其首个别名 dentry。
 // 名称：fat_dget
 // 地址：0xc04dbfb8
 // 组件：Linux

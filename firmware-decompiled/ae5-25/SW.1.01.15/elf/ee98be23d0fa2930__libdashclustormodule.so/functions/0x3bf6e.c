@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createData、copy 的调用。
+// 功能：QMap<QString,AdapterPressure> 写时复制 detach：共享计数>=2时创建新 QMapData，递归复制根节点，递减旧数据引用计数（归零则 destroy），替换数据指针并 recalcMostLeftNode。
 // 名称：detach
 // 地址：0x3bf6e
 // 组件：libdashclustormodule.so

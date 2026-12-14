@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bn_sub_words 的调用。
+// 功能：实现 bn_sub_part_words：处理相关业务逻辑；调用 bn_sub_words，操作全局量 LAB_001c20ba，根据条件分支处理，包含循环遍历。
 // 名称：bn_sub_part_words
 // 地址：0x1c1ffc
 // 组件：libECSDK.so

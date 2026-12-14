@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：查询 SCO 语音链路的采样率写入 param_2。
 // 名称：BTPhoneIMPL_getScoSamplingRate
 // 地址：0x3eed8
 // 组件：libbluetoothmodule.so

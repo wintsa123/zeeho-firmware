@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_415ca7e0。
+// 功能：实现 suffixForFileName：处理相关业务逻辑；调用 QMimeDatabase::suffixForFileName、FUN_414de02c、FUN_415ca7e0、FUN_414dac86、FUN_415ca284，返回处理结果。
 // 名称：suffixForFileName
 // 地址：0x415ca8b8
 // 组件：libQt5Core.so.5.3.2

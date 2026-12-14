@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_addr_get_prefixlen、rtnl_route_guess_scope 的调用。
+// 功能：实现 rtnl_route_build_msg：处理相关业务逻辑；调用 nl_addr_get_prefixlen、rtnl_route_guess_scope、rtnl_route_get_nnexthops、rtnl_route_nexthop_n、nlmsg_append，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtnl_route_build_msg
 // 地址：0x4a1bc
 // 组件：libnl-route-3.so.200.26.0

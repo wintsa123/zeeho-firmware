@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value、unique_lock 的调用。
+// 功能：实现 refreshIdentities：处理相关业务逻辑；调用 Aws::S3::DefaultAsyncS3ExpressIdentityProvider::refreshIdentities、Value、unique_lock、FUN_0028b286、Filter，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：refreshIdentities
 // 地址：0x1ca042
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bpf_event_output 的调用。
+// 功能：处理 bpf_skb_event_output 助手调用：先校验 flags 高位与 skb 数据长度上限，再以 BPF_FUNC 标识 0xc0637731 调用 bpf_event_output 把 skb 数据输出到 perf event 数组。
 // 名称：bpf_skb_event_output
 // 地址：0xc0638bb8
 // 组件：Linux

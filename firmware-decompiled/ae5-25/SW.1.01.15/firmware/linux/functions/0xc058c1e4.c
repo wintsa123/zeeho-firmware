@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的分配路径（dma_alloc_from_coherent），调用 bitmap_find_free_region、__memzero。
+// 功能：从设备声明的 DMA 一致内存位图分配页：找到空闲区记录 CPU/DMA 地址并清零，返回分配属性标志。
 // 名称：dma_alloc_from_coherent
 // 地址：0xc058c1e4
 // 组件：Linux

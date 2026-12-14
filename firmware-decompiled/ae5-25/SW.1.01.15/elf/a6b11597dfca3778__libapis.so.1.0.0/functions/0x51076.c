@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、QByteArray 的调用。
+// 功能：QString 转 std::string：先调 toUtf8_helper 得到 QByteArray，再由其字节内容构造 std::__cxx11::string 并释放 QByteArray。
 // 名称：toStdString[abi:cxx11]
 // 地址：0x51076
 // 组件：libapis.so.1.0.0

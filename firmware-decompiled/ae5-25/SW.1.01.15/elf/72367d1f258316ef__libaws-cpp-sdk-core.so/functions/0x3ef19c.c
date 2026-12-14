@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：批量销毁凭证提供器指针向量区间：对 [first,last) 的每个 aws_credentials_provider* 调用 StlAllocator<ptr> 的 destroy（仅空操作推进）。
 // 名称：_Destroy<aws_credentials_provider**,Aws::Crt::StlAllocator<aws_credentials_provider*>>
 // 地址：0x3ef19c
 // 组件：libaws-cpp-sdk-core.so

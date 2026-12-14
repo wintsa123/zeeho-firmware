@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 [first,last) 区间内平凡析构的 TestInfo* 元素执行空操作。
 // 名称：_Destroy<testing::TestInfo**>
 // 地址：0xcbe54
 // 组件：libtesting-resources.so

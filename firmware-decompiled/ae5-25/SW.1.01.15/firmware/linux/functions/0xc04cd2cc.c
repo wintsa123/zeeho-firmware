@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kernfs_new_node、kernfs_get 的调用。
+// 功能：以父节点创建新 kernfs_node：调用 __kernfs_new_node(root, name, mode, type) 分配节点；成功后 kernfs_get(parent) 增加父引用，并把新节点的 parent 指针指向 param_1；返回新节点或 NULL。
 // 名称：kernfs_new_node
 // 地址：0xc04cd2cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_erase 的调用。
+// 功能：析构 vtable 0x2a7ec 对应的映射对象：重设虚表并调用 0x15da4(_M_erase) 释放 +4 起红黑树中以 +0xc 为根的节点。
 // 名称：FUN_00015dcc
 // 地址：0x15dcc
 // 组件：ec_manager_service

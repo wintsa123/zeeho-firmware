@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_default_n_a<std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::stri…：处理相关业务逻辑；调用 __gnu_cxx::__normal_iterator<char const*, std::__cxx11::string >, int> >、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>>、_…
 // 名称：__uninitialized_default_n_a<std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>*,unsigned_int,std::pair<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,int>>
 // 地址：0x233ca4
 // 组件：libalibabacloud-oss-cpp-sdk.so

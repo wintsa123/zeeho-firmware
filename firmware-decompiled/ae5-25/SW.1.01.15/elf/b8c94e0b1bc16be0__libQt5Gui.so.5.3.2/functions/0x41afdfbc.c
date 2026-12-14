@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPixmap::QPixmap 的调用。
+// 功能：实现 currentPixmap：处理相关业务逻辑；调用 QMovie::currentPixmap、QPixmap::QPixmap，返回处理结果。
 // 名称：currentPixmap
 // 地址：0x41afdfbc
 // 组件：libQt5Gui.so.5.3.2

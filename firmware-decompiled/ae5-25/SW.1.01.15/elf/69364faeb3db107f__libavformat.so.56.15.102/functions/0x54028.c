@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_skip、avio_rb32 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_skip、avio_rb32、avformat_new_stream、av_d2q、FUN_0009f228，操作全局量 DAT_000c3408，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00054028
 // 地址：0x54028
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_storelong 的调用。
+// 功能：epoll socket 事件回调：保存上下文并返回 socket 事件循环字段
 // 名称：FUN_004667f4
 // 地址：0x4667f4
 // 组件：libaws-cpp-sdk-core.so

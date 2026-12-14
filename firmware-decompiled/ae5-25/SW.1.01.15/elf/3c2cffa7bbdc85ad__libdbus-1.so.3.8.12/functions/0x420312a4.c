@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getsockname、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_42030fa0、memset、getsockname、__errno_location，根据条件分支处理，返回处理结果。
 // 名称：FUN_420312a4
 // 地址：0x420312a4
 // 组件：libdbus-1.so.3.8.12

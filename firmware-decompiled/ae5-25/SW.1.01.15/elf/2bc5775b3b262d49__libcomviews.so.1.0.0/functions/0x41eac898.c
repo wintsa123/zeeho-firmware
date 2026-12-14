@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、IconGrid::itemSelect 的调用。
+// 功能：Qt 信号槽分发器（IconGrid）：按槽索引把信号转发到 IconGrid::itemSelect 或 itemClickSlot。
 // 名称：FUN_41eac898
 // 地址：0x41eac898
 // 组件：libcomviews.so.1.0.0

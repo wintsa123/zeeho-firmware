@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flags 的调用。
+// 功能：实现 write：设置、写入或发送数据；调用 QStandardItem::write、FUN_41bba6ae、flags，包含循环遍历，返回处理结果。
 // 名称：write
 // 地址：0x41bbab10
 // 组件：libQt5Gui.so.5.3.2

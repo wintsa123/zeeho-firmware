@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：实现 xmitframe_hiq_filter：处理相关业务逻辑；调用 warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8821cs/core/rtw_xmit.c"，根据条件分支处理，读写参数对象字段。
 // 名称：xmitframe_hiq_filter
 // 地址：0x58cf4
 // 组件：8821cs.ko

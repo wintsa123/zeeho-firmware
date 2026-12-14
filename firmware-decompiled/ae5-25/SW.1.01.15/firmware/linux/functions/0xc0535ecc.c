@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：内核 vsnprintf 实现：解析格式、限制缓冲区长度、生成输出并返回应写长度
 // 名称：vsnprintf
 // 地址：0xc0535ecc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、get_zeroed_page 的调用。
+// 功能：实现 debug_output：输出日志或调试信息；调用 mutex_lock、get_zeroed_page、mutex_unlock、simple_read_from_buffer，操作全局量 LAB_00010c76，根据条件分支处理，读写参数对象字段。
 // 名称：debug_output
 // 地址：0x10c48
 // 组件：ohci-hcd.ko

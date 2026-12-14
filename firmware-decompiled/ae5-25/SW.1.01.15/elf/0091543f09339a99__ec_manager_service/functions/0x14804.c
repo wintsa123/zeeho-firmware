@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kill、waitpid 的调用。
+// 功能：终止子服务进程：pid 为正时先发 SIGTERM 并最多轮询 251 次 waitpid(WNOHANG)，超时改发 SIGKILL 并阻塞回收，最后把 pid 清零。
 // 名称：FUN_00014804
 // 地址：0x14804
 // 组件：ec_manager_service

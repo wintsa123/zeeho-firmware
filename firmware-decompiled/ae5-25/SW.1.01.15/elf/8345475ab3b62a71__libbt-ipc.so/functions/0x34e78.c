@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：设置已配对设备信息的接口占位实现，仅打印日志并返回 0。
 // 名称：BTSrv_setBondedDevice
 // 地址：0x34e78
 // 组件：libbt-ipc.so

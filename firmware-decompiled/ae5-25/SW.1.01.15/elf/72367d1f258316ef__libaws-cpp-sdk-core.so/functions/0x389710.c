@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PushArr、vsnprintf 的调用。
+// 功能：使用可变参数格式化字符串并调用 Write 输出到打印缓冲区。
 // 名称：Print
 // 地址：0x389710
 // 组件：libaws-cpp-sdk-core.so

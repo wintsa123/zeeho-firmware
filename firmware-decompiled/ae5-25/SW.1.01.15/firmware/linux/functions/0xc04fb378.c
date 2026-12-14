@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable 的调用。
+// 功能：检查对 IPC 对象的权限：按 kern_ipc_perm.mode 的 owner/group/other 位比较 uid/gid，并允许用户命名空间内具有能力者（ns_capable）绕过。
 // 名称：ipcperms
 // 地址：0xc04fb378
 // 组件：Linux

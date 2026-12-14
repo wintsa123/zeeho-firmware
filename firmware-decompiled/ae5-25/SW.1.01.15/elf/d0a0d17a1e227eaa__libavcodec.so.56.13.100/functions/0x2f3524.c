@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、FUN_002f345c、FUN_003e7f94、NAN、pow，使用字符串 "bits<0.9 "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_002f3524
 // 地址：0x2f3524
 // 组件：libavcodec.so.56.13.100

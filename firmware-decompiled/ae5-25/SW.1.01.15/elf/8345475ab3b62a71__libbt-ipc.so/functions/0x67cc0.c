@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hfp_get_connections、linked_list_iterator_init 的调用。
+// 功能：处理 CSR DSP 管理器状态事件：按 HFP 连接句柄查找上下文，状态 0 上报 DSP ON（含状态参数），状态 1 清除 SCO 句柄并上报 DSP OFF。
 // 名称：FUN_00067cc0
 // 地址：0x67cc0
 // 组件：libbt-ipc.so

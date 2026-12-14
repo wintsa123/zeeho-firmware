@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lh_new、OBJ_dup 的调用。
+// 功能：实现 OBJ_add_object：设置、写入或发送数据；调用 lh_new、OBJ_dup、CRYPTO_malloc、lh_insert、CRYPTO_free，使用字符串 "obj_dat.c"，并访问全局量 DAT_00372764，根据条件分支处理。
 // 名称：OBJ_add_object
 // 地址：0x1bffc8
 // 组件：libECSDK.so

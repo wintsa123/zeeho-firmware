@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、fl6_sock_lookup 的调用。
+// 功能：RAWv6 发送主流程：解析地址与控制消息、查路由、按选项构造 ICMPv6/扩展头并发送或攒包，设置 hoplimit 与源地址。
 // 名称：rawv6_sendmsg
 // 地址：0xc06aee9c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 can_nice、set_user_nice 的调用。
+// 功能：调整调用线程的 nice 值：若允许则直接设置请求值，否则退化为 20-静态优先级并记录警告，必要时置 stop_on_user_error。
 // 名称：binder_set_nice
 // 地址：0xc060eac4
 // 组件：Linux

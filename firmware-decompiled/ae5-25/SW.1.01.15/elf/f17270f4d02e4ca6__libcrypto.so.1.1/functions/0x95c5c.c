@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、BN_set_word 的调用。
+// 功能：实现 BN_rshift：处理相关业务逻辑；调用 ERR_put_error、BN_set_word、BN_num_bits、FUN_00090cb4，使用字符串 "crypto/bn/bn_shift.c"，并访问全局量 LAB_00095d7e，根据条件分支处理。
 // 名称：BN_rshift
 // 地址：0x95c5c
 // 组件：libcrypto.so.1.1

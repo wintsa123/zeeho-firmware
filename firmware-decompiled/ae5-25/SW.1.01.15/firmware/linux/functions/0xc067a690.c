@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、warn_slowpath_null 的调用。
+// 功能：实现 accept：调用协议 accept 获取新连接套接字并初始化，加入等待队列、继承文件描述符/套接字标志，设置新 sk 的阻塞/异步字段，返回 0 或错误码。
 // 名称：inet_accept
 // 地址：0xc067a690
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_handle、dm_acl_find_physical_transport_by_flags 的调用。
+// 功能：实现 dm_sm_hci_refresh_encryption_key_complete：处理相关业务逻辑；调用 dm_acl_find_by_handle、dm_acl_find_physical_transport_by_flags、DM_SendTBDADDR_PhysicalTransport_CommandComplete、ap_is_log_enable、get_log_level，使用字符串 "dm_sm_hci_encryption_key_refresh_complete acl…"，并访问…
 // 名称：dm_sm_hci_refresh_encryption_key_complete
 // 地址：0x2657e4
 // 组件：libGbtsTask.so

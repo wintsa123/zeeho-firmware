@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、PrintHandlingOptionalStaticInitializers 的调用。
+// 功能：实现 GenerateMergeFromCodedStream：复制、移动或整理数据；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateMergeFromCodedStream、google::protobuf::io::Printer::Print、$classname$::MergePartialFromCodedStream、std::__cxx11::string::_M_construct<char_const*>、Print…
 // 名称：GenerateMergeFromCodedStream
 // 地址：0x4af54
 // 组件：libprotoc.so.8.0.0

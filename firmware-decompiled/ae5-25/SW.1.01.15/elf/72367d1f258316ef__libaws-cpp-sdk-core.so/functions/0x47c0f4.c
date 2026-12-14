@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RSA_get0_key、__tls_get_addr 的调用。
+// 功能：校验 RSA 模数位数是否满足最小安全要求
 // 名称：FUN_0047c0f4
 // 地址：0x47c0f4
 // 组件：libaws-cpp-sdk-core.so

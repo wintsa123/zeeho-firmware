@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lower_bound 的调用。
+// 功能：在 std::map<std::string,std::string> 中查找第一个键不小于给定 key 的节点，返回 const_iterator
 // 名称：lower_bound
 // 地址：0x3157d4
 // 组件：libaws-cpp-sdk-core.so

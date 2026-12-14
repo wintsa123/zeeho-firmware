@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSServiceRefSockFD、DNSServiceProcessResult 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 puts、DNSServiceRefSockFD、DNSServiceProcessResult、DNSServiceRefDeallocate、DNSServiceGetProperty，使用字符串 "Running basic API input range tests with all …"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00014ed8
 // 地址：0x14ed8
 // 组件：dns-sd

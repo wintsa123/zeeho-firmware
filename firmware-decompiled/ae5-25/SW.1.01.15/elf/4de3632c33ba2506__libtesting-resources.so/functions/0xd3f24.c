@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 uninitialized_copy，把 vector<EditType> 的 const_iterator 区间拷贝到未初始化 EditType 数组并返回尾指针。
 // 名称：__uninitialized_copy_a<__gnu_cxx::__normal_iterator<testing::internal::edit_distance::EditType_const*,std::vector<testing::internal::edit_distance::EditType,std::allocator<testing::internal::edit_distance::EditType>>>,testing::internal::edit_distance::EditType*,testing::internal::edit_distance::EditType>
 // 地址：0xd3f24
 // 组件：libtesting-resources.so

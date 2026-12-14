@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d31168、FUN_ram_02d34952、FUN_ram_02d386d2，使用字符串 "assertion failed: encode_LBRR == 0 || typeOff…"，并访问全局量 LAB_ram_02d37dd4，根据条件分支处理。
 // 名称：FUN_ram_02d37d6c
 // 地址：0x2d37d6c
 // 组件：eCos

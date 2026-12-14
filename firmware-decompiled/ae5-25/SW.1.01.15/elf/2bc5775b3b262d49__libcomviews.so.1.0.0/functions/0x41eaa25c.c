@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRspec_lengthIndicator、QRinput_estimateBitsMode8 的调用。
+// 功能：把连续的 8 位/混合段切分并追加为 8 位编码块，期间比较数字/字母切换收益，返回消耗字节数。
 // 名称：FUN_41eaa25c
 // 地址：0x41eaa25c
 // 组件：libcomviews.so.1.0.0

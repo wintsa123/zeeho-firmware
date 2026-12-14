@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type 的调用。
+// 功能：读取指定 BD_ADDR 连接的 piconet 时钟：记录角色/参数位并置位连接待处理位 0x20，由状态机发送读时钟命令。
 // 名称：lib_gap_read_piconet_clock
 // 地址：0x59610
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_read_4byte、printk 的调用。
+// 功能：实现 _dpk_ampmcurce_8821c：处理相关业务逻辑；调用 odm_read_4byte、printk、odm_write_4byte，使用字符串 "%s%sRTW: [RF] [DPK] 0x1bcc = 0x%x, 0x1bb8 =0x…"，根据条件分支处理，包含循环遍历。
 // 名称：_dpk_ampmcurce_8821c
 // 地址：0xff424
 // 组件：8821cs.ko

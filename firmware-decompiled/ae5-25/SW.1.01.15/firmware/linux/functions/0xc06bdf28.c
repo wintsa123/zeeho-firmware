@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：SIT隧道查找：按remote/local地址和链路设备在net->tunnels哈希表比较匹配隧道。
 // 名称：ipip6_tunnel_lookup.constprop.0
 // 地址：0xc06bdf28
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 h5_start_hw_init_ready_timer、skb_alloc_and_init 的调用。
+// 功能：实现 hci_h5_send_sync_cmd：设置、写入或发送数据；调用 FUN_0001c3a0、h5_start_hw_init_ready_timer、skb_alloc_and_init、bw_debug、h5_enqueue，使用字符串 "hci_h5_send_sync_cmd buf is not null"，并访问全局量 DAT_00048e20，根据条件分支处理。
 // 名称：hci_h5_send_sync_cmd
 // 地址：0x1f138
 // 组件：librtkvnd.so

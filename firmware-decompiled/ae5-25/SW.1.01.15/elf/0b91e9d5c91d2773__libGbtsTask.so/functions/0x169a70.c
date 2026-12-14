@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0x770 处的操作。
+// 功能：实现 CsrBtAvIsCleanUpFinished：清理、释放相关资源或注销对象；调用 __stack_chk_fail，操作全局量 LAB_00169aa4，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtAvIsCleanUpFinished
 // 地址：0x169a70
 // 组件：libGbtsTask.so

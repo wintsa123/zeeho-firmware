@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::FieldDescriptor::DebugString_abi_cxx11_、std::__cxx11::string::find 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 google::protobuf::FieldDescriptor::DebugString_abi_cxx11_、std::__cxx11::string::find、std::__cxx11::string::_M_construct<char_const*>、google::protobuf::io::Printer::Print、operator_delete，使用字符串 "// $def$ "，根据条件分支处理。
 // 名称：FUN_0005ba64
 // 地址：0x5ba64
 // 组件：libprotoc.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、DeviceListItemData::DeviceListItemData 的调用。
+// 功能：追加 Wi-Fi “删除设备”项：构造 DeviceListItemData 并设类型 6，追加到模型。
 // 名称：AddDeleteDeviceItem
 // 地址：0x159e0c
 // 组件：libdashclustoractivity.so

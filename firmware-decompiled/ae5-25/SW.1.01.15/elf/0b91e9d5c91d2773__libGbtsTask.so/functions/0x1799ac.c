@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmRfcModeChangeReq_struct、CsrBtCmPutMessageDownstream 的调用。
+// 功能：实现 CsrBtHfLpTimeoutHandler：执行同步、等待或加解锁操作；调用 CsrBtCmRfcModeChangeReq_struct、CsrBtCmPutMessageDownstream、CsrSchedTimerSet、__stack_chk_fail，操作全局量 DAT_002dc6c0，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHfLpTimeoutHandler
 // 地址：0x1799ac
 // 组件：libGbtsTask.so

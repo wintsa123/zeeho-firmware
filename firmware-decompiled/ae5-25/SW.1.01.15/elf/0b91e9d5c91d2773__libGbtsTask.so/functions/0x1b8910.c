@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmPropgateEvent、send_hci_le_set_data_length 的调用。
+// 功能：实现 CsrBtCmLeAclConnHandleIndHandler：解析输入并执行相应处理流程；调用 CsrBtCmPropgateEvent、send_hci_le_set_data_length、CsrPmemAlloc、tbdaddr_eq、CsrPmemFree，操作全局量 LAB_001b8a04，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmLeAclConnHandleIndHandler
 // 地址：0x1b8910
 // 组件：libGbtsTask.so

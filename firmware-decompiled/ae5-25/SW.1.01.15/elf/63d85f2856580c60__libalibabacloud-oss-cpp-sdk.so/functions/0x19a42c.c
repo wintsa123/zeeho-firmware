@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<AlibabaCloud::OSS::InventoryConfiguration*>：清理、释放相关资源或注销对象；调用 std::_Destroy<AlibabaCloud::OSS::InventoryConfiguration*>、_Destroy_aux<false>::__destroy<AlibabaCloud::OSS::InventoryConfiguration*>，返回处理结果。
 // 名称：_Destroy<AlibabaCloud::OSS::InventoryConfiguration*>
 // 地址：0x19a42c
 // 组件：libalibabacloud-oss-cpp-sdk.so

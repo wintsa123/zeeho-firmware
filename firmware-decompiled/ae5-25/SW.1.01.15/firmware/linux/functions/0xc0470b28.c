@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree 的调用。
+// 功能：释放 shmem 超级块信息：kfree sb_info 并清空 s_fs_info。
 // 名称：shmem_put_super
 // 地址：0xc0470b28
 // 组件：Linux

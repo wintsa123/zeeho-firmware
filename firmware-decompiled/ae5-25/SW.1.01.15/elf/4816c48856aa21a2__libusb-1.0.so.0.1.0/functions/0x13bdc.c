@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：实现 libusb_claim_interface：处理相关业务逻辑；调用 FUN_00013230、pthread_mutex_lock、FUN_0001825c、pthread_mutex_unlock，使用字符串 "libusb_claim_interface"，根据条件分支处理，读写参数对象字段。
 // 名称：libusb_claim_interface
 // 地址：0x13bdc
 // 组件：libusb-1.0.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_mutex_enter、sqlite3_prepare_v2 的调用。
+// 功能：实现 sqlite3_exec：处理相关业务逻辑；调用 FUN_00034864、FUN_00031f9c、sqlite3_mutex_enter、FUN_000277f0、sqlite3_prepare_v2，操作全局量 DAT_00082190、LAB_0005fd9c，根据条件分支处理，包含循环遍历。
 // 名称：sqlite3_exec
 // 地址：0x5fcc4
 // 组件：libsqlite3.so.0.8.6

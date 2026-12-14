@@ -9,7 +9,7 @@
     "external": 40,
     "entries": 137,
     "functions": 97,
-    "unconfirmed": 3,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -460,9 +460,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12798.c",
-      "sha256": "5e0d44855a122f76855dca5469969626a8b719d10cc91ed9925acdf2c7233fac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "33f409f168e2ea2084303246fed963e94a6602dcf2c33025bb44b91e91faa20d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __aeabi_atexit、pthread_mutex_init；操作全局量 DAT_00024114、DAT_000240ec"
     },
     {
       "address": "0x12848",
@@ -694,9 +695,10 @@
       "mode": "Thumb",
       "qualified_name": "volume::VolumeManagerDeathNotifier::binderDied",
       "relative_path": "functions/0x12a60.c",
-      "sha256": "effbd4a3a1c1c82f230331cbc8358dade76547f91cda7d89bc34962ae203f621",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc5fd7381e60054b1823ef40f076893dc396c7a11a839b7b04a3034a86d08870",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 volume::VolumeManagerDeathNotifier::binderDied、__android_log_print、exit；使用字符串 \"VolumeManager\"；返回处理结果"
     },
     {
       "address": "0x12a80",
@@ -834,9 +836,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x12c58.c",
-      "sha256": "eb26ef049f5f6fb12a3e27cab0cefc3908afba9365b7a1aadff6ec51003f9e0b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3edd3d9f9bd7c3f93fb367f0ca6cc77492dfeafc83a07c4e07beb6cd6a6c7ab3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 pthread_mutex_lock、android::defaultServiceManager、android::String16::String16、android::RefBase::incStrong、android::RefBase::decStrong；使用字符串 \"VolumeManager\"；并访问全局量 DAT_000240f4"
     },
     {
       "address": "0x12ee4",

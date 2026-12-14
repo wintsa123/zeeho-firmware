@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d7b11c、FUN_ram_02d1adfc。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_ram_02d7b11c、FUN_ram_02d1adfc、FUN_ram_02d7b1c0、FUN_ram_02e650d0，使用字符串 "[CDG]Get data error! "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d7b44c
 // 地址：0x2d7b44c
 // 组件：eCos

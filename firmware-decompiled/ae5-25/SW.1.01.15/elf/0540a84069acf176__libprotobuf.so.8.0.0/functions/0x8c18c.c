@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Printer::Printer、Printer::Print 的调用。
+// 功能：实现 Print：输出日志或调试信息；调用 google::protobuf::TextFormat::Print、Printer::Printer、Printer::Print、Printer::~Printer，返回处理结果。
 // 名称：Print
 // 地址：0x8c18c
 // 组件：libprotobuf.so.8.0.0

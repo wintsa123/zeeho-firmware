@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 rwsem：设置 count、owner、wait_lock 与 wait_list，初始化等待队列和调试/OSQ 字段。
 // 名称：__init_rwsem
 // 地址：0xc043b61c
 // 组件：Linux

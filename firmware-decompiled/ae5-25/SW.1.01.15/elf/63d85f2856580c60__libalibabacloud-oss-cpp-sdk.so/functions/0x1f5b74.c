@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LiveChannelRequest::validate 的调用。
+// 功能：实现 validate：检查条件或比较数据并返回判断结果；调用 AlibabaCloud::OSS::GetVodPlaylistRequest::validate、LiveChannelRequest::validate，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：validate
 // 地址：0x1f5b74
 // 组件：libalibabacloud-oss-cpp-sdk.so

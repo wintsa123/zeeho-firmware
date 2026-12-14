@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：出站消息写完成回调：写入成功时用 aws_channel_schedule_task_now 重新调度连接发送任务；失败时记录错误并调用 FUN_00429e5c 关闭连接
 // 名称：FUN_0042b428
 // 地址：0x42b428
 // 组件：libaws-cpp-sdk-core.so

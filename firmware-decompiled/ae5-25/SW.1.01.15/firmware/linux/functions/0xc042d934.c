@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、warn_slowpath_null 的调用。
+// 功能：冻结工作队列：持锁置位 freezing 标志并遍历所有 pwq 调用 pwq_adjust_max_active，把新工作的排队限制在冻结。
 // 名称：freeze_workqueues_begin
 // 地址：0xc042d934
 // 组件：Linux

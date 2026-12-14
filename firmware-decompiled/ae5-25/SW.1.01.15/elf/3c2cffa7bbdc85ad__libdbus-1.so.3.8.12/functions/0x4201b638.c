@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_connection_unref 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_420197b4、FUN_42029ff0、FUN_42019408、FUN_4201a944、dbus_connection_unref，读写参数对象字段。
 // 名称：FUN_4201b638
 // 地址：0x4201b638
 // 组件：libdbus-1.so.3.8.12

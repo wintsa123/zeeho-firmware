@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、printk 的调用。
+// 功能：SPI NAND 硬件配置 sysfs 写入：解析 rts/rio/wio/clkdiv/adjust/psu_enable 参数并更新驱动配置；psu_enable 变化时调用 sp_power_cfg 切换供电。
 // 名称：hwcfg_set
 // 地址：0xc05b32d4
 // 组件：Linux

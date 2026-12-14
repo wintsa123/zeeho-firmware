@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、sysfs_add_file_mode_ns 的调用。
+// 功能：创建 sysfs 普通属性文件：对 kobject、attr 及 kobj->sd 做非空断言（失败走 software_udf 死路径），然后调用 sysfs_add_file_mode_ns(kobj, attr, 0, attr->mode, ns) 添加文件；返回值被忽略。
 // 名称：sysfs_create_file_ns
 // 地址：0xc04ce9b0
 // 组件：Linux

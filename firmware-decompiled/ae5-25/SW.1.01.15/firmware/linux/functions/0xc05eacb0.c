@@ -1,4 +1,4 @@
-// 功能：功能未能确认；实时时钟的读取路径（rtc_dev_read），调用 add_wait_queue、remove_wait_queue、__put_user_4。
+// 功能：读取 RTC 中断计数：在 rtc_irq_queue 上等待 irq_active 计数非零，关中断取走并清零计数，若有驱动 read_callback 则加工计数，再通过 put_user 返回给用户态。
 // 名称：rtc_dev_read
 // 地址：0xc05eacb0
 // 组件：Linux

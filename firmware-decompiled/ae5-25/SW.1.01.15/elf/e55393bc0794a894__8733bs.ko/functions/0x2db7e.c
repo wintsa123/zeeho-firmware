@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、printk 的调用。
+// 功能：实现 rtw_choose_shortest_waiting_ch：处理相关业务逻辑；调用 warn_slowpath_null、printk、hal_is_bw_support、rtw_get_offset_by_chbw、rtw_chset_is_chbw_valid，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme_e…"，并访问全局量 LAB_0002dcfc，根据条件分支处理。
 // 名称：rtw_choose_shortest_waiting_ch
 // 地址：0x2db7e
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_bb_reg、odm_get_rf_reg 的调用。
+// 功能：实现 _iqk_reload_iqk_8821c：处理相关业务逻辑；调用 odm_set_bb_reg、odm_get_rf_reg、_iqk_reload_iqk_setting_8821c、_iqk_fill_iqk_report_8821c、printk，使用字符串 "%s%sRTW: [RF] [IQK]reload IQK result before!!…"，根据条件分支处理，读写参数对象字段。
 // 名称：_iqk_reload_iqk_8821c
 // 地址：0xfc2e6
 // 组件：8821cs.ko

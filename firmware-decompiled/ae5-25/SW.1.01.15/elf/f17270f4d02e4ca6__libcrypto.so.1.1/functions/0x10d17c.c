@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ERR_put_error，使用字符串 "crypto/evp/m_sigver.c"，返回处理结果。
 // 名称：FUN_0010d17c
 // 地址：0x10d17c
 // 组件：libcrypto.so.1.1

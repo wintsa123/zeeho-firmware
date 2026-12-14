@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_get、mutex_lock 的调用。
+// 功能：注册子系统接口：把接口挂到总线接口链表，并对总线上现有设备逐个调用 add_dev 回调。
 // 名称：subsys_interface_register
 // 地址：0xc0584a40
 // 组件：Linux

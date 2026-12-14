@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QImage::QImage 的调用。
+// 功能：DashTheme01::CreateQRCode：把输入字符串转本地编码后调用 QRcode_encodeString 生成二维码，成功时创建二值 QImage 并按模块数据填充像素，最后释放 QR 码；空串返回空 QImage。
 // 名称：CreateQRCode
 // 地址：0xbddf8
 // 组件：libdashclustoractivity.so

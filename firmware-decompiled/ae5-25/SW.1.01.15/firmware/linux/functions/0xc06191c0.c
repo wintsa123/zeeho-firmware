@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：释放 socket backlog：逐个取出 sk_backlog 链表中的 skb，开启 BH 后调用 backlog_rcv 处理，可能 cond_resched，最后清空 backlog 指针。
 // 名称：__release_sock
 // 地址：0xc06191c0
 // 组件：Linux

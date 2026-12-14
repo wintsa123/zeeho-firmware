@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_new_cognito、aws_credentials_provider_new_cached 的调用。
+// 功能：创建带缓存的 Cognito 凭证提供者：先创建 Cognito 提供者，再用 aws_credentials_provider_new_cached 包装，失败时释放已创建对象。
 // 名称：aws_credentials_provider_new_cognito_caching
 // 地址：0x414ebc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_dev_do_write），调用 fuse_copy_one、fuse_copy_finish、fuse_notify_poll_wakeup。
+// 功能：处理守护进程写入 /dev/fuse 的应答：按 unique 查找请求并校验状态，拷贝 out 参数，处理错误码与写回长度并完成请求；同时分发 inval inode/entry、poll wakeup 等 notification 报文。
 // 名称：fuse_dev_do_write
 // 地址：0xc04dfc24
 // 组件：Linux

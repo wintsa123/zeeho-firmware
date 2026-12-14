@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setsockopt、__errno_location 的调用。
+// 功能：实现 nl_socket_set_buffer_size：检查条件或比较数据并返回判断结果；调用 setsockopt、__errno_location、nl_strerror_l、fprintf、d，使用字符串 "DBG<4>%20s:%-4u %s: nl_socket_set_buffer_size…"，并访问全局量 LAB_0001e8b4，根据条件分支处理。
 // 名称：nl_socket_set_buffer_size
 // 地址：0x1e84c
 // 组件：libnl-3.so.200.26.0

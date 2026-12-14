@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::assign 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、std::__cxx11::string::assign、FUN_00022a30、FUN_00022c70、FUN_00017d80，使用字符串 "WifiConfig"，读写参数对象字段，返回处理结果。
 // 名称：FUN_00022e14
 // 地址：0x22e14
 // 组件：networkmanager

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kzfree、crypto_destroy_tfm 的调用。
+// 功能：释放已初始化的密码会话资源：清零并释放异步请求缓冲，调用 crypto_destroy_tfm 销毁算法对象，最后把初始化标志置零。
 // 名称：cryptodev_cipher_deinit
 // 地址：0xc05149c0
 // 组件：Linux

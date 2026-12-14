@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_get_active、kernfs_put_active 的调用。
+// 功能：kernfs 目录 rmdir 回调：取目标节点的父目录 root 的 sysfs_ops->rmdir 钩子，缺钩子返回 -EPERM(-1)；kernfs_get_active 固定目标节点后调用 rmdir(node)，最后释放活动引用；取引用失败返回 -ENODEV(-19)。
 // 名称：kernfs_iop_rmdir
 // 地址：0xc04cd22c
 // 组件：Linux

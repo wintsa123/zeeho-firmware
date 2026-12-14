@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_tcp_getsockopt_constprop_0 的调用。
+// 功能：TCP getsockopt 入口：转调 do_tcp_getsockopt 处理所有 TCP 级别选项。
 // 名称：tcp_getsockopt
 // 地址：0xc065d3bc
 // 组件：Linux

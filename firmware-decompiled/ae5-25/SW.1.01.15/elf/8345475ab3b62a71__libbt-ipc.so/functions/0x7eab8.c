@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 40 点 SBC 合成窗的两个对称输出样本：对参数 2 指向的历史系数做加权求和、舍入和饱和。
 // 名称：SynthWindow40_int32_int32_symmetry_with_sum
 // 地址：0x7eab8
 // 组件：libbt-ipc.so

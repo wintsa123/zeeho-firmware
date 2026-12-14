@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_1 != 0。
+// 功能：释放证书链与私钥对象及其内部证书、私钥和名称集合
 // 名称：s2n_cert_chain_and_key_free
 // 地址：0x476a74
 // 组件：libaws-cpp-sdk-core.so

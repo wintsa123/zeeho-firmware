@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 blkcipher tfm 所需上下文大小：基础大小加上按对齐要求对齐后的 IV/密钥空间（算法支持 geniv 时额外加 0xc4）。
 // 名称：crypto_blkcipher_ctxsize
 // 地址：0xc05076a4
 // 组件：Linux

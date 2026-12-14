@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<ch…：检查条件或比较数据并返回判断结果；调用 __gnu_cxx::__normal_iterator<char const*, std::__cxx11::string > > >、__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>、_…
 // 名称：__uninitialized_copy_a<std::move_iterator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>*>,std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>*,std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>
 // 地址：0x2356e2
 // 组件：libalibabacloud-oss-cpp-sdk.so

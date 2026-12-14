@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：/proc/net/wireless 的 seq_next：递增位置计数(带32位溢出处理)，当前为 SEQ_START_TOKEN 时返回链表首个无线设备，否则返回当前节点的下一项，无更多项返回NULL。
 // 名称：wireless_dev_seq_next
 // 地址：0xc06c88b4
 // 组件：Linux

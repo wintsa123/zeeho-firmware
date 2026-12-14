@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的释放路径（usb_release_dev），调用 usb_destroy_configuration、usb_release_bos_descriptor、usb_put_hcd。
+// 功能：释放 usb_device：销毁配置描述符、释放 BOS 描述符、释放 HCD 引用并 kfree 设备。
 // 名称：usb_release_dev
 // 地址：0xc05b8d64
 // 组件：Linux

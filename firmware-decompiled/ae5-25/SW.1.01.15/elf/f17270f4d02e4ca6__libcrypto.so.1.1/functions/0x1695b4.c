@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_num、ERR_put_error 的调用。
+// 功能：实现 X509v3_asid_canonize：处理相关业务逻辑；调用 OPENSSL_sk_num、FUN_00168e94、ERR_put_error，使用字符串 "crypto/x509v3/v3_asid.c"，并访问全局量 LAB_001695ca，根据条件分支处理。
 // 名称：X509v3_asid_canonize
 // 地址：0x1695b4
 // 组件：libcrypto.so.1.1

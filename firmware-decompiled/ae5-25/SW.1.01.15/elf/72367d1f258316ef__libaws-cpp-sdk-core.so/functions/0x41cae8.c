@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_last_error、aws_logger_get 的调用。
+// 功能：X.509 查询完成回调：解析响应 JSON 得到凭据，若无错误码则取 last_error（默认 0x180e），记录成功/失败日志，回调用户函数后释放请求上下文并释放凭据。
 // 名称：FUN_0041cae8
 // 地址：0x41cae8
 // 组件：libaws-cpp-sdk-core.so

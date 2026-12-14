@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS12_MAC_DATA_free、PKCS12_MAC_DATA_new 的调用。
+// 功能：实现 PKCS12_setup_mac：处理相关业务逻辑；调用 PKCS12_MAC_DATA_free、PKCS12_MAC_DATA_new、ASN1_INTEGER_new、ASN1_INTEGER_set、CRYPTO_malloc，使用字符串 "crypto/pkcs12/p12_mutl.c"，并访问全局量 LAB_0012b42a，根据条件分支处理。
 // 名称：PKCS12_setup_mac
 // 地址：0x12b358
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_INTEGER_set、X509_ALGOR_set0 的调用。
+// 功能：实现 PKCS8_pkey_set0：设置、写入或发送数据；调用 ASN1_INTEGER_set、X509_ALGOR_set0、ASN1_STRING_set0，根据条件分支处理，返回处理结果。
 // 名称：PKCS8_pkey_set0
 // 地址：0x71870
 // 组件：libcrypto.so.1.1

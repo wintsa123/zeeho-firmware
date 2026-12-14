@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：通话记录结束槽：检查 QList 起始/结束指针判断列表非空，把布尔结果传给 UI 槽 +0x440。
 // 名称：slots_phone_finish_history
 // 地址：0x72e84
 // 组件：libcfeasyconnect.so

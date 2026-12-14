@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeleteObjectRequest::DeleteObjectRequest、DeleteObjectRequest 的调用。
+// 功能：实现 DeleteObject：清理、释放相关资源或注销对象；调用 AlibabaCloud::OSS::OssClient::DeleteObject、FUN_0017cf3a、DeleteObjectRequest::DeleteObjectRequest、FUN_0018cffc、DeleteObjectRequest::~DeleteObjectRequest，读写参数对象字段，返回处理结果。
 // 名称：DeleteObject
 // 地址：0x170a06
 // 组件：libalibabacloud-oss-cpp-sdk.so

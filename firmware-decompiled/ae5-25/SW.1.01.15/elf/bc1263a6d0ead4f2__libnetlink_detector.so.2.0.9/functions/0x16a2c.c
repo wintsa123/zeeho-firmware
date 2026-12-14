@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 NetlinkDetectorStop 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 service_utils::NetworkDetector::stop、FUN_00016658、NetlinkDetectorStop、FUN_00016754，使用字符串 "NetworkDetector"，并访问全局量 DAT_0001882b，根据条件分支处理。
 // 名称：stop
 // 地址：0x16a2c
 // 组件：libnetlink_detector.so.2.0.9

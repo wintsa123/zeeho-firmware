@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003f714c。
+// 功能：销毁 StlAllocator<HttpClientStream> 临时对象：转调其析构函数并返回地址。
 // 名称：FUN_003f7028
 // 地址：0x3f7028
 // 组件：libaws-cpp-sdk-core.so

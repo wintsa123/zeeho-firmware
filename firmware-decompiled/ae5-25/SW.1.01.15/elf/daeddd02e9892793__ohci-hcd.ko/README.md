@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 64 · 未确认 56 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 64 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/drivers/ohci-hcd.ko`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-内核模块 · ohci\_get\_frame、show\_eanble\_psu、ohci\_platform\_suspend。以下功能依据静态注释推断。
+内核模块 · ohci\_shutdown、ohci\_init\_driver、ohci\_hub\_control。以下功能依据静态注释推断。
 
-- [0x10248](functions/0x10248.c) 返回表达式 \*(undefined2 \*)(\*(int \*)(param\_1 + 0x18c) + 0x80) 的值。
-- [0x10374](functions/0x10374.c) 当前伪代码仅见 return 0，未见其他操作，实际返回约定待核。
-- [0x10378](functions/0x10378.c) 直接返回常量 0。
+- [0x10254](functions/0x10254.c) 实现 ohci\_shutdown：清理、释放相关资源或注销对象；调用 disableIRQinterrupts、DataSynchronizationBarrier，读写参数对象字段。
+- [0x102b0](functions/0x102b0.c) 实现 ohci\_init\_driver：初始化、分配或创建对象并建立所需关联；调用 memset，使用字符串 "ohci\_hcd"，根据条件分支处理，读写参数对象字段。
+- [0x106a0](functions/0x106a0.c) 实现 ohci\_hub\_control：处理相关业务逻辑；调用 DataSynchronizationBarrier、msleep，操作全局量 LAB\_00010798，按多分支选择处理路径，包含循环遍历。
 
 ## 调用线索
 

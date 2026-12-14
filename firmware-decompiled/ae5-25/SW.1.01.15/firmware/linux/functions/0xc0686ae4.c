@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、__icmp_send 的调用。
+// 功能：IPv4 tunnel协议接收：解析内层协议并交给注册的tunnel handler，未注册/出错则发送ICMP协议不可达并释放skb。
 // 名称：tunnel4_rcv
 // 地址：0xc0686ae4
 // 组件：Linux

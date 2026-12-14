@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：查询 tty_port 的载波检测状态：调用 port->ops->carrier_raised 回调，无回调视为已连接返回 1
 // 名称：tty_port_carrier_raised
 // 地址：0xc0558550
 // 组件：Linux

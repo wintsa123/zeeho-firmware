@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000d9ddc、FUN_000e2d38。
+// 功能：实现 prctl：处理相关业务逻辑；调用 FUN_000d9ddc、FUN_000e2d38、FUN_000a6ec4，操作全局量 DAT_0015ea00、DAT_0015e9ec，根据条件分支处理，返回处理结果。
 // 名称：prctl
 // 地址：0xa6ee4
 // 组件：libasan.so.5.0.0

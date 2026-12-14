@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HierarchicalStateMachine::StateMachine::quitNow、std::__cxx11::string::_M_dispose 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00017c9c、HierarchicalStateMachine::StateMachine::quitNow、FUN_00024980、operator_delete、std::__cxx11::string::_M_dispose，使用字符串 "WifiStateMachine"，并访问全局量 PTR_FUN_00021330_1_0003edac，根据条件分支处理。
 // 名称：FUN_00021330
 // 地址：0x21330
 // 组件：networkmanager

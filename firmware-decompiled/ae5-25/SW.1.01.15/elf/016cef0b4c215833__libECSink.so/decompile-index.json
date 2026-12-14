@@ -9,7 +9,7 @@
     "external": 73,
     "entries": 2592,
     "functions": 2519,
-    "unconfirmed": 154,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -11634,9 +11634,10 @@
       "mode": "Thumb",
       "qualified_name": "ECIntegration::stop",
       "relative_path": "functions/0x4e6dc.c",
-      "sha256": "72d3d3267d015febd4056caa02e0f1a4e356dc4928a09de3bdaccde148878093",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0fc5353d361cf03fd0cf9f75a4a7f99b2679b222f67935b41b7beac71b7696d8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECIntegration::stop、ECStateMachine::isStopped；返回处理结果"
     },
     {
       "address": "0x4e6fa",
@@ -11645,9 +11646,10 @@
       "mode": "Thumb",
       "qualified_name": "ECIntegration::initialize",
       "relative_path": "functions/0x4e6fa.c",
-      "sha256": "c3bc64b9341af8b5df5643b32fa66bd1bc15731ff07dc10576c6c4bc1a4e8817",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "520e3ff2321edb08419bde462dc0cb2ceb83509a98ac0f0b2da2720a8eaf844d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECIntegration::initialize、get、fprintf、fputc；使用字符串 \"failed to initialize ECSDK, rt=%d\"；根据条件分支处理"
     },
     {
       "address": "0x4e78c",
@@ -11756,9 +11758,10 @@
       "mode": "Thumb",
       "qualified_name": "ECIntegration::playCarTTS",
       "relative_path": "functions/0x4ea66.c",
-      "sha256": "240f8878b76ee8b2354caaf644668d3585d7d64b37cd3af40ec937b2b1278507",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f404b9986dad845e743c2e5daa25f6300ca9f32c57009ece83c8705f55ae7151",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECIntegration::playCarTTS；返回处理结果"
     },
     {
       "address": "0x4ea96",
@@ -11777,9 +11780,10 @@
       "mode": "Thumb",
       "qualified_name": "ECIntegration::configSEParam",
       "relative_path": "functions/0x4eac0.c",
-      "sha256": "3a3abfdac74a9e23b17c41d4317a071f0009dca3bc090b4006ed046088f7160c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5a9e3c820ba35007d899702867bc399d0852998f8794962a76e74be35e2db85e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECIntegration::configSEParam；返回处理结果"
     },
     {
       "address": "0x4eaf0",
@@ -11788,9 +11792,10 @@
       "mode": "Thumb",
       "qualified_name": "ECIntegration::getQRCodeUrlRequest",
       "relative_path": "functions/0x4eaf0.c",
-      "sha256": "03239e42243a1b4ead12628fa769cfcfc60604fc47492e163c43af08f92f2c35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "53483f261b56780814c7c61c5b6826c32324ad0d9e7071b52198a7b161479ac3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECIntegration::getQRCodeUrlRequest、strcpy、eventCenter、operator_new、GetQRCodeUrlECReport::GetQRCodeUrlECReport；返回处理结果"
     },
     {
       "address": "0x4ec00",
@@ -11799,9 +11804,10 @@
       "mode": "Thumb",
       "qualified_name": "ECIntegration::realseEC_sdk",
       "relative_path": "functions/0x4ec00.c",
-      "sha256": "a6e1cf8fe30b06729a7c3eb58c9079c6a0a73c78a7c89c9b61611fc1e0c7c418",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "209765cf88c1832515dc0ceb6937f66601b56525afaebdf4506c2488ba541328",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECIntegration::realseEC_sdk、CarbitECSDK::ECSDK::getInstance；返回处理结果"
     },
     {
       "address": "0x4ec22",
@@ -11830,9 +11836,10 @@
       "mode": "Thumb",
       "qualified_name": "ECIntegration::internalEventProcess",
       "relative_path": "functions/0x4ec5c.c",
-      "sha256": "3814a1ea1e86f0786c7a91f1588276b193cafa6afc500787467886fc0ce5048f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e12a3944cac1842ae0729b6bf3bee9c00add2c14f4cc0a89bdcb46ebbfdc590d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECIntegration::internalEventProcess、get、InternalCommonEvent::getError、operator_new、ExitECReport::ExitECReport；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x4ef30",
@@ -11948,9 +11955,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4f51a.c",
-      "sha256": "609fcb43a777c71f0c0c3d8aff71bc4f644d2baec84d7ae0f9e45ec4cf466cfb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb2b2219d1786677ba80b68e2ed68ed0330b1b55e21887b839e913b281ed1e62",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x4f550",
@@ -11958,9 +11966,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4f550.c",
-      "sha256": "769544f8df47eba55920811ca9247d3a3fb1c3c053aa84663a7f1728b6fc5642",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c982eacf6d6ae282d14b0a697bf2fe7599f67994d5398214d18d7a5b7d95dcbe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x4f580",
@@ -11968,9 +11977,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4f580.c",
-      "sha256": "11f9b15807dfe43b2b8ae3d5e6c3eab74548109da8d38aa10191e5be1bfbea62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6dcf5d6a18273e5bef3c2de3b7b0377666ab68a420ea6f04decb95747b12739e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x4f5aa",
@@ -11987,9 +11997,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4f5cc.c",
-      "sha256": "33ff44c406bc9c55272117fbf304abbc0ef7f94eb415bcc3cde8f49a3b24d3e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a0c5eefba1b9bd05ee215fb9a93c3d824ee6d63d389f1bc03f4a394199af3d2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0004e1cc、FUN_0004f580、FUN_0004f51a；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x4f60a",
@@ -11997,9 +12008,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4f60a.c",
-      "sha256": "3d335dfe7f0b7967d87e1c73a2381f8fbcf3128f6dcc15bb4e149bbbf1941a12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dbe60d670be5843e48ff1e63cab4f51b6a751de69910af52055458dbcf7c654b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0004e1cc、FUN_0004f5aa、FUN_0004f550；根据条件分支处理"
     },
     {
       "address": "0x4f644",
@@ -12008,9 +12020,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Sp_make_shared_tag::_S_ti",
       "relative_path": "functions/0x4f644.c",
-      "sha256": "3fd5b90b0de80049329d4bf84d5aa9a82b6f7805e61c78834f1fc39e7a35eea3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "211630b4d84c2a21324ad562fed511a464eb6a506840376e69143811b0d7d6a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Sp_make_shared_tag::_S_ti；返回处理结果"
     },
     {
       "address": "0x4f664",
@@ -12069,9 +12082,10 @@
       "mode": "Thumb",
       "qualified_name": "RunningStatusChangeECReport::name[abi:cxx11]",
       "relative_path": "functions/0x4f738.c",
-      "sha256": "9c650b3f4c9f43c7e16d7b3cd7e073b43a33e40150b1d452388e06a4f66be214",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6ce40fff8789a35fd89e03629b2a6e682a7f73d34a9749bb4d05fb4279df3b70",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RunningStatusChangeECReport::name_abi_cxx11_、classname_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x4f754",
@@ -12080,9 +12094,10 @@
       "mode": "Thumb",
       "qualified_name": "RunningStatusChangeECReport::classname[abi:cxx11]",
       "relative_path": "functions/0x4f754.c",
-      "sha256": "22ca945f3e7ef7640e83036ea8033723e15e948252d973f9b0d297697f13d433",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "934a1abf95adf35f7c71550394edf958e951b145a8c1c22b000d0697ed8cd10e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RunningStatusChangeECReport::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"RunningStatusChangeECReport\"；返回处理结果"
     },
     {
       "address": "0x4f7a0",
@@ -12101,9 +12116,10 @@
       "mode": "Thumb",
       "qualified_name": "ExitECReport::name[abi:cxx11]",
       "relative_path": "functions/0x4f7dc.c",
-      "sha256": "006e9b7784dc7b13600d090953f0460c8d40b13a95e2a1d891f13e626ae184f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5b927551991641a7d33095330ae07665b10b4e2a9c43ec12d035530bbc027bb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ExitECReport::name_abi_cxx11_、classname_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x4f7f8",
@@ -12112,9 +12128,10 @@
       "mode": "Thumb",
       "qualified_name": "ExitECReport::classname[abi:cxx11]",
       "relative_path": "functions/0x4f7f8.c",
-      "sha256": "7441721cf005fa5da6bdf6f67cd0a75f9f7357250397ef38023cd5bfb8432baf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77cea442654fcb318986dfb69ce5424ab7ea1a735b55e4f6f0663492b15c2ab8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ExitECReport::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"ExitECReport\"；返回处理结果"
     },
     {
       "address": "0x4f844",
@@ -12133,9 +12150,10 @@
       "mode": "Thumb",
       "qualified_name": "GetQRCodeUrlECReport::name[abi:cxx11]",
       "relative_path": "functions/0x4f8b8.c",
-      "sha256": "79bdd9e9d8bcfb5a43cab66c1c533f5138198df67435b636b0611b92e3d6bd66",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7aed8c33e0913a15d1b757213789c9cfcbfa199e76d4c55d37ef7481df71304",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 GetQRCodeUrlECReport::name_abi_cxx11_、classname_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x4f8d4",
@@ -12144,9 +12162,10 @@
       "mode": "Thumb",
       "qualified_name": "GetQRCodeUrlECReport::classname[abi:cxx11]",
       "relative_path": "functions/0x4f8d4.c",
-      "sha256": "c483b56006313e7992a6d5453dfb44879254cb172c81c1fa0349dfdab0006be0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67ce03af8fe1ca6da81a7f6f4af0517c2216cf9bb4f054fc7310e607736144f4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 GetQRCodeUrlECReport::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"GetQRCodeUrlECReport\"；返回处理结果"
     },
     {
       "address": "0x4f920",
@@ -12785,9 +12804,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>",
       "relative_path": "functions/0x50198.c",
-      "sha256": "e5b86b1ab24f44900e1a359f7e7e5018a2122c5422a6c947c1b38dd11a715f0f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "80cabb3f1601de6bee4a74d28b91d975196a283eb0c6f2cd7773d1cec919f6b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::shared_ptr<OALServiceBase>*, std::shared_ptr<OALServiceBase> >、std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>、_Destroy<std::shared_ptr<OALServiceBase>*>"
     },
     {
       "address": "0x501b4",
@@ -12836,9 +12856,10 @@
       "mode": "Thumb",
       "qualified_name": "std::allocate_shared<OALController,std::allocator<OALController>,ECIntegration*>",
       "relative_path": "functions/0x50212.c",
-      "sha256": "8bb0673b6b8ee655c3629cb1973fb5d6aa460d415374dd456003e396196caef4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4508ef6f276fe4c0fd1b1b578b7bdb2277294f21ba8aac560a0b0eef981d5c1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<OALController>, ECIntegration*>、std::allocate_shared<OALController,std::allocator<OALController>,ECIntegration*>、shared_ptr<std::allocator<OALController>,ECIntegration*>"
     },
     {
       "address": "0x5023a",
@@ -13047,9 +13068,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy<std::shared_ptr<OALServiceBase>*>",
       "relative_path": "functions/0x506c6.c",
-      "sha256": "43d4f64cb41d0e9055669d5522e7a6d8563f7a0c2f7685e614a8a96a15107f3d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6a57a8c50f27155751b6fe232cdec79fa938f0a556f04a52a25d5e6628ef2d8a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy<std::shared_ptr<OALServiceBase>*>、_Destroy_aux<false>::__destroy<std::shared_ptr<OALServiceBase>*>；返回处理结果"
     },
     {
       "address": "0x506e0",
@@ -13268,9 +13290,10 @@
       "mode": "Thumb",
       "qualified_name": "std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_M_check_len",
       "relative_path": "functions/0x50968.c",
-      "sha256": "16ec374173a77b77ffb873e2d2245f6493484211266068a1f8025d4591b8a667",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d0957e836ecb1b31457b40af4ab4321387187f632892bd3a0d1bf2382c97201",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 max_size、size、std::__throw_length_error、max<unsigned_int>；根据条件分支处理"
     },
     {
       "address": "0x509f6",
@@ -13289,9 +13312,10 @@
       "mode": "Thumb",
       "qualified_name": "__gnu_cxx::operator-",
       "relative_path": "functions/0x50a16.c",
-      "sha256": "30fe50c89d81f362fc50cd28d5377cb3eab43d65721860f8fc0a4f649cba60dd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4c72c47527fd069eb4ea7655d326b3c1f38c4ccc59e7927aabbf3dd0dbefbdab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __gnu_cxx::TEMPNAMEPLACEHOLDERVALUE、base"
     },
     {
       "address": "0x50a40",
@@ -13330,9 +13354,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_move_if_noexcept_a<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>",
       "relative_path": "functions/0x50aa6.c",
-      "sha256": "4cf658c5def1a9b65ce7cecdc70d5165239b8eb3a510c1d81b0ad35fc78e9631",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9325a2ae49413528219e466c4b3521ef3296c8edaab1864228ef1d0f8ab0fcc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<std::shared_ptr<OALServiceBase> > >、std::allocator<std::shared_ptr<OALServiceBase>>>、std::move_iterator<std::shared_ptr<OALServiceBase>*>>、std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>"
     },
     {
       "address": "0x50ad8",
@@ -13451,9 +13476,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<std::shared_ptr<OALServiceBase>*>",
       "relative_path": "functions/0x50c20.c",
-      "sha256": "cd7633b31b8fd203e165ca4bc7964ef369a77cb56a648fb661af9b72235e4dcd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9e43cb4316c15573c596ea1048ff3173b9644a1ba1e53bfe2075384cf41b1de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy_aux<false>::__destroy<std::shared_ptr<OALServiceBase>*>、__addressof<std::shared_ptr<OALServiceBase>>、_Destroy<std::shared_ptr<OALServiceBase>>；包含循环遍历；返回处理结果"
     },
     {
       "address": "0x50c50",
@@ -13632,9 +13658,10 @@
       "mode": "Thumb",
       "qualified_name": "std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_S_do_relocate",
       "relative_path": "functions/0x50fc6.c",
-      "sha256": "6d2cb41672a95fed6c0221f660eb54f7266902ad7097a19e966324b6cc0d7888",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2b09e820b36633dda081944c3da561dfa25082f4d0e076bd3c921080a4ed2147",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<std::shared_ptr<OALServiceBase>>>"
     },
     {
       "address": "0x50fea",
@@ -13643,9 +13670,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__make_move_if_noexcept_iterator<std::shared_ptr<OALServiceBase>,std::move_iterator<std::shared_ptr<OALServiceBase>*>>",
       "relative_path": "functions/0x50fea.c",
-      "sha256": "72c32f0f0d638aaad6d5b5d62161ced6dc9ae611145e224365b8fd337afe8386",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "65b86e9f85d65d0ae4aa2445d4ac943f03d77c93e65973a9c987e13f26bcda42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::move_iterator<std::shared_ptr<OALServiceBase>*> >、std::move_iterator<std::shared_ptr<OALServiceBase>*>>、move_iterator"
     },
     {
       "address": "0x51008",
@@ -13654,9 +13682,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy_a<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>",
       "relative_path": "functions/0x51008.c",
-      "sha256": "946835c83ca32015038845229fb1d0a00dbfb7fbb3378ebba608f63280c5bc63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86d89febb26784ed5e0cd4f893993f26a24cef7a149dbf63b29eb54eb53213a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::shared_ptr<OALServiceBase>*, std::shared_ptr<OALServiceBase> >、std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>、std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>"
     },
     {
       "address": "0x5102a",
@@ -13715,9 +13744,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy<std::shared_ptr<OALServiceBase>>",
       "relative_path": "functions/0x5115a.c",
-      "sha256": "9ec6bd42f96a623759a3e0bb9ea6bf6789bab8e5d7a4b7b40e3787761ae96783",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "845ef24dc08c783dfe5cf3ac59b800fce5a33eefd0d90742e051bd1c7de8a8f7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy<std::shared_ptr<OALServiceBase> >、std::_Destroy<std::shared_ptr<OALServiceBase>>、shared_ptr"
     },
     {
       "address": "0x51170",
@@ -13786,9 +13816,10 @@
       "mode": "Thumb",
       "qualified_name": "std::vector<std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>::_S_max_size",
       "relative_path": "functions/0x51358.c",
-      "sha256": "24d6f3677431529226a8fc43924eec84ae11cf84d1dd57be2619be08805f842a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2bc1c4996b7b5d5da790f4a9a7d4b912202225f1ad0c442e9a2f84e2d6654ccd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 max_size、min<unsigned_int>"
     },
     {
       "address": "0x5138c",
@@ -13817,9 +13848,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__relocate_a<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>",
       "relative_path": "functions/0x513de.c",
-      "sha256": "d9765cfbaa2503507be370f30c4fae2f54d6dc9016a2df90d0505e02fa557977",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c716e1e81bb209b824140c285c7834b4b73e46109c2ab77549086ea0a9c493a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<std::shared_ptr<OALServiceBase> > >、std::allocator<std::shared_ptr<OALServiceBase>>>、__niter_base<std::shared_ptr<OALServiceBase>*>"
     },
     {
       "address": "0x51418",
@@ -13838,9 +13870,10 @@
       "mode": "Thumb",
       "qualified_name": "std::uninitialized_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>",
       "relative_path": "functions/0x51436.c",
-      "sha256": "c20f543504df6e0a6f968f4ed6ab5d0c614e1d48b49fc6e87600162744490425",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a0c9a0a319043138714d290b78c75159a732de931b5b411723c68aeab7904102",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::shared_ptr<OALServiceBase>*>, std::shared_ptr<OALServiceBase>*>、std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>"
     },
     {
       "address": "0x5145c",
@@ -13899,9 +13932,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>>>",
       "relative_path": "functions/0x51542.c",
-      "sha256": "d00bddb2ffa7752fc496752db1fc49400d9a739948141344901a7e5a4d83d9eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a262369bbcb4e8afbc47cb94d1e983c619e1b567a487bbc8482c6c563a63b8c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 allocate、__allocated_ptr"
     },
     {
       "address": "0x51568",
@@ -14040,9 +14074,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__relocate_a_1<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>*,std::allocator<std::shared_ptr<OALServiceBase>>>",
       "relative_path": "functions/0x51772.c",
-      "sha256": "3ee567a0c44bc83e119da03e8d526249a420fe9ede196476fd115fb743609ba9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5fae068c901e79211ac0dc70ee27256488d4a3d3e455ac99e2fef118a696913c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<std::shared_ptr<OALServiceBase> > >、std::allocator<std::shared_ptr<OALServiceBase>>>、__addressof<std::shared_ptr<OALServiceBase>>；包含循环遍历"
     },
     {
       "address": "0x517be",
@@ -14051,9 +14086,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<std::move_iterator<std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>",
       "relative_path": "functions/0x517be.c",
-      "sha256": "4fcd895fc61ae9ab1e42bfaf8110d005147ab1e1841422ed18513d9b9717390f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1b8f6836e02d223a5370fc326b4eb18fc3dcb6558c268be41d46bc4fe9bf5cb0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::shared_ptr<OALServiceBase>*>, std::shared_ptr<OALServiceBase>*>、std::shared_ptr<OALServiceBase>*>,std::shared_ptr<OALServiceBase>*>、__addressof<std::shared_ptr<OALServiceBase>>、std::shared_ptr<OALServiceBase>,std::shared_ptr<OALServiceBase>>；包含循环遍历"
     },
     {
       "address": "0x5183a",
@@ -14162,9 +14198,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__relocate_object_a<std::shared_ptr<OALServiceBase>,std::shared_ptr<OALServiceBase>,std::allocator<std::shared_ptr<OALServiceBase>>>",
       "relative_path": "functions/0x51952.c",
-      "sha256": "e2e79e52d34d3b597bc8e2e48683430afa7127f2023ea1a79ec97d1c3dbbe053",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "37c3642ba3e24d484cd9d11039c505fb52ac608c2e8d3b533399d1b44c76c9d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<std::shared_ptr<OALServiceBase> > >、std::allocator<std::shared_ptr<OALServiceBase>>>、move<std::shared_ptr<OALServiceBase>&>、std::shared_ptr<OALServiceBase>,std::shared_ptr<OALServiceBase>>、__addressof<std::shared_ptr<OALServiceBase>>"
     },
     {
       "address": "0x51988",
@@ -14763,9 +14800,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Sp_counted_ptr_inplace<OALController,std::allocator<OALController>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc",
       "relative_path": "functions/0x5220a.c",
-      "sha256": "9d601787e3347f45ce4d5dd54d35c8173b2380650a466a31885b2ef3844829e0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4010c77dcd21956bad978ed69db6d8fd088131b3734d5e35a2e70cf622855481",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _Impl::_M_alloc、_S_get"
     },
     {
       "address": "0x52222",
@@ -14804,9 +14842,10 @@
       "mode": "Thumb",
       "qualified_name": "ECProbeTimer::startup",
       "relative_path": "functions/0x5229c.c",
-      "sha256": "25b8c039eed4908228a2e66358a13e07720278b1cf025a91f79c259d5ef90ce1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a91ea431b33c3bd61027439bdbfd77739630cbe0cd06e7c37b8462b1ec603463",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECProbeTimer::startup、OALThread::setName、OALThread::start；使用字符串 \"PbTimer\"；返回处理结果"
     },
     {
       "address": "0x522cc",
@@ -14815,9 +14854,10 @@
       "mode": "Thumb",
       "qualified_name": "ECProbeTimer::shutdown",
       "relative_path": "functions/0x522cc.c",
-      "sha256": "317f0bfca23cbafdff4bf65db9f67a44e18318167b4e7498e6bb4886c43fc14a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31135b53b64ff928082f4beead08a9d5ac24bfc8940716ec89eafefb6ecfac51",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECProbeTimer::shutdown、OALThread::join；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x522fe",
@@ -14826,9 +14866,10 @@
       "mode": "Thumb",
       "qualified_name": "ECProbeTimer::run",
       "relative_path": "functions/0x522fe.c",
-      "sha256": "48c6b4c61c126feea8b8dd2cc245ce0e8da550b2cb4df3008bb8649dcd4ededa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81fb692de417b5aa8f4e76a01630761d22912133e6cf3ca0720f36e3689b67a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECProbeTimer::run、usleep、operator_new、InternalCommonEvent::InternalCommonEvent、std::shared_ptr<InternalEvent>::shared_ptr<InternalCommonEvent,void>；操作全局量 LAB_0005237a；根据条件分支处理"
     },
     {
       "address": "0x52396",
@@ -14867,9 +14908,10 @@
       "mode": "Thumb",
       "qualified_name": "ECProbeState::enter",
       "relative_path": "functions/0x52446.c",
-      "sha256": "8ef976d2f45a5ee00053dbea631a0cf54df63c3b6c9dc9b5baba9fe37c18d3b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "677cc74ff69a5727a6f566d2b7407ac490b1710ae53f72f0ff671f34f69d1458",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECProbeState::enter、ECIntegration::config、ECProbeTimer::startup、shared_ptr；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x524a0",
@@ -15028,9 +15070,10 @@
       "mode": "Thumb",
       "qualified_name": "ECIntegration::config",
       "relative_path": "functions/0x526e8.c",
-      "sha256": "098d8d41d429fc227e2905e59a64f162adec55a29e7e2816cd2c4eb348e25805",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "552a51db9cae8bc85469ec8a1cd48e2ded44706f7b6596d1092743cd722f4019",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECIntegration::config、shared_ptr；返回处理结果"
     },
     {
       "address": "0x52708",
@@ -15229,9 +15272,10 @@
       "mode": "Thumb",
       "qualified_name": "ECRunningState::enter",
       "relative_path": "functions/0x52a56.c",
-      "sha256": "99f7ec2411b69b5ad7e5f0e6b37b72ce296580c5a92bfa22e154c2e6330b08e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab0e19b2517be81459a7d3e73daa4c8084eb4a3bed04ad1cc2da7f85d3b698e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECRunningState::enter、begin、end、shared_ptr；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x52af6",
@@ -15240,9 +15284,10 @@
       "mode": "Thumb",
       "qualified_name": "ECRunningState::exit",
       "relative_path": "functions/0x52af6.c",
-      "sha256": "5f11de693278c0be1f69425644e551208cdb3b5e387c8b02f5bab1ce6591d8f9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64c33f646782e7380dd06c09c6992f0bf12385942059ee949ab8251c87a1b069",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECRunningState::exit、begin、end、shared_ptr；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x52b96",
@@ -15391,9 +15436,10 @@
       "mode": "Thumb",
       "qualified_name": "ECStateMachine::startup",
       "relative_path": "functions/0x52eac.c",
-      "sha256": "cbca987449f9a6873de9363a910114e92cd75407eb5a221bc8a3f5ab9d6b3262",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b07c97fe91b98715e42db24ac0f6af57b02ea15e5a334bd4614823e83040191b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECStateMachine::startup、OALWorkQueue::setInvokerName、OALWorkQueue::start；使用字符串 \"EC-sm\"；返回处理结果"
     },
     {
       "address": "0x52ee4",
@@ -15402,9 +15448,10 @@
       "mode": "Thumb",
       "qualified_name": "ECStateMachine::shutdown",
       "relative_path": "functions/0x52ee4.c",
-      "sha256": "f014e2ae807ae9ab8c99e2fa5469af86777cd17e506f0e615731be9839eb04b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a142a22c1ee2a2aed1d3be3cff9e103877d958c789f1626aeb153ae645bbb27c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECStateMachine::shutdown、OALWorkQueue::shutdown；返回处理结果"
     },
     {
       "address": "0x52f06",
@@ -15433,9 +15480,10 @@
       "mode": "Thumb",
       "qualified_name": "ECStateMachine::switchTo",
       "relative_path": "functions/0x52f8e.c",
-      "sha256": "975b8d0ad35c5230133fa07473adf43946096f89cae1def80b9594d8ab23dfe0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "31071e89d4ab6dda8537b82c680af9560e9d6cfe55e0126b1b1f4681cb3dae03",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECStateMachine::switchTo、operator_new、ECStateMachineWorkItem::ECStateMachineWorkItem、std::shared_ptr<OALWorkItem>::shared_ptr<ECStateMachineWorkItem,void>、OALWorkQueue::queueWork；返回处理结果"
     },
     {
       "address": "0x52fe8",
@@ -15444,9 +15492,10 @@
       "mode": "Thumb",
       "qualified_name": "ECStateMachine::process",
       "relative_path": "functions/0x52fe8.c",
-      "sha256": "1f01765f0045be7ffaad263826f2bfaedcb1c8a9eef385afbd5108de48d9854c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b5865e8e6fe18e6da98884e2974f8601ac369dc3c7db8aeb665da4b2d866f35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECStateMachine::process、Autolock::Autolock、Autolock::~Autolock；返回处理结果"
     },
     {
       "address": "0x53044",
@@ -15455,9 +15504,10 @@
       "mode": "Thumb",
       "qualified_name": "ECStateMachine::switchToPrivate",
       "relative_path": "functions/0x53044.c",
-      "sha256": "e6ed0fb46bcc24a6bdead2373fb28e94b36aa6bee8c1a63cd2d0d60214bcdb99",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d2f28fb3968437228f0f029e1ecab5a0e776b95faf2224f0c09b5b8b53ae75af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECStateMachine::switchToPrivate、Autolock::Autolock、fwrite、fputc、Autolock::~Autolock；使用字符串 \"state switch error,unknown state type\"；并访问全局量 LAB_0005312e"
     },
     {
       "address": "0x53160",
@@ -15476,9 +15526,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__deque_buf_size",
       "relative_path": "functions/0x53180.c",
-      "sha256": "5329fba5d884a420e107ee8953eb73a50375add967ff6cc43e78e03fe3d8470c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "34d3c47f9aa3a2aedd820df2b5d4799f994758b2116e7ebc90a4649f820cfbd3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__deque_buf_size、__aeabi_uidiv；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x531a8",
@@ -15847,9 +15898,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_initialize_map",
       "relative_path": "functions/0x5375e.c",
-      "sha256": "ac47a7c9fc91756aa4936b78a0bb677b0c9ef274f86e630c7428b38aa129baca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b324f83c64f574ac2c916108d88db1de1e2ecc7cba4b2fa2692c6f9ff427adf4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __deque_buf_size、__aeabi_uidiv、max<unsigned_int>、_M_allocate_map、_M_create_nodes；读写参数对象字段"
     },
     {
       "address": "0x53858",
@@ -15858,9 +15910,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_destroy_nodes",
       "relative_path": "functions/0x53858.c",
-      "sha256": "c0b0bfc6cd52b32ee068ed5affd999b446fd38faa593a8f9cfc6b5ef0b91f675",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "160c3196cd14a4c2b2434d52869f52fc74a9d56ff72791a80b0cc9776d3c63c8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_deallocate_node；包含循环遍历"
     },
     {
       "address": "0x5388c",
@@ -15869,9 +15922,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_deallocate_map",
       "relative_path": "functions/0x5388c.c",
-      "sha256": "45a24ec74cddfa2bd30334ba13016138265ebe1a2d4d509b842e6bec70ddb8c9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "da2bce0095485e8e5d2301c521b850e313a1add4482269069644fb1604754a89",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_get_map_allocator、deallocate、allocator"
     },
     {
       "address": "0x538c4",
@@ -15880,9 +15934,10 @@
       "mode": "Thumb",
       "qualified_name": "std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_destroy_data_aux",
       "relative_path": "functions/0x538c4.c",
-      "sha256": "ce7c8384926d41cf0f3ead5889239a4ff1cb7d952a6829b677a7427a257e21f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7c77e2102c005860821353302c1a654fe9d26a08d17b2bb35b431a7ecfd5ca38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _S_buffer_size、_M_get_Tp_allocator、_Destroy<std::shared_ptr<OALWorkItem>*,std::shared_ptr<OALWorkItem>>；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x53972",
@@ -16011,9 +16066,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_allocate_map",
       "relative_path": "functions/0x53ab6.c",
-      "sha256": "65339621f02820b658977bfb349a96070811eafc10f320dd86660cb7c69ba0c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb22d6c8ae96d6bbbad8b75308da1ad5ca4f2c461a7189ea1b8bc6fd1dd74a23",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_get_map_allocator、allocate、allocator"
     },
     {
       "address": "0x53b00",
@@ -16022,9 +16078,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_create_nodes",
       "relative_path": "functions/0x53b00.c",
-      "sha256": "fcb7df0091d11dc02127bf47bc3c16a69f28210b101ca1663ca8b9cfbf14f44a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c08d1eeedbc07b599d11f464d11f02c4f5ac94f5a6856c33309fc31e6338c66",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_allocate_node；包含循环遍历"
     },
     {
       "address": "0x53b52",
@@ -16033,9 +16090,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Deque_iterator<std::shared_ptr<OALWorkItem>,std::shared_ptr<OALWorkItem>&,std::shared_ptr<OALWorkItem>*>::_M_set_node",
       "relative_path": "functions/0x53b52.c",
-      "sha256": "ac540d216f7846d8b30ae94a115e9b9093f9acf3393c8db542779d8bd2143c48",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54b4c5ecdecdbe964581cc8a26c10ef7fbc55087c30d62c3890f51778ba2fd2d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _S_buffer_size；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x53b84",
@@ -16044,9 +16102,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_deallocate_node",
       "relative_path": "functions/0x53b84.c",
-      "sha256": "34ed9ade9805e231e62b343627092ca2f465521b579fe9289fdd2a5efe2fe6ef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8dc4ae897c0a43e723112037b3c409bfc79f202795a7c111ddc0f4b9f70c160",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __deque_buf_size、deallocate"
     },
     {
       "address": "0x53baa",
@@ -16055,9 +16114,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_get_map_allocator",
       "relative_path": "functions/0x53baa.c",
-      "sha256": "d931fe3179f8a485aebda5eba5f6c8b7e36b4a3ea113fa655ca230d547ac1c0c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b668883c7c3fd55d4c7dbb634f7a9f5220998c9e663c00a0806751d68f27706",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_get_Tp_allocator、std::shared_ptr<OALWorkItem>*>::allocator<std::shared_ptr<OALWorkItem>>"
     },
     {
       "address": "0x53bcc",
@@ -16096,9 +16156,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy<std::shared_ptr<OALWorkItem>*,std::shared_ptr<OALWorkItem>>",
       "relative_path": "functions/0x53c12.c",
-      "sha256": "e688bf8c63657b7d02c868306fc5896cec5448a76dafe39d99073ed5625f9928",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "77ad57572d52324701cbf9f7e9ef0a4e6b7ae308344a22db7e10f1dad2e02cdc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::shared_ptr<OALWorkItem>*, std::shared_ptr<OALWorkItem> >、std::_Destroy<std::shared_ptr<OALWorkItem>*,std::shared_ptr<OALWorkItem>>、_Destroy<std::shared_ptr<OALWorkItem>*>"
     },
     {
       "address": "0x53c2e",
@@ -16187,9 +16248,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Deque_base<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_allocate_node",
       "relative_path": "functions/0x53e0c.c",
-      "sha256": "005a4ed75af7f75e22cd742e01addcce25b6c5fa412e2786798a0f83311b3bdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba1f1743501da4df3e02272fdbaf2b78c5a2af3d22b134f16585e848e93cdc95",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __deque_buf_size、allocate"
     },
     {
       "address": "0x53e30",
@@ -16258,9 +16320,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy<std::shared_ptr<OALWorkItem>*>",
       "relative_path": "functions/0x53ebe.c",
-      "sha256": "42010bd2e18bf90536235a5ac7b7700a2a8985d853054f0c098c49ef4738c967",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "468c4a177578b6c32dde0671e187d56e81c721f316a87249789ef480a0f46571",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy<std::shared_ptr<OALWorkItem>*>、_Destroy_aux<false>::__destroy<std::shared_ptr<OALWorkItem>*>；返回处理结果"
     },
     {
       "address": "0x53ed8",
@@ -16349,9 +16412,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<std::shared_ptr<OALWorkItem>*>",
       "relative_path": "functions/0x54052.c",
-      "sha256": "643bacfdfce118cdb49cabab50d2d5169a6b5a674062202fc719bbba7b283355",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8a6694c1dd955a585c1afde8cd67eca332f955ebfc51c3791529bc5517e5c1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy_aux<false>::__destroy<std::shared_ptr<OALWorkItem>*>、__addressof<std::shared_ptr<OALWorkItem>>、_Destroy<std::shared_ptr<OALWorkItem>>；包含循环遍历；返回处理结果"
     },
     {
       "address": "0x54082",
@@ -16390,9 +16454,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy<std::shared_ptr<OALWorkItem>>",
       "relative_path": "functions/0x540ec.c",
-      "sha256": "8b4d5f631c6a9e119baff5638d64c14288bd48093efd82e80565558525f69f19",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0baed3e20d170f8767df97727f5db294b8e87c625295c090623f1e58f16a5a22",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy<std::shared_ptr<OALWorkItem> >、std::_Destroy<std::shared_ptr<OALWorkItem>>、shared_ptr"
     },
     {
       "address": "0x54102",
@@ -16651,9 +16716,10 @@
       "mode": "Thumb",
       "qualified_name": "OALVideoSink::start",
       "relative_path": "functions/0x545a0.c",
-      "sha256": "e718051ba9db0447023bd070add6022177261e71f0130993b3406168385aac71",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8724a78cf8f78fb419c18e86505077cb43fd285417bcc917e8513a861a7a638a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALVideoSink::start、OALWorkQueue::setInvokerName、OALWorkQueue::start；返回处理结果"
     },
     {
       "address": "0x545cc",
@@ -16691,9 +16757,10 @@
       "mode": "Thumb",
       "qualified_name": "OALVideoSink::externalEvent",
       "relative_path": "functions/0x54602.c",
-      "sha256": "b0dd755026f19a26d8050c2663dbf4b2311a7c4ced76dbce9f249a1aceffdcce",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a06e502f47643baeee0a555e8a87ef79a2ea6752a0019d0b2a16eaf422cdc8f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALVideoSink::externalEvent、VideoFocusECEvent::classname_abi_cxx11_、std::__cxx11::string::~string、ConnectedBtAddressECEvent::classname_abi_cxx11_、printf；使用字符串 \"[js] setBtMac car mac = %s, phone mac = %s \"；根据条件分支处理"
     },
     {
       "address": "0x5480c",
@@ -16712,9 +16779,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoSinkCallbacks::playbackStartCallback",
       "relative_path": "functions/0x548b0.c",
-      "sha256": "1a51693bbfee37161e33d12138ab3f405eff3b6473066108c37c325e0819a912",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47ac4a92f5f819fa960235bca4c6ff3cf59cb8096c6f502aa00a8e96e73d1ce8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoSinkCallbacks::playbackStartCallback、operator_new、VideoSessionStartWorkItem::VideoSessionStartWorkItem、std::shared_ptr<OALWorkItem>::shared_ptr<VideoSessionStartWorkItem,void>、OALWorkQueue::queueWork；返回处理结果"
     },
     {
       "address": "0x54916",
@@ -16723,9 +16791,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoSinkCallbacks::playbackStopCallback",
       "relative_path": "functions/0x54916.c",
-      "sha256": "944f2b4dfb7330e7dafd949505693206c98071a3c3483562267b04c736a0bc5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "32a37338fb61bcaf168214058f0661fba0936c51841a9d48a0f84805499ab225",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoSinkCallbacks::playbackStopCallback、operator_new、VideoSessionStopWorkItem::VideoSessionStopWorkItem、std::shared_ptr<OALWorkItem>::shared_ptr<VideoSessionStopWorkItem,void>、OALWorkQueue::queueWork；返回处理结果"
     },
     {
       "address": "0x54972",
@@ -16734,9 +16803,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoSessionStartWorkItem::run",
       "relative_path": "functions/0x54972.c",
-      "sha256": "fe5d3cc16143c0ce42f4821354d127ce3217b3990aca00977cdb61cd48535ba9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ce74b6d61dadec5e66a1a492c1d69aa6841b181b84bbb0b77738b8d864e4a1e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoSessionStartWorkItem::run、Autolock::Autolock、std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>::duration<int,void>、std::this_thread::sleep_for<long_long,std::ratio<1ll,1000000ll>>、memset；使用字符串 \" [js] xml set width = %d, height = %d  \"；根据条件分支处理"
     },
     {
       "address": "0x54e08",
@@ -16745,9 +16815,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoSessionStopWorkItem::run",
       "relative_path": "functions/0x54e08.c",
-      "sha256": "57b1ebaf525340eca059bbc38396fa38a5ae0ebe4078ebd60c9ddb8cccddea5d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "712e76b591507d72cc813f690a0f9995b640ffe6b8a00075c55e54a7d9e50e96",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoSessionStopWorkItem::run、Autolock::Autolock、fwrite、fputc、operator_new；使用字符串 \"open wif service success\"；根据条件分支处理"
     },
     {
       "address": "0x54fb0",
@@ -16796,9 +16867,10 @@
       "mode": "Thumb",
       "qualified_name": "std::char_traits<char>::compare",
       "relative_path": "functions/0x5501c.c",
-      "sha256": "060e66cefef541eef974e8137dcb6d3bbdd0b53d10b6c566d16a33a63cfc5ec8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "23013abef82eedf5417e4ed248e2a56749829c610d5d4a359507936440dcfd33",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 memcmp；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x55048",
@@ -16827,9 +16899,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoFocusECEvent::classname[abi:cxx11]",
       "relative_path": "functions/0x55098.c",
-      "sha256": "8e29e6224547f9a1e0722f53f678b4608169a3fb9f7de947cef01a89a61da4f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa1af7e07d6f6c5f1d7a908bc1c177157f537b5de4df095e9d1658548bf7718a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoFocusECEvent::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"VideoFocusECEvent\"；返回处理结果"
     },
     {
       "address": "0x550e4",
@@ -16838,9 +16911,10 @@
       "mode": "Thumb",
       "qualified_name": "ConnectedBtAddressECEvent::classname[abi:cxx11]",
       "relative_path": "functions/0x550e4.c",
-      "sha256": "5eb2c2693f2cefd5e432243639c526ccfa47bd7575e95056726b43ce041848a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62c3b2317e62238371b572668ba9861a3bfbfd8173386adcbd7dc29e8ff08032",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ConnectedBtAddressECEvent::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"ConnectedBtAddressECEvent\"；返回处理结果"
     },
     {
       "address": "0x55130",
@@ -16879,9 +16953,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoSessionECReport::name[abi:cxx11]",
       "relative_path": "functions/0x551bc.c",
-      "sha256": "390f0adf939ffdee5d531b8622cb1767b3e6d92faeaa3d36b0109a786e3dfb56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "221f850c00fe6f18750f33a4d15df0f183a0dd17dcf95d820d16e6c335bcef12",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoSessionECReport::name_abi_cxx11_、classname_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x551d8",
@@ -16890,9 +16965,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoSessionECReport::classname[abi:cxx11]",
       "relative_path": "functions/0x551d8.c",
-      "sha256": "42a17fb55c150d1d5a50ddf3a27e33871aec9c702dd7de63a764ab4250098477",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "38abe068c5077faa679c58e18a0c0a5aa62aa6bb1454fae5f35a280cd1b4b9d6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoSessionECReport::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"VideoSessionECReport\"；返回处理结果"
     },
     {
       "address": "0x55224",
@@ -17091,9 +17167,10 @@
       "mode": "Thumb",
       "qualified_name": "std::chrono::operator<=",
       "relative_path": "functions/0x55538.c",
-      "sha256": "5711c9c3730a8656d6e07ff555418d771498a7edacd4fac2ab508b3163eb80e4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e804abc30fedd51915e8dec591dfb12d6d83a9aafc21e22ef8022faa74055d24",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::chrono::TEMPNAMEPLACEHOLDERVALUE"
     },
     {
       "address": "0x5555a",
@@ -17102,9 +17179,10 @@
       "mode": "Thumb",
       "qualified_name": "std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>::zero",
       "relative_path": "functions/0x5555a.c",
-      "sha256": "435b90bb9cc41e242e8c76714fbc1552b25e00e87d1cda3c2ae5a1f0e606126e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4a58bc33aaa454961b4b155790b3b80b7a25bb448b8f66c6485ede5a9cf00d0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 duration<long_long,void>；返回处理结果"
     },
     {
       "address": "0x55582",
@@ -17143,9 +17221,10 @@
       "mode": "Thumb",
       "qualified_name": "std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,1000000ll>>",
       "relative_path": "functions/0x55612.c",
-      "sha256": "66adb1e2a6bf4d34de08288941422d3d45d1d2910dab25758ec741794b244336",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49a1df288bc12366a5d0b70e1fb49310671fbf6edb1bd2a7616f913c919b22df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::ratio<1ll, 1ll> >, long long, std::ratio<1ll, 1000000ll> >、std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,1000000ll>>、__cast<long_long,std::ratio<1ll,1000000ll>>"
     },
     {
       "address": "0x55630",
@@ -17154,9 +17233,10 @@
       "mode": "Thumb",
       "qualified_name": "std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1ll>>,std::ratio<1ll,1000000ll>,long_long,true,false>::__cast<long_long,std::ratio<1ll,1000000ll>>",
       "relative_path": "functions/0x55630.c",
-      "sha256": "d81657f8466bd2bd0b35612c27aa8e2a465b58876303934cb3e37246363b2084",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "426e522f7bd55e8673d19491a2c87d78d5a371af20c53c4d1e51cbe8ea1ee286",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __cast<long long, std::ratio<1ll, 1000000ll> >、count、__aeabi_ldivmod、duration<long_long,std::ratio<1ll,1ll>>::duration<long_long,void>"
     },
     {
       "address": "0x5566c",
@@ -17175,9 +17255,10 @@
       "mode": "Thumb",
       "qualified_name": "std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1000000ll>>",
       "relative_path": "functions/0x55690.c",
-      "sha256": "26cf2b1bf3fc373499c34f0b7fa5d11811a832ad6496eb1a95b053e08c417d07",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7968675addf23c28b59ec133ab8d7ae20c20d91adabba45a31634aaceabc562c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::ratio<1ll, 1000000ll> >、std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1000000ll>>、__cast<long_long,std::ratio<1ll,1000000ll>>"
     },
     {
       "address": "0x556ae",
@@ -17186,9 +17267,10 @@
       "mode": "Thumb",
       "qualified_name": "std::chrono::operator-",
       "relative_path": "functions/0x556ae.c",
-      "sha256": "13bab7941e5b35d1eb72f13dc18f9482f9df5a7e41b34375523178ad6695c042",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7a7d992a0cdded652233fb1b08eadbb9ddc4856b969920df45d4190c6273567",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::chrono::TEMPNAMEPLACEHOLDERVALUE、count、std::ratio<1ll,1000000ll>>::duration<long_long,std::ratio<1ll,1ll>,void>、std::ratio<1ll,1000000ll>>::duration<long_long,void>；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x5570a",
@@ -17197,9 +17279,10 @@
       "mode": "Thumb",
       "qualified_name": "std::this_thread::sleep_for<long_long,std::ratio<1ll,1000000ll>>",
       "relative_path": "functions/0x5570a.c",
-      "sha256": "5084a5a8d072f8dd084a7bccc990996e4e53a266db967f65e0b59852a488067f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cabd3e4fdcdd400542065498ce764ca35857a7a441a994005f3edc9df57002cd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::this_thread::sleep_for<long long, std::ratio<1ll, 1000000ll> >、std::this_thread::sleep_for<long_long,std::ratio<1ll,1000000ll>>、zero、std::ratio<1ll,1ll>>,long_long,std::ratio<1ll,1000000ll>>、std::ratio<1ll,1000000000ll>>,long_long,std::ratio<1ll,1000000ll>>；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x557b6",
@@ -17338,9 +17421,10 @@
       "mode": "Thumb",
       "qualified_name": "std::allocate_shared<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,OALVideoSink*>",
       "relative_path": "functions/0x55926.c",
-      "sha256": "6d5e30e78ab03f778852c8813dce3fbe41c9372459fb8c8c6fbc0f9449870a7f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "102cc38d0e5b271e28b16b59f8fd03411b213d26054368cc5cbc05522ad36f30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<VideoSinkCallbacks>, OALVideoSink*>、std::allocator<VideoSinkCallbacks>,OALVideoSink*>、shared_ptr<std::allocator<VideoSinkCallbacks>,OALVideoSink*>"
     },
     {
       "address": "0x5594e",
@@ -17369,9 +17453,10 @@
       "mode": "Thumb",
       "qualified_name": "std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,std::ratio<1000ll,1ll>,long_long,false,true>::__cast<long_long,std::ratio<1ll,1000000ll>>",
       "relative_path": "functions/0x559a2.c",
-      "sha256": "85bf658a33e3c3657926850d388c97a95774bac79e3a21e16a5d330e89ddbf1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6d859db3ff21c89aa2ff2eb53c1195a813ac20305542aeea1f2cb0e69bc14b2d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __cast<long long, std::ratio<1ll, 1000000ll> >、count、CARRY4、std::ratio<1ll,1000000000ll>>::duration<long_long,void>"
     },
     {
       "address": "0x559fe",
@@ -17530,9 +17615,10 @@
       "mode": "Thumb",
       "qualified_name": "std::chrono::duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>,long_long,std::ratio<1ll,1ll>>",
       "relative_path": "functions/0x55c3e.c",
-      "sha256": "56550d547217770e8bf9c330a44852e1941912f50cf05805d18e1668c7f81af9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be007ecd3c73b4b990ba5ffdaefb038655aad2190a1c77d7b37fd3c4cd8b875a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::ratio<1ll, 1000000ll> >, long long, std::ratio<1ll, 1ll> >、std::ratio<1ll,1000000ll>>,long_long,std::ratio<1ll,1ll>>、__cast<long_long,std::ratio<1ll,1ll>>"
     },
     {
       "address": "0x55c5c",
@@ -17681,9 +17767,10 @@
       "mode": "Thumb",
       "qualified_name": "std::chrono::__duration_cast_impl<std::chrono::duration<long_long,std::ratio<1ll,1000000ll>>,std::ratio<1000000ll,1ll>,long_long,false,true>::__cast<long_long,std::ratio<1ll,1ll>>",
       "relative_path": "functions/0x55e3c.c",
-      "sha256": "daed3223c3cc594578e78b0cf6e4fc3c93469285f4f308e5a595da355dcccc67",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b2f876e6f90702b2e32f28be52373dfab86f70d01defafc289b2bc87b41250c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __cast<long long, std::ratio<1ll, 1ll> >、count、std::ratio<1ll,1000000ll>>::duration<long_long,void>"
     },
     {
       "address": "0x55e8c",
@@ -17872,9 +17959,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>",
       "relative_path": "functions/0x562b6.c",
-      "sha256": "ad2858ae03ac06b419b719774df4b8ccdbac60d6a984869f62424611dd13812a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "835fced0a9b329504abe1dfd6f824dadb353d69d660c8985dd841c59b7471d76",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 allocate、__allocated_ptr"
     },
     {
       "address": "0x562dc",
@@ -18373,9 +18461,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Sp_counted_ptr_inplace<VideoSinkCallbacks,std::allocator<VideoSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc",
       "relative_path": "functions/0x56a16.c",
-      "sha256": "a470942dfa0812d97590467d43b374498ba0598ae827daaaaf3522874146bff2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "531ad9a1f6879226e44cf71b56cb2f30a2c57dd591aaa5e7ec456a29f91d4bfe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _Impl::_M_alloc、_S_get"
     },
     {
       "address": "0x56a2e",
@@ -18834,9 +18923,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoFocusECReport::name[abi:cxx11]",
       "relative_path": "functions/0x57350.c",
-      "sha256": "d6c0439c20d288c71f01d6c5619ee06c2485c39217e840f20e8680894b11f9fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a3437289b4f5e1c3e5bb62134d1f8b7dc5abbbe610d61d6cd4e63b0f33bb8d53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoFocusECReport::name_abi_cxx11_、classname_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x5736c",
@@ -18845,9 +18935,10 @@
       "mode": "Thumb",
       "qualified_name": "VideoFocusECReport::classname[abi:cxx11]",
       "relative_path": "functions/0x5736c.c",
-      "sha256": "362b553a904a7750df349fa50f3dd348d882b42c70a58534caeea0b1167676a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb3a3a886e367c8e1e5737a3eb92f574961a3cbcc77e9a5973b9a0e8e9e4fc30",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 VideoFocusECReport::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"VideoFocusECReport\"；返回处理结果"
     },
     {
       "address": "0x573b8",
@@ -18866,9 +18957,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioFocusECReport::name[abi:cxx11]",
       "relative_path": "functions/0x573f4.c",
-      "sha256": "80f652b37aec0224e0b8c0e203b53339e79a6aed872674676284f423f2ca4413",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d98d8d6fbf4e472eaf160668201b1ab4ac212c2e7008d6ff080b3ef4185ad979",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioFocusECReport::name_abi_cxx11_、classname_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x57410",
@@ -18877,9 +18969,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioFocusECReport::classname[abi:cxx11]",
       "relative_path": "functions/0x57410.c",
-      "sha256": "c45ef019c77c45b14765ba8526e2a060f526fce1c331920324f86a76793f1c2c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd9e1aaae4f766eb539b3b84aa382c4437ed79787905089ba33673fc86cbd0c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioFocusECReport::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"AudioFocusECReport\"；返回处理结果"
     },
     {
       "address": "0x5745c",
@@ -18898,9 +18991,10 @@
       "mode": "Thumb",
       "qualified_name": "PhoneStatusMessageChangeECReport::name[abi:cxx11]",
       "relative_path": "functions/0x57498.c",
-      "sha256": "7b9c8824c75cf2ad2d52059100f7ad1858f808caef1831431455d8fc88788ba7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30cb2dd714eee0a59625087709ca8295fffc1bcb4ec3f851c1e123e3ddc1ac44",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PhoneStatusMessageChangeECReport::name_abi_cxx11_、classname_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x574b4",
@@ -18909,9 +19003,10 @@
       "mode": "Thumb",
       "qualified_name": "PhoneStatusMessageChangeECReport::classname[abi:cxx11]",
       "relative_path": "functions/0x574b4.c",
-      "sha256": "12fa52abc5e6ed955b9ade36dd32da2c70c79d37070c0c833ff5b19ea00acef5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41ce437b0230c504406f5dcbbcd37898a0011f73248c1aa596d8701b3fabb21a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 PhoneStatusMessageChangeECReport::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"PhoneStatusMessageChangeECReport\"；返回处理结果"
     },
     {
       "address": "0x57500",
@@ -18930,9 +19025,10 @@
       "mode": "Thumb",
       "qualified_name": "BluetoothCallRequestECReport::name[abi:cxx11]",
       "relative_path": "functions/0x575bc.c",
-      "sha256": "9463bc999381591e514e74bcdbb58d803c3b23a34826ed3501b7833b0231b86f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f3183480f3e351e6ae4af8adb9b9900d4d3669a981d34d9874b863d171fc1f3b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BluetoothCallRequestECReport::name_abi_cxx11_、classname_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x575d8",
@@ -18941,9 +19037,10 @@
       "mode": "Thumb",
       "qualified_name": "BluetoothCallRequestECReport::classname[abi:cxx11]",
       "relative_path": "functions/0x575d8.c",
-      "sha256": "60b0805e8a64402867df45aacef7c65fa00afedf5473a06ea520dc547546fd09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3bf6b249525ab9816a17bdd9674c066b521dcad5f6d38a028496c02155258d73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BluetoothCallRequestECReport::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"BluetoothCallRequestECReport\"；返回处理结果"
     },
     {
       "address": "0x57624",
@@ -19752,9 +19849,10 @@
       "mode": "Thumb",
       "qualified_name": "Semaphore::down",
       "relative_path": "functions/0x58176.c",
-      "sha256": "8fa5218e45953b02ccf3076fce9227f71351b139345ba8b53e08134c7fea94f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d166739194210d6519edf1d7fddc14f8781ee4bd69d28fe77ad4ad9cc6523e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 Semaphore::down、sem_wait；返回处理结果"
     },
     {
       "address": "0x5819a",
@@ -19763,9 +19861,10 @@
       "mode": "Thumb",
       "qualified_name": "Semaphore::up",
       "relative_path": "functions/0x5819a.c",
-      "sha256": "0a7bcc217c6c9fe6e1fa0a6f9249075f83a84a35a137c059fb2e7a448b2a9401",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "62561b850a4fd5c725fdeaba9305828758035ff63e399be7f272c57bc6e21f45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 Semaphore::up、sem_post；返回处理结果"
     },
     {
       "address": "0x581be",
@@ -19792,9 +19891,10 @@
       "mode": "Thumb",
       "qualified_name": "OALWorkQueueThread::run",
       "relative_path": "functions/0x582a4.c",
-      "sha256": "9c4e0f9495e543c1ee12b09c8176dc46023cd2d35aa3d62666068973c59db4f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4742f071464667f4b5df32e82b851e8541e473ee8c40905bbfbcb8ad5d4fde37",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALWorkQueueThread::run、OALWorkQueue::dequeueWork、OALThread::yield、shared_ptr；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x58344",
@@ -19813,9 +19913,10 @@
       "mode": "Thumb",
       "qualified_name": "OALWorkQueue::start",
       "relative_path": "functions/0x58372.c",
-      "sha256": "cec87ac2ef15fbf021e8106e3e0d3ab98855d3416e75b2fc71c471db860cf937",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df2a592f4b54f014f8027767fdd7d752394b80af058b2738c15687f29459f97d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALWorkQueue::start、operator_new__、OALWorkQueueThread::OALWorkQueueThread、setName、OALThread::setPriority；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x5846a",
@@ -19824,9 +19925,10 @@
       "mode": "Thumb",
       "qualified_name": "OALWorkQueue::queueWork",
       "relative_path": "functions/0x5846a.c",
-      "sha256": "d9c0d1ff54cc304ec8ead5d4599c362ab4475250846ab9bd8a20cd450cb99a7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e623ee43c7637a90375ffa27a65c6f83bd422de63e258675643ce658fbb1682a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALWorkQueue::queueWork、Autolock::Autolock、push_back、Autolock::~Autolock、Semaphore::up；返回处理结果"
     },
     {
       "address": "0x584ba",
@@ -19835,9 +19937,10 @@
       "mode": "Thumb",
       "qualified_name": "OALWorkQueue::size",
       "relative_path": "functions/0x584ba.c",
-      "sha256": "c5b5f9c89239399d51a9328594855d0ce3765fd88bc6d8c6af2af3a79df4ccac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "372a448057922811eb81124be08896fd052b13b441822621ec8ede3617c4401d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALWorkQueue::size；返回处理结果"
     },
     {
       "address": "0x584d4",
@@ -19846,9 +19949,10 @@
       "mode": "Thumb",
       "qualified_name": "OALWorkQueue::dequeueWork",
       "relative_path": "functions/0x584d4.c",
-      "sha256": "3981871ea15832be57a61ffdcbad8f9dd4bfc4ec1ce0176deb29767e7b111151",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e110e48c33fd4b32fc8883299c03c660234f272bfab048d05d03e974666e06c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALWorkQueue::dequeueWork、Semaphore::down、Autolock::Autolock、size、shared_ptr；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x58562",
@@ -19857,9 +19961,10 @@
       "mode": "Thumb",
       "qualified_name": "OALWorkQueue::shutdown",
       "relative_path": "functions/0x58562.c",
-      "sha256": "290f92618180373fc2f32bda8b04bdda6accf2172b0d6286b6418f277c73630e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d39043932bc84cc274c0df992045f05b01b4f1d6bdabfed08363426486d2f3a3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALWorkQueue::shutdown、Semaphore::up、OALThread::join、operator_delete__；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x58606",
@@ -20008,9 +20113,10 @@
       "mode": "Thumb",
       "qualified_name": "std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::pop_front",
       "relative_path": "functions/0x58874.c",
-      "sha256": "58d21fe358a41cd51d1452e92275cf081f25bdb3090fba664a0bd26b7893bd0b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55c7fa3eb5e2a3959a2dad9c9a1b83e03df9159e2937012bdbc1981060910d90",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_pop_front_aux、std::shared_ptr<OALWorkItem>>>:: destroy<std::shared_ptr<OALWorkItem>>；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x588b4",
@@ -20069,9 +20175,10 @@
       "mode": "Thumb",
       "qualified_name": "std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_push_back_aux<std::shared_ptr<OALWorkItem>const&>",
       "relative_path": "functions/0x58968.c",
-      "sha256": "45cf00ef4e3be42915f6c468d1acc04fe8e7f8f6e22a82891c697d3812c9c5ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "86b090a422efe94e0d845b61e32bccca532158320f82e24416c3097d3279a222",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_push_back_aux<std::shared_ptr<OALWorkItem> const&>、size、max_size、std::__throw_length_error、_M_reserve_map_at_back；使用字符串 \"cannot create std::deque larger than max_size…\"；根据条件分支处理"
     },
     {
       "address": "0x589f4",
@@ -20080,9 +20187,10 @@
       "mode": "Thumb",
       "qualified_name": "std::operator-",
       "relative_path": "functions/0x589f4.c",
-      "sha256": "b4995e8f5fc99082613538958a2e0827ab421448c4122a9c4873b76c0099bd7d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43faf726330a0c2dda73c2cd6622730d3da7252b70c5d09ab26022af972fb08f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::TEMPNAMEPLACEHOLDERVALUE、_S_buffer_size；读写参数对象字段"
     },
     {
       "address": "0x58a3c",
@@ -20121,9 +20229,10 @@
       "mode": "Thumb",
       "qualified_name": "std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_pop_front_aux",
       "relative_path": "functions/0x58a90.c",
-      "sha256": "57b4eca62a93c09e713393f53aa8ef419737400c2be863558e1e0a544edaf4a8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eddb22e35734f7d36e2772853c1033ab9d6ef2937b7373f963adba8438d0e1b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_get_Tp_allocator、std::shared_ptr<OALWorkItem>>>:: destroy<std::shared_ptr<OALWorkItem>>、_M_deallocate_node、_M_set_node；读写参数对象字段"
     },
     {
       "address": "0x58ae0",
@@ -20172,9 +20281,10 @@
       "mode": "Thumb",
       "qualified_name": "std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_reserve_map_at_back",
       "relative_path": "functions/0x58b60.c",
-      "sha256": "c908454a4ac1d4c388398a95594db3453dc1dd299a153d5dc6b761ea9fb10204",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b3baa9412465d116ded653a956e5d91d270177782aafeaee370073b5eead13f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_reallocate_map；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x58b96",
@@ -20193,9 +20303,10 @@
       "mode": "Thumb",
       "qualified_name": "std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_S_max_size",
       "relative_path": "functions/0x58bae.c",
-      "sha256": "9f1252a8764e1232d2d797ab3069c3bdf4761d71c82ead342af56cb516a4139a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e49a0939e7118c6a8082b902ef6cf7b4bd608b3b18c131bd159e1fa8bca609b2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 max_size、min<unsigned_int>"
     },
     {
       "address": "0x58be2",
@@ -20204,9 +20315,10 @@
       "mode": "Thumb",
       "qualified_name": "std::deque<std::shared_ptr<OALWorkItem>,std::allocator<std::shared_ptr<OALWorkItem>>>::_M_reallocate_map",
       "relative_path": "functions/0x58be2.c",
-      "sha256": "da9218c0e1ef7f1beb187324b77d136876521026035fe13ac4a103d2b83acd6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e55b946b9b850f31a5ddd4883bf47fab304cb764cda8d3c0dba3bef2b8f5a68e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::shared_ptr<OALWorkItem>**,std::shared_ptr<OALWorkItem>**>、max<unsigned_int>、_M_allocate_map、_M_deallocate_map、_M_set_node；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x58d18",
@@ -20355,9 +20467,10 @@
       "mode": "Thumb",
       "qualified_name": "OALCirculationBuffer::get",
       "relative_path": "functions/0x58f7a.c",
-      "sha256": "80a37d1960bf260fea7dbdabbfc3f097d902e2e01a299ee2a2bc52e7af858d47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1261cf4363e7486294ce1f385cadf0936b8f865300b432a3d6a4c0bc5c40ab68",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALCirculationBuffer::get、pthread_mutex_lock、memcpy、__aeabi_uidivmod、pthread_mutex_unlock；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x59064",
@@ -20366,9 +20479,10 @@
       "mode": "Thumb",
       "qualified_name": "OALCirculationBuffer::put",
       "relative_path": "functions/0x59064.c",
-      "sha256": "c0a88d559112a5b52d2ca78fa705baf87ce457c0b406f799bf85795a892cfce7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "59413cfaa1e24cccbdbf996d588481de4e14bb7359245f1a2277f0e9df95876d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALCirculationBuffer::put、pthread_mutex_lock、memcpy、__aeabi_uidivmod、pthread_mutex_unlock；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x59142",
@@ -20437,9 +20551,10 @@
       "mode": "Thumb",
       "qualified_name": "OALThread::callback",
       "relative_path": "functions/0x591e4.c",
-      "sha256": "96cbc8be67593e40396af32758ef1172a6cc4edb8ff2c19bf0c87423bc452348",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2bb021b8bb8bd56d317b25a602d24d5a801fcd44bdc42b0ee6dae2a8ce01da0d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALThread::callback；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x59206",
@@ -20468,9 +20583,10 @@
       "mode": "Thumb",
       "qualified_name": "OALThread::start",
       "relative_path": "functions/0x59252.c",
-      "sha256": "ecec47fc478f3090ac77c67d2a9a335b9912156c9de37223ea26d2aec7209d1e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "85036e3b5cf0ba4d70d7d8450c91480a2b31818c7ad50e54f2d9f6596f89be5e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALThread::start、pthread_attr_init、sched_get_priority_min、sched_get_priority_max、pthread_attr_setschedparam；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x592e8",
@@ -20479,9 +20595,10 @@
       "mode": "Thumb",
       "qualified_name": "OALThread::join",
       "relative_path": "functions/0x592e8.c",
-      "sha256": "8b8ddb2a77b705faa6876723b7ed111017b1471c44224b432c45a4a15bedee07",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "439602a8f46eb87480cb2b763a054041c6ff7c2648a097aecba2fbfdeaf5da46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALThread::join、pthread_join；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x5932c",
@@ -20620,9 +20737,10 @@
       "mode": "Thumb",
       "qualified_name": "OALAudioSink::shutdown",
       "relative_path": "functions/0x59794.c",
-      "sha256": "eeb0c0a8a73cea5064eb06c0ec3e5749f785dc1192ac4815858f59de7012949f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e538af6f7c4a83dd5b097abe303b0a0249481217990320668e4c5cc93afaec7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALAudioSink::shutdown、OALWorkQueue::shutdown、Autolock::Autolock、get、shared_ptr；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x59846",
@@ -20631,9 +20749,10 @@
       "mode": "Thumb",
       "qualified_name": "OALAudioSink::internalEvent",
       "relative_path": "functions/0x59846.c",
-      "sha256": "156ed5d88a89af8e9903775a5de10a71ae70b70cfe5ed5430d7a6822d4a5f2a2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d5f3c23ac74b2e8138adfa8512a0dad0417a3ea4cbaeda3f6e4d571261153bde",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALAudioSink::internalEvent、Autolock::Autolock、get、shared_ptr、fwrite；使用字符串 \"audio player is NULL\"；根据条件分支处理"
     },
     {
       "address": "0x599a0",
@@ -20732,9 +20851,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioSessionStartWorkItem::run",
       "relative_path": "functions/0x59d00.c",
-      "sha256": "6f4a8fee1a8666ce1024873acdd80af7e59a266184be0bdb36eb0b27d9d25f35",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cff06529a376d606af4ac4288e2f8548c979a10b138e3572679d4ee96f55cf2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioSessionStartWorkItem::run、operator_new、AudioSessionECReport::AudioSessionECReport、std::shared_ptr<ECReportEvent>::shared_ptr<AudioSessionECReport,void>、OALEventCenter::sendEvent；使用字符串 \"create audio player fail\"；根据条件分支处理"
     },
     {
       "address": "0x59ecc",
@@ -20743,9 +20863,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioSessionStopWorkItem::run",
       "relative_path": "functions/0x59ecc.c",
-      "sha256": "3086ea6734e54661bf28ace9e798c6c28ada3d1a302f5a6851ffae9360becc13",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6826876bf848b30049723d81f8d3c62a606a8de686da741f502a70e0cf714422",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioSessionStopWorkItem::run、Autolock::Autolock、get、shared_ptr、fwrite；使用字符串 \"audio player is NULL\"；根据条件分支处理"
     },
     {
       "address": "0x5a00c",
@@ -20754,9 +20875,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioSessionDataAvailableWorkItem::run",
       "relative_path": "functions/0x5a00c.c",
-      "sha256": "4dfb4ca9c379a9dcef11807fb3d7dd2c4e35919679aa6131e5b51e60f09ab82b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "875b0995087325e96de88c928fd439ca186ff1e490322bd4dc165828f659878d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioSessionDataAvailableWorkItem::run、Autolock::Autolock、get、fwrite、fputc；使用字符串 \"audio player is NULL\"；根据条件分支处理"
     },
     {
       "address": "0x5a0bc",
@@ -20815,9 +20937,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioSessionECReport::name[abi:cxx11]",
       "relative_path": "functions/0x5a1a0.c",
-      "sha256": "a416df659768edbf1a603e1bf2b8cb39fcc357ab3e73ab62e06dc0f961260ea7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "71cb7529301bacefed6c34e5f4707e311e8aa651f351bd9242af6d7ba7c9f918",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioSessionECReport::name_abi_cxx11_、classname_abi_cxx11_；返回处理结果"
     },
     {
       "address": "0x5a1bc",
@@ -20826,9 +20949,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioSessionECReport::classname[abi:cxx11]",
       "relative_path": "functions/0x5a1bc.c",
-      "sha256": "e22085767ca52a58a909f2a72e57f486e149395a2f0d567858c94d868766e4a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5da4dd1cb806dbdd4d238a942b5f739a204bc3e8dd459428940c08cabb1927dc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 AudioSessionECReport::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"AudioSessionECReport\"；返回处理结果"
     },
     {
       "address": "0x5a208",
@@ -21127,9 +21251,10 @@
       "mode": "Thumb",
       "qualified_name": "std::allocate_shared<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,OALAudioSink*>",
       "relative_path": "functions/0x5a656.c",
-      "sha256": "7db937c624a2245ecf9baea8be1a42ff96b34dab77697eb050db51687632e9d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc7faef731b7acc26ec950837cb29e0499466a50a418b4568269824e2a9ce1b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<MediaAudioSinkCallbacks>, OALAudioSink*>、std::allocator<MediaAudioSinkCallbacks>,OALAudioSink*>、shared_ptr<std::allocator<MediaAudioSinkCallbacks>,OALAudioSink*>"
     },
     {
       "address": "0x5a67e",
@@ -21178,9 +21303,10 @@
       "mode": "Thumb",
       "qualified_name": "std::allocate_shared<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,OALAudioSink*>",
       "relative_path": "functions/0x5a702.c",
-      "sha256": "835a6f1bfe6c87e59b1e2cc3380f78602c1cefb04621b1db8eacac430e86ba6d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2ae4cd722398846f5e051bfc9b635178933df9901fd2d10a1da7a4fcf10d18cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<NavAudioSinkCallbacks>, OALAudioSink*>、std::allocator<NavAudioSinkCallbacks>,OALAudioSink*>、shared_ptr<std::allocator<NavAudioSinkCallbacks>,OALAudioSink*>"
     },
     {
       "address": "0x5a72a",
@@ -21739,9 +21865,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>",
       "relative_path": "functions/0x5b18e.c",
-      "sha256": "cc5c4aabab5f4e7167903841a687f381cccb5afdc555ad734b7310bcb1a9a9d7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb73ca3bbd3e99f4184e2e500fba99ce22b769480afba3e77875a23e988d86db",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 allocate、__allocated_ptr"
     },
     {
       "address": "0x5b1b4",
@@ -21850,9 +21977,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>>>",
       "relative_path": "functions/0x5b344.c",
-      "sha256": "2aa2e84f44e7121a4501e4e3f2ea959e3e3363c4acdd18c0d6a85618235b94e5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7dd9fa418cfdbfcc6d62a9dccc62b99997b9c7fb17f2b8ad67afeaa819956ec1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 allocate、__allocated_ptr"
     },
     {
       "address": "0x5b36a",
@@ -22591,9 +22719,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Sp_counted_ptr_inplace<NavAudioSinkCallbacks,std::allocator<NavAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc",
       "relative_path": "functions/0x5be2a.c",
-      "sha256": "d2b475a84e394410627bb8aba22056693834fe2faab7a1df098af5dac4dfe614",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1e642ce8b54f96087279a60cf21aa729743c426d00f3b8f0d9c8b70954cc2f0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _Impl::_M_alloc、_S_get"
     },
     {
       "address": "0x5be42",
@@ -22612,9 +22741,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Sp_counted_ptr_inplace<MediaAudioSinkCallbacks,std::allocator<MediaAudioSinkCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc",
       "relative_path": "functions/0x5be5c.c",
-      "sha256": "2fe2553250675dc0e5d1e117d221083ba9abb7533c14f5461d9d32e873e3336d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a28b1d3836255233f7d7edf148a8930577289f77b08026185cc5076a05b29a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _Impl::_M_alloc、_S_get"
     },
     {
       "address": "0x5be74",
@@ -22743,9 +22873,10 @@
       "mode": "Thumb",
       "qualified_name": "OALInputSource::externalEvent",
       "relative_path": "functions/0x5c006.c",
-      "sha256": "fd4fea280ea188395986a29c2ebd734c59e647546ae90d201e8ede1c30c932da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f9d8b81206464e0bc5fbcc327472602ee2cc9cece6e383ba85f9876e0192b88d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALInputSource::externalEvent、TouchECEvent::classname_abi_cxx11_、std::__cxx11::string::~string、SystemKeyECEvent::classname_abi_cxx11_、BtnKeyECEvent::classname_abi_cxx11_；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x5c230",
@@ -22754,9 +22885,10 @@
       "mode": "Thumb",
       "qualified_name": "SystemKeyECEvent::classname[abi:cxx11]",
       "relative_path": "functions/0x5c230.c",
-      "sha256": "6af94185e3343ec8e2ed687de340992e3a0ab7dc4706f2ce076656fe90f4ca41",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "574b925c74c8d575a1e7bd9586c12c4bb6799e636d8520cf44f6b17261c85775",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 SystemKeyECEvent::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"SystemKeyECEvent\"；返回处理结果"
     },
     {
       "address": "0x5c27c",
@@ -22765,9 +22897,10 @@
       "mode": "Thumb",
       "qualified_name": "BtnKeyECEvent::classname[abi:cxx11]",
       "relative_path": "functions/0x5c27c.c",
-      "sha256": "0baad454fd0b5948fb025205c51683605b0684867c49a28348ac6420de7b86f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb1b2f560bd57ea7949ad9335f944f552c3ed13339c81545140b5ed741248bc5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BtnKeyECEvent::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"BtnKeyECEvent\"；返回处理结果"
     },
     {
       "address": "0x5c2c8",
@@ -22776,9 +22909,10 @@
       "mode": "Thumb",
       "qualified_name": "OpenPageKeyECEvent::classname[abi:cxx11]",
       "relative_path": "functions/0x5c2c8.c",
-      "sha256": "e7b84e399ad166e4cd8c3579fcacfa1fffc7e2b03b412f091451c546d6902845",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96f658f3dfc3a99a43e7d88f76a972be6ef7b0c0c48a49866dc851c46c7e4822",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OpenPageKeyECEvent::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"OpenPageKeyECEvent\"；返回处理结果"
     },
     {
       "address": "0x5c314",
@@ -22787,9 +22921,10 @@
       "mode": "Thumb",
       "qualified_name": "TouchECEvent::classname[abi:cxx11]",
       "relative_path": "functions/0x5c314.c",
-      "sha256": "07fa5f98e8d38aa244e4dab05fa629620081fe61cc40032e34516a755216c987",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b03e1b710277636a337ad86659f652eb0283cf16a84eff543415b8850f922fe",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 TouchECEvent::classname_abi_cxx11_、allocator、std::__cxx11::string::string；使用字符串 \"TouchECEvent\"；返回处理结果"
     },
     {
       "address": "0x5c360",
@@ -22857,9 +22992,10 @@
       "mode": "Thumb",
       "qualified_name": "OALAudioSource::start",
       "relative_path": "functions/0x5c598.c",
-      "sha256": "95593fe2b1278fbdf5c155954ca4749840c3da922eb8d33e41f666f766d3255e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "856a86353b889f3d22f7d1e7835e5717caa5b3046d0ae1ab0c880745f8fac112",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALAudioSource::start、OALWorkQueue::setInvokerName、OALWorkQueue::start；使用字符串 \"EC-AudSr\"；返回处理结果"
     },
     {
       "address": "0x5c5c8",
@@ -22868,9 +23004,10 @@
       "mode": "Thumb",
       "qualified_name": "OALAudioSource::shutdown",
       "relative_path": "functions/0x5c5c8.c",
-      "sha256": "103e02a6624daf1a5058a6119e66655eee06aecd3d7a26cad478c42a379cb243",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "064e183ef2e886aeab8eadbfcf3323b26b5ac512d266d26810fcff98733f13de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALAudioSource::shutdown、get、RecordWorkItem::stop、OALWorkQueue::shutdown；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x5c60e",
@@ -22929,9 +23066,10 @@
       "mode": "Thumb",
       "qualified_name": "RecordWorkItem::run",
       "relative_path": "functions/0x5c750.c",
-      "sha256": "56ae36f9a5c17c3db92ac820b7214dc9698ab32a44c1dba212423a6ed43ebcbd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08c733c6326eecf868a3f29a2400aba2d3d421863e61d7461d817cdf1c9a6856",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RecordWorkItem::run、std::mutex::lock、std::mutex::unlock、IoBuffer::raw、IoBuffer::size；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x5c8b0",
@@ -22939,9 +23077,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x5c8b0.c",
-      "sha256": "cf8a4c6bf5cce8c3f356f75fbfedc71145a5c1996b3e61d19516147e92e53a4f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eaa4d27f75efb8569945f3c2db6825c3a330e743ba62a150b9f59526380a24d1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0005c378、pthread_mutex_lock；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x5c8e0",
@@ -22949,9 +23088,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x5c8e0.c",
-      "sha256": "9db04180f22a393dc24aa3f24481ba7bae160fd1b2439593576d3249749a3351",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04ca132f61ef21e30349e8c32888a0c90d158302a966d93c7bfaa8e4a7b828af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_0005c378、pthread_mutex_unlock；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x5c910",
@@ -22960,9 +23100,10 @@
       "mode": "Thumb",
       "qualified_name": "std::mutex::lock",
       "relative_path": "functions/0x5c910.c",
-      "sha256": "0f6aef5e2a36410850d5e7429a2fe242fe9f3fd3774fd1d5c2e4e1b3dd712e46",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55251f0fc028094c8e8ff810f1aeec1b1cfcdc7aca74e239556ea4147c0e6c43",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::mutex::lock、FUN_0005c8b0、std::__throw_system_error；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x5c936",
@@ -23091,9 +23232,10 @@
       "mode": "Thumb",
       "qualified_name": "RecordWorkItem::stop",
       "relative_path": "functions/0x5cb34.c",
-      "sha256": "dfedc1a7d90ac2f76ae9f42390b23eca9a48d15d59e7fc36b9bc8c5b79657a1c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0704cc39a21ede62f58a911c5e11398bd98dd521417ec3228ec77b7e281a2a93",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 RecordWorkItem::stop、std::mutex::lock、std::mutex::unlock；返回处理结果"
     },
     {
       "address": "0x5cb60",
@@ -23282,9 +23424,10 @@
       "mode": "Thumb",
       "qualified_name": "std::allocate_shared<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,OALAudioSource*>",
       "relative_path": "functions/0x5cd92.c",
-      "sha256": "f744ab69c293ee1141babaa68cedeb3a32182601dd1c2374dac46de7c3c2fcc4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9168ce1475504f4aaefd33de5e2d01127e95ed86102db0170d0748cb6c3e6933",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<AudioRecordCallbacks>, OALAudioSource*>、std::allocator<AudioRecordCallbacks>,OALAudioSource*>、shared_ptr<std::allocator<AudioRecordCallbacks>,OALAudioSource*>"
     },
     {
       "address": "0x5cdba",
@@ -23643,9 +23786,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__allocate_guarded<std::allocator<std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>>>",
       "relative_path": "functions/0x5d3ea.c",
-      "sha256": "652edbf52a0d3f032c31b45f6c4e947f18a150c42497998eaa660673ef5f8859",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4068563471e4d243d08c6c0f33943d1a353a67c3fa895329dcb5dc0a93e27b83",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 allocate、__allocated_ptr"
     },
     {
       "address": "0x5d410",
@@ -24074,9 +24218,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Sp_counted_ptr_inplace<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,(__gnu_cxx::_Lock_policy)2>::_Impl::_M_alloc",
       "relative_path": "functions/0x5da4e.c",
-      "sha256": "f39b47637f6487a6141211c47209ef82f31a23794669b8761fdb80d0cb8f3359",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "06d3b53dd6df2ff7d1ee653f1078d39296322f03d16788660c83b77aa93f2d7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _Impl::_M_alloc、_S_get"
     },
     {
       "address": "0x5da66",
@@ -24265,9 +24410,10 @@
       "mode": "Thumb",
       "qualified_name": "ECSink::getQRCodeUrlRequest",
       "relative_path": "functions/0x5dcc8.c",
-      "sha256": "3bc57374908b7689d8899f79bfc31c76e27ea1391edca5ec5f59c21fcd6e0397",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63fd2040f3f62bebdfab0fed6489e000a08fb952fca44f9fe7f71a91ce97b64c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ECSink::getQRCodeUrlRequest、ECIntegration::getQRCodeUrlRequest；返回处理结果"
     },
     {
       "address": "0x5dcf8",
@@ -24346,9 +24492,10 @@
       "mode": "Thumb",
       "qualified_name": "OALEventCenter::start",
       "relative_path": "functions/0x5de22.c",
-      "sha256": "eb3884065ece93702123469bbbb16bc3293a3043a2335b9db4ade2a565e23c7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0eae7d6aaff5b1e5abc94fff0d01f8dcb4e96ab6078e4766338b1042384d3057",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALEventCenter::start、ReportEventQueue::start、InternalEventQueue::start；返回处理结果"
     },
     {
       "address": "0x5de48",
@@ -24357,9 +24504,10 @@
       "mode": "Thumb",
       "qualified_name": "OALEventCenter::shutdown",
       "relative_path": "functions/0x5de48.c",
-      "sha256": "aec5e0e7dc14a8f6abc93cdfd93ab3de55e05e5325ede0143eff7152adf49e62",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe93ad1363ebf946397bb836c98b3c5a3468712a64253d30f894bafc6e0e0d86",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALEventCenter::shutdown、ReportEventQueue::shutdown、InternalEventQueue::shutdown；返回处理结果"
     },
     {
       "address": "0x5de6e",
@@ -24418,9 +24566,10 @@
       "mode": "Thumb",
       "qualified_name": "OALEventCenter::process",
       "relative_path": "functions/0x5df0a.c",
-      "sha256": "eea6fb10ef31262684394cd0d0318ff259caeeeb737076e264d89fc5ed0798f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "afebc5c75740885d8833392cb52ffbbeb51a4410b961578d24cc23da5ef657cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALEventCenter::process、fwrite、fputc、ECIntegration::internalEventProcess、begin；使用字符串 \"InternalEvent error, unknown event type\"；根据条件分支处理"
     },
     {
       "address": "0x5e118",
@@ -24429,9 +24578,10 @@
       "mode": "Thumb",
       "qualified_name": "OALEventCenter::process",
       "relative_path": "functions/0x5e118.c",
-      "sha256": "42846008a7c818c0fb284fcc8d408ee1291c5c440e0f6a64218c5b92b83839c4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a958ba602e4d2ee5b44f8bd77e8d4f57779af540ebab7be82976bdf7d1c5761a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 OALEventCenter::process、ECIntegration::externalEventProcess、begin、end、shared_ptr；使用字符串 \"ECEvent error, no service handle\"；根据条件分支处理"
     },
     {
       "address": "0x5e230",
@@ -24530,9 +24680,10 @@
       "mode": "Thumb",
       "qualified_name": "InternalEventWorkItem::run",
       "relative_path": "functions/0x5e450.c",
-      "sha256": "c002774de46168b046c55ef14970ce6cbefbed721c0b302a7d22c7c1a67513b9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6cae2585f9511adf81fc38a9fc5aad7f0918d77ea425270d69c079281d2aab5e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 InternalEventWorkItem::run；返回处理结果；反编译提示：通过 *piVar1 + 8 处的函数指针间接调用"
     },
     {
       "address": "0x5e47a",
@@ -24541,9 +24692,10 @@
       "mode": "Thumb",
       "qualified_name": "InternalEventQueue::start",
       "relative_path": "functions/0x5e47a.c",
-      "sha256": "3f6b4fc3f75ce9f0ddb6393089f2728673e9a5eaefbcd5f53ef5df853688573d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6bf290745197d233be22304d9d9c62df262e9029ee305b09a20d98147b33f1f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 InternalEventQueue::start、OALWorkQueue::setInvokerName、OALWorkQueue::start；使用字符串 \"AA-IntrEQ\"；返回处理结果"
     },
     {
       "address": "0x5e4a8",
@@ -25042,9 +25194,10 @@
       "mode": "Thumb",
       "qualified_name": "ReportEventWorkItem::run",
       "relative_path": "functions/0x5ecf2.c",
-      "sha256": "355f261ba170c9ae3064d854043c6c169ccd203447ebb69d6af73672169a4ff1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89b40d2bbdee49916f118ff0cc4ef508917957662a253248b9aae69687e795a0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ReportEventWorkItem::run、get；返回处理结果"
     },
     {
       "address": "0x5ed26",
@@ -25053,9 +25206,10 @@
       "mode": "Thumb",
       "qualified_name": "ReportEventQueue::start",
       "relative_path": "functions/0x5ed26.c",
-      "sha256": "d35c2a9d19fdd8d45d3070d94c4f78fe780581a0c8baf77e0c18fbf05b093253",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5c566966c48caef7d3375989bffff2dc340243354da12596ea85041decf90359",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ReportEventQueue::start、OALWorkQueue::setInvokerName、OALWorkQueue::start；使用字符串 \"EC-RpEQ\"；返回处理结果"
     },
     {
       "address": "0x5ed54",

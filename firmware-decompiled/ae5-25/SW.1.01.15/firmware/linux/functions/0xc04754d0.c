@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、synchronize_sched 的调用。
+// 功能：注销 bdi：移除 debugfs/设备节点，flush 延迟工作并清理 wb 列表与设备引用。
 // 名称：bdi_unregister
 // 地址：0xc04754d0
 // 组件：Linux

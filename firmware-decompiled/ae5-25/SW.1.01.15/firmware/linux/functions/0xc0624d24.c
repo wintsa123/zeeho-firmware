@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：设置真实发送队列数：校验值大于 0 且不超过分配队列数，注册态下要求持 RTNL 并告警，调用 netdev_queue_update_kobjects 更新 sysfs，检查流量分类映射越界，减少队列时 synchronize_net 后 qdisc_reset 清理多余队列。
 // 名称：netif_set_real_num_tx_queues
 // 地址：0xc0624d24
 // 组件：Linux

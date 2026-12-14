@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：以 EventLoopGroup 和 DefaultHostResolver 为参数构造 ClientBootstrap 共享指针
 // 名称：MakeShared<Aws::Crt::Io::ClientBootstrap,Aws::Crt::Io::EventLoopGroup&,Aws::Crt::Io::DefaultHostResolver&>
 // 地址：0x317344
 // 组件：libaws-cpp-sdk-core.so

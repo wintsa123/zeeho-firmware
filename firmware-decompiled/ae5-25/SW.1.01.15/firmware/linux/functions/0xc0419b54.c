@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ioremap、dbg_printf 的调用。
+// 功能：通过 ioremap 映射寄存器组基址并逐个读取其中 32 个 32 位寄存器，打印 Gx.yy 名称与数值后 iounmap。
 // 名称：prn_regs
 // 地址：0xc0419b54
 // 组件：Linux

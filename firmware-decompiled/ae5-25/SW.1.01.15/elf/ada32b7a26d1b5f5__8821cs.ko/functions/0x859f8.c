@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sscanf 的调用。
+// 功能：实现 rtw_android_setband：处理相关业务逻辑；调用 strlen、sscanf、rtw_set_band，使用字符串 "%u"，并访问全局量 DAT_00180ae4，根据条件分支处理。
 // 名称：rtw_android_setband
 // 地址：0x859f8
 // 组件：8821cs.ko

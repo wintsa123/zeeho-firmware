@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_pbap_pull_phonebook_size、bw_debug 的调用。
+// 功能：请求电话本大小：重置计数并调用 lib_pbap_pull_phonebook_size，成功后延时0x46消息。
 // 名称：pbapc_get_phonebook_size
 // 地址：0x4f070
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：块设备 fallocate：仅接受 PUNCH_HOLE、ZERO_RANGE 等模式，检查范围并裁剪到设备容量，按设备逻辑块对齐，先 truncate_inode_pages_range 丢弃范围页；PUNCH_HOLE 校验 discard 支持后调用 blkdev_issue_discard，ZERO_RANGE 调用 blkdev_issue_zeroout，成功后 invalidate_inode_pages2_range 再清缓存
 // 名称：blkdev_fallocate
 // 地址：0xc04b37f8
 // 组件：Linux

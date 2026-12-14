@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、CARRY4 的调用。
+// 功能：实现 finish_hash：处理相关业务逻辑；调用 memcpy、FUN_0001d1a8、CARRY4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：finish_hash
 // 地址：0x1dfb0
 // 组件：libgost.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递增 config_item 引用计数，引用为 0 时经 WARN 记录 kref 异常。
 // 名称：config_item_get
 // 地址：0xc04d1984
 // 组件：Linux

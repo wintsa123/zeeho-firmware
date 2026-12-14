@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::compare_helper、QMessageLogger::debug 的调用。
+// 功能：OTA 模块就绪槽：当模块名为 "ota" 时调用 ConnectOTA 连接 OTA 信号并记录日志。
 // 名称：slot_MoudleConnect
 // 地址：0x15bdb4
 // 组件：libdashclustoractivity.so

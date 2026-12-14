@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFont::QFont 的调用。
+// 功能：实现 font：处理相关业务逻辑；调用 QGraphicsSimpleTextItem::font、QFont::QFont，返回处理结果。
 // 名称：font
 // 地址：0x4195654a
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 emplace<std::thread::id_const&,std::thread>：处理相关业务逻辑；调用 emplace<std::thread::id const&, std::thread>。
 // 名称：emplace<std::thread::id_const&,std::thread>
 // 地址：0x2280f2
 // 组件：libalibabacloud-oss-cpp-sdk.so

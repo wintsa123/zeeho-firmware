@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：输出 loop 设备当前 backing file 的完整路径。
 // 名称：loop_attr_do_show_backing_file
 // 地址：0xc0590f74
 // 组件：Linux

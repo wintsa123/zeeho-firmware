@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unix_mkname、unix_autobind 的调用。
+// 功能：unix 流连接：解析目标，必要时自动绑定，分配新 skb/socket 并把连接请求排入监听队列、等待对端处理。
 // 名称：unix_stream_connect
 // 地址：0xc06970f8
 // 组件：Linux

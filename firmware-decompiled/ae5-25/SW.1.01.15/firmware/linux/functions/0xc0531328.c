@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_free 的调用。
+// 功能：RCU 回调：释放 radix 树节点回 slab 缓存
 // 名称：radix_tree_node_rcu_free
 // 地址：0xc0531328
 // 组件：Linux

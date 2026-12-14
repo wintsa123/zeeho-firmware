@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_get_link：proc 符号链接 follow_get_link 实现；原子增加 pde+0x44 引用，设置 delayed_call 清理回调 proc_put_link 与 pde 参数，返回 pde+0x3c 保存的链接目标字符串。
 // 名称：proc_reg_get_unmapped_area
 // 地址：0xc04c3718
 // 组件：Linux

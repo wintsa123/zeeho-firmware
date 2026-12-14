@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3 的调用。
+// 功能：根据系统的 TCP 内存与 MSS 计算默认初始接收窗口大小。
 // 名称：tcp_default_init_rwnd
 // 地址：0xc0666f60
 // 组件：Linux

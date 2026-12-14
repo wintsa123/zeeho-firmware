@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_prep_state_check、get_device 的调用。
+// 功能：旧式请求预处理：检查设备状态、分配命令、设置 CDB 与 IO；必要时延迟队列或标记 REQ_DONTPREP。
 // 名称：scsi_prep_fn
 // 地址：0xc0599fa0
 // 组件：Linux

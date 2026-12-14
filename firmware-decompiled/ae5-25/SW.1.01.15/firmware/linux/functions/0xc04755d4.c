@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、fprop_local_destroy_percpu 的调用。
+// 功能：销毁 bdi 内部资源：释放 per-cpu 比例计数与工作结构并做状态告警。
 // 名称：bdi_exit
 // 地址：0xc04755d4
 // 组件：Linux

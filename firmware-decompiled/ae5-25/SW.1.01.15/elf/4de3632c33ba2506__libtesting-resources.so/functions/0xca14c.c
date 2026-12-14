@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：vector<string>::_S_max_size：返回 allocator_traits::max_size 与常量 0x5555555 的较小值作为最大元素数。
 // 名称：_S_max_size
 // 地址：0xca14c
 // 组件：libtesting-resources.so

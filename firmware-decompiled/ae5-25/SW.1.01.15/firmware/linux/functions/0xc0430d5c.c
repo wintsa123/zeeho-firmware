@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：提交新凭据：校验新旧 cred 与当前任务关系，切换 current->cred，更新 dumpable、keyring、user/group 进程计数并释放旧凭据。
 // 名称：commit_creds
 // 地址：0xc0430d5c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取蓝牙已配对设备列表：调用 Api_BtPhone::api_btPhone_getpairedlist 取回列表并记录日志后返回。
 // 名称：GetBTPhonePairedList
 // 地址：0x15288c
 // 组件：libdashclustoractivity.so

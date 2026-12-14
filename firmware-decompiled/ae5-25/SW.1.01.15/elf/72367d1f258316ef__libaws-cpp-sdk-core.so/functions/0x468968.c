@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_cursor_advance 的调用。
+// 功能：从 TLS 处理器已解密队列读取数据到用户缓冲区
 // 名称：FUN_00468968
 // 地址：0x468968
 // 组件：libaws-cpp-sdk-core.so

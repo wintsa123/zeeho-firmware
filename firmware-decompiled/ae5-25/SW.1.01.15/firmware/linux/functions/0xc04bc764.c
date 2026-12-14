@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：输出 eventfd 文件描述符信息：关中断下用 seq_printf 打印 "eventfd-count: %16llx\n"，值为 ctx 的 64 位计数（+0x10/+0x14）
 // 名称：eventfd_show_fdinfo
 // 地址：0xc04bc764
 // 组件：Linux

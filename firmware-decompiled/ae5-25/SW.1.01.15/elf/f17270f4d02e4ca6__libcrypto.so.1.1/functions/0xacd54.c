@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_zalloc、ERR_put_error 的调用。
+// 功能：实现 DH_new_method：初始化、分配或创建对象并建立所需关联；调用 CRYPTO_zalloc、ERR_put_error、DataMemoryBarrier、CRYPTO_THREAD_lock_new、CRYPTO_free，使用字符串 "crypto/dh/dh_lib.c"，并访问全局量 LAB_000acd9c，根据条件分支处理。
 // 名称：DH_new_method
 // 地址：0xacd54
 // 组件：libcrypto.so.1.1

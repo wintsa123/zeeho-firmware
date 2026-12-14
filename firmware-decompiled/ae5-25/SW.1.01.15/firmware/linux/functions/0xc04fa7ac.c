@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、printk 的调用。
+// 功能：校验目录对象：确认目录在设备目录结构中的归属，遍历其 +0x68 子对象链表，对每个子项调用 yaffs_verify_obj_in_dir，发现不一致时用 printk/software_udf 断言。
 // 名称：yaffs_verify_dir
 // 地址：0xc04fa7ac
 // 组件：Linux

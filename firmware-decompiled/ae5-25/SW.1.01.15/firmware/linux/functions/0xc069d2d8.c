@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sha_init、__memzero 的调用。
+// 功能：生成 RFC 7217 稳定隐私地址：用地址、prefix、secret 与哈希迭代计算接口 ID。
 // 名称：ipv6_generate_stable_address
 // 地址：0xc069d2d8
 // 组件：Linux

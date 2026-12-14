@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb 的调用。
+// 功能：邻居黑洞输出回调：直接 kfree_skb 丢弃 skb，返回 -ENETUNREACH。
 // 名称：neigh_blackhole
 // 地址：0xc062ee24
 // 组件：Linux

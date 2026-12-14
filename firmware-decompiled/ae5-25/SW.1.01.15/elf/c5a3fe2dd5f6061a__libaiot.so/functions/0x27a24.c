@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_ssl_conf_endpoint、mbedtls_ssl_conf_transport 的调用。
+// 功能：实现 mbedtls_ssl_config_defaults：处理相关业务逻辑；调用 mbedtls_ssl_conf_endpoint、mbedtls_ssl_conf_transport、mbedtls_ssl_list_ciphersuites，操作全局量 DAT_000536ac、DAT_000536b8，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_ssl_config_defaults
 // 地址：0x27a24
 // 组件：libaiot.so

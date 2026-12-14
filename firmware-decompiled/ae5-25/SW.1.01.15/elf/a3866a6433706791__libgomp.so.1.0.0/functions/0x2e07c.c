@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 acc_async_test_all：检查条件或比较数据并返回判断结果；调用 coprocessor_movefromRt、FUN_00019fd8，使用字符串 "no device active"，根据条件分支处理。
 // 名称：acc_async_test_all
 // 地址：0x2e07c
 // 组件：libgomp.so.1.0.0

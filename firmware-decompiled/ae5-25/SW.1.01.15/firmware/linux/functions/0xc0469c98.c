@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：限速写回主逻辑：累计脏页后判断是否超过 wb/全局阈值，计算位置比例并调用 io_schedule_timeout 节流当前任务。
 // 名称：balance_dirty_pages_ratelimited
 // 地址：0xc0469c98
 // 组件：Linux

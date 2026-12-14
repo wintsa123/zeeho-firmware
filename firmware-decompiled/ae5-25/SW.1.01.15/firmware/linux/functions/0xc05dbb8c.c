@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 package_for_tx、crc32_le 的调用。
+// 功能：NCM 发送封装：将发送 skb 打包成 NTB（调用 package_for_tx 或构造 NDP 头），计算 CRC 并挂入发送请求队列、启动定时器提交 USB 传输。
 // 名称：ncm_wrap_ntb
 // 地址：0xc05dbb8c
 // 组件：Linux

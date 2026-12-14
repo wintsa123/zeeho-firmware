@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、cache_alloc_refill 的调用。
+// 功能：按 kmem_cache 分配一个对象：gfp 掩码处理，先查 CPU 快速 freelist，为空走 cache_alloc_refill；带 GFP_ZERO 时清零，并可能执行 ctor
 // 名称：kmem_cache_alloc
 // 地址：0xc048ae90
 // 组件：Linux

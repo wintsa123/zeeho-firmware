@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、odm_get_bb_reg 的调用。
+// 功能：实现 _phy_dpd_calibrate_8821c：处理相关业务逻辑；调用 memcpy、odm_get_bb_reg、_iqk_reload_iqk_8821c、printk、_iqk_backup_mac_bb_8821c，使用字符串 "%s%sRTW: [RF] [DPK]==========DPK strat!!!!!==…"，并访问全局量 DAT_00136c64，根据条件分支处理。
 // 名称：_phy_dpd_calibrate_8821c
 // 地址：0x1003a6
 // 组件：8821cs.ko

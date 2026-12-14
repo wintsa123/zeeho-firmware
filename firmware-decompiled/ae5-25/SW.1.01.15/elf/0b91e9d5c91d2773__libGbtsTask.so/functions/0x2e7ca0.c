@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListIterate 的调用。
+// 功能：实现 CsrBtHoghWriteControlPoint：设置、写入或发送数据；调用 CsrCmnListIterate、__stack_chk_fail，操作全局量 DAT_002e7881，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHoghWriteControlPoint
 // 地址：0x2e7ca0
 // 组件：libGbtsTask.so

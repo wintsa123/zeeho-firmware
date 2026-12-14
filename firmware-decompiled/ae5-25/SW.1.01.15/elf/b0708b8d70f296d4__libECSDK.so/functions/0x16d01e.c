@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 qrcodegen_encodeSegmentsAdvanced：中止执行流程或报告断言失败；调用 __assert_fail、FUN_0016d5b0、FUN_0016f1c0、memset、FUN_0016cf3c，使用字符串 "segs != NULL || len == 0"，根据条件分支处理，包含循环遍历。
 // 名称：qrcodegen_encodeSegmentsAdvanced
 // 地址：0x16d01e
 // 组件：libECSDK.so

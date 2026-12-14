@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_queue_split），调用 bio_split、warn_slowpath_fmt、__aeabi_uidivmod。
+// 功能：按队列限制拆分 bio：根据最大扇区数、chunk_sectors、discard 和写零限制调用 bio_split，构造前缀 bio 并链到原 bio 前，调整原 bio 扇区与长度，递归处理剩余部分并重算段数。
 // 名称：blk_queue_split
 // 地址：0xc051eb98
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __niter_wrap<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier*,std::vector<Alibab…：处理相关业务逻辑；调用 std::allocator<AlibabaCloud::OSS::ObjectIdentifier>>>。
 // 名称：__niter_wrap<__gnu_cxx::__normal_iterator<AlibabaCloud::OSS::ObjectIdentifier*,std::vector<AlibabaCloud::OSS::ObjectIdentifier,std::allocator<AlibabaCloud::OSS::ObjectIdentifier>>>,AlibabaCloud::OSS::ObjectIdentifier*>
 // 地址：0x1e3124
 // 组件：libalibabacloud-oss-cpp-sdk.so

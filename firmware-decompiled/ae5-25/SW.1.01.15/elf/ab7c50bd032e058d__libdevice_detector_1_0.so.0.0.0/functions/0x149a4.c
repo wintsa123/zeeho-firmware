@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、MFiLogDbg 的调用。
+// 功能：实现 InotifyDetectorStartMonitor：中止执行流程或报告断言失败；调用 __assert_fail、MFiLogDbg、inotify_init、listForeach、pthread_create，使用字符串 "detector"，并访问全局量 LAB_000149ba，根据条件分支处理。
 // 名称：InotifyDetectorStartMonitor
 // 地址：0x149a4
 // 组件：libdevice_detector_1_0.so.0.0.0

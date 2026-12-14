@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0002c31c 是否为空。
+// 功能：实现 impl_create_codec：初始化、分配或创建对象并建立所需关联；调用 dlopen、dlerror、printf、dlsym，使用字符串 "media/sda1/audio/lib/libffmpegopusdec.so"，并访问全局量 DAT_0002c31c，根据条件分支处理。
 // 名称：impl_create_codec
 // 地址：0x15ffc
 // 组件：libbt_extra.so

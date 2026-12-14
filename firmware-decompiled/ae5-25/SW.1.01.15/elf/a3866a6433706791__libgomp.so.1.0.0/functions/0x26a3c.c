@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、CARRY4 的调用。
+// 功能：实现 omp_get_partition_place_nums_8_：查询、读取或获取所需数据；调用 coprocessor_movefromRt、FUN_000274f8、CARRY4，操作全局量 DAT_0004243c，根据条件分支处理，包含循环遍历。
 // 名称：omp_get_partition_place_nums_8_
 // 地址：0x26a3c
 // 组件：libgomp.so.1.0.0

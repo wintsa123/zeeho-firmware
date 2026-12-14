@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dma_release_from_coherent、LZCOUNT 的调用。
+// 功能：释放 dmam_alloc_coherent 的内存：归还 DMA 映射并用 devres_destroy 删除对应 devres 记录。
 // 名称：dmam_free_coherent
 // 地址：0xc058bca8
 // 组件：Linux

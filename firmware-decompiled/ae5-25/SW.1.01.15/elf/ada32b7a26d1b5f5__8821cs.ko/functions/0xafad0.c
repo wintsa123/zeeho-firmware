@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_halmac_dlfw_mem、printk 的调用。
+// 功能：实现 rtl8821c_fw_mem_dl：处理相关业务逻辑；调用 rtw_halmac_dlfw_mem、printk，使用字符串 "%s%sRTW: %s Download Firmware MEM from %s suc…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtl8821c_fw_mem_dl
 // 地址：0xafad0
 // 组件：8821cs.ko

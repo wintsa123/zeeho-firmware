@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、pskb_expand_head 的调用。
+// 功能：IPv6隧道模式解封：校验外层头，用__pskb_pull_tail/pskb_expand_head调整后恢复内层IPv6报文。
 // 名称：xfrm6_mode_tunnel_input
 // 地址：0xc06bc92c
 // 组件：Linux

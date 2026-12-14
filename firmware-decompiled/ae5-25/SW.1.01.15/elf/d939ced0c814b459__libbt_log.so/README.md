@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 10 · 未确认 1 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 10 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libbt_log.so`
 
@@ -16,9 +16,9 @@
 
 蓝牙服务。以下功能依据静态注释推断。
 
+- [0x10400](functions/0x10400.c) 实现 logsystem\_set\_level：设置、写入或发送数据；操作全局量 DAT\_00021028，返回处理结果。
 - [0x10410](functions/0x10410.c) 返回全局数据 DAT\_00021028。
 - [0x1035c](functions/0x1035c.c) 直接返回，伪代码中未见其他操作。
-- [0x10388](functions/0x10388.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 size 的调用。
+// 功能：实现 _M_prefix：处理相关业务逻辑；调用 size。
 // 名称：_M_prefix
 // 地址：0x231086
 // 组件：libalibabacloud-oss-cpp-sdk.so

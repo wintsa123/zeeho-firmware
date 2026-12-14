@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_check_range_table 的调用。
+// 功能：判断寄存器是否可写：先检查是否超出 max_register，若有 writeable_reg 回调则调用，否则查 writeable range 表（无表则默认可写）。
 // 名称：regmap_writeable
 // 地址：0xc058d3c0
 // 组件：Linux

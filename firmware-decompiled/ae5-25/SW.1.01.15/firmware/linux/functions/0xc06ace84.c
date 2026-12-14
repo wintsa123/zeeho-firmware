@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_lib_getsockopt、ipv6_getsockopt 的调用。
+// 功能：UDPv6 getsockopt：先处理 UDP 通用选项，再转交 IPv6 层选项处理。
 // 名称：udpv6_getsockopt
 // 地址：0xc06ace84
 // 组件：Linux

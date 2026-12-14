@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_418c2318。
+// 功能：实现 stepEnabled：处理相关业务逻辑；调用 QAbstractSpinBox::stepEnabled、FUN_418c2318，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：stepEnabled
 // 地址：0x418c25ca
 // 组件：libQt5Widgets.so.5.3.2

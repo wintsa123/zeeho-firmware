@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的释放路径（yaffs_free_raw_tnode），调用 software_udf。
+// 功能：归还 raw tnode：把 tnode 压回 dev+0x15c 描述结构的空闲链，空闲计数加 1，并清除 dev+0x138 的 checkpoint 块数缓存。
 // 名称：yaffs_free_raw_tnode
 // 地址：0xc04f79ec
 // 组件：Linux

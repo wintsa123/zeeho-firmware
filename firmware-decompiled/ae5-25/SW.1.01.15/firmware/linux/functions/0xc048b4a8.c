@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：调整缓存的 per-CPU 参数：按新 limit/batch 分配 per-CPU 数组，替换旧缓存数据，逐 CPU 同步并释放旧数组与残留对象
 // 名称：__do_tune_cpucache
 // 地址：0xc048b4a8
 // 组件：Linux

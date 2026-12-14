@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__brelse 的调用。
+// 功能：遗忘 buffer_head 并释放引用 __bforget：关中断清除 BH_Dirty(位 1)；若 b_assoc_map 为空直接 __brelse；否则从关联缓冲链表中摘除 b_assoc_buffers(bh+0x2c/0x30) 并置自环、清 b_assoc_map，再 __brelse 释放引用。
 // 名称：__bforget
 // 地址：0xc04b0038
 // 组件：Linux

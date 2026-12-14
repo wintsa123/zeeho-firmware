@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wake_up_process 的调用。
+// 功能：alarmtimer 睡眠唤醒回调：唤醒等待在 alarmtimer 上的目标任务，用于 nanosleep 的完成通知。
 // 名称：alarmtimer_nsleep_wakeup
 // 地址：0xc044dcf8
 // 组件：Linux

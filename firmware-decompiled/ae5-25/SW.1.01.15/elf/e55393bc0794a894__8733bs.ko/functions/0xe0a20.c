@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_allocate_memory 的调用。
+// 功能：实现 phydm_la_buffer_allocate：初始化、分配或创建对象并建立所需关联；调用 printk、odm_allocate_memory，使用字符串 "[LA mode BufferAllocate] "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_la_buffer_allocate
 // 地址：0xe0a20
 // 组件：8733bs.ko

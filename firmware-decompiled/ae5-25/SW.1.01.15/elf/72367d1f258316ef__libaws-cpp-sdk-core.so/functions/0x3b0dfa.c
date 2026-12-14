@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把秒级浮点时长转换成纳秒级整数时长。
 // 名称：duration_cast<std::chrono::duration<long_long,std::ratio<1ll,1000000000ll>>,double,std::ratio<1ll,1ll>>
 // 地址：0x3b0dfa
 // 组件：libaws-cpp-sdk-core.so

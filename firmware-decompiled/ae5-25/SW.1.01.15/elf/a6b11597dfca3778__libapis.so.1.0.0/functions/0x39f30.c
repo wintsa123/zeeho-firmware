@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 checkDeviceRegister、registerDev 的调用。
+// 功能：OTAControl::run()：OTA 主流程：未注册则 registerDev；再次检查注册状态后调用 initalOta，返回 -100 时重新注册并重试；按结果发出 emitRegDevSuccess/emitRegDevFailed（-99 不发失败信号）；加锁后若 this[0x29] 为 0 则 deinitalOta 并置 this[0x2a]=1。
 // 名称：run
 // 地址：0x39f30
 // 组件：libapis.so.1.0.0

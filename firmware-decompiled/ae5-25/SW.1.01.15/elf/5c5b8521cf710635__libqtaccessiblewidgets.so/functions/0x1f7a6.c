@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001f668、QDockWidget::titleBarWidget、QDockWidget::widget、FUN_0001f6e4、FUN_00020882，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001f7a6
 // 地址：0x1f7a6
 // 组件：libqtaccessiblewidgets.so

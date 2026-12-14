@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 0 < iVar1。
+// 功能：TestResult::HasNonfatalFailure：判断是否存在非致命失败。
 // 名称：HasNonfatalFailure
 // 地址：0xaae70
 // 组件：libtesting-resources.so

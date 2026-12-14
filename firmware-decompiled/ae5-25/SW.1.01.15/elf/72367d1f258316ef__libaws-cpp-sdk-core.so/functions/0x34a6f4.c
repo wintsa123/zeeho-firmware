@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Crypto::CRC32::CRC32、Crypto::CRC32::Calculate 的调用。
+// 功能：HashingUtils::CalculateCRC32(const string&)：构造 CRC32 对象，对输入字符串计算 CRC32 并返回结果数组。
 // 名称：CalculateCRC32
 // 地址：0x34a6f4
 // 组件：libaws-cpp-sdk-core.so

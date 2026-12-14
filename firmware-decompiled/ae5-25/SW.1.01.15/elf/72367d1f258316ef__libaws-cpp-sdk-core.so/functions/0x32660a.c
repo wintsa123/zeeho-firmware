@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把源区间元素拷贝构造到未初始化目标内存，返回目标区间末尾
 // 名称：uninitialized_copy<std::move_iterator<std::__cxx11::string*>,std::__cxx11::string*>
 // 地址：0x32660a
 // 组件：libaws-cpp-sdk-core.so

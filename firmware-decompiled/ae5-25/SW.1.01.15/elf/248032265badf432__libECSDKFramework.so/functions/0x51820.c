@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
+// 功能：由字符区间构造 std::string，供关联容器/参数复制使用。
 // 名称：FUN_00051820
 // 地址：0x51820
 // 组件：libECSDKFramework.so

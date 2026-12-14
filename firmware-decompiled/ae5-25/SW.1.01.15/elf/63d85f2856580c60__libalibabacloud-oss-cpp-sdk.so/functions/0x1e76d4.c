@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_node、_M_get_Node_allocator 的调用。
+// 功能：实现 _M_create_node<AlibabaCloud::OSS::CORSRule_const&>：初始化、分配或创建对象并建立所需关联；调用 _M_create_node<AlibabaCloud::OSS::CORSRule const&>、_M_get_node、_M_get_Node_allocator、__allocated_ptr、_M_valptr。
 // 名称：_M_create_node<AlibabaCloud::OSS::CORSRule_const&>
 // 地址：0x1e76d4
 // 组件：libalibabacloud-oss-cpp-sdk.so

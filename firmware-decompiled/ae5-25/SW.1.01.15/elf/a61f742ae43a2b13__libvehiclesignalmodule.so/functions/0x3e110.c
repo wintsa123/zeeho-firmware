@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、lock_guard 的调用。
+// 功能：在锁保护下判断传输是否拥有任意分片（queued、pending、failed 或 completed 任一集合非空）。
 // 名称：HasParts
 // 地址：0x3e110
 // 组件：libvehiclesignalmodule.so

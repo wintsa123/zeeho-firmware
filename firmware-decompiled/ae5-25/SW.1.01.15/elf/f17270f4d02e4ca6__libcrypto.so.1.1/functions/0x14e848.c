@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：实现 OPENSSL_sk_deep_copy：复制、移动或整理数据；调用 CRYPTO_malloc、ERR_put_error、CRYPTO_zalloc、CRYPTO_free、OPENSSL_sk_free，使用字符串 "crypto/stack/stack.c"，根据条件分支处理，包含循环遍历。
 // 名称：OPENSSL_sk_deep_copy
 // 地址：0x14e848
 // 组件：libcrypto.so.1.1

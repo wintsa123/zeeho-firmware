@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、android::BnMemoryHeap::BnMemoryHeap 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::RefBase::RefBase、android::BnMemoryHeap::BnMemoryHeap、open64、__errno_location、strerror，使用字符串 "MemoryHeapBase"，并访问全局量 DAT_00032900，根据条件分支处理。
 // 名称：FUN_0002fda4
 // 地址：0x2fda4
 // 组件：libbinder.so

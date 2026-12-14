@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_defrag、ip_local_deliver_finish 的调用。
+// 功能：本机交付入口：若 IP 报文带分片标志则先调用 ip_defrag 重组，得到完整 skb 后进入 ip_local_deliver_finish。
 // 名称：ip_local_deliver
 // 地址：0xc065339c
 // 组件：Linux

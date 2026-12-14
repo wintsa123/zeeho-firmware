@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_pkcs11_lib_close_session、aws_mutex_clean_up 的调用。
+// 功能：析构 PKCS#11 TLS 操作处理器，关闭会话、清理互斥锁并释放库对象内存
 // 名称：FUN_00470d16
 // 地址：0x470d16
 // 组件：libaws-cpp-sdk-core.so

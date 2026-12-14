@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：std::_Destroy_aux<false>::__destroy：循环销毁 [first,last) 内每个 pair 元素。
 // 名称：__destroy<std::pair<char_const*,std::__cxx11::string>*>
 // 地址：0xa015e
 // 组件：libtesting-resources.so

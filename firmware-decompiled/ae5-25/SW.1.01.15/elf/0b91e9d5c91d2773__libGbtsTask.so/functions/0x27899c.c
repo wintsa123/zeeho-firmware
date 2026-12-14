@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDataCreate、att_pend_set 的调用。
+// 功能：实现 att_pkt_send：设置、写入或发送数据；调用 CsrMblkDataCreate、att_pend_set、CsrPmemAlloc、memset、CsrSchedMessagePut，根据条件分支处理，读写参数对象字段。
 // 名称：att_pkt_send
 // 地址：0x27899c
 // 组件：libGbtsTask.so

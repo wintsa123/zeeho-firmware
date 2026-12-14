@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、DataSynchronizationBarrier 的调用。
+// 功能：实现 ehci_hub_status_data：处理相关业务逻辑；调用 disableIRQinterrupts、DataSynchronizationBarrier、mod_timer，操作全局量 LAB_00010544、LAB_00010586，根据条件分支处理，包含循环遍历。
 // 名称：ehci_hub_status_data
 // 地址：0x104b8
 // 组件：ehci-hcd.ko

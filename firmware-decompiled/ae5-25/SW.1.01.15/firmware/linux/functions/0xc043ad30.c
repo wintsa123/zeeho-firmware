@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_next、rb_erase 的调用。
+// 功能：从 rt_mutex 的 waiter 优先级红黑树中删除等待节点并修复树结构。
 // 名称：rt_mutex_dequeue
 // 地址：0xc043ad30
 // 组件：Linux

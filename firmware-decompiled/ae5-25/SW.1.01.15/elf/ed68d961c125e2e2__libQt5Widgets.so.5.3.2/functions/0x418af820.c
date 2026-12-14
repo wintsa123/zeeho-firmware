@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QStyleOption、QFont::resolve 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418a9454、FUN_418b4e60、FUN_418ac760、FUN_418a8094、FUN_418b4d0c，使用字符串 "button-layout"，并访问全局量 DAT_41a3a5f0，按多分支选择处理路径。
 // 名称：FUN_418af820
 // 地址：0x418af820
 // 组件：libQt5Widgets.so.5.3.2

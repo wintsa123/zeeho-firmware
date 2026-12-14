@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 netdev_update_features、strchr 的调用。
+// 功能：关闭设备 LRO：清除 features 中的 LRO 位并刷新特性，递归遍历上层邻接设备关闭其 LRO，清除失败时打印告警。
 // 名称：dev_disable_lro
 // 地址：0xc0629bbc
 // 组件：Linux

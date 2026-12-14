@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415a7e88、FUN_415a802c。
+// 功能：实现 relatedMetaObject：处理相关业务逻辑；调用 QMetaObjectBuilder::relatedMetaObject、FUN_415a7e88、FUN_415a802c，根据条件分支处理，返回处理结果。
 // 名称：relatedMetaObject
 // 地址：0x415a5878
 // 组件：libQt5Core.so.5.3.2

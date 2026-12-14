@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 anon_vma_prepare、__alloc_pages_nodemask 的调用。
+// 功能：COW 写保护复制路径：分配新匿名页并 copy_user_highpage 复制旧页，为新页建立 anon rmap/swapbacked 标志与页锁，替换 PTE 为可写并刷 TLB，最后释放旧页引用。
 // 名称：wp_page_copy
 // 地址：0xc0479f24
 // 组件：Linux

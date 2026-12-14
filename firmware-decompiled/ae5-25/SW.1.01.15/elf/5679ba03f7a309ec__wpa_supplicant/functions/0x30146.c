@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000204c8、FUN_0002be8c。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000204c8、FUN_0002be8c、FUN_0002c3f0、FUN_0002bc58，使用字符串 "DPP: Build Presence Announcement frame"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00030146
 // 地址：0x30146
 // 组件：wpa_supplicant

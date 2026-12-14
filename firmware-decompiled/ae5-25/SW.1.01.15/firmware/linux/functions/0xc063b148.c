@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_format_mac 的调用。
+// 功能：sysfs 读取设备广播地址：注册状态检查通过后调用 sysfs_format_mac 按 addr_len 格式化 netdev->broadcast，否则返回 -EINVAL。
 // 名称：broadcast_show
 // 地址：0xc063b148
 // 组件：Linux

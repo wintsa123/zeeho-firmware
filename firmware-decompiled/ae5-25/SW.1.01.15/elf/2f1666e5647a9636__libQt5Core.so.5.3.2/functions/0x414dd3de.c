@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::ExceptionStore::throwPossibleException、QThreadPool::globalInstance 的调用。
+// 功能：实现 waitForResult：执行同步、等待或加解锁操作；调用 QFutureInterfaceBase::waitForResult、QtPrivate::ExceptionStore::throwPossibleException、FUN_414de02c、FUN_414dd1d8、QThreadPool::globalInstance，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：waitForResult
 // 地址：0x414dd3de
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_right、_S_left 的调用。
+// 功能：递归拷贝 std::string→std::pair<std::string const, Aws::Config::Profile> 红黑树子树：克隆每个节点、复制左右子树并重新挂接父指针，供树拷贝构造复用。
 // 名称：_M_copy<std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,Aws::Config::Profile>,std::_Select1st<std::pair<std::__cxx11::string_const,Aws::Config::Profile>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,Aws::Config::Profile>>>::_Alloc_node>
 // 地址：0x3cda48
 // 组件：libaws-cpp-sdk-core.so

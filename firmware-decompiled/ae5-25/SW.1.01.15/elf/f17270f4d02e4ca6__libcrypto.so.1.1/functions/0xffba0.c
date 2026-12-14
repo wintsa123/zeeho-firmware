@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_run_once、CRYPTO_THREAD_read_lock 的调用。
+// 功能：实现 ERR_func_error_string：输出日志或调试信息；调用 CRYPTO_THREAD_run_once、CRYPTO_THREAD_read_lock、OPENSSL_LH_retrieve、CRYPTO_THREAD_unlock，操作全局量 DAT_001dcab8、LAB_000ff7f8_1，根据条件分支处理，返回处理结果。
 // 名称：ERR_func_error_string
 // 地址：0xffba0
 // 组件：libcrypto.so.1.1

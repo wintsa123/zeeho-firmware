@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 253 · 未确认 109 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 253 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/libfusion-1.6.so.0.3.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · fusion\_call\_set\_name、fusion\_call\_return、fusion\_call\_add\_permissions。以下功能依据静态注释推断。
+共享库 · fusion\_arena\_enter、fusion\_arena\_add\_shared\_field、fusion\_arena\_get\_shared\_field。以下功能依据静态注释推断。
 
-- [0x13af0](functions/0x13af0.c) 直接返回常量 0。
-- [0x13cf8](functions/0x13cf8.c) 直接返回常量 0x192fa3ae。
-- [0x13d18](functions/0x13d18.c) 直接返回常量 0。
+- [0x13628](functions/0x13628.c) 实现 fusion\_arena\_enter：处理相关业务逻辑；调用 fusion\_skirmish\_prevail、strcmp、fusion\_ref\_zero\_trylock、direct\_messages\_error、fusion\_ref\_unlock，使用字符串 "Fusion/Arena: orphaned arena \\'%s\\'! "，并访问全局量 LAB\_00013744，根据条件分支处理。
+- [0x138f0](functions/0x138f0.c) 实现 fusion\_arena\_add\_shared\_field：设置、写入或发送数据；调用 fusion\_skirmish\_prevail、fusion\_shstrdup、direct\_messages\_warn、fusion\_hash\_replace、fusion\_skirmish\_dismiss，使用字符串 "fusion\_arena\_add\_shared\_field"，根据条件分支处理，读写参数对象字段。
+- [0x1396c](functions/0x1396c.c) 实现 fusion\_arena\_get\_shared\_field：查询、读取或获取所需数据；调用 fusion\_skirmish\_prevail、fusion\_hash\_lookup、fusion\_skirmish\_dismiss，根据条件分支处理，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

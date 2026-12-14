@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 consume_skb、__dev_kfree_skb_irq 的调用。
+// 功能：按当前上下文选择 skb 释放方式：处于中断/原子上下文时调用 __dev_kfree_skb_irq 延后释放，否则直接 consume_skb 立即回收。
 // 名称：__dev_kfree_skb_any
 // 地址：0xc0624f20
 // 组件：Linux

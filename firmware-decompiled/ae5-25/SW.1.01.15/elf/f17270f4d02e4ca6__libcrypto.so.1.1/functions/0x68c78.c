@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_dup 的调用。
+// 功能：实现 ASN1_OBJECT_create：初始化、分配或创建对象并建立所需关联；调用 OBJ_dup，返回处理结果。
 // 名称：ASN1_OBJECT_create
 // 地址：0x68c78
 // 组件：libcrypto.so.1.1

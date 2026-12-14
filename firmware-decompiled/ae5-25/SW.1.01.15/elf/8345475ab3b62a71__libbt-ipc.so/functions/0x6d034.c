@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、bd_addr_to_str 的调用。
+// 功能：串口服务 SDP 查询结果处理器：按目标蓝牙地址和 UUID（SPP/iAP2/AAP 三类）找到对应配置，创建 RFCOMM 信道或带初始信用信道并上报 SDP 结果/连接中事件。
 // 名称：FUN_0006d034
 // 地址：0x6d034
 // 组件：libbt-ipc.so

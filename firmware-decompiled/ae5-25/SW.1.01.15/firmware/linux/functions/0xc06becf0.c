@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：注销ICMPv6发送回调：清空指针并synchronize_net等待读侧完成。
 // 名称：inet6_unregister_icmp_sender
 // 地址：0xc06becf0
 // 组件：Linux

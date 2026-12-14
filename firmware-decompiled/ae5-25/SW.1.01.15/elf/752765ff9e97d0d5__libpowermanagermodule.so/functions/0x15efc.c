@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModule::defaultStateEnter 状态进入处理：打印日志、置电源状态 this+0x4c=0，按 getWakeupSrcCode() 分派：1 置启动类型 0x101 并读 persist.battery.state，值为 normal 时 normalBoot 否则 wakeupBoot；2 充电/3 欢迎任务设 0x101 后执行对应任务并 wakeupBoot；4 MEMS/5 RTC/6 LTE 设启动类型 1 后执行任务并 wakeupBoot；其它设 0x100 并 normalBoot。
 // 名称：defaultStateEnter
 // 地址：0x15efc
 // 组件：libpowermanagermodule.so

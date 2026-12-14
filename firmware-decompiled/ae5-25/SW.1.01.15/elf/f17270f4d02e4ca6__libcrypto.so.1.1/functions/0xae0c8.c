@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_to_ASN1_INTEGER、i2d_ASN1_INTEGER 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_to_ASN1_INTEGER、i2d_ASN1_INTEGER、ASN1_INTEGER_free、OBJ_nid2obj、X509_PUBKEY_set0_param，使用字符串 "crypto/dsa/dsa_ameth.c"，并访问全局量 LAB_000ae112，根据条件分支处理。
 // 名称：FUN_000ae0c8
 // 地址：0xae0c8
 // 组件：libcrypto.so.1.1

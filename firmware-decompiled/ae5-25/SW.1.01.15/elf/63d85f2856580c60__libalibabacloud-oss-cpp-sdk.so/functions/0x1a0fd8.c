@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _M_construct_aux<std::istreambuf_iterator<char,std::char_traits<char>>>：处理相关业务逻辑；调用 std::__cxx11::string::_M_construct_aux<std::istreambuf_iterator<char, std::char_traits<char> > >、std::__cxx11::string::_M_construct_aux<std::istreambuf_iterator<char,std:…
 // 名称：_M_construct_aux<std::istreambuf_iterator<char,std::char_traits<char>>>
 // 地址：0x1a0fd8
 // 组件：libalibabacloud-oss-cpp-sdk.so

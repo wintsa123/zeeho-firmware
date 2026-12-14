@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cxx11::string::_M_assign、memcpy 的调用。
+// 功能：实现 str：处理相关业务逻辑；调用 std::__cxx11::stringbuf::str、__cxx11::string::_M_assign、FUN_0027bdd4、memcpy、operator_delete，操作全局量 LAB_0027ce0c、LAB_0027cdd6，根据条件分支处理，读写参数对象字段。
 // 名称：str
 // 地址：0x27cd7c
 // 组件：libECSDK.so

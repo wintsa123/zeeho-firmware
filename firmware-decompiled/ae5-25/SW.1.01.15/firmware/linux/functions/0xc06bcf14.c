@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_netdevice、disableIRQinterrupts 的调用。
+// 功能：注册SIT隧道设备：register_netdevice成功后调用ipip6_tunnel_link加入全局隧道表，失败回滚。
 // 名称：ipip6_tunnel_create
 // 地址：0xc06bcf14
 // 组件：Linux

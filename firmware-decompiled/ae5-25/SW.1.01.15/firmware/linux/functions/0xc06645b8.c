@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_rearm_rto_part_0 的调用。
+// 功能：重传定时器重启入口：判断重传队列状态后调用 tcp_rearm_rto_part_0。
 // 名称：tcp_rearm_rto
 // 地址：0xc06645b8
 // 组件：Linux

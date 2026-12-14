@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send、__xmlIOErr 的调用。
+// 功能：实现 xmlNanoFTPQuit：处理相关业务逻辑；调用 send、__xmlIOErr，使用字符串 "send failed"，根据条件分支处理，读写参数对象字段。
 // 名称：xmlNanoFTPQuit
 // 地址：0x79f10
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、testing::AssertionResult::operator_cast_to_bool 的调用。
+// 功能：BaseTestMemorySystem 分配记账：累加分配次数与当前/峰值字节统计，malloc(size+8) 分配并在块头存长度，断言 rawMemory 非空。
 // 名称：AllocateMemory
 // 地址：0x9d9bc
 // 组件：libtesting-resources.so

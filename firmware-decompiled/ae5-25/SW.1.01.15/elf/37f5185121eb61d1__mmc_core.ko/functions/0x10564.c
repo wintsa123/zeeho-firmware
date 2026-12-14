@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 add_wait_queue、disableIRQinterrupts 的调用。
+// 功能：实现 __mmc_claim_host：处理相关业务逻辑；调用 add_wait_queue、disableIRQinterrupts、__wake_up、remove_wait_queue、__pm_runtime_resume，操作全局量 LAB_000105f6，根据条件分支处理，包含循环遍历。
 // 名称：__mmc_claim_host
 // 地址：0x10564
 // 组件：mmc_core.ko

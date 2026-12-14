@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar4 + 0xd0 处的函数指针间接调用。
+// 功能：实现 fwff_is_empty_88xx：检查条件或比较数据并返回判断结果；使用字符串 "[ERR]polling fwff empty fail "，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fwff_is_empty_88xx
 // 地址：0xc6050
 // 组件：8821cs.ko

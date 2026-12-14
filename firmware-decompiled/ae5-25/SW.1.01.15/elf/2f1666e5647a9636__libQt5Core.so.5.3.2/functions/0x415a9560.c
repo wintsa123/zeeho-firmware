@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toByteArray、QVariant 的调用。
+// 功能：实现 data：处理相关业务逻辑；调用 QMimeData::data、FUN_415a8e30、QVariant::toByteArray、QVariant::~QVariant，返回处理结果。
 // 名称：data
 // 地址：0x415a9560
 // 组件：libQt5Core.so.5.3.2

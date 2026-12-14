@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_store_24、big_endian_store_16 的调用。
+// 功能：设置 AVRCP 播放器的重复播放模式：校验参数范围 1~4，构造带模式值的命令并请求发送。
 // 名称：lib_avrcp_controller_set_repeat_mode
 // 地址：0x64ebc
 // 组件：libbt-ipc.so

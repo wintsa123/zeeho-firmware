@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_flush_inodes、congestion_wait 的调用。
+// 功能：关闭 FAT 文件：调用 fat_flush_inodes 刷新 inode 并在需要时 congestion_wait 等待。
 // 名称：fat_file_release
 // 地址：0xc04d9084
 // 组件：Linux

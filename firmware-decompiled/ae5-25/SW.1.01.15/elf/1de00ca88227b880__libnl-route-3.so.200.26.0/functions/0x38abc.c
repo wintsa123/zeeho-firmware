@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_link_set_type、calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 rtnl_link_set_type、calloc、nl_addr_clone，使用字符串 "macvlan"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00038abc
 // 地址：0x38abc
 // 组件：libnl-route-3.so.200.26.0

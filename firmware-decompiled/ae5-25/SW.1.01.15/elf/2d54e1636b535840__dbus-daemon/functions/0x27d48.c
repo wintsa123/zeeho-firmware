@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 < 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002665c、FUN_0002f4dc、_dbus_message_iter_append_check、FUN_0002ccf8、dbus_type_is_fixed，使用字符串 "dbus_message_iter_append_fixed_array"，并访问全局量 DAT_00059358，根据条件分支处理。
 // 名称：FUN_00027d48
 // 地址：0x27d48
 // 组件：dbus-daemon

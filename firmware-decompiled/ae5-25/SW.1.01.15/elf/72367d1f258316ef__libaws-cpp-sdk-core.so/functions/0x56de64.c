@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_acquire 的调用。
+// 功能：从字节数组创建 aws_string：断言分配器非空以及长度为零或字节指针非空，分配 len+9 字节（分配器、长度、内容和终止符），复制数据并写入 NUL，随后校验字符串结构并返回新对象。
 // 名称：aws_string_new_from_array
 // 地址：0x56de64
 // 组件：libaws-cpp-sdk-core.so

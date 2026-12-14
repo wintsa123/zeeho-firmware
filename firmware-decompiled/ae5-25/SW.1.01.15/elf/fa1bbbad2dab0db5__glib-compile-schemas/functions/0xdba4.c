@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_strconcat、g_hash_table_lookup 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0000d7a0、g_strconcat、g_hash_table_lookup、FUN_0000c674、g_hash_table_insert，使用字符串 "<child name=\'%s\'> already specified"，并访问全局量 DAT_000118c4，根据条件分支处理。
 // 名称：FUN_0000dba4
 // 地址：0xdba4
 // 组件：glib-compile-schemas

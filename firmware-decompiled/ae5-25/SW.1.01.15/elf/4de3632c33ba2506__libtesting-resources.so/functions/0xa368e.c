@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getcwd、allocator 的调用。
+// 功能：获取当前工作目录并包装为 FilePath，失败时返回空路径字符串。
 // 名称：GetCurrentDir
 // 地址：0xa368e
 // 组件：libtesting-resources.so

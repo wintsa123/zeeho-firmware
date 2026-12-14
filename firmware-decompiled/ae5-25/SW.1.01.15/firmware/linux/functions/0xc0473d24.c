@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __shmem_file_setup_part_0 的调用。
+// 功能：内核内部创建 shmem 后备文件：直接调用 __shmem_file_setup 并设置内核名称。
 // 名称：shmem_kernel_file_setup
 // 地址：0xc0473d24
 // 组件：Linux

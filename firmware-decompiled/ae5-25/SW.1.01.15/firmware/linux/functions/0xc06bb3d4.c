@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：比较两个IPv6 xfrm_state的排序键：按地址与SPI等字段返回大小关系。
 // 名称：__xfrm6_state_sort_cmp
 // 地址：0xc06bb3d4
 // 组件：Linux

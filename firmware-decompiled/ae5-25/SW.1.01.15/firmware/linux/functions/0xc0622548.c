@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__peernet2id_alloc 的调用。
+// 功能：获取对端 netns ID 并通知新分配：关中断调用 __peernet2id_alloc，如结果为新建（*new=1）则通过 rtnl_net_notifyid 广播 ID 分配事件。
 // 名称：peernet2id_alloc
 // 地址：0xc0622548
 // 组件：Linux

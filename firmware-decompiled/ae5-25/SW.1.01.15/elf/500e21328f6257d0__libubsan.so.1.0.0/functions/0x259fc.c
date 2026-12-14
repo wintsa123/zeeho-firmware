@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 != 0。
+// 功能：实现 __sanitizer_symbolize_global：处理相关业务逻辑；调用 FUN_0002852c、FUN_00028e48、FUN_000291f4、FUN_000212fc、FUN_0002a528，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_000c0a70，根据条件分支处理。
 // 名称：__sanitizer_symbolize_global
 // 地址：0x259fc
 // 组件：libubsan.so.1.0.0

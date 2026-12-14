@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_free、strncpy 的调用。
+// 功能：实现 plist_from_xml：处理相关业务逻辑；调用 free、plist_free、FUN_00015550、FUN_000158ca、malloc，使用字符串 "plist"，并访问全局量 LAB_00016312，根据条件分支处理。
 // 名称：plist_from_xml
 // 地址：0x162d8
 // 组件：libplist.so

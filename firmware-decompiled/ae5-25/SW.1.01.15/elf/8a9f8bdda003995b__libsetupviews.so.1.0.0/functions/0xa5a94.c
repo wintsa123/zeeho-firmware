@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SetupTime::refreshTime、QMessageLogger::debug 的调用。
+// 功能：SetupTime 信号分发器：case0 refreshTime 刷新时间；case1 退出槽（日志 exit setup time. 并 deleteLater）；case2 modeChangeSlot(int) 校验索引后打印模式字符串；case3 hourChangeSlot(int) 读分钟轮 currentIndex 后 setSysTime+refreshTime；case4 minuteChangeSlot(int) 读小时轮 currentIndex 后 setSysTime+refreshTime；case10 清理 refreshTime 连接记录。
 // 名称：FUN_000a5a94
 // 地址：0xa5a94
 // 组件：libsetupviews.so.1.0.0

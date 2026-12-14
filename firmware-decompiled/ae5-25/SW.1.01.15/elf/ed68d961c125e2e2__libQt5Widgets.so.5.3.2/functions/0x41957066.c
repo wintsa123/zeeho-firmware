@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mapToScene 的调用。
+// 功能：实现 scenePos：处理相关业务逻辑；调用 QGraphicsItem::scenePos、mapToScene，返回处理结果。
 // 名称：scenePos
 // 地址：0x41957066
 // 组件：libQt5Widgets.so.5.3.2

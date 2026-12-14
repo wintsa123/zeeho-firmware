@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_array、aws_hash_table_remove 的调用。
+// 功能：覆盖 profile 属性的子属性值：删除旧键，记录日志后写入新值；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_0054a34c
 // 地址：0x54a34c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_mtu_to_mss、SBORROW4 的调用。
+// 功能：根据当前路由 MTU 和 TCP 选项头部长度重新计算 MSS，并处理 MTU 探测状态。
 // 名称：tcp_sync_mss
 // 地址：0xc066736c
 // 组件：Linux

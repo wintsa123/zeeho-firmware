@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001c4238、FUN_001bc4d0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001c4238、FUN_001bc4d0、FUN_001bb4e0，操作全局量 PTR_FUN_001bad2c_1_00271f34，读写参数对象字段，返回处理结果。
 // 名称：FUN_001bacea
 // 地址：0x1bacea
 // 组件：libalibabacloud-oss-cpp-sdk.so

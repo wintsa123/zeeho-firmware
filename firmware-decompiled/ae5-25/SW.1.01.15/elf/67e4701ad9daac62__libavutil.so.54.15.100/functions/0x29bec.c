@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 av_get_known_color_name：查询、读取或获取所需数据；操作全局量 UNK_00057ecc、DAT_00057ec8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_get_known_color_name
 // 地址：0x29bec
 // 组件：libavutil.so.54.15.100

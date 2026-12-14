@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、_get_div 的调用。
+// 功能：divider 时钟的 round_rate 回调：若设置 CLK_DIVIDER_READ_ONLY 则直接读当前寄存器编码计算输出速率，否则调用 divider_round_rate
 // 名称：clk_divider_round_rate
 // 地址：0xc054fb34
 // 组件：Linux

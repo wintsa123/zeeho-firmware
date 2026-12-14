@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate 的调用。
+// 功能：实现 errorString：输出日志或调试信息；调用 QJsonParseError::errorString、QCoreApplication::translate，使用字符串 "no error occurred"，按多分支选择处理路径，返回处理结果。
 // 名称：errorString
 // 地址：0x415924b0
 // 组件：libQt5Core.so.5.3.2

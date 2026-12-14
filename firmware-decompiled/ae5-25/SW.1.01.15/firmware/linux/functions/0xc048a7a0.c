@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gfp_pfmemalloc_allowed、get_first_slab 的调用。
+// 功能：在 pfmemalloc 场景从 node 缓存分配一个对象：受 gfp_pfmemalloc_allowed 约束，从首个可用 slab 的 freelist 取对象并更新统计
 // 名称：cache_alloc_pfmemalloc
 // 地址：0xc048a7a0
 // 组件：Linux

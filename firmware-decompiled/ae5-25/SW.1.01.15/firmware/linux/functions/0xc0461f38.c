@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sb_start_write、file_update_time 的调用。
+// 功能：写缺页回调 filemap_page_mkwrite：开始写事务、更新文件时间、锁页并置 PG_dirty、等待页稳定，最后结束写事务并解锁。
 // 名称：filemap_page_mkwrite
 // 地址：0xc0461f38
 // 组件：Linux

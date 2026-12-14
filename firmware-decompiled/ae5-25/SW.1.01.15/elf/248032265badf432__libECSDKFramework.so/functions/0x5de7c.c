@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_system_error、ecLog 的调用。
+// 功能：ECSDKFrameworkImpl::configTransportInfo，把传输类型与参数写入全局上下文。
 // 名称：configTransportInfo
 // 地址：0x5de7c
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QScroller::scroller、VectorSignedToFloat 的调用。
+// 功能：AbstractWheelWidget::scrollTo：通过 QScroller 平滑滚动到目标索引位置，使用索引乘单项高度加 50000 的内容坐标基准。
 // 名称：scrollTo
 // 地址：0x86c70
 // 组件：libsetupviews.so.1.0.0

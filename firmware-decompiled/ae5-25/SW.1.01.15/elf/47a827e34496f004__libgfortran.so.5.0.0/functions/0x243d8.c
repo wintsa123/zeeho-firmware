@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：实现 _gfortran_error_stop_string：输出日志或调试信息；调用 FUN_00024260、FUN_000237c4、FUN_000238a0，使用字符串 "ERROR STOP"，根据条件分支处理。
 // 名称：_gfortran_error_stop_string
 // 地址：0x243d8
 // 组件：libgfortran.so.5.0.0

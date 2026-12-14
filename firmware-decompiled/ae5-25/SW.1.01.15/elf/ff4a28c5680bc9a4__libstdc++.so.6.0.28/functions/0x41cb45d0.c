@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::facet::_S_get_c_locale、locale::facet::_S_clone_c_locale 的调用。
+// 功能：实现 _M_initialize_timepunct：初始化、分配或创建对象并建立所需关联；调用 operator_new、locale::facet::_S_get_c_locale、locale::facet::_S_clone_c_locale、__nl_langinfo_l，使用字符串 "Sunday"，并访问全局量 PTR____timepunct_cache_41d66b68，根据条件分支处理。
 // 名称：_M_initialize_timepunct
 // 地址：0x41cb45d0
 // 组件：libstdc++.so.6.0.28

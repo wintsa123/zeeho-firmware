@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_alloc、av_buffersink_get_frame_flags 的调用。
+// 功能：实现 av_buffersink_read：查询、读取或获取所需数据；调用 FUN_00038d58、av_frame_alloc、av_buffersink_get_frame_flags、avfilter_get_video_buffer_ref_from_arrays、avfilter_get_audio_buffer_ref_from_arrays，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：av_buffersink_read
 // 地址：0x3c224
 // 组件：libavfilter.so.5.2.103

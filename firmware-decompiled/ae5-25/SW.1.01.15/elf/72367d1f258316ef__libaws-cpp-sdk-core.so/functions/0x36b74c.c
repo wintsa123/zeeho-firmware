@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Environment::GetEnv_abi_cxx11_、std::__cxx11::string::empty 的调用。
+// 功能：Auth 的 GetConfigProfileName 实现：读取 AWS_PROFILE 环境变量作为配置档名称，未设置或为空时返回 default。
 // 名称：GetConfigProfileName[abi:cxx11]
 // 地址：0x36b74c
 // 组件：libaws-cpp-sdk-core.so

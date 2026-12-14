@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：为映射地址分配 PTE 并返回页表项地址(arm_pte_alloc)：若 *param_1(一级页表指针)为空，则调用 alloc 回调(PAGETABLE 分配函数)分配 0x1000 字节页，构造 ARM 一级段页表项(物理地址|属性位|param_3)写入 *param_1 并设 *param_1 的第二项为 +0x400，用 coprocessor_moveto 写页表基(TTBR)并 DataSynchronizationBarrier 同步；若一级项类型位校验失败(<<0x1e 为负)触发 software_udf；返回 = (一级项&0xfffff000)+PAGE_OFFSET + ((param_2&0x1fffff)>>12)*4(对应二级页表项虚拟地址)。
 // 名称：arm_pte_alloc
 // 地址：0xc07e0ae4
 // 组件：Linux

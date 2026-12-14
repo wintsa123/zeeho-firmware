@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 iVar2 偏移 4 处的操作。
+// 功能：实现 av_packet_shrink_side_data：处理相关业务逻辑；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0xfffffff4、0xfffffffe。
 // 名称：av_packet_shrink_side_data
 // 地址：0x9a324
 // 组件：libavcodec.so.56.13.100

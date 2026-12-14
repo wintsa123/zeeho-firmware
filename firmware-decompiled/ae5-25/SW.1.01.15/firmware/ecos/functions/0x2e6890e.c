@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setgie、dsb 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 setgie、dsb、FUN_ram_02e6d35a、FUN_ram_02e6869e，使用字符串 "Can\'t backtrace: unaligned stack_ptr=0x%08X "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02e6890e
 // 地址：0x2e6890e
 // 组件：eCos

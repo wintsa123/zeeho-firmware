@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：整数安全运算：检测无符号整数加法溢出；先检查 param_3 是否为空；把结果写入输出参数 *param_3；主要调用 CARRY4；返回计算结果或状态码。
 // 名称：FUN_004fc688
 // 地址：0x4fc688
 // 组件：libaws-cpp-sdk-core.so

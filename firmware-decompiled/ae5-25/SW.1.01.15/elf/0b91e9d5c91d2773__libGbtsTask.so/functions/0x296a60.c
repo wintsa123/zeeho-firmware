@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00296750、FUN_00296974。
+// 功能：实现 CsrBccmdBootstrapReqHandler：处理相关业务逻辑；调用 FUN_00296750、FUN_00296974，读写参数对象字段。
 // 名称：CsrBccmdBootstrapReqHandler
 // 地址：0x296a60
 // 组件：libGbtsTask.so

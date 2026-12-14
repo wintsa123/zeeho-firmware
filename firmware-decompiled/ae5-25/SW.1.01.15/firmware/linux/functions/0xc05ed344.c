@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2c_detect、i2c_do_add_adapter_part_0 的调用。
+// 功能：新适配器登记时回调：对适配器运行 i2c_detect 探测设备，若驱动含 attach_adapter 则调用旧式回调。
 // 名称：__process_new_adapter
 // 地址：0xc05ed344
 // 组件：Linux

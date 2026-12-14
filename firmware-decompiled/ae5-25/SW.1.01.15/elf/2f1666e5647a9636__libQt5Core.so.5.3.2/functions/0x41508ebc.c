@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41508cd0。
+// 功能：实现 captureCount：检查条件或比较数据并返回判断结果；调用 QRegExp::captureCount、FUN_41508cd0，返回处理结果。
 // 名称：captureCount
 // 地址：0x41508ebc
 // 组件：libQt5Core.so.5.3.2

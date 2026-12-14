@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *in_r1 + 8 处的函数指针间接调用。
+// 功能：实现 holderAt：处理相关业务逻辑；调用 QSqlResultPrivate::holderAt、FUN_0001f3dc，根据条件分支处理，返回处理结果，反编译提示：通过 *in_r1 + 8 处的函数指针间接调用。
 // 名称：holderAt
 // 地址：0x23430
 // 组件：libQt5Sql.so.5.3.2

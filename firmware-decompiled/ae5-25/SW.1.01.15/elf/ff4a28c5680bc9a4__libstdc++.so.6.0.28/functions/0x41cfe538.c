@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ostream::flush 的调用。
+// 功能：实现 flush<char,std::char_traits<char>>：复制、移动或整理数据；调用 std::flush<char, std::char_traits<char> >、std::flush<char,std::char_traits<char>>、ostream::flush，返回处理结果。
 // 名称：flush<char,std::char_traits<char>>
 // 地址：0x41cfe538
 // 组件：libstdc++.so.6.0.28

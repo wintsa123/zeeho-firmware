@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、printk 的调用。
+// 功能：实现 rtw_release_macid：清理、释放相关资源或注销对象；调用 _rtw_memcmp、printk、s、warn_slowpath_null、__local_bh_enable_ip，使用字符串 "%s%sRTW: WARN %s(%s) if%u, mac_addr:%02x:%02x…"，并访问全局量 LAB_00041892，根据条件分支处理。
 // 名称：rtw_release_macid
 // 地址：0x415e4
 // 组件：8821cs.ko

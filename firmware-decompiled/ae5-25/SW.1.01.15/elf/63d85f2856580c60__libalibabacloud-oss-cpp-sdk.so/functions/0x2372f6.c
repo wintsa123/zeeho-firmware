@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _AnyMatcher、_M_insert_matcher 的调用。
+// 功能：实现 _M_insert_any_matcher_ecma<true,true>：设置、写入或发送数据；调用 std::__cxx11::regex_traits<char> >::_M_insert_any_matcher_ecma<true, true>、std::__cxx11::regex_traits<char>>::_M_insert_any_matcher_ecma<true,true>、_AnyMatcher、std::__detail::_AnyMatcher<std::__cxx11::r…
 // 名称：_M_insert_any_matcher_ecma<true,true>
 // 地址：0x2372f6
 // 组件：libalibabacloud-oss-cpp-sdk.so

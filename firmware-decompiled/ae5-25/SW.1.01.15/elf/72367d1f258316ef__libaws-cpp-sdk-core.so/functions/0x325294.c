@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::compare 的调用。
+// 功能：按字典序比较两个字符串，判断左侧是否大于右侧
 // 名称：operator>
 // 地址：0x325294
 // 组件：libaws-cpp-sdk-core.so

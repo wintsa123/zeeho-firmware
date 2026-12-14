@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtUtilSdrGetServiceUuid32AndResult 的调用。
+// 功能：实现 CsrBtSppSdcSelectServiceHandler：查询、读取或获取所需数据；调用 CsrPmemAlloc、CsrBtUtilSdrGetServiceUuid32AndResult、CsrBtUtilSdrGetServiceUuid128AndResult、CsrBtUtilRfcConSetServiceHandleIndexList、CsrBtUtilSdrGetServiceHandle，使用字符串 "csrBtSppServiceNameIndSend"，并访问全局量 LAB_…
 // 名称：CsrBtSppSdcSelectServiceHandler
 // 地址：0x1832fc
 // 组件：libGbtsTask.so

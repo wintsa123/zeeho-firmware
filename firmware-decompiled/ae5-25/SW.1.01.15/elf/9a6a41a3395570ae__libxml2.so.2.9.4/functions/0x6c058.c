@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathNodeSetMerge、xmlXPathObjectCopy 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlXPathNodeSetMerge、FUN_0006b178、FUN_0006b9c8、FUN_0006b70c、FUN_0006bb04，按多分支选择处理路径，读写参数对象字段，返回处理结果。
 // 名称：FUN_0006c058
 // 地址：0x6c058
 // 组件：libxml2.so.2.9.4

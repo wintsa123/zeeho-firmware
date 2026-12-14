@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_pid_lookup、proc_lookup 的调用。
+// 功能：proc_root_lookup：proc 根目录查项；先调用 proc_pid_lookup 尝试按数字 pid 查找，未命中则回退 proc_lookup 查普通静态项。
 // 名称：proc_root_lookup
 // 地址：0xc04c3ecc
 // 组件：Linux

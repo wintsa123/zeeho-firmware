@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetContentType_abi_cxx11_、char_const 的调用。
+// 功能：调用父类 GetHeaders 获取公共头后追加 content-type 项，返回合并后的请求头 map
 // 名称：GetHeaders[abi:cxx11]
 // 地址：0x3147dc
 // 组件：libaws-cpp-sdk-core.so

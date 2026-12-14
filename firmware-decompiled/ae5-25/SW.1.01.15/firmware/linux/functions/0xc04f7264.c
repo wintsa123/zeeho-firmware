@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc04f70d5 写入 param_1 偏移 0x80 处的操作。
+// 功能：安装 MTD 驱动回调表：把 yaffs_mtd_write/read/erase/markbad/checkbad/init/deinit 七个函数指针写入 dev 的 +0x80..+0x98。
 // 名称：yaffs_mtd_drv_install
 // 地址：0xc04f7264
 // 组件：Linux

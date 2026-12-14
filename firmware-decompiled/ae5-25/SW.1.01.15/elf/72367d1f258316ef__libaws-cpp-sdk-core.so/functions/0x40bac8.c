@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_byte_cursor_from_c_str 的调用。
+// 功能：异步获取块设备映射列表：分配上下文并以换行分割转换器查询 /block-device-mapping。
 // 名称：aws_imds_client_get_block_device_mapping
 // 地址：0x40bac8
 // 组件：libaws-cpp-sdk-core.so

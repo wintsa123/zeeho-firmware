@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __nl_cache_mngt_require、__errno_location 的调用。
+// 功能：实现 nl_cache_mngt_require：处理相关业务逻辑；调用 __nl_cache_mngt_require、__errno_location、fprintf、nl_cache_mngt_provide，使用字符串 "DBG<1>%20s:%-4u %s: Application BUG: Your app…"，根据条件分支处理，返回处理结果。
 // 名称：nl_cache_mngt_require
 // 地址：0x1a474
 // 组件：libnl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：app_btphone_bookdown，在通话簿下行完成标志未置位或已有完成标志时，把 this+0x4c8 的电话簿列表通过 m_signal_btphone_append_book 发出。
 // 名称：app_btphone_bookdown
 // 地址：0x329fc
 // 组件：libdashclustormodule.so

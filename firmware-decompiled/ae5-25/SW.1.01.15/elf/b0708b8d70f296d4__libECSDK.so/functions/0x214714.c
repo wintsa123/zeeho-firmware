@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ASN1_BIT_STRING_get_bit 的调用。
+// 功能：实现 i2v_ASN1_BIT_STRING：处理相关业务逻辑；调用 HintPreloadData、ASN1_BIT_STRING_get_bit、X509V3_add_value，根据条件分支处理，包含循环遍历。
 // 名称：i2v_ASN1_BIT_STRING
 // 地址：0x214714
 // 组件：libECSDK.so

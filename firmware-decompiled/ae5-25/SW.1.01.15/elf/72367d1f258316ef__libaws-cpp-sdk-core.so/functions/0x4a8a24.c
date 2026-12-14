@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置配置允许服务端接受的最大 TLS1.3 early data 字节数
 // 名称：s2n_config_set_server_max_early_data_size
 // 地址：0x4a8a24
 // 组件：libaws-cpp-sdk-core.so

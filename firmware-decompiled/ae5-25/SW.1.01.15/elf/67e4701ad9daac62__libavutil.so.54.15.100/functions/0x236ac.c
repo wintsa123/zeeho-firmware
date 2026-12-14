@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SBORROW4、CARRY4 的调用。
+// 功能：实现 av_rescale_rnd：处理相关业务逻辑；调用 SBORROW4、FUN_0003e9f8、CARRY4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：av_rescale_rnd
 // 地址：0x236ac
 // 组件：libavutil.so.54.15.100

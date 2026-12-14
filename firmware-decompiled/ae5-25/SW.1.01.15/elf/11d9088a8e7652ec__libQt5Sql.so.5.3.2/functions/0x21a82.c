@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach、QSqlField 的调用。
+// 功能：实现 remove：清理、释放相关资源或注销对象；调用 QSqlRecord::remove、FUN_00021c44、detach、FUN_00021f78、FUN_000214e4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：remove
 // 地址：0x21a82
 // 组件：libQt5Sql.so.5.3.2

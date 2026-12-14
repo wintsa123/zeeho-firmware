@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dashclutorModule_reqQRCodeUrl 的调用。
+// 功能：定时器回调：直接转调 dashclutorModule_reqQRCodeUrl 请求二维码 URL。
 // 名称：timer_getQRCodeUrl
 // 地址：0x2d8d0
 // 组件：libdashclustormodule.so

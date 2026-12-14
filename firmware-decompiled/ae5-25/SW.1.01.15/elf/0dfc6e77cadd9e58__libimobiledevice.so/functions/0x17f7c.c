@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vasprintf、time 的调用。
+// 功能：实现 debug_info_real：输出日志或调试信息；调用 vasprintf、time、malloc、localtime、strftime，使用字符串 "%H:%M:%S"，并访问全局量 DAT_0003ab08，根据条件分支处理。
 // 名称：debug_info_real
 // 地址：0x17f7c
 // 组件：libimobiledevice.so

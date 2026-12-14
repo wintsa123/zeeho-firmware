@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_get0、OBJ_obj2nid 的调用。
+// 功能：实现 cms_DigestAlgorithm_init_bio：初始化、分配或创建对象并建立所需关联；调用 X509_ALGOR_get0、OBJ_obj2nid、OBJ_nid2sn、EVP_get_digestbyname、ERR_put_error，使用字符串 "cms_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：cms_DigestAlgorithm_init_bio
 // 地址：0x226748
 // 组件：libECSDK.so

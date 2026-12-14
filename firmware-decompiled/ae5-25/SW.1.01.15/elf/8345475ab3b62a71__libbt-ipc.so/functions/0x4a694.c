@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_gap_get_connection_nr、bw_debug 的调用。
+// 功能：HFP Sink 连接接口：必要时重置状态，按已连接设备或配对设备地址调用 general_operations(3) 发起连接。
 // 名称：btAPI_HFP_SNK_Connect
 // 地址：0x4a694
 // 组件：libbt-ipc.so

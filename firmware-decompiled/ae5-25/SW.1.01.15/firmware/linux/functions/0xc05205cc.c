@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blkdev_issue_discard、blkdev_issue_write_same 的调用。
+// 功能：对块设备区间写零：按标志优先尝试 discard、再尝试 write_same，若都不适用则用零页构造 bio 链循环提交并等待完成。
 // 名称：blkdev_issue_zeroout
 // 地址：0xc05205cc
 // 组件：Linux

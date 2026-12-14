@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e、FUN_ram_02d7d11a。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d7d11a，使用字符串 "[PE-CDDA] AVD is not ready "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02dc2c56
 // 地址：0x2dc2c56
 // 组件：eCos

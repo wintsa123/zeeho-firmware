@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 splus_pps::Subscriber::self 的调用。
+// 功能：实现 stop：清理、释放相关资源或注销对象；调用 network_pps::NetEventSubscriberImpl::stop、FUN_000157c4、splus_pps::Subscriber::self、FUN_00014750，使用字符串 "NetEventSubscriber"，并访问全局量 DAT_00016a1d，返回处理结果。
 // 名称：stop
 // 地址：0x158a8
 // 组件：libnetwork_pps.so.1.1.2

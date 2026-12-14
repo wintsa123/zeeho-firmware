@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：检查 Profile::SsoSession 的 string const&() const 成员函数指针是否非空，供 std::function 空值判断。
 // 名称：_M_not_empty_function<Aws::Config::Profile::SsoSession,std::__cxx11::string_const&()const>
 // 地址：0x3bda08
 // 组件：libaws-cpp-sdk-core.so

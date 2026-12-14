@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_paranoia_check、fasync_helper 的调用。
+// 功能：设置 tty 异步通知链表：fasync_helper 增删 fasync 项，新增时取 pgrp 并设置 TTY_DO_WRITE_WAKEUP 等标志，失败回滚
 // 名称：__tty_fasync
 // 地址：0xc0551dd4
 // 组件：Linux

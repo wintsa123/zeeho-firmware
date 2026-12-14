@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：服务端 socket 监听器销毁回调：断言 user_data 非空后销毁对应的 HTTP 服务器对象。
 // 名称：FUN_004230b8
 // 地址：0x4230b8
 // 组件：libaws-cpp-sdk-core.so

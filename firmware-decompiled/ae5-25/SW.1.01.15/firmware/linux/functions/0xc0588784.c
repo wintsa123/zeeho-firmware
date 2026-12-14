@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pset_prop_get、pset_prop_find 的调用。
+// 功能：读取 property set 的 u32 数组属性，校验类型与长度后复制到缓冲区。
 // 名称：fwnode_property_read_u32_array
 // 地址：0xc0588784
 // 组件：Linux

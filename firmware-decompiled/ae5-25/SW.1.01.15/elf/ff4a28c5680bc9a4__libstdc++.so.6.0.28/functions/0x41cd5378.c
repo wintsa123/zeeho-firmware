@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、_M_cache 的调用。
+// 功能：实现 _M_extract_int[abi:cxx11]<unsigned_long>：查询、读取或获取所需数据；调用 std::char_traits<char> > >::_M_extract_int[abi:cxx11]<unsigned long>、std::char_traits<char>>>:: _M_extract_int_abi_cxx11_<unsigned_long>、locale::id::_M_id、operator_new、_M_cache，操作全局量 PTR____numpunc…
 // 名称：_M_extract_int[abi:cxx11]<unsigned_long>
 // 地址：0x41cd5378
 // 组件：libstdc++.so.6.0.28

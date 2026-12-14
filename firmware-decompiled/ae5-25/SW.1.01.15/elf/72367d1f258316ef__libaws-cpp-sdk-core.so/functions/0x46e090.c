@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_ref_count_init 的调用。
+// 功能：基于已打开的 FILE 对象创建输入流
 // 名称：aws_input_stream_new_from_open_file
 // 地址：0x46e090
 // 组件：libaws-cpp-sdk-core.so

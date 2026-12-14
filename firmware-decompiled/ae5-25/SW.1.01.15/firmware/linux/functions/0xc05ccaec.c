@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_invoke_transport 的调用。
+// 功能：UFI 协议命令兼容修补：把 CDB 补零到 12 字节，并针对 INQUIRY、特定命令码与 REQUEST SENSE 设置命令字段后执行传输。
 // 名称：usb_stor_ufi_command
 // 地址：0xc05ccaec
 // 组件：Linux

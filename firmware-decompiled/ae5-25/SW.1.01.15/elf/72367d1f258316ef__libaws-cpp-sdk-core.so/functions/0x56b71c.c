@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_environment_value、getuid 的调用。
+// 功能：获取用户主目录：优先读取环境变量得到 aws_string，未设置时按当前 uid 循环调用 getpwuid_r，缓冲区从 0x400 递增至 0x4000 处理 ERANGE 后取 pw_dir 创建字符串；内存不足或查询失败上报错误 0x37 并返回空。
 // 名称：aws_get_home_directory
 // 地址：0x56b71c
 // 组件：libaws-cpp-sdk-core.so

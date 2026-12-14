@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AlibabaCloud::OSS::SymmetricCipher::GenerateKey、AlibabaCloud::OSS::ContentCryptoMaterial::setContentKey 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::SymmetricCipher::GenerateKey、AlibabaCloud::OSS::ContentCryptoMaterial::setContentKey、vector、AlibabaCloud::OSS::SymmetricCipher::GenerateIV、AlibabaCloud::OSS::ContentCryptoMaterial::setContentIV。
 // 名称：FUN_001a790a
 // 地址：0x1a790a
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_new_mac_key、__tls_get_addr 的调用。
+// 功能：TLS 伪随机函数与密钥派生：设置 P_hash 的密钥与 HMAC 算法；主要调用 EVP_PKEY_new_mac_key；返回计算结果或状态码。
 // 名称：FUN_004ba610
 // 地址：0x4ba610
 // 组件：libaws-cpp-sdk-core.so

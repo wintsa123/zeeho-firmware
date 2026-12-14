@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的调度路径（scsi_schedule_eh），调用 scsi_host_set_state、wake_up_process。
+// 功能：调度 SCSI 错误处理：若 host 未处于 recovering 则切到 recovering 并唤醒 EH 线程。
 // 名称：scsi_schedule_eh
 // 地址：0xc0596cf0
 // 组件：Linux

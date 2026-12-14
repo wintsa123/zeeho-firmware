@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见使用内存屏障的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release，操作全局量 DAT_0037598c、DAT_00375990，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0025d2b0
 // 地址：0x25d2b0
 // 组件：libECSDK.so

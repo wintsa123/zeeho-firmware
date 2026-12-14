@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x1810 写入 DAT_0047f314 的操作。
+// 功能：实现 sdc_fn_terminate_primative：处理异常、断言或终止执行流程；调用 block，操作全局量 DAT_0047f314、DAT_0047f338。
 // 名称：sdc_fn_terminate_primative
 // 地址：0x2563a0
 // 组件：libGbtsTask.so

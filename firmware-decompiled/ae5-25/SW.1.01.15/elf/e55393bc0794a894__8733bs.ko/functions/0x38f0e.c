@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_mi_status 的调用。
+// 功能：实现 rtw_scan_backop_decision：解析输入并执行相应处理流程；调用 rtw_mi_status，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_scan_backop_decision
 // 地址：0x38f0e
 // 组件：8733bs.ko

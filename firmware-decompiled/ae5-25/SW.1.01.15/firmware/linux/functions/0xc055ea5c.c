@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、con_do_clear_unimap 的调用。
+// 功能：console_lock 下清除指定控制台 unimap 并解锁。
 // 名称：con_clear_unimap
 // 地址：0xc055ea5c
 // 组件：Linux

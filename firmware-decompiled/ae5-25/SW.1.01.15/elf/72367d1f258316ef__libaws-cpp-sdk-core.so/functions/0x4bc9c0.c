@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 伪随机函数与密钥派生：计算 SSLv3 Finished 摘要并写入输出；先检查 param_1 是否为空；主要调用 builtin_strncpy、FUN_004ac220、FUN_004fbab4、FUN_00512af8；返回计算结果或状态码。
 // 名称：FUN_004bc9c0
 // 地址：0x4bc9c0
 // 组件：libaws-cpp-sdk-core.so

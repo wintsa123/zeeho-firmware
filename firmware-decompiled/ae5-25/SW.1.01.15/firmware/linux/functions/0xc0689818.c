@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __icmp_send、kfree_skb 的调用。
+// 功能：xfrm4封装接收入口：校验封装长度与协议，调用xfrm4_rcv_encap_finish继续处理，失败发ICMP并释放。
 // 名称：xfrm4_rcv_encap
 // 地址：0xc0689818
 // 组件：Linux

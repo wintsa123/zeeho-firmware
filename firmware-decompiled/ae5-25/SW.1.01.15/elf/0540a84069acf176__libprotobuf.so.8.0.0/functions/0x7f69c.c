@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FileDescriptorProto::FileDescriptorProto、FileDescriptorProto::CopyFrom 的调用。
+// 功能：实现 Add：设置、写入或发送数据；调用 google::protobuf::SimpleDescriptorDatabase::Add、operator_new、FileDescriptorProto::FileDescriptorProto、FileDescriptorProto::CopyFrom、_M_realloc_insert<google::protobuf::FileDescriptorProto_const*const&>，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Add
 // 地址：0x7f69c
 // 组件：libprotobuf.so.8.0.0

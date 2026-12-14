@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 CMS_SignerInfo_get0_signer_id：查询、读取或获取所需数据；操作全局量 LAB_000e1944。
 // 名称：CMS_SignerInfo_get0_signer_id
 // 地址：0x218ab4
 // 组件：libECSDK.so

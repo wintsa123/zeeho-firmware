@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、coprocessor_moveto 的调用。
+// 功能：为内核 init_mm 的 pmd 分配 PTE 页：pte_alloc_one_kernel 分配后加 page_table_lock，若 pmd 为空则安装页表，否则释放多余页，返回 0 或 -ENOMEM。
 // 名称：__pte_alloc_kernel
 // 地址：0xc047a864
 // 组件：Linux

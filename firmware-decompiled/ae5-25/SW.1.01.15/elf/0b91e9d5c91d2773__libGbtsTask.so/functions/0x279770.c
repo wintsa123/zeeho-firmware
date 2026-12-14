@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存的操作。
+// 功能：实现 att_attr_remove：清理、释放相关资源或注销对象；调用 CsrPmemFree、__stack_chk_fail，操作全局量 LAB_002797bc，根据条件分支处理，包含循环遍历。
 // 名称：att_attr_remove
 // 地址：0x279770
 // 组件：libGbtsTask.so

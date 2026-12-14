@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：cap_bprm_secureexec 回调：判断新进程是否需要 AT_SECURE 安全执行：比较 uid/euid、gid/egid 及能力集差异（如 effective 超出 bounding/inheritable）返回 true/false。
 // 名称：cap_bprm_secureexec
 // 地址：0xc05040d4
 // 组件：Linux

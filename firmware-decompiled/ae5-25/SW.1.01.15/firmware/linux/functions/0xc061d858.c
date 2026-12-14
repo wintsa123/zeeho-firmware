@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc_track_caller、gfp_pfmemalloc_allowed 的调用。
+// 功能：skb 头部内存分配辅助：调用 __kmalloc_track_caller 申请数据区，失败时按 GFP 标志与 pfmemalloc 允许条件重试并记录标志。
 // 名称：__kmalloc_reserve.constprop.0
 // 地址：0xc061d858
 // 组件：Linux

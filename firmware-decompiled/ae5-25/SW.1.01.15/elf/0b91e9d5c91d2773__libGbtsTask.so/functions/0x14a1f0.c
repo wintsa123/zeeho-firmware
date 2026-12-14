@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见释放内存、分配内存的操作。
+// 功能：实现 CsrBtHidhSdpDescriptorList：处理相关业务逻辑；调用 CsrPmemFree、CsrPmemAlloc、memcpy、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtHidhSdpDescriptorList
 // 地址：0x14a1f0
 // 组件：libGbtsTask.so

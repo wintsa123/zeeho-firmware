@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、arm_copy_from_user 的调用。
+// 功能：向内核缓冲区写入用户数据(支持 64 位偏移)：校验偏移非负，根据缓冲区剩余容量限制写入长度；access_ok 校验后调用 arm_copy_from_user 拷贝，失败部分清零并返回 -EFAULT，否则更新 *param_3 偏移并返回已写入字节数。
 // 名称：simple_write_to_buffer
 // 地址：0xc04aa52c
 // 组件：Linux

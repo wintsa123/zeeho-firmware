@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、HintPreloadData 的调用。
+// 功能：克隆 skb 并附加错误扩展信息，通过 socket 错误队列上报 Wi-Fi ACK 结果，随后释放原 skb 与相关 socket 引用。
 // 名称：skb_complete_wifi_ack
 // 地址：0xc061cb14
 // 组件：Linux

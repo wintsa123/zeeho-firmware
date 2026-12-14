@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 data、QChar::toUpper 的调用。
+// 功能：实现 toUpper：处理相关业务逻辑；调用 QByteArray::toUpper、FUN_414d5462、data、QChar::toUpper，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：toUpper
 // 地址：0x414e36a4
 // 组件：libQt5Core.so.5.3.2

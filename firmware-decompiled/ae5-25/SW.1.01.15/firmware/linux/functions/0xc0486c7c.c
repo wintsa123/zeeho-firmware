@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pagecache_get_page、__alloc_pages_nodemask 的调用。
+// 功能：异步把 swap 页读入 swap cache：查 cache 未命中则分配新页、锁定并加入 swap cache，调用 swap_readpage 启动读；若与其他路径竞争失败则重试或返回 NULL，成功返回锁定页。
 // 名称：__read_swap_cache_async
 // 地址：0xc0486c7c
 // 组件：Linux

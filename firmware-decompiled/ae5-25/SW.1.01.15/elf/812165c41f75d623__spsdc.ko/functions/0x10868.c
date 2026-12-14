@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：实现 config_mode_show：处理相关业务逻辑；调用 sprintf，使用字符串 "*mode: %s "，并访问全局量 PTR_DAT_00012548，根据条件分支处理。
 // 名称：config_mode_show
 // 地址：0x10868
 // 组件：spsdc.ko

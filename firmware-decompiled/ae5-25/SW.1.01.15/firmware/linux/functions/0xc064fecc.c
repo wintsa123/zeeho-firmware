@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：尝试把路由插入 per-CPU 路由缓存：检查路由是否允许缓存，用原子 cmpxchg 将 rt+0x44 的缓存项指针替换为新路由，成功替换出的旧路由通过 call_rcu_sched 延迟释放并返回 1，否则返回 0。
 // 名称：rt_cache_route
 // 地址：0xc064fecc
 // 组件：Linux

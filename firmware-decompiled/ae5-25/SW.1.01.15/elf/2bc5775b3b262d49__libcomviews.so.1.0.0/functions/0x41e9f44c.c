@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：ComList 获取标题：返回成员标题 QString 并递增引用计数。
 // 名称：getListTitle
 // 地址：0x41e9f44c
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、scsi_execute_req_flags 的调用。
+// 功能：读取并校验 16 字节容量页：发送 READ CAPACITY(16)，解析逻辑块大小与 LBA 数，处理保护信息类型/DIF 能力并设置队列对齐偏移与丢弃能力，失败时打印错误返回状态。
 // 名称：read_capacity_16.part.0
 // 地址：0xc05a197c
 // 组件：Linux

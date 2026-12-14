@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hal_efuse_macaddr_offset、Hal_GetPhyEfuseMACAddr 的调用。
+// 功能：实现 hal_config_macaddr：处理相关业务逻辑；调用 hal_efuse_macaddr_offset、Hal_GetPhyEfuseMACAddr、rtw_check_invalid_mac_address、_rtw_memcpy、Hal_ReadMACAddrFromFile，操作全局量 LAB_00096f02，根据条件分支处理，读写参数对象字段。
 // 名称：hal_config_macaddr
 // 地址：0x96ece
 // 组件：8733bs.ko

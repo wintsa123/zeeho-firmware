@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：处理 BT936 连接状态回调：记录整体状态到 this+0xc4 与 this[0x1c]，按地址匹配设备1/设备2更新连接状态（3=已连，其余清空地址并置0）并发 Device1/2ConnState，最后广播 m_signal_bt960Connectstatus。
 // 名称：rec_device_bt960connectionstatus
 // 地址：0x3a9b4
 // 组件：libdashclustormodule.so

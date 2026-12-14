@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 2。
+// 功能：实现 _Hash_bytes：处理相关业务逻辑；调用 std::_Hash_bytes，操作全局量 LAB_41c9c9ea、LAB_41c9c9cc，根据条件分支处理，包含循环遍历。
 // 名称：_Hash_bytes
 // 地址：0x41c9c984
 // 组件：libstdc++.so.6.0.28

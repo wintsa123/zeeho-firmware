@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<AlibabaCloud::OSS::DeletedObject*,AlibabaCloud::OSS::DeletedObject>：清理、释放相关资源或注销对象；调用 _Destroy<AlibabaCloud::OSS::DeletedObject*>。
 // 名称：_Destroy<AlibabaCloud::OSS::DeletedObject*,AlibabaCloud::OSS::DeletedObject>
 // 地址：0x19984e
 // 组件：libalibabacloud-oss-cpp-sdk.so

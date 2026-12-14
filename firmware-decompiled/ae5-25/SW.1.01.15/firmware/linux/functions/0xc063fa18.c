@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_match_from_root 的调用。
+// 功能：按设备与句柄查找 qdisc：先在设备根 qdisc 中匹配 handle，未命中再在 ingress qdisc 中查找，返回匹配 qdisc 或 NULL。
 // 名称：qdisc_lookup
 // 地址：0xc063fa18
 // 组件：Linux

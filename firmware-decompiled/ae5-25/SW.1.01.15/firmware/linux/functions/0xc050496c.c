@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：devcgroup_online 回调：互斥锁下若父 css 为空把 behavior 置 1，否则调用 dev_exceptions_copy 复制父级异常规则并继承 behavior，失败返回错误。
 // 名称：devcgroup_online
 // 地址：0xc050496c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：把整个链表 param_2 拼接到 param_1 尾部：双方非空时把目标链尾与源链首尾相连，源链表重置为空链表
 // 名称：FUN_00429b2c
 // 地址：0x429b2c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、fib6_rule_lookup 的调用。
+// 功能：根据 ICMPv6 重定向信息构造路由查询键并在 FIB 规则中查找重定向目标路由。
 // 名称：ip6_route_redirect
 // 地址：0xc06a398c
 // 组件：Linux

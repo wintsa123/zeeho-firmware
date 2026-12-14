@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTRfcommMgr_disconnect 的调用。
+// 功能：实现 btRfcommMgr_disconnect：清理、释放相关资源或注销对象；调用 spbt::RG440_BlueTooth::btRfcommMgr_disconnect、__android_log_print、pstBtAddr、BTRfcommMgr_disconnect，使用字符串 "RG440_BlueTooth"，根据条件分支处理，返回处理结果。
 // 名称：btRfcommMgr_disconnect
 // 地址：0x21928
 // 组件：libmodule_bluetooth_service.so

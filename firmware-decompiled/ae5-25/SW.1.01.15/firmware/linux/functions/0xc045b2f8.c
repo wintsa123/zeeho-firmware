@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_find_slowpath 的调用。
+// 功能：根据编码的 css id 查找 css：按 root 的 idr 快速路径或 idr_find_slowpath 找到对应 css 指针，若 id 高位与 root 编号不匹配则返回 NULL。
 // 名称：css_from_id
 // 地址：0xc045b2f8
 // 组件：Linux

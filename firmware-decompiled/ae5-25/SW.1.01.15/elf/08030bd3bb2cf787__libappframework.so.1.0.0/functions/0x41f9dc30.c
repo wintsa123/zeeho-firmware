@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QVariant::QVariant 的调用。
+// 功能：ActivityManagerImpl::activityResumeSave：将传入 Activity 名以 activityGroup/activityName 键写入恢复数据。
 // 名称：activityResumeSave
 // 地址：0x41f9dc30
 // 组件：libappframework.so.1.0.0

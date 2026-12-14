@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QThread::currentThreadId 的调用。
+// 功能：ExeSvcControl::normalStageRun：记录线程/时间，读取环境变量 SDK_LATE_START 按分号拆分并最多 1001×10ms 轮询 _checkServiceState 等待相关服务就绪；检测到停止标志则 stopped，否则加载 /application/lib/module 与 /application/lib/activity 插件，调用模块管理器，发出 stageReady(2)，并置 ro.systemstartup.done=1。
 // 名称：normalStageRun
 // 地址：0x421e83e0
 // 组件：libexesvc.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、memcmp 的调用。
+// 功能：按蓝牙地址查找已配对设备：顺序匹配 3 个配对槽位，返回 1-3 的序号并可选输出 profile 掩码。
 // 名称：app_check_paired_device_of_addr
 // 地址：0x408f4
 // 组件：libbt-ipc.so

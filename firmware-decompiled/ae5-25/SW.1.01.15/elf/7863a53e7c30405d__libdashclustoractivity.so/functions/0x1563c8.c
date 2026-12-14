@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：删除已配对 Wi-Fi 槽：调用 WifiControl::remove_all_save_wifi_info 清除保存的网络，并用 QTimer::singleShot 延迟调用 slot_ClearDevice。
 // 名称：slot_deletePairedDevice
 // 地址：0x1563c8
 // 组件：libdashclustoractivity.so

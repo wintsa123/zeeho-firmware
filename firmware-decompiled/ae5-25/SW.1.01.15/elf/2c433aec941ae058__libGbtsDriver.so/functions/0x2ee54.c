@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、open 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 block、driver_get_log_level、fprintf、enable、retentionMode，使用字符串 "[GOC-D] %s enable(%d) retentionMode(%d) %s"，并访问全局量 DAT_58e04b67，根据条件分支处理。
 // 名称：FUN_0002ee54
 // 地址：0x2ee54
 // 组件：libGbtsDriver.so

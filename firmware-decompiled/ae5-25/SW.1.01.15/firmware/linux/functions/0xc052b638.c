@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 elv_rb_add 的调用。
+// 功能：deadline 添加请求：根据请求方向调用 elv_rb_add 插入对应读/写排序红黑树。
 // 名称：deadline_add_request
 // 地址：0xc052b638
 // 组件：Linux

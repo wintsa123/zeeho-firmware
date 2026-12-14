@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 app_get_database、get_bt_tdl_instance 的调用。
+// 功能：从应用数据库定位 TDL 存储区并清理无效或全零的绑定记录，压缩索引数组。
 // 名称：FUN_000445e8
 // 地址：0x445e8
 // 组件：libbt-ipc.so

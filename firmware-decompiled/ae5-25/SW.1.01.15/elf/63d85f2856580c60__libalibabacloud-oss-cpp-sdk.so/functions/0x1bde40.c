@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 block、FUN_001c505e、__assert_fail、AlibabaCloud::OSS::Json::Value::size、FUN_001c50b8，使用字符串 "false"，并访问全局量 LAB_001bded0，根据条件分支处理。
 // 名称：FUN_001bde40
 // 地址：0x1bde40
 // 组件：libalibabacloud-oss-cpp-sdk.so

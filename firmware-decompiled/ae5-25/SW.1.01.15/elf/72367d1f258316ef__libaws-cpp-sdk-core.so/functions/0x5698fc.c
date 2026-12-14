@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：清理日志记录器：断言 vtable 的 clean_up 槽非空，然后以记录器自身调用该清理函数完成资源释放。
 // 名称：aws_logger_clean_up
 // 地址：0x5698fc
 // 组件：libaws-cpp-sdk-core.so

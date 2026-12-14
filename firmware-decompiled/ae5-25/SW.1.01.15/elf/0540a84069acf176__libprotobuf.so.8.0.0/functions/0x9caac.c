@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TryConsumeEndOfDeclaration、std::__cxx11::string::compare 的调用。
+// 功能：实现 ParseMessageStatement：输出日志或调试信息；调用 google::protobuf::compiler::Parser::ParseMessageStatement、TryConsumeEndOfDeclaration、std::__cxx11::string::compare、LocationRecorder::LocationRecorder、internal::RepeatedPtrFieldBase::Reserve，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ParseMessageStatement
 // 地址：0x9caac
 // 组件：libprotobuf.so.8.0.0

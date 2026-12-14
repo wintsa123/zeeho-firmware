@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_0001d3fc 是否为空。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、ERR_get_next_error_library、ERR_put_error、DSA_get_ex_data、DSA_SIG_new，使用字符串 "e_sureware.c"，并访问全局量 DAT_0001d3fc，根据条件分支处理。
 // 名称：FUN_00011e3c
 // 地址：0x11e3c
 // 组件：libsureware.so

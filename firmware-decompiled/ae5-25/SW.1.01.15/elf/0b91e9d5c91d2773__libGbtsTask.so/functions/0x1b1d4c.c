@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、dm_sm_access_req 的调用。
+// 功能：实现 CsrBtCmSmAccessReqHandler：处理相关业务逻辑；调用 ap_is_log_enable、get_log_level、__android_log_print、dm_sm_access_req、__stack_chk_fail，操作全局量 DAT_002fd634，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmSmAccessReqHandler
 // 地址：0x1b1d4c
 // 组件：libGbtsTask.so

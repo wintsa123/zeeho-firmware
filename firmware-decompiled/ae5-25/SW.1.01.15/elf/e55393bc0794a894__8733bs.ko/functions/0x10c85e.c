@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_txgapk_track_gap_search_8733b 的调用。
+// 功能：实现 _txgapk_track_table_offset_8733b：处理相关业务逻辑；调用 printk、_txgapk_track_gap_search_8733b、_txgapk_write_gain_table_8733b，使用字符串 "%s%sRTW: [RF] [TXGAPK] ======>%s "，根据条件分支处理，读写参数对象字段。
 // 名称：_txgapk_track_table_offset_8733b
 // 地址：0x10c85e
 // 组件：8733bs.ko

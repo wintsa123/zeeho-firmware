@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 total_part_count、internal::posix::Abort 的调用。
+// 功能：TestResult::GetTestPartResult：按索引返回测试结果，越界时 Abort。
 // 名称：GetTestPartResult
 // 地址：0xaa67e
 // 组件：libtesting-resources.so

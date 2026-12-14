@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrndup 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlStrndup、FUN_00070054、FUN_0006ff7c、FUN_000712e0，使用字符串 "IsXXXX expected"，并访问全局量 LAB_000713fc，根据条件分支处理。
 // 名称：FUN_000713dc
 // 地址：0x713dc
 // 组件：libxml2.so.2.7.8

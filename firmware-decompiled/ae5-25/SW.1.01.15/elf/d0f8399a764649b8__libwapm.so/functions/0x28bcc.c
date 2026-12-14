@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcSpl_UpBy2ShortToInt、WebRtcSpl_32khzTo22khzIntToInt 的调用。
+// 功能：实现 WebRtcSpl_Resample8khzTo22khz：处理相关业务逻辑；调用 WebRtcSpl_UpBy2ShortToInt、WebRtcSpl_32khzTo22khzIntToInt、WebRtcSpl_UpBy2IntToShort，包含循环遍历，读写参数对象字段。
 // 名称：WebRtcSpl_Resample8khzTo22khz
 // 地址：0x28bcc
 // 组件：libwapm.so

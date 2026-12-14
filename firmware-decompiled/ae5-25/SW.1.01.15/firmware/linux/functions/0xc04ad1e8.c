@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wakeup_pipe_writers、pipe_wait 的调用。
+// 功能：splice 从 pipe 取数据前的等待/状态检查：信号待处理返回 -ERESTARTSYS；若 pipe 当前无数据，则等待直到有数据或所有写端关闭(返回 0)，非阻塞模式返回 -EAGAIN；返回 1 表示可继续处理当前缓冲。
 // 名称：splice_from_pipe_next
 // 地址：0xc04ad1e8
 // 组件：Linux

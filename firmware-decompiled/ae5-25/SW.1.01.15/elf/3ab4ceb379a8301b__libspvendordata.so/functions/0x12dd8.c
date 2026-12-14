@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 munmap、__android_log_print 的调用。
+// 功能：实现 sp_vendor_data_release：清理、释放相关资源或注销对象；调用 free、munmap、__android_log_print、close、rwflow_release_info，使用字符串 "VENDORDATA"，根据条件分支处理。
 // 名称：sp_vendor_data_release
 // 地址：0x12dd8
 // 组件：libspvendordata.so

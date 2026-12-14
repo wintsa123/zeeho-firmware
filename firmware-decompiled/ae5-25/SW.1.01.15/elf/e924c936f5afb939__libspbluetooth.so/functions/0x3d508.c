@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue：设置、写入或发送数据；调用 spbt::BpBlueToothImpl::btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue、android::Parcel::Parcel、__android_log_print、IBlueTooth::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字…
 // 名称：btAudioMgr_SendCmd_setAvrcpPlayerAppSettingValue
 // 地址：0x3d508
 // 组件：libspbluetooth.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::DeleteChildren、Size 的调用。
+// 功能：删除文档所有子节点和未使用节点，清空解析缓冲区、内存池与错误状态。
 // 名称：Clear
 // 地址：0x388eb0
 // 组件：libaws-cpp-sdk-core.so

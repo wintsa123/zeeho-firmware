@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、release_sock 的调用。
+// 功能：获取 socket 上挂载的过滤器信息：持锁读取 sk_filter，校验用户缓冲长度后把过滤器指令数组通过 copy_to_user 复制给调用者并返回指令条数。
 // 名称：sk_get_filter
 // 地址：0xc0639034
 // 组件：Linux

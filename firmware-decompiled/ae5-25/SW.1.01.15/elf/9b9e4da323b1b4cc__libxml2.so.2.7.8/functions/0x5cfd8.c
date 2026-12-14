@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 valuePush、xmlXPathErr 的调用。
+// 功能：实现 xmlXPathLocalNameFunction：处理相关业务逻辑；调用 FUN_0005c2a4、valuePush、xmlXPathErr、valuePop、FUN_0005cdb8，操作全局量 LAB_0005d00c、LAB_0005d026，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathLocalNameFunction
 // 地址：0x5cfd8
 // 组件：libxml2.so.2.7.8

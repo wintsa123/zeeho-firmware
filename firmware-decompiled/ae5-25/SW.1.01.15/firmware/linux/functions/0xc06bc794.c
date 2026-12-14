@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、memmove 的调用。
+// 功能：IPv6 xfrm传输模式封装：移动IPv6首部与L4数据，更新next header与载荷长度。
 // 名称：xfrm6_transport_output
 // 地址：0xc06bc794
 // 组件：Linux

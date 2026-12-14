@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QObject::connect、Connection 的调用。
+// 功能：实现 add：设置、写入或发送数据；调用 QObjectCleanupHandler::add、QObject::connect、QMetaObject::Connection::~Connection、QListData::insert、FUN_41593acc，使用字符串 "2destroyed(QObject*)"，根据条件分支处理，返回处理结果。
 // 名称：add
 // 地址：0x415af026
 // 组件：libQt5Core.so.5.3.2

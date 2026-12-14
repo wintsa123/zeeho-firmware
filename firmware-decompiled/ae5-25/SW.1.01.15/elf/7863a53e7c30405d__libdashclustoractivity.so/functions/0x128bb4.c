@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QMetaObject::className 的调用。
+// 功能：CurrentDataInfo::RightOperator：打印类名日志；若 m_noBoundFlag 与 m_serviceExpireFlag 均为 0 且 this[0xa8]==0：类名为 CurrentDataInfo 时先检查 MCUCOMModule 单例，车辆信息 wheel_spd>0x1d 则 setFaultToast(this,8,2) 并返回（单例为空时仅记录失败日志），随后打印 requestData 并调用虚函数 +0x13c 请求数据；this[0xa8] 非空时打印 m_loadingFlag 日志；存在未绑定/到期标志时打印两标志日志，均不继续操作。
 // 名称：RightOperator
 // 地址：0x128bb4
 // 组件：libdashclustoractivity.so

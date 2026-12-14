@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、__android_log_print 的调用。
+// 功能：实现 publishWifiP2pEvent：设置、写入或发送数据；调用 network_pps::NetEventPublisher::publishWifiP2pEvent、android::String8::String8、__android_log_print、std::__cxx11::string::append、splus_pps::Publisher::self，使用字符串 "NetEventPublisher"，根据条件分支处理，读写参数对象字段。
 // 名称：publishWifiP2pEvent
 // 地址：0x14ea0
 // 组件：libnetwork_pps.so.1.1.2

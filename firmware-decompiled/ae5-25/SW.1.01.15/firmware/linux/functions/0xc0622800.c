@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __do_once_start、get_random_bytes 的调用。
+// 功能：生成 IPv4 TCP 初始序列号：将 IPv4 地址、端口与当前时间经 MD5 混合，返回低 32 位哈希作为序列号；首次调用时随机初始化密钥。
 // 名称：secure_tcp_sequence_number
 // 地址：0xc0622800
 // 组件：Linux

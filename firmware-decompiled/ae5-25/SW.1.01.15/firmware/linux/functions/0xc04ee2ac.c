@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：标记 YAFFS 超级块为脏：若 dev 的 super_dirty 标记存在则把其 dirty 字段(+0x38) 置 1，提示需要刷写元数据。
 // 名称：yaffs_set_super_dirty
 // 地址：0xc04ee2ac
 // 组件：Linux

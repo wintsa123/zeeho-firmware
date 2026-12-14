@@ -1,4 +1,4 @@
-// 功能：功能未能确认；StateInputFirst DownOpt 中可见请求重绘。
+// 功能：StateInputFirst::DownOpt：首位输入状态的下键处理；把数字控件字段 +0x54 加 9 后对 10 取模（等价于 -1）并重绘。
 // 名称：DownOpt
 // 地址：0xdc906
 // 组件：libdashclustoractivity.so

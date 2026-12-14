@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：调用 OpenSSL RSA 公钥运算验证签名
 // 名称：FUN_0047c518
 // 地址：0x47c518
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、BlueToothCallbackQueue::getInstance 的调用。
+// 功能：实现 postEventBTServiceCbk：中止执行流程或报告断言失败；调用 spbt::BlueTooth::postEventBTServiceCbk、DataMemoryBarrier、BlueToothCallbackQueue::getInstance、__cxa_guard_acquire、BlueToothCallbackQueue::BlueToothCallbackQueue，使用字符串 "BluetoothCallBackEventHandler/BluetoothCallba…"，…
 // 名称：postEventBTServiceCbk
 // 地址：0x3bdf0
 // 组件：libbluetooth_service.so

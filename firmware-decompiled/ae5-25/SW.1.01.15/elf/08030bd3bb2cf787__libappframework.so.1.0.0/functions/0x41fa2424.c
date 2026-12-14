@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 activityResumeRead、QMessageLogger::debug 的调用。
+// 功能：运行活动：参数为真时先用 activityResumeRead 读取待恢复的活动名，为空则取默认活动名 this+0x1c；随后调用 startActivity 并以返回码输出日志。
 // 名称：runActivity
 // 地址：0x41fa2424
 // 组件：libappframework.so.1.0.0

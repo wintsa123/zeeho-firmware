@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::_M_dispose 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00017c9c、FUN_00024698、FUN_00024b08、std::__cxx11::string::_M_dispose、FUN_00017d80，使用字符串 "SupplicantController"，返回处理结果。
 // 名称：FUN_0002524c
 // 地址：0x2524c
 // 组件：networkmanager

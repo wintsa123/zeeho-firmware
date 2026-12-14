@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的初始化路径（usb_devio_init），调用 register_chrdev_region、cdev_init、cdev_add。
+// 功能：注册 usb_device 字符设备区（主设备号 0xbd 起始 0x2000），初始化并添加 cdev，同时注册 USB 设备通知链，失败时注销设备号区域。
 // 名称：usb_devio_init
 // 地址：0xc07ec7ac
 // 组件：Linux

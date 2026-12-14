@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、sprintf 的调用。
+// 功能：加锁读取并显示设备序列号字符串 serial。
 // 名称：serial_show
 // 地址：0xc05c65f8
 // 组件：Linux

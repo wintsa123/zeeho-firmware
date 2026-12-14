@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 internal::WireFormatLite::WriteEnum、internal::WireFormatLite::WriteBool 的调用。
+// 功能：实现 SerializeWithCachedSizes：转换、编码或序列化数据；调用 google::protobuf::FieldOptions::SerializeWithCachedSizes、internal::WireFormatLite::WriteEnum、internal::WireFormatLite::WriteBool、internal::WireFormatLite::WriteString、internal::WireFormatLite::WriteMessageMaybeToAr…
 // 名称：SerializeWithCachedSizes
 // 地址：0x7109c
 // 组件：libprotobuf.so.8.0.0

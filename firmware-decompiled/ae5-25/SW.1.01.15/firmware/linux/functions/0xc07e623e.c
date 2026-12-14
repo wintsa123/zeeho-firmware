@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reset_all_zones_managed_pages、memblock_clear_hotplug 的调用。
+// 功能：把所有 bootmem 空闲内存交还伙伴系统：分段保留保留区、释放空闲页，清除 hotplug 标记并重置各 zone 的 managed_pages 计数。
 // 名称：free_all_bootmem
 // 地址：0xc07e623e
 // 组件：Linux

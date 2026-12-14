@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CurrentDataInfo slot_MCUCOM_SIGNAL_APP_BONDING_STATUS 中可见请求重绘。
+// 功能：CurrentDataInfo::slot_MCUCOM_SIGNAL_APP_BONDING_STATUS：打印 APP 绑定状态参数 value 的调试日志；页面可见时调用 getNoBindFlag 重新查询并按需 update 刷新。
 // 名称：slot_MCUCOM_SIGNAL_APP_BONDING_STATUS
 // 地址：0x127d18
 // 组件：libdashclustoractivity.so

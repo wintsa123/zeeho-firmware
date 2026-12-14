@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phy_get_tx_bbswing_8821c、rtw_hal_write_bbreg 的调用。
+// 功能：实现 phy_set_bb_swing_by_band_8821c：设置、写入或发送数据；调用 phy_get_tx_bbswing_8821c、rtw_hal_write_bbreg、odm_clear_txpowertracking_state，根据条件分支处理，读写参数对象字段。
 // 名称：phy_set_bb_swing_by_band_8821c
 // 地址：0xb09a4
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：释放二元延迟估计远端句柄的两个历史数组和对象。
 // 名称：WebRtc_FreeBinaryDelayEstimatorFarend
 // 地址：0x8b238
 // 组件：libbt-ipc.so

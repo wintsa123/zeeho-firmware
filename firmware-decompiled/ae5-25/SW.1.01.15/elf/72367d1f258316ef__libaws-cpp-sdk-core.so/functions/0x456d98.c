@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_destroy 的调用。
+// 功能：服务端 TLS 设置失败时关闭通道并清理资源
 // 名称：FUN_00456d98
 // 地址：0x456d98
 // 组件：libaws-cpp-sdk-core.so

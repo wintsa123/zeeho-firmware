@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_set_state、printk 的调用。
+// 功能：处理收到的 FIN 段：按状态切换 CLOSE_WAIT/LAST_ACK/CLOSING/TIME_WAIT，唤醒异步等待，必要时启动 TIME_WAIT 定时并清理接收队列。
 // 名称：tcp_fin
 // 地址：0xc0664984
 // 组件：Linux

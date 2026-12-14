@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、register_net_sysctl 的调用。
+// 功能：为网络命名空间注册 net/unix sysctl 表：拷贝模板、绑定 netns 字段并登记，失败时释放拷贝表。
 // 名称：unix_sysctl_register
 // 地址：0xc07f1c98
 // 组件：Linux

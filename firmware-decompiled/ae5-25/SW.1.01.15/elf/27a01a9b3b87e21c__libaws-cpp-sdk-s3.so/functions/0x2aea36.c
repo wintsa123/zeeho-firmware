@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_set、Outcome 的调用。
+// 功能：内部函数：作为内部辅助例程处理AWS SDK 请求处理相关逻辑；调用 FUN_002ad7d4、_M_set、Outcome、unique_ptr，返回处理结果。
 // 名称：FUN_002aea36
 // 地址：0x2aea36
 // 组件：libaws-cpp-sdk-s3.so

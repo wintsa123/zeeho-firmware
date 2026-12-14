@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPen::brush、QBrush::gradient 的调用。
+// 功能：实现 penNeedsResolving：处理相关业务逻辑；调用 QPaintEngineState::penNeedsResolving、QPen::brush、QBrush::gradient、QGradient::coordinateMode、QBrush::~QBrush，根据条件分支处理，返回处理结果。
 // 名称：penNeedsResolving
 // 地址：0x41b878de
 // 组件：libQt5Gui.so.5.3.2

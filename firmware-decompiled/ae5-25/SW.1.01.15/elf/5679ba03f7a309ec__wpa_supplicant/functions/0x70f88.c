@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000b17d0、FUN_000b17a2。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000b17d0、FUN_000b17a2、FUN_0007090c、FUN_000204c8、FUN_000b1890，使用字符串 "EAP-pwd: Invalid coordinate in element"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00070f88
 // 地址：0x70f88
 // 组件：wpa_supplicant

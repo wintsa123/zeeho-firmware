@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 toUnicode：处理相关业务逻辑；调用 QTextCodec::toUnicode，返回处理结果。
 // 名称：toUnicode
 // 地址：0x415bba52
 // 组件：libQt5Core.so.5.3.2

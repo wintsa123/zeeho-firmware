@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的设置路径（tty_set_ldisc），调用 tty_lock、tty_ldisc_lock、tty_ldisc_reinit。
+// 功能：切换 tty 线路规程：加 tty_lock 与 ldisc 锁，检查目标与当前不同且无挂起/忙碌标志，调用 tty_ldisc_reinit，失败时尝试恢复旧规程并打印告警，最后更新状态
 // 名称：tty_set_ldisc
 // 地址：0xc0557cec
 // 组件：Linux

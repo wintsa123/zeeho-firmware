@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：按布尔值创建 true 或 false 类型的 cJSON 节点
 // 名称：cJSON_AS4CPP_CreateBool
 // 地址：0x31cd30
 // 组件：libaws-cpp-sdk-core.so

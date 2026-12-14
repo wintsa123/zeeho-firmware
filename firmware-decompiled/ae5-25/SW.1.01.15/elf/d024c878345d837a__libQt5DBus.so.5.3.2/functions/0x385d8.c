@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbus_message_copy、dbus_message_iter_init_append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 operator_new、FUN_00039d74、dbus_message_copy、dbus_message_iter_init_append、FUN_00022eda，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000385d8
 // 地址：0x385d8
 // 组件：libQt5DBus.so.5.3.2

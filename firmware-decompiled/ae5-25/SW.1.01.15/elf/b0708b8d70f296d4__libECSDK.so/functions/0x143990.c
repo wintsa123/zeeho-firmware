@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 utf8nvalid 的调用。
+// 功能：实现 subUtf8String：处理相关业务逻辑；调用 CarbitECSDK::Util::subUtf8String、utf8nvalid、FUN_00142554，操作全局量 LAB_001439c4，根据条件分支处理，包含循环遍历。
 // 名称：subUtf8String
 // 地址：0x143990
 // 组件：libECSDK.so

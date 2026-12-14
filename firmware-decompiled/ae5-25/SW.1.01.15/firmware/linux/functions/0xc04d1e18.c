@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 path_get、path_pts 的调用。
+// 功能：从 file 路径取得 devpts 私有数据并增加引用：校验文件系统类型为 devpts，path_get 对应挂载并返回 sb_info；失败返回 NULL。
 // 名称：devpts_acquire
 // 地址：0xc04d1e18
 // 组件：Linux

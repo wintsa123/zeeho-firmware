@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_CsrQueueMsgTake、driver_CsrPmemFree 的调用。
+// 功能：实现 CsrAbcspTxMsgQueueClean：清理、释放相关资源或注销对象；调用 pthread_mutex_lock、driver_CsrQueueMsgTake、driver_CsrPmemFree、pthread_mutex_unlock，包含循环遍历，返回处理结果。
 // 名称：CsrAbcspTxMsgQueueClean
 // 地址：0x31344
 // 组件：libGbtsDriver.so

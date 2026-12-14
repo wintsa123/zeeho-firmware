@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kthread_probe_data、probe_kernel_read 的调用。
+// 功能：打印工作队列调试信息：探测 worker 数据与当前 work，按 %sWorkqueue: %s %pf 格式输出池名和函数地址，用于挂起任务诊断。
 // 名称：print_worker_info
 // 地址：0xc042d24c
 // 组件：Linux

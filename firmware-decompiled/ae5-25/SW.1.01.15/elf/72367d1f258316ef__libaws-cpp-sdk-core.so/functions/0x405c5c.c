@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_event_stream_streaming_decoder_init_from_options 的调用。
+// 功能：以默认选项初始化流式解码器：调用 aws_event_stream_streaming_decoder_init_from_options 并传入默认 allocator。
 // 名称：aws_event_stream_streaming_decoder_init
 // 地址：0x405c5c
 // 组件：libaws-cpp-sdk-core.so

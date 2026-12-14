@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的初始化路径（devm_init_badblocks），调用 kmem_cache_alloc、devm_kmalloc。
+// 功能：为设备资源管理分配并初始化 badblocks 结构，使用 devm_kmalloc 关联设备生命周期，失败返回 -ENOMEM。
 // 名称：devm_init_badblocks
 // 地址：0xc0527858
 // 组件：Linux

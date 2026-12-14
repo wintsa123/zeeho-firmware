@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 of_css、ExclusiveAccess 的调用。
+// 功能：读 pids.max：加锁读取 max 字段，值为 0x8001（PIDS_MAX_VAL）时输出 max，否则以 %lld 打印数值。
 // 名称：pids_max_show
 // 地址：0xc045bae4
 // 组件：Linux

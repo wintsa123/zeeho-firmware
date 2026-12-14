@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、__android_log_print 的调用。
+// 功能：实现 FILE_GetSubTOSD_CodePage：查询、读取或获取所需数据；调用 BpFilePlayer::FILE_GetSubTOSD_CodePage、android::Parcel::Parcel、__android_log_print、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：FILE_GetSubTOSD_CodePage
 // 地址：0x246f8
 // 组件：libfileplayer_service.so

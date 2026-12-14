@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、badblocks_set 的调用。
+// 功能：sysfs 写坏块：sscanf 解析扇区号与长度（"%llu %d%c"），要求扇区数大于 0，调用 badblocks_set 记录坏块。
 // 名称：badblocks_store
 // 地址：0xc05277f4
 // 组件：Linux

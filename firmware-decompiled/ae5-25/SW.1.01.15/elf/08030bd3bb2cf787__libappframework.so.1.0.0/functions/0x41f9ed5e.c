@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 activityRunNameQueClear、QtPrivate::RefCount::ref 的调用。
+// 功能：把活动名压入运行名队列：先清除已有同名项，再追加一份增加引用计数的 QString 拷贝。
 // 名称：activityRunNameQuePush
 // 地址：0x41f9ed5e
 // 组件：libappframework.so.1.0.0

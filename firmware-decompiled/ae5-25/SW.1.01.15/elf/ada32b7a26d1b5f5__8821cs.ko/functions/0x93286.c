@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 halrf_set_rfsupportability、rtw_mi_set_mac_addr 的调用。
+// 功能：实现 rtw_hal_init：初始化、分配或创建对象并建立所需关联；调用 halrf_set_rfsupportability、rtw_mi_set_mac_addr、rtw_restore_hw_port_cfg、rtw_hal_notch_filter、rtw_sec_restore_wep_key，使用字符串 "%s%sRTW: %s: padapter->registrypriv.set_rrsr_…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_hal_init
 // 地址：0x93286
 // 组件：8821cs.ko

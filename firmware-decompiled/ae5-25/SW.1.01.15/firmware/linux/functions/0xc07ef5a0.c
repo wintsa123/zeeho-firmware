@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet_hashinfo_init、register_pernet_subsys 的调用。
+// 功能：初始化 IPv4 TCP 哈希信息结构并注册 TCP pernet 子系统以创建控制 socket，失败时触发 panic。
 // 名称：tcp_v4_init
 // 地址：0xc07ef5a0
 // 组件：Linux

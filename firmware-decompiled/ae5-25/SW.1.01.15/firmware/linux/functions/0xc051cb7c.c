@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取队列 DAX 能力：测试 QUEUE_FLAG_DAX 标志，向用户缓冲写入 0 或 1，并返回显示长度。
 // 名称：queue_dax_show
 // 地址：0xc051cb7c
 // 组件：Linux

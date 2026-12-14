@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_startVerifyPackBinFileProgress 中可见请求重绘。
+// 功能：Bin 校验进度槽：界面可见时调用 verifyPackBinFileProgress(参数) 更新进度并刷新界面。
 // 名称：slot_startVerifyPackBinFileProgress
 // 地址：0x161590
 // 组件：libdashclustoractivity.so

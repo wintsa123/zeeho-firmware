@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、sin 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0007d5ac、VectorSignedToFloat、sin、pow、cos，按多分支选择处理路径。
 // 名称：FUN_000288a0
 // 地址：0x288a0
 // 组件：libavfilter.so.5.2.103

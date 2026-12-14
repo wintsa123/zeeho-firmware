@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_0001fcec、FUN_0001fd20、__android_log_print、FUN_0001ffe8、FUN_0001fcba，使用字符串 "/sys/module/usbcore/parameters/apple_dev_defa…"，并访问全局量 DAT_0002acb2，根据条件分支处理。
 // 名称：FUN_0002000c
 // 地址：0x2000c
 // 组件：device_server

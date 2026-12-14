@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sscanf、workqueue_set_max_active 的调用。
+// 功能：sysfs 写入 max_active：用 sscanf 解析整数，调用 workqueue_set_max_active 更新并发上限并返回已处理字符数。
 // 名称：max_active_store
 // 地址：0xc042ca08
 // 组件：Linux

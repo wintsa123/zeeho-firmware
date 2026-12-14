@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug::maybeSpace、QMapNodeBase::nextNode 的调用。
+// 功能：QDebug 输出 QMap<QString,QSharedPointer<_DependModuleInfo>>：输出 “QMap(” 后遍历红黑树节点，每项输出 “(key, true/false)” (共享指针非空为 true、空为 false)，最后输出 “)” 恢复自动空格标志并 maybeSpace。
 // 名称：operator<<
 // 地址：0x421e5480
 // 组件：libexesvc.so.1.0.0

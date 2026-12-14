@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem4、property_get 的调用。
+// 功能：左侧自定义键点击：读取自定义功能码；属性 persist.sys.customdialog 为 yes 且功能码为 0x1f 时弹出自定义对话框，否则执行对应自定义功能。
 // 名称：button_click_CustomL
 // 地址：0x76a10
 // 组件：libcfeasyconnect.so

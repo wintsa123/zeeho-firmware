@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CoreLayer_CreateContext、CoreLayer_ActivateContext 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CoreLayer_CreateContext、CoreLayer_ActivateContext、CoreLayerContext_GetPrimaryRegion、CoreLayer_GetPrimaryContext、fusion_ref_down，操作全局量 LAB_00066f20、LAB_00066eec，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00066e54
 // 地址：0x66e54
 // 组件：libdirectfb-1.6.so.0.3.0

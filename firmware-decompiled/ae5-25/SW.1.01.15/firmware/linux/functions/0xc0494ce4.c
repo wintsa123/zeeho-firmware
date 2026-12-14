@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、do_remount_sb 的调用。
+// 功能：紧急重挂载所有文件系统为只读：遍历全局超级块，对可写活跃 sb 调 do_remount_sb(MS_RDONLY)，释放引用与 work 结构，最后打印完成日志
 // 名称：do_emergency_remount
 // 地址：0xc0494ce4
 // 组件：Linux

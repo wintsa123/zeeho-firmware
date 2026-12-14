@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFrameFormat::QTextFrameFormat 的调用。
+// 功能：实现 toFrameFormat：转换、编码或序列化数据；调用 QTextFormat::toFrameFormat、QTextFrameFormat::QTextFrameFormat，返回处理结果。
 // 名称：toFrameFormat
 // 地址：0x41b2323e
 // 组件：libQt5Gui.so.5.3.2

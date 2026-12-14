@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strstr、atoi 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000337a0、strstr、atoi、strlen、malloc，使用字符串 "External MGMT TX status process: %s"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003e528
 // 地址：0x3e528
 // 组件：hostapd

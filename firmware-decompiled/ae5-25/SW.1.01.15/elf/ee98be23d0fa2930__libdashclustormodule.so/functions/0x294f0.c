@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：接收来电事件，记录日志并把 Bluetooth 地址与号码参数转发为 m_signal_mbtCallComing 信号。
 // 名称：dashclutorModule_btCallComing
 // 地址：0x294f0
 // 组件：libdashclustormodule.so

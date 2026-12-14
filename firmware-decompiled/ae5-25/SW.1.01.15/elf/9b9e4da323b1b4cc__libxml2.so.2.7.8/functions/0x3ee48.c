@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCharEncInFunc、__xmlGenericError 的调用。
+// 功能：实现 xmlParseChunk：解析输入并执行相应处理流程；调用 FUN_000334c4、xmlCharEncInFunc、__xmlGenericError、__xmlGenericErrorContext、FUN_0003e12c，使用字符串 "xmlParseChunk: encoder error "，并访问全局量 LAB_0003eff6，根据条件分支处理。
 // 名称：xmlParseChunk
 // 地址：0x3ee48
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorAdd 的调用。
+// 功能：二倍抽取并转换为 16 位：用四条全通支路滤波、相加后输出半长带饱和样本。
 // 名称：WebRtcSpl_DownBy2IntToShort
 // 地址：0x8dc30
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_getspecific、libusb_alloc_transfer 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 pthread_getspecific、libusb_alloc_transfer、libusb_submit_transfer、FUN_000173c8、FUN_00013230，使用字符串 "do_sync_bulk_transfer"，并访问全局量 DAT_0001d594，根据条件分支处理。
 // 名称：FUN_0001742c
 // 地址：0x1742c
 // 组件：libusb-1.0.so.0.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a<Aws::S3::Model::IntelligentTieringConfiguration*,Aws::S3::Model::IntelligentTieringC…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::IntelligentTieringConfiguration> >、std::allocator<Aws::S3::Model::IntelligentTieringConfiguration>>、__niter_base…
 // 名称：__relocate_a<Aws::S3::Model::IntelligentTieringConfiguration*,Aws::S3::Model::IntelligentTieringConfiguration*,std::allocator<Aws::S3::Model::IntelligentTieringConfiguration>>
 // 地址：0x2f8826
 // 组件：libaws-cpp-sdk-s3.so

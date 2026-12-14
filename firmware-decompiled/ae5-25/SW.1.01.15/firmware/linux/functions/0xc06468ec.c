@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__alloc_skb 的调用。
+// 功能：把 netlink 报文投递给所有 netlink tap 设备：仅对支持的协议号生效，克隆或复制 skb 及头部字段、设置协议号/设备与元数据后 dev_queue_xmit。
 // 名称：__netlink_deliver_tap
 // 地址：0xc06468ec
 // 组件：Linux

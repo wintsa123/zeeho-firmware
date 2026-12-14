@@ -9,7 +9,7 @@
     "external": 80,
     "entries": 189,
     "functions": 109,
-    "unconfirmed": 21,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -856,9 +856,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11c8c.c",
-      "sha256": "aa82510d6f3294c122dcecd431c07462f378dfc1fbc8435527df0bc0036f5b15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f4505f4b0c8c19867b7fcb5caf3d22a0a9b4554e27a4edaf910a328bf2fddde8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 msgget、__android_log_print；使用字符串 \"p2pTool\"；并访问全局量 DAT_00026164"
     },
     {
       "address": "0x11ce4",
@@ -866,9 +867,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11ce4.c",
-      "sha256": "d7439bca15502d99b2974cf96c52b2aeb353462fbce38a98a3081c37bb01943e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6fb4c77b87f092971e36f88a1392572459437912033948d1b43eb58ea7d2ff82",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 strcpy、__android_log_print、msgsnd、puts、printf；使用字符串 \"p2pTool\"；并访问全局量 DAT_00026164"
     },
     {
       "address": "0x11d6a",
@@ -885,9 +887,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11daa.c",
-      "sha256": "65d9d9d7379937822a46f7d54d1c9e92a3881258a56aae15b076188007c77658",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e30f61e9a2ecc8b5e9dbef870c6320f8c274b72b01ef938be5041761e5fab62f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；返回处理结果"
     },
     {
       "address": "0x11dfe",
@@ -895,9 +898,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x11dfe.c",
-      "sha256": "3c1631a2c810dcabc585eb7e4e88161a21c26eb02cbee54e40eca26eacc17bf3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "468727bb0530e1fe2c4258c4f1d25aabe804d59393e0e923d8d4c3ee88a3a464",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 block、FUN_00011d6a、operator_new__、socket、__android_log_print；使用字符串 \"socket_conn IN:\"；并访问全局量 DAT_00026168"
     },
     {
       "address": "0x133a8",
@@ -905,9 +909,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x133a8.c",
-      "sha256": "7501f147b048e3a4064eaa0eadc1def71794b5ef693c1899be16b9c1e6cf29e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4840dce748bc03f7c2c6a378ecc0253f5a7fa05425d5f3d08dee37dfaf73b8ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 spplfctrl::SPPlatformControl::GetInstance、__assert_fail、main、__android_log_print、FUN_00011c8c；使用字符串 \"spPfcCtrl\"；并访问全局量 DAT_0002615c"
     },
     {
       "address": "0x13bcc",
@@ -915,9 +920,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13bcc.c",
-      "sha256": "a89b62824d219094bfb0808edc97187fee5b0acc8ab2fd4c9c8d3ffa0d9db5f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f6933281ff7357a6ae1888f08346810e07fd78794e3b5312b134419770fe983b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00014cd0；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x13c0c",
@@ -925,9 +931,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c0c.c",
-      "sha256": "b486d98de5d78117a97343661bf49d72cf8f61e2498ddc5831fa0b9603790ac9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6bcdf6aaf7c8ef274ca4560d2129b84d24b4da614b0a058b1ee1782679b098ba",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 allocator、std::__cxx11::string::string、spnetwork::SPNetworkManager::create、std::__cxx11::string::~string；使用字符串 \"1.1\"；返回处理结果"
     },
     {
       "address": "0x13c70",
@@ -935,9 +942,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13c70.c",
-      "sha256": "d8a3211115e1e57d014f3bba4c7d7dc19fb6408cee88d2febe5489c0fc3635be",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47d5c94169dc77b9c6371822128c1de4f5b01d43a0b2458a6a5cc022bbf9bf9a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00014cbc；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x13cb0",
@@ -945,9 +953,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13cb0.c",
-      "sha256": "5bf9e524ab3b6f7f387b9d2d2269dc20413afab1b8002ecbc3dcefc9575331f7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a4946b7d1c9e73680c218467732686de9a2b5f5ab862ef27cbb6b6d6d8c9a6d9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 allocator、std::__cxx11::string::string、spnetwork::SPWifiManager::create、std::__cxx11::string::~string；使用字符串 \"1.12\"；返回处理结果"
     },
     {
       "address": "0x13d14",
@@ -955,9 +964,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13d14.c",
-      "sha256": "01d705e505cdcd7553ff03006a894c79530be0913ba629249bfb1df99924b113",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d49c4bbc4e3bee443bc34d1615c1c6eb4118931020f8985ee60b7b197a530276",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::c_str、__android_log_print、std::__cxx11::string::find、strdup；使用字符串 \"p2pTool\"；并访问全局量 DAT_00026174"
     },
     {
       "address": "0x13d9c",
@@ -965,9 +975,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13d9c.c",
-      "sha256": "51361794af93703eb3f06f4f94059817bd4524e062ecdf928de0b0a4e8dd0949",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d4d3677717ae6d65fe91ab1cac5010499e26312f03d64c19abe0e0ec408d476a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::c_str、__android_log_print；使用字符串 \"p2pTool\""
     },
     {
       "address": "0x13dce",
@@ -975,9 +986,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13dce.c",
-      "sha256": "1b4a89a84c78575c2e1a1cec58cfb0e58ec438ef48300eb48fa6b02150681877",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "19fcb20547bf24824da4fb32a32f17a4b9b7fc54f3f0d1e054a9743bd98cd0f9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::c_str、__android_log_print；使用字符串 \"p2pTool\""
     },
     {
       "address": "0x13dfe",
@@ -985,9 +997,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13dfe.c",
-      "sha256": "08f4507ef144488c42854dd16954fee868f3953b49ecfff1d92f531991828021",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e4a461f94ec46a43afa9ce993649b1fc090ef39bb16fd520fb76de0e7fec8942",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::c_str、__android_log_print；使用字符串 \"p2pTool\""
     },
     {
       "address": "0x13e30",
@@ -995,9 +1008,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13e30.c",
-      "sha256": "820f2e5effc49e1026949237951e46e1ebbf22de9943dc63578867f1cdb833cf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b7e4314274a1cae6db6d3c93357bb8decf21bd4124b383eaafdef6d055526527",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、std::__cxx11::string::c_str、strdup；使用字符串 \"p2pTool\"；并访问全局量 DAT_00026178"
     },
     {
       "address": "0x13fc0",
@@ -1005,9 +1019,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13fc0.c",
-      "sha256": "e0aedac12f69399a7994a355a946eb8dc608d191531ef5425e39ab6c71b5d6e6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e5171349d08f058f830dec2b8fdbd84351c5e497813afaf1c74ace978623d353",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00014cd0；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x13fe0",
@@ -1015,9 +1030,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13fe0.c",
-      "sha256": "e27a57d8b86669db290fc11d93dc06a5fec69d3fd5a5f8c88bf2318796cc8093",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4102019268083a8c5329988c44d9d6123e5ddde4fadcf8ffb43e2674befc3098",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013fc0；操作全局量 PTR_FUN_000140bc_1_00014c9c；读写参数对象字段"
     },
     {
       "address": "0x14004",
@@ -1025,9 +1041,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14004.c",
-      "sha256": "2b289ff1c4cd52f1463154098fbcffc8acea2c5b4d5100a43bd9c339aa7fa93d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45cadb06f92e35f26db271a8d79229e4a026a27c2de6a321d8da8023f6ec50fc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 DAT_00014cbc；读写参数对象字段；返回处理结果"
     },
     {
       "address": "0x14024",
@@ -1035,9 +1052,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14024.c",
-      "sha256": "fb022d4a3cb9baf64a9e634c4a25379ff9e47bd5601814391f784d219a1ecfbb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9a16c088558eebc1349aa178af0d09bc14fcab1def21c2911b6866dfc527a60e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00014004；操作全局量 PTR_FUN_00014078_1_00014c88；读写参数对象字段"
     },
     {
       "address": "0x14048",
@@ -1045,9 +1063,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14048.c",
-      "sha256": "23b264e58baf246afc4f743f2a9fca6a2e7b857698103658fdcf4c337050c0fa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e949fe14d2f069c1673243e7c0558a8c63efbd614ebbeb9a825c02c68295718",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::string、std::__cxx11::string::append；返回处理结果"
     },
     {
       "address": "0x14078",
@@ -1055,9 +1074,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14078.c",
-      "sha256": "faad36d8989d89f45de49c78e30c2128ee3dfb7ffe7d7c1e4e54cc0522138c74",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "edab3a4985350832b91ba06f349649b0714c421230f054473d3151ca6e340687",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013c70；操作全局量 PTR_FUN_00014078_1_00014c88；读写参数对象字段"
     },
     {
       "address": "0x1409c",
@@ -1074,9 +1094,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x140bc.c",
-      "sha256": "04046091fe3ead69ccc2be4158588e4f6e3857228c0d5bce1bc6e47252d467f5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8e22319f9d8306a968eb52e830616e5cd95f973ab44313d07034eb6e61e9a28f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 FUN_00013bcc；操作全局量 PTR_FUN_000140bc_1_00014c9c；读写参数对象字段"
     },
     {
       "address": "0x140e0",

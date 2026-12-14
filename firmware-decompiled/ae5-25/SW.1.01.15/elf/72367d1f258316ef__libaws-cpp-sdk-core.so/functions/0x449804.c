@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_rewrite_uri_for_proxy_request 的调用。
+// 功能：重写请求 URI 后发送代理请求：调用 0x44963c 改写路径，成功则调用协商器虚函数处理请求，任一步失败返回 -1
 // 名称：FUN_00449804
 // 地址：0x449804
 // 组件：libaws-cpp-sdk-core.so

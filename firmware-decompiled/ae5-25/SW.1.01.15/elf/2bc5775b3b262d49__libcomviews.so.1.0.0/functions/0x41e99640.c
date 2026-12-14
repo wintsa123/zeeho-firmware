@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、QtPrivate::RefCount::ref 的调用。
+// 功能：显示可用设备提示：以非侵入式顶层对话框展示文案并连接点击槽。
 // 名称：showavailabledialogSlot
 // 地址：0x41e99640
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（__irq_set_trigger），调用 mask_irq、unmask_irq。
+// 功能：设置 IRQ 触发类型：校验芯片支持的类型，先屏蔽中断、调用 irq_set_type 回调再恢复屏蔽状态
 // 名称：__irq_set_trigger
 // 地址：0xc043f9cc
 // 组件：Linux

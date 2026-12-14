@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_cmsg_send、kfree 的调用。
+// 功能：UDP 发送主流程：解析 msghdr 地址和控制消息，确定源/目的地址与路由，处理 MSG_CONFIRM 与 IP_PKTINFO，构造 cork 或调用 ip_make_skb/ip_append_data 组装报文，最后用 udp_send_skb 发送并更新错误与长度统计。
 // 名称：udp_sendmsg
 // 地址：0xc067331c
 // 组件：Linux

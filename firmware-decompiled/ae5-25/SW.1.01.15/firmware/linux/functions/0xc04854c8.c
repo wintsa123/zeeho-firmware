@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt 的调用。
+// 功能：反向版 __next_mem_range：从高地址向低地址遍历 memory/reserved 区块，跳过重叠并按 type/flags 过滤，输出可用区间的 [start,end) 与 idx，供自顶向下分配。
 // 名称：__next_mem_range_rev
 // 地址：0xc04854c8
 // 组件：Linux

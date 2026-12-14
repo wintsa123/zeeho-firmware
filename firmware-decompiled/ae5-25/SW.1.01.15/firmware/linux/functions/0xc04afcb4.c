@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：异步读缓冲完成回调：断言 BH_Async_Read 已置位；错误时清除 BH_Uptodate、报告 ", async page read" 并给页置 PG_error；成功则置 BH_Uptodate；清除 BH_Async_Read(掩码 0xffffff7f)后 unlock_buffer；检查页上所有 buffer 是否均 uptodate，全部就绪且页尚未 uptodate 时置页 PG_uptodate(0x8)，最后 unlock_page 唤醒页等待者。
 // 名称：end_buffer_async_read
 // 地址：0xc04afcb4
 // 组件：Linux

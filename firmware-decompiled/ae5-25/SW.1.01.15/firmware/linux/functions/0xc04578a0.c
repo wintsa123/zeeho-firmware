@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 put_css_set_locked、HintPreloadData 的调用。
+// 功能：推进 css_task_iter 到下一个 css_set：定位非空 cset 的任务链表，切换迭代器目标并维护 css_set 引用，遍历完则结束。
 // 名称：css_task_iter_advance_css_set
 // 地址：0xc04578a0
 // 组件：Linux

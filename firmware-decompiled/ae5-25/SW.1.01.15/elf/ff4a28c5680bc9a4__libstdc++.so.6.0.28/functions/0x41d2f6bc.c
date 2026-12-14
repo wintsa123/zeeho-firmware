@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _V2::system_category、symlink_status 的调用。
+// 功能：实现 symlink_status：构造异常对象并抛出异常；调用 std::filesystem::symlink_status、_V2::system_category、__cxa_allocate_exception、std::string::string、filesystem_error::filesystem_error，使用字符串 "symlink_status"，根据条件分支处理，返回处理结果。
 // 名称：symlink_status
 // 地址：0x41d2f6bc
 // 组件：libstdc++.so.6.0.28

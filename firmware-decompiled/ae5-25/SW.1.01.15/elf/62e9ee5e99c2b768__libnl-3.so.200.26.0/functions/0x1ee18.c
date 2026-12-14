@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、newlocale 的调用。
+// 功能：实现 nl_strerror_l：处理相关业务逻辑；调用 __errno_location、newlocale、strerror_l、freelocale，使用字符串 "POSIX"，根据条件分支处理，返回处理结果。
 // 名称：nl_strerror_l
 // 地址：0x1ee18
 // 组件：libnl-3.so.200.26.0

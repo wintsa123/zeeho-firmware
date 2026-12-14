@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__init_waitqueue_head 的调用。
+// 功能：创建 eventfd 文件的核心：kmem_cache_alloc(DAT_c08424ac) 分配并初始化 eventfd_ctx：kref=1、初始化 ctx->wqh（+4）等待队列、初始 count(UINT64) 取 param_1 低 32 位高 32 位 0、flags 存 +0x18；随后 anon_inode_getfile("[eventfd]", &eventfd_fops, ctx, (flags&0x80800)|O_RDWR) 创建匿名文件，失败 kfree(ctx) 返回错误
 // 名称：eventfd_file_create.part.0
 // 地址：0xc04bc9b8
 // 组件：Linux

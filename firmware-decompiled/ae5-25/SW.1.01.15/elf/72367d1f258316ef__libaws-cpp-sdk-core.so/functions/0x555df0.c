@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_json_const_iterate_object、aws_partition_info_new 的调用。
+// 功能：内部辅助逻辑：调用 aws_json_const_iterate_object、aws_partition_info_new、aws_string_new_from_json、aws_json_value_destroy，读取字段并返回状态；入参 param_1、param_2、param_3、param_4，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00555df0
 // 地址：0x555df0
 // 组件：libaws-cpp-sdk-core.so

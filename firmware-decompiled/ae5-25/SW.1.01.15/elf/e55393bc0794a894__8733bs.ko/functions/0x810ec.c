@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_ch2freq、get_my_bssid 的调用。
+// 功能：实现 rtw_cfg80211_external_auth_request：处理相关业务逻辑；调用 memset、rtw_ch2freq、get_my_bssid、_rtw_memcpy、printk，使用字符串 "%s%sRTW: external auth: with wpa_supplicant p…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_external_auth_request
 // 地址：0x810ec
 // 组件：8733bs.ko

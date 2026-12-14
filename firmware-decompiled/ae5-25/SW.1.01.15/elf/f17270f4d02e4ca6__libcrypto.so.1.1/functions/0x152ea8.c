@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettimeofday、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gettimeofday、ERR_put_error、TS_RESP_CTX_set_status_info、TS_RESP_CTX_add_failure_info，使用字符串 "crypto/ts/ts_rsp_sign.c"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00152ea8
 // 地址：0x152ea8
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_chbw_to_freq_range、warn_slowpath_null 的调用。
+// 功能：实现 _rtw_rfctl_overlap_radar_detect_ch：处理相关业务逻辑；调用 rtw_chbw_to_freq_range、warn_slowpath_null，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_mlme_e…"，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_rfctl_overlap_radar_detect_ch
 // 地址：0x2cc02
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 iov_iter_pipe_part_0、warn_slowpath_null 的调用。
+// 功能：初始化基于内核向量 kvec 的 iov_iter：写入方向/类型、kvec 数组指针、段数与总长度，并在断言处用 warn_slowpath_null 检查参数。
 // 名称：iov_iter_kvec
 // 地址：0xc053b610
 // 组件：Linux

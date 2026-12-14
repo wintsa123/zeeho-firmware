@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xdr_free 的调用。
+// 功能：实现 nis_freeservlist：处理相关业务逻辑；调用 xdr_free、free，操作全局量 DAT_000174a5，根据条件分支处理，包含循环遍历。
 // 名称：nis_freeservlist
 // 地址：0x17ec0
 // 组件：libnsl-2.30.so

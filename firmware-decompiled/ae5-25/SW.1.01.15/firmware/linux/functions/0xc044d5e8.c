@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_clock_desc、up_read 的调用。
+// 功能：POSIX 定时器 create 辅助：通过 get_clock_desc 定位时钟，调用 clock_timer_create 分配定时器并回填定时器 ID。
 // 名称：pc_timer_create
 // 地址：0xc044d5e8
 // 组件：Linux

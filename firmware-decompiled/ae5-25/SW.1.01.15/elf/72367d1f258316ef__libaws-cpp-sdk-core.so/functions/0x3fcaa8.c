@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：取 unique_ptr<Result_base, Result_base::_Deleter> 的删除器：从 __uniq_ptr_impl 读取 _Deleter 成员。
 // 名称：_M_deleter
 // 地址：0x3fcaa8
 // 组件：libaws-cpp-sdk-core.so

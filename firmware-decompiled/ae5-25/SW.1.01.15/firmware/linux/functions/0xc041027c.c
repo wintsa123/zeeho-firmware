@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 do_undefinstr 的调用。
+// 功能：未定义指令异常公共处理：按指令长度回退 regs->ARM_pc，然后调用 do_undefinstr
 // 名称：__und_fault
 // 地址：0xc041027c
 // 组件：Linux

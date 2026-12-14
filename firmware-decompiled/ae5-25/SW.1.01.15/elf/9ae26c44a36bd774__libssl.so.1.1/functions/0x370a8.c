@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_set_ct_validation_callback、ERR_put_error 的调用。
+// 功能：实现 SSL_enable_ct：初始化、分配或创建对象并建立所需关联；调用 SSL_set_ct_validation_callback、ERR_put_error，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_00032d38_1，根据条件分支处理。
 // 名称：SSL_enable_ct
 // 地址：0x370a8
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、printk 的调用。
+// 功能：实现 dump_global_op_class：输出日志或调试信息；调用 FUN_00044e4e、snprintf、printk、seq_printf，使用字符串 "%u"，根据条件分支处理，包含循环遍历。
 // 名称：dump_global_op_class
 // 地址：0x45a30
 // 组件：8733bs.ko

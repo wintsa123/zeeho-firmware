@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验以太网设备当前 MAC 地址是否合法：dev_addr 首字节不能是组播位且 6 字节不能全零，否则返回 -EADDRNOTAVAIL。
 // 名称：eth_validate_addr
 // 地址：0xc063cf60
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、fat_clusters_flush 的调用。
+// 功能：写 FAT inode：加 fat_lock，若簇数变化则 fat_clusters_flush 更新 FSINFO，再调用 __fat_write_inode 写目录项。
 // 名称：fat_write_inode
 // 地址：0xc04da3e0
 // 组件：Linux

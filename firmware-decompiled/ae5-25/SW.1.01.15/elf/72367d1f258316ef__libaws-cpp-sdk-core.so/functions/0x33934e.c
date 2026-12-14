@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_node、_M_put_node 的调用。
+// 功能：销毁红黑树节点内 pair<int_const,Aws::Monitoring::HttpClientMetricsType> 并释放该节点内存
 // 名称：_M_drop_node
 // 地址：0x33934e
 // 组件：libaws-cpp-sdk-core.so

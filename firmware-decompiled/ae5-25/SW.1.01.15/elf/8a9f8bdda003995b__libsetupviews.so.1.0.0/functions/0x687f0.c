@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、SUB41 的调用。
+// 功能：OnoffWidget::itemDataChanged：当变化的 QStandardItem 就是本开关绑定的项时，按 QVariant::toBool 设置 OnoffBtn 状态，同步组件使能并调用 setBtnDisable。
 // 名称：itemDataChanged
 // 地址：0x687f0
 // 组件：libsetupviews.so.1.0.0

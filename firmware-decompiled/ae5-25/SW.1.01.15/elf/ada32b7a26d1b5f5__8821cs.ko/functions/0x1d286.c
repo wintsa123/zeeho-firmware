@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_def_var、rtw_hal_set_odm_var 的调用。
+// 功能：实现 proc_get_trx_info_debug：输出日志或调试信息；调用 rtw_hal_get_def_var、rtw_hal_set_odm_var，读写参数对象字段。
 // 名称：proc_get_trx_info_debug
 // 地址：0x1d286
 // 组件：8821cs.ko

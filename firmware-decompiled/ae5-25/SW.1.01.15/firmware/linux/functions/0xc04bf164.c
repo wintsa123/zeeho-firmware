@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 current_time 的调用。
+// 功能：取 inode 的租约修改时间到 timespec 输出：若 inode->i_flc_ctx（+0xc0）存在且租约链表（+0x10）非空，取首个租约，若其为写锁（fl_type==1）则用 current_time(inode) 返回当前时间；否则返回 inode 的 i_mtime（+0x40/+0x44）
 // 名称：lease_get_mtime
 // 地址：0xc04bf164
 // 组件：Linux

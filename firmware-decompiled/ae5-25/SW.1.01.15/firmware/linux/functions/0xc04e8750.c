@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、fuse_allow_current_process 的调用。
+// 功能：列出扩展属性：校验进程访问权限与功能标志，构造 FUSE_LISTXATTR（opcode 0x17），按传入 buffer 大小为零或非零执行探测/读取，并返回长度或错误。
 // 名称：fuse_listxattr
 // 地址：0xc04e8750
 // 组件：Linux

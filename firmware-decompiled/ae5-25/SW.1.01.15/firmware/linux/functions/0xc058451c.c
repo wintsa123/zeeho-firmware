@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wait_for_device_probe、device_block_probing 的调用。
+// 功能：关机流程：停止新探测后遍历所有设备，按 driver/bus/class 的 shutdown 回调依次关闭电源。
 // 名称：device_shutdown
 // 地址：0xc058451c
 // 组件：Linux

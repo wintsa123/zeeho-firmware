@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1 分派处理分支。
+// 功能：实现 EXhalbtcoutsrc_rate_id_to_btc_rate_id：处理相关业务逻辑；按多分支选择处理路径，返回处理结果。
 // 名称：EXhalbtcoutsrc_rate_id_to_btc_rate_id
 // 地址：0xabb34
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_copy、EVP_CIPHER_CTX_block_size 的调用。
+// 功能：实现 CMAC_CTX_copy：复制、移动或整理数据；调用 EVP_CIPHER_CTX_copy、EVP_CIPHER_CTX_block_size、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：CMAC_CTX_copy
 // 地址：0x21ba64
 // 组件：libECSDK.so

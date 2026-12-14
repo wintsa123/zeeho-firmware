@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::setFixedSize 的调用。
+// 功能：IconGrid 调整背景尺寸：页数或单格尺寸变化时重设控件固定尺寸并更新缓存。
 // 名称：reSizeBackground
 // 地址：0x41e9cca8
 // 组件：libcomviews.so.1.0.0

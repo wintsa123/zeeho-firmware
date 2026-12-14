@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrUcs2ByteString2Utf8、strncmp 的调用。
+// 功能：实现 CsrBtPbGetFolderId：查询、读取或获取所需数据；调用 CsrUcs2ByteString2Utf8、strncmp、FUN_00158278、FUN_001582e4、CsrPmemFree，使用字符串 "SIM1"，并访问全局量 LAB_00158556，按多分支选择处理路径。
 // 名称：CsrBtPbGetFolderId
 // 地址：0x15850c
 // 组件：libGbtsTask.so

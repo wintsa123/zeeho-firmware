@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的释放路径（fuse_dir_release），调用 fuse_release_common。
+// 功能：目录 file 释放：以 FUSE_RELEASEDIR 操作调用 fuse_release_common 结束目录会话并返回 0。
 // 名称：fuse_dir_release
 // 地址：0xc04e11a8
 // 组件：Linux

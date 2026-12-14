@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tty_alloc_driver、tty_set_operations 的调用。
+// 功能：gserial tty 驱动初始化：__tty_alloc_driver 分配 4 个端口的 tty 驱动，设置驱动名 g_serial、设备名 ttyGS、主次设备号与 termios 操作表，初始化各端口互斥锁并设置 tty_operations，调用 tty_register_driver 注册；失败时释放驱动并清零全局指针，返回错误码。
 // 名称：userial_init
 // 地址：0xc05e010c
 // 组件：Linux

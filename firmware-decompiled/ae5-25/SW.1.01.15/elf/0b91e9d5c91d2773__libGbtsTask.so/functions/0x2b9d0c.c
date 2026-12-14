@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 send、__errno_location 的调用。
+// 功能：实现 goc_socket_pcm_write：设置、写入或发送数据；调用 block、send、__errno_location、close、ap_is_log_enable，使用字符串 "send data socket error:%s "，并访问全局量 DAT_004784b0，根据条件分支处理。
 // 名称：goc_socket_pcm_write
 // 地址：0x2b9d0c
 // 组件：libGbtsTask.so

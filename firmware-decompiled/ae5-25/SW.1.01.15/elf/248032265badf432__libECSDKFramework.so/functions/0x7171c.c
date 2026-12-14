@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_destroy_data_aux、HintPreloadData 的调用。
+// 功能：OurReader::parse(beginDoc,endDoc,root,collectComments)：保存输入范围与注释选项，清空错误队列，循环 readValue/skipCommentTokens 解析 JSON，并在尾部出现多余非空白字符时按 "Extra non-whitespace after JSON value." 记错。
 // 名称：parse
 // 地址：0x7171c
 // 组件：libECSDKFramework.so

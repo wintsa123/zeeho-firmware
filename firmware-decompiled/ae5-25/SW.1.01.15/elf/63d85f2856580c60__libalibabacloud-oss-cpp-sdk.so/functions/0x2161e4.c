@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 AlibabaCloud::OSS::MultiCopyObjectRequest::SrcBucket_abi_cxx11_、AlibabaCloud::OSS::MultiCopyObjectRequest::SrcKey_abi_cxx11_、AlibabaCloud::OSS::OssResumableBaseRequest::Bucket_abi_cxx11_、AlibabaCloud::OSS::OssResumableBaseRequest::Key…
 // 名称：FUN_002161e4
 // 地址：0x2161e4
 // 组件：libalibabacloud-oss-cpp-sdk.so

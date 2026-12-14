@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_data_get_size、nl_data_get 的调用。
+// 功能：实现 nla_put_data：设置、写入或发送数据；调用 nl_data_get_size、nl_data_get、nla_put。
 // 名称：nla_put_data
 // 地址：0x17870
 // 组件：libnl-3.so.200.26.0

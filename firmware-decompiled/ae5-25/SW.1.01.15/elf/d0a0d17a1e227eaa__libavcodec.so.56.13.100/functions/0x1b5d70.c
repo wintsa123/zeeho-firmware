@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001be168、FUN_001be220、FUN_001be2d4、FUN_001bd254、FUN_001bd308，使用字符串 "cu_chroma_qp_offset_idx not yet tested. "，并访问全局量 LAB_001b5e8c，根据条件分支处理。
 // 名称：FUN_001b5d70
 // 地址：0x1b5d70
 // 组件：libavcodec.so.56.13.100

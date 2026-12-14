@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、MFiLog 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 snprintf、MFiLog、__assert_fail，使用字符串 "ctx"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00014240
 // 地址：0x14240
 // 组件：libdevice_detector_1_0.so.0.0.0

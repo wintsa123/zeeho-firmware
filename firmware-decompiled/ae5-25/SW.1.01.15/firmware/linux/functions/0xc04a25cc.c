@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__init_rwsem 的调用。
+// 功能：初始化 address_space 一次：清零、初始化 i_mmap_rwsem、i_mmap 与 i_mmap_writable、page_tree/xarray、private_lock、i_mmap 链表及 nrpages，字符串 &mapping->i_mmap_rwsem。
 // 名称：address_space_init_once
 // 地址：0xc04a25cc
 // 组件：Linux

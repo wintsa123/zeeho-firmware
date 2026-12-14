@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：辅助比较函数：用 std::less<void const*> 比较局部零值与给定指针，把布尔结果写到输出字节。
 // 名称：FUN_000a2140
 // 地址：0xa2140
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 jiffies 更新基准：更新 jiffies 序列计数，首次设置全局基准时间，并把当前 tick 到期时间返回给调用者。
 // 名称：tick_init_jiffy_update
 // 地址：0xc044f048
 // 组件：Linux

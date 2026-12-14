@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_signal_handler_disconnect、gst_element_set_state 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_signal_handler_disconnect、FUN_0000acb4、gst_element_set_state、gst_object_unref、g_source_remove，根据条件分支处理。
 // 名称：FUN_0000abfc
 // 地址：0xabfc
 // 组件：gst-play-1.0

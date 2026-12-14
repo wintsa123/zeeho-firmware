@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 YAFFS tags 结构打包为 YAFFS1 的 12 字节标签：填入 chunkId、对象号、chunk 状态位、序列号低 10 位及“chunk 是否存在”标志位。
 // 名称：yaffs_pack_tags1
 // 地址：0xc04f5fe4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、ExclusiveAccess 的调用。
+// 功能：实现 __pthread_unregister_cancel_restore：清理、释放相关资源或注销对象；调用 coprocessor_movefromRt、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、__pthread_unwind，操作全局量 LAB_420fd714、LAB_420fd74a，根据条件分支处理，包含循环遍历。
 // 名称：__pthread_unregister_cancel_restore
 // 地址：0x420fd6d4
 // 组件：libpthread-2.30.so

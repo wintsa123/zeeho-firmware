@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_clock_get_time 的调用。
+// 功能：实现 direct_uuid_generate：处理相关业务逻辑；调用 direct_clock_get_time，操作全局量 DAT_000354c4、DAT_000354c0，读写参数对象字段。
 // 名称：direct_uuid_generate
 // 地址：0x1f258
 // 组件：libdirect-1.6.so.0.3.0

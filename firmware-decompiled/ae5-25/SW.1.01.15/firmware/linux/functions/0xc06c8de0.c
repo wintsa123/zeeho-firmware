@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 param_1 偏移 4 处的操作。
+// 功能：初始化 klist 头：把链表头 next/prev 指针指向自身形成空链表，并保存 get/put 两个引用计数回调函数指针。
 // 名称：klist_init
 // 地址：0xc06c8de0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对可平凡拷贝的 double 区间调用 std::copy 搬入未初始化目标并返回尾指针（源为 vector<double> 的 const_iterator）。
 // 名称：__uninit_copy<__gnu_cxx::__normal_iterator<double_const*,std::vector<double,std::allocator<double>>>,double*>
 // 地址：0xd4b62
 // 组件：libtesting-resources.so

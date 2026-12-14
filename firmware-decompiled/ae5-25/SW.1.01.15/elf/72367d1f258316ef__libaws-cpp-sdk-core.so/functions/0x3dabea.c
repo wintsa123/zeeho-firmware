@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 Aws::Utils::Threading::ThreadTask* 源区间迁移到目标存储（__relocate_a）：按元素类型分派 __relocate_a_1 或 __builtin_memmove，返回目标末指针。
 // 名称：__relocate_a<Aws::Utils::Threading::ThreadTask**,Aws::Utils::Threading::ThreadTask**,std::allocator<Aws::Utils::Threading::ThreadTask*>>
 // 地址：0x3dabea
 // 组件：libaws-cpp-sdk-core.so

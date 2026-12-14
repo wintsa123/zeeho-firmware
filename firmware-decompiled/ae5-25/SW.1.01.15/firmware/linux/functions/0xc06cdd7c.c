@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：旧式信号量可中断获取慢路径(__down_interruptible)：把等待项挂入队列，循环先检查 TIF_SIGPENDING：有信号则摘链返回 -EINTR(-4)，剩余时间不足返回 -ETIME(-62)；否则设置 TASK_INTERRUPTIBLE(1) 并 schedule_timeout 睡眠，被 __up 唤醒返回0。
 // 名称：__down_interruptible
 // 地址：0xc06cdd7c
 // 组件：Linux

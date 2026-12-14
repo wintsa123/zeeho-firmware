@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 piVar2 != param_1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a1ea8、FUN_0019d558、FUN_001a9198、FUN_0019d8dc、FUN_001aa18c，使用字符串 "Connection cache is full, closing the oldest …"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0019d9a0
 // 地址：0x19d9a0
 // 组件：libECSDK.so

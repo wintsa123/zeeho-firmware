@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCleanUpCmL2caConnInst 的调用。
+// 功能：实现 CsrBtCmL2capClearL2capTableIndex：清理、释放相关资源或注销对象；调用 FUN_001ac530、__stack_chk_fail、CsrBtCleanUpCmL2caConnInst，根据条件分支处理。
 // 名称：CsrBtCmL2capClearL2capTableIndex
 // 地址：0x1aca18
 // 组件：libGbtsTask.so

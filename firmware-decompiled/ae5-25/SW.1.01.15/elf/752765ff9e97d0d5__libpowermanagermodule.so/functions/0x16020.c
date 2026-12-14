@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModule::defaultStateExit 状态退出处理：打印日志并把上一状态字段 this+0x48 清 0。
 // 名称：defaultStateExit
 // 地址：0x16020
 // 组件：libpowermanagermodule.so

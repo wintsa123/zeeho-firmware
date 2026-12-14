@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回连接累计写入网络的字节数
 // 名称：s2n_connection_get_wire_bytes_out
 // 地址：0x4a15ec
 // 组件：libaws-cpp-sdk-core.so

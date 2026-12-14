@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtUtilSdcSearchCancel 的调用。
+// 功能：实现 CsrBtAvrcpSdpSearchCancel：查询、读取或获取所需数据；调用 block、CsrBtUtilSdcSearchCancel，读写参数对象字段。
 // 名称：CsrBtAvrcpSdpSearchCancel
 // 地址：0x16ce90
 // 组件：libGbtsTask.so

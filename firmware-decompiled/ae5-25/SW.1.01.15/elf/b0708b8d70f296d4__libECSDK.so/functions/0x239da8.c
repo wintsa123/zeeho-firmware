@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_initialize、__gnu_cxx::__throw_concurrence_lock_error 的调用。
+// 功能：实现 global：构造异常对象并抛出异常；调用 block、std::locale::global、_S_initialize、FUN_00239194、pthread_mutex_lock，操作全局量 PTR____concurrence_unlock_error_00325eec，根据条件分支处理，包含循环遍历。
 // 名称：global
 // 地址：0x239da8
 // 组件：libECSDK.so

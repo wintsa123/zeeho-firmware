@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTSrv_setPinReply 的调用。
+// 功能：实现 btSrv_setPinReply：设置、写入或发送数据；调用 spbt::RG440_BlueTooth::btSrv_setPinReply、__android_log_print、pstBtAddr、BTSrv_setPinReply，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btSrv_setPinReply
 // 地址：0x1f988
 // 组件：libmodule_bluetooth_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；低功耗蓝牙 adapterRearWheelDevice 中可见启动定时器，间接调用目标待核。
+// 功能：BleControl 后轮适配触发：BLE 可用时置位 this[0x72]，复用或创建绑定 slotAdapterTimeout 的定时器，清空适配压力表并重启定时器。
 // 名称：adapterRearWheelDevice
 // 地址：0x3d258
 // 组件：libdashclustormodule.so

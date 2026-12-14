@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：销毁 QList<EntranceInfo_t> 数据区：释放全部元素后调用 QListData::dispose。
 // 名称：FUN_41e9cf62
 // 地址：0x41e9cf62
 // 组件：libcomviews.so.1.0.0

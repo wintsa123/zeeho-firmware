@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_change_net_namespace、warn_slowpath_null 的调用。
+// 功能：实现 cfg80211_switch_netns：处理相关业务逻辑；调用 dev_change_net_namespace、warn_slowpath_null、device_rename，使用字符串 "wlan%d"，根据条件分支处理，包含循环遍历。
 // 名称：cfg80211_switch_netns
 // 地址：0x10fd0
 // 组件：cfg80211.ko

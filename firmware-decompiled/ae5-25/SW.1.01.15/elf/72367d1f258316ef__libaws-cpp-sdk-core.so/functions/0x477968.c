@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：返回证书链对象关联的私钥
 // 名称：s2n_cert_chain_and_key_get_private_key
 // 地址：0x477968
 // 组件：libaws-cpp-sdk-core.so

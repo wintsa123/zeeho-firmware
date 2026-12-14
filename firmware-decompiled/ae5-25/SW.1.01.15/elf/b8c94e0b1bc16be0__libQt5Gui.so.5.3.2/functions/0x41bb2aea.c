@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41bb2246。
+// 功能：实现 rowStretchFactor：处理相关业务逻辑；调用 QGridLayoutEngine::rowStretchFactor、FUN_41bb2246，根据条件分支处理，返回处理结果。
 // 名称：rowStretchFactor
 // 地址：0x41bb2aea
 // 组件：libQt5Gui.so.5.3.2

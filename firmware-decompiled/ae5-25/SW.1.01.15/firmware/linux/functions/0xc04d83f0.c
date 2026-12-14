@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mark_inode_dirty 的调用。
+// 功能：标记 FAT 超级块的 FSINFO inode 为脏（__mark_inode_dirty），提示空闲簇数待写回。
 // 名称：mark_fsinfo_dirty
 // 地址：0xc04d83f0
 // 组件：Linux

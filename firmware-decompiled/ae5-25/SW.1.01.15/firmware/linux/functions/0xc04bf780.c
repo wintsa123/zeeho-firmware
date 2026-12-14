@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、flock_lock_inode 的调用。
+// 功能：关闭文件时移除该文件持有的 BSD flock 锁：若文件上的 flock 链表非空，用 mmioset 在栈上清零构造 F_UNLCK 的临时 file_lock（fl_flags=2、fl_type=2、fl_owner=当前->files、区间 0..LLONG_MAX、fl_file=file），优先调用 f_op->flock(file, 7, &fl)，否则调用本地 flock_lock_inode(inode, &fl) 解锁；若临时锁带 fl_ops->fl_release_private 回调则调用
 // 名称：locks_remove_flock
 // 地址：0xc04bf780
 // 组件：Linux

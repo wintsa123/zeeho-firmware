@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001c3d9c、FUN_001cd5ae。
+// 功能：实现 __lc<std::_Rb_tree_const_iterator<std::pair<AlibabaCloud::OSS::Json::Value::CZString_const,Alibab…：处理相关业务逻辑；调用 FUN_001c3d9c、FUN_001cd5ae。
 // 名称：__lc<std::_Rb_tree_const_iterator<std::pair<AlibabaCloud::OSS::Json::Value::CZString_const,AlibabaCloud::OSS::Json::Value>>,std::_Rb_tree_const_iterator<std::pair<AlibabaCloud::OSS::Json::Value::CZString_const,AlibabaCloud::OSS::Json::Value>>>
 // 地址：0x1cc7d6
 // 组件：libalibabacloud-oss-cpp-sdk.so

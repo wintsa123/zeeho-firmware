@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pfkey_xfrm_state2msg、pfkey_broadcast 的调用。
+// 功能：状态 dump 的单条产出回调：先做同样的发送内存压力检查；用 __pfkey_xfrm_state2msg 把 xfrm_state 编码为 SADB_DUMP 消息，按状态协议设置协议字节(2/9/3)、序号 param_2+1 及 dump 类型，把消息存入挂起槽并广播旧消息后返回0。
 // 名称：dump_sa
 // 地址：0xc06c70c4
 // 组件：Linux

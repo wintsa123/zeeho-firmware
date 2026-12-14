@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_hash_table_lookup、g_printerr 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0000a608、FUN_0000a7dc、FUN_0000d2f8、FUN_0000a6cc、g_hash_table_lookup，使用字符串 "warning: undefined reference to <schema id=\'…"，根据条件分支处理。
 // 名称：FUN_0000f7e8
 // 地址：0xf7e8
 // 组件：glib-compile-schemas

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Profile::SetExternalId：设置 externalId 字符串成员。
 // 名称：SetExternalId
 // 地址：0x3a4a62
 // 组件：libaws-cpp-sdk-core.so

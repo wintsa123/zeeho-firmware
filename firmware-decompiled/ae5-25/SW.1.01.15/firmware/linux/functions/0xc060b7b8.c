@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：为 HID debug events 文件实现 poll：有未读事件返回可读，HID 设备已注销返回挂断，同时注册等待队列。
 // 名称：hid_debug_events_poll
 // 地址：0xc060b7b8
 // 组件：Linux

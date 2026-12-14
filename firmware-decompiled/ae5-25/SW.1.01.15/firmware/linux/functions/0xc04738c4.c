@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 find_get_entries、pagevec_remove_exceptionals 的调用。
+// 功能：解锁 shmem mapping 上的页并处理 unevictable 状态，批量遍历页。
 // 名称：shmem_unlock_mapping
 // 地址：0xc04738c4
 // 组件：Linux

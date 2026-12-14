@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ascent 的调用。
+// 功能：实现 overlinePos：处理相关业务逻辑；调用 QFontMetricsF::overlinePos、ascent，返回处理结果。
 // 名称：overlinePos
 // 地址：0x41b132a8
 // 组件：libQt5Gui.so.5.3.2

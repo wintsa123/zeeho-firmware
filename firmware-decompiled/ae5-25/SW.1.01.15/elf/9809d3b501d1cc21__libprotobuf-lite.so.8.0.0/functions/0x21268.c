@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00020f50。
+// 功能：实现 SerializePartialToCodedStream：转换、编码或序列化数据；调用 google::protobuf::MessageLite::SerializePartialToCodedStream、FUN_00020f50，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SerializePartialToCodedStream
 // 地址：0x21268
 // 组件：libprotobuf-lite.so.8.0.0

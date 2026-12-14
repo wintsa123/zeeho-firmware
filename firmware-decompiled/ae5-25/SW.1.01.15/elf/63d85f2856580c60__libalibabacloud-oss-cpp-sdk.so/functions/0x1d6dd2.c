@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::condition_variable::wait 的调用。
+// 功能：实现 wait<AlibabaCloud::OSS::ResourceManager_<void*>::ShutdownAndWait(unsigned_int)::{lambda()#1}>：清理、释放相关资源或注销对象；调用 ShutdownAndWait、lambda、_lambda、FUN_001d6882、std::condition_variable::wait，包含循环遍历。
 // 名称：wait<AlibabaCloud::OSS::ResourceManager_<void*>::ShutdownAndWait(unsigned_int)::{lambda()#1}>
 // 地址：0x1d6dd2
 // 组件：libalibabacloud-oss-cpp-sdk.so

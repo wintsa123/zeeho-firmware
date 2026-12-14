@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示磁盘只读状态（%d）。
 // 名称：disk_ro_show
 // 地址：0xc05247ec
 // 组件：Linux

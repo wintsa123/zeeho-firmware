@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QBlitterPaintEngine::setState。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b7cd92、FUN_41b7cda8、FUN_41b7cde0、FUN_41b7ce02、FUN_41b7ce1a。
 // 名称：FUN_41b7cec0
 // 地址：0x41b7cec0
 // 组件：libQt5Gui.so.5.3.2

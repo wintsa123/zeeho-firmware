@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：从 PEM 私钥块读取并解析私钥数据，输出对应的 DER 私钥缓冲
 // 名称：FUN_00485ac8
 // 地址：0x485ac8
 // 组件：libaws-cpp-sdk-core.so

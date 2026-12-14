@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：设置串口 DTR/RTS 控制线：加锁取端口并调用驱动 dtr_rts 回调。
 // 名称：uart_dtr_rts
 // 地址：0xc0564c1c
 // 组件：Linux

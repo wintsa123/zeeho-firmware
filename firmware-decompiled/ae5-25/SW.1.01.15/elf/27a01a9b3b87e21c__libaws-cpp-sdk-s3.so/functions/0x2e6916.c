@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<Aws::S3::Model::InventoryConfiguration*,Aws::S3::Model::Invent…：复制、移动或整理数据；调用 std::allocator<Aws::S3::Model::InventoryConfiguration> >、std::allocator<Aws::S3::Model::InventoryConfiguration>>、std::move_iterator<Aws::S3::…
 // 名称：__uninitialized_move_if_noexcept_a<Aws::S3::Model::InventoryConfiguration*,Aws::S3::Model::InventoryConfiguration*,std::allocator<Aws::S3::Model::InventoryConfiguration>>
 // 地址：0x2e6916
 // 组件：libaws-cpp-sdk-s3.so

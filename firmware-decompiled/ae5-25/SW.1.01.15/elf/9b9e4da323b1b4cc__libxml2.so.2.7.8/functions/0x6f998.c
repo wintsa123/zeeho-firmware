@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlUTF8Size、xmlStrncmp 的调用。
+// 功能：实现 xmlUTF8Charcmp：处理相关业务逻辑；调用 xmlUTF8Size、xmlStrncmp，根据条件分支处理，返回处理结果。
 // 名称：xmlUTF8Charcmp
 // 地址：0x6f998
 // 组件：libxml2.so.2.7.8

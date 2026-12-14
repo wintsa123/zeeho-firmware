@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：从 raw 通知链注销回调：遍历链表查找匹配的 notifier_block，摘除后返回 0，未找到返回 -ENOENT。
 // 名称：raw_notifier_chain_unregister
 // 地址：0xc043068c
 // 组件：Linux

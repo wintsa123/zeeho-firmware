@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_uadd、BN_ucmp 的调用。
+// 功能：实现 BN_add：设置、写入或发送数据；调用 BN_uadd、BN_ucmp、BN_usub、BN_set_word，根据条件分支处理，返回处理结果。
 // 名称：BN_add
 // 地址：0x8a5dc
 // 组件：libcrypto.so.1.1

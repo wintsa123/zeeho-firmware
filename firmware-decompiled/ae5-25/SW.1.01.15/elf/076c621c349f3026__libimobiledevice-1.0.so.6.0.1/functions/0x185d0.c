@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockdownd_client_new_with_handshake、lockdownd_start_service 的调用。
+// 功能：实现 service_client_factory_start_service：初始化、分配或创建对象并建立所需关联；调用 lockdownd_client_new_with_handshake、lockdownd_start_service、lockdownd_client_free、service_client_new、lockdownd_service_descriptor_free，根据条件分支处理，读写参数对象字段。
 // 名称：service_client_factory_start_service
 // 地址：0x185d0
 // 组件：libimobiledevice-1.0.so.6.0.1

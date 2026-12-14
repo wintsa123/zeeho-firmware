@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：计算两个 std::vector<unsigned char> 迭代器之间的元素差值并返回 difference_type。（参数：__gnu_cxx::__normal_iterator<unsigned char const*, std::vector<unsigned char, std::allocator<unsigned char> > > const&, __gnu_cxx::__normal_iterator<unsigned char const*, std::vector<unsigned char, std::allocator<unsigned char> > > const&）
 // 名称：operator-
 // 地址：0x367d10
 // 组件：libaws-cpp-sdk-core.so

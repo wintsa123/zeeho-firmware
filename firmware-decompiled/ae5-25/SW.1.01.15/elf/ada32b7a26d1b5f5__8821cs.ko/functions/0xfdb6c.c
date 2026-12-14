@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _iqk_rxk1setting_8821c、_iqk_rx_iqk_gain_search_fail_8821c 的调用。
+// 功能：实现 _iqk_rxiqkbystep_8821c：处理相关业务逻辑；调用 _iqk_rxk1setting_8821c、_iqk_rx_iqk_gain_search_fail_8821c、halrf_iqk_xym_read、_iqk_rxk2setting_8821c、_iqk_one_shot_8821c，操作全局量 LAB_000fdbce、LAB_000fdc8c，按多分支选择处理路径，包含循环遍历。
 // 名称：_iqk_rxiqkbystep_8821c
 // 地址：0xfdb6c
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：以 const string_view 参数在原始存储拷贝构造 string_view 元素，用于未初始化填充。
 // 名称：_S_construct<Aws::Crt::basic_string_view<char,std::char_traits<char>>,Aws::Crt::basic_string_view<char,std::char_traits<char>>const&>
 // 地址：0x3f5dd6
 // 组件：libaws-cpp-sdk-core.so

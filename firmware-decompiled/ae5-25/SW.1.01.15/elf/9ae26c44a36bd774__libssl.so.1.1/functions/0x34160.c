@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、SSL_is_init_finished 的调用。
+// 功能：实现 SSL_key_update：设置、写入或发送数据；调用 ERR_put_error、SSL_is_init_finished、FUN_000428e0，使用字符串 "ssl/ssl_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：SSL_key_update
 // 地址：0x34160
 // 组件：libssl.so.1.1

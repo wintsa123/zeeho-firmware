@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCreateURI、xmlFreeURI 的调用。
+// 功能：实现 xmlParseURIRaw：解析输入并执行相应处理流程；调用 xmlCreateURI、FUN_000541d8、xmlFreeURI，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlParseURIRaw
 // 地址：0x545fc
 // 组件：libxml2.so.2.9.4

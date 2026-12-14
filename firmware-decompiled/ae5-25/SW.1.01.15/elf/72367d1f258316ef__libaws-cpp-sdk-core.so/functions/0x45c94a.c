@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_string 的调用。
+// 功能：拷贝主机地址对象，复制主机名和地址字符串
 // 名称：aws_host_address_copy
 // 地址：0x45c94a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的查找路径（clk_core_lookup），调用 __clk_lookup_subtree。
+// 功能：全局按时钟名称查找核心对象：若名称非空，先遍历 clk_root_list 各顶层时钟并用 __clk_lookup_subtree 在子树中匹配，再遍历 clk_orphan_list 孤儿时钟树搜索，返回首个命中的 core；空名或未找到返回 NULL。
 // 名称：clk_core_lookup
 // 地址：0xc054dbb0
 // 组件：Linux

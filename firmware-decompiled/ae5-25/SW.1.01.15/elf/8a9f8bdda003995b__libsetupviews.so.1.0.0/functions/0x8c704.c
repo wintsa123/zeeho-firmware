@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QCoreApplication::translate、QWidget::setWindowTitle 的调用。
+// 功能：Ui_SpeakerTestForm::retranslateUi：设置扬声器测试界面标题、Return 返回按钮，以及 Tone、typeDec、typeAdd、Center、Rear R、Rear L、Front R、Front L、Sub W.L 标签和 6 个 SpLockButton、2 个 SpIconButton 的按钮 ID/文本。
 // 名称：retranslateUi
 // 地址：0x8c704
 // 组件：libsetupviews.so.1.0.0

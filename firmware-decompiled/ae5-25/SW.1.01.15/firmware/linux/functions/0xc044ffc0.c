@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ihold、HintPreloadData 的调用。
+// 功能：根据 futex_key 类型获取引用：共享匿名 futex 增加 mm 引用计数，文件映射 futex 调用 ihold 增加 inode 引用。
 // 名称：get_futex_key_refs
 // 地址：0xc044ffc0
 // 组件：Linux

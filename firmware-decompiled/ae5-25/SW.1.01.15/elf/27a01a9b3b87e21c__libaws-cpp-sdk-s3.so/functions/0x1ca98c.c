@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 ServiceRequireUnsignedPayload：处理相关业务逻辑；调用 Aws::S3::S3ExpressSigner::ServiceRequireUnsignedPayload、Aws::Client::AWSAuthV4Signer::ServiceRequireUnsignedPayload，操作全局量 DAT_0034e590，根据条件分支处理，返回处理结果。
 // 名称：ServiceRequireUnsignedPayload
 // 地址：0x1ca98c
 // 组件：libaws-cpp-sdk-s3.so

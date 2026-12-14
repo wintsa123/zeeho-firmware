@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorTableLookup、VectorMultiply 的调用。
+// 功能：定点抽取滤波：按步长抽取输入并与滤波器系数做乘加后饱和输出 16 位样本。
 // 名称：WebRtcSpl_DownsampleFastC
 // 地址：0x8da70
 // 组件：libbt-ipc.so

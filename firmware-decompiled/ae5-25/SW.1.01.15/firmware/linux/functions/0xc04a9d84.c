@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sget_userns 的调用。
+// 功能：创建并挂载带 xattr 支持的伪文件系统：用 sget_userns 分配 super_block，填入 magic、s_op、s_xattr 与 4K 块大小等参数并设置伪文件系统标志位；new_inode 创建根 inode(S_IFDIR|0755)、d_alloc 按 param_2 名称分配根 dentry、d_instantiate 绑定并设为 s_root，返回带引用的根 dentry；失败释放 inode/sb 并返回 -ENOMEM。
 // 名称：mount_pseudo_xattr
 // 地址：0xc04a9d84
 // 组件：Linux

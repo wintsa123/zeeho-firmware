@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 move_iterator<unsigned char*> 区间逐元素移动构造到未初始化存储，返回目标区末尾迭代器。
 // 名称：uninitialized_copy<std::move_iterator<unsigned_char*>,unsigned_char*>
 // 地址：0x364adc
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0。
+// 功能：crypto_xor 原地异或：按 4 字节字、再按字节把 param_2 缓冲区异或到 param_1 中，共处理 param_3 字节。
 // 名称：crypto_xor
 // 地址：0xc050585c
 // 组件：Linux

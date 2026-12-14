@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、pr_cont_kernfs_name 的调用。
+// 功能：打印当前任务的 mems_allowed 诊断信息：打印任务名、cpuset kernfs 名称与 Mems_allowed 掩码，供内存分配告警使用。
 // 名称：cpuset_print_current_mems_allowed
 // 地址：0xc045d4ac
 // 组件：Linux

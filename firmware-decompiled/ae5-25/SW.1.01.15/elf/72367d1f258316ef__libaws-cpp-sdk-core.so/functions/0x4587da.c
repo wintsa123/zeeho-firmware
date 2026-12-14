@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_system_info_processor_count、aws_event_loop_group_new 的调用。
+// 功能：按处理器数量创建默认事件循环组
 // 名称：aws_event_loop_group_new_default
 // 地址：0x4587da
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 x_AddResult、TextEncoding::CanConvert 的调用。
+// 功能：实现 FileWriteText：构造异常对象并抛出异常；调用 ECSDK_MARKUP::FilePos::FileWriteText、x_AddResult、TextEncoding::CanConvert、FileWrite、std::__cxx11::string::_M_replace，使用字符串 "write"，根据条件分支处理，读写参数对象字段。
 // 名称：FileWriteText
 // 地址：0x1913c4
 // 组件：libECSDK.so

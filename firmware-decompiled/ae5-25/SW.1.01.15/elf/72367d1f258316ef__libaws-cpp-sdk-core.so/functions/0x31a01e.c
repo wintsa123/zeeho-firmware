@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsNumber 的调用。
+// 功能：从 cJSON 数值节点读取 valuedouble 并返回，节点为空或类型非数字时返回 0
 // 名称：cJSON_AS4CPP_GetNumberValue
 // 地址：0x31a01e
 // 组件：libaws-cpp-sdk-core.so

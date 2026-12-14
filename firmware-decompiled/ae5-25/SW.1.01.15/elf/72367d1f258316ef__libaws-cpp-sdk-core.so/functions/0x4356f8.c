@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread、aws_fatal_assert 的调用。
+// 功能：编码 H2 流的 DATA 帧：遍历活动流链表，调用 aws_h2_stream_encode_data_frame 按连接/流窗口和剩余消息空间写入数据帧，统计发送时间，窗口不足时记录等待 WINDOW_UPDATE 日志并终止本轮编码
 // 名称：FUN_004356f8
 // 地址：0x4356f8
 // 组件：libaws-cpp-sdk-core.so

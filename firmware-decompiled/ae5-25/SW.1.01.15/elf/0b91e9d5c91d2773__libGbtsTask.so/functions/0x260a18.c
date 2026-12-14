@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、dm_handle_accept_connection_par_update_signal 的调用。
+// 功能：实现 CsrBtDmHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、dm_handle_accept_connection_par_update_signal、send_dm_ble_update_connection_parameters_cfm、sm_l2cap_handler、L2CA_FreePrimitive，使用字符串 "BLUESTACK_PANIC"，并访问全局量 LAB_00260a96，根据条件分支处理。
 // 名称：CsrBtDmHandler
 // 地址：0x260a18
 // 组件：libGbtsTask.so

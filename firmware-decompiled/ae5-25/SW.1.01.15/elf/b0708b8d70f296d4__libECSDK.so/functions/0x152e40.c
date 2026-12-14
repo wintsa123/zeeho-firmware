@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DomainNameLengthLimit 的调用。
+// 功能：实现 ValidateRData：检查条件或比较数据并返回判断结果；调用 DomainNameLengthLimit，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：ValidateRData
 // 地址：0x152e40
 // 组件：libECSDK.so

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 546 · 未确认 59 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
+正文 546 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 3 · 已解释 0 · 剩余疑点 3
 
 原件路径 `filesystems/spsdk/lib/libservice_framework_1_0.so.0.0.0`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · \~sp、\~Mutex、startServices。以下功能依据静态注释推断。
+共享库 · publish、self、bindTo。以下功能依据静态注释推断。
 
-- [0x216a0](functions/0x216a0.c) 析构 sp 对象。
-- [0x216ba](functions/0x216ba.c) 析构 Mutex 对象。
-- [0x21700](functions/0x21700.c) ServiceAnnouncer：启动 Services。
+- [0x216f4](functions/0x216f4.c) 实现 publish：设置、写入或发送数据；调用 accessory::ServiceAnnouncer::publish，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x2178c](functions/0x2178c.c) 实现 self：处理相关业务逻辑；调用 accessory::ServiceAnnouncer::self、pthread\_mutex\_lock、operator\_new、ServiceAnnouncer、android::RefBase::incStrong，根据条件分支处理，返回处理结果。
+- [0x21954](functions/0x21954.c) 实现 bindTo：初始化、分配或创建对象并建立所需关联；调用 accessory::ServiceDiscoverer::bindTo、\_\_android\_log\_print，使用字符串 "%s service name : %s"，并访问全局量 DAT\_00025c00，根据条件分支处理。
 
 ## 调用线索
 

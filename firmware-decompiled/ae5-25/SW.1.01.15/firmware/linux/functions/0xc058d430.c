@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regmap_check_range_table 的调用。
+// 功能：判断寄存器是否可读：查 readable range 表或依据可读回调判断。
 // 名称：regmap_readable
 // 地址：0xc058d430
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、EC_POINT_is_at_infinity 的调用。
+// 功能：实现 EC_POINT_point2oct：处理相关业务逻辑；调用 ERR_put_error、EC_POINT_is_at_infinity、EC_GROUP_get_degree、BN_CTX_new、BN_CTX_start，使用字符串 "ec_oct.c"，并访问全局量 LAB_001c8f96，根据条件分支处理。
 // 名称：EC_POINT_point2oct
 // 地址：0x1c8f5c
 // 组件：libECSDK.so

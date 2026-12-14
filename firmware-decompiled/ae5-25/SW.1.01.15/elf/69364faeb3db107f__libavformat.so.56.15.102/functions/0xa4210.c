@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_realloc_array、av_mallocz 的调用。
+// 功能：实现 avformat_new_stream：初始化、分配或创建对象并建立所需关联；调用 av_realloc_array、av_mallocz、av_free、avcodec_alloc_context3、avpriv_set_pts_info，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：avformat_new_stream
 // 地址：0xa4210
 // 组件：libavformat.so.56.15.102

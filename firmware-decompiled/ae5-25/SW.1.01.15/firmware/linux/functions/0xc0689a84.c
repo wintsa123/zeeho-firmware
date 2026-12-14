@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取xfrm SPD统计：从xfrm策略统计结构读取计数并填入xfrm_spdinfo结构。
 // 名称：xfrm_spd_getinfo
 // 地址：0xc0689a84
 // 组件：Linux

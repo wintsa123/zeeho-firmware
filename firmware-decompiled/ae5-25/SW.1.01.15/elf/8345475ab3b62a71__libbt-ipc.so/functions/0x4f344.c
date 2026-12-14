@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_1 写入 DAT_00139401 的操作。
+// 功能：设置电话本姓名分隔符（保存到全局 DAT_00139401）。
 // 名称：btAPI_PBAPC_Add_Name_Seperator
 // 地址：0x4f344
 // 组件：libbt-ipc.so

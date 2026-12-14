@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、do_add_mount 的调用。
+// 功能：处理自动挂载完成：校验临时挂载引用计数后尝试用 do_add_mount（附加 MNT_LOCKED 0x100 标志）把它挂到目标路径，冲突返回 -EBUSY；失败时持 namespace_sem 将临时挂载从 mount 链表摘除，再两次 mntput_no_expire 释放引用并返回错误码
 // 名称：finish_automount
 // 地址：0xc04a6ce0
 // 组件：Linux

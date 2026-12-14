@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：SetupItem::getStringId：返回字符串 ID（QString 共享数据指针）并递增其引用计数。
 // 名称：getStringId
 // 地址：0x64aa8
 // 组件：libsetupviews.so.1.0.0

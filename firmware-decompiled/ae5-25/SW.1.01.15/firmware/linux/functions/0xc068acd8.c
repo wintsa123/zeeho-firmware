@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：策略 flow 对象释放回调：原子递减策略引用，归零时调用 xfrm_policy_destroy。
 // 名称：xfrm_policy_flo_delete
 // 地址：0xc068acd8
 // 组件：Linux

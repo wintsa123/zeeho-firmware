@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、printk 的调用。
+// 功能：配置 GIC 中断触发类型：关本地 IRQ 后读取 GICD_ICFGR(+0xc00) 对应 2 位字段，类型高 2 位非零时清两位、低 2 位为 0 直接返回 0、否则置两位并写回；回读不生效时对 hwirq<0x20 仅 printk、否则 warn_slowpath_null 并返回 -EINVAL；最后调用同步回调。
 // 名称：gic_configure_irq
 // 地址：0xc054564c
 // 组件：Linux

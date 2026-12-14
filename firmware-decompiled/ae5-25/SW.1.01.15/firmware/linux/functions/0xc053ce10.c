@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、rhashtable_lookup_one 的调用。
+// 功能：哈希表慢速插入路径：加锁后查找重复键，必要时分配新桶表并挂接重哈希流程，然后插入对象，失败时释放新分配的桶表。
 // 名称：rhashtable_insert_slow
 // 地址：0xc053ce10
 // 组件：Linux

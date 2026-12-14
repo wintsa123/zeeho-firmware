@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 __ubsan_handle_builtin_unreachable。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000154b4、FUN_00014c98、FUN_000154f0，使用字符串 "execution reached an unreachable program poin…"。
 // 名称：FUN_0001626c
 // 地址：0x1626c
 // 组件：libubsan.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QMessageLogger::debug 的调用。
+// 功能：OTA 跳转页面槽：界面可见时把版本信息 QString 列表通过 QVariant 设置到 DashTheme04 主题页面并跳转。
 // 名称：slot_otaSkipPage
 // 地址：0x15c1e0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_log_lock、direct_log_printf 的调用。
+// 功能：实现 Genefx_TextureTrianglesAffine：处理相关业务逻辑；调用 direct_log_lock、direct_log_printf、direct_trace_lookup_file、direct_trace_lookup_symbol、direct_log_unlock，使用字符串 "Software Fallback Pipeline: "，并访问全局量 LAB_0009790c，根据条件分支处理。
 // 名称：Genefx_TextureTrianglesAffine
 // 地址：0x97884
 // 组件：libdirectfb-1.6.so.0.3.0

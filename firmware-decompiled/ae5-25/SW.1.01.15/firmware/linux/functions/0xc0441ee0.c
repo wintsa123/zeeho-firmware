@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的创建路径（irq_create_mapping），调用 warn_slowpath_fmt、irq_find_mapping、irq_domain_alloc_descs。
+// 功能：为 hwirq 创建 Linux virq 映射：若已存在直接返回，否则分配 virq、关联并返回，domain 为空时告警
 // 名称：irq_create_mapping
 // 地址：0xc0441ee0
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_string_eq 的调用。
+// 功能：aws_string 键相等回调：校验两个字符串有效，调用 aws_string_eq 比较内容，返回是否相等。
 // 名称：aws_hash_callback_string_eq
 // 地址：0x567cd4
 // 组件：libaws-cpp-sdk-core.so

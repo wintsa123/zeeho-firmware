@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、audioPrint 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 calloc、malloc、audioPrint、FUN_000161b0、strlen，使用字符串 "<2>[%s %s %s %d] WRN:"，并访问全局量 LAB_00011d8a，根据条件分支处理。
 // 名称：FUN_000114b8
 // 地址：0x114b8
 // 组件：as_pctool_server

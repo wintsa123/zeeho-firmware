@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、VectorShiftRight 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000ad894、av_log、VectorShiftRight、FUN_000adbbc、av_add_index_entry，使用字符串 "Working around broken index. "，并访问全局量 LAB_0004f906，根据条件分支处理。
 // 名称：FUN_0004f81c
 // 地址：0x4f81c
 // 组件：libavformat.so.56.15.102

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __mutex_init、init_srcu_struct 的调用。
+// 功能：初始化 SRCU 通知链头：初始化 mutex、SRCU 域和链表头，初始化失败时触发 software_udf 陷阱。
 // 名称：srcu_init_notifier_head
 // 地址：0xc04309dc
 // 组件：Linux

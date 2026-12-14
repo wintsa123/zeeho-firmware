@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_Seek、FT_Stream_Read 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FT_Stream_Seek、FT_Stream_Read、FT_Stream_Skip、FT_Stream_ReadUShortLE、FT_Stream_ReadChar，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_0004c444
 // 地址：0x4c444
 // 组件：libfreetype.so.6.11.1

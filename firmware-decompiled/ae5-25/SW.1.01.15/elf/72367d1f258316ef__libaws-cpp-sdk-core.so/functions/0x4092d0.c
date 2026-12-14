@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_string、aws_byte_cursor_from_buf 的调用。
+// 功能：发起 IMDS 资源请求：按是否启用 token 附加请求头，使用与路径缓冲区对应的 GET 请求。
 // 名称：FUN_004092d0
 // 地址：0x4092d0
 // 组件：libaws-cpp-sdk-core.so

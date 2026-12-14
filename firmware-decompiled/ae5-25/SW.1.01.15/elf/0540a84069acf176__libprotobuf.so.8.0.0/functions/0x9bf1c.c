@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConsumeEndOfDeclaration、TryConsumeEndOfDeclaration 的调用。
+// 功能：实现 ParseEnumBlock：解析输入并执行相应处理流程；调用 google::protobuf::compiler::Parser::ParseEnumBlock、ConsumeEndOfDeclaration、TryConsumeEndOfDeclaration、std::__cxx11::string::_M_create、definition，使用字符串 "Reached end of input in enum definition (miss…"，根据条件分支处理，包含循环遍历。
 // 名称：ParseEnumBlock
 // 地址：0x9bf1c
 // 组件：libprotobuf.so.8.0.0

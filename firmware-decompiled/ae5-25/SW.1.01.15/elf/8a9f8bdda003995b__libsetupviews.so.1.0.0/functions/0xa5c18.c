@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AbstractWheelWidget::indexChange、QScroller::scroller 的调用。
+// 功能：AbstractWheelWidget 信号分发器：case0 激活 stopped 信号，case1 处理 indexChange(int)，case2 通过 QScroller 滚动到 index*itemHeight+50000 的位置；case10 按方法指针清理 stopped/indexChange 连接。
 // 名称：FUN_000a5c18
 // 地址：0xa5c18
 // 组件：libsetupviews.so.1.0.0

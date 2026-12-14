@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：重置 16 kHz 到 22 kHz 重采样器的 16 个状态字。
 // 名称：WebRtcSpl_ResetResample16khzTo22khz
 // 地址：0x8f954
 // 组件：libbt-ipc.so

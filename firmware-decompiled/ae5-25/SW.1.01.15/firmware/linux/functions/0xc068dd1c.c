@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree、__local_bh_enable_ip 的调用。
+// 功能：结束 SA 遍历：释放遍历器保存的最后一个状态引用并关 BH 清理。
 // 名称：xfrm_state_walk_done
 // 地址：0xc068dd1c
 // 组件：Linux

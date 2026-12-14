@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、FilterUserAgentToken_abi_cxx11_ 的调用。
+// 功能：用 FilterUserAgentToken 过滤给定 UA token，若结果非空且尚未出现在当前 UA 中则拼接后追加到 this+0x54。
 // 名称：AppendToUserAgent
 // 地址：0x394480
 // 组件：libaws-cpp-sdk-core.so

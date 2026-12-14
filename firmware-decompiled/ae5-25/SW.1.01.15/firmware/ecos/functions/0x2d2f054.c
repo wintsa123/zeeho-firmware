@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x1b] == 0x803。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_ram_02d34422、FUN_ram_02d2ee8a、FUN_ram_02d2e91a、FUN_ram_02d2e7cc、FUN_ram_02d31100，使用字符串 "assertion failed: st->silk_mode.internalSampl…"，并访问全局量 LAB_ram_02d30754，根据条件分支处理。
 // 名称：FUN_ram_02d2f054
 // 地址：0x2d2f054
 // 组件：eCos

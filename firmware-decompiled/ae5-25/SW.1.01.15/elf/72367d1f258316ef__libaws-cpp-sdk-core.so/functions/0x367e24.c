@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_check_len、_M_allocate 的调用。
+// 功能：在 vector<unsigned char> 的 position 处插入 [first,last) 范围，计算偏移、重分配并搬移尾部元素。
 // 名称：_M_range_insert<unsigned_char_const*>
 // 地址：0x367e24
 // 组件：libaws-cpp-sdk-core.so

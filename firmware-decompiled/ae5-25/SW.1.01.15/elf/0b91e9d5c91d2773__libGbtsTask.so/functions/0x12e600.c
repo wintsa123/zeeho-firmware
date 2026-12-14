@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbc_encode、__android_log_print 的调用。
+// 功能：实现 hfp_msbc_encoder：处理相关业务逻辑；调用 sbc_encode、ap_is_log_enable、get_log_level、__android_log_print、print_hex，使用字符串 "msbc encode error!"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：hfp_msbc_encoder
 // 地址：0x12e600
 // 组件：libGbtsTask.so

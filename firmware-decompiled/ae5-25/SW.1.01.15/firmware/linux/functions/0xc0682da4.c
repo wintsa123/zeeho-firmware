@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pskb_expand_head 的调用。
+// 功能：处理隧道报文的校验和/GSO卸载：按协议设置skb标记，必要时pskb_expand_head并分段，返回处理结果。
 // 名称：iptunnel_handle_offloads
 // 地址：0xc0682da4
 // 组件：Linux

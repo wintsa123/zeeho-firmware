@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 0x138 处的函数指针间接调用。
+// 功能：attribute container 的 offline 回调包装：若容器定义了 offline 钩子则调用并返回结果，否则返回 0。
 // 名称：container_offline
 // 地址：0xc0588014
 // 组件：Linux

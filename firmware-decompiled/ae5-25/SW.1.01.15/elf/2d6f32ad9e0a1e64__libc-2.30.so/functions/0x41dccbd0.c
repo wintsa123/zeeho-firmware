@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、__assert_fail 的调用。
+// 功能：实现 strcoll_l：中止执行流程或报告断言失败；调用 strcmp、__assert_fail、__alignof__，使用字符串 "((uintptr_t) table) % __alignof__ (table[0]) …"，并访问全局量 LAB_41dccc26，根据条件分支处理。
 // 名称：strcoll_l
 // 地址：0x41dccbd0
 // 组件：libc-2.30.so

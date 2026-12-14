@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的释放路径（__clk_release），调用 kfree_const。
+// 功能：时钟核心卡释放函数（kref 归零回调）：依次 kfree 时钟名、按父时钟数量循环 kfree_const 每个父名称字符串、释放父名数组和父指针数组，最后 kfree 整个 clk_core 结构（param_1 为内嵌成员偏移）。
 // 名称：__clk_release
 // 地址：0xc054dabc
 // 组件：Linux

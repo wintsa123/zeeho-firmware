@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::move、__aeabi_idiv 的调用。
+// 功能：BalanceAdjustArea::moveAdjustBtn(QPoint)：把点击点限制在区域内后移动按钮，并反算出新的平衡/前后声场数值写入字段、发出 valueChangeSig。
 // 名称：moveAdjustBtn
 // 地址：0x76dce
 // 组件：libsetupviews.so.1.0.0

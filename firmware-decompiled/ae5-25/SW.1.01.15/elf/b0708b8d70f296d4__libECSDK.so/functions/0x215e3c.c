@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_push、lh_insert 的调用。
+// 功能：实现 _CONF_add_string：设置、写入或发送数据；调用 sk_push、lh_insert、sk_delete_ptr、CRYPTO_free，根据条件分支处理，返回处理结果。
 // 名称：_CONF_add_string
 // 地址：0x215e3c
 // 组件：libECSDK.so

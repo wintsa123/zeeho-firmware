@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：计算 tty 的 dev_t：driver->major<<20 与 tty->index、driver->minor_start 组合返回设备号
 // 名称：tty_devnum
 // 地址：0xc0551354
 // 组件：Linux

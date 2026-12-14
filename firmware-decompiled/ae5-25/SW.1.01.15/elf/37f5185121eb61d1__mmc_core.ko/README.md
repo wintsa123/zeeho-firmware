@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 315 · 未确认 260 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 315 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/drivers/mmc_core.ko`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-内核模块 · mmc\_align\_data\_size、mmc\_can\_discard、mmc\_wait\_done。以下功能依据静态注释推断。
+内核模块 · mmc\_set\_data\_timeout、mmc\_regulator\_get\_supply、mmc\_erase\_group\_aligned。以下功能依据静态注释推断。
 
-- [0x10148](functions/0x10148.c) 返回表达式 param\_2 + 3U &amp; 0xfffffffc 的值。
-- [0x10254](functions/0x10254.c) 返回表达式 \*(uint \*)(param\_1 + 0x2b4) &amp; 1 的值。
-- [0x10558](functions/0x10558.c) 将调用转交给 complete。
+- [0x10024](functions/0x10024.c) 实现 mmc\_set\_data\_timeout：执行同步、等待或加解锁操作；调用 \_\_aeabi\_uidiv，根据条件分支处理，读写参数对象字段。
+- [0x10150](functions/0x10150.c) 实现 mmc\_regulator\_get\_supply：查询、读取或获取所需数据；读写参数对象字段，使用常量 0x24c、0xffffffed、0x250，返回处理结果。
+- [0x10260](functions/0x10260.c) 实现 mmc\_erase\_group\_aligned：清理、释放相关资源或注销对象；调用 \_\_aeabi\_uidivmod，根据条件分支处理，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

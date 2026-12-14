@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTSrv_GattregGattUuid 的调用。
+// 功能：实现 btSrv_GattregGattUuid：处理相关业务逻辑；调用 spbt::RG440_BlueTooth::btSrv_GattregGattUuid、__android_log_print、BTSrv_GattregGattUuid，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btSrv_GattregGattUuid
 // 地址：0x1fd10
 // 组件：libmodule_bluetooth_service.so

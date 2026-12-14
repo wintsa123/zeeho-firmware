@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wp、free_heap 的调用。
+// 功能：实现 free_heap：清理、释放相关资源或注销对象；调用 android::HeapCache::free_heap、wp，返回处理结果。
 // 名称：free_heap
 // 地址：0x3167c
 // 组件：libbinder.so

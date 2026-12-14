@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：读取 debugfs 挂载 inode 的 i_private 选项结构，向 seq_file 依次输出非默认的 uid、gid 与 mode 字段，供挂载信息展示。
 // 名称：debugfs_show_options
 // 地址：0xc04ec854
 // 组件：Linux

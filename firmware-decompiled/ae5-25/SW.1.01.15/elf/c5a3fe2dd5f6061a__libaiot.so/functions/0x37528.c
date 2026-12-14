@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_http_setopt、core_http_recv 的调用。
+// 功能：实现 aiot_http_recv：查询、读取或获取所需数据；调用 FUN_00036ef4、core_http_setopt、core_http_recv、core_json_value、core_str2uint，操作全局量 LAB_00040470，根据条件分支处理，包含循环遍历。
 // 名称：aiot_http_recv
 // 地址：0x37528
 // 组件：libaiot.so

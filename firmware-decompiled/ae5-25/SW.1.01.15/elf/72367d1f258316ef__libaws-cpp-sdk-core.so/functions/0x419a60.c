@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_debug_str 的调用。
+// 功能：STS 重试令牌获取回调：获取成功时保存 token 并调用 0x41974c 发起签名请求；失败记录日志并销毁请求上下文。
 // 名称：FUN_00419a60
 // 地址：0x419a60
 // 组件：libaws-cpp-sdk-core.so

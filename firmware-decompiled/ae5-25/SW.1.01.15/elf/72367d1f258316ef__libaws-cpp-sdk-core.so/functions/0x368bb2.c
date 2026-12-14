@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、WithInt64 的调用。
+// 功能：JsonValue::WithInt64：向 JSON 对象以指定键写入 64 位整数，返回当前 JsonValue。（参数：std::__cxx11::string const&, long long）
 // 名称：WithInt64
 // 地址：0x368bb2
 // 组件：libaws-cpp-sdk-core.so

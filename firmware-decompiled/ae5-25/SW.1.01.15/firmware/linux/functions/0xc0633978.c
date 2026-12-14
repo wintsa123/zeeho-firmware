@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_find、netdev_master_upper_dev_get 的调用。
+// 功能：处理 RTM_GETLINK 的桥端口信息查询：解析 IFLA_EXT_MASK 等属性，查找指定设备及其 bridge master，调用 netdev_ops->ndo_bridge_getlink 或返回不支持，生成 AF_SPEC 信息。
 // 名称：rtnl_bridge_getlink
 // 地址：0xc0633978
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、allocator 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::string、allocator、AlibabaCloud::OSS::OssError::OssError、FUN_00196542、AlibabaCloud::OSS::OssError::~OssError，使用字符串 "EncryptionClientError"，并访问全局量 LAB_001a6f0c，根据条件分支处理。
 // 名称：FUN_001a6bd8
 // 地址：0x1a6bd8
 // 组件：libalibabacloud-oss-cpp-sdk.so

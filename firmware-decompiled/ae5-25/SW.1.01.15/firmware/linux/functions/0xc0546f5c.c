@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：查询 GPIO 线是否为开漏（open drain）配置：offset<chip->ngpio 时返回 desc->flags 的位 7 值（(flags&0xff)>>7），越界返回 0。
 // 名称：gpiochip_line_is_open_drain
 // 地址：0xc0546f5c
 // 组件：Linux

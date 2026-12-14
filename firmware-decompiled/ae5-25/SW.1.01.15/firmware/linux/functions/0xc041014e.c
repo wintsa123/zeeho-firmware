@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bad_mode 的调用。
+// 功能：通用非法异常入口：复制 r0/r1/r2 并置 -1 后调用 bad_mode
 // 名称：common_invalid
 // 地址：0xc041014e
 // 组件：Linux

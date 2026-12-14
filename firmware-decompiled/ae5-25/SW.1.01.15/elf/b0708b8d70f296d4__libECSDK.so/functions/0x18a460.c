@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EncodeCharUTF8：转换、编码或序列化数据；调用 ECSDK_MARKUP::CMarkup::EncodeCharUTF8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：EncodeCharUTF8
 // 地址：0x18a460
 // 组件：libECSDK.so

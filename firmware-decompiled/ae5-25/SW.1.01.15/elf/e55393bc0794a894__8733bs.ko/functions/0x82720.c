@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_cfg80211_vendor_event_alloc、printk 的调用。
+// 功能：实现 rtw_cfgvendor_send_async_event：设置、写入或发送数据；调用 rtw_cfg80211_vendor_event_alloc、printk、s、nla_put_nohdr、__cfg80211_send_event_skb，使用字符串 "%s%sRTW: ERROR %s(%s) skb alloc failed"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfgvendor_send_async_event
 // 地址：0x82720
 // 组件：8733bs.ko

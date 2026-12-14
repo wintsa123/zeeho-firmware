@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、mmiocpy 的调用。
+// 功能：simple_dname：为挂在根下的简单 dentry 生成绝对路径，把“/”与 dentry 名字直接拼进缓冲，处理缓冲长度并返回字符串。
 // 名称：simple_dname
 // 地址：0xc049fe4c
 // 组件：Linux

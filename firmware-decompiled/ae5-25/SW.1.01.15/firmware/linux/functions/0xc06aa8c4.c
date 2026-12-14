@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、net_ratelimit 的调用。
+// 功能：为 NDISC 报文分配 skb：预留 ICMPv6 与链路层头空间，设置 socket 归属并在分配失败时限速告警。
 // 名称：ndisc_alloc_skb
 // 地址：0xc06aa8c4
 // 组件：Linux

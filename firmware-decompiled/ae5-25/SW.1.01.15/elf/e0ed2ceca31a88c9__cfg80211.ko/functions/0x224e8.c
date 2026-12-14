@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、disableIRQinterrupts 的调用。
+// 功能：实现 nl80211_new_station：初始化、分配或创建对象并建立所需关联；调用 __memzero、FUN_00017d5c、FUN_000222fc、FUN_0001e3c8、FUN_000215a0，操作全局量 LAB_000226d0、LAB_0002266a，按多分支选择处理路径，读写参数对象字段。
 // 名称：nl80211_new_station
 // 地址：0x224e8
 // 组件：cfg80211.ko

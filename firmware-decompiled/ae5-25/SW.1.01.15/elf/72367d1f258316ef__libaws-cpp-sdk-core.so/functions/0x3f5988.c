@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_v、_Select1st::operator 的调用。
+// 功能：调用 equal_to<string_view> 对键做相等比较的小工具（_S_equals），返回布尔结果。
 // 名称：_S_equals
 // 地址：0x3f5988
 // 组件：libaws-cpp-sdk-core.so

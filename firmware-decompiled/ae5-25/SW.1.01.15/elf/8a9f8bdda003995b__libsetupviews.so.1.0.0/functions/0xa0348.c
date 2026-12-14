@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SmartPhoneListView::SmartPhoneDisp_t::SmartPhoneDisp_t 的调用。
+// 功能：QHash<SPhoneType,SmartPhoneDisp_t>::duplicateNode：复制哈希节点，清空 next 指针并复制 hash、SPhoneType 键，并用 SmartPhoneDisp_t 拷贝构造复制值。
 // 名称：duplicateNode
 // 地址：0xa0348
 // 组件：libsetupviews.so.1.0.0

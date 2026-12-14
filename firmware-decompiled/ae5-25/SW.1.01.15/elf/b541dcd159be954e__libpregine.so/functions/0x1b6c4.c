@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_TaskSelfDelete、GL_SemaphoreTake 的调用。
+// 功能：实现 SOBJ_MainRoutine：处理相关业务逻辑；调用 GL_TaskSelfDelete、GL_SemaphoreTake、GL_SemaphoreGive、FUN_0001ac88、__aeabi_uldivmod，使用字符串 "StreamObject"，并访问全局量 LAB_0001b6e6，按多分支选择处理路径。
 // 名称：SOBJ_MainRoutine
 // 地址：0x1b6c4
 // 组件：libpregine.so

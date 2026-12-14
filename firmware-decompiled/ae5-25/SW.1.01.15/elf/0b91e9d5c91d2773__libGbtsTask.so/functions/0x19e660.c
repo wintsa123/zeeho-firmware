@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtBdAddrEq、__android_log_print 的调用。
+// 功能：实现 CsrBtCmDmHciModeChangeEventHandler：处理相关业务逻辑；调用 CsrBtBdAddrEq、FUN_0019e338、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "BtcmbmHciModechangeEventHandler succeed but t…"，并访问全局量 LAB_0019e6aa，按多分支选择处理路径。
 // 名称：CsrBtCmDmHciModeChangeEventHandler
 // 地址：0x19e660
 // 组件：libGbtsTask.so

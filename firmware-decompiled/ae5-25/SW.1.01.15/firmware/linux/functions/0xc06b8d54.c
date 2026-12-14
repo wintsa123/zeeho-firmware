@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：本地缓存接收路径MTU：分配消息skb填写IPV6_PATHMTU信息与原始包头，加入套接字rxpmtu错误队列，已有则更新。
 // 名称：ipv6_local_rxpmtu
 // 地址：0xc06b8d54
 // 组件：Linux

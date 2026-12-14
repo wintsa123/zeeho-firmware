@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：实现 proc_set_change_bss_chbw：设置、写入或发送数据；调用 warn_slowpath_null、CARRY4、arm_copy_from_user、sscanf、rtw_change_bss_chbw_cmd，使用字符串 "../sdk/wifi/drivers/rtl8733bs/os_dep/linux/rt…"，根据条件分支处理，包含循环遍历。
 // 名称：proc_set_change_bss_chbw
 // 地址：0x87ae6
 // 组件：8733bs.ko

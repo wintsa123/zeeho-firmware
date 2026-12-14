@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 setlocale、textdomain 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、from、setlocale、textdomain、bindtextdomain，使用字符串 "extern"，并访问全局量 DAT_0000e9e8，根据条件分支处理。
 // 名称：FUN_0000cb3c
 // 地址：0xcb3c
 // 组件：glib-compile-resources

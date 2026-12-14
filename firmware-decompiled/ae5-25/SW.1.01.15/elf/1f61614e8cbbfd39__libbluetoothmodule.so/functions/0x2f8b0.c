@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioControl::getInstance、QMessageLogger::debug 的调用。
+// 功能：麦克风静音控制：调用底层 BTPhoneIMPL_muteMic，并据静音开关保存/恢复第 5 路输入增益。
 // 名称：btPhoneMuteMic
 // 地址：0x2f8b0
 // 组件：libbluetoothmodule.so

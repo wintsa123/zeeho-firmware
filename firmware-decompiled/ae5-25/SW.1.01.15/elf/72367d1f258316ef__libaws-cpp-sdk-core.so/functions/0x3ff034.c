@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：aws_host_address 区间整体重定位分派：按元素可搬移性选择 _S_relocate 路径。
 // 名称：__relocate_a<aws_host_address*,aws_host_address*,Aws::Crt::StlAllocator<aws_host_address>>
 // 地址：0x3ff034
 // 组件：libaws-cpp-sdk-core.so

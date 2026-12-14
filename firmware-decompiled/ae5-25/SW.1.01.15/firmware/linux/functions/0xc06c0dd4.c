@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_name_rcu、capable 的调用。
+// 功能：传统SOCK_PACKET发送：按设备名查dev，分配skb复制数据并填协议，支持cmsg时间戳，最终dev_queue_xmit。
 // 名称：packet_sendmsg_spkt
 // 地址：0xc06c0dd4
 // 组件：Linux

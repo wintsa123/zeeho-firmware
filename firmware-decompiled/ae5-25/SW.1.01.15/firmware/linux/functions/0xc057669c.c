@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckVIDMEM_HANDLE_Lookup、gckVIDMEM_HANDLE_Dereference 的调用。
+// 功能：释放视频内存句柄：当命令类型为 0x0e 时查找并解引用句柄，把结果写回命令结构。
 // 名称：_ReleaseVideoMemoryHandle
 // 地址：0xc057669c
 // 组件：Linux

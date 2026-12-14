@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_release、aws_cache_destroy 的调用。
+// 功能：销毁 DNS 缓存主机解析对象：清理未完成请求、LRU 缓存与地址数组
 // 名称：FUN_0045d0ce
 // 地址：0x45d0ce
 // 组件：libaws-cpp-sdk-core.so

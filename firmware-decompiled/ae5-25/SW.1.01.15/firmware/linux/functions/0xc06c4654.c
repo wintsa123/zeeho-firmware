@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kfree_skb、ip_check_defrag 的调用。
+// 功能：fanout 组接收分发：组存在时按需 ip_check_defrag 重组，按 fanout 模式选择成员(轮询/负载均衡/rollover/随机/prandom/按 cpu/按端口/skbed 过滤函数取模)，再调用成员 prot_hook 的接收函数处理；组为空或重组失败时释放 skb。
 // 名称：packet_rcv_fanout
 // 地址：0xc06c4654
 // 组件：Linux

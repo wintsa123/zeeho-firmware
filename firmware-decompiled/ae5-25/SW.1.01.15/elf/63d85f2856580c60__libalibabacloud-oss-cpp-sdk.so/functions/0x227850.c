@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compare_exchange_strong、std::thread::get_id 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 compare_exchange_strong、FUN_00227998、std::thread::get_id、std::move<std::thread&>、emplace<std::thread::id_const&,std::thread>，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00227850
 // 地址：0x227850
 // 组件：libalibabacloud-oss-cpp-sdk.so

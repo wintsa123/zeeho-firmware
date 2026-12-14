@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的生成输出路径（fuse_show_options），调用 seq_printf、seq_puts。
+// 功能：显示 FUSE 挂载选项：输出 user_id、group_id，按连接标志附加 default_permissions、allow_other、max_read 与 blksize 等 seq_file 内容。
 // 名称：fuse_show_options
 // 地址：0xc04e7190
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_zmalloc、rtw_mi_update_iface_status 的调用。
+// 功能：实现 rtw_joinbss_cmd：处理相关业务逻辑；调用 _rtw_zmalloc、rtw_mi_update_iface_status、warn_slowpath_null、check_assoc_AP、rtw_phydm_update_ap_vendor_ie，使用字符串 "../sdk/wifi/drivers/rtl8733bs/core/rtw_cmd.c"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_joinbss_cmd
 // 地址：0x10e42
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_valptr、_M_get_Node_allocator 的调用。
+// 功能：实现 _M_clear：清理、释放相关资源或注销对象；调用 _M_valptr、_M_get_Node_allocator、destroy<AlibabaCloud::OSS::CORSRule>、_M_put_node，包含循环遍历。
 // 名称：_M_clear
 // 地址：0x17e004
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_priority_queue_init_dynamic 的调用。
+// 功能：初始化任务调度器：断言分配器非空后清零0x50字节结构，以给定量动态初始化优先级队列；失败返回-1，成功则保存分配器、初始化两个内嵌链表并校验调度器，返回0。
 // 名称：aws_task_scheduler_init
 // 地址：0x56f82c
 // 组件：libaws-cpp-sdk-core.so

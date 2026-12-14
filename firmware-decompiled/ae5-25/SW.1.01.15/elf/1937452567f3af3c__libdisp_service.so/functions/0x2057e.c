@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MID_DISP_GetExtScanInfo 的调用。
+// 功能：实现 GetExtScanInfo：解析输入并执行相应处理流程；调用 dispctrl::DispControl::GetExtScanInfo、MID_DISP_GetExtScanInfo，返回处理结果。
 // 名称：GetExtScanInfo
 // 地址：0x2057e
 // 组件：libdisp_service.so

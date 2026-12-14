@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 1,326 · 未确认 595 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
+正文 1,326 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 16 · 已解释 0 · 剩余疑点 16
 
 原件路径 `filesystems/spsdk/lib/libbluetooth_service.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · sendData、getInterfaceDescriptor、onAsBinder。以下功能依据静态注释推断。
+共享库 · asInterface、btSrv\_startAutoConnectionAddr、btSrv\_setBondedDevice。以下功能依据静态注释推断。
 
-- [0x371ac](functions/0x371ac.c) 当前实现仅执行 Thumb BX LR，直接返回，未见业务操作。伪代码返回值的类型与含义待核。
-- [0x371b0](functions/0x371b0.c) IBlueToothDataReceiver：读取 InterfaceDescriptor。
-- [0x371cc](functions/0x371cc.c) BpInterface：处理 AsBinder 事件。
+- [0x37ac4](functions/0x37ac4.c) 实现 asInterface：处理相关业务逻辑；调用 spbt::IBlueToothDataReceiver::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator\_new，根据条件分支处理，返回处理结果。
+- [0x37e7c](functions/0x37e7c.c) 实现 btSrv\_startAutoConnectionAddr：初始化、分配或创建对象并建立所需关联；调用 spbt::BlueTooth::btSrv\_startAutoConnectionAddr、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。
+- [0x37eb4](functions/0x37eb4.c) 实现 btSrv\_setBondedDevice：设置、写入或发送数据；调用 spbt::BlueTooth::btSrv\_setBondedDevice、\_\_android\_log\_print，使用字符串 "BlueToothImpl"，返回处理结果。
 
 ## 调用线索
 

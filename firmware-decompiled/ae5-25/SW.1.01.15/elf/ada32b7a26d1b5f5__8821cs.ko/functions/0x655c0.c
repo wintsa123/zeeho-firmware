@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aes_encrypt_init、_rtw_memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 aes_encrypt_init、_rtw_memset、aes_encrypt、wpa_hexdump_key，使用字符串 "Hash subkey H for GHASH"，根据条件分支处理，返回处理结果。
 // 名称：FUN_000655c0
 // 地址：0x655c0
 // 组件：8821cs.ko

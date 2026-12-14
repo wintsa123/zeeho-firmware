@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __gnu_mcount_nc、strtoul 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 __gnu_mcount_nc、strtoul、fprintf、argument，使用字符串 " Invalid argument (%s) to \'%s\' or \'%s\' sp…"，根据条件分支处理，返回处理结果。
 // 名称：FUN_00010f84
 // 地址：0x10f84
 // 组件：dfbscreen

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 26 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 26 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/lib/ts/linear.so`
 
@@ -14,15 +14,15 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · linear\_mod\_init。以下功能依据静态注释推断。
 
-- [0x106f4](functions/0x106f4.c) 直接返回，伪代码中未见其他操作。
-- [0x10720](functions/0x10720.c) 直接返回，伪代码中未见其他操作。
-- [0x10794](functions/0x10794.c) 直接返回，伪代码中未见其他操作。
+- [0x10a0c](functions/0x10a0c.c) 实现 linear\_mod\_init：初始化、分配或创建对象并建立所需关联；调用 malloc、getenv、\_\_xstat、fopen、free，使用字符串 "TSLIB\_CALIBFILE"，并访问全局量 PTR\_FUN\_00010798\_1\_00021ebc，根据条件分支处理。
+- [0x10798](functions/0x10798.c) 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00010da8、FUN\_00010b30，根据条件分支处理，包含循环遍历，读写参数对象字段。
+- [0x1088c](functions/0x1088c.c) 内部函数：作为内部辅助例程执行数据处理；调用 FUN\_00010da8、FUN\_00010b30，根据条件分支处理，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 
-[0x105fc](functions/0x105fc.c) → [0x106d0](functions/0x106d0.c) · [0x10754](functions/0x10754.c) → [0x106f4](functions/0x106f4.c) · [0x10798](functions/0x10798.c) → [0x10da8](functions/0x10da8.c) · [0x10798](functions/0x10798.c) → [0x10b30](functions/0x10b30.c) · [0x1088c](functions/0x1088c.c) → [0x10da8](functions/0x10da8.c)
+[0x10798](functions/0x10798.c) → [0x10da8](functions/0x10da8.c) · [0x10798](functions/0x10798.c) → [0x10b30](functions/0x10b30.c) · [0x1088c](functions/0x1088c.c) → [0x10da8](functions/0x10da8.c) · [0x1088c](functions/0x1088c.c) → [0x10b30](functions/0x10b30.c) · [0x105fc](functions/0x105fc.c) → [0x106d0](functions/0x106d0.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

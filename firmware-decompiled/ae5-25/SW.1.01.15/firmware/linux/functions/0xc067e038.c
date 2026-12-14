@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、call_rcu_sched 的调用。
+// 功能：fib_info引用计数归零时释放：打印泄漏/调试警告后经call_rcu_sched延迟调用free_fib_info_rcu。
 // 名称：free_fib_info
 // 地址：0xc067e038
 // 组件：Linux

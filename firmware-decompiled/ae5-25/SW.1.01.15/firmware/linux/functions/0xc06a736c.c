@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：FIB6 树修复：节点变化后重连子树父子关系，回收不再使用的路由项并维护树结构。
 // 名称：fib6_repair_tree
 // 地址：0xc06a736c
 // 组件：Linux

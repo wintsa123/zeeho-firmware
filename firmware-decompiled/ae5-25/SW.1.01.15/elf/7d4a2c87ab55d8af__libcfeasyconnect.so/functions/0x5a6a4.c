@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QArrayData::allocate、qBadAlloc 的调用。
+// 功能：QVector<QPointF>::reallocData：按目标容量/大小重分配 QArrayData——复用共享数组或 allocate 新建，拷贝旧点数据、对新增元素补零，并释放旧数组引用。
 // 名称：reallocData
 // 地址：0x5a6a4
 // 组件：libcfeasyconnect.so

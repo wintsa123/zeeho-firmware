@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getOpaqueChildren、QRegion::isEmpty 的调用。
+// 功能：实现 subtractOpaqueChildren：处理相关业务逻辑；调用 QWidgetPrivate::subtractOpaqueChildren、FUN_4188ac20、FUN_41876a38、getOpaqueChildren、QRegion::isEmpty，根据条件分支处理，返回处理结果。
 // 名称：subtractOpaqueChildren
 // 地址：0x4188246a
 // 组件：libQt5Widgets.so.5.3.2

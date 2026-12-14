@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrSchedTimerSet 的调用。
+// 功能：实现 CsrBtAvGetConfigurationReqHandler：查询、读取或获取所需数据；调用 FUN_0016556c、CsrPmemAlloc、FUN_001668ac、CsrSchedTimerSet、CsrBtAvGetConfigurationCfmSend，操作全局量 DAT_002dc6c0、LAB_001678b8，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvGetConfigurationReqHandler
 // 地址：0x16785c
 // 组件：libGbtsTask.so

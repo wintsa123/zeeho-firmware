@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_41bb6236、FUN_41bb6146。
+// 功能：实现 normalMatrix：处理相关业务逻辑；调用 QMatrix4x4::normalMatrix、FUN_41bb6236、FUN_41bb6146，根据条件分支处理，返回处理结果。
 // 名称：normalMatrix
 // 地址：0x41bb6408
 // 组件：libQt5Gui.so.5.3.2

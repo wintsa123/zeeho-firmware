@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ctype_b_loc、VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 __ctype_b_loc、FUN_001ceb04、FUN_001cea60、VectorSignedToFloat、NAN，使用字符串 "0123456789"，并访问全局量 LAB_001ceed6，按多分支选择处理路径。
 // 名称：FUN_001cee90
 // 地址：0x1cee90
 // 组件：libECSDK.so

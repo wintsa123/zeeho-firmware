@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、CARRY4 的调用。
+// 功能：按偏移类型返回当前时间：在 sequence 计数保护下读取 clocksource，换算成纳秒后叠加对应秒/纳秒偏移，结果写入 ktime 输出。
 // 名称：ktime_get_with_offset
 // 地址：0xc0448a80
 // 组件：Linux

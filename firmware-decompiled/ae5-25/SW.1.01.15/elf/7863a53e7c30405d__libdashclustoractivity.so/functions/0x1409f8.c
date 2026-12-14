@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、PropertyDelegate::GetSYSPRO_NAME_AUTOLIGHT 的调用。
+// 功能：自动亮度设置刷新：读取自动亮度系统属性，刷新开关项 yes/no 与背光等级条目。
 // 名称：ReInit
 // 地址：0x1409f8
 // 组件：libdashclustoractivity.so

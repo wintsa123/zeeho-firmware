@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 param_2 + 9。
+// 功能：实现 FastInt32ToBuffer：处理相关业务逻辑；调用 google::protobuf::FastInt32ToBuffer，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FastInt32ToBuffer
 // 地址：0x5d6bc
 // 组件：libprotobuf.so.8.0.0

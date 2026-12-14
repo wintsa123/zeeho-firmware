@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 last_lba、kmem_cache_alloc 的调用。
+// 功能：解析 EFI/GPT 分区表：分配缓冲区读取 GPT 头并校验，遍历分区项创建分区并命名（" %s%d"、" %pUl"）。
 // 名称：efi_partition
 // 地址：0xc05285a8
 // 组件：Linux

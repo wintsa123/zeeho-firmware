@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNewDocText、xmlStrdup 的调用。
+// 功能：实现 xmlTextReaderReadAttributeValue：查询、读取或获取所需数据；调用 xmlNewDocText、xmlStrdup，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：xmlTextReaderReadAttributeValue
 // 地址：0xa9880
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：SymmetricCryptoStream::Finalize：断言 m_cryptoBuf 非空后，通过其虚表偏移 0x38 调用 FinalizeCiphersAndFlushSink 完成加密流收尾。
 // 名称：Finalize
 // 地址：0x3525da
 // 组件：libaws-cpp-sdk-core.so

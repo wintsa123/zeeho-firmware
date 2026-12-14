@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 GOMP_taskgroup_reduction_unregister：清理、释放相关资源或注销对象；调用 free、FUN_00019df8，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：GOMP_taskgroup_reduction_unregister
 // 地址：0x23d9c
 // 组件：libgomp.so.1.0.0

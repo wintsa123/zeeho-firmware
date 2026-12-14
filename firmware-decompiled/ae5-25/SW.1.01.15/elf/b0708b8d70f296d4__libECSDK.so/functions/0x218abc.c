@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 CMS_SignerInfo_cert_cmp：处理相关业务逻辑；操作全局量 LAB_000e3d1c，返回处理结果。
 // 名称：CMS_SignerInfo_cert_cmp
 // 地址：0x218abc
 // 组件：libECSDK.so

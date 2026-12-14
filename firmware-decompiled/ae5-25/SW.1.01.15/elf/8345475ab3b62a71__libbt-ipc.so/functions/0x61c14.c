@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_header_size 的调用。
+// 功能：在 SDP 记录中按属性 ID 设置/替换属性值，并更新所属序列的头部长度。
 // 名称：sdp_set_attribute_value_for_attribute_id
 // 地址：0x61c14
 // 组件：libbt-ipc.so

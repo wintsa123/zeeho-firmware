@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::RefBase、__assert_fail 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 android::RefBase::RefBase、__assert_fail、usb::UsbTestMessageHandler::UsbTestMessageHandler，使用字符串 "mTest"，并访问全局量 DAT_00041f6c，根据条件分支处理。
 // 名称：FUN_0001e78c
 // 地址：0x1e78c
 // 组件：device_server

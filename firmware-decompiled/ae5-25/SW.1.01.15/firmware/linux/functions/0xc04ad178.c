@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pipe_wait、send_sig 的调用。
+// 功能：等待 pipe 里出现可读数据：若 pipe 仍对读端有效(0x20 readers 字段)，循环检查 pipe 是否已有缓冲，非阻塞且无数据返回 -EAGAIN，信号待处理返回 -ERESTARTSYS，否则 pipe_wait 并维护等待计数(0x2c)；读端已关闭时给当前进程发 SIGPIPE 并返回 -EPIPE。
 // 名称：wait_for_space
 // 地址：0xc04ad178
 // 组件：Linux

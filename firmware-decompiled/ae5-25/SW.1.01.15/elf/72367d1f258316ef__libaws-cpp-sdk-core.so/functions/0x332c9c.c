@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr、get_deleter 的调用。
+// 功能：重置 unique_ptr：删除当前管理的对象（若有）并接管新指针
 // 名称：reset
 // 地址：0x332c9c
 // 组件：libaws-cpp-sdk-core.so

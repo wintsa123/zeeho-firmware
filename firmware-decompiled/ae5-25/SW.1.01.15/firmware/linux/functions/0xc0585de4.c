@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_create_file_ns 的调用。
+// 功能：在驱动的 sysfs 目录下创建属性文件。
 // 名称：driver_create_file
 // 地址：0xc0585de4
 // 组件：Linux

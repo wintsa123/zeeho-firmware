@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_time_unix2fat、fat_add_entries 的调用。
+// 功能：MSDOS 添加目录项：转换时间字段并调用 fat_add_entries 分配槽位、写入短目录项。
 // 名称：msdos_add_entry
 // 地址：0xc04dd830
 // 组件：Linux

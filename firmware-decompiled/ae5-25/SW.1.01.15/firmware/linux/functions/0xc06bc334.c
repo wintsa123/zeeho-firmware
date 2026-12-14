@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip6_route_me_harder 的调用。
+// 功能：netfilter重路由比较：对比保存的地址与dst，变化时调用ip6_route_me_harder重新查路。
 // 名称：nf_ip6_reroute
 // 地址：0xc06bc334
 // 组件：Linux

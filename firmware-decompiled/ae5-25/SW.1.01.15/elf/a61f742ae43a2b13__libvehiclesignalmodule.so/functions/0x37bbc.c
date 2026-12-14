@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Free 的调用。
+// 功能：Aws::Delete<std::streambuf>：对多态 streambuf 对象执行虚析构后按偏移校正内存释放。
 // 名称：Delete<std::streambuf>
 // 地址：0x37bbc
 // 组件：libvehiclesignalmodule.so

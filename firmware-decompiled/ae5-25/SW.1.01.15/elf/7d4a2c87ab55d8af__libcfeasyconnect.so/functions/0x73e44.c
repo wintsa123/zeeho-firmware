@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getCurrentVolume、QMessageLogger::debug 的调用。
+// 功能：静音切换：当前音量有效时保存到 DAT_000d0770 并置0，否则恢复上次保存的音量。
 // 名称：slots_muteSound
 // 地址：0x73e44
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：初始化 KMP 文本搜索算法：校验 flags 与模式参数，__kmalloc 分配配置结构并复制模式串，mmiocpy 构建前缀失效表，返回配置指针或 -EINVAL/-ENOMEM。
 // 名称：kmp_init
 // 地址：0xc05429e0
 // 组件：Linux

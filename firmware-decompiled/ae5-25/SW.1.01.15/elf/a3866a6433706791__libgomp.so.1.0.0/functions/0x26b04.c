@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制指定字节数的内存的操作。
+// 功能：实现 omp_get_affinity_format_：转换、编码或序列化数据；调用 strlen、memcpy、memset，操作全局量 DAT_00042234，根据条件分支处理，读写参数对象字段。
 // 名称：omp_get_affinity_format_
 // 地址：0x26b04
 // 组件：libgomp.so.1.0.0

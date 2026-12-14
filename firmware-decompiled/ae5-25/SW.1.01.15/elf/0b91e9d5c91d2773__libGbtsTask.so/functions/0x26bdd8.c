@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sm_handle_data_sign_req、CsrPmemFree 的调用。
+// 功能：实现 sm_data_unsign_key_returned：处理相关业务逻辑；调用 FUN_0026bae8、sm_handle_data_sign_req、CsrPmemFree、__stack_chk_fail，根据条件分支处理。
 // 名称：sm_data_unsign_key_returned
 // 地址：0x26bdd8
 // 组件：libGbtsTask.so

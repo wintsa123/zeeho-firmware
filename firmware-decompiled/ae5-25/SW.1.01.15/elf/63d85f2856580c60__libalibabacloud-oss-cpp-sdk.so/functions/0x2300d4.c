@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 regex_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::allocator<std::__…：检查条件或比较数据并返回判断结果；调用 std::__cxx11::regex_traits<char> >、std::__cxx11::regex_traits<char>>。
 // 名称：regex_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>,std::allocator<std::__cxx11::sub_match<__gnu_cxx::__normal_iterator<char_const*,std::__cxx11::string>>>,char,std::__cxx11::regex_traits<char>>
 // 地址：0x2300d4
 // 组件：libalibabacloud-oss-cpp-sdk.so

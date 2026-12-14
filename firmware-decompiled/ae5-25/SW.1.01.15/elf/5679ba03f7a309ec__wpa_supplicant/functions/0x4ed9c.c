@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 iVar1 偏移 0x94 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00057a98、FUN_00020b58，使用字符串 "P2P-CROSS-CONNECT-DISABLE %s %s"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0004ed9c
 // 地址：0x4ed9c
 // 组件：wpa_supplicant

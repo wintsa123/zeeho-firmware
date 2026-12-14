@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gpiod_free、kfree 的调用。
+// 功能：释放 legacy linehandle：遍历句柄内每条线调用 gpiod_free，释放 label 与句柄结构并 put_device 释放芯片引用。
 // 名称：linehandle_release
 // 地址：0xc0547838
 // 组件：Linux

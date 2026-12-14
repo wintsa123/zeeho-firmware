@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dget_parent_part_0、iput 的调用。
+// 功能：绑定 inode 且不允许目录出现第二个 alias：若 inode 是目录且已有 alias，则 iput 该 inode 并返回 -EMLINK；否则取父引用后 __d_instantiate。
 // 名称：d_instantiate_no_diralias
 // 地址：0xc04a119c
 // 组件：Linux

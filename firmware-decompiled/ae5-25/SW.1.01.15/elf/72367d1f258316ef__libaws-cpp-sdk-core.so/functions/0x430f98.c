@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_byte_cursor_advance 的调用。
+// 功能：把源游标的数据量写入目标字节缓冲：以 chunk 的 offset 0x10 作为累计进度限制本次复制量，aws_byte_buf_write_to_capacity 写满剩余容量，同时推进游标和 64 位进度并返回源游标是否耗尽
 // 名称：FUN_00430f98
 // 地址：0x430f98
 // 组件：libaws-cpp-sdk-core.so

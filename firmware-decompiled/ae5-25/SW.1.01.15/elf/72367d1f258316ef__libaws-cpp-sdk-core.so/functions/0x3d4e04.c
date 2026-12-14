@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 this 偏移 8 处的操作。
+// 功能：当 std::thread::id→std::thread 的某个桶变空时移除其桶链入口：若该桶指向全局首节点则更新首节点所在桶记录，否则清空该桶指针。
 // 名称：_M_remove_bucket_begin
 // 地址：0x3d4e04
 // 组件：libaws-cpp-sdk-core.so

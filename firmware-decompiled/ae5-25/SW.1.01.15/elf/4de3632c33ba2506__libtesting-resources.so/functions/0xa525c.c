@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：PrintTo(unsigned char,ostream*)：通过 PrintCharAndCodeTo<unsigned char> 输出字符及其码值。
 // 名称：PrintTo
 // 地址：0xa525c
 // 组件：libtesting-resources.so

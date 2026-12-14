@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：激活 Gadget：在 pullup 标志已置位时清除 softconnect 挂起位，按状态决定是否调用 pullup(gadget,1) 并置连接位，未实现返回 -ENOTSUPP。
 // 名称：usb_gadget_activate
 // 地址：0xc05d328c
 // 组件：Linux

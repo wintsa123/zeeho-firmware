@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 message、QDBusMessage::isDelayedReply 的调用。
+// 功能：实现 isDelayedReply：检查条件或比较数据并返回判断结果；调用 QDBusContext::isDelayedReply、message、QDBusMessage::isDelayedReply，返回处理结果。
 // 名称：isDelayedReply
 // 地址：0x3f2fa
 // 组件：libQt5DBus.so.5.3.2

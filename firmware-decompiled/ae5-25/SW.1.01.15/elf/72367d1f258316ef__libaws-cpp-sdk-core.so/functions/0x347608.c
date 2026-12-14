@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsObject 的调用。
+// 功能：DocumentView::IsObject() const：调用 cJSON_IsObject 判断当前节点是否为对象。
 // 名称：IsObject
 // 地址：0x347608
 // 组件：libaws-cpp-sdk-core.so

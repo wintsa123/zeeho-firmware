@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlResult::resetBindCount、QSqlResult::lastError 的调用。
+// 功能：实现 exec：处理相关业务逻辑；调用 QSqlQuery::exec、QSqlResult::resetBindCount、QSqlResult::lastError、QSqlError::isValid、QSqlError::~QSqlError，根据条件分支处理，返回处理结果。
 // 名称：exec
 // 地址：0x1e844
 // 组件：libQt5Sql.so.5.3.2

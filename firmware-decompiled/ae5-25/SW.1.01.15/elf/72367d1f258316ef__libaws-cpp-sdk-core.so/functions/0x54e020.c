@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get 的调用。
+// 功能：解析模板化端点值：调用路径解析得到结果并校验为字符串/可输出值；入参 param_1、param_2、param_3、param_4，返回处理结果。
 // 名称：FUN_0054e020
 // 地址：0x54e020
 // 组件：libaws-cpp-sdk-core.so

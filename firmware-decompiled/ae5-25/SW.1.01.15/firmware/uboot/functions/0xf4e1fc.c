@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f4a594、CARRY4、FUN_00f4ac30、FUN_00f4aa24、FUN_00f4a300，使用字符串 "yaffs: Found daft chunk_id %d for %d "，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00f4e1fc
 // 地址：0xf4e1fc
 // 组件：U-Boot

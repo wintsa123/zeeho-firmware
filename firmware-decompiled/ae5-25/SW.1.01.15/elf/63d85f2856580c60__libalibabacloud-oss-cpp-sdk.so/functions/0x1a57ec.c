@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>：复制、移动或整理数据；调用 std::allocator<unsigned char> >、std::__uninitialized_move_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>、make_move_iterator<unsigned_char*>、…
 // 名称：__uninitialized_move_a<unsigned_char*,unsigned_char*,std::allocator<unsigned_char>>
 // 地址：0x1a57ec
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_phydm_switch_band_8733b、config_phydm_switch_channel_8733b 的调用。
+// 功能：实现 config_phydm_switch_channel_bw_8733b：处理相关业务逻辑；调用 config_phydm_switch_band_8733b、config_phydm_switch_channel_8733b、config_phydm_switch_bandwidth_8733b，根据条件分支处理。
 // 名称：config_phydm_switch_channel_bw_8733b
 // 地址：0x100062
 // 组件：8733bs.ko

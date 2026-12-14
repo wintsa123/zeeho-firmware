@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：从全局 NAPI 哈希表删除指定 napi：关中断下按 napi_id 哈希摘除节点并清除 NAPI_STATE_HASHED 状态位，返回是否实际删除（1/0）。
 // 名称：napi_hash_del
 // 地址：0xc0623ab4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ios_base::setf 的调用。
+// 功能：std::dec 操纵符：设置 ios_base 十进制基数标志并清除 hex/oct 位。
 // 名称：dec
 // 地址：0x3a4216
 // 组件：libaws-cpp-sdk-core.so

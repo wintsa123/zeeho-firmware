@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_push、ping_lookup_constprop_0 的调用。
+// 功能：处理收到的ICMP echo报文：调用ping_lookup找目标socket，克隆skb并ping_queue_rcv_skb投递，未找到则释放。
 // 名称：ping_rcv
 // 地址：0xc0682a1c
 // 组件：Linux

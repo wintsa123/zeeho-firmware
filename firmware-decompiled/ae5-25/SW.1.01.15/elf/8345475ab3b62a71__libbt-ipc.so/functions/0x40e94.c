@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance 的调用。
+// 功能：发送应用数据包：检查 3 号 FIFO 是否有数据/可写，然后写入待发送数据块。
 // 名称：app_send_data_packet
 // 地址：0x40e94
 // 组件：libbt-ipc.so

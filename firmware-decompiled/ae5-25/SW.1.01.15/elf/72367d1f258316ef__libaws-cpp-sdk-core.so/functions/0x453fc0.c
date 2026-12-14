@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：通道关闭时取消等待与就绪任务，并断言通道任务队列已清空
 // 名称：FUN_00453fc0
 // 地址：0x453fc0
 // 组件：libaws-cpp-sdk-core.so

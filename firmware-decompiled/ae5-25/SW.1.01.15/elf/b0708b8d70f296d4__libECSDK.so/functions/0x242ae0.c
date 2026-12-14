@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、equal 的调用。
+// 功能：实现 _M_extract_via_format：查询、读取或获取所需数据；调用 use_facet<std::__timepunct<char>>、use_facet<std::ctype<char>>、strlen、equal、_M_get，使用字符串 "%H:%M:%S"，并访问全局量 LAB_00242b40，按多分支选择处理路径。
 // 名称：_M_extract_via_format
 // 地址：0x242ae0
 // 组件：libECSDK.so

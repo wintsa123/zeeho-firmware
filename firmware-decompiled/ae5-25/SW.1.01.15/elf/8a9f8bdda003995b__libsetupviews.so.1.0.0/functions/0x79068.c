@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 saveSubData 的调用。
+// 功能：SetupEqView::subRightSliderSaveDataSlot：记录当前子滑块为右侧（this+0x58=2）并调用 saveSubData 保存子设置数据。
 // 名称：subRightSliderSaveDataSlot
 // 地址：0x79068
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFBErrorString、direct_log_printf 的调用。
+// 功能：实现 DirectFBError：输出日志或调试信息；调用 DirectFBErrorString、direct_log_printf，使用字符串 "(#) DirectFBError: %s "，根据条件分支处理，返回处理结果。
 // 名称：DirectFBError
 // 地址：0x36f0c
 // 组件：libdirectfb-1.6.so.0.3.0

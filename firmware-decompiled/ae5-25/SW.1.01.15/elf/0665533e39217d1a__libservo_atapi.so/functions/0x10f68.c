@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atapiInitRequest、ioctl 的调用。
+// 功能：实现 atapiReadDiscStruct：查询、读取或获取所需数据；调用 atapiInitRequest、ioctl、memcpy，根据条件分支处理，返回处理结果。
 // 名称：atapiReadDiscStruct
 // 地址：0x10f68
 // 组件：libservo_atapi.so

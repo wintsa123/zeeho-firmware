@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rt6_do_update_pmtu、ip6_rt_cache_alloc_constprop_0 的调用。
+// 功能：更新匹配 IPv6 路由的 PMTU：必要时克隆新路由并插入，同步更新原路由的 mtu 与过期时间。
 // 名称：__ip6_rt_update_pmtu.part.0
 // 地址：0xc06a5fb8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 __relocate_a 将 vector<testing::TestProperty> 的 [first,last) 重定位到目标区间并返回尾指针。
 // 名称：_S_do_relocate
 // 地址：0xcefc0
 // 组件：libtesting-resources.so

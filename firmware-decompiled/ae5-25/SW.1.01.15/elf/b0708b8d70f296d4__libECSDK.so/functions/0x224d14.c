@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sk_new_null 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 strlen、sk_new_null、BIO_gets、strncmp、sk_push，使用字符串 "--"，并访问全局量 LAB_00224db8，根据条件分支处理。
 // 名称：FUN_00224d14
 // 地址：0x224d14
 // 组件：libECSDK.so

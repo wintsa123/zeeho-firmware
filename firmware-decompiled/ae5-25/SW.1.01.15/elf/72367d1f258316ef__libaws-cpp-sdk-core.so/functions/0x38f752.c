@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化 AWS SDK 日志系统：创建默认 Logger 并安装为全局日志实例（单例初始化）。
 // 名称：InitializeAWSLogging
 // 地址：0x38f752
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 uVar4 偏移 8 处的操作。
+// 功能：RCU 版本的红黑树节点替换：用 rcu_assign_pointer 更新父指针
 // 名称：rb_replace_node_rcu
 // 地址：0xc0532570
 // 组件：Linux

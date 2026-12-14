@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ENGINE_register_ciphers、ENGINE_register_digests 的调用。
+// 功能：实现 ENGINE_register_complete：初始化、分配或创建对象并建立所需关联；调用 ENGINE_register_ciphers、ENGINE_register_digests、ENGINE_register_RSA、ENGINE_register_DSA、ENGINE_register_DH，返回处理结果。
 // 名称：ENGINE_register_complete
 // 地址：0xfd5d8
 // 组件：libcrypto.so.1.1

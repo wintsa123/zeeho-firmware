@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：DashTheme01::switchToolBar：打印日志，在当前页面状态不在 5..7 范围、this+0x2c8 为 0 且 this+0x6f4==3 时，依据极向参数与 ConfigWord 配置字节/标志位 this[0x645]/this[0x646] 计算下一个工具栏索引，并调用 platformtheme::Animation_OPTIONstart_init(this,index,!param_1) 播放切换动画。
 // 名称：switchToolBar
 // 地址：0xcad5c
 // 组件：libdashclustoractivity.so

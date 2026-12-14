@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetLineControl::insert 的调用。
+// 功能：实现 insert：设置、写入或发送数据；调用 QLineEdit::insert、QWidgetLineControl::insert，读写参数对象字段，返回处理结果。
 // 名称：insert
 // 地址：0x418e21c0
 // 组件：libQt5Widgets.so.5.3.2

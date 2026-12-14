@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 read_current_timer、ktime_get 的调用。
+// 功能：Jitterentropy 纳秒时间读取：优先调用 read_current_timer 获取计数器值，若成功且非 0 则返回该值，否则退回 ktime_get 读取 64 位时间。
 // 名称：jent_get_nstime
 // 地址：0xc05123c8
 // 组件：Linux

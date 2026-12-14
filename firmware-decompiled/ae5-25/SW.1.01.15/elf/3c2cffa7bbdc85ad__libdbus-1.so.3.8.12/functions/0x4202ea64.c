@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nanosleep、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 nanosleep、__errno_location，包含循环遍历。
 // 名称：FUN_4202ea64
 // 地址：0x4202ea64
 // 组件：libdbus-1.so.3.8.12

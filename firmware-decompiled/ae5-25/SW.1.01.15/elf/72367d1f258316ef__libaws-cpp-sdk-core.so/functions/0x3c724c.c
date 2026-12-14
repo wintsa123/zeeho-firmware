@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回 const Profile::SsoSession 对象的地址，供 reference_wrapper<const SsoSession> 内部保存引用目标。
 // 名称：_S_fun
 // 地址：0x3c724c
 // 组件：libaws-cpp-sdk-core.so

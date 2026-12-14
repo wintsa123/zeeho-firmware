@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 - iVar2。
+// 功能：实现 do_compare：检查条件或比较数据并返回判断结果；调用 android::Vector<android::sp<service_utils::NetworkDetectorNotifier>>>>。
 // 名称：do_compare
 // 地址：0x17e24
 // 组件：libnetlink_detector.so.2.0.9

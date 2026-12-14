@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 abort 的调用。
+// 功能：实现 warning：中止执行流程或报告断言失败；调用 QMessageLogger::warning、FUN_414db208、FUN_414db038、abort、FUN_414d7bdc，根据条件分支处理，返回处理结果。
 // 名称：warning
 // 地址：0x414db31e
 // 组件：libQt5Core.so.5.3.2

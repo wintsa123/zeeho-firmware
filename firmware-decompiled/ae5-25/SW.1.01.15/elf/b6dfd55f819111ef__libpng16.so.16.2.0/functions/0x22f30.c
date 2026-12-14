@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_error、png_warning 的调用。
+// 功能：实现 png_set_compression_buffer_size：检查条件或比较数据并返回判断结果；调用 png_error、FUN_00025846、png_warning，使用字符串 "invalid compression buffer size"，根据条件分支处理，读写参数对象字段。
 // 名称：png_set_compression_buffer_size
 // 地址：0x22f30
 // 组件：libpng16.so.16.2.0

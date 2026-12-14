@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString 的调用。
+// 功能：实现 trimmed：处理相关业务逻辑；调用 QString::trimmed、FUN_414e7680、FUN_414d5462、FUN_415125b4、QString，操作全局量 LAB_4150e628、LAB_4150e638，根据条件分支处理，包含循环遍历。
 // 名称：trimmed
 // 地址：0x4150e5d4
 // 组件：libQt5Core.so.5.3.2

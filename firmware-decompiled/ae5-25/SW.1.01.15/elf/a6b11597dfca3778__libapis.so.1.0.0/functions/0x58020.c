@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、sprintf 的调用。
+// 功能：从系统属性读取指定索引的已保存 Wi-Fi 配置：读取 persist.sys.wifi<idx> 形如 "SSID/PSK" 的字符串，以 '/' 拆分，把 SSID 与 PSK 分别写入 this+idx*0x20+0x18 与 +0x2c 两个 QString 字段并打印调试日志。
 // 名称：get_save_wifi_info_from_sys
 // 地址：0x58020
 // 组件：libapis.so.1.0.0

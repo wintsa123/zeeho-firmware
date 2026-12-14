@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unlink、__errno_location 的调用。
+// 功能：删除文件：调用 unlink 删除路径对应文件，成功或 errno 为 ENOENT(2) 时返回 0，其余 errno 经 aws_translate_and_raise_io_error 转换。
 // 名称：aws_file_delete
 // 地址：0x56b430
 // 组件：libaws-cpp-sdk-core.so

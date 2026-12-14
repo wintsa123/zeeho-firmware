@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_acquire_many、aws_http_message_get_header_count 的调用。
+// 功能：创建 HTTP 请求 signable：分配 signable 与 0x18 私有上下文，保存分配器/vtable 和私有指针，按 HTTP 消息头数量初始化头数组列表（元素大小 0x10）并逐条复制所有请求头，最后 acquire HTTP 消息；失败销毁返回空。
 // 名称：aws_signable_new_http_request
 // 地址：0x41f6ea
 // 组件：libaws-cpp-sdk-core.so

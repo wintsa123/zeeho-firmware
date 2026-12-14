@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 skb_checksum_help、kfree_skb 的调用。
+// 功能：IPv4 分片核心：按 MTU 计算片数，复制元数据与选项，分配并填充各分片 skb，设置 MF/偏移和校验和，逐片经 output 发送，发送失败则回收。
 // 名称：ip_do_fragment
 // 地址：0xc0655594
 // 组件：Linux

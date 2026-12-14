@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLogSystem 的调用。
+// 功能：返回 DefaultCRTLogSystem 当前日志级别（将 AWS LogLevel 映射为 CRT aws_log_level）。
 // 名称：GetLogLevel
 // 地址：0x38fb9c
 // 组件：libaws-cpp-sdk-core.so

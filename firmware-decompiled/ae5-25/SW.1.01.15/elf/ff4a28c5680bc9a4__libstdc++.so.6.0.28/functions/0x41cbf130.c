@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_11 分派处理分支。
+// 功能：实现 __time_get<wchar_t>：查询、读取或获取所需数据；调用 std::char_traits<wchar_t> > std::__facet_shims::__time_get<wchar_t>、std::__facet_shims::__time_get<wchar_t>，按多分支选择处理路径，读写参数对象字段。
 // 名称：__time_get<wchar_t>
 // 地址：0x41cbf130
 // 组件：libstdc++.so.6.0.28

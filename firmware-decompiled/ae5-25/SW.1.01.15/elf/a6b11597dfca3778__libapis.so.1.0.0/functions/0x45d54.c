@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AudioControlPrivate::initEqValue16、append 的调用。
+// 功能：读取 16 段 EQ 初始参数：调用 initEqValue16 填充结构数组后，把每项偏移 +8 的 16 位值依次追加到 QList<int> 并逐项调试输出。
 // 名称：getEqInitValue
 // 地址：0x45d54
 // 组件：libapis.so.1.0.0

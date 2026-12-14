@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_global_config、strcpy 的调用。
+// 功能：初始化 AVRCP 封面模块：按 profile 位清零状态并从全局配置确定封面目录（默认追加 cover/）。
 // 名称：coverart_init
 // 地址：0x49190
 // 组件：libbt-ipc.so

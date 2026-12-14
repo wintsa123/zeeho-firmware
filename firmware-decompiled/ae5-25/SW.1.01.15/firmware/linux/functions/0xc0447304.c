@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 posix_cpu_timer_create 的调用。
+// 功能：线程级 CPU timer 的创建封装，使用 THREAD_CPUTIME 类型调用通用创建函数
 // 名称：thread_cpu_timer_create
 // 地址：0xc0447304
 // 组件：Linux

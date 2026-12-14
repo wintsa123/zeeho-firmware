@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RAND_status、RAND_bytes 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 RAND_status、FUN_00052d70、FUN_0005062c、RAND_bytes，根据条件分支处理，返回处理结果。
 // 名称：FUN_00052db0
 // 地址：0x52db0
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、strlcpy 的调用。
+// 功能：Android 已启用函数列表 sysfs 写入：mutex_lock 保护配置；配置已启用时返回 -EBUSY；否则清空函数链表，strlcpy 复制用户输入并 strim，按逗号 strsep 拆分为函数名，逐个与内置函数名 strcmp 后调用 android_enable_function 加入配置，遇非法名字打印错误。
 // 名称：functions_store
 // 地址：0xc05df4c8
 // 组件：Linux

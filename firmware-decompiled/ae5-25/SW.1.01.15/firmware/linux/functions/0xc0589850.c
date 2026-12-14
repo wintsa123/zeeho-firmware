@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_pm_qos_remove_request、kfree 的调用。
+// 功能：隐藏设备 QoS flags：移除内部 flags 请求并释放其结构。
 // 名称：__dev_pm_qos_hide_flags
 // 地址：0xc0589850
 // 组件：Linux

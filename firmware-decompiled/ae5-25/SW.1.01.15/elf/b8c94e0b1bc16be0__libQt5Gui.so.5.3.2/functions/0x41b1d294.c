@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 insertionPointsForLine 的调用。
+// 功能：实现 endOfLine：处理相关业务逻辑；调用 QTextEngine::endOfLine、insertionPointsForLine、FUN_41b1e248、FUN_41b1da5a，根据条件分支处理，返回处理结果。
 // 名称：endOfLine
 // 地址：0x41b1d294
 // 组件：libQt5Gui.so.5.3.2

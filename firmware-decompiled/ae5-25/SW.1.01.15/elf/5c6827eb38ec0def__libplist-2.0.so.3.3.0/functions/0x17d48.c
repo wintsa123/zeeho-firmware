@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：实现 plist_set_date_val：设置、写入或发送数据；调用 VectorSignedToFloat、FUN_00016c54。
 // 名称：plist_set_date_val
 // 地址：0x17d48
 // 组件：libplist-2.0.so.3.3.0

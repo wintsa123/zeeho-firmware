@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
+// 功能：Json::Value::Comments::get：读取指定槽位的注释字符串并构造返回的 std::string，无注释数据时返回空串。
 // 名称：get[abi:cxx11]
 // 地址：0x75a24
 // 组件：libECSDKFramework.so

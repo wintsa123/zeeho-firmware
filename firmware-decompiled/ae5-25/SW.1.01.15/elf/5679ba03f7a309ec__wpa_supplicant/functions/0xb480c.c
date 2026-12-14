@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、strncmp 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strcmp、strncmp、FUN_0001f814、FUN_000204c8、atoi，使用字符串 "any"，并访问全局量 LAB_000b4894，根据条件分支处理。
 // 名称：FUN_000b480c
 // 地址：0xb480c
 // 组件：wpa_supplicant

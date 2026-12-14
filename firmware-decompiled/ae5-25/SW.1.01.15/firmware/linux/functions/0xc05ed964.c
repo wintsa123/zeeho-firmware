@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、i2c_master_recv 的调用。
+// 功能：i2c-dev 读操作：分配内核缓冲（上限 8KB）调用 i2c_master_recv 读取，再把数据复制回用户空间并释放缓冲。
 // 名称：i2cdev_read
 // 地址：0xc05ed964
 // 组件：Linux

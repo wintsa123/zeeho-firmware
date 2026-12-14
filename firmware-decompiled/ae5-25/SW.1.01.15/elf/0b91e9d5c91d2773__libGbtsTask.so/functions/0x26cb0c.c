@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy 的调用。
+// 功能：实现 sm_aes_check_hash：检查条件或比较数据并返回判断结果；调用 CsrPmemAlloc、tbdaddr_copy、FUN_0026be6c、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：sm_aes_check_hash
 // 地址：0x26cb0c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对 Profile::SsoSession 的 const 字符串成员函数指针做 std::forward 原样透传，返回该成员函数指针引用，供属性访问函数表调用。
 // 名称：(Aws::Config::Profile::SsoSession::*&std::forward<std::__cxx11::string_const&(Aws::Config::Profile::SsoSession::*&)()const>(std::remove_reference<std::__cxx11::string_const&(Aws::Config::Profile::SsoSession::*&)()const>::type&))
 // 地址：0x3ccd2a
 // 组件：libaws-cpp-sdk-core.so

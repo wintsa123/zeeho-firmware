@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_put、nla_put_nohdr 的调用。
+// 功能：导出 ematch 树到 netlink：写 TCA_EMATCH_TREE_HDR 与 LIST 外框，逐个 match 写 8 字节头部（kind/flags/off/align）及数据，有 ops->dump 回调时调用，否则直接 nla_put_nohdr 原始 data。
 // 名称：tcf_em_tree_dump
 // 地址：0xc0645418
 // 组件：Linux

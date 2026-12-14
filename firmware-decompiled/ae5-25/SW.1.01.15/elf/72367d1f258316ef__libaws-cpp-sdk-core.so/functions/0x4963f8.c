@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00504a74、FUN_004f7fdc。
+// 功能：释放配置保存的 DH 参数
 // 名称：s2n_config_free_dhparams
 // 地址：0x4963f8
 // 组件：libaws-cpp-sdk-core.so

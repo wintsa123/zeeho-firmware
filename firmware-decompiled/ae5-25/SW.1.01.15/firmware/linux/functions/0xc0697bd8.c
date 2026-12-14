@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ipv6_addr_type、ns_capable 的调用。
+// 功能：IPv6 绑定：校验地址类型/权限与设备绑定，选择地址并调用 inet_bind 完成端口绑定。
 // 名称：inet6_bind
 // 地址：0xc0697bd8
 // 组件：Linux

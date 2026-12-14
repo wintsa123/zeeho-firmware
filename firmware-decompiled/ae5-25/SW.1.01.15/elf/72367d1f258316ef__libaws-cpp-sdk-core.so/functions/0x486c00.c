@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：在调用方提供的字符串内存上初始化只读 blob 和 stuffer，并把传入长度设为已写数据量
 // 名称：FUN_00486c00
 // 地址：0x486c00
 // 组件：libaws-cpp-sdk-core.so

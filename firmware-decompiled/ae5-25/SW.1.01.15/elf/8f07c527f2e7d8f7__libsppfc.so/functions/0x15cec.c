@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print 的调用。
+// 功能：实现 PFC_VRE_Disable：清理、释放相关资源或注销对象；调用 spplfctrl::SPPlatformControlImpl::PFC_VRE_Disable、__android_log_print，使用字符串 "SPPlatformControl"，根据条件分支处理，读写参数对象字段。
 // 名称：PFC_VRE_Disable
 // 地址：0x15cec
 // 组件：libsppfc.so

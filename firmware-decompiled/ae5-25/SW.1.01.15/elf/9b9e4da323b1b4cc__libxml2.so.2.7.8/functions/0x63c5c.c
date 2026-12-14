@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、__xmlRaiseError 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 xmlStrdup、__xmlRaiseError，操作全局量 LAB_00063c8c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00063c5c
 // 地址：0x63c5c
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addCommand、QString::QString 的调用。
+// 功能：实现 internalDelete：清理、释放相关资源或注销对象；调用 QWidgetLineControl::internalDelete、FUN_41910da4、FUN_418e15f2、addCommand、FUN_4190e958，操作全局量 PTR_FUN_4190e300_1_41a2c168，根据条件分支处理，读写参数对象字段。
 // 名称：internalDelete
 // 地址：0x4190fa7c
 // 组件：libQt5Widgets.so.5.3.2

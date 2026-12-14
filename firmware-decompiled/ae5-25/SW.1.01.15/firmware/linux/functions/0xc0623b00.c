@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：RCU 下遍历设备的全部上层邻接列表（adj_list.all_upper）：返回下一个关联的 net_device，表尾返回 NULL。
 // 名称：netdev_all_upper_get_next_dev_rcu
 // 地址：0xc0623b00
 // 组件：Linux

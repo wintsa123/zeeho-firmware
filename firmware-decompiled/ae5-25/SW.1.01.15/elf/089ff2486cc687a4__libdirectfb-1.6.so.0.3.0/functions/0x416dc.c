@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_ref_stat、dfb_gfxcard_flush_texture_cache 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fusion_ref_stat、dfb_gfxcard_flush_texture_cache、dfb_gfxcard_wait_serial、dfb_gfxcard_flush_read_cache，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000416dc
 // 地址：0x416dc
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的分配路径（blk_mq_alloc_request），调用 blk_queue_enter、__blk_mq_alloc_request、blk_queue_exit。
+// 功能：对外分配 mq 请求接口：blk_queue_enter 获取队列活跃引用，设置当前 CPU 的 hctx/ctx 后调用 __blk_mq_alloc_request，失败时 blk_queue_exit 并返回 -ENOMEM。
 // 名称：blk_mq_alloc_request
 // 地址：0xc0521250
 // 组件：Linux

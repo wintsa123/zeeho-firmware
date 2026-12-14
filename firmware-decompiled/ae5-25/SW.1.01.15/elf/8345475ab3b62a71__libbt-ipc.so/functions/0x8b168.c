@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_available_write、WebRtc_available_read 的调用。
+// 功能：移动环形缓冲读指针：按可用读写量夹紧偏移并处理跨越边界时的回绕标志。
 // 名称：WebRtc_MoveReadPtr
 // 地址：0x8b168
 // 组件：libbt-ipc.so

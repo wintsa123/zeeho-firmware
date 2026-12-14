@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_asn1_get_len 的调用。
+// 功能：实现 mbedtls_x509_get_time：查询、读取或获取所需数据；调用 mbedtls_asn1_get_len、FUN_00025880、FUN_00038844，操作全局量 LAB_00025a54，按多分支选择处理路径，读写参数对象字段。
 // 名称：mbedtls_x509_get_time
 // 地址：0x25a20
 // 组件：libaiot.so

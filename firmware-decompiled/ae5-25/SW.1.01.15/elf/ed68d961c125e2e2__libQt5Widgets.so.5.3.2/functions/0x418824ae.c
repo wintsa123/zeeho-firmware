@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pointInsideRectAndMask、childAtRecursiveHelper 的调用。
+// 功能：实现 childAt_helper：处理相关业务逻辑；调用 QWidgetPrivate::childAt_helper、FUN_4188ac20、pointInsideRectAndMask、FUN_4188ac06、FUN_4188ac10，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：childAt_helper
 // 地址：0x418824ae
 // 组件：libQt5Widgets.so.5.3.2

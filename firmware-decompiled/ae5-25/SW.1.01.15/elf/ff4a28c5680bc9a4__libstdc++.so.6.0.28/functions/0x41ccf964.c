@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __throw_logic_error、_Rep::_S_create 的调用。
+// 功能：实现 _S_construct<wchar_t_const*>：处理相关业务逻辑；调用 std::wstring::_S_construct<wchar_t const*>、std::wstring::_S_construct<wchar_t_const*>、__throw_logic_error、_Rep::_S_create、wmemcpy，使用字符串 "basic_string::_S_construct null not valid"，根据条件分支处理。
 // 名称：_S_construct<wchar_t_const*>
 // 地址：0x41ccf964
 // 组件：libstdc++.so.6.0.28

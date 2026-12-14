@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、VectorSignedToFloat 的调用。
+// 功能：以无缩进紧凑格式打印 cJSON 节点，逻辑同 cJSON_Print 但去除换行与缩进。
 // 名称：cJSON_PrintUnformatted
 // 地址：0x43400
 // 组件：libbt-ipc.so

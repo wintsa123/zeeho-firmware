@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 this 偏移 0x80 处的操作。
+// 功能：实现 _M_cache_locale：处理相关业务逻辑；调用 std::wios::_M_cache_locale、has_facet<std::ctype<wchar_t>>、use_facet<std::ctype<wchar_t>>、std::ostreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>、std::istreambuf_iterator<wchar_t,std::char_traits<wchar_t>>>>，根据条件分支处理，读写参数…
 // 名称：_M_cache_locale
 // 地址：0x41ceb034
 // 组件：libstdc++.so.6.0.28

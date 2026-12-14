@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err、snprintf 的调用。
+// 功能：读取传感器类保存的校准参数串并输出到 sysfs；参数指针为空时报错并返回 -EINVAL。
 // 名称：sensors_calibrate_show
 // 地址：0xc061351c
 // 组件：Linux

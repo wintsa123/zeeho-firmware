@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod、_regmap_raw_write 的调用。
+// 功能：异步 raw 写接口：校验后调用 _regmap_raw_write 并允许异步完成。
 // 名称：regmap_raw_write_async
 // 地址：0xc058e000
 // 组件：Linux

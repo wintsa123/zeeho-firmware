@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_rwlock_wrlock、abort 的调用。
+// 功能：fork 检测锁失败路径：rwlock 操作失败时打印错误并调用 abort；入参 无显式参数，返回无返回值。
 // 名称：FUN_0053da5c
 // 地址：0x53da5c
 // 组件：libaws-cpp-sdk-core.so

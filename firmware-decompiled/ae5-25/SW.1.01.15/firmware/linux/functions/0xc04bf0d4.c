@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locks_wake_up_blocks、f_delown 的调用。
+// 功能：修改租约状态：type 大于 2 返回 -EINVAL；写 fl_type(+0x24)=type；F_UNLCK(0) 清 fl_flags 的 0x100 位并唤醒阻塞者返回 0；F_RDLCK(1) 唤醒阻塞者返回 0；F_WRLCK(2) 清 fl_flags 的 0x300 位并唤醒阻塞者，随后取 fl_file(+0x3c) 调 f_delown 取消属主、清 file+0x48、fasync_helper(0,file,0,&fl_fasync(+0x50)) 移除异步通知（若仍残留则 printk 警告并清零）、locks_unlink_lock_ctx 摘链；param_3 为空时 locks_free_lock 释放，否则插入 param_3 待释放链表
 // 名称：lease_modify
 // 地址：0xc04bf0d4
 // 组件：Linux

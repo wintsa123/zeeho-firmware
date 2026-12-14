@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：从字节游标读取数据填满字节缓冲区：调用 aws_byte_cursor_read 读取缓冲区的容量长度，成功后把已写长度设为容量，失败返回错误。
 // 名称：aws_byte_cursor_read_and_fill_buffer
 // 地址：0x55e6cc
 // 组件：libaws-cpp-sdk-core.so

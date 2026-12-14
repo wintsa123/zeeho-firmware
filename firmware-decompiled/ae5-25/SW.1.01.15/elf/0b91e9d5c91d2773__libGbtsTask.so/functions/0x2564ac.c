@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_uint16_r、timer_cancel 的调用。
+// 功能：实现 sdc_fn_dataread_ind：处理相关业务逻辑；调用 sdp_uint16_r、timer_cancel、CsrMblkDataCreate、CsrMblkDiscardHead、CsrMblkJoinChain，使用字符串 "test modify by caizhiyong,reset is_waiting_fo…"，并访问全局量 DAT_0047f314，按多分支选择处理路径。
 // 名称：sdc_fn_dataread_ind
 // 地址：0x2564ac
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_get_cpu_count_for_group 的调用。
+// 功能：分配并初始化事件循环组，按 CPU 组与配置启动对应线程
 // 名称：FUN_004584ec
 // 地址：0x4584ec
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 IRQ 描述符的活动线程计数，降到 0 时唤醒 wait_for_threads 等待队列
 // 名称：wake_threads_waitq
 // 地址：0xc043f724
 // 组件：Linux

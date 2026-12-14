@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：platformtheme::slot_optionAnimation_hide：选项隐藏动画结束槽，递增计数 this+0x2cc，调用 OPTIONobj_showInit(this, 原索引 this+0x2c4, false) 隐藏旧选项，再调用 changeOptionIndex。
 // 名称：slot_optionAnimation_hide
 // 地址：0xd4798
 // 组件：libdashclustoractivity.so

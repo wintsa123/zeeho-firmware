@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 insert_zspage 的调用。
+// 功能：将隔离的 zspage 放回合适的 fullness 组：按 inuse 对象数判断满载/部分/空闲，insert_zspage 插回链表并写回页的 class 字段
 // 名称：putback_zspage
 // 地址：0xc048d850
 // 组件：Linux

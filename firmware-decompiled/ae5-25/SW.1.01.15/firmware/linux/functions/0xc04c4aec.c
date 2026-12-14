@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_pid_task、HintPreloadData 的调用。
+// 功能：oom_adj_read：读 /proc/pid/oom_adj；读取任务 signal->oom_score_adj 后换算为旧接口的 oom_adj：值为 1000 时输出 15，否则输出 score*17/1000，格式化到缓冲区后 simple_read_from_buffer 返回给用户。
 // 名称：oom_adj_read
 // 地址：0xc04c4aec
 // 组件：Linux

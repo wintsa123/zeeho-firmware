@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kasprintf 的调用。
+// 功能：生成输入设备 /dev 节点名：用 kasprintf 按 "input/%s" 模板拼接设备名。
 // 名称：input_devnode
 // 地址：0xc05e4f28
 // 组件：Linux

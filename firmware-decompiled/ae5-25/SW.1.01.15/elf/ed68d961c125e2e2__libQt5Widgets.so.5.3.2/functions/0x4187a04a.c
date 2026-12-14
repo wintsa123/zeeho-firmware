@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_4187a02c、FUN_41879c2c。
+// 功能：实现 insertRow：设置、写入或发送数据；调用 QFormLayout::insertRow、FUN_4187a02c、FUN_41879c2c，根据条件分支处理，返回处理结果。
 // 名称：insertRow
 // 地址：0x4187a04a
 // 组件：libQt5Widgets.so.5.3.2

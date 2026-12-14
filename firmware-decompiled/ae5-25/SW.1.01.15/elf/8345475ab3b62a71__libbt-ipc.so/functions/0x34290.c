@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_fifo_instance、little_endian_read_16 的调用。
+// 功能：SCO 上行 PCM 推入 FIFO 8：8kHz 时对输入帧做 CVSD PLC 解码后写入，16kHz 的 0x3f 帧写入 0 字节占位。
 // 名称：aud_sco_push_pcm_data
 // 地址：0x34290
 // 组件：libbt-ipc.so

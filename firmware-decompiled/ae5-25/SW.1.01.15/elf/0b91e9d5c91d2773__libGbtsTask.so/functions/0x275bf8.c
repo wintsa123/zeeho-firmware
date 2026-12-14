@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、L2CAUTO_HandleL2ca 的调用。
+// 功能：实现 L2CA_GetInfoCfm：查询、读取或获取所需数据；调用 CsrPmemAlloc、memset、L2CAUTO_HandleL2ca、L2CA_PutMessage、L2CA_FreePrimitive，根据条件分支处理，读写参数对象字段。
 // 名称：L2CA_GetInfoCfm
 // 地址：0x275bf8
 // 组件：libGbtsTask.so

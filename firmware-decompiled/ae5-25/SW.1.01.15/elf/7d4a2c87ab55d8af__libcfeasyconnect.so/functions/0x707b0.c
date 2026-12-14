@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：制动助力异常(Boosting)警告灯：param_1==1 调用虚表 +0x304，否则调用 +0x308。
 // 名称：slots_lamp_boosting
 // 地址：0x707b0
 // 组件：libcfeasyconnect.so

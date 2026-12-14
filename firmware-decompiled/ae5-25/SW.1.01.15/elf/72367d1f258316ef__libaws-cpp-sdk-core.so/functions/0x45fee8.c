@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_mem_calloc 的调用。
+// 功能：按选项和时钟创建默认 epoll 事件循环并启动其线程
 // 名称：aws_event_loop_new_default_with_options
 // 地址：0x45fee8
 // 组件：libaws-cpp-sdk-core.so

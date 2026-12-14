@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_set_hwreg、rtw_get_stainfo 的调用。
+// 功能：实现 sreset_restore_security_station：处理相关业务逻辑；调用 rtw_hal_set_hwreg、rtw_get_stainfo、rtw_setstakey_cmd、rtw_set_key，根据条件分支处理，读写参数对象字段。
 // 名称：sreset_restore_security_station
 // 地址：0x607a0
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_004c3134 是否为空。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000212fc、FUN_0002a528、FUN_0001ddd8、IsPowerOfTwo、FUN_0002a4d0，使用字符串 "/tmp/dgboter/bbs/rhev-vm7--rhe6x86_64/buildbo…"，并访问全局量 DAT_000c0a70，根据条件分支处理。
 // 名称：FUN_00025740
 // 地址：0x25740
 // 组件：libubsan.so.1.0.0

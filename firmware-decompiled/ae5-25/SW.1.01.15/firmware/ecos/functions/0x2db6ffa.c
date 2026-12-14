@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 uVar3 与掩码 0xfffffffb 按位与的结果是否为零。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db240e、FUN_ram_02d1adfc、FUN_ram_02db21dc、FUN_ram_02e6869e、FUN_ram_02e170e4，使用字符串 "[PE_FILE_SetSubTOSD_CodePage], SubNum = %d "，并访问全局量 LAB_ram_02db7076，根据条件分支处理。
 // 名称：FUN_ram_02db6ffa
 // 地址：0x2db6ffa
 // 组件：eCos

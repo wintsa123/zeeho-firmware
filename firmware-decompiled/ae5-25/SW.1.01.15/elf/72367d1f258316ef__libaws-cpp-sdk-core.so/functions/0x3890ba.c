@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Clear、SetError 的调用。
+// 功能：清空文档并打开指定文件，调用 FILE* 重载解析内容；打开失败时记录 filename=%s 错误并返回错误码。
 // 名称：LoadFile
 // 地址：0x3890ba
 // 组件：libaws-cpp-sdk-core.so

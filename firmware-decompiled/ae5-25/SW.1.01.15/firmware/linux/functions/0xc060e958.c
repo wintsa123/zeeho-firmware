@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：打开 binder 设备：分配 binder_proc，持有当前进程的 files 引用、记录进程 pid/任务指针，初始化互斥锁、等待队列和链表，并加入全局 proc 链表及创建 debugfs 文件。
 // 名称：binder_open
 // 地址：0xc060e958
 // 组件：Linux

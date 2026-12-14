@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_a<Aws::S3::Model::Event*,Aws::S3::Model::Event*,std::allocator<Aws::S3::Model::Event>>：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::Event> >、std::allocator<Aws::S3::Model::Event>>、__niter_base<Aws::S3::Model::Event*>、__relocate_a_1<Aws::S3::Mode…
 // 名称：__relocate_a<Aws::S3::Model::Event*,Aws::S3::Model::Event*,std::allocator<Aws::S3::Model::Event>>
 // 地址：0x2f7d20
 // 组件：libaws-cpp-sdk-s3.so

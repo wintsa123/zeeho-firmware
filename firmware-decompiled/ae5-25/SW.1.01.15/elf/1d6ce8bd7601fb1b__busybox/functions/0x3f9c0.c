@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 DAT_000d9228 的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000911d4、FUN_0009777e、FUN_0001ada0、FUN_000851ec、FUN_0008a950，使用字符串 "Setting up swapspace version 1, size = %llu b…"，并访问全局量 DAT_000a750b，读写参数对象字段。
 // 名称：FUN_0003f9c0
 // 地址：0x3f9c0
 // 组件：busybox

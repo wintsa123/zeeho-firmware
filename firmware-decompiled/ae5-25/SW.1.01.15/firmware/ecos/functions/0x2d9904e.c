@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 uVar7 偏移 0x2d3fc 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d84f4e、FUN_ram_02d98e04、FUN_ram_02da3130、FUN_ram_02d9b9da、FUN_ram_02d9ba10，操作全局量 LAB_ram_02d99298、LAB_ram_02d9963c，根据条件分支处理，包含循环遍历。
 // 名称：FUN_ram_02d9904e
 // 地址：0x2d9904e
 // 组件：eCos

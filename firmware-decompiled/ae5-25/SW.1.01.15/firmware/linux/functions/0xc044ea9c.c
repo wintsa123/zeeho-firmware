@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tick_periodic_constprop_0、CARRY4 的调用。
+// 功能：处理周期 tick 事件：调用 tick_periodic 后若设备处于单次模式，则按 tick 周期继续编程下一次事件，并在 timekeeping 不可靠时重试。
 // 名称：tick_handle_periodic
 // 地址：0xc044ea9c
 // 组件：Linux

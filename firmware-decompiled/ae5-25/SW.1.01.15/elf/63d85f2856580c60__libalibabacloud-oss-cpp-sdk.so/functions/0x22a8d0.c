@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 std::__cxx11::string::c_str、__isoc99_sscanf、timegm，使用字符串 "%4d-%2d-%2dT%2d:%2d:%2d.%dZ"，根据条件分支处理，返回处理结果。
 // 名称：FUN_0022a8d0
 // 地址：0x22a8d0
 // 组件：libalibabacloud-oss-cpp-sdk.so

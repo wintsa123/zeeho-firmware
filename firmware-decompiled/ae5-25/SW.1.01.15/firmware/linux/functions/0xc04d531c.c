@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、squashfs_read_metadata 的调用。
+// 功能：列出 SquashFS inode 的 xattr 名称：读 xattr 头后遍历各条目，将名称逐个拷贝到用户缓冲并控制剩余长度。
 // 名称：squashfs_listxattr
 // 地址：0xc04d531c
 // 组件：Linux

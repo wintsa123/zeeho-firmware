@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 iVar1 分派处理分支。
+// 功能：实现 mbedtls_ssl_get_version：查询、读取或获取所需数据；调用 unknown，使用字符串 "SSLv3.0"，按多分支选择处理路径，读写参数对象字段。
 // 名称：mbedtls_ssl_get_version
 // 地址：0x273e8
 // 组件：libaiot.so

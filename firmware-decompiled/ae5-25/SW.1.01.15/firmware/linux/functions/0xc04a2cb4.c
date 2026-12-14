@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：ihold：直接对 inode 引用计数原子加一并检查是否在释放中（WARN），用于已知 inode 仍有效的路径。
 // 名称：ihold
 // 地址：0xc04a2cb4
 // 组件：Linux

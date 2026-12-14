@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对单个 unsigned char 指针位置执行 std::_Destroy 清理（平凡析构类型无实际操作）。
 // 名称：_Destroy<unsigned_char*>
 // 地址：0x3639b6
 // 组件：libaws-cpp-sdk-core.so

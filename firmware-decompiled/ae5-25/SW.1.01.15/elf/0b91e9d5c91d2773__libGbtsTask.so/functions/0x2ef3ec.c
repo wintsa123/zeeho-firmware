@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sbc_get_codesize、sbc_get_frame_length 的调用。
+// 功能：实现 sbc_encode：转换、编码或序列化数据；调用 sbc_get_codesize、sbc_get_frame_length、memset、sbc_init_primitives、__stack_chk_fail，操作全局量 LAB_002ef5d2、LAB_002ef5f4，根据条件分支处理，包含循环遍历。
 // 名称：sbc_encode
 // 地址：0x2ef3ec
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_buffer_flush_work、tty_hung_up_p 的调用。
+// 功能：n_tty 线路规程的 poll：把等待队列加入 poll_table，并根据 read_cnt、canon 模式、packet 模式、hung up 等状态返回 EPOLL 事件掩码
 // 名称：n_tty_poll
 // 地址：0xc0554678
 // 组件：Linux

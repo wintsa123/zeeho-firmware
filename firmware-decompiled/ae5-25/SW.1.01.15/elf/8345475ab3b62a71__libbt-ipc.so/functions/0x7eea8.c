@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAec_ResampleLinear、WebRtcAec_system_delay 的调用。
+// 功能：缓存远端参考音频：校验输入后按采样率线性重采样并写入环形缓冲，再按 0x40 点分块送入远端谱处理。
 // 名称：WebRtcAec_BufferFarend
 // 地址：0x7eea8
 // 组件：libbt-ipc.so

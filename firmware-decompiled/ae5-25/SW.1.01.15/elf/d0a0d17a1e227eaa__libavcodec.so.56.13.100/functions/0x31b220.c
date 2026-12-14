@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memmove、av_log 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0031b198、memmove、av_log、FUN_0031a8fc，使用字符串 "No reference frames "，并访问全局量 LAB_0031b276，根据条件分支处理。
 // 名称：FUN_0031b220
 // 地址：0x31b220
 // 组件：libavcodec.so.56.13.100

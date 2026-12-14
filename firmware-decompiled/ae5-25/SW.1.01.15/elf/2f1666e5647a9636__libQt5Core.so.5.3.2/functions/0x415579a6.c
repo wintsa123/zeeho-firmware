@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDateTime::QDateTime、QDateTime::fromTime_t 的调用。
+// 功能：实现 lastModified：处理相关业务逻辑；调用 QFileInfo::lastModified、FUN_41557874、QDateTime::QDateTime、FUN_41577040、QDateTime::fromTime_t，根据条件分支处理，返回处理结果。
 // 名称：lastModified
 // 地址：0x415579a6
 // 组件：libQt5Core.so.5.3.2

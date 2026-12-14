@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：导出 CPU cache 类型编号：满足条件时以十进制输出 cache type 字段值，否则返回 -EINVAL。
 // 名称：type_show
 // 地址：0xc0588b30
 // 组件：Linux

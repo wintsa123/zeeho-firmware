@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xattr_resolve_name 的调用。
+// 功能：调用 xattr 的删除处理函数：解析名称得到 handler，handler->set 为空返回 -EOPNOTSUPP，否则以 value=NULL、size=0、flags=XATTR_REMOVE(2) 调用其 set 回调
 // 名称：__vfs_removexattr
 // 地址：0xc04a8d08
 // 组件：Linux

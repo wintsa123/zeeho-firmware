@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、QMessageLogger::debug 的调用。
+// 功能：ECVideoPlayer::stop：加锁后在已启动时打印日志、调用 SPVideoUiRender::destroy 销毁渲染器并清零句柄与启动标志。
 // 名称：stop
 // 地址：0x26e04
 // 组件：libeasyconnectmodule.so

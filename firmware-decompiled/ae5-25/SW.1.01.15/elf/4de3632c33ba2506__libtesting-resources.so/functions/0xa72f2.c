@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：复制赋值过滤器对象：复制正向 vector 与负向 unordered_set。
 // 名称：FUN_000a72f2
 // 地址：0xa72f2
 // 组件：libtesting-resources.so

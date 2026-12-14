@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strncpy、nla_put 的调用。
+// 功能：填充 ablkcipher 类型（"ablkcipher"）的 netlink 报告，包含 blocksize、min/max keysize、ivsize 及驱动名，缺省驱动名用 "<default>"。
 // 名称：crypto_ablkcipher_report
 // 地址：0xc05073b4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：实现 cfg80211_get_station：查询、读取或获取所需数据；调用 software_udf，根据条件分支处理，读写参数对象字段。
 // 名称：cfg80211_get_station
 // 地址：0x12d44
 // 组件：cfg80211.ko

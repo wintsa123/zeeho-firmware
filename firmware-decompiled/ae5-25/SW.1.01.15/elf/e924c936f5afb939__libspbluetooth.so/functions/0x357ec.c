@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoCheckApiTime::AutoCheckApiTime、__android_log_print 的调用。
+// 功能：实现 BTRfcommMgr_getLocalProtocolVersion：查询、读取或获取所需数据；调用 spbt::SPBlueToothImpl::BTRfcommMgr_getLocalProtocolVersion、AutoCheckApiTime::AutoCheckApiTime、__android_log_print、AutoCheckApiTime::~AutoCheckApiTime，使用字符串 "BTRfcommMgr_getLocalProtocolVersion"，根据条件分支处理…
 // 名称：BTRfcommMgr_getLocalProtocolVersion
 // 地址：0x357ec
 // 组件：libspbluetooth.so

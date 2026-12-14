@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __page_mapcount、__page_check_address 的调用。
+// 功能：在单个 VMA 中尝试解除页映射：检查 VMA/PTE 权限与迁移条件，处理 anon/file/swap/prot_numa/UNLOCK 分支，清除 PTE、更新 rss/mapcount、刷新 TLB，返回 SWAP_SUCCESS/FAILED/PAGED 结果。
 // 名称：try_to_unmap_one
 // 地址：0xc0481c38
 // 组件：Linux

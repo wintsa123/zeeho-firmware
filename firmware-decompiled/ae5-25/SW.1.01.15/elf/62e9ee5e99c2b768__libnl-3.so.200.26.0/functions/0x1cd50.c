@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_complete_msg、nlmsg_hdr 的调用。
+// 功能：实现 nl_send_auto：设置、写入或发送数据；调用 nl_complete_msg、nlmsg_hdr、nl_send_iovec，根据条件分支处理，读写参数对象字段。
 // 名称：nl_send_auto
 // 地址：0x1cd50
 // 组件：libnl-3.so.200.26.0

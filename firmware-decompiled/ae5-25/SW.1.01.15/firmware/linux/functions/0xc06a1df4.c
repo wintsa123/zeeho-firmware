@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 addrconf_leave_solict_part_0 的调用。
+// 功能：离开指定 IPv6 地址对应的 solicited-node 组播组。
 // 名称：addrconf_leave_solict
 // 地址：0xc06a1df4
 // 组件：Linux

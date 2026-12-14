@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、vmalloc 的调用。
+// 功能：按大小分配 IPC 对象内存：小对象用 kmalloc，大对象（超过页大小）改用 vmalloc。
 // 名称：ipc_alloc
 // 地址：0xc04fb2ec
 // 组件：Linux

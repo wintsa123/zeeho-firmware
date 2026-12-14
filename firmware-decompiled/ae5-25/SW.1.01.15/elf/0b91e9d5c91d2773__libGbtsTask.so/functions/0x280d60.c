@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_create_ctrl_frame、L2CA_DataWriteReqEx 的调用。
+// 功能：实现 rfc_af_disconnect_xover：清理、释放相关资源或注销对象；调用 rfc_create_ctrl_frame、L2CA_DataWriteReqEx、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_af_disconnect_xover
 // 地址：0x280d60
 // 组件：libGbtsTask.so

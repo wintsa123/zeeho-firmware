@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、SBORROW4 的调用。
+// 功能：安全相加两个 ktime_t，溢出时返回 KTIME_MAX 上限
 // 名称：ktime_add_safe
 // 地址：0xc0444a08
 // 组件：Linux

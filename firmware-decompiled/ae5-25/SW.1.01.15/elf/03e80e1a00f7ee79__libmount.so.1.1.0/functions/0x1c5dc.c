@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vfprintf、fputc 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 vfprintf、fputc。
 // 名称：FUN_0001c5dc
 // 地址：0x1c5dc
 // 组件：libmount.so.1.1.0

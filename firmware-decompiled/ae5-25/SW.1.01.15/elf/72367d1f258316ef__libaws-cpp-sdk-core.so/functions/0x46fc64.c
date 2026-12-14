@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：擦除 aws_array_list 的有效元素，保留已分配容量并将头部字段清零
 // 名称：FUN_0046fc64
 // 地址：0x46fc64
 // 组件：libaws-cpp-sdk-core.so

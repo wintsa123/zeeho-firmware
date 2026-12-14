@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 MQRspec_getECCLength、QRinput_new2 的调用。
+// 功能：QRinput_newMQR：校验 Micro QR 版本 1..4 且对应纠错等级有效后创建 QRinput 结构并置 Micro 标志(+0x10=1)，否则 errno=22。
 // 名称：QRinput_newMQR
 // 地址：0x17a9ce
 // 组件：libdashclustoractivity.so

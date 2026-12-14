@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_clear_kfree_to_rf_8822b、phydm_clear_kfree_to_rf_8821c 的调用。
+// 功能：实现 phydm_clear_kfree_to_rf：清理、释放相关资源或注销对象；调用 phydm_clear_kfree_to_rf_8822b、phydm_clear_kfree_to_rf_8821c，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_clear_kfree_to_rf
 // 地址：0xfc2d2
 // 组件：8733bs.ko

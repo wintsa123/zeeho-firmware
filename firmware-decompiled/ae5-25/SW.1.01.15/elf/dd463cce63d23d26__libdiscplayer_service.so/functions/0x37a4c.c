@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。
+// 功能：实现 establishCallback：处理相关业务逻辑；调用 spdiscplayer::DiscPlayer::establishCallback、android::RefBase::incStrong、android::RefBase::decStrong，操作全局量 DAT_00052518、DAT_0005251c，根据条件分支处理，返回处理结果。
 // 名称：establishCallback
 // 地址：0x37a4c
 // 组件：libdiscplayer_service.so

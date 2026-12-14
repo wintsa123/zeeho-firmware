@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：PasswordUL::ReadErrorTimes：读取 persist.settings.pswd.errortimes；值为 fail 时打印日志、调用 WriteErrorTimes(this,0) 并返回 0，否则 QString::toInt 返回值。
 // 名称：ReadErrorTimes
 // 地址：0xdd310
 // 组件：libdashclustoractivity.so

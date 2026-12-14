@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 10 · 未确认 1 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 10 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/engines-1.1/capi.so`、`filesystems/spsdk/lib/engines-1.1/padlock.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · bind\_engine。以下功能依据静态注释推断。
+共享库 · v\_check、bind\_engine。以下功能依据静态注释推断。
 
+- [0x103e8](functions/0x103e8.c) 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x30000，返回处理结果。
 - [0x103e4](functions/0x103e4.c) 直接返回常量 0。
 - [0x10340](functions/0x10340.c) 直接返回，伪代码中未见其他操作。
-- [0x1036c](functions/0x1036c.c) 直接返回，伪代码中未见其他操作。
 
 ## 调用线索
 

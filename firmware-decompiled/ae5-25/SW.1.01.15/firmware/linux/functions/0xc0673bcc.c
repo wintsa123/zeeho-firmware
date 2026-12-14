@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udp4_lib_lookup 的调用。
+// 功能：根据 skb 查找接收 UDP 套接字：从 IP 头提取源/目的地址与端口，使用输入设备或套接字绑定设备，调用 __udp4_lib_lookup 匹配目标套接字。
 // 名称：udp4_lib_lookup_skb
 // 地址：0xc0673bcc
 // 组件：Linux

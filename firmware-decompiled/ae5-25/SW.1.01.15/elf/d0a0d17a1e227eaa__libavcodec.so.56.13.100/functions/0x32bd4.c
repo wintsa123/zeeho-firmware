@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、cos 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat、cos、lrint，操作全局量 DAT_005bd7d0，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00032bd4
 // 地址：0x32bd4
 // 组件：libavcodec.so.56.13.100

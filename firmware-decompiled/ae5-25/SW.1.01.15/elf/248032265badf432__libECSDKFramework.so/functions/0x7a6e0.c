@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_logic_error、std::__cxx11::string::_M_create 的调用。
+// 功能：Json::BuiltStyledStreamWriter::pushValue：当流缓冲可用时把字符串写入 ostream，否则追加到待输出 string vector（必要时 _M_realloc_insert）。
 // 名称：pushValue
 // 地址：0x7a6e0
 // 组件：libECSDKFramework.so

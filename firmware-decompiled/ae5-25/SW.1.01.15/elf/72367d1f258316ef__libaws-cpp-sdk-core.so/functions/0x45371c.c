@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_thread_is_callers_thread 的调用。
+// 功能：在通道线程直接执行任务，否则按时间调度为立即或延后执行的通道任务
 // 名称：FUN_0045371c
 // 地址：0x45371c
 // 组件：libaws-cpp-sdk-core.so

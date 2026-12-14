@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_free 的调用。
+// 功能：实现 fusion_shm_pool_destroy：清理、释放相关资源或注销对象；调用 direct_free，返回处理结果。
 // 名称：fusion_shm_pool_destroy
 // 地址：0x16cc0
 // 组件：libfusion-1.6.so.0.3.0

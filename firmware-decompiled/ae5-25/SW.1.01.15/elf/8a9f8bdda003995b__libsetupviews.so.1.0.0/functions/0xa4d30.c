@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、QVariant::QVariant 的调用。
+// 功能：SetupWifiPage 信号分发器：信号 0 取 QString+QVariant 参数调用 setupFunc(QString,QVariant)；并处理元方法指针清理。
 // 名称：FUN_000a4d30
 // 地址：0xa4d30
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_err 的调用。
+// 功能：按连接速度为函数端点选择描述符副本并配置 usb_ep：拷贝描述符、设置 maxpacket 与 burst 等，ep0 不允许 maxburst 非零。
 // 名称：config_ep_by_speed
 // 地址：0xc05ced24
 // 组件：Linux

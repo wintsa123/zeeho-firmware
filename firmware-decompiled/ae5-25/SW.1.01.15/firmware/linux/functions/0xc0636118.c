@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 if_nlmsg_size、__alloc_skb 的调用。
+// 功能：为接口变更通知构造 skb：按 if_nlmsg_size 分配 skb，调用 rtnl_fill_ifinfo 填充消息，出错时释放并返回 NULL/错误码。
 // 名称：rtmsg_ifinfo_build_skb
 // 地址：0xc0636118
 // 组件：Linux

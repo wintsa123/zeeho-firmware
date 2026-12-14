@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 locale::id::_M_id、__throw_bad_cast 的调用。
+// 功能：实现 use_facet<std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>>：处理相关业务逻辑；调用 std::istreambuf_iterator<char, std::char_traits<char> > > >、std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>>、locale::id::_M_id、__thro…
 // 名称：use_facet<std::num_get<char,std::istreambuf_iterator<char,std::char_traits<char>>>>
 // 地址：0x23f7e8
 // 组件：libECSDK.so

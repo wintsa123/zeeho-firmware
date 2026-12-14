@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、ClientMetaData::ClientMetaData 的调用。
+// 功能：实现 create：初始化、分配或创建对象并建立所需关联；调用 playback::SPMetaData::create、LogPrint、name、type、operator_new，使用字符串 "<3>[-lplayback][%s %s %s %d] ERR:"，根据条件分支处理，返回处理结果。
 // 名称：create
 // 地址：0x15398
 // 组件：libplayback.so

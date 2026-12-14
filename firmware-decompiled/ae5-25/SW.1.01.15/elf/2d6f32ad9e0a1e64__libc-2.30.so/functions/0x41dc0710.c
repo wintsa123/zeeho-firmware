@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mempcpy、_IO_default_xsputn 的调用。
+// 功能：实现 _IO_file_xsputn：处理相关业务逻辑；调用 mempcpy、FUN_41dbf290、FUN_41e2f064、FUN_41dbf988、_IO_default_xsputn，操作全局量 LAB_41dc0792、LAB_41dc0796，根据条件分支处理，包含循环遍历。
 // 名称：_IO_file_xsputn
 // 地址：0x41dc0710
 // 组件：libc-2.30.so

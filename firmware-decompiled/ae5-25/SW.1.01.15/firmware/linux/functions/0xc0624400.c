@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：设备跨网络命名空间迁移的前置校验：检查 rtnl 锁，若设备特性含 0x2000（NETIF_F_NETNS_LOCAL）或注册状态不为 1 则返回 -EINVAL，否则返回 0。
 // 名称：dev_change_net_namespace
 // 地址：0xc0624400
 // 组件：Linux

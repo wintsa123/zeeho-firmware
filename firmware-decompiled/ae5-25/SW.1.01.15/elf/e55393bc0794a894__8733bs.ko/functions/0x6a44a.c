@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_get_by_name、printk 的调用。
+// 功能：实现 netdev_br_init：初始化、分配或创建对象并建立所需关联；调用 dev_get_by_name、printk、s、disableIRQinterrupts，使用字符串 "%s%sRTW: %s(%s) can\'t get bridge dev by name…"，根据条件分支处理，读写参数对象字段。
 // 名称：netdev_br_init
 // 地址：0x6a44a
 // 组件：8733bs.ko

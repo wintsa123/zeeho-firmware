@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：设备组播映射恢复：调用ip_mc_filter_add将接口上所有组播组重新加入硬件过滤表。
 // 名称：ip_mc_remap
 // 地址：0xc067c0fc
 // 组件：Linux

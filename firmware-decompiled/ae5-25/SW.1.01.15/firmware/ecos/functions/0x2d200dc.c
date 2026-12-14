@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d1ff68、FUN_ram_02d2c606。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1ff68、FUN_ram_02d2c606、FUN_ram_02d2c612、FUN_ram_02d2b4b2、FUN_ram_02e44b32，使用字符串 "[drv_vin][%s:%d] ERROR Set VPP RCS fail(%d). "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d200dc
 // 地址：0x2d200dc
 // 组件：eCos

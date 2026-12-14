@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sock_i_uid 的调用。
+// 功能：检查端口是否已被占用（二级哈希版本）：遍历地址桶链表，比较端口、地址、设备与 reuseport 标志，跳过同 UID 的 reuseport 候选，发现冲突时返回 1。
 // 名称：udp_lib_lport_inuse2.constprop.0
 // 地址：0xc0673c10
 // 组件：Linux

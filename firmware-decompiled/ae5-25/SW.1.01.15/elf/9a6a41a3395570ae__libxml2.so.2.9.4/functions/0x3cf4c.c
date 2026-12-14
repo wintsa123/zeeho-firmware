@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。
+// 功能：实现 xmlParseComment：解析输入并执行相应处理流程；调用 xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、FUN_00037b98、FUN_00037af0，使用字符串 "Comment too big found"，并访问全局量 LAB_0003d006，根据条件分支处理。
 // 名称：xmlParseComment
 // 地址：0x3cf4c
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：创建 radix_tree_node slab 缓存，为页缓存索引等基数树节点分配提供内存池。
 // 名称：radix_tree_init
 // 地址：0xc07e9924
 // 组件：Linux

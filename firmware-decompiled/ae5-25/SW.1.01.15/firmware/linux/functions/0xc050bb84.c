@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_check_attr_type、crypto_attr_alg2 的调用。
+// 功能：分配 CBC 模板实例：校验属性类型与底层 cipher 算法名，要求 cipher blocksize 为 2 的幂，分配名为 cbc 的实例并初始化 spawn/保存块大小与 ivsize。
 // 名称：crypto_cbc_alloc
 // 地址：0xc050bb84
 // 组件：Linux

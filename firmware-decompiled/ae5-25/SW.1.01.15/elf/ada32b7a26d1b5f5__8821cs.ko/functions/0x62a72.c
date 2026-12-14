@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_efuse_bt_access 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 printk、FUN_0006168c、rtw_efuse_bt_access、s、Efuse_CalculateWordCnts，使用字符串 "%s%sRTW: %s: start from bank=%d addr=0x%X "，并访问全局量 LAB_00062b4e，根据条件分支处理。
 // 名称：FUN_00062a72
 // 地址：0x62a72
 // 组件：8821cs.ko

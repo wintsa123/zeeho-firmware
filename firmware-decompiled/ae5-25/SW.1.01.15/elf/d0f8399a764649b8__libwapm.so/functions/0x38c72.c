@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail、WebRtcAec_InitAec 的调用。
+// 功能：实现 InitializeHandle：中止执行流程或报告断言失败；调用 webrtc::EchoCancellationImpl::InitializeHandle、__assert_fail、WebRtcAec_InitAec、WebRtcAec_InitResampler、WebRtc_InitBuffer，使用字符串 "handle != NULL"，根据条件分支处理，读写参数对象字段。
 // 名称：InitializeHandle
 // 地址：0x38c72
 // 组件：libwapm.so

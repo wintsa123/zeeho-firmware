@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、CARRY4 的调用。
+// 功能：部分失效页的区间：断言页 locked 且带私有缓冲；若页有 buffer_head 链，遍历每个 buffer，根据 buffer 覆盖区间与 [offset,offset+length) 的交集，对完全落入失效范围的 buffer 加锁、清除缓冲脏位、清空私有字段并清除相关状态位(掩码 0xffffed97)，然后 unlock_buffer；若 offset 为 0 则调用 try_to_release_page(page,0) 尝试释放整页缓冲。
 // 名称：block_invalidatepage
 // 地址：0xc04af7dc
 // 组件：Linux

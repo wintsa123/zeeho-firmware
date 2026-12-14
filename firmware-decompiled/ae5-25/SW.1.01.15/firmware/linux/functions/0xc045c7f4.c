@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：cpuset 的 u64 文件写回调：加 cpuset_mutex，校验 css 在线后按文件类型（+0x40）调用 update_flag 更新 cpu_exclusive、mem_exclusive、sched_load_balance 等标志。
 // 名称：cpuset_write_u64
 // 地址：0xc045c7f4
 // 组件：Linux

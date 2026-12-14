@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 gcoOS_SetDebugZone：输出日志或调试信息；操作全局量 DAT_00055694。
 // 名称：gcoOS_SetDebugZone
 // 地址：0x35190
 // 组件：libGAL.so

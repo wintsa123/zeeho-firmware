@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 omp_capture_affinity、fwrite 的调用。
+// 功能：实现 omp_display_affinity：处理相关业务逻辑；调用 omp_capture_affinity、fwrite、FUN_00019d80、free，根据条件分支处理。
 // 名称：omp_display_affinity
 // 地址：0x2ebf0
 // 组件：libgomp.so.1.0.0

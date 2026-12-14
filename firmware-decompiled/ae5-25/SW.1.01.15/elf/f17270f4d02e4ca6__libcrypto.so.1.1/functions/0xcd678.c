@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_CTX_new、EC_GROUP_get_asn1_flag 的调用。
+// 功能：实现 ECPKParameters_print：输出日志或调试信息；调用 BN_CTX_new、EC_GROUP_get_asn1_flag、EC_GROUP_method_of、EC_METHOD_get_field_type、BN_new，使用字符串 "Field Type: %s "，并访问全局量 LAB_000cd6ce，根据条件分支处理。
 // 名称：ECPKParameters_print
 // 地址：0xcd678
 // 组件：libcrypto.so.1.1

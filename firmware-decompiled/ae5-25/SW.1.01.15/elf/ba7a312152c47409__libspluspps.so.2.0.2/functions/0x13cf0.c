@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、vector 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<int,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps:…：处理相关业务逻辑；调用 std::allocator<splus_pps::SubscriptionItem> > > >、std::allocator<splus_pps::SubscriptionItem>>>>、operator_new、std::_Rb_tree_decrement、vector，操作…
 // 名称：_M_emplace_unique<std::pair<int,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>
 // 地址：0x13cf0
 // 组件：libspluspps.so.2.0.2

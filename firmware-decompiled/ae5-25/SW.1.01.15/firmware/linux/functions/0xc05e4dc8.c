@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的停止路径（input_seq_stop），调用 mutex_unlock。
+// 功能：proc 输入设备序列遍历停止：释放序列遍历期间持有的 input_mutex。
 // 名称：input_seq_stop
 // 地址：0xc05e4dc8
 // 组件：Linux

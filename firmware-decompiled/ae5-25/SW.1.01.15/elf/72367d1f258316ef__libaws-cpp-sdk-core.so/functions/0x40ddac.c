@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_string_new_from_buf、aws_string_destroy 的调用。
+// 功能：对 array_list 中的每个查询参数键/值调用转换器，生成字符串并重建为签名用的键值对列表。
 // 名称：FUN_0040ddac
 // 地址：0x40ddac
 // 组件：libaws-cpp-sdk-core.so

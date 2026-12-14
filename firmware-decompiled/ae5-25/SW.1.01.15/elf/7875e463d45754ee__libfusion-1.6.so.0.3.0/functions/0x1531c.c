@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、在给定长度内比较字符串的操作。
+// 功能：实现 fusion_object_has_access：检查条件或比较数据并返回判断结果；调用 strlen、strncmp、strcmp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fusion_object_has_access
 // 地址：0x1531c
 // 组件：libfusion-1.6.so.0.3.0

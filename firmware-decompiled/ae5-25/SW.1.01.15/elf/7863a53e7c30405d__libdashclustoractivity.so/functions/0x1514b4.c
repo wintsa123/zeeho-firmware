@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::beginInsertRows、size 的调用。
+// 功能：在指定行插入设备列表项：beginInsertRows 后按引用计数选择 QListData::insert 或 detach_helper_grow 写入，endInsertRows。
 // 名称：InsertRow
 // 地址：0x1514b4
 // 组件：libdashclustoractivity.so

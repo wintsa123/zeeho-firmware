@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_opt_free、av_freep 的调用。
+// 功能：实现 avfilter_free：清理、释放相关资源或注销对象；调用 FUN_0003a0d0、FUN_000389c4、av_opt_free、av_freep、FUN_00038784，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：avfilter_free
 // 地址：0x3958c
 // 组件：libavfilter.so.5.2.103

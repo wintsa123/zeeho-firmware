@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、QJsonDocument 的调用。
+// 功能：实现 fromBinaryData：处理相关业务逻辑；调用 QJsonDocument::fromBinaryData、malloc、memcpy、operator_new、FUN_4158f3d0，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fromBinaryData
 // 地址：0x4158f806
 // 组件：libQt5Core.so.5.3.2

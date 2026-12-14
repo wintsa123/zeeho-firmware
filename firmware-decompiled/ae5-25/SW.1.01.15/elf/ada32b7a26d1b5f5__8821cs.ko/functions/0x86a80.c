@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、seq_printf 的调用。
+// 功能：实现 proc_get_sta_tp_dump：输出日志或调试信息；调用 printk、seq_printf，使用字符串 "enable"，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_sta_tp_dump
 // 地址：0x86a80
 // 组件：8821cs.ko

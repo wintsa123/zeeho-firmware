@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_easy_setopt、ConvertHttpVersion 的调用。
+// 功能：给 curl 句柄设置默认选项：禁止信号、超时、连接超时、SSL 校验、HTTP 版本、跟随重定向和最大连接数等
 // 名称：SetDefaultOptionsOnHandle
 // 地址：0x3273b0
 // 组件：libaws-cpp-sdk-core.so

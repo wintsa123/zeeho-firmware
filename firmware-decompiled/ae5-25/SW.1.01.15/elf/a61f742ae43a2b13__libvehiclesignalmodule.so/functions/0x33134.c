@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、ExclusiveAccess 的调用。
+// 功能：AWS 传输进度回调：从 TransferHandle 读取已传输字节（+0x80）与总字节（+0x90），打印 "progressCallback userData ..." 后以这两个值调用 logctrl::sendProgress。
 // 名称：FUN_00033134
 // 地址：0x33134
 // 组件：libvehiclesignalmodule.so

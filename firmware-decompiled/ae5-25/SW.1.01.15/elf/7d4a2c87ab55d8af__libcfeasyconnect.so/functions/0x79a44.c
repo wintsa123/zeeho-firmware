@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IpcModule::get_ipc_setItem4、QMessageLogger::debug 的调用。
+// 功能：物理按键点击分发：读取按键映射项，按按键码调用确认/上/下/返回/自定义/Logo/模式加减处理，并按需播放按键音效。
 // 名称：do_button_click
 // 地址：0x79a44
 // 组件：libcfeasyconnect.so

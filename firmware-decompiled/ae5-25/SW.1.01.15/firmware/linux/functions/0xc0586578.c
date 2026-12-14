@@ -1,4 +1,4 @@
-// 功能：功能未能确认；平台设备的归还路径（platform_device_put），调用 put_device。
+// 功能：递减平台设备引用计数，为空指针时直接返回。
 // 名称：platform_device_put
 // 地址：0xc0586578
 // 组件：Linux

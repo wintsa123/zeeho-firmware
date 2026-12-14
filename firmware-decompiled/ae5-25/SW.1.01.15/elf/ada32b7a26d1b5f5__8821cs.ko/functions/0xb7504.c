@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、printk 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 dbg_rtw_zmalloc、printk、id、rtw_sctx_init，使用字符串 "init_halmac_event_with_waittime"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000b7504
 // 地址：0xb7504
 // 组件：8821cs.ko

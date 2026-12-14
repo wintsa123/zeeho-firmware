@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：调用 std::call_once 执行 TelemetryProvider 的初始化回调（+0x14），保证只运行一次。
 // 名称：RunInit
 // 地址：0x3a3a62
 // 组件：libaws-cpp-sdk-core.so

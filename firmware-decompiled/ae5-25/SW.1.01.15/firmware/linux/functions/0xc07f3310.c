@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proto_register、register_pernet_subsys 的调用。
+// 功能：初始化 PF_KEY SADB 接口：注册 pfkey 协议、pernet 子系统、socket 处理，并登记 xfrm 内核管理接口，失败时逐级回滚。
 // 名称：ipsec_pfkey_init
 // 地址：0xc07f3310
 // 组件：Linux

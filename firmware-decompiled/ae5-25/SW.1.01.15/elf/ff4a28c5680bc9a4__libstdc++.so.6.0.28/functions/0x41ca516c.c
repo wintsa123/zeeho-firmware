@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、_M_get_mutex 的调用。
+// 功能：实现 _M_clear：清理、释放相关资源或注销对象；调用 __gnu_cxx::free_list::_M_clear、DataMemoryBarrier、_M_get_mutex、__cxa_guard_acquire、__cxa_guard_release，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_M_clear
 // 地址：0x41ca516c
 // 组件：libstdc++.so.6.0.28

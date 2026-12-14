@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::freeNodeAndRebalance 的调用。
+// 功能：实现 ungrabGesture：处理相关业务逻辑；调用 QWidget::ungrabGesture、FUN_418748ac、QMapDataBase::freeNodeAndRebalance、FUN_4186f200、FUN_4188e854，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：ungrabGesture
 // 地址：0x41883f8a
 // 组件：libQt5Widgets.so.5.3.2

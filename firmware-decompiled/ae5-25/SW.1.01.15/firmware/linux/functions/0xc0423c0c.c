@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：PTRACE_CONT/SYSCALL/STOP 恢复被追踪任务：设置或清除 TIF_SIGPENDING 相关位、校验信号号、设置 exit_code 并 wake_up_state 唤醒。
 // 名称：ptrace_resume
 // 地址：0xc0423c0c
 // 组件：Linux

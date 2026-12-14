@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst、CsrBtGattFindInclServicesReq_struct 的调用。
+// 功能：实现 CsrBtSdGattDbSearchHandler：查询、读取或获取所需数据；调用 FUN_00194884、CsrCmnListElementGetFirst、CsrBtGattFindInclServicesReq_struct、CsrCmnListElementAddLast、FUN_00194af0，使用字符串 "Changing currentDevice->gattDbState state fro…"，并访问全局量 LAB_000e4fc8，按多分支选择处理路径。
 // 名称：CsrBtSdGattDbSearchHandler
 // 地址：0x194eac
 // 组件：libGbtsTask.so

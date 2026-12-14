@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QList、PhoneBookListModel::addPhoneHistoryList 的调用。
+// 功能：FirstBaseWidget::SetCallHistory：把传入的蓝牙通话记录列表拷贝后交给内部 PhoneBookListModel（this+0x78）写入。
 // 名称：SetCallHistory
 // 地址：0x11a386
 // 组件：libdashclustoractivity.so

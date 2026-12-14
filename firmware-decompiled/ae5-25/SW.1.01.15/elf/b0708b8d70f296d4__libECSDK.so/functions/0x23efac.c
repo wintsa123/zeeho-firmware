@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB41 的调用。
+// 功能：实现 put：设置、写入或发送数据；调用 use_facet<std::ctype<char>>，操作全局量 LAB_0023effc、LAB_0023f000，根据条件分支处理，包含循环遍历。
 // 名称：put
 // 地址：0x23efac
 // 组件：libECSDK.so

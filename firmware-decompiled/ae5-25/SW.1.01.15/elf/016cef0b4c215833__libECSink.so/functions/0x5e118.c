@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECIntegration::externalEventProcess、begin 的调用。
+// 功能：实现 process：解析输入并执行相应处理流程；调用 OALEventCenter::process、ECIntegration::externalEventProcess、begin、end、shared_ptr，使用字符串 "ECEvent error, no service handle"，根据条件分支处理，包含循环遍历。
 // 名称：process
 // 地址：0x5e118
 // 组件：libECSink.so

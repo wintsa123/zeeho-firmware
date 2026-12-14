@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：新建 SHA256 HMAC 上下文并保存密钥材料；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：aws_sha256_hmac_new
 // 地址：0x545b6a
 // 组件：libaws-cpp-sdk-core.so

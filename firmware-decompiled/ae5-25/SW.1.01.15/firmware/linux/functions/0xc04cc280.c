@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_iattrs、simple_xattr_list 的调用。
+// 功能：kernfs inode 的 listxattr 实现：取节点 iattrs，失败返回 -ENOMEM；调用 simple_xattr_list 把 iattrs 中内嵌 xattr 链表的名字列表拷贝到用户缓冲。
 // 名称：kernfs_iop_listxattr
 // 地址：0xc04cc280
 // 组件：Linux

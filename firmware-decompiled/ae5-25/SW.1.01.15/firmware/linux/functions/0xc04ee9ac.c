@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、yaffs_gross_lock 的调用。
+// 功能：重命名入口：持全局锁按目标名查找已有对象，若目标为非空目录则返回 -ENOTEMPTY；否则调用 yaffs_rename_obj 改名，成功后对覆盖 inode drop_nlink/__mark_inode_dirty 并更新两个目录时间戳。
 // 名称：yaffs_rename
 // 地址：0xc04ee9ac
 // 组件：Linux

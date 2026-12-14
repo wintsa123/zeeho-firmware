@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00054846、memcmp、FUN_00054a40、FUN_00054886，使用字符串 "No pending Group Formation - ignore WPS regis…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000569a0
 // 地址：0x569a0
 // 组件：wpa_supplicant

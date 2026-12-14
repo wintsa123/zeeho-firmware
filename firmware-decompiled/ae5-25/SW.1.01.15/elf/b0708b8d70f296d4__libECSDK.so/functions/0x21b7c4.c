@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_key_length、EVP_CIPHER_CTX_cipher 的调用。
+// 功能：实现 cms_RecipientInfo_kari_encrypt：转换、编码或序列化数据；调用 EVP_CIPHER_key_length、EVP_CIPHER_CTX_cipher、EVP_CIPHER_type、EVP_des_ede3_wrap、EVP_aes_128_wrap，使用字符串 "cms_kari.c"，并访问全局量 LAB_0021b8ea，根据条件分支处理。
 // 名称：cms_RecipientInfo_kari_encrypt
 // 地址：0x21b7c4
 // 组件：libECSDK.so

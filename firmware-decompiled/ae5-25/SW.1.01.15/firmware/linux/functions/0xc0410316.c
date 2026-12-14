@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、hasExclusiveAccess 的调用。
+// 功能：SVC 未定义指令处理完成收尾：仅恢复异常现场并返回，不再调整 PC
 // 名称：__und_svc_finish
 // 地址：0xc0410316
 // 组件：Linux

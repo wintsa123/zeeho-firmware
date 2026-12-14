@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：BaseWidget::update_app_iconId_FaultIPK：故障图标更新——参数为 1 时调用仪表对象虚表 +0x280 槽，否则调用 +0x284 槽。
 // 名称：update_app_iconId_FaultIPK
 // 地址：0x642cc
 // 组件：libcfeasyconnect.so

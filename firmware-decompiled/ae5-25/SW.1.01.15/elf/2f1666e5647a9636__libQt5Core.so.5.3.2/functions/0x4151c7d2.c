@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 compare 的调用。
+// 功能：实现 compare：检查条件或比较数据并返回判断结果；调用 QCollator::compare、FUN_414fc2bc，读写参数对象字段，返回处理结果。
 // 名称：compare
 // 地址：0x4151c7d2
 // 组件：libQt5Core.so.5.3.2

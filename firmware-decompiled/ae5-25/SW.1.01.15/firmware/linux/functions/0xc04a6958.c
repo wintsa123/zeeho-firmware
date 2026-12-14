@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、umount_tree 的调用。
+// 功能：释放 collect_mounts/__detach_mounts 收拢的挂载树：持 namespace_sem 写锁对副本调用 umount_tree(mnt,0) 全部卸载，再更新序号并解锁
 // 名称：drop_collected_mounts
 // 地址：0xc04a6958
 // 组件：Linux

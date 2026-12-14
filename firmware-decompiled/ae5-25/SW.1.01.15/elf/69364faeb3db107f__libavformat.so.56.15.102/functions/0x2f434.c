@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_flush、av_freep 的调用。
+// 功能：实现 avio_close：清理、释放相关资源或注销对象；调用 avio_flush、av_freep、av_log、av_free、ffurl_close，使用字符串 "Statistics: %lld bytes read, %d seeks "，根据条件分支处理，读写参数对象字段。
 // 名称：avio_close
 // 地址：0x2f434
 // 组件：libavformat.so.56.15.102

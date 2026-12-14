@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：UnitSet 元调用分派：调用类型0 时按索引分派：0 调 slot_setItem1_updata(4参数+uint3)；1/2 分别把参数写入 this+0xac/+0xad 子选项状态，按二者是否均非空显示或隐藏列表行(GetTitleRow/ShowListRow/HideListRow)，UpdateSelectRow 并在选中项为该项时 SetSelectRow(0)。
 // 名称：FUN_001840e8
 // 地址：0x1840e8
 // 组件：libdashclustoractivity.so

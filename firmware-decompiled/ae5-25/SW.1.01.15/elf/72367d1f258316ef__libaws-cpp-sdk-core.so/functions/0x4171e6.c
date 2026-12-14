@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_run_command_result_init、aws_run_command 的调用。
+// 功能：进程凭证提供者的命令执行回调：运行 credentials_process 命令并解析输出的 AccessKeyId/SecretAccessKey/SessionToken/Expiration JSON，成功生成凭证，失败记录日志，最终通过用户回调返回结果并清理命令结果与凭证。
 // 名称：FUN_004171e6
 // 地址：0x4171e6
 // 组件：libaws-cpp-sdk-core.so

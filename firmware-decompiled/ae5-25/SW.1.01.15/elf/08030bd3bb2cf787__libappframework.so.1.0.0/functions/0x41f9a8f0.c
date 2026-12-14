@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPluginLoader::isLoaded、QPluginLoader::unload 的调用。
+// 功能：ModuleManagerImpl::unloadPlugin：检查加载器是否已加载则执行 QPluginLoader::unload，输出调试日志，并在加载器非空时经虚表 +0x10 调用其虚函数。
 // 名称：unloadPlugin
 // 地址：0x41f9a8f0
 // 组件：libappframework.so.1.0.0

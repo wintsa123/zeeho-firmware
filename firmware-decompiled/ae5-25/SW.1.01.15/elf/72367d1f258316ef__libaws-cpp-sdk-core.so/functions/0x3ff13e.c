@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：逐元素重定位 aws_host_address 区间：循环 __relocate_object_a 并返回新尾指针。
 // 名称：__relocate_a_1<aws_host_address*,aws_host_address*,Aws::Crt::StlAllocator<aws_host_address>>
 // 地址：0x3ff13e
 // 组件：libaws-cpp-sdk-core.so

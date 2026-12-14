@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：softnet_stat 序列的 next 回调：递增 64 位序列位置，超过单条记录后返回 NULL，否则返回静态占位项。
 // 名称：softnet_seq_next
 // 地址：0xc063bb3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：卸载 kernfs 超级块：mutex 保护下把 kernfs_super_info 从全局 kernfs_supers 链表摘除并重置链表节点，调用 kill_anon_super 释放 super_block，kfree(info) 后通过 kernfs_put 释放根节点引用。
 // 名称：kernfs_kill_sb
 // 地址：0xc04cc044
 // 组件：Linux

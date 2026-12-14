@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 0x28 处的函数指针间接调用。
+// 功能：实现 glyphIndex：处理相关业务逻辑；调用 QFontEngineMulti::glyphIndex、FUN_41b0f908，操作全局量 LAB_41b0d502，根据条件分支处理，包含循环遍历。
 // 名称：glyphIndex
 // 地址：0x41b0d484
 // 组件：libQt5Gui.so.5.3.2

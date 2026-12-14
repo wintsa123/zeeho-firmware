@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见向有长度限制的缓冲区写入格式化文本的操作。
+// 功能：实现 freq_range_list_str：处理相关业务逻辑；调用 malloc、snprintf、free，使用字符串 "%s%u"，根据条件分支处理，包含循环遍历。
 // 名称：freq_range_list_str
 // 地址：0x1a238
 // 组件：libwpa_cli.so

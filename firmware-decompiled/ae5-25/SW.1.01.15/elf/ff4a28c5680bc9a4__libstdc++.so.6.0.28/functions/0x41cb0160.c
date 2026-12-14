@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 istream::sentry::sentry、string::_M_mutate 的调用。
+// 功能：实现 operator>>：处理相关业务逻辑；调用 std::TEMPNAMEPLACEHOLDERVALUE、istream::sentry::sentry、string::_M_mutate、locale::locale、use_facet<std::ctype<char>>，操作全局量 LAB_41cb0186、LAB_41cb02f4，根据条件分支处理，包含循环遍历。
 // 名称：operator>>
 // 地址：0x41cb0160
 // 组件：libstdc++.so.6.0.28

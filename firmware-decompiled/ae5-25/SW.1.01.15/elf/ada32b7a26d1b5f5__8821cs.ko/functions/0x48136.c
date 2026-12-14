@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_center_ch、rtw_get_op_chs_by_cch_bw 的调用。
+// 功能：实现 rtw_chplan_is_chbw_valid：检查条件或比较数据并返回判断结果；调用 rtw_get_center_ch、rtw_get_op_chs_by_cch_bw、rtw_regsty_is_excl_chs，操作全局量 DAT_00119aa8、DAT_001197d1，根据条件分支处理，包含循环遍历。
 // 名称：rtw_chplan_is_chbw_valid
 // 地址：0x48136
 // 组件：8821cs.ko

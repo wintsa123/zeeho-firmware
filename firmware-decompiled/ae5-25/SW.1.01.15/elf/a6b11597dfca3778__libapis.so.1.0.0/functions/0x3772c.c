@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：OTAControl::downloadUpdateFile()：准备 OTA 下载：清理旧文件句柄后以 "wb" 打开 filePath 给全局 fp，尚未下载时置下载标志并创建 demo_ota_download_thread 线程（detach）；打开或线程创建失败返回 -1，成功返回 0。
 // 名称：downloadUpdateFile
 // 地址：0x3772c
 // 组件：libapis.so.1.0.0

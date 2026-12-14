@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0004bf70。
+// 功能：实现 rtnl_qdisc_mqprio_get_mode：查询、读取或获取所需数据；调用 FUN_0004bf70，根据条件分支处理，返回处理结果。
 // 名称：rtnl_qdisc_mqprio_get_mode
 // 地址：0x45d78
 // 组件：libnl-route-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string、std::__cxx11::string::c_str 的调用。
+// 功能：UnitTestOptions::GetAbsolutePathToOutputFile：依据 --gtest_output 与工作目录生成输出文件绝对路径。
 // 名称：GetAbsolutePathToOutputFile[abi:cxx11]
 // 地址：0xa6c7c
 // 组件：libtesting-resources.so

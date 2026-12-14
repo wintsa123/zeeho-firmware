@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetRRDisplayString_rdb、debugf_ 的调用。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 GetRRDisplayString_rdb、debugf_、d、LogMsgWithLevel、mDNS_PurgeCacheResourceRecord，使用字符串 "purging"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0015b160
 // 地址：0x15b160
 // 组件：libECSDK.so

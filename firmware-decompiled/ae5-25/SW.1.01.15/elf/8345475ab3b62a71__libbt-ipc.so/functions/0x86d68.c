@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtcAgc_SaturationCtrl、WebRtcAgc_ZeroCtrl 的调用。
+// 功能：执行模拟 AGC 处理：根据输入电平与门限更新模拟增益、饱和/静音控制状态并输出压缩增益。
 // 名称：WebRtcAgc_ProcessAnalog
 // 地址：0x86d68
 // 组件：libbt-ipc.so

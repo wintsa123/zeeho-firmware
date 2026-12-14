@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lastPosition、QTextCursor::QTextCursor 的调用。
+// 功能：实现 lastCursorPosition：处理相关业务逻辑；调用 QTextFrame::lastCursorPosition、lastPosition、QTextCursor::QTextCursor，返回处理结果。
 // 名称：lastCursorPosition
 // 地址：0x41b26682
 // 组件：libQt5Gui.so.5.3.2

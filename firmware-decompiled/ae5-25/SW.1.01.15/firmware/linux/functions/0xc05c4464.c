@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_driver_release_interface、device_attach 的调用。
+// 功能：遍历接口，对挂起期间被标记的接口清除标记并调用 device_attach 重新绑定驱动，失败打印 rebind failed。
 // 名称：rebind_marked_interfaces
 // 地址：0xc05c4464
 // 组件：Linux

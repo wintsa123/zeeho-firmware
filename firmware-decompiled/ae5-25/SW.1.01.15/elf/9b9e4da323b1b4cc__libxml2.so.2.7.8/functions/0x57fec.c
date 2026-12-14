@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fputs、htmlDocDump 的调用。
+// 功能：实现 xmlShellCat：处理相关业务逻辑；调用 fputs、htmlDocDump、htmlNodeDumpFile、xmlDocDump、xmlElemDump，使用字符串 "NULL "，根据条件分支处理，读写参数对象字段。
 // 名称：xmlShellCat
 // 地址：0x57fec
 // 组件：libxml2.so.2.7.8

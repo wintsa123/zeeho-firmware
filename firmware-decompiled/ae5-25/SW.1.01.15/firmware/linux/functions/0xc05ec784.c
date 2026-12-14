@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的探测路径（i2c_default_probe），调用 i2c_smbus_xfer、dev_warn。
+// 功能：用 SMBus quick read 探测指定地址是否有从机应答；适配器不支持该探测方式时打印警告并返回 -EOPNOTSUPP。
 // 名称：i2c_default_probe
 // 地址：0xc05ec784
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：string::_M_construct_aux<char const*>：转调 _M_construct 用 [first,last) 字符区间构造字符串内容。
 // 名称：_M_construct_aux<char_const*>
 // 地址：0xc8924
 // 组件：libtesting-resources.so

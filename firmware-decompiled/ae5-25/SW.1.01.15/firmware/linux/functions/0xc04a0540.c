@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：无条件把 dentry 从 dcache 哈希链摘除（调用者已持锁）：若 d_hash 非空则 hlist_del_init 并从父目录 d_hash 链移除。
 // 名称：___d_drop
 // 地址：0xc04a0540
 // 组件：Linux

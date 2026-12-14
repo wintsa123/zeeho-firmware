@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Done_Library、FT_Done_Memory 的调用。
+// 功能：实现 FT_Done_FreeType：清理、释放相关资源或注销对象；调用 FT_Done_Library、FT_Done_Memory，根据条件分支处理，返回处理结果。
 // 名称：FT_Done_FreeType
 // 地址：0x182d8
 // 组件：libfreetype.so.6.11.1

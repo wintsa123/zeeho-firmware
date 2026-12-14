@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_host_address_clean_up 的调用。
+// 功能：缓存逐出地址条目时释放地址对象并扣减引用
 // 名称：FUN_0045e558
 // 地址：0x45e558
 // 组件：libaws-cpp-sdk-core.so

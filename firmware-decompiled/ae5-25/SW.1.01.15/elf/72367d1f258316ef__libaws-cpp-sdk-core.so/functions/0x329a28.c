@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：将 libcurl 的 curl_infotype 调试类型映射为 Text、HeaderIn/Out、DataIn/Out、SSLDataIn/Out 或 Unknown 字符串
 // 名称：CurlInfoTypeToString[abi:cxx11]
 // 地址：0x329a28
 // 组件：libaws-cpp-sdk-core.so

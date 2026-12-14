@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、QMetaType::registerNormalizedType 的调用。
+// 功能：ModuleManager::self：懒加载单例；若 gModuleManager 为空则注册 ModuleState 元类型、创建 ModuleManagerImpl 与共享指针并调用 initial()，返回共享指针副本。
 // 名称：self
 // 地址：0x41f9ccfc
 // 组件：libappframework.so.1.0.0

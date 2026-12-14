@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、getpid 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 FUN_00038ff8、FUN_00039a74、__errno_location、FUN_0003e0ac、getpid，使用字符串 "loop/offset"，并访问全局量 LAB_00039c74，根据条件分支处理。
 // 名称：FUN_00039c48
 // 地址：0x39c48
 // 组件：libmount.so.1.1.0

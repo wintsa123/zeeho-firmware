@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_test_flags、EVP_EncryptUpdate 的调用。
+// 功能：实现 EVP_DecryptUpdate：设置、写入或发送数据；调用 EVP_CIPHER_CTX_test_flags、EVP_EncryptUpdate、OPENSSL_die、FUN_0010b210、memcpy，使用字符串 "assertion failed: b <= sizeof(ctx->final)"，并访问全局量 LAB_0010b5a2，根据条件分支处理。
 // 名称：EVP_DecryptUpdate
 // 地址：0x10b4a8
 // 组件：libcrypto.so.1.1

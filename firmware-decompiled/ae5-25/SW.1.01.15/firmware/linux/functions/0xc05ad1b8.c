@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：大页 Hamming ECC 的空闲 OOB 区布局回调：按 Hamming 布局扣除坏块标记与 ECC 占用后给出可用 OOB 区段。
 // 名称：nand_ooblayout_free_lp_hamming
 // 地址：0xc05ad1b8
 // 组件：Linux

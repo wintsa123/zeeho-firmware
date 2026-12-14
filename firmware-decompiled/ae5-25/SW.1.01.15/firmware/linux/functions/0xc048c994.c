@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __migration_entry_wait 的调用。
+// 功能：等待指定页表中迁移项的完成：把页表项解析为迁移页并调用 __migration_entry_wait
 // 名称：migration_entry_wait
 // 地址：0xc048c994
 // 组件：Linux

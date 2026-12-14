@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 push_back 的调用。
+// 功能：取凭证提供器底层指针并追加到列表：通过 shared_ptr<ICredentialsProvider> 的虚函数（偏移 0xc）取得 aws_credentials_provider*，push_back 到 vector<aws_credentials_provider*>。
 // 名称：FUN_003ed61a
 // 地址：0x3ed61a
 // 组件：libaws-cpp-sdk-core.so

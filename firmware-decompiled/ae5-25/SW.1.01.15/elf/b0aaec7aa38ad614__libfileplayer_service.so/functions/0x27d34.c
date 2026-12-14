@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor 的调用。
+// 功能：实现 WaitPEAVDIdle：执行同步、等待或加解锁操作；调用 BpFilePlayer::WaitPEAVDIdle、android::Parcel::Parcel、spfileplayer::IFilePlayer::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，使用字符串 "FilePlayerServer"，根据条件分支处理，读写参数对象字段。
 // 名称：WaitPEAVDIdle
 // 地址：0x27d34
 // 组件：libfileplayer_service.so

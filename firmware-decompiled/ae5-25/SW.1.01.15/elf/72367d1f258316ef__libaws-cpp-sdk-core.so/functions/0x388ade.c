@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLUtil::SkipWhiteSpace、StrPair::ParseName 的调用。
+// 功能：跳过空白并解析元素名，检测自闭合 '/' 后读取属性，再递归解析子节点及结束标签，返回剩余字符指针。
 // 名称：ParseDeep
 // 地址：0x388ade
 // 组件：libaws-cpp-sdk-core.so

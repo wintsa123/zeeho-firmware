@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant 的调用。
+// 功能：实现 boundValue：处理相关业务逻辑；调用 QSqlResult::boundValue、FUN_000241e8、FUN_00023f40、QVariant::QVariant、FUN_000240c4，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：boundValue
 // 地址：0x23492
 // 组件：libQt5Sql.so.5.3.2

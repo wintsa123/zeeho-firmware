@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_client_associated_to_ap、issue_deauth_ex 的调用。
+// 功能：实现 disconnect_hdl：清理、释放相关资源或注销对象；调用 is_client_associated_to_ap、issue_deauth_ex、rtw_hal_set_hwreg、rtw_sta_mstatus_report、FUN_0002c858，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：disconnect_hdl
 // 地址：0x38dc8
 // 组件：8733bs.ko

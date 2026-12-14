@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：协商应用层协议（ALPN）：循环从 param_2 的偏好列表读取一项，再用 FUN_004bf4a0 在 param_3 中查找匹配；找到后要求协议长度小于 0x100，拷贝到连接偏移 +0x7f8 并补 NUL，返回 0。
 // 名称：FUN_004bfe0c
 // 地址：0x4bfe0c
 // 组件：libaws-cpp-sdk-core.so

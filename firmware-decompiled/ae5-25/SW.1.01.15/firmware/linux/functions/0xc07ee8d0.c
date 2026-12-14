@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_mkdir_data、rtnl_lock 的调用。
+// 功能：初始化网络命名空间的 netfilter 钩子表：清零钩子数组、创建 /proc/net/netfilter 目录、持 rtnl 锁注册 IPv4/IPv6 等 netfilter 钩子，失败时回滚。
 // 名称：netfilter_net_init
 // 地址：0xc07ee8d0
 // 组件：Linux

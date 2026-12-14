@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jinit_memory_mgr、jinit_marker_reader 的调用。
+// 功能：实现 jpeg_CreateDecompress：初始化、分配或创建对象并建立所需关联；调用 memset、jinit_memory_mgr、jinit_marker_reader、jinit_input_controller，根据条件分支处理，读写参数对象字段。
 // 名称：jpeg_CreateDecompress
 // 地址：0x234e0
 // 组件：libjpeg.so.62.2.0

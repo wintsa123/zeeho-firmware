@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_channel_layout、strtol 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_get_channel_layout、strtol、av_log、av_get_channel_layout_nb_channels，使用字符串 "Invalid channel layout \'%s\' "，并访问全局量 LAB_00040614，根据条件分支处理。
 // 名称：FUN_00040574
 // 地址：0x40574
 // 组件：libavfilter.so.5.2.103

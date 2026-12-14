@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 != 0。
+// 功能：实现 jinit_d_main_controller：处理相关业务逻辑；调用 FUN_00044690，操作全局量 LAB_0002ba0c_1，根据条件分支处理，包含循环遍历。
 // 名称：jinit_d_main_controller
 // 地址：0x2bda0
 // 组件：libjpeg.so.62.2.0

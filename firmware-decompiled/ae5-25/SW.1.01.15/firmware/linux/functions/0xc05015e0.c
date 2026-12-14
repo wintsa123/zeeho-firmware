@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lookup_user_key、key_link 的调用。
+// 功能：KEYCTL_LINK 实现：分别查找源密钥（搜索权限）与目标 keyring（写权限），调用 key_link 把源密钥链接进目标 keyring，最后释放两个引用。
 // 名称：keyctl_keyring_link
 // 地址：0xc05015e0
 // 组件：Linux

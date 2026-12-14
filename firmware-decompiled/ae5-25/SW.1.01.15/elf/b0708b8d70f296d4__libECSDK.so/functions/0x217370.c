@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、CRYPTO_malloc 的调用。
+// 功能：实现 UI_add_input_string：设置、写入或发送数据；调用 ERR_put_error、CRYPTO_malloc、sk_new_null、FUN_00217184、sk_push，使用字符串 "ui_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：UI_add_input_string
 // 地址：0x217370
 // 组件：libECSDK.so

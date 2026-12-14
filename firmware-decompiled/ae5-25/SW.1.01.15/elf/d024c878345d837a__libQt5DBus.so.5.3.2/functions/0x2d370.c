@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::fromLatin1_helper、QDBusError::QDBusError 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0002421c、QString::fromLatin1_helper、QDBusError::QDBusError、FUN_00022f22、FUN_00022f08，使用字符串 "Object path cannot be empty"，并访问全局量 LAB_0002d3be，根据条件分支处理。
 // 名称：FUN_0002d370
 // 地址：0x2d370
 // 组件：libQt5DBus.so.5.3.2

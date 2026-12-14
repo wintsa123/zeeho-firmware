@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 signalOffset 的调用。
+// 功能：实现 signalIndex：执行同步、等待或加解锁操作；调用 QMetaObjectPrivate::signalIndex、FUN_4159f180、signalOffset，根据条件分支处理，返回处理结果。
 // 名称：signalIndex
 // 地址：0x4159d50c
 // 组件：libQt5Core.so.5.3.2

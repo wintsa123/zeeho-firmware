@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、aws_array_eq_c_str_ignore_case 的调用。
+// 功能：解析日志级别名称：输入字符串与全局级别名称表逐一做大小写不敏感比较，匹配时输出下标返回 0；空指针或无匹配时报错 0x22 返回 -1。
 // 名称：aws_string_to_log_level
 // 地址：0x56997c
 // 组件：libaws-cpp-sdk-core.so

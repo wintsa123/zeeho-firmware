@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 collect_syscall 的调用。
+// 功能：查询指定任务正在执行的系统调用：校验任务状态后调用 collect_syscall 读取其 syscall 参数与寄存器信息，任务不可访问时返回 -EAGAIN/-EINVAL。
 // 名称：task_current_syscall
 // 地址：0xc054422c
 // 组件：Linux

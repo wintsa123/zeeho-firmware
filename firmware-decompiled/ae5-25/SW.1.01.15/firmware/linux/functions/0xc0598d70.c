@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_execute、kmem_cache_alloc 的调用。
+// 功能：带标志的 SCSI 命令执行封装：调用 scsi_execute，分配 sense 缓冲并归一化 sense 头返回。
 // 名称：scsi_execute_req_flags
 // 地址：0xc0598d70
 // 组件：Linux

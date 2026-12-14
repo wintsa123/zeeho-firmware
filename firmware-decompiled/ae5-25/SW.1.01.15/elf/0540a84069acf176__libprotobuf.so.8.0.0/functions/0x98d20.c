@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar1 + 8 处的函数指针间接调用。
+// 功能：实现 AddError：输出日志或调试信息；调用 google::protobuf::compiler::SourceTreeDescriptorDatabase::SingleFileErrorCollector::AddError，根据条件分支处理，返回处理结果，反编译提示：通过 *piVar1 + 8 处的函数指针间接调用。
 // 名称：AddError
 // 地址：0x98d20
 // 组件：libprotobuf.so.8.0.0

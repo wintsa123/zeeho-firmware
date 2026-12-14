@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_is_zero、EC_GROUP_get0_generator 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN_is_zero、FUN_000ca6d4、EC_GROUP_get0_generator、ERR_put_error、EC_POINT_free，使用字符串 "crypto/ec/ec_mult.c"，并访问全局量 LAB_000cb224，根据条件分支处理。
 // 名称：FUN_000cac68
 // 地址：0xcac68
 // 组件：libcrypto.so.1.1

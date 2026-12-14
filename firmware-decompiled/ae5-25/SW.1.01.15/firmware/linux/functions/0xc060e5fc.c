@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 binder_defer_work 的调用。
+// 功能：binder VMA 关闭回调：清空 proc 的映射 buffer 基址和大小，并延迟提交 put_files 工作。
 // 名称：binder_vma_close
 // 地址：0xc060e5fc
 // 组件：Linux

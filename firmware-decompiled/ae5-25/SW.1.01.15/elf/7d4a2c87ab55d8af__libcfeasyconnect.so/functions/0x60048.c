@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug::QDebug 的调用。
+// 功能：BaseTheme::SetAutoLight：查询自动灯光属性，按结果向 als308 的 enable 节点写入 1/0；非自动模式时再读取背光等级写入 backlight_duty，自动模式时调用 DisplayControl 读取背光等级。
 // 名称：SetAutoLight
 // 地址：0x60048
 // 组件：libcfeasyconnect.so

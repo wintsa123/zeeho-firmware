@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、__android_log_print 的调用。
+// 功能：实现 SP_NVM_Initialize：初始化、分配或创建对象并建立所需关联；调用 memset、strcpy、__android_log_print、GL_SemaphoreCreate，使用字符串 "/media/flash/nvm"，根据条件分支处理，返回处理结果。
 // 名称：SP_NVM_Initialize
 // 地址：0x1148c
 // 组件：libspnvm.so

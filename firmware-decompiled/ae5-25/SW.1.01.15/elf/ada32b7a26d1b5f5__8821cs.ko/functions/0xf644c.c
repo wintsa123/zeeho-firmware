@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、phydm_set_kfree_to_rf 的调用。
+// 功能：实现 phydm_do_kfree：处理相关业务逻辑；调用 printk、phydm_set_kfree_to_rf、phydm_set_kfree_to_rf_8192f、phydm_clear_kfree_to_rf，使用字符串 "%s%sRTW: [RF] [kfree] PwrTrim->gain[%d][%d]=0…"，并访问全局量 LAB_000f64d4，根据条件分支处理。
 // 名称：phydm_do_kfree
 // 地址：0xf644c
 // 组件：8821cs.ko

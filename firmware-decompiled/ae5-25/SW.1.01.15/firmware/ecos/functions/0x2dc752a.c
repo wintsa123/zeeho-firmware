@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0xb0 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1b476、FUN_ram_02d10b6c、FUN_ram_02d1b5be、FUN_ram_02dc9060、FUN_ram_02dc731e，使用字符串 "SUPTimer"，并访问全局量 DAT_ram_02ea2c74，根据条件分支处理。
 // 名称：FUN_ram_02dc752a
 // 地址：0x2dc752a
 // 组件：eCos

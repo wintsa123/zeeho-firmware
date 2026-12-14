@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 computeBitneed、oneChannelBitAllocation 的调用。
+// 功能：SBC 位分配总入口：按声道模式（单声道/双声道/联合立体声）计算 bitneed 并进行逐声道分配与剩位分配。
 // 名称：OI_SBC_ComputeBitAllocation
 // 地址：0x7d344
 // 组件：libbt-ipc.so

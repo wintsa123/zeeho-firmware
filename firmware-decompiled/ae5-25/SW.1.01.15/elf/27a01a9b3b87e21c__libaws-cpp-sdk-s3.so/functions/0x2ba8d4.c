@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、DataMemoryBarrier 的调用。
+// 功能：实现 load：查询、读取或获取所需数据；调用 __addressof<std::chrono::duration<long_long,std::ratio<1ll,1000ll>>const>、ExclusiveAccess、DataMemoryBarrier，读写参数对象字段，返回处理结果。
 // 名称：load
 // 地址：0x2ba8d4
 // 组件：libaws-cpp-sdk-s3.so

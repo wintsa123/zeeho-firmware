@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr 的调用。
+// 功能：把参数与线程随机控制块偏移 +0x30 的状态关联：调用 FUN_004f9aa0(param_1, tls_ctx+0x30)，成功返回 0，失败返回 -1。
 // 名称：FUN_004f9b4c
 // 地址：0x4f9b4c
 // 组件：libaws-cpp-sdk-core.so

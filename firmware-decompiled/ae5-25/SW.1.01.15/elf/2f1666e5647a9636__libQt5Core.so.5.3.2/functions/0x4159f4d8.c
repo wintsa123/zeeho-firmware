@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QMetaMethod::parameterNames。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_4159f15a、FUN_4151bc12、FUN_4159f14c、FUN_414e5288、FUN_414d7bbc，包含循环遍历，读写参数对象字段，返回处理结果。
 // 名称：FUN_4159f4d8
 // 地址：0x4159f4d8
 // 组件：libQt5Core.so.5.3.2

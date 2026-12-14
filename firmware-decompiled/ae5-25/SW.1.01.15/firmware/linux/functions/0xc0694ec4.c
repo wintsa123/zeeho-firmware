@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把发送方的 SCM 凭证/fds 附着到 skb：校验权限并复制文件描述符，标记 inflight。
 // 名称：unix_scm_to_skb
 // 地址：0xc0694ec4
 // 组件：Linux

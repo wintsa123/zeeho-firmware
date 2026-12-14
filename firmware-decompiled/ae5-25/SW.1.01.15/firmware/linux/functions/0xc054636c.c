@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_init、cdev_add 的调用。
+// 功能：注册 GPIO 字符设备并挂载设备：cdev_init 绑定 GPIO 字符设备操作表（DAT_c06ea9d8），设置 dev_t（主设备号取 _DAT_c0848130 高 12 位，次设备号取 chip 编号），cdev_add 添加，失败时 dev_warn；随后 device_add 注册设备，失败时 cdev_del 回滚返回错误；成功设置 release 回调 0xc0545f89 并返回 0。
 // 名称：gpiochip_setup_dev
 // 地址：0xc054636c
 // 组件：Linux

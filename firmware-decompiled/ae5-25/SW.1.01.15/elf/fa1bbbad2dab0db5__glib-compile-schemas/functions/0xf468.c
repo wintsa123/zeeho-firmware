@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、g_free 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strcmp、g_free、FUN_0000c3fc、FUN_0000f43c、FUN_0000e200，使用字符串 "schemalist"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0000f468
 // 地址：0xf468
 // 组件：glib-compile-schemas

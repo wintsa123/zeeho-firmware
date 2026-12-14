@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ServiceManagerImpl::ServiceManagerImpl、QtSharedPointer::ExternalRefCountData::setQObjectShared 的调用。
+// 功能：服务管理器单例获取：首次调用时构造 ServiceManagerImpl、用 QSharedPointer 包装存入全局并调用 initial()，返回共享指针拷贝。
 // 名称：self
 // 地址：0x41fa2d44
 // 组件：libappframework.so.1.0.0

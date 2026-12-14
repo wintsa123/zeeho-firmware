@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 base 的调用。
+// 功能：实现 __niter_base<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::…：处理相关业务逻辑；调用 std::allocator<std::__cxx11::string > > >、std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>、base。
 // 名称：__niter_base<std::__cxx11::string*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>
 // 地址：0x2ef77c
 // 组件：libaws-cpp-sdk-s3.so

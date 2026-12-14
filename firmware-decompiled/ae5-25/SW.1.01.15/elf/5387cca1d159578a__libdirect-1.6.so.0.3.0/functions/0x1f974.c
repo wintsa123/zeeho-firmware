@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fdopen、__errno_location 的调用。
+// 功能：实现 direct_fgets：处理相关业务逻辑；调用 fdopen、__errno_location、errno2result、fgets、feof，根据条件分支处理，返回处理结果。
 // 名称：direct_fgets
 // 地址：0x1f974
 // 组件：libdirect-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：重建域名到证书链的映射表并关联证书 SAN/CN
 // 名称：FUN_004956c0
 // 地址：0x4956c0
 // 组件：libaws-cpp-sdk-core.so

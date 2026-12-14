@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_bprint_init、av_bprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 av_bprint_init、FUN_00332b24、av_bprintf、av_bprint_finalize、av_dict_set，使用字符串 "%s%7i:%-7i"，并访问全局量 DAT_0040159c，根据条件分支处理。
 // 名称：FUN_00332bcc
 // 地址：0x332bcc
 // 组件：libavcodec.so.56.13.100

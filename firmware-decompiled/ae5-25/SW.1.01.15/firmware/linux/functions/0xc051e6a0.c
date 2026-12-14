@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的映射路径（blk_rq_map_kern），调用 bio_map_kern、bio_copy_kern、blk_rq_append_bio。
+// 功能：把内核缓冲区映射到请求：校验长度不超过最大扇区上限，根据地址对齐/高端内存选择 bio_map_kern 或 bio_copy_kern 建 bio，按读写方向设置标志并追加到请求。
 // 名称：blk_rq_map_kern
 // 地址：0xc051e6a0
 // 组件：Linux

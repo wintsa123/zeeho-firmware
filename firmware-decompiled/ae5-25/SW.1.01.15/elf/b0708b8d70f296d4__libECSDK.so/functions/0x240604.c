@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 __add_grouping<char>：设置、写入或发送数据；调用 std::__add_grouping<char>，操作全局量 LAB_0024068a，根据条件分支处理，包含循环遍历。
 // 名称：__add_grouping<char>
 // 地址：0x240604
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：销毁 QList<QSharedPointer<SetupDeviceInfo>> 数据区：释放元素包装后 QListData::dispose。
 // 名称：FUN_41e9fcee
 // 地址：0x41e9fcee
 // 组件：libcomviews.so.1.0.0

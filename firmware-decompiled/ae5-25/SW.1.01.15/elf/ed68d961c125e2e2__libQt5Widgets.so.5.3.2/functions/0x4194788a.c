@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isReadOnly、QFileInfo::absoluteFilePath 的调用。
+// 功能：实现 mkdir：处理相关业务逻辑；调用 QDirModel::mkdir、FUN_41947fe2、isReadOnly、QFileInfo::absoluteFilePath、QDir::QDir，操作全局量 LAB_419479cc，根据条件分支处理，包含循环遍历。
 // 名称：mkdir
 // 地址：0x4194788a
 // 组件：libQt5Widgets.so.5.3.2

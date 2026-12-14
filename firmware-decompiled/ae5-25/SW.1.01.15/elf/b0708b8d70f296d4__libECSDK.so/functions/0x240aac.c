@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::string::reserve、std::string::assign 的调用。
+// 功能：实现 _M_insert<true>：设置、写入或发送数据；调用 std::ostreambuf_iterator<char, std::char_traits<char> > >::_M_insert<true>、std::ostreambuf_iterator<char,std::char_traits<char>>>::_M_insert<true>、use_facet<std::ctype<char>>、operator、std::string::reserve，操作全局量 LAB_00240cc0、…
 // 名称：_M_insert<true>
 // 地址：0x240aac
 // 组件：libECSDK.so

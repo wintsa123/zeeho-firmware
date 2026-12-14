@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_get_dotdot_entry、fat_dget 的调用。
+// 功能：获取 FAT 目录的父 inode：读取 ".." 目录项定位父目录起始簇，构建/查找父 inode 并返回 dentry，失败返回 NULL。
 // 名称：fat_get_parent
 // 地址：0xc04dc004
 // 组件：Linux

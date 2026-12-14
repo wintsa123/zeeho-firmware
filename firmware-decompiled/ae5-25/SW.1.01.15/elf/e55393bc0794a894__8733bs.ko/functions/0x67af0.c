@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：实现 ATOMIC_ADD_RETURN：设置、写入或发送数据；调用 HintPreloadData、ExclusiveAccess、hasExclusiveAccess，包含循环遍历，读写参数对象字段。
 // 名称：ATOMIC_ADD_RETURN
 // 地址：0x67af0
 // 组件：8733bs.ko

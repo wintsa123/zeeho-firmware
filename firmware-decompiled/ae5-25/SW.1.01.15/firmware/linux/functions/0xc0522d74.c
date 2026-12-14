@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_mq_init_tags），调用 kmem_cache_alloc、sbitmap_queue_init_node、free_percpu。
+// 功能：初始化 mq 标签集合：分配 tags 结构，调用 sbitmap_queue_init_node 建立标签位图，并分配 per-cpu 等待队列与轮转数组。
 // 名称：blk_mq_init_tags
 // 地址：0xc0522d74
 // 组件：Linux

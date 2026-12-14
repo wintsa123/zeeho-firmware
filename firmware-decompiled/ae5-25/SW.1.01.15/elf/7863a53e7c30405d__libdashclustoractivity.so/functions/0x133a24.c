@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、MCUCOMModule::mcucom_get_sysState 的调用。
+// 功能：StatusDataInfo::slots_update_timeunix：若 MCUCOMModule::m_Instance 为空打印 not running 日志；调用 mcucom_get_sysState 取时间戳（local_3c），用当前时间 QDateTime::currentDateTime().toTime_t() 作为基准（超过 0x7080 则减 0x7080），据此构造日期并把年/月/日写入 this+0x70/0x74/0x78；若到期时间为 0 或当前时间早于它，则 this+0x7c=0、this+0xba=(到期时间!=0)，否则 this+0x7c=1、this+0xba=1；同步把 this+0xba 写入 MenuPicInfo 单例 +0x25 并调用 checkStatusUpdate。
 // 名称：slots_update_timeunix
 // 地址：0x133a24
 // 组件：libdashclustoractivity.so

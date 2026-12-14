@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidgetPrivate::setLayoutItemMargins、QString::clear 的调用。
+// 功能：实现 event：处理相关业务逻辑；调用 QDateTimeEdit::event、QWidgetPrivate::setLayoutItemMargins、FUN_4186dff2、QString::clear、setDisplayFormat，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：event
 // 地址：0x418d20e4
 // 组件：libQt5Widgets.so.5.3.2

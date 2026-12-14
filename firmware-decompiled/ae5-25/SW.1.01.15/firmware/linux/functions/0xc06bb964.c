@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ipv6_local_rxpmtu 的调用。
+// 功能：向本地上报路径MTU：调用ipv6_local_rxpmtu并传递xfrm相关信息。
 // 名称：xfrm6_local_rxpmtu
 // 地址：0xc06bb964
 // 组件：Linux

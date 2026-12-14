@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 mbedtls_internal_aes_encrypt：转换、编码或序列化数据；操作全局量 DAT_000549a0、DAT_000555a0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_internal_aes_encrypt
 // 地址：0x2e884
 // 组件：libaiot.so

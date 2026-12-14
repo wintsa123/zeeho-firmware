@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 rtw_ch_to_bb_gain_sel：处理相关业务逻辑；根据条件分支处理，使用常量 0xffffffff，返回处理结果。
 // 名称：rtw_ch_to_bb_gain_sel
 // 地址：0x47e14
 // 组件：8821cs.ko

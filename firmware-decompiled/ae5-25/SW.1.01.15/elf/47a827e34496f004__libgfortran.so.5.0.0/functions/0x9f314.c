@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 != 0x20。
+// 功能：实现 _gfortran_ishftc4：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0xffffffff，返回处理结果。
 // 名称：_gfortran_ishftc4
 // 地址：0x9f314
 // 组件：libgfortran.so.5.0.0

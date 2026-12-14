@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unsetenv 的调用。
+// 功能：删除环境变量：取名称字符串调用 unsetenv，失败上报错误 0x29。
 // 名称：aws_unset_environment_value
 // 地址：0x56b0de
 // 组件：libaws-cpp-sdk-core.so

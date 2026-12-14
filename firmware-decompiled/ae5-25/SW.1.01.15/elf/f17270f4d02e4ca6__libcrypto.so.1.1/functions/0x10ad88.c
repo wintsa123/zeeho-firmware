@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EVP_DecodeInit：解析输入并执行相应处理流程；对传入参数执行基本运算并返回结果。
 // 名称：EVP_DecodeInit
 // 地址：0x10ad88
 // 组件：libcrypto.so.1.1

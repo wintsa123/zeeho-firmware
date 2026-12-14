@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtScFreeUpstreamMessageContents 的调用。
+// 功能：实现 CsrBtHidhAppDeinit：清理、释放相关资源或注销对象；调用 CsrSchedMessageGet、CsrBtScFreeUpstreamMessageContents、CsrBtHidhFreeUpstreamMessageContents、CsrPmemFree、__stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtHidhAppDeinit
 // 地址：0x100d90
 // 组件：libGbtsTask.so

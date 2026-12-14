@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scatterwalk_map_and_copy、__crypto_memneq 的调用。
+// 功能：authenc 解密收尾：从输出尾部取出认证标签，用 __crypto_memneq 与计算出的摘要常量时间比较，不一致返回 -EBADMSG；一致则计算偏移后的 src/dst scatterwalk 并调用底层 skcipher 解密剩余数据。
 // 名称：crypto_authenc_decrypt_tail.constprop.0
 // 地址：0xc0510288
 // 组件：Linux

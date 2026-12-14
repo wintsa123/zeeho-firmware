@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 request_key_and_link、wait_for_key_construction 的调用。
+// 功能：带辅助数据的 request_key 实现：把 aux 数据与长度经 request_key_and_link 传入请求流程，随后等待构造完成并返回 key 序列号或错误。
 // 名称：request_key_with_auxdata
 // 地址：0xc05030d0
 // 组件：Linux

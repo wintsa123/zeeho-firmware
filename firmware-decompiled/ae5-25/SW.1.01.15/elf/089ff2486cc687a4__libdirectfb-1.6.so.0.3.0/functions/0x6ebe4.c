@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 direct_calloc、fusion_ref_down 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 direct_calloc、FUN_0006e9bc、fusion_ref_down，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0006ebe4
 // 地址：0x6ebe4
 // 组件：libdirectfb-1.6.so.0.3.0

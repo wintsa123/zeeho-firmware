@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、DataMemoryBarrier 的调用。
+// 功能：累加 PartState 的已传输字节计数，超出已记账阈值时以原子方式更新共享 TransferHandle 的总传输字节数并输出调试日志。
 // 名称：OnDataTransferred
 // 地址：0x3e144
 // 组件：libvehiclesignalmodule.so

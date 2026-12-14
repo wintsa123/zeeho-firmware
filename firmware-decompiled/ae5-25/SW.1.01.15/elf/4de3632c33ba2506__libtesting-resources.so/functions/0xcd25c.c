@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message 的流插入操作：空指针写入 "(null)"，否则把 C 字符串写入内部 stringstream 并返回当前 Message 引用。
 // 名称：operator<<
 // 地址：0xcd25c
 // 组件：libtesting-resources.so

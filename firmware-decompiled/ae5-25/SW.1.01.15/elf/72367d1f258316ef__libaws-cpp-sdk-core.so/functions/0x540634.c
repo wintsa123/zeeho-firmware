@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_reset 的调用。
+// 功能：清理 3DES-CBC 上下文：复位 EVP_CIPHER_CTX 并返回成功；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00540634
 // 地址：0x540634
 // 组件：libaws-cpp-sdk-core.so

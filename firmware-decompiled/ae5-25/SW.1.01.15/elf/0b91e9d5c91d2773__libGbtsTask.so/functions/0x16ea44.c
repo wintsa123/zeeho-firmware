@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtAvrcpMessagePut 的调用。
+// 功能：实现 CsrBtAvrcpCtNotiIndSend：设置、写入或发送数据；调用 CsrPmemAlloc、CsrBtAvrcpMessagePut、CsrBtCopyBackwards、memcmp、CsrPmemFree，操作全局量 LAB_0016ecf0、DAT_002fd634，按多分支选择处理路径，包含循环遍历。
 // 名称：CsrBtAvrcpCtNotiIndSend
 // 地址：0x16ea44
 // 组件：libGbtsTask.so

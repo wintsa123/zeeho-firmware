@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_percpu、inet_ctl_sock_create 的调用。
+// 功能：为网络命名空间初始化 ICMP 控制 socket：分配 per-CPU socket 指针数组并创建 ICMP 控制 socket，设置默认参数，失败时释放。
 // 名称：icmp_sk_init
 // 地址：0xc07ef91c
 // 组件：Linux

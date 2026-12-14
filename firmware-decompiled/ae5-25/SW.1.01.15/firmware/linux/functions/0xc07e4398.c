@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strsep、strcmp 的调用。
+// 功能：解析 cgroup_disable= 启动参数：按逗号拆分控制器名，遍历 cgroup_subsys 匹配后设置禁用标志。
 // 名称：cgroup_disable
 // 地址：0xc07e4398
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、mutex_lock 的调用。
+// 功能：在指定命名空间的 netfilter 钩子链注册钩子：校验 NFPROTO_INET 与设备字段，从 kmem_cache 分配 hook 节点，按优先级顺序插入对应协议/钩子点链表，更新入口队列计数并 static_key_slow_inc 打开快速路径。
 // 名称：nf_register_net_hook
 // 地址：0xc0649a80
 // 组件：Linux

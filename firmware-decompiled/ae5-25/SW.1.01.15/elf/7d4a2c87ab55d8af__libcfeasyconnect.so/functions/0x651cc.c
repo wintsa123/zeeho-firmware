@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ConfigWord::GetInstance、getPropertyTireisLearn 的调用。
+// 功能：BaseWidget::refreshBleTireTemperature：刷新 BLE 胎温显示——按 ConfigWord 模式与胎温标志校验数据，0xff 显示 "--"，否则按成员 +0x114 选择摄氏/华氏(swap::C_to_F) 数值转字符串，并调用仪表虚表 +0x158/+0x15c 槽更新温度文本及报警字节。
 // 名称：refreshBleTireTemperature
 // 地址：0x651cc
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRect::contains、QPlatformWindow::window 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001bcba、QRect::contains、QPlatformWindow::window、QWindow::isVisible、FUN_0001bac0，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_0001b5c6
 // 地址：0x1b5c6
 // 组件：libqlinuxfb.so

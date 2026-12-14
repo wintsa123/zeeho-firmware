@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_rf_reg、printk 的调用。
+// 功能：实现 phydm_set_lna_trim_offset_8197g：设置、写入或发送数据；调用 odm_set_rf_reg、printk，使用字符串 "%s%sRTW: [RF] [kfree] 8197g diversity lna tri…"，根据条件分支处理，包含循环遍历。
 // 名称：phydm_set_lna_trim_offset_8197g
 // 地址：0xf46d6
 // 组件：8821cs.ko

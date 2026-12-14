@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_exact_bits_per_sample 的调用。
+// 功能：实现 av_get_bits_per_sample：查询、读取或获取所需数据；调用 av_get_exact_bits_per_sample，按多分支选择处理路径，返回处理结果。
 // 名称：av_get_bits_per_sample
 // 地址：0x342634
 // 组件：libavcodec.so.56.13.100

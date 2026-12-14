@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：连接页信号断开：断开 Api_BtPhone 与 MCUCOMModule 连接到本页的信号。
 // 名称：DisConnectSignal
 // 地址：0x14f6d4
 // 组件：libdashclustoractivity.so

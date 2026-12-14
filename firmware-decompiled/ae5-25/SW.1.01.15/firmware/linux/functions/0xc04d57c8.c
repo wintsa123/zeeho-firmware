@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ramfs_get_inode、d_instantiate 的调用。
+// 功能：在 ramfs 中创建节点：ramfs_get_inode 获取 inode，设置时间戳后 d_instantiate 绑定 dentry，失败返回错误。
 // 名称：ramfs_mknod
 // 地址：0xc04d57c8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：按描述符句柄长写特征描述符的包装：转调带偏移版本（默认偏移 0）。
 // 名称：gatt_client_write_long_characteristic_descriptor_using_descriptor_handle
 // 地址：0x74e34
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_channel_slot_downstream_read_window、aws_logger_get 的调用。
+// 功能：TLS 处理程序读消息：从 s2n 读取解密数据并交付下游
 // 名称：FUN_00469094
 // 地址：0x469094
 // 组件：libaws-cpp-sdk-core.so

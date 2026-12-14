@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_new、X509_get_issuer_name 的调用。
+// 功能：实现 cms_set1_ias：设置、写入或发送数据；调用 ASN1_item_new、X509_get_issuer_name、X509_NAME_set、X509_get_serialNumber、ASN1_STRING_copy，使用字符串 "cms_lib.c"，根据条件分支处理，读写参数对象字段。
 // 名称：cms_set1_ias
 // 地址：0x226cac
 // 组件：libECSDK.so

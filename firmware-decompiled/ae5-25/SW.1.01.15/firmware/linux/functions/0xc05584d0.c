@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的初始化路径（tty_buffer_init），调用 __mutex_init。
+// 功能：初始化 tty_buffer 状态：初始化 mutex 与 work，设置 head/tail 空链表、limit=0xa0000、used 等字段为初值
 // 名称：tty_buffer_init
 // 地址：0xc05584d0
 // 组件：Linux

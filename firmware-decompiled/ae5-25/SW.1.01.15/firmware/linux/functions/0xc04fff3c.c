@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：按序列号查找密钥：在 key_serial_tree 中搜索并原子增加引用计数，未找到返回错误指针 -ENOKEY。
 // 名称：key_lookup
 // 地址：0xc04fff3c
 // 组件：Linux

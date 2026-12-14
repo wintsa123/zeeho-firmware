@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::setGeometry、IconGrid::resizeGrid 的调用。
+// 功能：重定位网格控件：按参数矩形设置几何，重设网格尺寸并重置翻页基准点。
 // 名称：rePosGridWidget
 // 地址：0x41e9ecb8
 // 组件：libcomviews.so.1.0.0

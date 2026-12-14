@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：通知 config_item 所属客户端断开：取 client 指针及其回调表，若存在 disconnect_notify 回调则调用（模块卸载时通知）。
 // 名称：client_disconnect_notify
 // 地址：0xc04d033c
 // 组件：Linux

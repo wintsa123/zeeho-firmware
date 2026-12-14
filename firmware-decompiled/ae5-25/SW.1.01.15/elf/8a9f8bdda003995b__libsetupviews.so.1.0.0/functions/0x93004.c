@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::indexOf 的调用。
+// 功能：SetupRearFilter::clickTop：根据按钮文本是否含 Add 切换滤波器页索引 ±1 并在配置列表长度内回绕，随后调用 updateFilterPage 刷新页面。
 // 名称：clickTop
 // 地址：0x93004
 // 组件：libsetupviews.so.1.0.0

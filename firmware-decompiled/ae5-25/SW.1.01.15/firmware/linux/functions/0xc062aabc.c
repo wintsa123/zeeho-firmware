@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、strlcpy 的调用。
+// 功能：填充 ethtool_drvinfo：优先调用驱动 get_drvinfo，缺失时从 device driver 取名字/版本；再用 get_sset_count 填测试、统计和字符串集大小。
 // 名称：ethtool_get_drvinfo
 // 地址：0xc062aabc
 // 组件：Linux

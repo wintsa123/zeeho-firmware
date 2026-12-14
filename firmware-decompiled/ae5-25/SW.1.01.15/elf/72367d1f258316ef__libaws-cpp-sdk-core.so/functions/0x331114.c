@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::CreateHttpRequest、function 的调用。
+// 功能：向 SSO OIDC 创建令牌接口发送客户端注册请求，解析响应中的令牌、过期时间与设备授权信息
 // 名称：CreateToken
 // 地址：0x331114
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::number、QArrayData::deallocate 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41ad6b32、QFlags、FUN_41ade9a8、QByteArray::number、FUN_41ad6ab4，使用字符串 "QFlags("，并访问全局量 DAT_41bc4dd9，根据条件分支处理。
 // 名称：FUN_41ade9d8
 // 地址：0x41ade9d8
 // 组件：libQt5Gui.so.5.3.2

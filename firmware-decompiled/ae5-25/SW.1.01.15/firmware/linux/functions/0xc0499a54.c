@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_permission、fsnotify 的调用。
+// 功能：创建目录：may_create 权限检查并确认父目录提供 i_op->mkdir，调用 mkdir 回调生成 inode，d_instantiate 绑定 dentry 并 fsnotify_mkdir。
 // 名称：vfs_mkdir
 // 地址：0xc0499a54
 // 组件：Linux

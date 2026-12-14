@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 configfs_new_dirent、warn_slowpath_null 的调用。
+// 功能：为 configfs 子条目添加 dirent：调用 configfs_new_dirent 分配并挂到父目录链表，设置名称、inode 号、类型，失败回滚。
 // 名称：configfs_make_dirent
 // 地址：0xc04d0b84
 // 组件：Linux

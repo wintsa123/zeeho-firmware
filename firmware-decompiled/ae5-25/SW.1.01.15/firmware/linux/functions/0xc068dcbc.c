@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、synchronize_sched 的调用。
+// 功能：注销 SA 地址族操作表：清零全局槽位并同步等待旧读者。
 // 名称：xfrm_state_unregister_afinfo
 // 地址：0xc068dcbc
 // 组件：Linux

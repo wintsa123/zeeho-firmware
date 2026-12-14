@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __ip4_datagram_connect、__ipv6_addr_type 的调用。
+// 功能：IPv6数据报套接字连接核心：解析地址选择源地址与路由，设置flowi6并查dst，绑定本地端口与hash，记录对端地址和接口。
 // 名称：__ip6_datagram_connect
 // 地址：0xc06b8974
 // 组件：Linux

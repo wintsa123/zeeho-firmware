@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_list_insert_tail、__local_bh_enable_ip 的调用。
+// 功能：实现 rtw_enqueue_recvbuf：设置、写入或发送数据；调用 rtw_list_insert_tail、__local_bh_enable_ip，读写参数对象字段，返回处理结果。
 // 名称：rtw_enqueue_recvbuf
 // 地址：0x49f54
 // 组件：8733bs.ko

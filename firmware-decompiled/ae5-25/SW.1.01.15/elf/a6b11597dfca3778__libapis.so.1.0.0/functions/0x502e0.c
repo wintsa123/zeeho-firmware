@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 upgradeSystem 的调用。
+// 功能：启动系统升级流程的简单封装：调用 upgradeSystem 后返回 0。
 // 名称：upgradePack
 // 地址：0x502e0
 // 组件：libapis.so.1.0.0

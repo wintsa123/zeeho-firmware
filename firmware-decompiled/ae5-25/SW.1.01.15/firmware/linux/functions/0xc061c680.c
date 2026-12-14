@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __skb_checksum 的调用。
+// 功能：对整个 skb 计算校验和的外层封装，以偏移 0、长度 skb->len 调用 __skb_checksum。
 // 名称：skb_checksum
 // 地址：0xc061c680
 // 组件：Linux

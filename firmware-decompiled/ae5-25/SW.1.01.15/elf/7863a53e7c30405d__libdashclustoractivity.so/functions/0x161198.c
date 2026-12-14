@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：解压进度转换：进度超过 99 时截为 100，按 0.2 缩放并加 25（25-45 区间）后调用 upgradeProgress。
 // 名称：unZIPProgress
 // 地址：0x161198
 // 组件：libdashclustoractivity.so

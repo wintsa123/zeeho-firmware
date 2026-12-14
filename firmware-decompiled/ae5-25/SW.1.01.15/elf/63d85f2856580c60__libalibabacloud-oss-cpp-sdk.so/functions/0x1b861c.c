@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::clear、std::__cxx11::string::empty 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 std::__cxx11::string::clear、FUN_001c492c、FUN_001c45e4、FUN_001c45fe、FUN_001c4616，使用字符串 "A valid JSON document must be either an array…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_001b861c
 // 地址：0x1b861c
 // 组件：libalibabacloud-oss-cpp-sdk.so

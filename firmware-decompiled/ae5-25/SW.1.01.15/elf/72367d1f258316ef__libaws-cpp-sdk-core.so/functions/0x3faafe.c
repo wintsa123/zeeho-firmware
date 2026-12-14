@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 use_count 的调用。
+// 功能：给 weak_ptr<InputStream> 赋观察目标：use_count 为 0 时保存 InputStream 裸指针并复制弱计数。
 // 名称：_M_assign
 // 地址：0x3faafe
 // 组件：libaws-cpp-sdk-core.so

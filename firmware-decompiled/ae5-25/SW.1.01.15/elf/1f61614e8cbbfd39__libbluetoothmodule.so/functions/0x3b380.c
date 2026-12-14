@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：把底层连接状态码映射为 AP 侧使用的 BtConnState：仅保留 1/2/3，其余映射为 0。
 // 名称：BtConnStateSwitchToAP
 // 地址：0x3b380
 // 组件：libbluetoothmodule.so

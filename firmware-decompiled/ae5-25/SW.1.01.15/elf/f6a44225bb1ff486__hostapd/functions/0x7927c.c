@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00027d9a、FUN_00034542、FUN_00033bd0、FUN_000337a0、Request，使用字符串 "wmm action received is not from associated wm…"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0007927c
 // 地址：0x7927c
 // 组件：hostapd

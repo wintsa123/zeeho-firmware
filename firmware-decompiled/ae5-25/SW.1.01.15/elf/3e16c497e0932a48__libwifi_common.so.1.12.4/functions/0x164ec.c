@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 serialization：处理相关业务逻辑；调用 network::WMSItemCommon::serialization，读写参数对象字段，返回处理结果。
 // 名称：serialization
 // 地址：0x164ec
 // 组件：libwifi_common.so.1.12.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_init_copy_from_cursor 的调用。
+// 功能：按字符串游标解析 URI：清零并初始化 100 字节 URI，复制输入字节到内部缓冲，调用 FUN_00570d50 完成解析，分配失败返回 -1
 // 名称：aws_uri_init_parse
 // 地址：0x570dc0
 // 组件：libaws-cpp-sdk-core.so

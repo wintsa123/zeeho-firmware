@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_runtime_error、__xstat64 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 _gfortran_runtime_error、FUN_00022ab8、__xstat64、free、__lxstat64，使用字符串 "Array rank of SARRAY is not 1."，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a46c0
 // 地址：0xa46c0
 // 组件：libgfortran.so.5.0.0

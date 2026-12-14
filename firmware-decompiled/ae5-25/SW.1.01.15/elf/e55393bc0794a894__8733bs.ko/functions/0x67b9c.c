@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 == 0。
+// 功能：实现 rtw_is_file_readable：检查条件或比较数据并返回判断结果；调用 FUN_0006718a。
 // 名称：rtw_is_file_readable
 // 地址：0x67b9c
 // 组件：8733bs.ko

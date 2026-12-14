@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 puVar1 偏移 3 处的操作。
+// 功能：实现 jinit_input_controller：处理相关业务逻辑；读写参数对象字段，使用常量 0x1b4。
 // 名称：jinit_input_controller
 // 地址：0x2b640
 // 组件：libjpeg.so.62.2.0

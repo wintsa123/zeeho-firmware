@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：返回链表尾节点（list->tail.prev）并校验链表非空。
 // 名称：FUN_00407f1c
 // 地址：0x407f1c
 // 组件：libaws-cpp-sdk-core.so

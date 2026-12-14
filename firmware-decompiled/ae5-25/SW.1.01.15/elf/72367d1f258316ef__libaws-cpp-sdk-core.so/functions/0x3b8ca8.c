@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在 map 节点分配器复制路径上调用 __do_alloc_on_copy，按分配器传播规则拷贝 allocator<node>。
 // 名称：__alloc_on_copy<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>
 // 地址：0x3b8ca8
 // 组件：libaws-cpp-sdk-core.so

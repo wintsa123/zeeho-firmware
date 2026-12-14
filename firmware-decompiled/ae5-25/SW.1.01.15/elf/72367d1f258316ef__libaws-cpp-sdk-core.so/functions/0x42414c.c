@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_fatal_assert_library_initialized、aws_http_client_connect_internal 的调用。
+// 功能：HTTP 客户端连接入口：检查 HTTP/2 prior knowledge 与 TLS 的冲突，按是否配置代理及代理类型选择代理连接函数或直连内部函数。
 // 名称：aws_http_client_connect
 // 地址：0x42414c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、VectorUnsignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0002603c、FUN_00025f94、FUN_00091444、FUN_000104c8、FUN_000299c4，使用字符串 "Too few arguments for builtin"，并访问全局量 LAB_0002a9be，按多分支选择处理路径。
 // 名称：FUN_0002a8f8
 // 地址：0x2a8f8
 // 组件：busybox

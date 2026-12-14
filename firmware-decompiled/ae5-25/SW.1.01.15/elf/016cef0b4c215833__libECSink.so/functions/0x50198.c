@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 _Destroy<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>：清理、释放相关资源或注销对象；调用 std::shared_ptr<OALServiceBase>*, std::shared_ptr<OALServiceBase> >、std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>、_Destroy<std::shared_ptr<OA…
 // 名称：_Destroy<std::shared_ptr<OALServiceBase>*,std::shared_ptr<OALServiceBase>>
 // 地址：0x50198
 // 组件：libECSink.so

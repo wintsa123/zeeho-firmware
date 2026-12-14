@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的启用路径（usb_enable_endpoint），调用 usb_hcd_reset_endpoint。
+// 功能：启用端点：按端点地址方向登记到 dev->ep_in/ep_out 数组并置 ep->enabled，skip_reset 为假时先复位端点。
 // 名称：usb_enable_endpoint
 // 地址：0xc05c2bc4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00017c9c、android::RefBase::incStrong、android::RefBase::decStrong、__assert_fail、get，使用字符串 "WifiStateMachine"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0001fb84
 // 地址：0x1fb84
 // 组件：networkmanager

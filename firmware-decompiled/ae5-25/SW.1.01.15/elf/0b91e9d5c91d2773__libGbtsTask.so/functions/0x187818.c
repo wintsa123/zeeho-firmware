@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtScNotifyUpperBondCfm、CsrPmemAlloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 CsrBtScNotifyUpperBondCfm、__stack_chk_fail、CsrPmemAlloc、CsrSchedMessagePut、tbdaddr_copy_from_bd_addr，操作全局量 LAB_0018787a、LAB_000dfd6c，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00187818
 // 地址：0x187818
 // 组件：libGbtsTask.so

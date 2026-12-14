@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write_dirty_buffer、__wait_on_buffer 的调用。
+// 功能：同步 buffer_head 数组：对每个脏 buffer 调用 write_dirty_buffer 并 __wait_on_buffer 等待写完成。
 // 名称：fat_sync_bhs
 // 地址：0xc04dbd94
 // 组件：Linux

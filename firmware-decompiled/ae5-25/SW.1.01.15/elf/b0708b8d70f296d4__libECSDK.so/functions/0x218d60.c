@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CMS_get0_SignerInfos、sk_num 的调用。
+// 功能：实现 cms_SignedData_final：处理相关业务逻辑；调用 CMS_get0_SignerInfos、sk_num、sk_value、EVP_MD_CTX_init、ERR_put_error，使用字符串 "cms_sd.c"，并访问全局量 LAB_00218e54，根据条件分支处理。
 // 名称：cms_SignedData_final
 // 地址：0x218d60
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：OTAControl::demo_state_logcb()：AIoT 状态日志回调，状态码不是 -0x40e 时以 QDebug 输出 message 字符串，始终返回 0。
 // 名称：demo_state_logcb
 // 地址：0x34454
 // 组件：libapis.so.1.0.0

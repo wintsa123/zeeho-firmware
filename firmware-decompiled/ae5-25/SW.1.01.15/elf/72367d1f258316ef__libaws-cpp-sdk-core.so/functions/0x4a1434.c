@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：启用连接基于 sendmsg/cork 的托管 I/O 模式
 // 名称：s2n_connection_use_corked_io
 // 地址：0x4a1434
 // 组件：libaws-cpp-sdk-core.so

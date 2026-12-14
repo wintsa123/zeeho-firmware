@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_iter_begin、aws_hash_iter_done 的调用。
+// 功能：遍历哈希表并回调每个条目：初始化迭代器，循环调用回调；回调返回位0控制是否继续，返回位1触发删除当前条目，返回位2则中止并向调用者报告错误（若未设置错误码则设置错误3）。
 // 名称：aws_hash_table_foreach
 // 地址：0x5670c4
 // 组件：libaws-cpp-sdk-core.so

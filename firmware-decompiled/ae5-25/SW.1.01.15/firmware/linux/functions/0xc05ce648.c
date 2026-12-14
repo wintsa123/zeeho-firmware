@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_get_host_dev、kmem_cache_alloc 的调用。
+// 功能：Sierra 无线调制解调器存储模式初始化：读取 SWOC 信息（重试 3 次），若为 USB 接口则创建 sysfs 文件，否则切换到存储模式。
 // 名称：sierra_ms_init
 // 地址：0xc05ce648
 // 组件：Linux

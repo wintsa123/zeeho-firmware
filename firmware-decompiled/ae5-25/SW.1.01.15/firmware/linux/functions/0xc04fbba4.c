@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __put_user_4、store_msg 的调用。
+// 功能：把消息内容填充到用户态接收缓冲：用 __put_user 写 mtype，再调用 store_msg 拷贝消息正文。
 // 名称：do_msg_fill
 // 地址：0xc04fbba4
 // 组件：Linux

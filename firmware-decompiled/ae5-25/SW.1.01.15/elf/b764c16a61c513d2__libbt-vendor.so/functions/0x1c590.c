@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 handle_l2cap_con_rsp、find_profile_by_handle_dcid_scid 的调用。
+// 功能：实现 rtk_parse_l2cap_data：解析输入并执行相应处理流程；调用 FUN_0001b100、handle_l2cap_con_rsp、pthread_mutex_lock、find_profile_by_handle_dcid_scid、find_connection_by_handle，使用字符串 "L2CAP_CONNECTION_RESP, handle=%x, dcid=%x, sc…"，并访问全局量 LAB_0001c2f8，按多分支选择处理路径。
 // 名称：rtk_parse_l2cap_data
 // 地址：0x1c590
 // 组件：libbt-vendor.so

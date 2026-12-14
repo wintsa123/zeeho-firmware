@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_validate_server_connect_req、rfc_send_dm_frame 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 rfc_validate_server_connect_req、rfc_send_dm_frame、CsrPmemFree、rfc_timer_cancel、crank_channel_fsm，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000ea1e4
 // 地址：0xea1e4
 // 组件：libGbtsTask.so

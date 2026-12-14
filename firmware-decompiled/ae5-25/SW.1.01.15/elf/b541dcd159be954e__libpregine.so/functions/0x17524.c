@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffffffc8 写入 param_1 偏移 4 处的操作。
+// 功能：实现 IPC_MwCallBk_SetChkTranCtlFunc_Handler：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0xffffffc8，返回处理结果。
 // 名称：IPC_MwCallBk_SetChkTranCtlFunc_Handler
 // 地址：0x17524
 // 组件：libpregine.so

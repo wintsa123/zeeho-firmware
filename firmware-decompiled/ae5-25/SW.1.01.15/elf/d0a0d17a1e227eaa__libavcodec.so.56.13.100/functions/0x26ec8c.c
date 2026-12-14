@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_log、av_mul_q 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 av_log、FUN_00268e10、FUN_00268bf8、av_mul_q、VectorShiftRight，使用字符串 "frame skip %d "，并访问全局量 LAB_0026ed16，根据条件分支处理。
 // 名称：FUN_0026ec8c
 // 地址：0x26ec8c
 // 组件：libavcodec.so.56.13.100

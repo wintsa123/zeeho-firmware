@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _find_first_bit_le、_find_next_bit_le 的调用。
+// 功能：注册 frontswap 后端操作表：把新 ops 挂到全局链表头（cmpxchg 循环），开启静态分支键，并对各交换区调用 ops 的初始化/激活回调
 // 名称：frontswap_register_ops
 // 地址：0xc0489a90
 // 组件：Linux

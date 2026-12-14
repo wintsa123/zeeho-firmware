@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、__ipv6_sock_mc_close 的调用。
+// 功能：持rtnl_lock调用__ipv6_sock_mc_close清理套接字全部IPv6组播成员的包装函数。
 // 名称：ipv6_sock_mc_close
 // 地址：0xc06b3bec
 // 组件：Linux

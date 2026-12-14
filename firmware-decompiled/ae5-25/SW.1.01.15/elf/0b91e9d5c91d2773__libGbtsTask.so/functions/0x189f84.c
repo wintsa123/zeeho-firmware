@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmSmSendRepairRes、CsrBtScResetInstData 的调用。
+// 功能：实现 CsrBtScDmRemoveDeviceCfmRebondS：清理、释放相关资源或注销对象；调用 CsrBtCmSmSendRepairRes、__stack_chk_fail、CsrBtScResetInstData，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScDmRemoveDeviceCfmRebondS
 // 地址：0x189f84
 // 组件：libGbtsTask.so

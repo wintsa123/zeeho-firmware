@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::IsRowHidden 的调用。
+// 功能：AmbientLight::UpOperator：当前行非 0 时上移一行，为 0 时取模型总行数回绕到末行，并按隐藏行跳过循环（IsRowHidden 仅传控件参数，反编译逻辑可能失真），最后 SetSelectRow。
 // 名称：UpOperator
 // 地址：0x139c8a
 // 组件：libdashclustoractivity.so

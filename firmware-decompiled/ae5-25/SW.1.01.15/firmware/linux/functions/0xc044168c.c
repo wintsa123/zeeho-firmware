@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 8 处的操作。
+// 功能：重置 irq_data 的 chip、chip_data 等字段，使描述符恢复到未绑定芯片的初始状态
 // 名称：irq_domain_reset_irq_data
 // 地址：0xc044168c
 // 组件：Linux

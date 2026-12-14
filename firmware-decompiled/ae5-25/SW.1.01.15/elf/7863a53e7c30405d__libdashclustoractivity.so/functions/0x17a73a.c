@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strlen 的调用。
+// 功能：QRcode_encodeString8bit：按 8 位字节模式编码以 NUL 结尾的字符串，内部用 strlen 计算长度后转 FUN_0017a6ac 生成标准 QR。
 // 名称：QRcode_encodeString8bit
 // 地址：0x17a73a
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::selectionModel、QItemSelectionModel::isSelected 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001e79c、QAbstractItemView::selectionModel、QItemSelectionModel::isSelected，读写参数对象字段。
 // 名称：FUN_000227da
 // 地址：0x227da
 // 组件：libqtaccessiblewidgets.so

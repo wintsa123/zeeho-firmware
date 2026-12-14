@@ -1,4 +1,4 @@
-// 功能：功能未能确认；SCSI的释放路径（scsi_host_dev_release），调用 scsi_proc_hostdir_rm、destroy_workqueue、kthread_stop。
+// 功能：host 设备 release：移除 procfs 目录、停止工作队列和 EH 线程、释放请求队列/tag/命令池、释放 host 数据结构。
 // 名称：scsi_host_dev_release
 // 地址：0xc0596338
 // 组件：Linux

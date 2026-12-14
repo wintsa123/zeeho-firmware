@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00133604。
+// 功能：实现 getUpdateReportAPI[abi:cxx11]：设置、写入或发送数据；调用 CarbitECSDK::NetworkOTA::getUpdateReportAPI_abi_cxx11_、FUN_00133604，使用字符串 "/api/pkg/updateReport"，返回处理结果。
 // 名称：getUpdateReportAPI[abi:cxx11]
 // 地址：0x133988
 // 组件：libECSDK.so

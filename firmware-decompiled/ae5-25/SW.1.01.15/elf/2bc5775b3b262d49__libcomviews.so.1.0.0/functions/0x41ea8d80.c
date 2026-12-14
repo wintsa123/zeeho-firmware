@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：估算 ECI 头位数：编号 <0x80 为 12 位、<0x4000 为 20 位、否则 28 位。
 // 名称：QRinput_estimateBitsModeECI
 // 地址：0x41ea8d80
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_get_object 的调用。
+// 功能：实现 asn1_GetSequence：查询、读取或获取所需数据；调用 ASN1_get_object，根据条件分支处理，返回处理结果。
 // 名称：asn1_GetSequence
 // 地址：0x1e1274
 // 组件：libECSDK.so

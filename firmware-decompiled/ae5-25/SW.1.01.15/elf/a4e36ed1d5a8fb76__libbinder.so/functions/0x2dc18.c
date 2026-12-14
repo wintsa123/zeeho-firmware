@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Parcel::writeInt32、set_sched_policy 的调用。
+// 功能：实现 joinThreadPool：中止执行流程或报告断言失败；调用 android::IPCThreadState::joinThreadPool、Parcel::writeInt32、set_sched_policy、processPendingDerefs、getAndExecuteCommand，使用字符串 "IPCThreadState"，并访问全局量 LAB_0002dc7a，根据条件分支处理。
 // 名称：joinThreadPool
 // 地址：0x2dc18
 // 组件：libbinder.so

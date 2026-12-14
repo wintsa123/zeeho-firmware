@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_ALGOR_new、ERR_put_error 的调用。
+// 功能：实现 PKCS7_simple_smimecap：处理相关业务逻辑；调用 X509_ALGOR_new、ERR_put_error、ASN1_OBJECT_free、OBJ_nid2obj、sk_push，使用字符串 "pk7_attr.c"，并访问全局量 LAB_001bda8a，根据条件分支处理。
 // 名称：PKCS7_simple_smimecap
 // 地址：0x1bda40
 // 组件：libECSDK.so

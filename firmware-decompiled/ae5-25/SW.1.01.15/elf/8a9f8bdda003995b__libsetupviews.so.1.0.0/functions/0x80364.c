@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open64、write 的调用。
+// 功能：TcTouchConfig::SaveDevice：打开 /dev/touch_conf 写入缓冲区中的配置数据，检查写入字节数是否等于数据长度后返回结果。
 // 名称：SaveDevice
 // 地址：0x80364
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_rtw_memcmp 的调用。
+// 功能：实现 rtw_p2p_set：设置、写入或发送数据；调用 printk、_rtw_memcmp、rtw_p2p_enable、set_channel_bwmode、_rtw_memset，使用字符串 "%s%sRTW: [%s] extra = %s "，并访问全局量 LAB_0006e52c，根据条件分支处理。
 // 名称：rtw_p2p_set
 // 地址：0x6e4dc
 // 组件：8733bs.ko

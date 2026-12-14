@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_ematch_data 的调用。
+// 功能：实现 rtnl_ematch_text_set_to：设置、写入或发送数据；调用 rtnl_ematch_data，读写参数对象字段。
 // 名称：rtnl_ematch_text_set_to
 // 地址：0x2baf0
 // 组件：libnl-route-3.so.200.26.0

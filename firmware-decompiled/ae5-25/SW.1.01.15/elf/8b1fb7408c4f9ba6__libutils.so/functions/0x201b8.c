@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、FdPrinter::FdPrinter 的调用。
+// 功能：实现 dump：输出日志或调试信息；调用 android::ProcessCallStack::dump、__android_log_print、indent、FdPrinter::FdPrinter、print，使用字符串 "ProcessCallStack"，并访问全局量 DAT_0002100b，根据条件分支处理。
 // 名称：dump
 // 地址：0x201b8
 // 组件：libutils.so

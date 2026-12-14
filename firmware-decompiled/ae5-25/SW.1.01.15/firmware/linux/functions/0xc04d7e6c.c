@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fat_get_short_entry、__brelse 的调用。
+// 功能：统计 FAT 目录中的子目录数量：遍历目录项并计数有效子目录（跳过 . 和 ..）。
 // 名称：fat_subdirs
 // 地址：0xc04d7e6c
 // 组件：Linux

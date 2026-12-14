@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 att_find_info_cfm 的调用。
+// 功能：实现 att_find_info_req：查询、读取或获取所需数据；调用 FUN_0027c72c、att_find_info_cfm、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：att_find_info_req
 // 地址：0x27caec
 // 组件：libGbtsTask.so

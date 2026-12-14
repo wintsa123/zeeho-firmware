@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：获取来电设备的蓝牙地址：刷新 this+0x58 缓冲后清零并复制到 this+0x5c 返回。
 // 名称：BTPhoneIMPL_getIncomingCallPhone
 // 地址：0x3d25c
 // 组件：libbluetoothmodule.so

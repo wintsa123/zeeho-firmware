@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QAbstractItemView::closeEditor。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41929a78、FUN_41929d4e、FUN_41929bf2、FUN_41929ad8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_419270ba
 // 地址：0x419270ba
 // 组件：libQt5Widgets.so.5.3.2

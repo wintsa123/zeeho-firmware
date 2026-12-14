@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 dentry 重新加入 dcache 哈希链：取父目录哈希值、加 dentry->d_lock 与父目录 d_lock，若尚未 hash 则插入父 d_hash 并设置 DCACHE_OP_HASH 对应状态。
 // 名称：d_rehash
 // 地址：0xc049fa3c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：实现 GOMP_critical_start：初始化、分配或创建对象并建立所需关联；调用 DataMemoryBarrier、ExclusiveAccess、hasExclusiveAccess、FUN_000258e4，操作全局量 DAT_000423b8、LAB_00019e9a，根据条件分支处理，包含循环遍历。
 // 名称：GOMP_critical_start
 // 地址：0x19e7c
 // 组件：libgomp.so.1.0.0

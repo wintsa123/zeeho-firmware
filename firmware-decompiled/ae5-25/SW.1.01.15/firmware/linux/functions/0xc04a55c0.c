@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mnt_pin_kill 的调用。
+// 功能：cleanup_mnt：mount 引用归零后的清理：mnt_pin_kill 清除 pinning、__fsnotify_vfsmount_delete 通知、dput 根 dentry、deactivate_super 释放 superblock、mnt_free_id 回收 id，最后 call_rcu_sched 延迟释放 mount。
 // 名称：cleanup_mnt
 // 地址：0xc04a55c0
 // 组件：Linux

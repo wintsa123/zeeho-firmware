@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CodedInputStream 的调用。
+// 功能：实现 ParsePartialFromArray：解析输入并执行相应处理流程；调用 google::protobuf::MessageLite::ParsePartialFromArray、io::CodedInputStream::~CodedInputStream，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：ParsePartialFromArray
 // 地址：0x5a4f4
 // 组件：libprotobuf.so.8.0.0

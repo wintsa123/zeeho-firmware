@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_monitor_xmit_entry、rtw_mstat_update 的调用。
+// 功能：实现 rtw_xmit_entry：处理相关业务逻辑；调用 rtw_monitor_xmit_entry、rtw_mstat_update、_rtw_xmit_entry，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：rtw_xmit_entry
 // 地址：0x7a158
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextStream::reset 的调用。
+// 功能：实现 reset：清理、释放相关资源或注销对象；调用 QTextStream::reset，返回处理结果。
 // 名称：reset
 // 地址：0x4155d5e6
 // 组件：libQt5Core.so.5.3.2

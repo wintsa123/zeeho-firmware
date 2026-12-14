@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取队列随机性标志：根据 QUEUE_FLAG_RANDOM 位输出 0 或 1，并返回显示长度。
 // 名称：queue_show_random
 // 地址：0xc051cbbc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 creat64、__errno_location 的调用。
+// 功能：实现 config_save_file：设置、写入或发送数据；调用 creat64、__errno_location、strerror、fprintf、s，使用字符串 "[config_utils][E] %s(%d) create %s error:%s"，根据条件分支处理，包含循环遍历。
 // 名称：config_save_file
 // 地址：0x42185218
 // 组件：libcutils.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlSchemaFreeFacet、xmlRegFreeRegexp 的调用。
+// 功能：实现 xmlSchemaFreeType：清理、释放相关资源或注销对象；调用 FUN_00076cc8、xmlSchemaFreeFacet、FUN_00075b74、xmlRegFreeRegexp，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：xmlSchemaFreeType
 // 地址：0x81fa0
 // 组件：libxml2.so.2.7.8

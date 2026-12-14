@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：SCSI 命令中止：若当前命令与请求匹配则置中止标志、调用 usb_stor_stop_transport 取消在飞 URB，并等待控制线程完成。
 // 名称：command_abort
 // 地址：0xc05cc85c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_is_locked、printk 的调用。
+// 功能：实现IP_MSFILTER getsockopt：按指定组查源过滤状态，把msfilter结构及源地址列表经__put_user/arm_copy_to_user回拷用户态。
 // 名称：ip_mc_msfget
 // 地址：0xc067c700
 // 组件：Linux

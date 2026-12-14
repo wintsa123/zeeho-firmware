@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_rx_chk_limit、printk 的调用。
+// 功能：实现 proc_get_rx_chk_limit：查询、读取或获取所需数据；调用 rtw_get_rx_chk_limit、printk、seq_printf，使用字符串 "%s%sRTW: Rx chk limit : %d "，根据条件分支处理，读写参数对象字段。
 // 名称：proc_get_rx_chk_limit
 // 地址：0x8847a
 // 组件：8733bs.ko

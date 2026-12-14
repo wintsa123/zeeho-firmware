@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0xf4c 处的操作。
+// 功能：实现 SSL_set_block_padding：设置、写入或发送数据；根据条件分支处理，读写参数对象字段，使用常量 0xf4c、0x4001，返回处理结果。
 // 名称：SSL_set_block_padding
 // 地址：0x35e3c
 // 组件：libssl.so.1.1

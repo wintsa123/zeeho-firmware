@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：Json::Value::compare：先判断 this < param_1，成立返回 -1；否则判断 this > param_1，成立返回 1，否则返回 0。
 // 名称：compare
 // 地址：0x73e20
 // 组件：libECSDKFramework.so

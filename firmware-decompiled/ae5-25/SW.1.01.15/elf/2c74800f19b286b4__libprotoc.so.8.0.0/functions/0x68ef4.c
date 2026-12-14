@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__throw_length_error、std::__cxx11::string::_M_append 的调用。
+// 功能：实现 ModuleLevelMessageName[abi:cxx11]：输出日志或调试信息；调用 google::protobuf::compiler::python::Generator::ModuleLevelMessageName_abi_cxx11_、std::__cxx11::string::_M_construct<char_const*>、FUN_00068b90、operator_delete、FUN_00068cb0，使用字符串 "basic_string::append"，并访问全局量 …
 // 名称：ModuleLevelMessageName[abi:cxx11]
 // 地址：0x68ef4
 // 组件：libprotoc.so.8.0.0

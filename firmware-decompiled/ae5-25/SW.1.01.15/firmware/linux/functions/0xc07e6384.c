@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、CARRY4 的调用。
+// 功能：从 memblock 中释放一段物理内存区间：对地址做页对齐校验后调用 memblock_remove_range 移除该范围，参数越界或不对齐时打印提示并返回。
 // 名称：free_bootmem
 // 地址：0xc07e6384
 // 组件：Linux

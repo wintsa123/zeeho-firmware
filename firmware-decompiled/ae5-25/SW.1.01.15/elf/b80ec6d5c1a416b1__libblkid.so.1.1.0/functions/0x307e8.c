@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getenv、strtoul 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、getenv、strtoul、strcmp、getuid，使用字符串 "LOOPDEV_DEBUG"，并访问全局量 DAT_0004f8a4，根据条件分支处理。
 // 名称：FUN_000307e8
 // 地址：0x307e8
 // 组件：libblkid.so.1.1.0

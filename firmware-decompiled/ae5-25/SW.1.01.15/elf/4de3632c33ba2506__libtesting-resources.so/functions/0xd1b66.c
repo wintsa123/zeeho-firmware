@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：循环构造：从 move_iterator<TestPartResult*> 区间逐个 _Construct 移动构造未初始化 TestPartResult，返回尾指针。
 // 名称：__uninit_copy<std::move_iterator<testing::TestPartResult*>,testing::TestPartResult*>
 // 地址：0xd1b66
 // 组件：libtesting-resources.so

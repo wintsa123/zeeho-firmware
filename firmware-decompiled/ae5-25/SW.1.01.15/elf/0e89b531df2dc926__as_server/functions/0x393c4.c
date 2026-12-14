@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fopen、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 fopen、__errno_location、strerror、FUN_0003a7c0、file，使用字符串 "/media/flash/nvm/audio_data_dump.cfg"，并访问全局量 DAT_0005859c，根据条件分支处理。
 // 名称：FUN_000393c4
 // 地址：0x393c4
 // 组件：as_server

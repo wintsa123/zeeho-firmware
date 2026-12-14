@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、proc_mkdir_data 的调用。
+// 功能：实现 rtw_odm_proc_init：初始化、分配或创建对象并建立所需关联；调用 warn_slowpath_null、proc_mkdir_data、proc_create_data，使用字符串 "../sdk/wifi/drivers/rtl8733bs/os_dep/linux/rt…"，并访问全局量 PTR___this_module_001222bc，根据条件分支处理。
 // 名称：rtw_odm_proc_init
 // 地址：0x8944a
 // 组件：8733bs.ko

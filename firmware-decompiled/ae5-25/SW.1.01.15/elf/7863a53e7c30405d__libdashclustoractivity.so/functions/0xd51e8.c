@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ACCobj_showInit、QAbstractAnimation::start 的调用。
+// 功能：platformtheme::Animation_Astart_init：ACC 场景入场动画入口，置 this+0x574=3，调用 ACCobj_showInit(this,true) 显示 ACC 界面并启动 this+0x504 的动画，输出日志。
 // 名称：Animation_Astart_init
 // 地址：0xd51e8
 // 组件：libdashclustoractivity.so

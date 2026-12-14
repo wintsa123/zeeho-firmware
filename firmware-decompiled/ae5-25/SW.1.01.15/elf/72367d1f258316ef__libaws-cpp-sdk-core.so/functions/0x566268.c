@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hash_table_state_is_valid、aws_fatal_assert 的调用。
+// 功能：由哈希表槽位指针计算槽位下标：校验表状态，按 (entry - (map+0x30))/16 计算并断言下标小于容量，返回下标。
 // 名称：FUN_00566268
 // 地址：0x566268
 // 组件：libaws-cpp-sdk-core.so

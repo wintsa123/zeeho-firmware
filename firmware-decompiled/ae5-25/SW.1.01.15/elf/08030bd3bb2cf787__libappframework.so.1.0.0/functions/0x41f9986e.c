@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。
+// 功能：QMapNode<QString,QSharedPointer<QPluginLoader>>::copy：拷贝插件加载器映射节点，复制键、加载器智能指针及左右子树。
 // 名称：copy
 // 地址：0x41f9986e
 // 组件：libappframework.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_event_stream_compute_headers_required_buffer_len 的调用。
+// 功能：把 headers 写入缓冲区：计算所需字节数，aws_byte_buf_from_empty_array 建立输出视图，再调用内部 write_headers_to_buffer 完成序列化。
 // 名称：aws_event_stream_write_headers_to_buffer
 // 地址：0x403104
 // 组件：libaws-cpp-sdk-core.so

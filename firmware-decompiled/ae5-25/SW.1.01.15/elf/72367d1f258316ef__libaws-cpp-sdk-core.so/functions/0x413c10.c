@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_byte_buf_init 的调用。
+// 功能：分配 Cognito 请求上下文：calloc 0x44 字节，初始化 0x1000 字节缓冲，增加 provider 引用并保存回调与用户上下文。
 // 名称：FUN_00413c10
 // 地址：0x413c10
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Logging::GetLogSystem、std::__cxx11::ostringstream::ostringstream 的调用。
+// 功能：AWSProfileConfigLoader 的 PersistProfiles 实现：持久化指定 profile 映射并更新当前配置缓存。
 // 名称：PersistProfiles
 // 地址：0x381a24
 // 组件：libaws-cpp-sdk-core.so

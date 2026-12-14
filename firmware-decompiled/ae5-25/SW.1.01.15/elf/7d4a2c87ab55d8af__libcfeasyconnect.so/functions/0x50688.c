@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTouchEvent::TouchPoint::TouchPoint 的调用。
+// 功能：QList<QTouchEvent::TouchPoint>::node_copy：对区间内每个节点调用 TouchPoint 的拷贝构造函数逐个复制。
 // 名称：node_copy
 // 地址：0x50688
 // 组件：libcfeasyconnect.so

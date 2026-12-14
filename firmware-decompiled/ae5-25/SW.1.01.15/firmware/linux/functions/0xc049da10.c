@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、__generic_block_fiemap 的调用。
+// 功能：对基于 buffer_head 的简单文件系统做 fiemap 的包装：按 inode 锁（down_write/up_write）保护后调用 __generic_block_fiemap。
 // 名称：generic_block_fiemap
 // 地址：0xc049da10
 // 组件：Linux

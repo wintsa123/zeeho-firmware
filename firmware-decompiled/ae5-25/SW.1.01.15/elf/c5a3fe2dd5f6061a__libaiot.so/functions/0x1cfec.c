@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_int2str、core_sprintf 的调用。
+// 功能：实现 aiot_download_report_progress：处理相关业务逻辑；调用 core_int2str、core_sprintf、_ota_publish_base，使用字符串 "%s%s%s"，并访问全局量 DAT_000392b8，根据条件分支处理。
 // 名称：aiot_download_report_progress
 // 地址：0x1cfec
 // 组件：libaiot.so

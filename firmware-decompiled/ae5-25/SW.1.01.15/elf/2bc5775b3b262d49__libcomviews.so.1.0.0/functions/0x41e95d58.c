@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SpIconButton::setStartTimer、SUB41 的调用。
+// 功能：Home 键长按处理：复位按钮定时器并模拟语音助手按键的按下与释放。
 // 名称：homeLongPress
 // 地址：0x41e95d58
 // 组件：libcomviews.so.1.0.0

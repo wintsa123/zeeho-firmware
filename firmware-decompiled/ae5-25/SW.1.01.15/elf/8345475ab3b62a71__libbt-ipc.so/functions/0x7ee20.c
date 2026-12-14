@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_FreeBuffer、WebRtcAec_FreeAec 的调用。
+// 功能：释放 WebRTC AEC 实例：校验指针后依次释放远端环形缓冲、AEC 核心、重采样器和主结构。
 // 名称：WebRtcAec_Free
 // 地址：0x7ee20
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::weakref_type::decWeak 的调用。
+// 功能：实现 do_destroy：清理、释放相关资源或注销对象；调用 android::RefBase::weakref_type::decWeak，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：do_destroy
 // 地址：0x2dbda
 // 组件：libusb_common.so.2.9.0

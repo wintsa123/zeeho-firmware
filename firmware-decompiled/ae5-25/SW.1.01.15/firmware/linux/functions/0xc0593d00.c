@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_start_io_acct、HintPreloadData 的调用。
+// 功能：zram 单页读写核心：读路径从 zsmalloc 解压/零页补零到页缓存；写路径压缩数据、识别全零页、分配 zs 对象保存并更新统计。
 // 名称：zram_bvec_rw
 // 地址：0xc0593d00
 // 组件：Linux

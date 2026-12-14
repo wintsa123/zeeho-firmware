@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCleanupEncodingAliases 的调用。
+// 功能：实现 xmlCleanupCharEncodingHandlers：清理、释放相关资源或注销对象；调用 xmlCleanupEncodingAliases，操作全局量 DAT_000d6df0、DAT_000d6df4，根据条件分支处理，包含循环遍历。
 // 名称：xmlCleanupCharEncodingHandlers
 // 地址：0x2f474
 // 组件：libxml2.so.2.7.8

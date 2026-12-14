@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_list_service_receive_plist 的调用。
+// 功能：实现 lockdownd_receive：查询、读取或获取所需数据；调用 property_list_service_receive_plist，操作全局量 DAT_00024a20，根据条件分支处理，返回处理结果。
 // 名称：lockdownd_receive
 // 地址：0x18f10
 // 组件：libimobiledevice-1.0.so.6.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlDocGetRootElement、xmlStrEqual 的调用。
+// 功能：实现 xmlValidateRoot：检查条件或比较数据并返回判断结果；调用 xmlDocGetRootElement、FUN_0004bec4、xmlStrEqual、xmlBuildQName、FUN_0004bda8，使用字符串 "no root element "，并访问全局量 DAT_000a6aea，根据条件分支处理。
 // 名称：xmlValidateRoot
 // 地址：0x50240
 // 组件：libxml2.so.2.7.8

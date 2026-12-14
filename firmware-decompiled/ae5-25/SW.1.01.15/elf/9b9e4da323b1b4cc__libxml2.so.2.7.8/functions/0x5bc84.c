@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2[1] == 0x12。
+// 功能：实现 xmlXPathNodeSetAddUnique：设置、写入或发送数据；调用 FUN_00059b1a、FUN_00059e30，使用字符串 "growing nodeset "，并访问全局量 LAB_0005bca4，根据条件分支处理。
 // 名称：xmlXPathNodeSetAddUnique
 // 地址：0x5bc84
 // 组件：libxml2.so.2.7.8

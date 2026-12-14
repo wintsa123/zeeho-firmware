@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_workqueue_key、software_udf 的调用。
+// 功能：初始化 cpuset 的 SMP 支持：创建工作队列 cpuset_migrate_mm 用于异步迁移内存，分配失败触发异常。
 // 名称：cpuset_init_smp
 // 地址：0xc07e4a62
 // 组件：Linux

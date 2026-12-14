@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、BIO_write 的调用。
+// 功能：实现 ASN1_GENERALIZEDTIME_print：输出日志或调试信息；调用 BIO_printf、BIO_write，使用字符串 "GMT"，并访问全局量 PTR_DAT_00320060，根据条件分支处理。
 // 名称：ASN1_GENERALIZEDTIME_print
 // 地址：0x21113c
 // 组件：libECSDK.so

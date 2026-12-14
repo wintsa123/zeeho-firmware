@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0009dd58、FUN_00097078。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0009dd58、FUN_00097078、FUN_0009dd94、FUN_0009ca14、FUN_0009ea28，使用字符串 "COLUMNS=%d;LINES=%d;export COLUMNS LINES; "，并访问全局量 DAT_000d9228，返回处理结果。
 // 名称：FUN_000358f8
 // 地址：0x358f8
 // 组件：busybox

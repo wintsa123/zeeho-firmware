@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv、QRspec_getVersionPattern 的调用。
+// 功能：构造普通 QR 版本帧：画定位/分隔/定时图形、对齐图形与版本信息，缓存模板后返回副本。
 // 名称：QRspec_newFrame
 // 地址：0x41ea9c70
 // 组件：libcomviews.so.1.0.0

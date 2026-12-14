@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_fifo_freep、pthread_cond_destroy 的调用。
+// 功能：实现 av_thread_message_queue_free：输出日志或调试信息；调用 av_fifo_freep、pthread_cond_destroy、pthread_mutex_destroy、av_freep，根据条件分支处理，读写参数对象字段。
 // 名称：av_thread_message_queue_free
 // 地址：0x3c834
 // 组件：libavutil.so.54.15.100

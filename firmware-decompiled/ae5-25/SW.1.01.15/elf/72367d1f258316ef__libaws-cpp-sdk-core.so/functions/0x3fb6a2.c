@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：标记结果已读取：用原子 CAS 检查 retrieved 标志，已读取时抛出 future_error(already_retrieved)，否则完成置位。
 // 名称：_M_set_retrieved_flag
 // 地址：0x3fb6a2
 // 组件：libaws-cpp-sdk-core.so

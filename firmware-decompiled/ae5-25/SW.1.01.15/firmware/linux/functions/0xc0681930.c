@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、HintPreloadData 的调用。
+// 功能：rhashtable释放回调：终止残留分片队列的定时器并inet_frag_destroy销毁。
 // 名称：inet_frags_free_cb
 // 地址：0xc0681930
 // 组件：Linux

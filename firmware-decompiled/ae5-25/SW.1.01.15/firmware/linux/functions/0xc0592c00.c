@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_destroy_tfm、free_pages 的调用。
+// 功能：释放单个压缩流：销毁 crypto tfm、释放 4K 临时页并释放流结构。
 // 名称：zcomp_strm_free
 // 地址：0xc0592c00
 // 组件：Linux

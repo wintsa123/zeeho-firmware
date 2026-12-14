@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、QTransform::mapRect 的调用。
+// 功能：实现 trueMatrix：处理相关业务逻辑；调用 QImage::trueMatrix、VectorSignedToFloat、QTransform::mapRect、QRectF::toAlignedRect、QTransform::QTransform，返回处理结果。
 // 名称：trueMatrix
 // 地址：0x41af1c34
 // 组件：libQt5Gui.so.5.3.2

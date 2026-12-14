@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_pm_qos_get_user_latency_tolerance、builtin_strncpy 的调用。
+// 功能：导出设备 latency tolerance：读取用户设置值，-1 输出 auto、INT_MAX 输出 any，否则输出数值。
 // 名称：pm_qos_latency_tolerance_show
 // 地址：0xc0589444
 // 组件：Linux

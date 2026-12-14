@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 previousSibling、isNull 的调用。
+// 功能：实现 previousSiblingElement：处理相关业务逻辑；调用 QDomNode::previousSiblingElement、previousSibling、isNull、QDomNode、QDomElement::QDomElement，操作全局量 LAB_0001f0d2，根据条件分支处理，包含循环遍历。
 // 名称：previousSiblingElement
 // 地址：0x1f07e
 // 组件：libQt5Xml.so.5.3.2

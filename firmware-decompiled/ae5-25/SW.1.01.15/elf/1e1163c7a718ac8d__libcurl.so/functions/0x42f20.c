@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_slist_append、curl_slist_free_all 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 curl_slist_append、curl_slist_free_all，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_00042f20
 // 地址：0x42f20
 // 组件：libcurl.so

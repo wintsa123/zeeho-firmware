@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__isoc99_sscanf 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strlen、__isoc99_sscanf、FUN_00024fe4、FUN_000204c8、designator，使用字符串 "DPP: Too short timestamp - assume expired key"，并访问全局量 DAT_000f729c，根据条件分支处理。
 // 名称：FUN_0002d3d8
 // 地址：0x2d3d8
 // 组件：wpa_supplicant

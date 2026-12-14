@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 ENGINE_ctrl：处理相关业务逻辑；调用 ERR_put_error、CRYPTO_THREAD_write_lock、DataMemoryBarrier、CRYPTO_THREAD_unlock、strcmp，使用字符串 "crypto/engine/eng_ctrl.c"，并访问全局量 DAT_001df5b4，按多分支选择处理路径。
 // 名称：ENGINE_ctrl
 // 地址：0xf9724
 // 组件：libcrypto.so.1.1

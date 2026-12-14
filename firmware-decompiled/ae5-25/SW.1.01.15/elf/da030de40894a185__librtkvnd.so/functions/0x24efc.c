@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 hw_config_cback：处理相关业务逻辑；调用 bw_debug、s、FUN_00024584、get_patch_entry、FUN_00024280，使用字符串 "sync timeout"，并访问全局量 LAB_00025080，按多分支选择处理路径。
 // 名称：hw_config_cback
 // 地址：0x24efc
 // 组件：librtkvnd.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc0509165 写入 param_1 偏移 0xc 处的操作。
+// 功能：准备 shash 算法：校验 blocksize/digestsize 等参数上限，设置算法类型指针、flags（0xe）与默认 export/import 回调。
 // 名称：shash_prepare_alg
 // 地址：0xc0508ee0
 // 组件：Linux

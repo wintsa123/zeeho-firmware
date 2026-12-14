@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::type、QImage::transformed 的调用。
+// 功能：实现 alphaMapForGlyph：处理相关业务逻辑；调用 QFontEngine::alphaMapForGlyph、QTransform::type、QImage::transformed、FUN_41ae7260、QImage::~QImage，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：alphaMapForGlyph
 // 地址：0x41b0cce2
 // 组件：libQt5Gui.so.5.3.2

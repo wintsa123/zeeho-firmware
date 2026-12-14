@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memparse 的调用。
+// 功能：解析 coherent_pool= 启动参数：用 memparse 解析大小并写入全局 DAT_c0805020(coherent DMA 池字节数)，返回0。
 // 名称：early_coherent_pool
 // 地址：0xc07e0190
 // 组件：Linux

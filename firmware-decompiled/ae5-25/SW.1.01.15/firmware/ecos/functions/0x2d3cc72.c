@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_9 != 8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d31168、FUN_ram_02d44ef4、FUN_ram_02d10b6c、FUN_ram_02d44b76、FUN_ram_02d44a08，使用字符串 "assertion failed: complexity >= SILK_PE_MIN_C…"，并访问全局量 LAB_ram_02d3cce0，根据条件分支处理。
 // 名称：FUN_ram_02d3cc72
 // 地址：0x2d3cc72
 // 组件：eCos

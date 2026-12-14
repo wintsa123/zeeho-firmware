@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、NAN 的调用。
+// 功能：提取噪声抑制的特征参数：计算谱起伏、对数能量等统计量并清零保留的特征队列。
 // 名称：WebRtcNs_FeatureParameterExtraction
 // 地址：0x87e08
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 pbVar4 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00f19ce4、FUN_00f197f0、FUN_00f57e40，使用字符串 "## Error: flags type check failure for "%s" <…"，并访问全局量 DAT_00f61c7d，按多分支选择处理路径。
 // 名称：FUN_00f0e2bc
 // 地址：0xf0e2bc
 // 组件：U-Boot

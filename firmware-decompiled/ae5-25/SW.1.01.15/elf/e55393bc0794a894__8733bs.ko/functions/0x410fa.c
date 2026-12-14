@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_bcn_keys_from_bss 的调用。
+// 功能：实现 rtw_update_bcn_keys_of_network：设置、写入或发送数据；调用 rtw_get_bcn_keys_from_bss，读写参数对象字段。
 // 名称：rtw_update_bcn_keys_of_network
 // 地址：0x410fa
 // 组件：8733bs.ko

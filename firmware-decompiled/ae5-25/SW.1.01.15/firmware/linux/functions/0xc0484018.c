@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __vmalloc_node_range 的调用。
+// 功能：__vmalloc 便捷封装：以当前 numa node 与 GFP 标志调用 __vmalloc_node_range 申请 size 大小的 vmalloc 内存，返回地址或 NULL。
 // 名称：__vmalloc
 // 地址：0xc0484018
 // 组件：Linux

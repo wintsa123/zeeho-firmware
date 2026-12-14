@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::remove 的调用。
+// 功能：实现 qUnregisterResourceData：清理、释放相关资源或注销对象；调用 FUN_41560d0e、FUN_414de02c、FUN_41560c7c、FUN_4156284a、FUN_41562854，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：qUnregisterResourceData
 // 地址：0x41562136
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、localtime_r 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001c320、VectorSignedToFloat、FUN_0001bfac、FUN_0007dbd8、localtime_r，使用字符串 "local time unavailable"，并访问全局量 DAT_00099404，根据条件分支处理。
 // 名称：FUN_0002c004
 // 地址：0x2c004
 // 组件：libsqlite3.so.0.8.6

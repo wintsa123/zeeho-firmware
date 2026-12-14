@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：PropertyDelegate::GetSYSPRO_NAME_AUTOLIGHT：读取属性 persist.sys.autolight 并返回 QString；读取结果为 "fail" 时记录日志，若传入默认值非空则用默认值回写属性并返回该默认值。
 // 名称：GetSYSPRO_NAME_AUTOLIGHT
 // 地址：0x117754
 // 组件：libdashclustoractivity.so

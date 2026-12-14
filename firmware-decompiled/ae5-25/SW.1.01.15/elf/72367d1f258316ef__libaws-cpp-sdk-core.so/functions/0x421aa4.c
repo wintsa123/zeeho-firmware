@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、ExclusiveAccess 的调用。
+// 功能：原子 fetch-and-add：通过 ARM 独占存取循环读取 *param_1，加上 param_2 后写回，返回旧值。
 // 名称：FUN_00421aa4
 // 地址：0x421aa4
 // 组件：libaws-cpp-sdk-core.so

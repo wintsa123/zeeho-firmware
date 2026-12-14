@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 读取队列 I/O 统计开关：把 QUEUE_FLAG_IO_STAT 标志显示为 0 或 1 文本。
 // 名称：queue_show_iostats
 // 地址：0xc051cbdc
 // 组件：Linux

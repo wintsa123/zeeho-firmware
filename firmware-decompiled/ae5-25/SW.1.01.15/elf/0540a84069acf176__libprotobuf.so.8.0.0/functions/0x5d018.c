@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_1[1] 分派处理分支。
+// 功能：实现 UnescapeCEscapeSequences：处理相关业务逻辑；调用 google::protobuf::UnescapeCEscapeSequences，按多分支选择处理路径，包含循环遍历，读写参数对象字段。
 // 名称：UnescapeCEscapeSequences
 // 地址：0x5d018
 // 组件：libprotobuf.so.8.0.0

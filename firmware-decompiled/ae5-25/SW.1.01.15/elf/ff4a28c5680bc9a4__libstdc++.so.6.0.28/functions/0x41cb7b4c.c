@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sso_string::__sso_string、DataMemoryBarrier 的调用。
+// 功能：实现 _M_message：输出日志或调试信息；调用 block、std::_V2::error_category::_M_message、__sso_string::__sso_string、DataMemoryBarrier、ExclusiveAccess，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_M_message
 // 地址：0x41cb7b4c
 // 组件：libstdc++.so.6.0.28

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、mbedtls_x509_serial_gets 的调用。
+// 功能：实现 mbedtls_x509_crt_info：处理相关业务逻辑；调用 snprintf、mbedtls_x509_serial_gets、mbedtls_x509_dn_gets、mbedtls_x509_sig_alg_gets、mbedtls_pk_get_name，使用字符串 " Certificate is uninitialised! "，并访问全局量 DAT_0003ffde，根据条件分支处理。
 // 名称：mbedtls_x509_crt_info
 // 地址：0x2cc38
 // 组件：libaiot.so

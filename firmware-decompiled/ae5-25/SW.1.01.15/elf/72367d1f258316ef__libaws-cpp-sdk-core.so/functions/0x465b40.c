@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_event_loop_thread_is_callers_thread 的调用。
+// 功能：关闭 socket：解绑事件循环、关闭描述符并唤醒等待者
 // 名称：aws_socket_close
 // 地址：0x465b40
 // 组件：libaws-cpp-sdk-core.so

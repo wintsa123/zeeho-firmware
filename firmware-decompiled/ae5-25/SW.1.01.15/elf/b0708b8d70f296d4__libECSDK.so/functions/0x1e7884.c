@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_malloc、ERR_put_error 的调用。
+// 功能：实现 X509_STORE_add_cert：设置、写入或发送数据；调用 CRYPTO_malloc、ERR_put_error、CRYPTO_lock、X509_OBJECT_up_ref_count、X509_OBJECT_retrieve_match，使用字符串 "x509_lu.c"，根据条件分支处理，返回处理结果。
 // 名称：X509_STORE_add_cert
 // 地址：0x1e7884
 // 组件：libECSDK.so

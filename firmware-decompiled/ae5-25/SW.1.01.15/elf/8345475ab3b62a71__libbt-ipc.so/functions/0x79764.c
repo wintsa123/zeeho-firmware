@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00179c0c 是否为空。
+// 功能：处理 CSR DSP 管理器的 BCCMD 响应：校验包长/类型/序号，更新管理器状态，必要时回调上层并继续调用 csr8x11_dsp_manager_run。
 // 名称：csr8x11_dsp_manager_packet_handler
 // 地址：0x79764
 // 组件：libbt-ipc.so

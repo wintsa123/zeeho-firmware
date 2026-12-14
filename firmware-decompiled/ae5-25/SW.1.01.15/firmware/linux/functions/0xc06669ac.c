@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcp_rearm_rto、disableIRQinterrupts 的调用。
+// 功能：新发送数据后的事件处理：推进 snd_nxt、记录最早未确认序号并重启 RTO 定时器。
 // 名称：tcp_event_new_data_sent
 // 地址：0xc06669ac
 // 组件：Linux

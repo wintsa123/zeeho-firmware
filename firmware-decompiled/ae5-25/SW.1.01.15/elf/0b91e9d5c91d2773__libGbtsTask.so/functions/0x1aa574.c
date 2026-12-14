@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMemDup、L2CA_AutoConnectReq 的调用。
+// 功能：实现 CsrBtCml2caAutoConnectSetup：初始化、分配或创建对象并建立所需关联；调用 CsrMemDup、L2CA_AutoConnectReq、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCml2caAutoConnectSetup
 // 地址：0x1aa574
 // 组件：libGbtsTask.so

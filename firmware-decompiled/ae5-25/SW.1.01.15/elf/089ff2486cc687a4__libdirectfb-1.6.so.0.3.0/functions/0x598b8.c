@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_core_create_surface_buffer、memcpy 的调用。
+// 功能：实现 dfb_surface_buffer_create：初始化、分配或创建对象并建立所需关联；调用 dfb_core_create_surface_buffer、memcpy、fusion_vector_init、fusion_object_set_lock、fusion_ref_add_permissions，根据条件分支处理，读写参数对象字段。
 // 名称：dfb_surface_buffer_create
 // 地址：0x598b8
 // 组件：libdirectfb-1.6.so.0.3.0

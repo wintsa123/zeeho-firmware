@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_memcmp 的调用。
+// 功能：从 netlink 属性中提取并校验 IPv6 地址：用 nla_memcmp 比较属性负载是否等于期望地址，相等时返回该地址。
 // 名称：extract_addr
 // 地址：0xc069d9c4
 // 组件：Linux

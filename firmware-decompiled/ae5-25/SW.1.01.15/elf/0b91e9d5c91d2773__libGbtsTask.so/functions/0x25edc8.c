@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、dm_acl_find_by_bd_addr 的调用。
+// 功能：实现 dm_acl_change_conn_pkt_type_req：处理相关业务逻辑；调用 CsrPmemAlloc、dm_acl_find_by_bd_addr、DM_SendBDADDRCommandComplete、CsrPmemFree、send_to_hci，根据条件分支处理，读写参数对象字段。
 // 名称：dm_acl_change_conn_pkt_type_req
 // 地址：0x25edc8
 // 组件：libGbtsTask.so

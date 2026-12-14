@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFormat::QTextFormat、QTextFormat 的调用。
+// 功能：实现 indexForFormat：转换、编码或序列化数据；调用 QTextFormatCollection::indexForFormat、FUN_41b2587e、FUN_41b251fe、QTextFormat::QTextFormat、QTextFormat::~QTextFormat，操作全局量 LAB_41b248ae，根据条件分支处理，包含循环遍历。
 // 名称：indexForFormat
 // 地址：0x41b247c0
 // 组件：libQt5Gui.so.5.3.2

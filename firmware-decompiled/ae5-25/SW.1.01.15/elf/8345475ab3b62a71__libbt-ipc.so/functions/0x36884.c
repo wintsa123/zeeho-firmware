@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、send_at_cmd 的调用。
+// 功能：通过 AT 命令 AT+HFPDTMF=<字符> 发送 DTMF 按键并返回命令结果标志。
 // 名称：BTPhoneMgr_BTPhone_PressDtmf
 // 地址：0x36884
 // 组件：libbt-ipc.so

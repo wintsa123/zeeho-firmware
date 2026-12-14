@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DeviceListModel::DeviceListModel、ItemStyle::ItemStyle 的调用。
+// 功能：Wi-Fi 连接页初始化列表模型：创建 DeviceListModel 与标题样式（箭头/开关/强度图标/删除状态），按当前 Wi-Fi 状态加入初始连接项。
 // 名称：InitListModel
 // 地址：0x159ed4
 // 组件：libdashclustoractivity.so

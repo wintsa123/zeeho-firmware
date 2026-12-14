@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtGattEventSendReq_struct 的调用。
+// 功能：实现 CsrBtGattServiceChangedIndicationSend：设置、写入或发送数据；调用 CsrPmemAlloc、CsrBtGattEventSendReq_struct、memset、CsrSchedMessagePut、CsrBtGattNewReqHandler，操作全局量 DAT_002dc055，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtGattServiceChangedIndicationSend
 // 地址：0x2dfdd8
 // 组件：libGbtsTask.so

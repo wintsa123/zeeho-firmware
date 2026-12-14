@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_node_allocator、allocate 的调用。
+// 功能：为 std::string→std::string 分配一个未构造的哈希节点（_Hash_node<pair<std::string const, std::string>, false>）内存：调用节点分配器的 allocate(1) 并返回节点指针。
 // 名称：_M_allocate_node<std::__cxx11::string,std::__cxx11::string>
 // 地址：0x3ce178
 // 组件：libaws-cpp-sdk-core.so

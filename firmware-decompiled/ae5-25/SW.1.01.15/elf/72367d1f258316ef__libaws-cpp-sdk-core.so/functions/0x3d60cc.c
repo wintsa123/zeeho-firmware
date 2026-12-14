@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_access 的调用。
+// 功能：返回 std::_Any_data 内部槽位中 smithy::components::tracing::NoopTelemetryProvider::CreateProvider()::{lambda()#1} 的const 引用，供 std::function 以 const/非 const 方式访问存储的 lambda 或函数指针目标。
 // 名称：_M_access<smithy::components::tracing::NoopTelemetryProvider::CreateProvider()::{lambda()#1}>
 // 地址：0x3d60cc
 // 组件：libaws-cpp-sdk-core.so

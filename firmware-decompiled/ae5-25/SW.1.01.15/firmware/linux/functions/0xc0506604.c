@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、warn_slowpath_null 的调用。
+// 功能：在 scatterlist 上按页边界逐块拷贝数据到线性缓冲或反向拷贝，处理起始偏移、sg_next 推进及页缓存刷新。
 // 名称：scatterwalk_copychunks
 // 地址：0xc0506604
 // 组件：Linux

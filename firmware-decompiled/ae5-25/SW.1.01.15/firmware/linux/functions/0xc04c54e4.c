@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lock_task_sighand、mmiocpy 的调用。
+// 功能：proc_pid_limits：输出 /proc/pid/limits；__lock_task_sighand 锁住 sighand 后拷贝 signal->rlim 的 16 组限制（0x80 字节），按名称/单位表 seq_printf 打印每项的软限制、硬限制与单位，无限值显示 unlimited。
 // 名称：proc_pid_limits
 // 地址：0xc04c54e4
 // 组件：Linux

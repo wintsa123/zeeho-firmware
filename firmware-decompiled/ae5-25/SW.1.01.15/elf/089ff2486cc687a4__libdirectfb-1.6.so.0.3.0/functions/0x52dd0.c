@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fusion_skirmish_prevail、__aeabi_uidivmod 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 fusion_skirmish_prevail、__aeabi_uidivmod、dfb_surface_buffer_lock、direct_messages_derror、SetRegion，使用字符串 "Core/LayerRegion: Could not lock region surfa…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00052dd0
 // 地址：0x52dd0
 // 组件：libdirectfb-1.6.so.0.3.0

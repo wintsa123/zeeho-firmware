@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 directfb_fbdev：处理相关业务逻辑；使用字符串 "fbdev"，并访问全局量 LAB_000121d4。
 // 名称：directfb_fbdev
 // 地址：0x12598
 // 组件：libdirectfb_fbdev.so

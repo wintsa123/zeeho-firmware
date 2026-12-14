@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xfrm_bundle_ok、HintPreloadData 的调用。
+// 功能：取 bundle flow 对象：校验 bundle 有效后原子递增 dst 引用并返回。
 // 名称：xfrm_bundle_flo_get
 // 地址：0xc068b550
 // 组件：Linux

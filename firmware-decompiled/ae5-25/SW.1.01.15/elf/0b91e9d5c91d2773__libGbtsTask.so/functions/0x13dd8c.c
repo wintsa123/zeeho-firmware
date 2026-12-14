@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtOpenDir：初始化、分配或创建对象并建立所需关联；调用 strlen、CsrPmemAlloc、strcpy、strcat、CsrDirFindFirst，操作全局量 LAB_0013ddfc，根据条件分支处理。
 // 名称：CsrBtOpenDir
 // 地址：0x13dd8c
 // 组件：libGbtsTask.so

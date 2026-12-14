@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EscapeJavadoc、google::protobuf::io::Printer::Print 的调用。
+// 功能：实现 WriteMessageDocComment：输出日志或调试信息；调用 google::protobuf::compiler::java::WriteMessageDocComment、EscapeJavadoc、google::protobuf::io::Printer::Print、operator_delete、google::protobuf::Descriptor::GetSourceLocation，使用字符串 "/** * Protobuf type {@code $fullname$} …
 // 名称：WriteMessageDocComment
 // 地址：0x68404
 // 组件：libprotoc.so.8.0.0

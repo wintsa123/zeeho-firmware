@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ndisc_mc_map、dev_mc_del 的调用。
+// 功能：IPv6组播组删除处理：ndisc_mc_map把组地址映射为MAC并dev_mc_del移除设备过滤，MLDv1模式发完成报告，停组定时器、清延迟记录并mld_ifc_event。
 // 名称：igmp6_group_dropped
 // 地址：0xc06b2af4
 // 组件：Linux

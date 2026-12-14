@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：拒绝客户端的 early data 请求并标记连接拒绝 0-RTT
 // 名称：s2n_offered_early_data_reject
 // 地址：0x4aabb8
 // 组件：libaws-cpp-sdk-core.so

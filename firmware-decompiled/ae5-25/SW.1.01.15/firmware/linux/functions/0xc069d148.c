@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、__ipv6_isatap_ifid 的调用。
+// 功能：按设备硬件类型生成 IPv6 EUI-64 接口标识：支持以太网/其他地址，IPv4 地址下尝试 ISATAP 转换。
 // 名称：ipv6_generate_eui64
 // 地址：0xc069d148
 // 组件：Linux

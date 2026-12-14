@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：准备输入处理：调用 afinfo 的 extract_input 回调恢复内层 IP 头，再按模式选择 ipv4/ipv6 输入头处理回调。
 // 名称：xfrm_prepare_input
 // 地址：0xc0690468
 // 组件：Linux

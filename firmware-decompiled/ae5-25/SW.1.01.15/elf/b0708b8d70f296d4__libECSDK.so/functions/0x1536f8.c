@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DomainNameHashValue 的调用。
+// 功能：实现 RDataHashValue：处理相关业务逻辑；调用 DomainNameHashValue，操作全局量 LAB_0015375a、LAB_0015373a，按多分支选择处理路径，包含循环遍历。
 // 名称：RDataHashValue
 // 地址：0x1536f8
 // 组件：libECSDK.so

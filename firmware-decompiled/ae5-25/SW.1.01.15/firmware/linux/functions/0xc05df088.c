@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android_disable 的调用。
+// 功能：ADB 函数启用回调：置函数标志字节 +1 为 1，若函数首字节为 0 且 Android 配置计数 +0x18 为 0，则调用 android_disable 触发移除配置与重新枚举。
 // 名称：adb_android_function_enable
 // 地址：0xc05df088
 // 组件：Linux

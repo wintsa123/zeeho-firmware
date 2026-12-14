@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<Aws::S3::Model::DeletedObject,Aws::S3::Model::DeletedObject,std::allocator<Aw…：处理相关业务逻辑；调用 std::allocator<Aws::S3::Model::DeletedObject> >、std::allocator<Aws::S3::Model::DeletedObject>>、move<Aws::S3::Model::DeletedObject&>、construct<A…
 // 名称：__relocate_object_a<Aws::S3::Model::DeletedObject,Aws::S3::Model::DeletedObject,std::allocator<Aws::S3::Model::DeletedObject>>
 // 地址：0x3014f6
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gckDEBUGFS_DIR_RemoveFiles、gckDEBUGFS_DIR_Deinit 的调用。
+// 功能：清理默认分配器的 debugfs 节点：删除注册文件并释放该目录。
 // 名称：_DefaultAllocatorDebugfsCleanup
 // 地址：0xc056fbc8
 // 组件：Linux

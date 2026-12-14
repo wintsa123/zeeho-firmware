@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_get0_EC_KEY、EC_KEY_get0_group 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 FUN_00076474、EVP_PKEY_get0_EC_KEY、EC_KEY_get0_group、BN_new、EC_GROUP_get_curve_GFp，操作全局量 LAB_00076594、LAB_00076580，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000764d8
 // 地址：0x764d8
 // 组件：hostapd

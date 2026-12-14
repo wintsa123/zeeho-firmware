@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见分配内存的操作。
+// 功能：实现 CsrMsgConvInit：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、__stack_chk_fail，操作全局量 DAT_00485c2c、DAT_002b68f9，根据条件分支处理。
 // 名称：CsrMsgConvInit
 // 地址：0x2b6ae4
 // 组件：libGbtsTask.so

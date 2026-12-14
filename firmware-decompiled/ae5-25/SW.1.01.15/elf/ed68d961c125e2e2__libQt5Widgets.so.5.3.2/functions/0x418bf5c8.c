@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QApplication::focusWidget、QMetaObject::cast 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418bf1c6、QApplication::focusWidget、QMetaObject::cast、QWidget::mapToGlobal、qt_tab_all_widgets，操作全局量 LAB_418bf830、LAB_418bf79c，按多分支选择处理路径，包含循环遍历。
 // 名称：FUN_418bf5c8
 // 地址：0x418bf5c8
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASIdentifierChoice_new、OPENSSL_sk_new 的调用。
+// 功能：实现 X509v3_asid_add_id_or_range：设置、写入或发送数据；调用 ASIdentifierChoice_new、OPENSSL_sk_new、ASIdOrRange_new、ASRange_new、ASN1_INTEGER_free，操作全局量 LAB_0016920a、LAB_001691be，根据条件分支处理，读写参数对象字段。
 // 名称：X509v3_asid_add_id_or_range
 // 地址：0x1691a4
 // 组件：libcrypto.so.1.1

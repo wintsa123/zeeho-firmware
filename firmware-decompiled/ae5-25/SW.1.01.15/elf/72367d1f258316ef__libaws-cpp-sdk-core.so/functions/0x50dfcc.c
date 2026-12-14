@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：判断握手算法对是否在允许表：param_1 非空且 param_2 输出非空时，按两字节字段 +8/+9 遍历 DAT_00614894 的 20 个表项，命中则置 *param_2=1 并返回 0。
 // 名称：FUN_0050dfcc
 // 地址：0x50dfcc
 // 组件：libaws-cpp-sdk-core.so

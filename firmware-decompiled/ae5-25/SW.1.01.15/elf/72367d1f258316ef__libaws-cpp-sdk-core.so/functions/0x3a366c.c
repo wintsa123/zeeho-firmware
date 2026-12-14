@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 4。
+// 功能：将 C++11 内存序枚举转换为 __cmpexch_failure_order 对应的失败序（acq_rel→acquire，release→relaxed）。
 // 名称：__cmpexch_failure_order2
 // 地址：0x3a366c
 // 组件：libaws-cpp-sdk-core.so

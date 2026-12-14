@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的读取路径（nand_read），调用 nand_get_device、__memzero、nand_do_read_ops。
+// 功能：MTD 读入口：初始化 oob 参数，获取设备后调用 nand_do_read_ops 读取数据并返回读取字节数。
 // 名称：nand_read
 // 地址：0xc05afc94
 // 组件：Linux

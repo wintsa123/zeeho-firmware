@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、nl_langinfo_l 的调用。
+// 功能：实现 nl_langinfo：处理相关业务逻辑；调用 coprocessor_movefromRt、nl_langinfo_l，返回处理结果。
 // 名称：nl_langinfo
 // 地址：0x41d91e98
 // 组件：libc-2.30.so

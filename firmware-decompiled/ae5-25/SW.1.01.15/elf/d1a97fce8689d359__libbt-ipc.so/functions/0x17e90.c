@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 BTPhoneMgr_isHistoryDownloading：检查条件或比较数据并返回判断结果；调用 __stack_chk_fail，操作全局量 DAT_00048fac，根据条件分支处理。
 // 名称：BTPhoneMgr_isHistoryDownloading
 // 地址：0x17e90
 // 组件：libbt-ipc.so

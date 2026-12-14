@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 page_zero_new_buffers、flush_dcache_page 的调用。
+// 功能：块文件系统写结束处理：按页内偏移调用 page_zero_new_buffers 清零新分配的部分块，刷新 dcache 后经 __block_commit_write 提交，并返回实际写入长度
 // 名称：block_write_end
 // 地址：0xc04b078c
 // 组件：Linux

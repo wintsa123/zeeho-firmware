@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mount_api_8733b 的调用。
+// 功能：实现 mount_api_87xx：初始化、分配或创建对象并建立所需关联；调用 mount_api_8733b，使用字符串 "[ERR]Set halmac io function Error!! "，根据条件分支处理，读写参数对象字段。
 // 名称：mount_api_87xx
 // 地址：0xc1708
 // 组件：8733bs.ko

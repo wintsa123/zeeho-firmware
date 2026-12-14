@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_pixelformat_name、direct_messages_warn 的调用。
+// 功能：实现 gFillRectangle：处理相关业务逻辑；调用 dfb_pixelformat_name、direct_messages_warn、FillRectangle、direct_log_lock、direct_log_printf，使用字符串 "gFillRectangle"，根据条件分支处理，包含循环遍历。
 // 名称：gFillRectangle
 // 地址：0x96cfc
 // 组件：libdirectfb-1.6.so.0.3.0

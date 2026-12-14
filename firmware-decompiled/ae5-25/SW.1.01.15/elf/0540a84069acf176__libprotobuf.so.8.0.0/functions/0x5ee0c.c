@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete、memset 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 operator_delete、memset，包含循环遍历。
 // 名称：FUN_0005ee0c
 // 地址：0x5ee0c
 // 组件：libprotobuf.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BaseWidget::event：处理焦点事件，对 FocusIn(类型8) 与 FocusOut(类型9) 打印调试日志后再调用 QWidget::event 做默认处理。
 // 名称：event
 // 地址：0x17c98c
 // 组件：libdashclustoractivity.so

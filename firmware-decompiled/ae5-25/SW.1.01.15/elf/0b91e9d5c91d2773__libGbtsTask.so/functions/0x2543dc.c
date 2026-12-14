@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPanic 的调用。
+// 功能：实现 rdpdu_type：处理相关业务逻辑；调用 CsrPanic、__stack_chk_fail，使用字符串 "HCIConverter: Invalid Data Type Received"，按多分支选择处理路径，读写参数对象字段。
 // 名称：rdpdu_type
 // 地址：0x2543dc
 // 组件：libGbtsTask.so

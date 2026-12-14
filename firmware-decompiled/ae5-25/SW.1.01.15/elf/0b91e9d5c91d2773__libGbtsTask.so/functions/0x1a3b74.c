@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtCmDmLocalQueueHandler、CsrPmemAlloc 的调用。
+// 功能：实现 CsrBtCmClearEventFilterReqHandler：清理、释放相关资源或注销对象；调用 memset、FUN_001a37e4、CsrBtCmDmLocalQueueHandler、__stack_chk_fail、CsrPmemAlloc，操作全局量 LAB_001a3c4c、LAB_001a3bdc，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtCmClearEventFilterReqHandler
 // 地址：0x1a3b74
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_to_grab_pending、prepare_to_wait_exclusive 的调用。
+// 功能：取消带定时器的 work 并做同步：先尝试 grab pending，若工作已在执行则用等待队列与 flush_work 等待其结束，避免重复运行。
 // 名称：__cancel_work_timer
 // 地址：0xc042be74
 // 组件：Linux

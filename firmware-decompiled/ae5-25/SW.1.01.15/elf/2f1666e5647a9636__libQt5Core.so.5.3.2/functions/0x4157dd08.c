@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::firstNode 的调用。
+// 功能：实现 rowsAboutToBeRemoved：处理相关业务逻辑；调用 QAbstractItemModelPrivate::rowsAboutToBeRemoved、QHashData::firstNode、FUN_41580724、FUN_41580324、FUN_4157fc0e，操作全局量 LAB_4157dd7a，根据条件分支处理，包含循环遍历。
 // 名称：rowsAboutToBeRemoved
 // 地址：0x4157dd08
 // 组件：libQt5Core.so.5.3.2

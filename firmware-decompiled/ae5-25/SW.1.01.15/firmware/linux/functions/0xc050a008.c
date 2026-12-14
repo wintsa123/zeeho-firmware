@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、crypto_alloc_skcipher 的调用。
+// 功能：获取全局默认 null skcipher：加锁后若尚未创建则用 crypto_alloc_skcipher("ecb(cipher_null)") 创建，引用计数加一并返回 tfm。
 // 名称：crypto_get_default_null_skcipher
 // 地址：0xc050a008
 // 组件：Linux

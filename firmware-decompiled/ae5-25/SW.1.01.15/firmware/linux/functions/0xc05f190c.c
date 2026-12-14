@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cpufreq_out_of_sync 的调用。
+// 功能：刷新 policy 当前频率：调用驱动 get 回调，若频率变化且驱动配置不支持目标索引方式则触发失步通知。
 // 名称：cpufreq_update_current_freq
 // 地址：0xc05f190c
 // 组件：Linux

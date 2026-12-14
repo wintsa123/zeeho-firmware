@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：SCSI 设备复位回调：加 usb-storage 锁调用其复位回调（usb_reset_device 路径），返回 SCSI 状态码。
 // 名称：device_reset
 // 地址：0xc05cc828
 // 组件：Linux

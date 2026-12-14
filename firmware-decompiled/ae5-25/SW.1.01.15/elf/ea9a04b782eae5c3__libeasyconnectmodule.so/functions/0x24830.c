@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::ios_base::Init::Init、__aeabi_atexit 的调用。
+// 功能：C++ 全局 iostream 初始化入口：构造 std::ios_base::Init 静态对象并注册进程退出时的析构。
 // 名称：entry
 // 地址：0x24830
 // 组件：libeasyconnectmodule.so

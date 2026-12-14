@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_plugin_feature_get_rank、gst_element_factory_get_metadata_keys 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst_plugin_feature_get_rank、FUN_0000b0e0、FUN_0000b33c、s、gst_element_factory_get_metadata_keys，使用字符串 "Factory Details: "，并访问全局量 DAT_0000fb50，根据条件分支处理。
 // 名称：FUN_0000b468
 // 地址：0xb468
 // 组件：gst-inspect-1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：循环遍历 [first,last) 内每个 TestPartResult 对象，调用 _Destroy<TestPartResult> 逐个析构。
 // 名称：__destroy<testing::TestPartResult*>
 // 地址：0xcd474
 // 组件：libtesting-resources.so

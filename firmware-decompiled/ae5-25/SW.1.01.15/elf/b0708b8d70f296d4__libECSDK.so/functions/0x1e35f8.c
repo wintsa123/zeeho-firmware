@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_fp、ERR_put_error 的调用。
+// 功能：实现 i2d_PKCS8PrivateKey_fp：处理相关业务逻辑；调用 BIO_new_fp、ERR_put_error、FUN_001e3350、BIO_free，使用字符串 "pem_pk8.c"，根据条件分支处理。
 // 名称：i2d_PKCS8PrivateKey_fp
 // 地址：0x1e35f8
 // 组件：libECSDK.so

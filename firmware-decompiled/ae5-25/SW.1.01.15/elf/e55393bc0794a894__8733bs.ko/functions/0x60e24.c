@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mgn_rate_to_rs、phy_get_txpwr_single_mbm 的调用。
+// 功能：实现 rtw_odm_get_tx_power_mbm：查询、读取或获取所需数据；调用 mgn_rate_to_rs、phy_get_txpwr_single_mbm。
 // 名称：rtw_odm_get_tx_power_mbm
 // 地址：0x60e24
 // 组件：8733bs.ko

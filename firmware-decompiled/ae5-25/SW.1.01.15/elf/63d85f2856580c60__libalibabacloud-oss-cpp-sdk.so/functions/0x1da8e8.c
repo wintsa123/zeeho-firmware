@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::string 的调用。
+// 功能：实现 query[abi:cxx11]：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::Url::query_abi_cxx11_、std::__cxx11::string::string，返回处理结果。
 // 名称：query[abi:cxx11]
 // 地址：0x1da8e8
 // 组件：libalibabacloud-oss-cpp-sdk.so

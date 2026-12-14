@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::RefBase::incStrong、android::RefBase::decStrong 的调用。
+// 功能：实现 establishCallback：处理相关业务逻辑；调用 spfileplayer::FilePlayer::establishCallback、android::RefBase::incStrong、android::RefBase::decStrong，操作全局量 DAT_000454ac、DAT_000454b0，根据条件分支处理，返回处理结果。
 // 名称：establishCallback
 // 地址：0x2d45c
 // 组件：libfileplayer_service.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_inband_noise_monitor_ac 的调用。
+// 功能：实现 odm_inband_noise_monitor：处理相关业务逻辑；调用 odm_inband_noise_monitor_ac，根据条件分支处理，读写参数对象字段。
 // 名称：odm_inband_noise_monitor
 // 地址：0xda27c
 // 组件：8733bs.ko

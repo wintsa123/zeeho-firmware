@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_get_request、blk_rq_set_block_pc 的调用。
+// 功能：把用户 sg_io_v4 头映射为块请求：分配命令缓冲并复制 CDB、校验命令与权限、设置超时并映射用户数据缓冲区。
 // 名称：bsg_map_hdr
 // 地址：0xc0529610
 // 组件：Linux

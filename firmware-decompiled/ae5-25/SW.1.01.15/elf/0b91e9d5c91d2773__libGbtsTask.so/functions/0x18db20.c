@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtSdUtilDLAddFromAddrOnly、CsrBtSdGattDbAddSubscriber 的调用。
+// 功能：实现 CsrBtSdDiscoverGattDatabaseReqIdleState：处理相关业务逻辑；调用 CsrBtSdUtilDLAddFromAddrOnly、CsrBtSdGattDbAddSubscriber、CsrBtSdGattDbAllocateInstance、CsrBtSdSendDiscoverGattDatabaseCfm、CsrCmnListDeinit，使用字符串 "Changing deviceInfo->gattDbState state from %…"，并访问全局量 DA…
 // 名称：CsrBtSdDiscoverGattDatabaseReqIdleState
 // 地址：0x18db20
 // 组件：libGbtsTask.so

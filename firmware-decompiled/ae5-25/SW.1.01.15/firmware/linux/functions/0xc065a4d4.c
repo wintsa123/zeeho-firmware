@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：终止 TIME_WAIT 套接字：从绑定桶和 ehash 摘除，递减引用并释放，同时处理定时器与告警。
 // 名称：inet_twsk_kill
 // 地址：0xc065a4d4
 // 组件：Linux

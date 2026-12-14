@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AnimationObj_Creat、AnimationDASH_Init 的调用。
+// 功能：platformtheme::newFinishcb：窗口/界面初始化收尾；依次调用 AnimationObj_Creat 与 AnimationDASH_Init/PGEAR_Init/MASK_Init/MEDAL_Init/BIND_Init/ACC_Init/INTERACTION_Init/OPTIONINFO_Init 建立全部动画，置 this[0x2f0]|=1，连接 this+0x2dc 定时器 timeout 到 slot_delayUpdateGear；若 ConfigWord 配置位 0x40 存在，则读取天气节日信息并调用 slots_PrivateEggs/RideEggs/InteractionEggs、连接 MCUCOM 的 PRIVATE_EGGS/RIDE_EGGS/FESTIVAL_EGGS/INTERACT_EGGS 信号以及 this+0x4d0 定时器；随后注册 _tStrInfo_SetIt6 元类型，连接 IpcModule::m_signal_setItem6 到 slots_slot_setItem6_updata 并调用 IpcModule::get_ipc_setItem6；最后输出日志。
 // 名称：newFinishcb
 // 地址：0xdb2ac
 // 组件：libdashclustoractivity.so

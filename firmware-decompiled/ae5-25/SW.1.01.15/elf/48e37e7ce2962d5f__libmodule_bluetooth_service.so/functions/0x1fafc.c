@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、BTSrv_setDutMode 的调用。
+// 功能：实现 btSrv_setDutMode：设置、写入或发送数据；调用 spbt::RG440_BlueTooth::btSrv_setDutMode、__android_log_print、BTSrv_setDutMode，使用字符串 "RG440_BlueTooth"，返回处理结果。
 // 名称：btSrv_setDutMode
 // 地址：0x1fafc
 // 组件：libmodule_bluetooth_service.so

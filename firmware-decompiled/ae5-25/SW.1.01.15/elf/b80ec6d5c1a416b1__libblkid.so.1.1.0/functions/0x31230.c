@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、opendir 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 getpid、fprintf、FUN_0003034c、opendir、dirfd，使用字符串 "%d: %s: %8s:"，并访问全局量 DAT_0004f8a4，根据条件分支处理。
 // 名称：FUN_00031230
 // 地址：0x31230
 // 组件：libblkid.so.1.1.0

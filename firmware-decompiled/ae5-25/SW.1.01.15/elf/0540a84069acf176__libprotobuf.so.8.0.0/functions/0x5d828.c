@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 < 1000000000。
+// 功能：实现 FastUInt32ToBufferLeft：处理相关业务逻辑；调用 google::protobuf::FastUInt32ToBufferLeft，使用字符串 "000102030405060708091011121314151617181920212…"，并访问全局量 LAB_0005d8f6，根据条件分支处理。
 // 名称：FastUInt32ToBufferLeft
 // 地址：0x5d828
 // 组件：libprotobuf.so.8.0.0

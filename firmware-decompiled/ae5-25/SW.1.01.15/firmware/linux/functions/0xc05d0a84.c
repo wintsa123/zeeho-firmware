@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、remove_config_constprop_0 的调用。
+// 功能：复合设备解绑内部流程：遍历移除所有配置，按参数决定是否调用 gadget 驱动的 unbind 回调，清理 composite_dev 并释放。
 // 名称：__composite_unbind
 // 地址：0xc05d0a84
 // 组件：Linux

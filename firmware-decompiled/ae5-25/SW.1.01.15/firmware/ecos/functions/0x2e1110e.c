@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x1e 写入 param_1 偏移 0x118 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6a5da、FUN_ram_02e0fc54、FUN_ram_02e6869e、FUN_ram_02e6c11e、FUN_ram_02e10cde，使用字符串 "<DFF preparse>read error"，并访问全局量 DAT_ram_02eaa7ac，根据条件分支处理。
 // 名称：FUN_ram_02e1110e
 // 地址：0x2e1110e
 // 组件：eCos

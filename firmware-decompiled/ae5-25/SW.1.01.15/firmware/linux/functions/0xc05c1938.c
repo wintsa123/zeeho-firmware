@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的初始化路径（usb_init_urb），调用 __memzero。
+// 功能：就地初始化调用者提供的 URB 结构：清零 0x80 字节、kref 置 1，并初始化 anchor 链表头。
 // 名称：usb_init_urb
 // 地址：0xc05c1938
 // 组件：Linux

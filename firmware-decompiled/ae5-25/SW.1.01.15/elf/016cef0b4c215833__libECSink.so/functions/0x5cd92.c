@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 allocate_shared<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,OALAudioSource*>：初始化、分配或创建对象并建立所需关联；调用 std::allocator<AudioRecordCallbacks>, OALAudioSource*>、std::allocator<AudioRecordCallbacks>,OALAudioSource*>、shared_ptr<std::allocator<AudioR…
 // 名称：allocate_shared<AudioRecordCallbacks,std::allocator<AudioRecordCallbacks>,OALAudioSource*>
 // 地址：0x5cd92
 // 组件：libECSink.so

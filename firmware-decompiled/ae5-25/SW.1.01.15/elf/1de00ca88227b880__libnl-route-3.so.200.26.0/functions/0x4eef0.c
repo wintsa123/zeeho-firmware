@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtoul、strdup 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_0004ec84、FUN_0004eb7c、strtoul、strdup、fwrite，使用字符串 "fatal flex scanner internal error--no action …"，并访问全局量 LAB_0004ef34，按多分支选择处理路径。
 // 名称：FUN_0004eef0
 // 地址：0x4eef0
 // 组件：libnl-route-3.so.200.26.0

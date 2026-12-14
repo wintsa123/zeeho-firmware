@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BTAddr_t_to_str、is_log_enable 的调用。
+// 功能：实现 BTPhoneMgr_BTPhone_getProgressingCall：查询、读取或获取所需数据；调用 BTAddr_t_to_str、is_log_enable、get_log_level、__android_log_print、printf_call_list，使用字符串 "goc-ipc"，并访问全局量 LAB_000195fe，根据条件分支处理。
 // 名称：BTPhoneMgr_BTPhone_getProgressingCall
 // 地址：0x19590
 // 组件：libbt-ipc.so

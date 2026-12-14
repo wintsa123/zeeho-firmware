@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、playback::SPPlayer::create 的调用。
+// 功能：实现 init：初始化、分配或创建对象并建立所需关联；调用 QFunnyPlayerSessionPrivate::init、QMessageLogger::debug、s、operator_new、playback::SPPlayer::create，使用字符串 "qfunnyplayersession.cpp"，并访问全局量 DAT_00020d18，根据条件分支处理。
 // 名称：init
 // 地址：0x1af40
 // 组件：libfunnyutil.so.1.0.0

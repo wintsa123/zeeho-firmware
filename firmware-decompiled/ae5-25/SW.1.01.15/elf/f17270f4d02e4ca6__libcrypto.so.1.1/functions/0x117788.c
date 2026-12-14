@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_write_lock、CRYPTO_THREAD_unlock 的调用。
+// 功能：实现 CRYPTO_secure_allocated：处理相关业务逻辑；调用 CRYPTO_THREAD_write_lock、CRYPTO_THREAD_unlock，操作全局量 DAT_001de178、DAT_001de17c，根据条件分支处理，返回处理结果。
 // 名称：CRYPTO_secure_allocated
 // 地址：0x117788
 // 组件：libcrypto.so.1.1

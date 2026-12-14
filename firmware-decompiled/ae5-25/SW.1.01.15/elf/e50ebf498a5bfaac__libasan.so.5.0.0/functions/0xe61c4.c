@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：实现 thunk_FUN_000e70ac：处理相关业务逻辑；调用 FUN_000e75f0、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_000335a4，操作全局量 DAT_00189ae4、DAT_00189adc，根据条件分支处理，包含循环遍历。
 // 名称：thunk_FUN_000e70ac
 // 地址：0xe61c4
 // 组件：libasan.so.5.0.0

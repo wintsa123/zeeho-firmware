@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __relocate_object_a<AlibabaCloud::OSS::ObjectIdentifier,AlibabaCloud::OSS::ObjectIdentifier,std::…：处理相关业务逻辑；调用 std::allocator<AlibabaCloud::OSS::ObjectIdentifier> >、std::allocator<AlibabaCloud::OSS::ObjectIdentifier>>、move<AlibabaCloud::OSS::ObjectIdenti…
 // 名称：__relocate_object_a<AlibabaCloud::OSS::ObjectIdentifier,AlibabaCloud::OSS::ObjectIdentifier,std::allocator<AlibabaCloud::OSS::ObjectIdentifier>>
 // 地址：0x1e3644
 // 组件：libalibabacloud-oss-cpp-sdk.so

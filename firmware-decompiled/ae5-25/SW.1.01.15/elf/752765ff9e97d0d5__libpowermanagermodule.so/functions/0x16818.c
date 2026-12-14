@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PowerManagerModule::final：打印日志并调用 disconnectSlots 断开本模块的信号连接，返回 0。
 // 名称：final
 // 地址：0x16818
 // 组件：libpowermanagermodule.so

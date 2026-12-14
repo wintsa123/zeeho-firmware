@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、__ctype_b_loc 的调用。
+// 功能：实现 __loc_aton：处理相关业务逻辑；调用 strlen、FUN_00012690、__ctype_b_loc、FUN_000128b8，操作全局量 LAB_0001352c，根据条件分支处理，包含循环遍历。
 // 名称：__loc_aton
 // 地址：0x13478
 // 组件：libresolv-2.30.so

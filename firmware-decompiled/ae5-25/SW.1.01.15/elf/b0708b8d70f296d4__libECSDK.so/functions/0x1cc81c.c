@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_new、d2i_int_dhx 的调用。
+// 功能：实现 d2i_DHxparams：处理相关业务逻辑；调用 DH_new、d2i_int_dhx、DH_free、ASN1_BIT_STRING_free、CRYPTO_free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：d2i_DHxparams
 // 地址：0x1cc81c
 // 组件：libECSDK.so

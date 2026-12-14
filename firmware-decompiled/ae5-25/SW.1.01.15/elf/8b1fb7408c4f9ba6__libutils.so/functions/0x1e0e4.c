@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 editItemLocation、_do_destroy 的调用。
+// 功能：实现 replaceAt：处理相关业务逻辑；调用 android::VectorImpl::replaceAt、editItemLocation、_do_destroy、_do_construct、_do_copy，根据条件分支处理，返回处理结果。
 // 名称：replaceAt
 // 地址：0x1e0e4
 // 组件：libutils.so

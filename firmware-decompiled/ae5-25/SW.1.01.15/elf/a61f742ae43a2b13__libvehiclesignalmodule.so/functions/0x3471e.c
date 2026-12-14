@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、std::__cxx11::string::string 的调用。
+// 功能：线程安全地返回 TransferHandle 的 VersionId（拷贝构造 +0x110 处的 std::string）。
 // 名称：GetVersionId[abi:cxx11]
 // 地址：0x3471e
 // 组件：libvehiclesignalmodule.so

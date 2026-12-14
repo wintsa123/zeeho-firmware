@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sigaction、__errno_location 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 memset、sigaction、__errno_location、strerror、fprintf，使用字符串 "Unable to configure SIGHUP handler: %s "，并访问全局量 DAT_000251d0，按多分支选择处理路径。
 // 名称：FUN_000117ac
 // 地址：0x117ac
 // 组件：nw_demo

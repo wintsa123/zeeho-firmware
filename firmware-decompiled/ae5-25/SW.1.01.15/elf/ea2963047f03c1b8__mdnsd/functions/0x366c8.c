@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_0003cdd6、FUN_0003ce4c、FUN_0003ce02、FUN_0003ce9c、FUN_0003cd9c，使用字符串 "Error reading Resource Record from client"，并访问全局量 DAT_0007ad20，根据条件分支处理。
 // 名称：FUN_000366c8
 // 地址：0x366c8
 // 组件：mdnsd

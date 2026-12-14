@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 c_str、WithObject 的调用。
+// 功能：向当前 JSON 对象写入子对象（键为 CrtString，const& 重载）：调用 CrtString::c_str() 取得 C 字符串键后，转发到 WithObject(char const*, JsonObject const&) 主实现，由主实现完成新建/复制或句柄接管。
 // 名称：WithObject
 // 地址：0x3e92de
 // 组件：libaws-cpp-sdk-core.so

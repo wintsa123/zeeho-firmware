@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __free_pages、bio_put 的调用。
+// 功能：拷贝式内核 bio 的完成回调：释放各 bvec 的临时页，然后释放 bio 结构。
 // 名称：bio_copy_kern_endio
 // 地址：0xc0518760
 // 组件：Linux

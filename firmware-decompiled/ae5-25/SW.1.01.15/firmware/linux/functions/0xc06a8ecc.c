@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__local_bh_enable_ip 的调用。
+// 功能：管理 socket 的 IPv6 路由器通告选项：构造或替换 ipv6_txoptions 中的 RA 选项并挂接到 socket。
 // 名称：ip6_ra_control
 // 地址：0xc06a8ecc
 // 组件：Linux

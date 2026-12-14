@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02e6869e。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02e6869e、FUN_ram_02d1adfc、FUN_ram_02d1adb8，使用字符串 "[revctrl][%s:%d] ERROR, Invaild operation und…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_ram_02d29072
 // 地址：0x2d29072
 // 组件：eCos

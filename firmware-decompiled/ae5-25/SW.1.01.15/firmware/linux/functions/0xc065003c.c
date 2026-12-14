@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、hasExclusiveAccess 的调用。
+// 功能：IPv4 邻居项查找：从 FIB nexthop 取得目标地址与输出设备，对多播/特殊地址走相应分支，在 ARP 邻居表中查找匹配邻居项（必要时遍历设备地址列表），未命中时调用 __neigh_create 创建新邻居并返回。
 // 名称：ipv4_neigh_lookup
 // 地址：0xc065003c
 // 组件：Linux

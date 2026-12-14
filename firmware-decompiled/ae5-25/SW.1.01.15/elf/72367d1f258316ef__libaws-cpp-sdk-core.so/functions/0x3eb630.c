@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_begin、_M_end 的调用。
+// 功能：在 JSON 红黑树中查找唯一键的插入位置：按 string 键做 BST 搜索，返回最后比较节点及空位，供 _M_insert_node 使用。
 // 名称：_M_get_insert_unique_pos
 // 地址：0x3eb630
 // 组件：libaws-cpp-sdk-core.so

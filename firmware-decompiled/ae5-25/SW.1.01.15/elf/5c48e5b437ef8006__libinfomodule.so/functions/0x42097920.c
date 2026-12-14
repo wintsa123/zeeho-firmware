@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：设置活动使能状态：更新实现层的系统状态并向外部发出 entryChanged 信号。
 // 名称：activityEnable
 // 地址：0x42097920
 // 组件：libinfomodule.so

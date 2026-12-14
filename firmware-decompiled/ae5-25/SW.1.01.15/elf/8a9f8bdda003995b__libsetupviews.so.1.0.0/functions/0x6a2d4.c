@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 spappframework::UIManager::getSystemBarRect、QWidget::setGeometry 的调用。
+// 功能：SetupViewImpl::changeLayout：按 UIManager 的系统栏矩形设置标题栏位置并设为左对齐，再用系统视图矩形设置内容区几何，完成后打印日志。
 // 名称：changeLayout
 // 地址：0x6a2d4
 // 组件：libsetupviews.so.1.0.0

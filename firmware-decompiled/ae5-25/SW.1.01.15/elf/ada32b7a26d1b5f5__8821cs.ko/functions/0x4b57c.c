@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、rtw_rframe_set_os_pkt 的调用。
+// 功能：实现 wlanhdr_to_ethhdr：处理相关业务逻辑；调用 _rtw_memcpy、rtw_rframe_set_os_pkt，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：wlanhdr_to_ethhdr
 // 地址：0x4b57c
 // 组件：8821cs.ko

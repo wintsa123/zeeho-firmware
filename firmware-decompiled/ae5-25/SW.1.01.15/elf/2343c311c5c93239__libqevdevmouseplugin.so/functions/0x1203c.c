@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGenericPlugin::QGenericPlugin 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGenericPlugin::QGenericPlugin，操作全局量 PTR_LAB_00011fe2_1_00024d84，返回处理结果。
 // 名称：FUN_0001203c
 // 地址：0x1203c
 // 组件：libqevdevmouseplugin.so

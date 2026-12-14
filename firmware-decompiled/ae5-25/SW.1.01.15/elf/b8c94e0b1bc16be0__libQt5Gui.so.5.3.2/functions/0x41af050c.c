@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 appSaveState：设置、写入或发送数据；调用 QPlatformSessionManager::appSaveState，操作全局量 LAB_41ac4f00，返回处理结果。
 // 名称：appSaveState
 // 地址：0x41af050c
 // 组件：libQt5Gui.so.5.3.2

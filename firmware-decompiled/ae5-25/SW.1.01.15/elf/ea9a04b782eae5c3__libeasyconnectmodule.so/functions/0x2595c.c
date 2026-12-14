@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、disconnectSlots 的调用。
+// 功能：EasyConnectModule::final：断开信号槽，调用 EasyConnectModuleImpl::Activate_EasyConnctctrl 停用投屏，清空 this+8/+0xc 的共享指针并释放旧控制块。
 // 名称：final
 // 地址：0x2595c
 // 组件：libeasyconnectmodule.so

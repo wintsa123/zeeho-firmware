@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、fcntl 的调用。
+// 功能：实现 aio_fsync：处理相关业务逻辑；调用 coprocessor_movefromRt、fcntl、FUN_422020ac，根据条件分支处理，返回处理结果。
 // 名称：aio_fsync
 // 地址：0x42201a90
 // 组件：librt-2.30.so

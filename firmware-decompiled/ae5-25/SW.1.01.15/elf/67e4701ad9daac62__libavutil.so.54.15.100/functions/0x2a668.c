@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、av_match_name 的调用。
+// 功能：实现 av_get_pix_fmt：查询、读取或获取所需数据；调用 strcmp、av_match_name、snprintf，使用字符串 "rgb32"，根据条件分支处理，包含循环遍历。
 // 名称：av_get_pix_fmt
 // 地址：0x2a668
 // 组件：libavutil.so.54.15.100

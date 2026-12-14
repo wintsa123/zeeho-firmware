@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtPacFreeUpstreamMessageContents 的调用。
+// 功能：实现 CsrBtPacAppDeinit：清理、释放相关资源或注销对象；调用 CsrSchedMessageGet、CsrBtPacFreeUpstreamMessageContents、CsrPmemFree、__stack_chk_fail，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtPacAppDeinit
 // 地址：0x137910
 // 组件：libGbtsTask.so

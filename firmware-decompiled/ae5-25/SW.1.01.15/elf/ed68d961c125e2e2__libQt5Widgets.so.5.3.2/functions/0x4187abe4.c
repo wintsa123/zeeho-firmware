@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 horizontalSpacing、verticalSpacing 的调用。
+// 功能：实现 spacing：处理相关业务逻辑；调用 QGridLayout::spacing、horizontalSpacing、verticalSpacing，根据条件分支处理，返回处理结果。
 // 名称：spacing
 // 地址：0x4187abe4
 // 组件：libQt5Widgets.so.5.3.2

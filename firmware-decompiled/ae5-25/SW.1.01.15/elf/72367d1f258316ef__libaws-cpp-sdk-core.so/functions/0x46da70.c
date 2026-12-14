@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_buf_from_empty_array 的调用。
+// 功能：通过输入流虚表读取数据到字节缓冲区
 // 名称：aws_input_stream_read
 // 地址：0x46da70
 // 组件：libaws-cpp-sdk-core.so

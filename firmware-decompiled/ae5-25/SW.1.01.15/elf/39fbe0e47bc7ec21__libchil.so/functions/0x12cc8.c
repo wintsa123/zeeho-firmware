@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_get_next_error_library、ERR_put_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR_get_next_error_library、ERR_put_error、RSA_get_ex_data、bn_expand2、ERR_add_error_data，使用字符串 "e_chil.c"，并访问全局量 DAT_0001c66c，根据条件分支处理。
 // 名称：FUN_00012cc8
 // 地址：0x12cc8
 // 组件：libchil.so

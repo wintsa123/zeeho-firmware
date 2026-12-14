@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、LZCOUNT 的调用。
+// 功能：把一组页面临时映射到 vmalloc 空间：优先从 per-cpu vmap_block 分配虚拟地址并建立 PTE，否则新建 vmap_block/vmap_area 并挂入 vmap_block_queue；返回起始虚拟地址或 NULL。
 // 名称：vm_map_ram
 // 地址：0xc04833d0
 // 组件：Linux

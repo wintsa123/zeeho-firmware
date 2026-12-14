@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、ktime_mono_to_any 的调用。
+// 功能：evdev 事件入口：获取当前时间戳后把一批输入事件通过 evdev_pass_values 分发给所有客户端。
 // 名称：evdev_events
 // 地址：0xc05e82f4
 // 组件：Linux

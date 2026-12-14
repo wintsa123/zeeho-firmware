@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0001c9a4、FUN_0001cbbc。
+// 功能：实现 mnt_optstr_remove_option：清理、释放相关资源或注销对象；调用 FUN_0001c9a4、FUN_0001cbbc，根据条件分支处理，返回处理结果。
 // 名称：mnt_optstr_remove_option
 // 地址：0x1cdc4
 // 组件：libmount.so.1.1.0

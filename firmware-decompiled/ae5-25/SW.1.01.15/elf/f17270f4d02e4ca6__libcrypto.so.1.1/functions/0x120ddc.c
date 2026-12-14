@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_LH_num_items、CRYPTO_malloc 的调用。
+// 功能：实现 OBJ_NAME_do_all_sorted：处理相关业务逻辑；调用 OPENSSL_LH_num_items、CRYPTO_malloc、OBJ_NAME_do_all、qsort、CRYPTO_free，使用字符串 "crypto/objects/o_names.c"，并访问全局量 DAT_001de190，根据条件分支处理。
 // 名称：OBJ_NAME_do_all_sorted
 // 地址：0x120ddc
 // 组件：libcrypto.so.1.1

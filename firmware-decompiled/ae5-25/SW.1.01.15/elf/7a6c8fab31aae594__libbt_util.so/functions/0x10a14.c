@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 logsystem_get_level、memcmp 的调用。
+// 功能：实现 isbd_tnull：处理相关业务逻辑；调用 logsystem_get_level、puts、memcmp，使用字符串 "[Bt_Stack][BT_UTIL_BTADDR]why paddr is null p…"，根据条件分支处理，返回处理结果。
 // 名称：isbd_tnull
 // 地址：0x10a14
 // 组件：libbt_util.so

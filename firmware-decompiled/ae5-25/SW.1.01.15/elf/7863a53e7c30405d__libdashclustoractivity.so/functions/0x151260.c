@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、DeviceListItemData::DeviceListItemData 的调用。
+// 功能：追加“删除设备”项：构造 DeviceListItemData，设置类型字段 0x1c 为 6，并追加到模型。
 // 名称：AddDeleteDeviceItem
 // 地址：0x151260
 // 组件：libdashclustoractivity.so

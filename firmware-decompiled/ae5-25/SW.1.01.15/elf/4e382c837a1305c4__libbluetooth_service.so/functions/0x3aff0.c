@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv_getScanMode 的调用。
+// 功能：实现 btSrv_getScanMode：解析输入并执行相应处理流程；调用 spbt::BlueTooth::btSrv_getScanMode、BlueToothCallBackHandle::getInstance、BlueToothCallBackHandle::btSrv_getScanMode、__android_log_print，使用字符串 "BlueToothImpl"，返回处理结果。
 // 名称：btSrv_getScanMode
 // 地址：0x3aff0
 // 组件：libbluetooth_service.so

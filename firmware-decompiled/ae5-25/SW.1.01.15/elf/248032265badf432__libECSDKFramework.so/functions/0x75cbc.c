@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、ValueConstIterator::ValueConstIterator 的调用。
+// 功能：Json::Value::begin() const：对数组/对象用内部红黑树首节点构造 ValueConstIterator，其他类型返回空迭代器。
 // 名称：begin
 // 地址：0x75cbc
 // 组件：libECSDKFramework.so

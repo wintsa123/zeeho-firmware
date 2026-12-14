@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSharedPointer 的调用。
+// 功能：QList 节点范围释放：逆序处理 [param_1,param_2) 内每个 QSharedPointer<ClipQGraphicsTextItem> 指针，非空时析构共享指针并以 8 字节删除其控制块。
 // 名称：FUN_000d0376
 // 地址：0xd0376
 // 组件：libdashclustoractivity.so

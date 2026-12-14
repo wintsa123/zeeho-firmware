@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_stor_invoke_transport 的调用。
+// 功能：把长度不足 12 字节的 SCSI CDB 用零补齐到 12 字节，再调用 usb_stor_invoke_transport 执行命令。
 // 名称：usb_stor_pad12_command
 // 地址：0xc05ccac0
 // 组件：Linux

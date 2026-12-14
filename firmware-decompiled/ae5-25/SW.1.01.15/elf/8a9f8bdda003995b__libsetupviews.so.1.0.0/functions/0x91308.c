@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::QVariant、DataSaveControl::saveSettingData 的调用。
+// 功能：SetupBongiovi::exeDpsSetting：DPS 开关变化时更新状态字节 bit1、保存 setupDpsState 并调用 AudioControl::setDpsEnable。
 // 名称：exeDpsSetting
 // 地址：0x91308
 // 组件：libsetupviews.so.1.0.0

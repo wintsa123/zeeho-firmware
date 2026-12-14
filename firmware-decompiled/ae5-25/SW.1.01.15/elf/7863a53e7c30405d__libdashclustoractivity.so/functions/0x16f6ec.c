@@ -1,4 +1,4 @@
-// 功能：功能未能确认；菜单图标 GetStateStr 中可见取本地化文本。
+// 功能：MenuPicInfo::GetStateStr：按菜单项键名与状态值查本地化状态文案，处理 "ABS"/"eTCS"/"BSD"/"RCW"/"FCW" 等键、单位 kPa/psi/bar、语言及列表空项回退，查用 TrMenu 翻译表且未命中时置 *param_5=1。
 // 名称：GetStateStr
 // 地址：0x16f6ec
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QTransform::QTransform 的调用。
+// 功能：实现 combinedTransform：转换、编码或序列化数据；调用 QPainter::combinedTransform、QMessageLogger::warning、QTransform::QTransform、FUN_41b863ba、FUN_41b86438，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：combinedTransform
 // 地址：0x41b87b58
 // 组件：libQt5Gui.so.5.3.2

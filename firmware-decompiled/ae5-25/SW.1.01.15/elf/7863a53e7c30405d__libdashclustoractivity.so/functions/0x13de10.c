@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、FirstBaseWidget::GetTitleRow 的调用。
+// 功能：LockSet::slot_setItem4_updata：解析 _tStrInfo_SetIt4 更新三行——DAT_0018db24 行取 param_3&0xff、DAT_0019f41c 行取 (param_3>>8)&0xff、DAT_0019f429 行取 (param_6>>16)&0xff；最后 UpdateSelectRow。
 // 名称：slot_setItem4_updata
 // 地址：0x13de10
 // 组件：libdashclustoractivity.so

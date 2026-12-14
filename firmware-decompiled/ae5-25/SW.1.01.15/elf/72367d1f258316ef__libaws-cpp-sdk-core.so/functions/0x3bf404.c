@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Push 的调用。
+// 功能：从 tinyxml2 MemPoolT<52> 对象池分配一个槽位；块内游标耗尽则申请新的 0xfa4 字节 Block 并压入块指针列表，返回可写项目地址。
 // 名称：Alloc
 // 地址：0x3bf404
 // 组件：libaws-cpp-sdk-core.so

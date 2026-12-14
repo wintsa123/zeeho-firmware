@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、video::SPVideoUiRender::create 的调用。
+// 功能：ECVideoPlayer::start：加锁后若未启动，则填充 UiRenderStreamHeader 参数（魔数 5、宽高、30000、100 等）并创建 video::SPVideoUiRender 的 AndroidAuto 渲染器，获取帧共享缓冲并置启动标志。
 // 名称：start
 // 地址：0x26d40
 // 组件：libeasyconnectmodule.so

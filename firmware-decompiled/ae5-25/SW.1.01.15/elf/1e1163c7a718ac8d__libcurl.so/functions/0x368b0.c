@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、curl_strequal 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 strlen、curl_strequal，使用字符串 ".gif"，并访问全局量 UNK_000747a4，根据条件分支处理。
 // 名称：FUN_000368b0
 // 地址：0x368b0
 // 组件：libcurl.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gettext、overflow_error::overflow_error 的调用。
+// 功能：实现 __throw_overflow_error：构造异常对象并抛出异常；调用 std::__throw_overflow_error、__cxa_allocate_exception、gettext、overflow_error::overflow_error、__cxa_throw，返回处理结果。
 // 名称：__throw_overflow_error
 // 地址：0x264b00
 // 组件：libECSDK.so

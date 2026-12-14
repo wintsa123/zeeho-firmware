@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QFile::QFile、QFile::open 的调用。
+// 功能：InstanceElecConsume::TruncateAllPoint：以写模式打开曲线文件并逐点格式化为 "x,y;" 字符串写入，写成功/失败均输出调试日志，最后 flush 并关闭文件。
 // 名称：TruncateAllPoint
 // 地址：0xbc354
 // 组件：libdashclustoractivity.so

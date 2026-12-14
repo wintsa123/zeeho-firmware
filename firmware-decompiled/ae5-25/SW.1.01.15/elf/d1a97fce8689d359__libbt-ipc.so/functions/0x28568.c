@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtok、strtol 的调用。
+// 功能：实现 gatt_command_callback_dataind：处理相关业务逻辑；调用 strtok、strtol、str_to_BTAddr_t、malloc、str_to_int，使用字符串 "e_data_write_ind:"，根据条件分支处理，包含循环遍历。
 // 名称：gatt_command_callback_dataind
 // 地址：0x28568
 // 组件：libbt-ipc.so

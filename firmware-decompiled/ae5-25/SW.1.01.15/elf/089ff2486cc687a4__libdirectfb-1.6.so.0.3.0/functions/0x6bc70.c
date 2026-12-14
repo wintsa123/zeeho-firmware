@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DirectFB::IDataBuffer_Requestor::GetLength 的调用。
+// 功能：实现 DataBuffer_GetLength：检查条件或比较数据并返回判断结果；调用 DirectFB::IDataBuffer_Requestor::GetLength，操作全局量 PTR_Flush_000bddf4。
 // 名称：DataBuffer_GetLength
 // 地址：0x6bc70
 // 组件：libdirectfb-1.6.so.0.3.0

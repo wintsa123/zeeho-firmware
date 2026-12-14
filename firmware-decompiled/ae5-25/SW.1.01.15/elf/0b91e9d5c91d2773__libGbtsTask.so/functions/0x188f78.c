@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtScIgnoreMessage 的调用。
+// 功能：实现 CsrBtScHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrBtScIgnoreMessage、CsrBtCmFreeUpstreamMessageContents、CsrBtSdFreeUpstreamMessageContents、CsrBtSdPrivateFreeUpstreamMessageContents，操作全局量 LAB_00189050、PTR_CsrBtScRegisterReqHandler_00467428，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtScHandler
 // 地址：0x188f78
 // 组件：libGbtsTask.so

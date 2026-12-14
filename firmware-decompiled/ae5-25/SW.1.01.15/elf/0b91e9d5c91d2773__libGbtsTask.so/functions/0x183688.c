@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMessageQueuePop、CsrMessageQueuePush 的调用。
+// 功能：实现 CsrBtScCancelQueuedAuthoriseReq：处理相关业务逻辑；调用 CsrMessageQueuePop、__stack_chk_fail、CsrMessageQueuePush、CsrBtBdAddrEq、CsrBtCmScDmAuthoriseRes，操作全局量 LAB_001836ce，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtScCancelQueuedAuthoriseReq
 // 地址：0x183688
 // 组件：libGbtsTask.so

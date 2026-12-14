@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 capable、__do_proc_dointvec 的调用。
+// 功能：需要管理员权限的 int minmax sysctl 处理：写操作前检查 capable(CAP_SYS_ADMIN)，否则返回 -EPERM。
 // 名称：proc_dointvec_minmax_sysadmin
 // 地址：0xc04230c4
 // 组件：Linux

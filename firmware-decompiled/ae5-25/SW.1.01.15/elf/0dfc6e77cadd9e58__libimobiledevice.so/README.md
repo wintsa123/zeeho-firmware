@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 636 · 未确认 325 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 636 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/lib/libimobiledevice.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · socket\_set\_verbose、socket\_shutdown、socket\_close。以下功能依据静态注释推断。
+共享库 · socket\_check\_fd、socket\_accept、socket\_create\_unix。以下功能依据静态注释推断。
 
-- [0x179a0](functions/0x179a0.c) 将 param\_1 写入 DAT\_0003ab04。
-- [0x17b30](functions/0x17b30.c) 调用 shutdown 并返回其结果。
-- [0x17b34](functions/0x17b34.c) 调用 close 并返回其结果。
+- [0x179ac](functions/0x179ac.c) 实现 socket\_check\_fd：检查条件或比较数据并返回判断结果；调用 fprintf、select、\_\_errno\_location、strerror，使用字符串 "ERROR: invalid fd in check\_fd %d "，并访问全局量 DAT\_0003ab04，根据条件分支处理。
+- [0x17b00](functions/0x17b00.c) 实现 socket\_accept：处理相关业务逻辑；调用 accept。
+- [0x17b38](functions/0x17b38.c) 实现 socket\_create\_unix：初始化、分配或创建对象并建立所需关联；调用 unlink、socket、perror、strncpy、strlen，使用字符串 "socket"，根据条件分支处理，返回处理结果。
 
 ## 调用线索
 

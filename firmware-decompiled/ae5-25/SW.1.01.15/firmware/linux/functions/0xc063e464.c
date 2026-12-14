@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qdisc_destroy、kfree 的调用。
+// 功能：销毁 mq 调度器：遍历其私有 qdisc 数组并逐个 qdisc_destroy 释放，最后 kfree 数组所在内存。
 // 名称：mq_destroy
 // 地址：0xc063e464
 // 组件：Linux

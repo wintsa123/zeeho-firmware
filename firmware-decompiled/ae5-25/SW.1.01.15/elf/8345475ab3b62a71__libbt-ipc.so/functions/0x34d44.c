@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、app_count_paired_device 的调用。
+// 功能：按序号读取已配对设备信息：校验数量、取地址/名称、COD，并综合 GAP 与 HFP/A2DP/IAP/SPP/AAP 状态填充连接状态字段。
 // 名称：BTSrv_getBondedDeviceByIndex
 // 地址：0x34d44
 // 组件：libbt-ipc.so

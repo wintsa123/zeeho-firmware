@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 flushWindowSystemEvents、QWaitCondition::wakeOne 的调用。
+// 功能：实现 deferredFlushWindowSystemEvents：复制、移动或整理数据；调用 QWindowSystemInterface::deferredFlushWindowSystemEvents、FUN_41ad9c3a、flushWindowSystemEvents、QWaitCondition::wakeOne、FUN_41ad82a4，返回处理结果。
 // 名称：deferredFlushWindowSystemEvents
 // 地址：0x41ad9ac8
 // 组件：libQt5Gui.so.5.3.2

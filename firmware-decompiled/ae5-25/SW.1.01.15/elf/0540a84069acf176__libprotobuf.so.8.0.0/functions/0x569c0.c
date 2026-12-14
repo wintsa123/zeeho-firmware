@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMessage::LogMessage、LogMessage 的调用。
+// 功能：实现 MutableRepeatedMessage：输出日志或调试信息；调用 google::protobuf::internal::ExtensionSet::MutableRepeatedMessage、LogMessage::LogMessage、end、bounds、LogMessage::~LogMessage，使用字符串 "google/protobuf/extension_set.cc"，并访问全局量 LAB_00056a1c，根据条件分支处理。
 // 名称：MutableRepeatedMessage
 // 地址：0x569c0
 // 组件：libprotobuf.so.8.0.0

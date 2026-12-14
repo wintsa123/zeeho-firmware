@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、vector 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 allocator、vector、data、EVP_DecryptFinal_ex、resize，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001a4944
 // 地址：0x1a4944
 // 组件：libalibabacloud-oss-cpp-sdk.so

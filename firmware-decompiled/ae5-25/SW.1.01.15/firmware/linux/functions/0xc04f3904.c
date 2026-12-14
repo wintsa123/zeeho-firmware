@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 yaffs_check_gc、yaffs_find_chunk_in_file 的调用。
+// 功能：写入对象数据 chunk：调用 GC 后定位 chunkId 对应旧 chunk，构造对象头标签并校验写入长度，调用 yaffs_write_new_chunk 写新 chunk、更新文件映射并删除旧 chunk，返回新 chunk 号。
 // 名称：yaffs_wr_data_obj
 // 地址：0xc04f3904
 // 组件：Linux

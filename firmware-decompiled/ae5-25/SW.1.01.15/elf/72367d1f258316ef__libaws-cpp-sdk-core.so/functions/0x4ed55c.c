@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：X.509 证书验证器：比较证书 Common Name 与期望主机名；先检查 param_1、param_2、param_3 是否为空；把结果写入输出参数 *param_3；主要调用 X509_get_subject_name、X509_NAME_get_index_by_NID、X509_NAME_get_entry、X509_NAME_ENTRY_get_data；通过循环遍历或分批处理数据；失败返回 -1。
 // 名称：FUN_004ed55c
 // 地址：0x4ed55c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、version_parse 的调用。
+// 功能：执行蓝牙固件 DFU 升级：准备串口与进度线程、调用 BtDFU 烧写并恢复状态。
 // 名称：DFU
 // 地址：0x1bfec
 // 组件：libbt936module.so

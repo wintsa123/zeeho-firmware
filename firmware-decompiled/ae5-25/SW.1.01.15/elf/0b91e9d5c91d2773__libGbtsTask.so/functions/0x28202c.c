@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkGetLength、rfc_find_chan_by_id 的调用。
+// 功能：实现 rfc_handle_datawrite_req：解析输入并执行相应处理流程；调用 CsrMblkGetLength、rfc_find_chan_by_id、rfc_new_data_packet、ap_is_log_enable、get_log_level，操作全局量 LAB_002820a4、LAB_002820f2，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_handle_datawrite_req
 // 地址：0x28202c
 // 组件：libGbtsTask.so

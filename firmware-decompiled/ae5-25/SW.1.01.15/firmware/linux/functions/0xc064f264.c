@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：xt pkttype match：从 skb 的 pkt_type（+0x64 & 7）取包类型，对 PACKET_HOST 特殊场景按协议（IPv4/IPv6 广播多播判断）细分，再与配置类型比较并按 invert 标志取反。
 // 名称：pkttype_mt
 // 地址：0xc064f264
 // 组件：Linux

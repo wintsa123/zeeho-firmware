@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：playStartSig，打印 UI 下发播放命令日志并以 BtAddr 调用 BlueToothModule::btAudioPlayControl(…,0) 开始播放。
 // 名称：playStartSig
 // 地址：0x38920
 // 组件：libdashclustormodule.so

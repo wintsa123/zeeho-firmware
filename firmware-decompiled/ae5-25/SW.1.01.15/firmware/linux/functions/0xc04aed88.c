@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_3 写入 param_1 偏移 0x10 处的操作。
+// 功能：把 pin 插入挂载点/组的 pin 链表：若给定组头 param_3 非空，先插入组链表(pin+0xc 节点，头在 param_3)；随后再插入挂载对象的链表(param_2+0x90，节点 pin+0x14)；两处均更新相邻节点的 prev 指针。
 // 名称：pin_insert_group
 // 地址：0xc04aed88
 // 组件：Linux

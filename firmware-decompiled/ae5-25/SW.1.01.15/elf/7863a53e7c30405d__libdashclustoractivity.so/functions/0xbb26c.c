@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：PropertyDelegate 持久化设置：调试输出属性名后，构造键名 persist.sys.pre_elect_consume_valid 的 QString，配合 QVariant(1) 调用 DataSaveControl::saveSettingData 保存。
 // 名称：SetPERSIST_SYS_PROP_ELECT_CONSUME_VALID
 // 地址：0xbb26c
 // 组件：libdashclustoractivity.so

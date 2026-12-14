@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：会话 keyring 切换的 task_work 回调：从回调参数取出新凭据，commit_creds 安装到当前进程并 __put_cred 释放旧凭据引用。
 // 名称：key_change_session_keyring
 // 地址：0xc0502820
 // 组件：Linux

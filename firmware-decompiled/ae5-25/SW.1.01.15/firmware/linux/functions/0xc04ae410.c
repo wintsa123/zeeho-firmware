@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_want_write、down_write 的调用。
+// 功能：utimes 公共实现：mnt_want_write 取得写引；根据 times 参数里的哨兵值(0x3fffffff=UTIME_OMIT、0x3ffffffe=UTIME_NOW)组装 iattr.ia_valid 标志(ATTR_ATIME/MTIME/NOW/CTIME 等)与时间字段；加 inode->i_rwsem 写锁并调用 notify_change，遇租约冲突则 __break_lease 后重试(iput 中间 inode)；结束 mnt_drop_write 并返回结果。
 // 名称：utimes_common
 // 地址：0xc04ae410
 // 组件：Linux

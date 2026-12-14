@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 I_BDEV、blk_get_backing_dev_info 的调用。
+// 功能：页面被重新标脏时修正 wb 的 dirty/writeback 统计，把已计入写回的页回补为脏页计数。
 // 名称：account_page_redirty
 // 地址：0xc0468d60
 // 组件：Linux

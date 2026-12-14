@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 StlAllocator、basic_string 的调用。
+// 功能：将 JsonView 序列化为 JSON 字符串：无效值按是否可写返回空串或 "{}"，有效值用 aws_byte_buf_append_json_string(_formatted) 写入字节缓冲并复制到 basic_string。
 // 名称：Write[abi:cxx11]
 // 地址：0x3ea0c4
 // 组件：libaws-cpp-sdk-core.so

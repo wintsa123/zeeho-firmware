@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 EasyConnectWidget::exitToHome。
+// 功能：QSharedPointer 控制块释放辅助：弱引用计数归零时回调 +8 处清理函数，强引用计数归零时 delete 控制块；被 EasyConnectWidget::exitToHome 调用。
 // 名称：FUN_0017757c
 // 地址：0x17757c
 // 组件：libdashclustoractivity.so

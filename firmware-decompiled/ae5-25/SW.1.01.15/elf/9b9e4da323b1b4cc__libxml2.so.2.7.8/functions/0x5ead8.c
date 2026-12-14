@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlNodeGetContent、xmlXPathStringEvalNumber 的调用。
+// 功能：实现 xmlXPathNumberFunction：处理相关业务逻辑；调用 xmlNodeGetContent、xmlXPathStringEvalNumber、FUN_0005cb40、valuePush、xmlXPathErr，根据条件分支处理，读写参数对象字段。
 // 名称：xmlXPathNumberFunction
 // 地址：0x5ead8
 // 组件：libxml2.so.2.7.8

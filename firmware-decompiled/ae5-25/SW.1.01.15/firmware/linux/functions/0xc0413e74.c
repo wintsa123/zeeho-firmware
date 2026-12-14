@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__sw_hweight16 的调用。
+// 功能：非对齐 LDM/STM 模拟：按寄存器掩码逐字与内存块传输，处理基址写回，并统计 multi 事件
 // 名称：do_alignment_ldmstm
 // 地址：0xc0413e74
 // 组件：Linux

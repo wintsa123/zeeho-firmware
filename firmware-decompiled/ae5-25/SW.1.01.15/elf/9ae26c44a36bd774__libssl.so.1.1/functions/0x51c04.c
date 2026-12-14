@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_get_1024_160、EVP_PKEY_security_bits 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 DH_get_1024_160、EVP_PKEY_security_bits、DH_get_2048_224、DH_new、BN_new，操作全局量 LAB_000218a8，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00051c04
 // 地址：0x51c04
 // 组件：libssl.so.1.1

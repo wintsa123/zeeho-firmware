@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_4、__put_user_4 的调用。
+// 功能：sigaltstack 系统调用实现：读取并校验用户的备用栈（SS_ONSTACK/SS_DISABLE、最小栈大小），更新 task 的 altstack 并复制旧值回用户。
 // 名称：do_sigaltstack.constprop.0
 // 地址：0xc0424f74
 // 组件：Linux

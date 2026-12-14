@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ktime_get、disableIRQinterrupts 的调用。
+// 功能：执行异步条目：取完成时间，关中断从全局与域链表摘除 entry，释放内存并唤醒等待该 cookie 的同步者。
 // 名称：async_run_entry_fn
 // 地址：0xc04315d4
 // 组件：Linux

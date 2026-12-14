@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、__aeabi_idiv 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b0bd28、VectorSignedToFloat、FUN_41b09c10、FUN_41b0b90e、__aeabi_idiv，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41b15368
 // 地址：0x41b15368
 // 组件：libQt5Gui.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __generic_file_fsync、sync_mapping_buffers 的调用。
+// 功能：文件 fsync：调用 __generic_file_fsync 同步数据与元数据，再 sync_mapping_buffers 和 blkdev_issue_flush 刷新设备缓存。
 // 名称：fat_file_fsync
 // 地址：0xc04d8e5c
 // 组件：Linux

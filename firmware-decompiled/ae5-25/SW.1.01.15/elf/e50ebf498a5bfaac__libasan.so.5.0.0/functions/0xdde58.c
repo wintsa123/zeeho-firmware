@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000de050、FUN_000e6f10。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000de050、FUN_000e6f10、size、FUN_000de08c、FUN_000ed68c，使用字符串 "calloc-overflow"，并访问全局量 DAT_0012f958。
 // 名称：FUN_000dde58
 // 地址：0xdde58
 // 组件：libasan.so.5.0.0

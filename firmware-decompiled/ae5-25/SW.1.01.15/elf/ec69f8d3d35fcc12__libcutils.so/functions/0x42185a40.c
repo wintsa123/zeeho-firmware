@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __futex_wait、memcpy 的调用。
+// 功能：实现 __system_property_read：查询、读取或获取所需数据；调用 __futex_wait、memcpy、__bionic_memory_barrier、strcpy，操作全局量 DAT_421982dc，根据条件分支处理，包含循环遍历。
 // 名称：__system_property_read
 // 地址：0x42185a40
 // 组件：libcutils.so

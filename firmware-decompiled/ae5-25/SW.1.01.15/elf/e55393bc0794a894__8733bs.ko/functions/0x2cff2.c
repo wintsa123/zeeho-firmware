@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_get_ch_waiting_ms、_rtw_get_current_time 的调用。
+// 功能：实现 rtw_reset_cac：清理、释放相关资源或注销对象；调用 rtw_get_ch_waiting_ms、_rtw_get_current_time、_rtw_ms_to_systime，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_reset_cac
 // 地址：0x2cff2
 // 组件：8733bs.ko

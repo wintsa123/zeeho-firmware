@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、___cache_free 的调用。
+// 功能：释放 ondemand 的 dbs 数据结构：地址过小直接返回，否则关中断后依据页与 slab 元数据取出缓存指针并调用 ___cache_free。
 // 名称：od_free
 // 地址：0xc05f31dc
 // 组件：Linux

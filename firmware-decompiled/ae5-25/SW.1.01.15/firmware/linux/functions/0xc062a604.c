@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 arm_copy_from_user、__memzero 的调用。
+// 功能：设置中断合并参数：拷贝用户态 ethtool_coalesce（0x5c 字节）并调用驱动 set_coalesce，无回调返回 -EOPNOTSUPP，拷贝失败返回 -EFAULT。
 // 名称：ethtool_set_coalesce
 // 地址：0xc062a604
 // 组件：Linux

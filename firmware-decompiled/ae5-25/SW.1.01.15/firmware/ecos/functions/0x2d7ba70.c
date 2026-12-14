@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xffff 写入 iVar1 偏移 0x40 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d1adfc、FUN_ram_02d1adb8、FUN_ram_02d7b9d0、FUN_ram_02d7b67c、FUN_ram_02e6869e，使用字符串 "[CDDA_RIP]%s(%d):%s(): error! "，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_ram_02d7ba70
 // 地址：0x2d7ba70
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、sendto 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_41e19ef0、FUN_41e19f5c、coprocessor_movefromRt、sendto、FUN_41e1a02c，操作全局量 LAB_41e248fc、LAB_41e24932，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41e24884
 // 地址：0x41e24884
 // 组件：libc-2.30.so

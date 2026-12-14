@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mnt_fs_streq_target、mnt_resolve_target 的调用。
+// 功能：实现 mnt_fs_match_target：检查条件或比较数据并返回判断结果；调用 mnt_fs_streq_target、mnt_resolve_target、mnt_fs_is_kernel、mnt_fs_is_swaparea、strcmp，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：mnt_fs_match_target
 // 地址：0x1afd0
 // 组件：libmount.so.1.1.0

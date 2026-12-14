@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的申请路径（fuse_request_send_background），调用 software_udf、fuse_put_request、fuse_request_send_background_locked。
+// 功能：后台请求发送入口：校验请求 end 回调存在；连接已中止时置 -ENOTCONN 并调用回调后释放请求，否则持连接锁调用 background_locked 版本发送。
 // 名称：fuse_request_send_background
 // 地址：0xc04e0fb4
 // 组件：Linux

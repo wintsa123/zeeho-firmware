@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf 的调用。
+// 功能：vunmap 的冷错误路径占位：函数体直接调用 software_udf 触发未定义指令陷阱，表示该路径被编译器判定为不应到达，不含解映射逻辑。
 // 名称：vunmap_page_range.part.0
 // 地址：0xc04829f0
 // 组件：Linux

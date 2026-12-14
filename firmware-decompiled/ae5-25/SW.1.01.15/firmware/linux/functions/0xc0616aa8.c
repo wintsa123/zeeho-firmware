@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __fdget、fput 的调用。
+// 功能：轻量查找 fd 对应 socket：__fdget 取文件并记录是否需要 fput，校验 socket_file_ops 与 private_data，失败时按 fput_needed 释放。
 // 名称：sockfd_lookup_light
 // 地址：0xc0616aa8
 // 组件：Linux

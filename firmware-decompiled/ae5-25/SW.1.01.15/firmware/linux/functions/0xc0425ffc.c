@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、recalc_sigpending_and_wake 的调用。
+// 功能：强制发送信号：清除忽略与阻塞状态，必要时清除共享挂起位，调用 __send_signal_constprop_0 投递指定 siginfo。
 // 名称：force_sig_info
 // 地址：0xc0425ffc
 // 组件：Linux

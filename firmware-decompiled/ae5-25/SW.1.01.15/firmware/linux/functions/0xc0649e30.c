@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_lock、_nf_unregister_hook 的调用。
+// 功能：逐项持 rtnl_lock，从末项向前注销旧式钩子数组中的每个钩子。
 // 名称：nf_unregister_hooks
 // 地址：0xc0649e30
 // 组件：Linux

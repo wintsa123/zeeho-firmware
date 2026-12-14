@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：强制线程化中断的线程处理函数：禁止本地软中断后执行 action 的 thread_fn，记录返回需要并结束 oneshot
 // 名称：irq_forced_thread_fn
 // 地址：0xc043f664
 // 组件：Linux

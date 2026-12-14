@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：销毁 FUSE 控制文件系统：加全局 mutex，清空控制连接标志并断开所有控制连接链表节点，解锁后 kill_litter_super。
 // 名称：fuse_ctl_kill_sb
 // 地址：0xc04e80e4
 // 组件：Linux

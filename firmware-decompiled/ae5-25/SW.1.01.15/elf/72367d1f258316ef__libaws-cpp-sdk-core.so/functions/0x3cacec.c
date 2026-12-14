@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：对区间内的 std::shared_ptr<Aws::Auth::AWSCredentialsProvider>* 对象逐个调用析构（_Destroy 的迭代器版本），不释放存储。
 // 名称：__destroy<std::shared_ptr<Aws::Auth::AWSCredentialsProvider>*>
 // 地址：0x3cacec
 // 组件：libaws-cpp-sdk-core.so

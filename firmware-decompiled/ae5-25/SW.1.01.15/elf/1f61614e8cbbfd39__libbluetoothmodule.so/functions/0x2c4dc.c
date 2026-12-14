@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：qSharedPointerDynamicCast<InfoModulePlugin,Module>：__dynamic_cast 校验类型，成功则对 QObject 手动增加共享引用并返回 QSharedPointer<InfoModulePlugin>，失败置空。
 // 名称：qSharedPointerDynamicCast<InfoModulePlugin,spappframework::Module>
 // 地址：0x2c4dc
 // 组件：libbluetoothmodule.so

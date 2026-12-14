@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::mapRect、scale 的调用。
+// 功能：实现 fitInView：处理相关业务逻辑；调用 QGraphicsView::fitInView、FUN_4186e0fe、QTransform::mapRect、FUN_419702c0、scale，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：fitInView
 // 地址：0x4197ae56
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BlueToothModule::btClearIMDenyConnection、BlueToothModule::btSetDisconnectAndDenyA2dp 的调用。
+// 功能：音源 A2DP 连接控制 api_btphone_control_a2dp_connect：true 时清除禁止连接标记，false 时断开并拒绝 A2DP。
 // 名称：api_btphone_control_a2dp_connect
 // 地址：0x2f5ee
 // 组件：libdashclustormodule.so

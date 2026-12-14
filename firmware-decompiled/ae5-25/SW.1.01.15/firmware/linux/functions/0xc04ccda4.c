@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kernfs_next_descendant_post、HintPreloadData 的调用。
+// 功能：从 kernfs 树删除节点子树的实现：先用 kernfs_next_descendant_post 遍历所有后代并原子地关闭 active_ref（置为 -0x7fffffff），再自底向上摘除节点；对带映射文件的节点等待 active 引用释放并 kernfs_unmap_bin_file，处理 open_node 上的等待者，调用 kernfs_unlink_sibling 更新父目录并刷新父 iattr 时间，最后 kernfs_put 释放节点。
 // 名称：__kernfs_remove.part.0
 // 地址：0xc04ccda4
 // 组件：Linux

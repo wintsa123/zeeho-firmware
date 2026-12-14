@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 FUN_0008b624、FUN_0008e01c、FUN_0008e960、FUN_0008bbec、FUN_00091528，使用字符串 "unauthorizing port"，并访问全局量 LAB_0008d4a0，按多分支选择处理路径。
 // 名称：FUN_00089ce8
 // 地址：0x89ce8
 // 组件：wpa_supplicant

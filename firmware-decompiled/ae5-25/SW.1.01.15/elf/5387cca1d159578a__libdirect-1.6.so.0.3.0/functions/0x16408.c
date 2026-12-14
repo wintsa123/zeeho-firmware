@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、direct_calloc 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 strlen、direct_calloc、direct_messages_warn、direct_snputs，使用字符串 "config_option_value_add"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00016408
 // 地址：0x16408
 // 组件：libdirect-1.6.so.0.3.0

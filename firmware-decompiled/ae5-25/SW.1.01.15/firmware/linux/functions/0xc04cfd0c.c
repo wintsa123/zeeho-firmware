@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：configfs 目录 lseek：处理 SEEK_SET/SEEK_CUR 并计算新位置，位置变化时遍历 dirent 链表重排目录上下文，越界或负偏移返回 -EINVAL。
 // 名称：configfs_dir_lseek
 // 地址：0xc04cfd0c
 // 组件：Linux

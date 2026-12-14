@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 accept、__errno_location 的调用。
+// 功能：接受蓝牙套接字连接：在监听描述符上 accept 新连接并记录错误日志，返回新 fd 或 -1。
 // 名称：bt_accpet_socket
 // 地址：0x39a3c
 // 组件：libbt-ipc.so

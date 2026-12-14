@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：连接页信号连接：连接 Api_BtPhone 的蓝牙电话连接状态信号与 MCUCOMModule 的相关信号到本页槽。
 // 名称：ConnectSignal
 // 地址：0x14f514
 // 组件：libdashclustoractivity.so

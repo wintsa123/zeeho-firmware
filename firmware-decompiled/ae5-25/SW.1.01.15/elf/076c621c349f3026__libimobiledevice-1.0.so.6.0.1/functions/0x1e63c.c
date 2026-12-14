@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_new_dict、plist_get_node_type 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00018d30、plist_new_dict、plist_get_node_type、plist_copy、plist_new_string，使用字符串 "BackupMessageTypeKey"，并访问全局量 LAB_0001e6bc，根据条件分支处理。
 // 名称：FUN_0001e63c
 // 地址：0x1e63c
 // 组件：libimobiledevice-1.0.so.6.0.1

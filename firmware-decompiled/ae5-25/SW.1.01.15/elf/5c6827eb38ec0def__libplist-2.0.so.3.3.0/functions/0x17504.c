@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_get_parent、plist_get_node_type 的调用。
+// 功能：实现 plist_dict_item_get_key：查询、读取或获取所需数据；调用 plist_get_parent、plist_get_node_type、FUN_00018338，根据条件分支处理，返回处理结果。
 // 名称：plist_dict_item_get_key
 // 地址：0x17504
 // 组件：libplist-2.0.so.3.3.0

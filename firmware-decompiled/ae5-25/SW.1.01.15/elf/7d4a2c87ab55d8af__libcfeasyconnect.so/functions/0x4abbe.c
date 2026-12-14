@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Api_BtPhone::getInstance、Api_BtPhone::getBtPhoneState 的调用。
+// 功能：DashTheme01::clickEnter：取 Api_BtPhone 单例，若蓝牙电话状态为 3（来电）则调用 api_btphone_AcceptCall 接听来电。
 // 名称：clickEnter
 // 地址：0x4abbe
 // 组件：libcfeasyconnect.so

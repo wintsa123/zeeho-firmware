@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 oops_enter、disableIRQinterrupts 的调用。
+// 功能：ARM oops 处理：报告 BUG、通知 die notifier、打印模块/寄存器/栈/指令回溯并标记 taint；中断上下文或 panic_on_oops 时 panic，否则 do_exit
 // 名称：die
 // 地址：0xc040fc6c
 // 组件：Linux

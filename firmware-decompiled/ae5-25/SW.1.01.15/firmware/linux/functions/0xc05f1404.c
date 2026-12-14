@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、srcu_notifier_chain_unregister 的调用。
+// 功能：注销 cpufreq 通知器：按类型从 SRCU 通知链或阻塞通知链移除，并检查返回状态。
 // 名称：cpufreq_unregister_notifier
 // 地址：0xc05f1404
 // 组件：Linux

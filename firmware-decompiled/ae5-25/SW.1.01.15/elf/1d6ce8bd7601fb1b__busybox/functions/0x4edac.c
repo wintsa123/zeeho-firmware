@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 != 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004ed5c、FUN_00055e24、FUN_00055bcc、FUN_0008b8ec、FUN_000955c8，使用字符串 "illegal option %c%c"，并访问全局量 DAT_000d9a5c，根据条件分支处理。
 // 名称：FUN_0004edac
 // 地址：0x4edac
 // 组件：busybox

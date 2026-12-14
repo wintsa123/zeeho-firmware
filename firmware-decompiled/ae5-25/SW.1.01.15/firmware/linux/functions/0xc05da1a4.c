@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 1 写入 param_1 偏移 0xde 处的操作。
+// 功能：NCM 发送 tasklet：当未被停用且发送请求非空时置 busy 标志，调用 net_device 的 netif_* 通知/启动队列发送，随后清 busy。
 // 名称：ncm_tx_tasklet
 // 地址：0xc05da1a4
 // 组件：Linux

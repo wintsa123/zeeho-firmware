@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __assert_fail 的调用。
+// 功能：实现 alpha_map_add_range：中止执行流程或报告断言失败；调用 malloc、free、__assert_fail，使用字符串 "begin_node->next == end_node"，并访问全局量 LAB_00011edc，根据条件分支处理。
 // 名称：alpha_map_add_range
 // 地址：0x11ea4
 // 组件：libdatrie.so.1.0.2

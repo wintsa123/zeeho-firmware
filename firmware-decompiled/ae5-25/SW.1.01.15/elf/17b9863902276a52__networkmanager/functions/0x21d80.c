@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unlink、__errno_location 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_00017c9c、unlink、__errno_location、strerror、__android_log_print，使用字符串 "WifiConfig"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00021d80
 // 地址：0x21d80
 // 组件：networkmanager

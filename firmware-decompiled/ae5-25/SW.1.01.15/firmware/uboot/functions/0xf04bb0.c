@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x9c002b80 写入 DAT_00f76878 的操作。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 block、FUN_00f1b030、FUN_00f19ce4、s、FUN_00f01f30，使用字符串 "[SPI-NAND] ERR @ %s(%d): Malloc memory "，并访问全局量 DAT_00f7687c，根据条件分支处理。
 // 名称：FUN_00f04bb0
 // 地址：0xf04bb0
 // 组件：U-Boot

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把传入的 iostream shared_ptr 赋给标准 HTTP 请求的内容体成员。
 // 名称：AddContentBody
 // 地址：0x3abbe0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_layer_context_set_src_colorkey 的调用。
+// 功能：实现 SetSrcColorKey：设置、写入或发送数据；调用 DirectFB::ILayerContext_Real::SetSrcColorKey、dfb_layer_context_set_src_colorkey，返回处理结果。
 // 名称：SetSrcColorKey
 // 地址：0x3eb38
 // 组件：libdirectfb-1.6.so.0.3.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、kmem_cache_alloc 的调用。
+// 功能：分配并初始化xfrm_policy：按flags选kmalloc或slab，初始化timer、refcount、walker链表与策略字段。
 // 名称：xfrm_policy_alloc
 // 地址：0xc068a02c
 // 组件：Linux

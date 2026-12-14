@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_l2f、__aeabi_l2d 的调用。
+// 功能：实现 asFloat：处理相关业务逻辑；调用 Json::Value::asFloat、__aeabi_l2f、__aeabi_l2d、VectorSignedToFloat、std::__cxx11::ostringstream::ostringstream，使用字符串 "Value is not convertible to float."，按多分支选择处理路径，返回处理结果。
 // 名称：asFloat
 // 地址：0x1799e4
 // 组件：libECSDK.so

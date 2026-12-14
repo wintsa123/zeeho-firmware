@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的映射路径（blk_rq_map_sg），调用 sg_next、warn_slowpath_fmt、__memzero。
+// 功能：把请求中的 bio 映射为 scatter-gather 表：遍历 bvec，在段边界和最大段大小允许时合并相邻页，写入 sg 表；需要时加入 dma drain 段与末尾 pad 计数，返回段数。
 // 名称：blk_rq_map_sg
 // 地址：0xc051ef88
 // 组件：Linux

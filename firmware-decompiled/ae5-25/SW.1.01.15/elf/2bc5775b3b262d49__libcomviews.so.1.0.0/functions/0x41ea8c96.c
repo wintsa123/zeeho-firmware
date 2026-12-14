@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：释放 QRinput 对象：逐个释放链表中数据块后释放主体。
 // 名称：QRinput_free
 // 地址：0x41ea8c96
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 builtin_strncpy、memcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000996ec、FUN_0009b6f4、FUN_0009b480、FUN_0009be78、FUN_0009bccc，使用字符串 "list_formatted_write(): Bad type"，并访问全局量 LAB_0009bf7c，按多分支选择处理路径。
 // 名称：FUN_0009bf44
 // 地址：0x9bf44
 // 组件：libgfortran.so.5.0.0

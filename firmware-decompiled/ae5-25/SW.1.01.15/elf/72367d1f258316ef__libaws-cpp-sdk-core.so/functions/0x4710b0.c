@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_raise_error_private 的调用。
+// 功能：设置线程错误码后返回 -1 的 PKCS#11 错误透传桩
 // 名称：FUN_004710b0
 // 地址：0x4710b0
 // 组件：libaws-cpp-sdk-core.so

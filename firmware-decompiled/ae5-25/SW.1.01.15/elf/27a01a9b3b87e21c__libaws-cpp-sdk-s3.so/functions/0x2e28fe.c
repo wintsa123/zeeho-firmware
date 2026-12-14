@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_move_if_noexcept_a<Aws::S3::Model::Tiering*,Aws::S3::Model::Tiering*,std::allocat…：复制、移动或整理数据；调用 std::allocator<Aws::S3::Model::Tiering> >、std::allocator<Aws::S3::Model::Tiering>>、std::move_iterator<Aws::S3::Model::Tiering*>>。
 // 名称：__uninitialized_move_if_noexcept_a<Aws::S3::Model::Tiering*,Aws::S3::Model::Tiering*,std::allocator<Aws::S3::Model::Tiering>>
 // 地址：0x2e28fe
 // 组件：libaws-cpp-sdk-s3.so

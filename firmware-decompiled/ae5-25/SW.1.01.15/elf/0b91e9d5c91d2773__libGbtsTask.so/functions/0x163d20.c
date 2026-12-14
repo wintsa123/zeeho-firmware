@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrBtAvClearStream、CsrBtAvIsCleanUpFinished 的调用。
+// 功能：实现 CsrBtAvCmL2caCancelConnectAcceptCfmHandlerCleanup：清理、释放相关资源或注销对象；调用 CsrBtAvClearStream、__stack_chk_fail、CsrBtAvIsCleanUpFinished，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：CsrBtAvCmL2caCancelConnectAcceptCfmHandlerCleanup
 // 地址：0x163d20
 // 组件：libGbtsTask.so

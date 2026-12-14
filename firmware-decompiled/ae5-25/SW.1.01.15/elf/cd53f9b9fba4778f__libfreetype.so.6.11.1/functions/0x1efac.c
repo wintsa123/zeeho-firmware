@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 iVar1 + 8 处的函数指针间接调用。
+// 功能：实现 FT_Get_PFR_Advance：查询、读取或获取所需数据；调用 FUN_0001eec0，根据条件分支处理，返回处理结果，反编译提示：通过 iVar1 + 8 处的函数指针间接调用。
 // 名称：FT_Get_PFR_Advance
 // 地址：0x1efac
 // 组件：libfreetype.so.6.11.1

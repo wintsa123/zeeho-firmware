@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant、QVariant::isNull 的调用。
+// 功能：实现 weekdays：处理相关业务逻辑；调用 QLocale::weekdays、FUN_414ff458、FUN_414fd468、QVariant::~QVariant、QVariant::isNull，操作全局量 LAB_41501b08、DAT_00000008，根据条件分支处理，包含循环遍历。
 // 名称：weekdays
 // 地址：0x41501a08
 // 组件：libQt5Core.so.5.3.2

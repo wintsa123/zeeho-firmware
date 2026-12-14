@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 *piVar1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02db240e、FUN_ram_02d1adfc、FUN_ram_02db21dc、FUN_ram_02db2476、FUN_ram_02db22da，操作全局量 LAB_ram_02db376c、LAB_ram_02db3860，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_ram_02db3744
 // 地址：0x2db3744
 // 组件：eCos

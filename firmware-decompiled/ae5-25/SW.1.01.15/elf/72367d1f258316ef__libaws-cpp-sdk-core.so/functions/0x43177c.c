@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_logger_get 的调用。
+// 功能：驱动 H1 编码器状态机：校验参数及当前消息存在，循环分派状态表 PTR_FUN_004312e4_1 中的处理函数直到状态不再变化，任一处理返回非 0 则返回 -1
 // 名称：aws_h1_encoder_process
 // 地址：0x43177c
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_gatt_client_is_ready、get_fifo_instance 的调用。
+// 功能：BLE Central 发送数据包：检查 GATT 客户端就绪与可发送状态，按 MTU 分片并从 FIFO 写入远端句柄。
 // 名称：le_central_send_packet
 // 地址：0x4c94c
 // 组件：libbt-ipc.so

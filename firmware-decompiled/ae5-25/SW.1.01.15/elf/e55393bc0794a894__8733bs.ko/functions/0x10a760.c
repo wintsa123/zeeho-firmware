@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _dpk_one_shot_8733b、odm_write_2byte 的调用。
+// 功能：实现 _dpk_on_8733b：处理相关业务逻辑；调用 _dpk_one_shot_8733b、odm_write_2byte、odm_write_1byte、odm_set_bb_reg、_dpk_manual_lut_write_8733b，使用字符串 "%s%sRTW: [RF] [DPK] S%d DPD on!!! "，根据条件分支处理，读写参数对象字段。
 // 名称：_dpk_on_8733b
 // 地址：0x10a760
 // 组件：8733bs.ko

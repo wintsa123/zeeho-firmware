@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_checksums_crc32、builtin_strncpy 的调用。
+// 功能：解析并校验 prelude：读取 total_len/headers_len/prelude_crc，计算前 8 字节 CRC 并比较；不匹配报 0x1003；检查长度上限（headers<0x20001、total<0x1000001）否则报 0x1002 "Maximum message field size exceeded"，随后初始化后续解析。
 // 名称：FUN_00405838
 // 地址：0x405838
 // 组件：libaws-cpp-sdk-core.so

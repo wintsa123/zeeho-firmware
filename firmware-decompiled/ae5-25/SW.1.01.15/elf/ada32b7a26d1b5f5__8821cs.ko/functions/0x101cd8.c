@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 odm_set_rf_reg、odm_get_rf_reg 的调用。
+// 功能：实现 dpk_temperature_compensate_8821c：处理相关业务逻辑；调用 odm_set_rf_reg、odm_get_rf_reg、printk、__aeabi_uidiv、odm_set_bb_reg，使用字符串 "%s%sRTW: [RF] [DPK] (3) current Thermal Meter…"，并访问全局量 DAT_001c9300，根据条件分支处理。
 // 名称：dpk_temperature_compensate_8821c
 // 地址：0x101cd8
 // 组件：8821cs.ko

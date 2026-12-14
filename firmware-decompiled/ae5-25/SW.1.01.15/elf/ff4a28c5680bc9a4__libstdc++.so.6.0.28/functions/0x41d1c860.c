@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xstat、_V2::system_category 的调用。
+// 功能：实现 file_size：检查条件或比较数据并返回判断结果；调用 std::filesystem::file_size、__xstat、_V2::system_category、_V2::generic_category、__errno_location，操作全局量 LAB_41d1c8ae，根据条件分支处理，读写参数对象字段。
 // 名称：file_size
 // 地址：0x41d1c860
 // 组件：libstdc++.so.6.0.28

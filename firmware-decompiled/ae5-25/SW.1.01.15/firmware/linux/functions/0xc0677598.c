@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：统计 ICMP 输出：原子递增每 CPU MIB 中指定 ICMP 类型的发送计数，并累加网络命名空间 ICMP 输出统计，使用关中断保护。
 // 名称：icmp_out_count
 // 地址：0xc0677598
 // 组件：Linux

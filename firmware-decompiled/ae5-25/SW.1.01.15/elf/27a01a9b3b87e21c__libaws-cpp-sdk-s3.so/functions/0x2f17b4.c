@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __do_alloc_on_move<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__…：初始化、分配或创建对象并建立所需关联；调用 std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>、std::pair<std::__cxx11::string_const,std::__cxx11::s…
 // 名称：__do_alloc_on_move<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::string_const,std::__cxx11::string>>>>
 // 地址：0x2f17b4
 // 组件：libaws-cpp-sdk-s3.so

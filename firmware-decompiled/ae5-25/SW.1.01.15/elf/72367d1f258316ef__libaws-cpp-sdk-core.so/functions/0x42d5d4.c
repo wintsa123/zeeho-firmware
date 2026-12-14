@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_h1_connection_try_process_read_messages 的调用。
+// 功能：下游读窗口增加通知：仅当已切换协议时记录窗口增量并再次调用 try_process_read_messages，否则报错 0x26 并关闭连接
 // 名称：FUN_0042d5d4
 // 地址：0x42d5d4
 // 组件：libaws-cpp-sdk-core.so

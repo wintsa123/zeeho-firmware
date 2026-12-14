@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCreateURLParserCtxt、xmlParserGetDirectory 的调用。
+// 功能：实现 xmlSAXParseFileWithData：解析输入并执行相应处理流程；调用 FUN_00037488、xmlCreateURLParserCtxt、FUN_00036510、xmlParserGetDirectory、xmlParseDocument，操作全局量 DAT_000f6ec8，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSAXParseFileWithData
 // 地址：0x44318
 // 组件：libxml2.so.2.9.4

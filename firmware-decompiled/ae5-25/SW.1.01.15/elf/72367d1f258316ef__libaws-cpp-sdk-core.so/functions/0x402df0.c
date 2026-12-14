@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：计算编码全部 header 所需缓冲区长度：遍历 header 数组，累加 name_len 字段、name 字节、类型字符串长度前缀与 value 字节数等，溢出时断言。
 // 名称：aws_event_stream_compute_headers_required_buffer_len
 // 地址：0x402df0
 // 组件：libaws-cpp-sdk-core.so

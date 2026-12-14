@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、odm_move_memory 的调用。
+// 功能：实现 odm_read_and_config_mp_8821c_txpowertrack_type0x20：查询、读取或获取所需数据；调用 printk、odm_move_memory，使用字符串 "%s%sRTW: [PHYDM] ===> ODM_ReadAndConfig_MP_mp…"，根据条件分支处理，读写参数对象字段。
 // 名称：odm_read_and_config_mp_8821c_txpowertrack_type0x20
 // 地址：0xfa8de
 // 组件：8821cs.ko

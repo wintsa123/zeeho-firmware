@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、disableIRQinterrupts 的调用。
+// 功能：usb-storage 探测第二阶段：校验协议数据，创建控制线程、注册 SCSI host 并排队延迟扫描，失败时释放资源。
 // 名称：usb_stor_probe2
 // 地址：0xc05cdeec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 patch_text、__arm_gen_branch 的调用。
+// 功能：应用 jump label 补丁：启用时生成 B 跳转指令，禁用时写入 NOP，并通过 patch_text 修改代码
 // 名称：arch_jump_label_transform
 // 地址：0xc0410ff4
 // 组件：Linux

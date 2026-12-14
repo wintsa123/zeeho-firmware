@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_frame_ref、av_mallocz 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 av_frame_ref、av_mallocz、av_realloc_array、software_udf、FUN_00348d6c，使用字符串 "Error in WVC1 interlaced frame "，并访问全局量 LAB_00361f6c，按多分支选择处理路径。
 // 名称：FUN_00361e18
 // 地址：0x361e18
 // 组件：libavcodec.so.56.13.100

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free 的调用。
+// 功能：BitStream_free：释放 BitStream 结构的 data 缓冲后再 free 结构本身，空指针直接返回。
 // 名称：BitStream_free
 // 地址：0x17950c
 // 组件：libdashclustoractivity.so

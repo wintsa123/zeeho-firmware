@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_mpi_free、mbedtls_mpi_grow 的调用。
+// 功能：实现 mbedtls_mpi_copy：复制、移动或整理数据；调用 mbedtls_mpi_free、mbedtls_mpi_grow、memset、memcpy，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：mbedtls_mpi_copy
 // 地址：0x2f762
 // 组件：libaiot.so

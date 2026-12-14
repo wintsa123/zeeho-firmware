@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的恢复路径（usb_resume），调用 usb_resume_both、__pm_runtime_disable、__pm_runtime_set_status。
+// 功能：设备 resume 回调：usb_resume_both 恢复设备与接口，成功后重新启用运行时 PM 并解绑/重绑被标记接口；部分状态视为成功。
 // 名称：usb_resume
 // 地址：0xc05c441c
 // 组件：Linux

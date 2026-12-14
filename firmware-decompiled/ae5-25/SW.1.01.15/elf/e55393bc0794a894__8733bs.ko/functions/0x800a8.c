@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、cfg80211_get_bss 的调用。
+// 功能：实现 rtw_cfg80211_unlink_bss：处理相关业务逻辑；调用 memcpy、cfg80211_get_bss、cfg80211_unlink_bss、printk、s，使用字符串 "%s%sRTW: %s(): cfg80211_unlink %s!! "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_cfg80211_unlink_bss
 // 地址：0x800a8
 // 组件：8733bs.ko

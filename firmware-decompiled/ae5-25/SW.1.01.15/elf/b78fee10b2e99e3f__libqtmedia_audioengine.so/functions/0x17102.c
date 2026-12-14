@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::normalizedType、QMetaType::registerNormalizedType 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_00017050、FUN_00017070、FUN_00017094、FUN_000170b8、FUN_000170d8，操作全局量 DAT_00029340、DAT_0002933c，按多分支选择处理路径。
 // 名称：FUN_00017102
 // 地址：0x17102
 // 组件：libqtmedia_audioengine.so

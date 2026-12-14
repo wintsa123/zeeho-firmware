@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QIcon::isNull、QFileInfo::isRoot 的调用。
+// 功能：实现 icon：处理相关业务逻辑；调用 QFileIconProvider::icon、FUN_41951976、QIcon::isNull、QFileInfo::isRoot、QFileInfo::isFile，操作全局量 LAB_41951c6a，根据条件分支处理，读写参数对象字段。
 // 名称：icon
 // 地址：0x41951c48
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、node_copy 的调用。
+// 功能：QList<BtPhoneHistoryState>::detach_helper_grow：写时复制在指定位置插入空位，两次 node_copy 搬移前后段节点，旧块引用归零时调用 FUN_00121c76 释放。
 // 名称：detach_helper_grow
 // 地址：0x122694
 // 组件：libdashclustoractivity.so

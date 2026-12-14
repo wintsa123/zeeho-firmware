@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_get 的调用。
+// 功能：返回 std::_Sp_counted_ptr_inplace<DefaultAES_CBCFactory> 内部对象存储区地址，供 shared_ptr 就地析构/访问该对象。
 // 名称：_M_alloc
 // 地址：0x362bf4
 // 组件：libaws-cpp-sdk-core.so

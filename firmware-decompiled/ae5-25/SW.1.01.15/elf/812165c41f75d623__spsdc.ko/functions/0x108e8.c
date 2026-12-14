@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、pm_runtime_allow 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 DataSynchronizationBarrier、pm_runtime_allow、pm_runtime_forbid，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000108e8
 // 地址：0x108e8
 // 组件：spsdc.ko

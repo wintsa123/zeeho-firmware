@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TouchPoint、QListData::dispose 的调用。
+// 功能：QList<QTouchEvent::TouchPoint> 节点析构辅助：逆序对区间内元素调用 QTouchEvent::TouchPoint::~TouchPoint，再调用 QListData::dispose 释放节点。
 // 名称：FUN_001770e6
 // 地址：0x1770e6
 // 组件：libdashclustoractivity.so

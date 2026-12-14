@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：递增同源状态集合的 genid：遍历桶中同一地址/SPI/协议的状态并对其 genid 加一。
 // 名称：__xfrm_state_bump_genids
 // 地址：0xc068e7c8
 // 组件：Linux

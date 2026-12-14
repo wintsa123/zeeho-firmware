@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtobool、usb_deauthorize_interface 的调用。
+// 功能：写入接口授权状态：解析 bool 后调用 usb_deauthorize_interface 或 usb_authorize_interface。
 // 名称：interface_authorized_store
 // 地址：0xc05c6c98
 // 组件：Linux

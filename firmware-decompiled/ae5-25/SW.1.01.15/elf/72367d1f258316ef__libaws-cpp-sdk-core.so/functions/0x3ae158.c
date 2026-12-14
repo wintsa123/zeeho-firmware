@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lambda、__tls_get_addr 的调用。
+// 功能：call_once 的线程局部 lambda：通过 __tls_get_addr 获取当前线程的 lambda#1 对象并调用它。
 // 名称：operator()
 // 地址：0x3ae158
 // 组件：libaws-cpp-sdk-core.so

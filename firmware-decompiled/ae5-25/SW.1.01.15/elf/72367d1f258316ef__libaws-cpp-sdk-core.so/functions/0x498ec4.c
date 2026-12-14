@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置会话缓存删除回调
 // 名称：s2n_config_set_cache_delete_callback
 // 地址：0x498ec4
 // 组件：libaws-cpp-sdk-core.so

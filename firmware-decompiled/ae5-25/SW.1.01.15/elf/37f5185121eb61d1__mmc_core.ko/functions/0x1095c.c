@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__memzero 的调用。
+// 功能：实现 mmc_wait_for_cmd：执行同步、等待或加解锁操作；调用 memset、warn_slowpath_null、__memzero、mmc_wait_for_req，使用字符串 "drivers/mmc/core/core.c"，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_wait_for_cmd
 // 地址：0x1095c
 // 组件：mmc_core.ko

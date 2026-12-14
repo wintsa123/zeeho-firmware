@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 neigh_rand_reach_time_part_0 的调用。
+// 功能：邻居可达时间随机化入口：参数非零时调用随机计算例程，否则跳过；反编译为薄包装函数。
 // 名称：neigh_rand_reach_time
 // 地址：0xc062fad8
 // 组件：Linux

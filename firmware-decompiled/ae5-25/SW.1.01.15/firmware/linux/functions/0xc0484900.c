@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_swap_and_cache、vm_normal_page 的调用。
+// 功能：MADV_FREE 的 PTE 处理：扫描范围内的有效普通页，若在 swap cache 尝试 try_to_free_swap 释放 swap 项；清除 young/dirty 位并写回 old/clean PTE，对 PageSwapBacked 页设置 PG_lazyfree 并在 LRU 上重排，统计释放的 swap 项并更新 TLB/mmu_gather。
 // 名称：madvise_free_pte_range
 // 地址：0xc0484900
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMblkDestroy、CID_DisconnectReqInternal 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 CsrMblkDestroy、FUN_00276d90、__stack_chk_fail、CID_DisconnectReqInternal，根据条件分支处理。
 // 名称：FUN_00276e34
 // 地址：0x276e34
 // 组件：libGbtsTask.so

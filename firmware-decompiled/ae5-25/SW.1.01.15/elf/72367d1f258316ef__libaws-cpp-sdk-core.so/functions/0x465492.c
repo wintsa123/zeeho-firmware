@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_socket_stop_accept 的调用。
+// 功能：接受循环停止任务：加锁停止 accept 并唤醒等待线程
 // 名称：FUN_00465492
 // 地址：0x465492
 // 组件：libaws-cpp-sdk-core.so

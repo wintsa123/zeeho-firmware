@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach、node_copy 的调用。
+// 功能：QList<CCallbacllAdapter<DashTheme01,void>>::detach_helper：写时复制分离列表，node_copy 全部元素后释放旧数据。
 // 名称：detach_helper
 // 地址：0x4b5a6
 // 组件：libcfeasyconnect.so

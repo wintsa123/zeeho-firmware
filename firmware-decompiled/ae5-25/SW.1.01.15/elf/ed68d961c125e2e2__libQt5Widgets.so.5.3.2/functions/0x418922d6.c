@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::screens、QScreen::availableGeometry 的调用。
+// 功能：实现 availableGeometry：处理相关业务逻辑；调用 QDesktopWidget::availableGeometry、QGuiApplication::screens、QScreen::availableGeometry、FUN_418928f6，操作全局量 LAB_418922fe、LAB_41892318，根据条件分支处理，读写参数对象字段。
 // 名称：availableGeometry
 // 地址：0x418922d6
 // 组件：libQt5Widgets.so.5.3.2

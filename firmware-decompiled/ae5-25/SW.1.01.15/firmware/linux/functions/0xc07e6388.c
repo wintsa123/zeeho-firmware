@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 slab_is_available、warn_slowpath_null 的调用。
+// 功能：启动内存分配的无 panic 通用包装：slab 可用时调用 __kmalloc，否则调用 __alloc_memory_core_early 按指定对齐分配，非正常状态记录告警。
 // 名称：__alloc_bootmem_nopanic
 // 地址：0xc07e6388
 // 组件：Linux

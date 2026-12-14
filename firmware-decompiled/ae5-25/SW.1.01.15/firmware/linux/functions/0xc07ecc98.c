@@ -1,4 +1,4 @@
-// 功能：功能未能确认；输入设备的初始化路径（input_init），调用 __class_register、proc_mkdir、proc_create_data。
+// 功能：初始化输入子系统：注册 input 类，创建 /proc/bus/input 下 devices 与 handlers 节点，并申请 0xd0 主设备号起始的 input 字符设备区，失败时逐级回滚。
 // 名称：input_init
 // 地址：0xc07ecc98
 // 组件：Linux

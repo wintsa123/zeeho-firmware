@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_item_d2i、BUF_MEM_free 的调用。
+// 功能：实现 ASN1_item_d2i_bio：处理相关业务逻辑；调用 FUN_000663e8、ASN1_item_d2i、BUF_MEM_free，根据条件分支处理，返回处理结果。
 // 名称：ASN1_item_d2i_bio
 // 地址：0x666a8
 // 组件：libcrypto.so.1.1

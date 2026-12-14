@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：s2nClientHello 获取密码套件表长度；入参 param_1，返回状态码（0 成功、-1 失败等）。
 // 名称：s2n_client_hello_get_cipher_suites_length
 // 地址：0x52ba94
 // 组件：libaws-cpp-sdk-core.so

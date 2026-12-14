@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_percpu、free_netdev 的调用。
+// 功能：释放回环网卡：释放 per-CPU 统计内存并调用 free_netdev 释放 net_device。
 // 名称：loopback_dev_free
 // 地址：0xc05b5748
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[2] == 1。
+// 功能：实现 mbedtls_cipher_finish：处理相关业务逻辑；调用 FUN_0002c230，操作全局量 LAB_0002c6b4，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_cipher_finish
 // 地址：0x2c654
 // 组件：libaiot.so

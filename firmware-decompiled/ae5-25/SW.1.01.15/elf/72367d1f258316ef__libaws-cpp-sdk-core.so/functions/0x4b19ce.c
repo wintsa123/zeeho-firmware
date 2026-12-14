@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置连接握手类型的 TLS1.2 兼容标志
 // 名称：FUN_004b19ce
 // 地址：0x4b19ce
 // 组件：libaws-cpp-sdk-core.so

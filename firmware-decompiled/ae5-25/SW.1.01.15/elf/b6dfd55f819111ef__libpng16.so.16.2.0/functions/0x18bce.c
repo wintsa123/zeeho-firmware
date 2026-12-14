@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、png_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_00021984、memcpy、FUN_0001ef5e、png_error、FUN_00021688，使用字符串 "bad adaptive filter value"，并访问全局量 LAB_00018c60，按多分支选择处理路径。
 // 名称：FUN_00018bce
 // 地址：0x18bce
 // 组件：libpng16.so.16.2.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 curl_maprintf、strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 FUN_000495b4、FUN_00020dc4、FUN_0004afa8、curl_maprintf、FUN_0002de64，使用字符串 "OPTIONS"，并访问全局量 DAT_0007587c，按多分支选择处理路径。
 // 名称：FUN_0003f360
 // 地址：0x3f360
 // 组件：libcurl.so

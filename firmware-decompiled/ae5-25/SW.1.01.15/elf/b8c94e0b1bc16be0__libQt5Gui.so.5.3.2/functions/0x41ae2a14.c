@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qt_window_private、QWindow::geometry 的调用。
+// 功能：实现 processExposeEvent：解析输入并执行相应处理流程；调用 QGuiApplicationPrivate::processExposeEvent、FUN_41ae3b82、qt_window_private、QWindow::geometry、FUN_41ae35bc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：processExposeEvent
 // 地址：0x41ae2a14
 // 组件：libQt5Gui.so.5.3.2

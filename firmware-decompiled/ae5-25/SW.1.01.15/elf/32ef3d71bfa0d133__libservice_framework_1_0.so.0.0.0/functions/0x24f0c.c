@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::String8::String8、android::SortedVectorImpl::indexOf 的调用。
+// 功能：实现 indexOfKey：处理相关业务逻辑；调用 android::String8::String8、android::SortedVectorImpl::indexOf、key_value_pair_t。
 // 名称：indexOfKey
 // 地址：0x24f0c
 // 组件：libservice_framework_1_0.so.0.0.0

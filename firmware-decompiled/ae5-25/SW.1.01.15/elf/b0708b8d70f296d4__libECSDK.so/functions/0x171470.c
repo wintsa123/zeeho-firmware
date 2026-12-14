@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 socket、__errno_location 的调用。
+// 功能：实现 open_：初始化、分配或创建对象并建立所需关联；调用 socket、__errno_location、strerror、ecLog、ZEXT12，使用字符串 "ERROR"，并访问全局量 LAB_0017170a，根据条件分支处理。
 // 名称：open_
 // 地址：0x171470
 // 组件：libECSDK.so

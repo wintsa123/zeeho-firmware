@@ -1,4 +1,4 @@
-// 功能：功能未能确认；YAFFS的初始化路径（yaffs_init_blocks），调用 __kmalloc、yaffs_deinit_blocks、__memzero。
+// 功能：分配并初始化 YAFFS 块状态数组与 chunk 位图：块状态每块 8 字节、位图每块 ceil(chunksPerBlock/8) 字节，优先 __kmalloc 失败回退 vmalloc，失败时 yaffs_deinit_blocks 回滚。
 // 名称：yaffs_init_blocks
 // 地址：0xc04f0e08
 // 组件：Linux

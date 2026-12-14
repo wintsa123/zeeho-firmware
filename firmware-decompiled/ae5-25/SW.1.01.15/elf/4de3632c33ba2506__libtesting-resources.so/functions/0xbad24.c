@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：设置 TestProperty 对象的字符串值。
 // 名称：SetValue
 // 地址：0xbad24
 // 组件：libtesting-resources.so

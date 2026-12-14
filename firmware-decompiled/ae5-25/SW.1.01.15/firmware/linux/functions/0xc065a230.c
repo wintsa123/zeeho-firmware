@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 secure_ipv4_port_ephemeral、__inet_hash_connect 的调用。
+// 功能：主动连接端口绑定入口：合取随机化后的端口偏移，调用 __inet_hash_connect 完成端口搜索与哈希插入。
 // 名称：inet_hash_connect
 // 地址：0xc065a230
 // 组件：Linux

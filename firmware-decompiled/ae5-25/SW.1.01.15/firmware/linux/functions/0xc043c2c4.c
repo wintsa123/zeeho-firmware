@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：注册 kmsg_dump 回调：关中断在 dumpers 列表中按 priority 查找插入位置，重复注册则拒绝，保证各 dumper 有序。
 // 名称：kmsg_dump_register
 // 地址：0xc043c2c4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toString、QVariant 的调用。
+// 功能：SetupItemDelegate::paint：列表项自定义绘制，取项文本与类型数据，用 QStyle 画项背景，在右侧画 06_next.png 箭头，选中项画边框，并在底部画分隔线。
 // 名称：paint
 // 地址：0x67894
 // 组件：libsetupviews.so.1.0.0

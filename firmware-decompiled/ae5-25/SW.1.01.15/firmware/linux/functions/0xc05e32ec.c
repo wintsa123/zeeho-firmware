@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_del、unregister_chrdev_region 的调用。
+// 功能：解绑 HID gadget：若 hidg 设备已注册则 cdev_del 删除并归还字符设备号，清零保存的设备号字段。
 // 名称：hidg_unbind_config
 // 地址：0xc05e32ec
 // 组件：Linux

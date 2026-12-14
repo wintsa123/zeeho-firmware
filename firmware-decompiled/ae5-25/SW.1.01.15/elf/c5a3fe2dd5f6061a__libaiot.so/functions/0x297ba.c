@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、memmove 的调用。
+// 功能：实现 mbedtls_ssl_read_record：查询、读取或获取所需数据；调用 mbedtls_debug_print_msg、memmove、mbedtls_debug_print_buf、mbedtls_ssl_handle_message_type、memcmp，使用字符串 "external/mbedtls/library/ssl_tls.c"，并访问全局量 LAB_0002a9c0，根据条件分支处理。
 // 名称：mbedtls_ssl_read_record
 // 地址：0x297ba
 // 组件：libaiot.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_nest_start、strlen 的调用。
+// 功能：实现 rtnl_act_fill：处理相关业务逻辑；调用 nla_nest_start、strlen、nla_put、rtnl_tc_get_ops、rtnl_tc_data，操作全局量 LAB_000271f2、LAB_00027286，根据条件分支处理，包含循环遍历。
 // 名称：rtnl_act_fill
 // 地址：0x271c8
 // 组件：libnl-route-3.so.200.26.0

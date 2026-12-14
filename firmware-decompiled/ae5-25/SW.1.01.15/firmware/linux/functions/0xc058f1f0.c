@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 regcache_rbtree_lookup、__udivsi3 的调用。
+// 功能：写入 rbtree 缓存：查找覆盖节点，必要时扩展、拆分、合并或新建节点后写入值。
 // 名称：regcache_rbtree_write
 // 地址：0xc058f1f0
 // 组件：Linux

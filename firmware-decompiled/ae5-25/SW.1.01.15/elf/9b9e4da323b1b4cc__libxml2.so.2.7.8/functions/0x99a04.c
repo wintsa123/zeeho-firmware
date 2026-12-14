@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlRelaxNGNewMemParserCtxt：初始化、分配或创建对象并建立所需关联；调用 FUN_00092434、memset、__xmlGenericError、__xmlGenericErrorContext，使用字符串 "building parser "，根据条件分支处理，返回处理结果。
 // 名称：xmlRelaxNGNewMemParserCtxt
 // 地址：0x99a04
 // 组件：libxml2.so.2.7.8

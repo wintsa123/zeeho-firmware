@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGraphicsView::items、QGraphicsItem::hasCursor 的调用。
+// 功能：实现 _q_unsetViewportCursor：处理相关业务逻辑；调用 QGraphicsViewPrivate::_q_unsetViewportCursor、FUN_4187399e、QGraphicsView::items、FUN_419602ea、FUN_4195fe68，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：_q_unsetViewportCursor
 // 地址：0x419797c0
 // 组件：libQt5Widgets.so.5.3.2

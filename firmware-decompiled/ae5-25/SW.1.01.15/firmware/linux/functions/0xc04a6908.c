@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、copy_tree 的调用。
+// 功能：收集指定路径所在的挂载树：持 namespace_sem 写锁检查该 mount 是否属于当前命名空间，是则用 copy_tree(...,0x94) 克隆整棵树并返回新 vfsmount，否则返回 -EINVAL
 // 名称：collect_mounts
 // 地址：0xc04a6908
 // 组件：Linux

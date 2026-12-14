@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00023f68、FUN_000150f8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00023f68、FUN_000150f8、FUN_000365d8、FUN_00015100，使用字符串 "Failed to reset fd limit before activating se…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00013560
 // 地址：0x13560
 // 组件：dbus-daemon

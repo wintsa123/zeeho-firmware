@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidivmod 的调用。
+// 功能：位图模式推进重放窗口：按序号移位位图、移动窗口并更新 seq。
 // 名称：xfrm_replay_advance_bmp
 // 地址：0xc0691058
 // 组件：Linux

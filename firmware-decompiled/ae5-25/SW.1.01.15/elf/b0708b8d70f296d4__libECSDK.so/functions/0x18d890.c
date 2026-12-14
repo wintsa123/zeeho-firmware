@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strerror 的调用。
+// 功能：实现 FileErrorAddResult：输出日志或调试信息；调用 ECSDK_MARKUP::FilePos::FileErrorAddResult、__errno_location、strerror、strncpy、strlen，使用字符串 "file_error"，并访问全局量 LAB_0018d93e，根据条件分支处理。
 // 名称：FileErrorAddResult
 // 地址：0x18d890
 // 组件：libECSDK.so

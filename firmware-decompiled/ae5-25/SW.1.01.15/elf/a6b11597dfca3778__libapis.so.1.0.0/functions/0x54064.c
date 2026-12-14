@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：把 Wi-Fi 信道号换算为中心频率（MHz）：1–13 信道按 2412+5*(ch-1)，36–196 信道按 5180+5*(ch-36)，非法信道记录日志后返回 5180。
 // 名称：channelTurnFrequency
 // 地址：0x54064
 // 组件：libapis.so.1.0.0

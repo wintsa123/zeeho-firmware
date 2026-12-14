@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、disableIRQinterrupts 的调用。
+// 功能：引脚复用切换（alt_gpio_switch）：按引脚号段操作硬件——0x36-0x3f 分支写 _DAT_c0848164+0xc/+0x10 的专用配置常量（依 param_2 取 0x20002/0x20000 与 0x10000/0x10001 移位值），0x4a-0x4d 清除 regs+0x1e14 的高 2 位，0x4e-0x55 清除 regs+0x1f54 的对应位，0x56-0x5d 置位 regs+0x2f04 的对应位，其他合法段直接返回 0，非法编号返回 -1。
 // 名称：alt_gpio_switch
 // 地址：0xc0548fa0
 // 组件：Linux

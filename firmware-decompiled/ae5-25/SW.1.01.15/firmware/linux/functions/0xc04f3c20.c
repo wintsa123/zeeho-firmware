@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、printk 的调用。
+// 功能：向对象按文件偏移写入数据：逐 chunk 把数据写入 chunk 缓存（脏后回写）或临时缓冲后 yaffs_wr_data_obj 落盘，处理读改写、chunk 对齐及空间检查，更新对象大小并置脏，返回写入字节数。
 // 名称：yaffs_do_file_wr
 // 地址：0xc04f3c20
 // 组件：Linux

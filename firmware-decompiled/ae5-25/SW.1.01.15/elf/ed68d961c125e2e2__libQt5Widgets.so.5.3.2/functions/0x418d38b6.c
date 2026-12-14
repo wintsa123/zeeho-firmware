@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::firstNode、QHashData::nextNode 的调用。
+// 功能：实现 standardButtons：处理相关业务逻辑；调用 QDialogButtonBox::standardButtons、QHashData::firstNode、QHashData::nextNode，包含循环遍历，返回处理结果。
 // 名称：standardButtons
 // 地址：0x418d38b6
 // 组件：libQt5Widgets.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExceptionHolder::ExceptionHolder 的调用。
+// 功能：实现 exception：处理相关业务逻辑；调用 QtPrivate::ExceptionStore::exception、ExceptionHolder::ExceptionHolder，返回处理结果。
 // 名称：exception
 // 地址：0x414dcaaa
 // 组件：libQt5Core.so.5.3.2

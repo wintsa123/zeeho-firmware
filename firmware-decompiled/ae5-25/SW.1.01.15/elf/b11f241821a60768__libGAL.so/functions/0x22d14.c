@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 gcoSURF_QueryReferenceCount：查询、读取或获取所需数据；操作全局量 DAT_00055534，读写参数对象字段，使用常量 0x210，返回处理结果。
 // 名称：gcoSURF_QueryReferenceCount
 // 地址：0x22d14
 // 组件：libGAL.so

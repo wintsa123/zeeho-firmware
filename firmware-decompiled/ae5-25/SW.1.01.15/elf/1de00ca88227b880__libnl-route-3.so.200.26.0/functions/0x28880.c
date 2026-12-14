@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtnl_addr_alloc、nlmsg_parse 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 rtnl_addr_alloc、nlmsg_parse、nlmsg_data、nla_get_u32、nla_strlcpy，使用字符串 "route/link"，并访问全局量 DAT_00070a10，根据条件分支处理。
 // 名称：FUN_00028880
 // 地址：0x28880
 // 组件：libnl-route-3.so.200.26.0

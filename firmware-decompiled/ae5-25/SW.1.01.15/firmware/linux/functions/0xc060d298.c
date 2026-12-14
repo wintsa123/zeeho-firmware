@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：ashmem 读操作：在全局锁下检查区域大小和后备文件，转调 shmem 文件的 __vfs_read 并同步文件偏移。
 // 名称：ashmem_read
 // 地址：0xc060d298
 // 组件：Linux

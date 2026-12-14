@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ComListView::refreshAudioStreamType、ComListView::baseKeyEvent 的调用。
+// 功能：Qt 信号槽分发器（ComListView）：转发 refreshAudioStreamType/baseKeyEvent/setIndexPress/valueChangeSig/exitListSig 等信号到对应槽函数。
 // 名称：FUN_41ead61c
 // 地址：0x41ead61c
 // 组件：libcomviews.so.1.0.0

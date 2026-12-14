@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、rtnl_net_fill_constprop_0 的调用。
+// 功能：广播 netns ID 变更通知：分配 netlink skb，调用 rtnl_net_fill 填充消息，rtnl_notify 发送到 RTNLGRP_NSID 组；失败时 kfree_skb 并 rtnl_set_sk_err 记录错误。
 // 名称：rtnl_net_notifyid.constprop.0
 // 地址：0xc0622164
 // 组件：Linux

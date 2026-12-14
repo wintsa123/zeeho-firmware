@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：为 UnmanagedConnection 调用 allocate_shared：用 StlAllocator 分配 shared_ptr 控制块并转发 aws_http_connection* 与 allocator 构造对象。
 // 名称：allocate_shared<Aws::Crt::Http::UnmanagedConnection,Aws::Crt::StlAllocator<Aws::Crt::Http::UnmanagedConnection>,aws_http_connection*&,aws_allocator*&>
 // 地址：0x3f79a6
 // 组件：libaws-cpp-sdk-core.so

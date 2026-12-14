@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_max_discard_sectors 的调用。
+// 功能：配置丢弃/零化能力：按模式设置 discard 队列限制，依据 discard_granularity 与 max_discard_blocks 计算最大区段，并在设备不支持时关闭该能力。
 // 名称：sd_config_discard
 // 地址：0xc059fc1c
 // 组件：Linux

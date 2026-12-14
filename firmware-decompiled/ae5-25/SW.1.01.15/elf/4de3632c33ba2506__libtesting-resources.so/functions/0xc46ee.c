@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在未初始化内存上用 std::string 拷贝构造区间元素，是 __uninitialized_copy_a 的 string 版本。
 // 名称：__uninitialized_copy_a<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*,std::__cxx11::string>
 // 地址：0xc46ee
 // 组件：libtesting-resources.so

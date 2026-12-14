@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sentry::sentry、ios::clear 的调用。
+// 功能：实现 getline：处理相关业务逻辑；调用 std::istream::getline、sentry::sentry、ios::clear、memchr、memcpy，操作全局量 LAB_00299502、LAB_002993fe，根据条件分支处理，包含循环遍历。
 // 名称：getline
 // 地址：0x2993d4
 // 组件：libECSDK.so

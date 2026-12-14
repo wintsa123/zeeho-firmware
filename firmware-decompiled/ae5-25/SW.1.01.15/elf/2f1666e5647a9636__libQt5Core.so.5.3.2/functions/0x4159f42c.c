@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QByteArray::reserve、QByteArray::append 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QByteArray::reserve、FUN_4159f138、QByteArray::append、FUN_414d7bbc、FUN_4159f3b4，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：FUN_4159f42c
 // 地址：0x4159f42c
 // 组件：libQt5Core.so.5.3.2

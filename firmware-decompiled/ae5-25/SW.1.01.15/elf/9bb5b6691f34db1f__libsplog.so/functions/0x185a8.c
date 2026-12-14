@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sem_post、__android_log_print 的调用。
+// 功能：实现 logBufWrite：设置、写入或发送数据；调用 splog::LogService::logBufWrite、pthread_mutex_lock、sem_post、pthread_mutex_unlock、__android_log_print，使用字符串 "not enough log buffer for %zd byte, free size…"，并访问全局量 LAB_00018672，根据条件分支处理。
 // 名称：logBufWrite
 // 地址：0x185a8
 // 组件：libsplog.so

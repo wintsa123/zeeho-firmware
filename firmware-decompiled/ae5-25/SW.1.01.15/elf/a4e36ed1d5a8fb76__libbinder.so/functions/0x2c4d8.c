@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、lookupHandleLocked 的调用。
+// 功能：实现 expungeHandle：解析输入并执行相应处理流程；调用 android::ProcessState::expungeHandle、Mutex::lock、lookupHandleLocked、Mutex::Autolock::~Autolock，根据条件分支处理，返回处理结果。
 // 名称：expungeHandle
 // 地址：0x2c4d8
 // 组件：libbinder.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogPrint、XOSAL::Thread::exitPending 的调用。
+// 功能：实现 threadLoop：处理相关业务逻辑；调用 ConnectionSktWorker::threadLoop、LogPrint、XOSAL::Thread::exitPending、recv、__errno_location，使用字符串 "<3>[ xosal ][%s %s %s %d] ERR:"，并访问全局量 LAB_00013bf4，根据条件分支处理。
 // 名称：threadLoop
 // 地址：0x13bcc
 // 组件：libxosal.so

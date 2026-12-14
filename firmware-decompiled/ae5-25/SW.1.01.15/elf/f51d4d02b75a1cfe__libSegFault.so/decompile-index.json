@@ -9,7 +9,7 @@
     "external": 24,
     "entries": 53,
     "functions": 29,
-    "unconfirmed": 1,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -240,9 +240,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x106f8.c",
-      "sha256": "165453669cfc2bf89569eaa2bc10cc7a02bf7e2f4c36b75981dcfc344cc85b5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ccccf0f82baf52ccf5014fb083e8b778496ba7c1cfebc44cbfcec86d202a8fd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 getenv、sigemptyset、malloc、sigaltstack、sigaction；使用字符串 \"SEGFAULT_SIGNALS\"；并访问全局量 LAB_00010b4c_1"
     },
     {
       "address": "0x10a84",

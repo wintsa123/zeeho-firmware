@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 name、QString::indexOf 的调用。
+// 功能：实现 iconName：处理相关业务逻辑；调用 QMimeType::iconName、FUN_415ca3f8、FUN_415ca486、name、FUN_414d7bdc，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：iconName
 // 地址：0x415cb718
 // 组件：libQt5Core.so.5.3.2

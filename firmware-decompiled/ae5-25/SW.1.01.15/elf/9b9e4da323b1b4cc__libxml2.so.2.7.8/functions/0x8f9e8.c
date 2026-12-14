@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __xmlGenericError、__xmlGenericErrorContext 的调用。
+// 功能：实现 xmlNewTextReader：初始化、分配或创建对象并建立所需关联；调用 __xmlGenericError、__xmlGenericErrorContext、memset、xmlBufferCreateSize、xmlSAXVersion，使用字符串 "xmlNewTextReader : malloc failed "，并访问全局量 LAB_0008eb30_1，根据条件分支处理。
 // 名称：xmlNewTextReader
 // 地址：0x8f9e8
 // 组件：libxml2.so.2.7.8

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1[0x11d] == 0。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000337a0、FUN_0007f554、FUN_00033bd0、FUN_000236d2、FUN_000236e8，使用字符串 "Completing interface initialization"，并访问全局量 LAB_0001f9f8，根据条件分支处理。
 // 名称：FUN_0001f934
 // 地址：0x1f934
 // 组件：hostapd

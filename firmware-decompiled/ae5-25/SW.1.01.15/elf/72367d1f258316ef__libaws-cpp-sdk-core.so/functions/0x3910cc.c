@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::chrono::_V2::steady_clock::now、unique_lock 的调用。
+// 功能：在有超时的情况下循环检查队列/堆缓冲是否已排空，未排空则等待条件变量，返回是否在时限内完成。
 // 名称：WaitForDrain
 // 地址：0x3910cc
 // 组件：libaws-cpp-sdk-core.so

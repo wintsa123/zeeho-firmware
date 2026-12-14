@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 param_4 与掩码 2 按位与的结果是否为零。
+// 功能：实现 CsrBtSdUtilDLGetCountFromSize：检查条件或比较数据并返回判断结果；调用 __stack_chk_fail，操作全局量 LAB_00193144、LAB_0019311e，根据条件分支处理，包含循环遍历。
 // 名称：CsrBtSdUtilDLGetCountFromSize
 // 地址：0x1930f0
 // 组件：libGbtsTask.so

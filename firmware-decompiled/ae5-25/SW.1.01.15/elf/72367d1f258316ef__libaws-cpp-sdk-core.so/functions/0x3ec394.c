@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 max_size 的调用。
+// 功能：allocator_traits<StlAllocator<JsonView>> 的 max_size：调用该 StlAllocator 的 max_size，供 vector 计算上限。
 // 名称：_S_max_size<Aws::Crt::StlAllocator<Aws::Crt::JsonView>const>
 // 地址：0x3ec394
 // 组件：libaws-cpp-sdk-core.so

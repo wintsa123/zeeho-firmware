@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_create 的调用。
+// 功能：初始化 socket 缓冲区缓存：创建 skbuff_head_cache 与 skbuff_fclone_cache 两个 slab 缓存。
 // 名称：skb_init
 // 地址：0xc07edc18
 // 组件：Linux

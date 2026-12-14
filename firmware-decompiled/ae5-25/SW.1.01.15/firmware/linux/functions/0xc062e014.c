@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_del_entry_part_0 的调用。
+// 功能：把设备硬件地址列表同步到驱动：遍历列表，按条目的 refcount/synced 计数调用传入的 sync/unsync 回调，失败时停止并返回错误码。
 // 名称：__hw_addr_sync_dev
 // 地址：0xc062e014
 // 组件：Linux

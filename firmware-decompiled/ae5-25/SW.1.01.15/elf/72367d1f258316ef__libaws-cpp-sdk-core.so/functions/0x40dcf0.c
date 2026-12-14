@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_find、aws_logger_get 的调用。
+// 功能：检查查询参数列表是否包含禁止在签名时出现的 AWS 授权参数，若发现则记录日志并报错 0x1803。
 // 名称：FUN_0040dcf0
 // 地址：0x40dcf0
 // 组件：libaws-cpp-sdk-core.so

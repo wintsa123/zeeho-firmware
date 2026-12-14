@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 del_timer、unregister_pernet_subsys 的调用。
+// 功能：注销flowlabel模块：删除GC定时器并注销pernet子系统。
 // 名称：ip6_flowlabel_cleanup
 // 地址：0xc06ba5a0
 // 组件：Linux

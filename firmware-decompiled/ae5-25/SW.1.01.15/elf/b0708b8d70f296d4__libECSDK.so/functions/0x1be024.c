@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_00372708 是否为空。
+// 功能：实现 CRYPTO_destroy_dynlockid：清理、释放相关资源或注销对象；调用 CRYPTO_lock、sk_num、sk_value、sk_set、CRYPTO_free，使用字符串 "cryptlib.c"，并访问全局量 DAT_00372708，根据条件分支处理。
 // 名称：CRYPTO_destroy_dynlockid
 // 地址：0x1be024
 // 组件：libECSDK.so

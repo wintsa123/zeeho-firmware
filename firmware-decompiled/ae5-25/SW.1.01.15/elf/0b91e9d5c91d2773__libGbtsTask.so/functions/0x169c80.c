@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、CsrBtAvMessagePut 的调用。
+// 功能：实现 CsrBtAvRegisterStreamHandleCfmSend：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、__stack_chk_fail、CsrBtAvMessagePut，根据条件分支处理。
 // 名称：CsrBtAvRegisterStreamHandleCfmSend
 // 地址：0x169c80
 // 组件：libGbtsTask.so

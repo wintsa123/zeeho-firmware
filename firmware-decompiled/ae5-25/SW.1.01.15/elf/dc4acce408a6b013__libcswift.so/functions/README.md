@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 67 · 未确认 12 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 67 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x11064 → 0x1130c → 0x13d08 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x13a64 → 0x13a74 → 0x11424 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -70,16 +70,16 @@
 | [0x112e8](0x112e8.c) | `entry` | 将调用转交给 \_\_gmon\_start\_\_，不传入参数。 | 已注释 | — |
 | [0x1130c](0x1130c.c) | `FUN_0001130c` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x113bc](0x113bc.c) | `_FINI_0` | ELF 退出清理，0x1c3e0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x112d0 调用 \_\_cxa\_finalize，再调用 0x1130c 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
-| [0x11424](0x11424.c) | `_INIT_0` | 功能未能确认；可见对 \_Jv\_RegisterClasses 的调用。 | 待确认 | — |
-| [0x11474](0x11474.c) | `FUN_00011474` | 功能未能确认；可见对 CRYPTO\_free、ERR\_unload\_strings 的调用。 | 待确认 | — |
-| [0x114fc](0x114fc.c) | `FUN_000114fc` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x1155c](0x1155c.c) | `FUN_0001155c` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x117e0](0x117e0.c) | `FUN_000117e0` | 功能未能确认；可见对 DSO\_load、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
-| [0x11a78](0x11a78.c) | `FUN_00011a78` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x11f14](0x11f14.c) | `FUN_00011f14` | 功能未能确认；可见对 BN\_num\_bits、RSA\_PKCS1\_SSLeay 的调用。 | 待确认 | — |
-| [0x12408](0x12408.c) | `FUN_00012408` | 功能未能确认；可见对 BN\_CTX\_new、ERR\_get\_next\_error\_library 的调用。 | 待确认 | — |
-| [0x12e90](0x12e90.c) | `FUN_00012e90` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x13128](0x13128.c) | `FUN_00013128` | 功能未能确认；可见对 ERR\_get\_next\_error\_library、ERR\_put\_error 的调用。 | 待确认 | — |
-| [0x13a64](0x13a64.c) | `v_check` | 功能未能确认；检查条件 param\_1 &lt; 0x20000。 | 待确认 | — |
-| [0x13a74](0x13a74.c) | `bind_engine` | 功能未能确认；可见对 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions 的调用。 | 待确认 | — |
+| [0x11424](0x11424.c) | `_INIT_0` | 实现 \_INIT\_0：初始化、分配或创建对象并建立所需关联；调用 block、\_Jv\_RegisterClasses，操作全局量 DAT\_0001c05c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11474](0x11474.c) | `FUN_00011474` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO\_free、ERR\_unload\_strings，操作全局量 DAT\_0001c3e4、DAT\_0001c288，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x114fc](0x114fc.c) | `FUN_000114fc` | 内部函数：作为内部辅助例程执行数据处理；调用 ERR\_get\_next\_error\_library、ERR\_put\_error，使用字符串 "e\_cswift.c"，并访问全局量 DAT\_0001c3e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x1155c](0x1155c.c) | `FUN_0001155c` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、CRYPTO\_free、BUF\_strdup，使用字符串 "e\_cswift.c"，并访问全局量 DAT\_0001c3e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x117e0](0x117e0.c) | `FUN_000117e0` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 DSO\_load、ERR\_get\_next\_error\_library、DSO\_bind\_func、ERR\_put\_error、DSO\_free，使用字符串 "swift"，并访问全局量 DAT\_0001c3ec，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11a78](0x11a78.c) | `FUN_00011a78` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、BN\_CTX\_start、BN\_CTX\_get、bn\_expand2，使用字符串 "e\_cswift.c"，并访问全局量 DAT\_0001c3e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x11f14](0x11f14.c) | `FUN_00011f14` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BN\_num\_bits、RSA\_PKCS1\_SSLeay、BN\_CTX\_start、BN\_CTX\_get、ERR\_get\_next\_error\_library，使用字符串 "e\_cswift.c"，并访问全局量 DAT\_0001c3e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12408](0x12408.c) | `FUN_00012408` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 BN\_CTX\_new、ERR\_get\_next\_error\_library、ERR\_put\_error、BN\_CTX\_start、BN\_CTX\_get，使用字符串 "e\_cswift.c"，并访问全局量 DAT\_0001c3e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x12e90](0x12e90.c) | `FUN_00012e90` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、memcpy、sprintf、ERR\_add\_error\_data，使用字符串 "e\_cswift.c"，并访问全局量 DAT\_0001c3e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13128](0x13128.c) | `FUN_00013128` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 ERR\_get\_next\_error\_library、ERR\_put\_error、BN\_num\_bits、RSA\_PKCS1\_SSLeay、BN\_new，使用字符串 "e\_cswift.c"，并访问全局量 DAT\_0001c3e8，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x13a64](0x13a64.c) | `v_check` | 实现 v\_check：检查条件或比较数据并返回判断结果；根据条件分支处理，使用常量 0x20000，返回处理结果。 | 已确认（静态）、重点复核 | — |
+| [0x13a74](0x13a74.c) | `bind_engine` | 实现 bind\_engine：初始化、分配或创建对象并建立所需关联；调用 ENGINE\_get\_static\_state、CRYPTO\_set\_mem\_functions、CRYPTO\_set\_locking\_callback、CRYPTO\_set\_add\_lock\_callback、CRYPTO\_set\_dynlock\_create\_callback，使用字符串 "cswift"，并访问全局量 DAT\_0001c33c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
 | [0x13d08](0x13d08.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

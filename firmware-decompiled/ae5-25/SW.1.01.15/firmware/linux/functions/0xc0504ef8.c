@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 try_module_get、HintPreloadData 的调用。
+// 功能：增加加密算法模块与算法引用：调用 try_module_get 确保算法所属模块常驻，成功则原子递增 cra_refcnt 并返回 alg，失败返回 NULL。
 // 名称：crypto_mod_get
 // 地址：0xc0504ef8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_memory_pool_acquire 的调用。
+// 功能：从消息池申请消息缓冲区，构造消息头、字节缓冲区和引用计数
 // 名称：aws_message_pool_acquire
 // 地址：0x461dde
 // 组件：libaws-cpp-sdk-core.so

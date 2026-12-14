@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：在邻居表中查找目的地址匹配且绑定指定设备的邻居：遍历哈希桶比较地址，命中后原子递增引用计数并返回；未找到返回 NULL。
 // 名称：neigh_lookup
 // 地址：0xc062ee34
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 generic_fillattr、pid_task 的调用。
+// 功能：pid_getattr：/proc/pid 目录项 getattr；generic_fillattr 填属性并清空 uid/gid 字段，pid_task 取任务后 has_pid_permissions(...,2) 检查读权限，无权限返回 -ENOENT，有则按任务 cred 填 uid/gid，并处理 zombie/线程组情况。
 // 名称：pid_getattr
 // 地址：0xc04c5974
 // 组件：Linux

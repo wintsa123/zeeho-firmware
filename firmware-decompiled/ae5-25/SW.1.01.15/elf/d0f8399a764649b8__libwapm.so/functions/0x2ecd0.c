@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、WebRtc_available_read 的调用。
+// 功能：实现 WebRtcAecm_Process：解析输入并执行相应处理流程；调用 memcpy、WebRtc_available_read、VectorSignedToFloat、FUN_000439a8、WebRtc_MoveReadPtr，操作全局量 LAB_0002eda2、LAB_0002ee14，根据条件分支处理，包含循环遍历。
 // 名称：WebRtcAecm_Process
 // 地址：0x2ecd0
 // 组件：libwapm.so

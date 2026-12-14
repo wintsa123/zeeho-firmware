@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_ep_alloc_request、kmem_cache_alloc 的调用。
+// 功能：为 IAP 端点分配 usb_request 及数据缓冲：usb_ep_alloc_request 分配请求，若端点传输类型为批量（+0x21==2）则把请求长度设为 0x800 并用 kmem_cache_alloc 分配数据缓冲挂到 *req；缓冲分配失败时 usb_ep_free_request 释放请求并返回 NULL。
 // 名称：iap_alloc_ep_req
 // 地址：0xc05e1660
 // 组件：Linux

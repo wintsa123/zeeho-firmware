@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_free 的调用。
+// 功能：分片队列RCU释放回调：将inet_frag_queue归还其slab缓存(kmem_cache_free)。
 // 名称：inet_frag_destroy_rcu
 // 地址：0xc06812e4
 // 组件：Linux

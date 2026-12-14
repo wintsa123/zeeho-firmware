@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、seq_printf 的调用。
+// 功能：输出 zone 各迁移类型空闲页统计（debugfs extfrag 用）。
 // 名称：frag_show
 // 地址：0xc0474764
 // 组件：Linux

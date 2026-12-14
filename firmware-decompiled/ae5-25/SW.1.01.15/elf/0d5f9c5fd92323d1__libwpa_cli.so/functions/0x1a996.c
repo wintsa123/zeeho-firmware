@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 clock_gettime 的调用。
+// 功能：实现 os_get_reltime：查询、读取或获取所需数据；调用 clock_gettime，操作全局量 DAT_0003325c，根据条件分支处理，包含循环遍历。
 // 名称：os_get_reltime
 // 地址：0x1a996
 // 组件：libwpa_cli.so

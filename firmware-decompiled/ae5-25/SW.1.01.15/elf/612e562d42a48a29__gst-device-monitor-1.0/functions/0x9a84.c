@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 gst_message_parse_device_added、gst_message_parse_device_removed 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 gst_message_parse_device_added、FUN_000098b8、gst_message_parse_device_removed、FUN_00009a3c、gst_message_type_get_name，使用字符串 "%s message "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00009a84
 // 地址：0x9a84
 // 组件：gst-device-monitor-1.0

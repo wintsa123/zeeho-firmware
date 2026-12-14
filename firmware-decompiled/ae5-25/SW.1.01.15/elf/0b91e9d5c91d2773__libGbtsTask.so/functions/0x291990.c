@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 is_validate_number 的调用。
+// 功能：实现 validate_number：检查条件或比较数据并返回判断结果；调用 is_validate_number、__stack_chk_fail，操作全局量 LAB_002919c8，根据条件分支处理，包含循环遍历。
 // 名称：validate_number
 // 地址：0x291990
 // 组件：libGbtsTask.so

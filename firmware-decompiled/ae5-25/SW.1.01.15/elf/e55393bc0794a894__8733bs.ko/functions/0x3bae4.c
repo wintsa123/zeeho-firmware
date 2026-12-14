@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HT_info_handler、ERP_IE_handler 的调用。
+// 功能：实现 rtw_update_mlme：设置、写入或发送数据；调用 HT_info_handler、ERP_IE_handler、HT_caps_handler、_rtw_memcmp、rtw_process_wfd_ie，使用字符串 "rtw_update_mlme"，根据条件分支处理，包含循环遍历。
 // 名称：rtw_update_mlme
 // 地址：0x3bae4
 // 组件：8733bs.ko

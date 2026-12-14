@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor 的调用。
+// 功能：实现 establishCallback：处理相关业务逻辑；调用 videoin::BpVideoIn::establishCallback、android::Parcel::Parcel、IVideoIn::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32，读写参数对象字段，返回处理结果。
 // 名称：establishCallback
 // 地址：0x1b216
 // 组件：libvideoin_service.so

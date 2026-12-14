@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、__asan_internal_strlen 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 sprintf、__asan_internal_strlen，使用字符串 "%d"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000f4f6c
 // 地址：0xf4f6c
 // 组件：libasan.so.5.0.0

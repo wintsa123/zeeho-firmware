@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_mutex_lock、pthread_mutex_unlock 的调用。
+// 功能：实现 np_observe_notification：处理相关业务逻辑；调用 pthread_mutex_lock、FUN_0001b9a0、pthread_mutex_unlock，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：np_observe_notification
 // 地址：0x1bb34
 // 组件：libimobiledevice-1.0.so.6.0.1

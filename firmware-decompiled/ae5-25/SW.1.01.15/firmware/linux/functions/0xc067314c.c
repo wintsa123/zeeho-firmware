@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 udp_lib_getsockopt、ip_getsockopt 的调用。
+// 功能：UDP getsockopt 分发：协议号为 UDP(17) 或 UDP-Lite(136) 时调用 udp_lib_getsockopt，其余协议选项交给 ip_getsockopt。
 // 名称：udp_getsockopt
 // 地址：0xc067314c
 // 组件：Linux

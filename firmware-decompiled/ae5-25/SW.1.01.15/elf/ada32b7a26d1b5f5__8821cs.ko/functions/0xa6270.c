@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_macid_ctl_set_bw、rtw_macid_ctl_set_vht_en 的调用。
+// 功能：实现 record_ra_info：处理相关业务逻辑；调用 rtw_macid_ctl_set_bw、rtw_macid_ctl_set_vht_en、rtw_macid_ctl_set_rate_bmp0、rtw_macid_ctl_set_rate_bmp1、rtw_update_tx_rate_bmp，根据条件分支处理，读写参数对象字段。
 // 名称：record_ra_info
 // 地址：0xa6270
 // 组件：8821cs.ko

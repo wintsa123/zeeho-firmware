@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：把 PF_KEY 消息投递给单个接收套接字：按需 skb_clone，检查接收队列内存(sk_rmem_alloc)是否超过 sk_rcvbuf，超限则丢弃并释放 skb；成功时设置 skb 归属套接字与 destructor，用 __skb_queue_tail 入队并累加 sk_rmem_alloc/sk_backlog，最后递减引用。
 // 名称：pfkey_broadcast_one
 // 地址：0xc06c4a88
 // 组件：Linux

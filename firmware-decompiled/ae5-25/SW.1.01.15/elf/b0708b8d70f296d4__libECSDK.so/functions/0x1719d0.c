@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、shutdown 的调用。
+// 功能：实现 close_：清理、释放相关资源或注销对象；调用 ecLog、shutdown、close，使用字符串 "INFO"，根据条件分支处理，读写参数对象字段。
 // 名称：close_
 // 地址：0x1719d0
 // 组件：libECSDK.so

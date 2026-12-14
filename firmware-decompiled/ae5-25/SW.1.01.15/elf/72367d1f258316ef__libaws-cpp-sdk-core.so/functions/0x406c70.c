@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_logger_get 的调用。
+// 功能：在加载器锁内确定实例类型：缓存命中直接返回；缓存为空且允许探测且运行在 EC2 Nitro 时，优先用 DMI 虚拟化产品名，否则调用 IMDS 查询，并缓存结果后返回平台信息光标。
 // 名称：aws_s3_get_ec2_instance_type
 // 地址：0x406c70
 // 组件：libaws-cpp-sdk-core.so

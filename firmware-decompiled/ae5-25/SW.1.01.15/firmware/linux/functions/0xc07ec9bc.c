@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 config_group_init、configfs_register_subsystem 的调用。
+// 功能：在 configfs 中注册 USB gadget 子系统，使 gadget 配置可通过 configfs 创建和配置。
 // 名称：gadget_cfs_init
 // 地址：0xc07ec9bc
 // 组件：Linux

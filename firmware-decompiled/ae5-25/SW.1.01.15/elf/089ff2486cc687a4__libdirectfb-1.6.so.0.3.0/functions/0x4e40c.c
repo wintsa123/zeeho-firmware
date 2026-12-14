@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 dfb_gfxcard_surface_enter：处理相关业务逻辑；根据条件分支处理，读写参数对象字段，使用常量 0x0004e436。
 // 名称：dfb_gfxcard_surface_enter
 // 地址：0x4e40c
 // 组件：libdirectfb-1.6.so.0.3.0

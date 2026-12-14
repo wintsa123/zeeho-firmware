@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查 *puVar3 与掩码 2 按位与的结果是否为零。
+// 功能：从 pagevec 中剔除 shadow/swap 等 exceptional entry，压缩数组并更新计数。
 // 名称：pagevec_remove_exceptionals
 // 地址：0xc046c6f0
 // 组件：Linux

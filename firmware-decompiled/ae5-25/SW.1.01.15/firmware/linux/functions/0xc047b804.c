@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 zap_page_range_single 的调用。
+// 功能：驱动接口：校验 [address,address+size) 页对齐且完全位于 VMA 内，调用 zap_page_range_single 清除该段 PTE 并刷新 TLB，供驱动解除插入的映射。
 // 名称：zap_vma_ptes
 // 地址：0xc047b804
 // 组件：Linux

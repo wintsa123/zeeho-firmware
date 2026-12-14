@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：自顶向下查找空闲区间：从 highest_vm_end 向低地址，用红黑树 subtree gap 寻找满足 length/align 及 topdown 边界的间隙，返回地址或 -ENOMEM。
 // 名称：unmapped_area_topdown
 // 地址：0xc047ed14
 // 组件：Linux

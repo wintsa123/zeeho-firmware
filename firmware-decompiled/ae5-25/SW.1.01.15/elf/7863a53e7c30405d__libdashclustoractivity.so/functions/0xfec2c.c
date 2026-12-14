@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 app_keyReLong 中可见停止定时器。
+// 功能：BaseWidget::app_keyReLong：返回键长按 3 秒槽；输出带时间戳日志 [BaseWidget] ... app_keyReLong keylong03s: 0xd，停止 QTimer；若 isInterceptClick(this)==0 则置 this[0x1ba]=1 并调用 button_long_click_re(this)。
 // 名称：app_keyReLong
 // 地址：0xfec2c
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、unlock_buffer 的调用。
+// 功能：同步读取单个 buffer_head：要求缓冲区已映射，若已 uptodate 直接解锁返回 0，否则增加引用、设置回调 0xc04af2fd、提交读 IO 并等待，失败返回 -EIO
 // 名称：bh_submit_read
 // 地址：0xc04b0c5c
 // 组件：Linux

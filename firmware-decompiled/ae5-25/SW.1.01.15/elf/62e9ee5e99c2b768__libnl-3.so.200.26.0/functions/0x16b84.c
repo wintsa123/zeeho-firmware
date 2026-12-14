@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：实现 nl_addr_set_binary_addr：设置、写入或发送数据；调用 memset、memcpy，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：nl_addr_set_binary_addr
 // 地址：0x16b84
 // 组件：libnl-3.so.200.26.0

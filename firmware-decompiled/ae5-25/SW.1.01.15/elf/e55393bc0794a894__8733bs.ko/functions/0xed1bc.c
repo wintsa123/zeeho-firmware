@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_csi_mask_enable、phydm_clean_all_csi_mask 的调用。
+// 功能：实现 phydm_csi_mask_setting_jgr3：处理相关业务逻辑；调用 phydm_csi_mask_enable、phydm_clean_all_csi_mask、printk、phydm_find_fc、phydm_find_intf_distance_jgr3，使用字符串 "Don\'t care"，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_csi_mask_setting_jgr3
 // 地址：0xed1bc
 // 组件：8733bs.ko

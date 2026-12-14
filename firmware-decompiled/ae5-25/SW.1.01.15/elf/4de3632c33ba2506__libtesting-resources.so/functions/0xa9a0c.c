@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String::CStringEquals、AssertionFailure 的调用。
+// 功能：CmpHelperSTRNE：比较两个 C 字符串是否不等，相等时生成带引号实际值的 AssertionFailure。
 // 名称：CmpHelperSTRNE
 // 地址：0xa9a0c
 // 组件：libtesting-resources.so

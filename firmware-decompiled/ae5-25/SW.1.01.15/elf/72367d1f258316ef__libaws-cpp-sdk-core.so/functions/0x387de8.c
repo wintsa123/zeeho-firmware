@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Value、XMLUtil::ToInt 的调用。
+// 功能：XMLAttribute 的 QueryIntValue 实现：把 XML 属性文本解析为 int 并返回解析状态。
 // 名称：QueryIntValue
 // 地址：0x387de8
 // 组件：libaws-cpp-sdk-core.so

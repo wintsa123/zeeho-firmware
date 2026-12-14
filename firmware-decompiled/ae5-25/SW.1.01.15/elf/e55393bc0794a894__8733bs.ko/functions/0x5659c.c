@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、_rtw_memcpy 的调用。
+// 功能：实现 rtw_make_wlanhdr：处理相关业务逻辑；调用 _rtw_memset、_rtw_memcpy、rtw_get_stainfo、printk、state，使用字符串 "%s%sRTW: %s, psta==NUL "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_make_wlanhdr
 // 地址：0x5659c
 // 组件：8733bs.ko

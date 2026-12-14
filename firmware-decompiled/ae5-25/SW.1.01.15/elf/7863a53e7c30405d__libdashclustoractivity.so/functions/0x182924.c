@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::number、QString::append 的调用。
+// 功能：InstanceElecConsume::WritePoint：把坐标点格式化为 "x,y;" 字符串并写入 QFile(this+0x10)，成功时 flush 并打印 WHITE 日志，失败打印 ERROR 日志。
 // 名称：WritePoint
 // 地址：0x182924
 // 组件：libdashclustoractivity.so

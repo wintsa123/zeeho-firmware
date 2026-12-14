@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrdup、xmlStrlen 的调用。
+// 功能：实现 xmlURIEscapeStr：处理相关业务逻辑；调用 xmlStrdup、xmlStrlen、FUN_00052fc4、FUN_00053000、xmlStrchr，使用字符串 "escaping URI value "，并访问全局量 LAB_000546ca，根据条件分支处理。
 // 名称：xmlURIEscapeStr
 // 地址：0x54638
 // 组件：libxml2.so.2.9.4

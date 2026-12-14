@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_PKEY_free 的调用。
+// 功能：EVP_PKEY_free 包装，释放 EVP 公私钥对象
 // 名称：FUN_00479a66
 // 地址：0x479a66
 // 组件：libaws-cpp-sdk-core.so

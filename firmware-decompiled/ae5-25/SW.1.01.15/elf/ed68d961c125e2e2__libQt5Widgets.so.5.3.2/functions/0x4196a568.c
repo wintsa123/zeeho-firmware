@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QGuiApplication::palette、QPalette::resolve 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QGuiApplication::palette、QPalette::resolve、FUN_4196a482、QPalette::~QPalette。
 // 名称：FUN_4196a568
 // 地址：0x4196a568
 // 组件：libQt5Widgets.so.5.3.2

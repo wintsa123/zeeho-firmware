@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlDatabase::QSqlDatabase 的调用。
+// 功能：实现 database：处理相关业务逻辑；调用 QSqlTableModel::database、QSqlDatabase::QSqlDatabase，返回处理结果。
 // 名称：database
 // 地址：0x26a06
 // 组件：libQt5Sql.so.5.3.2

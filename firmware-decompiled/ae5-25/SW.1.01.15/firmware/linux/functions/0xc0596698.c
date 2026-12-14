@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、capable 的调用。
+// 功能：SCSI ioctl 分发：处理 SG_IO、SG_GET/Set 请求、TUR、介质移除控制等，检查 capable 权限后执行内部命令并回填结果。
 // 名称：scsi_ioctl
 // 地址：0xc0596698
 // 组件：Linux

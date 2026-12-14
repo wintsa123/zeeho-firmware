@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：按描述符在 proc 的 refs_by_desc 红黑树中查找 binder_ref；若请求强引用而现有项只有弱引用则打印告警并触发 stop_on_user_error。
 // 名称：binder_get_ref
 // 地址：0xc060fa38
 // 组件：Linux

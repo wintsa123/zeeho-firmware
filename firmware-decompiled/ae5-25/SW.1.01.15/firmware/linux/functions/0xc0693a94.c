@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、__nlmsg_put 的调用。
+// 功能：构造 SAD 信息响应：调用 xfrm_sad_getinfo 并填 netlink 属性返回用户态。
 // 名称：xfrm_get_sadinfo
 // 地址：0xc0693a94
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168、VectorMultiplyAccumulate 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0004a6c4、FUN_0004a6e0、SUB168、VectorMultiplyAccumulate、VectorMultiply，操作全局量 LAB_0002cc00_1、DAT_0004a6fd，根据条件分支处理，包含循环遍历。
 // 名称：FUN_0002e7ec
 // 地址：0x2e7ec
 // 组件：libturbojpeg.so.0.1.0

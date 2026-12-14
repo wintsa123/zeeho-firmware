@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_error_str 的调用。
+// 功能：Cognito 重试令牌任务回调：成功时清理旧请求并重新发送，失败时记录错误日志并把错误回调给请求上下文。
 // 名称：FUN_00413dec
 // 地址：0x413dec
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0019b674、FUN_0019b6b8。
+// 功能：实现 __destroy<AlibabaCloud::OSS::MultipartUpload*>：清理、释放相关资源或注销对象；调用 std::_Destroy_aux<false>::__destroy<AlibabaCloud::OSS::MultipartUpload*>、FUN_0019b674、FUN_0019b6b8，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：__destroy<AlibabaCloud::OSS::MultipartUpload*>
 // 地址：0x19add6
 // 组件：libalibabacloud-oss-cpp-sdk.so

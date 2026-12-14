@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：AIO 请求全部完成后的回调：若 ctx+0x58 指向退出等待对象，则原子递减其 +0xc 的引用计数，归零时 complete 唤醒 exit_aio 的等待；随后 call_rcu_sched(&ctx+0x40, free_ioctx_rcufn) 注册 RCU 回调以延迟释放
 // 名称：free_ioctx_reqs
 // 地址：0xc04bce80
 // 组件：Linux

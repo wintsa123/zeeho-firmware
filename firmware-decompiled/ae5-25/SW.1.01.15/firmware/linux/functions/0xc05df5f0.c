@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：HID 字符设备 open：hidg 未注册或没有可用 IN 端点时打印并返回 -ENODEV；设备已被打开（+8==1）返回 -EBUSY；否则置打开标志 +8=1，把 hidg 设备指针保存到 file->private_data +0x78，返回 0。
 // 名称：f_hidg_open
 // 地址：0xc05df5f0
 // 组件：Linux

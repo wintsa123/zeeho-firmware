@@ -1,4 +1,4 @@
-// 功能：功能未能确认；NAND的解锁路径（nand_unlock），调用 nand_get_device、nand_reset、nand_check_wp_part_0。
+// 功能：解锁 NAND 指定区域：校验起始偏移/长度合法性并检查写保护，获取设备、调用 __nand_unlock，释放后复位芯片。
 // 名称：nand_unlock
 // 地址：0xc05b0428
 // 组件：Linux

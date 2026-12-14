@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QHashData::nextNode 的调用。
+// 功能：实现 fillInPendingGlyphs：处理相关业务逻辑；调用 QTextureGlyphCache::fillInPendingGlyphs、FUN_41ba304c、FUN_41ba2ffc、QHashData::nextNode、FUN_41ba2680，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：fillInPendingGlyphs
 // 地址：0x41ba26fa
 // 组件：libQt5Gui.so.5.3.2

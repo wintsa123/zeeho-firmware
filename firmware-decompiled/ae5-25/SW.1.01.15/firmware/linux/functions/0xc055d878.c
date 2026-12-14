@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__tasklet_schedule 的调用。
+// 功能：停止指定虚拟控制台的键盘输入：在中断保护下设置键盘停止标志并调度 kbd tasklet。
 // 名称：vt_kbd_con_stop
 // 地址：0xc055d878
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Name、XMLUtil::StringEqual 的调用。
+// 功能：比较给定节点是否为同名元素，并逐项比对两者属性链表；全部一致返回 true。
 // 名称：ShallowEqual
 // 地址：0x388bd0
 // 组件：libaws-cpp-sdk-core.so

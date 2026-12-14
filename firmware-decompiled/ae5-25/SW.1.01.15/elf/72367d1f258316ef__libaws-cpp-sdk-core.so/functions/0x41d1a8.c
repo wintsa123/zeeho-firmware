@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_buf 的调用。
+// 功能：发送 X.509 凭据查询：断言连接存在，重置请求状态并基于响应缓冲构造路径游标调用请求函数，发起失败则直接进入完成回调。
 // 名称：FUN_0041d1a8
 // 地址：0x41d1a8
 // 组件：libaws-cpp-sdk-core.so

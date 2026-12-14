@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_reset_timer、tcp_retransmit_timer 的调用。
+// 功能：写/重传定时器分发：按 icsk_pending 类型执行重传、探测、早重传或丢失探测；未到期则重设定时器；按资源与探测退避状态决定是否终止连接，最后按需回收套接字内存。
 // 名称：tcp_write_timer_handler
 // 地址：0xc066af94
 // 组件：Linux

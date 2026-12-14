@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 isNull、data 的调用。
+// 功能：配置并启动移动动画：检查动画对象及两个属性动画弱指针有效后，为它们设置起止 QPoint 和时长，最后调用 QAbstractAnimation::start。
 // 名称：start
 // 地址：0x41fa633c
 // 组件：libappframework.so.1.0.0

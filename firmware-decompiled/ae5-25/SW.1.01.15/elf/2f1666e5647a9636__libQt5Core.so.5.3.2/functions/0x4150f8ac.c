@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、memcpy 的调用。
+// 功能：实现 toUpper：处理相关业务逻辑；调用 QString::toUpper、FUN_4150c068、FUN_4150c0c8、QString、memcpy，操作全局量 LAB_4150f8c4、DAT_416216e6，根据条件分支处理，包含循环遍历。
 // 名称：toUpper
 // 地址：0x4150f8ac
 // 组件：libQt5Core.so.5.3.2

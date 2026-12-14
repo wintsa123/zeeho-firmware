@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 remove_class_attrs、kset_unregister 的调用。
+// 功能：销毁由 class_create 创建的类：对合法 class 指针移除属性并注销 kset。
 // 名称：class_destroy
 // 地址：0xc0586138
 // 组件：Linux

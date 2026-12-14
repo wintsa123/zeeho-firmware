@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、android::String8::append 的调用。
+// 功能：实现 dump_l：输出日志或调试信息；调用 android::SimpleBestFitAllocator::dump_l、snprintf、s、android::String8::append、u，使用字符串 "%s (%p, size=%u) "，并访问全局量 DAT_00048768，根据条件分支处理。
 // 名称：dump_l
 // 地址：0x2f37c
 // 组件：libbinder.so

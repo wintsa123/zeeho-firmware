@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 < 3。
+// 功能：实现 anchor：处理相关业务逻辑；调用 QGraphicsAnchorLayout::anchor、FUN_41986c2e、FUN_41987930，根据条件分支处理，返回处理结果。
 // 名称：anchor
 // 地址：0x419889b2
 // 组件：libQt5Widgets.so.5.3.2

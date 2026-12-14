@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::tr 的调用。
+// 功能：UserUpdateDialog::tr：以 UserUpdateDialog::staticMetaObject 为上下文调用 QMetaObject::tr 翻译字符串。
 // 名称：tr
 // 地址：0x84c9c
 // 组件：libsetupviews.so.1.0.0

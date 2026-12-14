@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b535f0、FUN_41b5360a、QBuffer::buffer、QByteArray::resize、QByteArray::reallocData，根据条件分支处理，读写参数对象字段，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：FUN_41b53bc8
 // 地址：0x41b53bc8
 // 组件：libQt5Gui.so.5.3.2

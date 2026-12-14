@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 impl、internal::UnitTestImpl::successful_test_count 的调用。
+// 功能：返回成功的单条测试总数（委托给 UnitTestImpl）。
 // 名称：successful_test_count
 // 地址：0xb3edc
 // 组件：libtesting-resources.so

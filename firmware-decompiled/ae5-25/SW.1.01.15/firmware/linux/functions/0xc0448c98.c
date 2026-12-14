@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null 的调用。
+// 功能：快速返回当前单调时钟的整秒值，并在 timekeeper 正在更新时通过 warn_slowpath_null 报告调用时机异常。
 // 名称：ktime_get_seconds
 // 地址：0xc0448c98
 // 组件：Linux

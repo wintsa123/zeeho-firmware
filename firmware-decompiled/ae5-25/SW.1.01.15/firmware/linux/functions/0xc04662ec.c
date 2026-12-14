@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：在 buddy 中迁移空闲页块：遍历 [start,end) 页范围，对 free 页摘链并挂到目标 migratetype/list，累加迁移页数返回。
 // 名称：move_freepages
 // 地址：0xc04662ec
 // 组件：Linux

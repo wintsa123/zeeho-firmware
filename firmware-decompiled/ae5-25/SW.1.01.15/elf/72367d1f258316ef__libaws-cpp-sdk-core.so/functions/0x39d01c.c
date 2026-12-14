@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AWSError、Http::HttpResponse::HasClientError 的调用。
+// 功能：解析 JSON 错误响应体，按错误码/错误消息填装 AWSError<CoreErrors>，并附加 HTTP 状态与响应头信息。
 // 名称：BuildAWSError
 // 地址：0x39d01c
 // 组件：libaws-cpp-sdk-core.so

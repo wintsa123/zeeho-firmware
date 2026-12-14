@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_001a9198，使用字符串 "The requested document is not old enough "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_001adcd0
 // 地址：0x1adcd0
 // 组件：libECSDK.so

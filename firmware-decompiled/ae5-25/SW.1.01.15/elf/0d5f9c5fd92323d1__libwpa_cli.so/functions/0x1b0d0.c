@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见移动可重叠的内存区间的操作。
+// 功能：实现 eloop_unregister_sock：清理、释放相关资源或注销对象；调用 memmove，操作全局量 PTR_DAT_000225c4、LAB_0001b0f8，根据条件分支处理，包含循环遍历。
 // 名称：eloop_unregister_sock
 // 地址：0x1b0d0
 // 组件：libwpa_cli.so

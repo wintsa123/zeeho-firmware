@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：调用底层 irq_chip 的 irq_set_wake 回调配置指定 IRQ 的唤醒使能，芯片未实现回调时返回 -EINVAL
 // 名称：set_irq_wake_real
 // 地址：0xc043eeec
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::layout、QMetaObject::cast 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_418e7078、QWidget::layout、QMetaObject::cast、FUN_41876a52、FUN_419024c0，操作全局量 PTR_staticMetaObject_41a32a70，根据条件分支处理，包含循环遍历。
 // 名称：FUN_418e6704
 // 地址：0x418e6704
 // 组件：libQt5Widgets.so.5.3.2

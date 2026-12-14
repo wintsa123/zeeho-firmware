@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、xdr_free 的调用。
+// 功能：实现 __follow_path：处理相关业务逻辑；调用 strdup、xdr_free、strsep、free，操作全局量 LAB_00017810_1，根据条件分支处理，读写参数对象字段。
 // 名称：__follow_path
 // 地址：0x16a50
 // 组件：libnsl-2.30.so

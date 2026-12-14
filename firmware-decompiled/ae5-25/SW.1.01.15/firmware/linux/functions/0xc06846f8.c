@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dev_get_by_index、__memzero 的调用。
+// 功能：绑定隧道输出设备：按远端地址查路由确定输出dev与本地源地址，写入tunnel->parms并释放dst。
 // 名称：ip_tunnel_bind_dev
 // 地址：0xc06846f8
 // 组件：Linux

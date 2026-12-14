@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 OCSP_response_status_str：处理相关业务逻辑；使用字符串 "(UNKNOWN)"，并访问全局量 UNK_001d30d8，根据条件分支处理，返回处理结果。
 // 名称：OCSP_response_status_str
 // 地址：0x123a98
 // 组件：libcrypto.so.1.1

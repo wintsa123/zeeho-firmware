@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、try_module_get 的调用。
+// 功能：安装 unix98 pty 对：分配主/从 tty_struct，设置 link 互指、driver、termios、窗口大小、open 计数与设备号，建立双向关联
 // 名称：pty_unix98_install
 // 地址：0xc0559784
 // 组件：Linux

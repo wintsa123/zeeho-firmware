@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 start_tty、process_echoes 的调用。
+// 功能：接收并按规则处理特殊控制字符：IXON 的 START/STOP、ISIG 的 INTR/QUIT/SUSP、ICANON 的 ERASE/WERASE/KILL/EOF/EOL/NEXT 等，执行缓冲编辑、回显和信号发送
 // 名称：n_tty_receive_char_special
 // 地址：0xc0555414
 // 组件：Linux

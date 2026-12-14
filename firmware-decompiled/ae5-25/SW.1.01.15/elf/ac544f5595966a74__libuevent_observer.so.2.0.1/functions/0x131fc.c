@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 do_construct：处理相关业务逻辑；包含循环遍历，读写参数对象字段。
 // 名称：do_construct
 // 地址：0x131fc
 // 组件：libuevent_observer.so.2.0.1

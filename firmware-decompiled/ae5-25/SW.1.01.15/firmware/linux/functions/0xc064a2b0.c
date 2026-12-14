@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、HintPreloadData 的调用。
+// 功能：打开 netfilter 日志缓冲区：从 kmem_cache_alloc 分配缓冲区对象并清零长度字段；分配失败时把当前任务标志加 0x200，并在全局指针上自旋/原子交换等待可用缓冲后重置为 NULL。
 // 名称：nf_log_buf_open
 // 地址：0xc064a2b0
 // 组件：Linux

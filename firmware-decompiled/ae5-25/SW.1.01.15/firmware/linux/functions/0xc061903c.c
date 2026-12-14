@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sock_cmsg_send 的调用。
+// 功能：遍历 msghdr 控制消息列表：校验每条 cmsg 的长度至少 12 且不越界，对 SOL_SOCKET 层消息调用 __sock_cmsg_send 并返回首个错误。
 // 名称：sock_cmsg_send
 // 地址：0xc061903c
 // 组件：Linux

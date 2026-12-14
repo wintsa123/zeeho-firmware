@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、nla_parse 的调用。
+// 功能：实现 nl80211_channel_switch：处理相关业务逻辑；调用 __memzero、FUN_0001ebd4、nla_parse、FUN_0001e034、cfg80211_reg_can_beacon_relax，操作全局量 LAB_0001ed92、LAB_0001eda4，按多分支选择处理路径，包含循环遍历。
 // 名称：nl80211_channel_switch
 // 地址：0x1ed58
 // 组件：cfg80211.ko

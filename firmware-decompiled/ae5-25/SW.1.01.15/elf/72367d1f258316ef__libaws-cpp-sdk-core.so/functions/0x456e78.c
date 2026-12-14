@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_calloc 的调用。
+// 功能：服务器接受连接回调：选择事件循环，创建通道与 socket 处理器并启动 TLS/读写处理
 // 名称：s_on_server_connection_result
 // 地址：0x456e78
 // 组件：libaws-cpp-sdk-core.so

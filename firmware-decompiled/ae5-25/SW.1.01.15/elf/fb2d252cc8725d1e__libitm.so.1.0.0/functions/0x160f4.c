@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt 的调用。
+// 功能：实现 _ITM_cxa_allocate_exception：初始化、分配或创建对象并建立所需关联；调用 __cxa_allocate_exception、coprocessor_movefromRt、FUN_0001413c，操作全局量 LAB_000160e8_1，返回处理结果。
 // 名称：_ITM_cxa_allocate_exception
 // 地址：0x160f4
 // 组件：libitm.so.1.0.0

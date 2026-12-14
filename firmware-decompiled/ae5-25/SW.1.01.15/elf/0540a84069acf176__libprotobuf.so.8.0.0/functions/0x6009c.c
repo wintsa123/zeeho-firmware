@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0005efa8。
+// 功能：实现 FindExtensionByCamelcaseName：查询、读取或获取所需数据；调用 google::protobuf::Descriptor::FindExtensionByCamelcaseName、FUN_0005efa8，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FindExtensionByCamelcaseName
 // 地址：0x6009c
 // 组件：libprotobuf.so.8.0.0

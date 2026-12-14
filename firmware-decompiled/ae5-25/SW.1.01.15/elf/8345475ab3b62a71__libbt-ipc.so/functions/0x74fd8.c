@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 little_endian_read_16、uuid_has_bluetooth_prefix 的调用。
+// 功能：反序列化 GATT 特征发现结果：解析声明句柄、值句柄、属性字节和 128 位 UUID，并提取短 UUID。
 // 名称：gatt_client_deserialize_characteristic
 // 地址：0x74fd8
 // 组件：libbt-ipc.so

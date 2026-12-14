@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udp6_lib_lookup 的调用。
+// 功能：从 skb 的 IPv6 头提取地址与端口和设备信息，查找匹配的 UDPv6 socket。
 // 名称：udp6_lib_lookup_skb
 // 地址：0xc06adcdc
 // 组件：Linux

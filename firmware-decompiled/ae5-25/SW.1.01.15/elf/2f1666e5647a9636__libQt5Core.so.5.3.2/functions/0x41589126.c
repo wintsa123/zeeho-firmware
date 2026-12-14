@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 *piVar2 + 0x78 处的函数指针间接调用。
+// 功能：实现 insertRows：设置、写入或发送数据；调用 QSortFilterProxyModel::insertRows、FUN_4157fc0e、FUN_41588aba，根据条件分支处理，返回处理结果，反编译提示：通过 *piVar2 + 0x78 处的函数指针间接调用。
 // 名称：insertRows
 // 地址：0x41589126
 // 组件：libQt5Core.so.5.3.2

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::dispose 的调用。
+// 功能：QList<QSharedPointer<ClipQGraphicsTextItem>> 数据块析构：从 Data[2]/Data[3] 计算元素区间，调用 FUN_000d0376 逐元素释放，再 QListData::dispose 释放数据块。
 // 名称：FUN_000d039a
 // 地址：0xd039a
 // 组件：libdashclustoractivity.so

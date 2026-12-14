@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 openlog 的调用。
+// 功能：实现 wpa_debug_open_syslog：输出日志或调试信息；调用 openlog，使用字符串 "wpa_supplicant"。
 // 名称：wpa_debug_open_syslog
 // 地址：0x1909c
 // 组件：libwpa_cli.so

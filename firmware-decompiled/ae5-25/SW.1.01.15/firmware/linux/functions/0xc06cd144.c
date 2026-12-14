@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、__local_bh_enable_ip 的调用。
+// 功能：软中断上下文条件重调度：当抢占计数恰为 SOFTIRQ 禁用位 0x200 且 TIF_NEED_RESCHED 置位时，用 __local_bh_enable_ip 临时使能 BH 并调用 preempt_schedule_common 抢占，随后重新加回 0x200 禁用计数并返回1；若 preempt_count 不含 BH 位则 software_udf 断言；否则返回0。
 // 名称：__cond_resched_softirq
 // 地址：0xc06cd144
 // 组件：Linux

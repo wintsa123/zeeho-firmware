@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__kmalloc 的调用。
+// 功能：IAP 字符设备写：打印 iap_write 日志，按全局缓冲索引 DAT_c084aa24 用 __kmalloc 分配 param_3 字节发送缓冲，记录长度并用 arm_copy_from_user 拷贝用户数据，内存不足返回 -ENOMEM；随后通过 iap_alloc_ep_req 分配请求并把缓冲交给 IAP IN 端点 usb_ep_queue，返回写入字节数或错误码。
 // 名称：iap_write
 // 地址：0xc05e16ac
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_c0800870 的操作。
+// 功能：处理 nohlt 启动参数：将强制空闲轮询标志 cpu_idle_force_poll 清零。
 // 名称：cpu_idle_nopoll_setup
 // 地址：0xc07e3348
 // 组件：Linux

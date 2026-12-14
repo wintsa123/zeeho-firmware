@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 d2i_PKCS7、ERR_get_error 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 d2i_PKCS7、ERR_get_error、ERR_error_string、FUN_000337a0、OBJ_obj2nid，使用字符串 "OpenSSL: Could not parse PKCS#7 object: %s"，并访问全局量 LAB_000767b2，根据条件分支处理。
 // 名称：FUN_00076784
 // 地址：0x76784
 // 组件：hostapd

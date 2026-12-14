@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 WebRtc_FreeBuffer、WebRtcAec_FreeAec 的调用。
+// 功能：实现 WebRtcAec_Free：清理、释放相关资源或注销对象；调用 WebRtc_FreeBuffer、WebRtcAec_FreeAec、WebRtcAec_FreeResampler、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：WebRtcAec_Free
 // 地址：0x2b2b0
 // 组件：libwapm.so

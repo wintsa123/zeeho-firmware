@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Done_FreeType 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread_mutex_lock、FT_Done_FreeType、pthread_mutex_unlock，操作全局量 DAT_000240cc、DAT_000240e4，根据条件分支处理。
 // 名称：FUN_000110cc
 // 地址：0x110cc
 // 组件：libidirectfbfont_ft2.so

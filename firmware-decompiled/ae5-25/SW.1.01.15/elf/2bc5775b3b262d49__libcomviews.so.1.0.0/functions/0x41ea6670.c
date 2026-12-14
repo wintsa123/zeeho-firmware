@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString::arg 的调用。
+// 功能：用 QString("%1") 格式化数值并写入列表项的 QLabel，然后重绘。
 // 名称：refreshSliderLabel
 // 地址：0x41ea6670
 // 组件：libcomviews.so.1.0.0

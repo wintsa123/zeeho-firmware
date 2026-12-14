@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_2 == 1。
+// 功能：/proc/swaps seq_file 的 next 回调：把 *pos 自增 1，从当前 swap_info 的链表节点取下一个，到达表头返回 NULL，否则返回下一个 swap_info_struct。
 // 名称：swap_next
 // 地址：0xc0486f74
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mgn_rate_to_rs、rtw_hal_get_tx_power_index 的调用。
+// 功能：实现 phy_get_tx_power_index：查询、读取或获取所需数据；调用 mgn_rate_to_rs、rtw_hal_get_tx_power_index。
 // 名称：phy_get_tx_power_index
 // 地址：0xa070e
 // 组件：8821cs.ko

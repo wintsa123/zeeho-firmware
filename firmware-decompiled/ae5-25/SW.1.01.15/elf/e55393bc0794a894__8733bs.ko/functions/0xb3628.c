@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_init_listhead、_rtw_queue_empty 的调用。
+// 功能：实现 rtl8733bs_free_xmit_priv：清理、释放相关资源或注销对象；调用 _rtw_init_listhead、_rtw_queue_empty、rtw_list_insert_tail、__local_bh_enable_ip、rtw_is_list_empty，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：rtl8733bs_free_xmit_priv
 // 地址：0xb3628
 // 组件：8733bs.ko

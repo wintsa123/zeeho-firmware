@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：初始化 event stream headers 列表：构造空 aws_array_list（元素为 header value pair）并设置 header 相关回调。
 // 名称：aws_event_stream_headers_list_init
 // 地址：0x403e8c
 // 组件：libaws-cpp-sdk-core.so

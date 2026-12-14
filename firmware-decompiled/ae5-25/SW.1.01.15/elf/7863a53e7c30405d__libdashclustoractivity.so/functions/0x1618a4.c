@@ -1,4 +1,4 @@
-// 功能：功能未能确认；Upgrade slot_appPrepareTransfer 中可见请求重绘。
+// 功能：手机 App 准备传输槽：界面可见时按结果显示传输进度或调用 slot_transferFailed 处理失败并刷新界面。
 // 名称：slot_appPrepareTransfer
 // 地址：0x1618a4
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：温度单位换算：摄氏度转华氏度，乘 1.8 加 32，再按正负四舍五入到整数。
 // 名称：conversion_C_to_F
 // 地址：0x113e60
 // 组件：libdashclustoractivity.so

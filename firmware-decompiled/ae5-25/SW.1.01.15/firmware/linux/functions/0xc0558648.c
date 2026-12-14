@@ -1,4 +1,4 @@
-// 功能：功能未能确认；终端的分配路径（tty_port_alloc_xmit_buf），调用 mutex_lock、get_zeroed_page、mutex_unlock。
+// 功能：为 tty_port 分配发送缓冲页：持 buf_mutex，若尚未分配则 get_zeroed_page，返回 0 或 -ENOMEM
 // 名称：tty_port_alloc_xmit_buf
 // 地址：0xc0558648
 // 组件：Linux

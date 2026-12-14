@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QBuffer::QBuffer、QBuffer::open 的调用。
+// 功能：实现 mimeTypeForFileNameAndData：处理相关业务逻辑；调用 QMimeDatabase::mimeTypeForFileNameAndData、QBuffer::QBuffer、QBuffer::open、FUN_415cab58、QBuffer::~QBuffer，返回处理结果。
 // 名称：mimeTypeForFileNameAndData
 // 地址：0x415cb19c
 // 组件：libQt5Core.so.5.3.2

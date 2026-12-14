@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Utils::Json::JsonValue::WithInteger、Aws::Utils::Json::JsonValue::WithInt64 的调用。
+// 功能：向 CSM JSON 写入 AttemptCount、整型时间/尝试字段和 MaxRetriesExceeded 布尔标志
 // 名称：FUN_00335508
 // 地址：0x335508
 // 组件：libaws-cpp-sdk-core.so

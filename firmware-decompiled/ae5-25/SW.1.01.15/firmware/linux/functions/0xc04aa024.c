@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __memzero、warn_slowpath_null 的调用。
+// 功能：简单 readpage 回调：把目标页清零(0x1000 字节)，flush_dcache_page 刷新 D-Cache，设置页面的 PG_uptodate 标志位，然后 unlock_page 唤醒等待者并返回 0；代码含 pagefault_disable/enable 计数配对。
 // 名称：simple_readpage
 // 地址：0xc04aa024
 // 组件：Linux

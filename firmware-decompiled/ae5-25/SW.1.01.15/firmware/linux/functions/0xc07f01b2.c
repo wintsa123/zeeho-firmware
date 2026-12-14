@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 register_net_sysctl、kmem_cache_alloc 的调用。
+// 功能：为网络命名空间注册 net/ipv4 sysctl 表并分配 IPv4 sysctl 数据块，失败时回滚注册。
 // 名称：ipv4_sysctl_init_net
 // 地址：0xc07f01b2
 // 组件：Linux

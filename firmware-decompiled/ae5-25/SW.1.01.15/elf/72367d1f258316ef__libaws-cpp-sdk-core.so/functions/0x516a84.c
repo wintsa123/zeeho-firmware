@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：HMAC 计算层：按 HMAC 算法返回对应 EVP_MD；先检查 param_2 是否为空；把结果写入输出参数 *param_2；主要调用 EVP_md5、EVP_sha1、EVP_sha224、EVP_sha256；失败返回 -1。
 // 名称：FUN_00516a84
 // 地址：0x516a84
 // 组件：libaws-cpp-sdk-core.so

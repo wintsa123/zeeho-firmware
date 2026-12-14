@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_sample_fmt_is_planar、av_get_channel_layout_nb_channels 的调用。
+// 功能：实现 av_frame_get_buffer：查询、读取或获取所需数据；调用 av_sample_fmt_is_planar、av_get_channel_layout_nb_channels、av_samples_get_buffer_size、av_mallocz、av_freep，操作全局量 LAB_00020ac8、LAB_00020a2a，根据条件分支处理，包含循环遍历。
 // 名称：av_frame_get_buffer
 // 地址：0x20874
 // 组件：libavutil.so.54.15.100

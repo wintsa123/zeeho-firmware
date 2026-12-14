@@ -9,7 +9,7 @@
     "external": 393,
     "entries": 2118,
     "functions": 1725,
-    "unconfirmed": 221,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -8677,9 +8677,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x30638.c",
-      "sha256": "68169076da4851d3d14da99874cd6c2bab78119c8ec643461536c35e3a68b441",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "172de08d9a56a8c146755d1f750520656b094c62b2753db16a499f3a2b6cb828",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 std::ios_base::Init::Init(&DAT_0007f124) 与 __aeabi_atexit；结尾 g_ota = OTAControl::getInstance(this)。"
     },
     {
       "address": "0x3067c",
@@ -8788,9 +8789,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x309d4.c",
-      "sha256": "267ae05e25301851104a8be196be73cc3e95d10c3838379f961b3510a4e2ac03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ea50be838a710ce3e54df0b9f9902aa99079e26883804d8b92773726d0032f5d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "strlen 后分支判断 0xf < length 调 _M_create；末尾 _S_copy_chars、写 '\\0'，空指针走 __throw_logic_error(\"basic_string::_M_construct null not valid\")；尾部为 QArrayData 引用计数归零释放路径。"
     },
     {
       "address": "0x30a28",
@@ -8849,9 +8851,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Control::bt_serial_close",
       "relative_path": "functions/0x30b84.c",
-      "sha256": "a80f0dc73dcd03440d63859cedfa402ba8ed240f3ebed3d238dc57188db1e58d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89a872e107392abaae2ea291cfc1219a912dd14fb9df82774c96f7375908317f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (-1 < *(int*)(this+8)) { close(fd); *(this+8)=-1; } return 0。"
     },
     {
       "address": "0x30b9c",
@@ -8900,9 +8903,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Control::count_substr",
       "relative_path": "functions/0x30c00.c",
-      "sha256": "bd53e71910ebb36ee6fda0d38b4ad34553efc352e0779b29393efad5a9d389b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a7ceae28a96d955d494547f91f2745bcfc3d4dc6afc1d8e3cf157ac2afc054e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while (strstr(param_1,param_2)) { count++; param_1 = 找到位置 + strlen(param_2); }。"
     },
     {
       "address": "0x30c22",
@@ -8931,9 +8935,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Control::bt_serial_open",
       "relative_path": "functions/0x30cb8.c",
-      "sha256": "5745e635549584b243c8697c9d77eda9c0ced360de6a153c03a59d0eb8eff924",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0030056e1781a151502ebde201f38b2b460e279ef5bf504a75fd1bcf9521e138",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "open64(\"/dev/ttyS4\",0x902)；成功 tcflush、tcgetattr、cfmakeraw，c_iflag 清 0x1c00、c_cflag 置 0x8b0、VMIN=0/VTIME=1，cfsetispeed/cfsetospeed(0x1002) 后 tcsetattr；失败 QMessageLogger::debug 打印 bt_serial_open return -1。"
     },
     {
       "address": "0x30dd4",
@@ -8942,9 +8947,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Control::bt_serial_write",
       "relative_path": "functions/0x30dd4.c",
-      "sha256": "65d2ba7c2858baf3201f6b35dbd796736a30814bc015f87bea69098d6a8e1d57",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6af96f28af3bac119f5b6e45143ceb9100c26d916528c1fbc5ac6f904f9c3454",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "strstr(param_1,\"IQ\") 结果存入 this+0x1c；*(this+8)<1 返回 0xfffffffe；QMessageLogger::debug 输出串与 fd；write(fd,param_1,strlen(param_1))，长度不等打印 bt_serial_write error。"
     },
     {
       "address": "0x30f44",
@@ -8983,9 +8989,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Control::parse",
       "relative_path": "functions/0x311fc.c",
-      "sha256": "601ee355d6b2c6bf0da489d8ae97bc7f69d1a7d3484914b12b48171a9f0bb0c7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c99a3c32aeef19f405392921f6000a05aa8c265159da7a4a98c2fb62d541d80d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "strstr(param_1,param_2)，命中后 strcpy(param_1, pcVar1+strlen(param_2))；QDebug 输出 \"-------- !!parse success handle:\" 与 param_2/param_1。"
     },
     {
       "address": "0x312c4",
@@ -9004,9 +9011,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Control::str2dec",
       "relative_path": "functions/0x31370.c",
-      "sha256": "f3dff2db5c8e08597e512807f5f043a1c3ab01be778f05b762f744829f3c20b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b99723b38f79c906ec05d0ea1febf1e254c892406e5580609233d96fbd68327",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 iVar3 = iVar3*10 + (param_1[i]-0x30)，共 param_2 次；QDebug 输出 \"-------- str2dec ret\" 与 iVar3。"
     },
     {
       "address": "0x31420",
@@ -9025,9 +9033,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Control::processResponse",
       "relative_path": "functions/0x32e18.c",
-      "sha256": "409012614f2c38a93339af5897fd06910013e4844ce847870f79068bbd7d12d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd33ee8e6908f8c663256c4f990ce6ea30116f1c297749cb82133e9efa0d6dfd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "strtok(param_1,\"\\r\\n\") 循环；每段调用 parseResponse(this,pcVar1)，结束返回。"
     },
     {
       "address": "0x32e4c",
@@ -9036,9 +9045,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Control::responseAT",
       "relative_path": "functions/0x32e4c.c",
-      "sha256": "954610bba807694a7fcca535537724903d6e8648b631bfcfef959372bac14485",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "21a5360eb40596330b20b0cb1c4e85ecc4b43ea709e600814b3bc632cef7df58",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "select(fd+1,fd_set,...,NULL)；read(fd,&local_830,0x400)；行缓冲以 DAT_0007f0fc 为索引写入，0x3fe 回绕；遇到 0xd/0xa 调 parseResponse(this,&local_42c) 并把 DAT_0007f0fc 清 0；FD_ISSET 失败打印 responseAT FD_ISSET。"
     },
     {
       "address": "0x330dc",
@@ -9047,9 +9057,10 @@
       "mode": "Thumb",
       "qualified_name": "BT936Control::run",
       "relative_path": "functions/0x330dc.c",
-      "sha256": "d7680118b5e8703555f3d3dc01cad6351b88c483be8569442d3b34b1002bd1ca",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "240d57e04c6fae7d5eac395c9e25e21737e9d9420d857598db95e298f8cd097e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while (this[0x10] != 0) { responseAT(this); }。"
     },
     {
       "address": "0x330f0",
@@ -9067,9 +9078,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x3359c.c",
-      "sha256": "926ed492f2ec0e92f33b4cba3b307a7c027efcbfb3722485371f4c1d10d52ff9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47088f2c5047e2dedc61cd1491d711001e96a4656aa929d7191246bfe775c67c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "realloc(*(void**)param_4, *(int*)(param_4+4)+1+__n)，memcpy 到偏移 len，len += __n 后写结尾 0；返回值 __n = param_3*param_2。"
     },
     {
       "address": "0x335d4",
@@ -9088,9 +9100,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::demo_bootstrap_event_handler",
       "relative_path": "functions/0x335fc.c",
-      "sha256": "2d143cc84f95a398a2350478a2d50a4a6ee1059f490ed04d9738dcaeceb5bed5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cb5a591754dd5ae50fe46bc3b01be422cfef5f8be963f6c45eadcc3b02eeb41d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (*param_2==0) puts(\"AIOT_BOOTSTRAPEVT_INVALID_RESPONSE\")；else if (*param_2==1) puts(\"AIOT_BOOTSTRAPEVT_INVALID_CMD\")。"
     },
     {
       "address": "0x3361c",
@@ -9099,9 +9112,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::demo_bootstrap_recv_handler",
       "relative_path": "functions/0x3361c.c",
-      "sha256": "b6577de4a7bc0385613bc0a3f50eb04b5ac0027fef781258bf96af7016e1a531",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1c5992e06bec97109a7419aab8685b318b3924cc672837b4078231388f17c44d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar3=*(int*)param_1；==1 时 malloc(strlen+1)、memset 0、memcpy 到 param_2+4 并写 *(undefined2*)(param_2+8)；==2 调 printf(\"AIOT_BOOTSTRAPRECV_NOTIFY, cmd: %d\\n\")；==0 写 *param_2=*(param_1+4)。"
     },
     {
       "address": "0x33684",
@@ -9140,9 +9154,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x336f4.c",
-      "sha256": "8fa9e7511d1a3cf9ad693bed32d780fc11f32ef21ee2d76567a4b1a88ea9a2fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "578be43d35830a47ef8243d35eb200fe53d95ea67a7421d9918aba9df295623c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1) pcVar1=\"true\" else \"false\"；QTextStream::operator<<(*(QTextStream**)this,pcVar1)；maybeSpace(this)。"
     },
     {
       "address": "0x3371c",
@@ -9151,9 +9166,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x3371c.c",
-      "sha256": "cd09b3444c433bec34fbb94f275e6eba7ecf9dc7f2f7048f1691588c96398e5c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4671ddf3b8ddaa3f9437cb0d77855c010ee31ae8caf76620bf8a0f066d39da5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this,param_1)；maybeSpace(this)。"
     },
     {
       "address": "0x33730",
@@ -9162,9 +9178,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x33730.c",
-      "sha256": "94d79cb8681dd3da72aa499a57f6b25d70c2f44571129114c01a26b9f7a20180",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df718fb2a1b544fcc7419bc37f770f49f2e0c11c170b81283a7aeed13e08b7bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this,param_1)；maybeSpace(this)。"
     },
     {
       "address": "0x33744",
@@ -9173,9 +9190,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x33744.c",
-      "sha256": "fcfa48acc102d72db4386b2729c11793adc29952dfbd7446e5a66a72b4c0cae6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c1d867c5b3e408377dbd485d6bf10050a6f79e1af98613fa8cf336ef4773b7a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream 依次 << '\"'、param_1、'\"'；maybeSpace(this)。"
     },
     {
       "address": "0x33768",
@@ -9184,9 +9202,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x33768.c",
-      "sha256": "9f432eb06ee046bfd76f604cd6e19c7c5522ea4d864d041077783c4b45f61a0e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "de4629c89fa01f093c9a2b28d93737e553b4522e0e913fc9698018e61434492c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(QTextStream**)this,param_1)；maybeSpace(this)。"
     },
     {
       "address": "0x3377c",
@@ -9305,9 +9324,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::CFCP_Frame_Checksum",
       "relative_path": "functions/0x3388e.c",
-      "sha256": "dad0b16bd534e5fdf60a1766a69d5f7fa5894bc7758f21e0c47ef6ea8ad57eea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b211ffe210b37a75dc1100f2e1073abc37feca0b4d70b1789cbb9f75753d10e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 bVar2 += *param_1（长度 param_2）；return ~bVar2；param_1==NULL 时直接返回 ~0=0xFF。"
     },
     {
       "address": "0x338aa",
@@ -9316,9 +9336,10 @@
       "mode": "Thumb",
       "qualified_name": "__gnu_cxx::__to_xstring<std::__cxx11::string,char>",
       "relative_path": "functions/0x338aa.c",
-      "sha256": "00a6f56ea3ae85650e35e6d9cf4dc97fbc693263f056e6a4e934ac18341a7356",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e9f5fb3b773996258ea997a59d92159dfdfba6db06337e75ca5248dc2b47c0c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "local_1c = (*param_1)(栈缓冲, param_2, param_3, 0)；之后 *this=SSO 缓冲，若 0xf<local_1c 调 _M_create、_S_copy_chars 复制、写结尾 0。"
     },
     {
       "address": "0x33914",
@@ -9387,9 +9408,10 @@
       "mode": "Thumb",
       "qualified_name": "QJsonValueRef::toString",
       "relative_path": "functions/0x339d0.c",
-      "sha256": "64755ee10bcb70396dc90301ec8abbd882518f355c3c30ccf5a8a396a3a2c60c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b6e0571802fb6def685305e0222d6a994cb2ac39cdc77429db86f43ca80568b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QJsonValueRef::toValue()、QJsonValue::toString，并析构临时 QString/QJsonValue。"
     },
     {
       "address": "0x33a20",
@@ -9397,9 +9419,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x33a20.c",
-      "sha256": "0fc661dc9345e2aee6d8a5edafd5ff5daf03f163b5e104f6507a72160bb840c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4ad2705ec55295eaee79d97c91b566547f1a2977c3bfd1fab8e3e0f9cf7f7529",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从高位索引向低位循环 QString::~QString，最后 QListData::dispose(param_1)；被 detach 路径调用。"
     },
     {
       "address": "0x33a4c",
@@ -9417,9 +9440,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x33a62.c",
-      "sha256": "2e2fe6868b6fe857d030f519b8a76f832689033a93cbdebbf8305e4df6eeb2a4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fcb95bc4e130dc3351fd18434fd345a59638525dae026a5e030f13f9a24cae28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "对 param_1+1 调 QBasicAtomicOps<4>::deref，为假时调用 (*(code*)param_1[2])(param_1)；再对 param_1 递减，归零 operator_delete(param_1)。"
     },
     {
       "address": "0x33a88",
@@ -9438,9 +9462,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_erase",
       "relative_path": "functions/0x33a98.c",
-      "sha256": "cd6ccc6dee943b16411cf3fb7fb68d58dab881c88d833b6f62cf35a5ada55690",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b88c59b6ae9aeba8cab255e51c58b7b70996c879fd9bb05fbdb68ed0e72888b1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while (param_1) { _M_erase(this, *(node**)(param_1+0xc)); p=*(node**)(param_1+8); operator_delete(param_1); param_1=p; }。"
     },
     {
       "address": "0x33ab6",
@@ -9449,9 +9474,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<char,std::pair<char_const,int>,std::_Select1st<std::pair<char_const,int>>,std::less<char>,std::allocator<std::pair<char_const,int>>>::_M_erase",
       "relative_path": "functions/0x33ab6.c",
-      "sha256": "a9080bfbb1786ea3b042c10280c051a82779be05ff079e31e4c04ecd209f3764",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "123dd4a3be244d4b3097468f1109fad701123fce065f780b0a8245e97ff7585b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while (param_1) { _M_erase(this, *(node**)(param_1+0xc)); p=*(node**)(param_1+8); operator_delete(param_1); param_1=p; }。"
     },
     {
       "address": "0x33ad4",
@@ -9479,9 +9505,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x33afc.c",
-      "sha256": "4fadd159f11a4e0bff401b2457be46aec0651ea0b7d3db0244b9b4e376cffd5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5d157a2440848f45ed86c6c25e6cd2f8d17719be59c198fc51adae2e9e519672",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 __dynamic_cast(*in_r1, &Module::typeinfo, &MCUCOMPlugin::typeinfo, 0)；对 QObject* 做原子引用计数递增/QtSharedPointer::ExternalRefCountData::checkQObjectShared；旧指针非空时 FUN_00033a62 释放控制块。"
     },
     {
       "address": "0x33ba4",
@@ -9490,9 +9517,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_insert_node",
       "relative_path": "functions/0x33ba4.c",
-      "sha256": "ce878c498151cb2a53ac68d88cb070e0250c7f10167c45884ff325a0d3c6ddf4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7af26effd79f5cfa570ac7e877c471e7a17190f5cb9190a225735538aa44741d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "比较 *(int*)(param_3+0x10) 与 *(int*)(param_2+0x10) 得 bVar1；调用 std::_Rb_tree_insert_and_rebalance(bVar1,param_3,param_2,this+4)；*(int*)(this+0x14)+=1。"
     },
     {
       "address": "0x33bd2",
@@ -9501,9 +9529,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper",
       "relative_path": "functions/0x33bd2.c",
-      "sha256": "7cfa3af694c9b42b53c4fb7af25fe0e2e1e28fce904607a13471a46ed1c449bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b71e51aed8db9858100c1d27914bfe245039276778481babde471f899e1f3a6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach；循环 QtPrivate::RefCount::ref(*puVar4)；QtPrivate::RefCount::deref 返回 0 时调用 FUN_00033a20(this_00)。"
     },
     {
       "address": "0x33c26",
@@ -9512,9 +9541,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach",
       "relative_path": "functions/0x33c26.c",
-      "sha256": "32b227ac724a6ec763b1c5b63f47a12eea6a15e894ebeecf46af61bbfff6e10f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f56f243e8c0dfcc0452e91e1e84303ad83a4e2cfc031b4db6feac8fd0b80551",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (**(uint**)this < 2) return；随后 QListData::detach、逐元素 RefCount::ref、旧数据 deref 为零则 FUN_00033a20。"
     },
     {
       "address": "0x33c34",
@@ -9523,9 +9553,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::last",
       "relative_path": "functions/0x33c34.c",
-      "sha256": "918b32ac630d1758d41e42e806f3037490ace6c7a0b63dd3b0ef38492912955e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02e46900383142b1f366e2be7ae3fbdd4c667ba87df0de79320330fadfbf9c9f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 detach(this)；返回 *(int*)this + *(int*)(*(int*)this+0xc)*4 + 0xc。"
     },
     {
       "address": "0x33c48",
@@ -9553,9 +9584,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x33cc8.c",
-      "sha256": "7764107b6d9c4c5b8fbe022605bd5dafd734606275fc79d2915d845ba522a964",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c542847e0ea8d20a9c9bf0d92e94fbda84546ecd9ade98ac1c47f4a75ffbe7a5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==NULL 时 pcVar2=(char*)0xffffffff，否则 param_2+strlen(param_2)；调用 std::__cxx11::string::_M_construct<char_const*>。"
     },
     {
       "address": "0x33cf4",
@@ -9563,9 +9595,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x33cf4.c",
-      "sha256": "17f238befdd1fdb0699b77cf35853f9837e7d3aea33d295641a586d6f57b930d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1d1e09ce1d74c487e2df307df283a062fdc51bcc2dbd931bb213c427139289c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "EVP_sha1()；HMAC(evp_md,param_2,strlen(param_2),in_r2,strlen(in_r2),local_60,&local_64)；循环 sprintf(local_4c+i,\"%c\",local_60[i])；调用 FUN_00033cc8 构造返回字符串。"
     },
     {
       "address": "0x33d7c",
@@ -9583,9 +9616,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x33dc0.c",
-      "sha256": "36255cad66fdf6fc18bb0348b1b63527e5bd65984debc9acfa5bcaf835cdf156",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a089d5a96a15f4d37b4947e51ccd342dbcdd0dd010276ae5220b90128964c320",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "构造 ostringstream 后 local_94=8；std::ostream::_M_insert<double>；根据流状态调用 stringbuf::str 或 FUN_00033cc8。"
     },
     {
       "address": "0x33e20",
@@ -9594,9 +9628,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_get_insert_unique_pos",
       "relative_path": "functions/0x33e20.c",
-      "sha256": "fdc32b19d9ade273c0b4b3595d363fea3591dbffff802c268595813aa2dc8cef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed4f212f163f83ca07c0af8c4cd6d223e7b6c97bdc93969783d6f17addf1da8c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while 循环比较 *in_r2 < *(int*)(p_Var3+0x10) 决定走左/右；必要时 std::_Rb_tree_decrement；命中键相同时返回 (p_Var2,0)。"
     },
     {
       "address": "0x33e70",
@@ -9605,9 +9640,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,char>,std::_Select1st<std::pair<int_const,char>>,std::less<int>,std::allocator<std::pair<int_const,char>>>::_M_get_insert_hint_unique_pos",
       "relative_path": "functions/0x33e70.c",
-      "sha256": "9c1d9f7c36aa3a7708e5c676dcfca23a9ccda6d4b8af2856105b5d5884e54aef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "41aecc197a83b80ae640721856e37a57dc3db5e4fddffb956f3e847f57233ae5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 _M_get_insert_unique_pos(std::_Rb_tree_decrement(...))；分支使用 std::_Rb_tree_increment(param_3)；返回插入节点与父节点对。"
     },
     {
       "address": "0x33f00",
@@ -9626,9 +9662,10 @@
       "mode": "Thumb",
       "qualified_name": "base64::e_three",
       "relative_path": "functions/0x33f6c.c",
-      "sha256": "887b651de51cb3e32e09c7e56c61af428a533ea46447e9e0ea6698e73663f346",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "552bdf2fff15317804d0b06e4df69f81005234f23cf2e7e20036440ca458d462",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "读取 *param_3 三字节；索引 = b0>>2、((b0&3)<<4)|(b1>>4)、((b1&0xf)<<2)|(b2>>6)、b2&0x3f；循环调 std::map<int,char>::operator[] 取字符；FUN_00033cc8 预置 \"====\"。"
     },
     {
       "address": "0x33ffc",
@@ -9637,9 +9674,10 @@
       "mode": "Thumb",
       "qualified_name": "base64::encode",
       "relative_path": "functions/0x33ffc.c",
-      "sha256": "070a93f8bb8c0bda3f7dc855be5d6e5825b25c2e7d6a486a3de4cbbc7694e46c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e903dc315141bf7ac0e38cd6e66f5bd01134eb5dbe02da1c221ff0eeac6be7f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 iVar3-2 步长 3 调 substr+e_three+append；__aeabi_idivmod(iVar3,3) 后按余数 1 或 2 分别处理填充；使用 map<int,char> 取得字符。"
     },
     {
       "address": "0x341ac",
@@ -9658,9 +9696,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<char,std::pair<char_const,int>,std::_Select1st<std::pair<char_const,int>>,std::less<char>,std::allocator<std::pair<char_const,int>>>::_M_get_insert_unique_pos",
       "relative_path": "functions/0x34216.c",
-      "sha256": "1682fadd86e020684ec68fd8d00ac4f4e3c5af60eef007a10f510e02c2db566e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9393bc7b34703c54dc4a191bf398d79554011ebc96c3c2c7c57958806713818",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "比较 (byte)*in_r2 < (byte)p_Var2[0x10]；必要时 std::_Rb_tree_decrement；相同键返回已有节点指针。"
     },
     {
       "address": "0x34266",
@@ -9679,9 +9718,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::demo_state_logcb",
       "relative_path": "functions/0x34454.c",
-      "sha256": "863be6b1c46bba33f77b4f7072360bc404374290513b97bda3cafe2d96db8980",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe173908a3706c97781dcc3e3e0120c089e1880549ce24846f52b93057ae5e39",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1 != -0x40e) 输出 \"[otaControl]message=\" 与 param_2；return 0。"
     },
     {
       "address": "0x344d8",
@@ -9690,9 +9730,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::demo_download_recv_handler",
       "relative_path": "functions/0x344d8.c",
-      "sha256": "efb8f70aff2f553115d15bc65631e11ad9c6b02068395af69557f90eb620e574",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aa159c073e5f0cc5c531b69f0ef7f67fcdb8675b8c95d62a6650c2dc021d5731",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "fp 非空时 fwrite(*(void**)(param_2+4), size, 1, fp)；uVar2==100 时 fclose；若 4 < uVar2-downSize 或 uVar2==100 调 aiot_download_report_progress 与 emitDownloadProgress(g_ota)，更新 downSize。"
     },
     {
       "address": "0x34668",
@@ -9701,9 +9742,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::demo_ota_recv_handler",
       "relative_path": "functions/0x34668.c",
-      "sha256": "24217f3357923b651ea95502be0ef5b9604aee45a6883eafacbbe8643bb6d9c5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e1ba2a2975e62dd056769e6a54d745025506361d6cd80c43a0c191b67ba857f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "aiot_download_init/setopt(0,1,5,3,8,4,6)；aiot_download_setopt(dl_handle,3,demo_download_recv_handler)；file_name 为空时拼 \"/media/flash/userdata/update.zip\"，否则 \"/media/flash/userdata/\"+file_name；extra 以 \"_\" 拆分，emitUpdateInfo(g_ota, extra, 版本)。"
     },
     {
       "address": "0x34d44",
@@ -9722,9 +9764,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::demo_mqtt_event_handler",
       "relative_path": "functions/0x353d8.c",
-      "sha256": "cba7a62b788ec684bc1fb5fe9e93192ae9502cec59fd9bc72609a92a24a6db5f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e94fbf54191780a9a7624716f36c878889455bee6c5da239e9e8b6a35c833e02",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "switch(*(int*)param_2) 分支：1 打印 AIOT_MQTTEVT_RECONNECT；2 按 *(param_2+4)==0 输出 network/heartbeat disconnect；0 打印 AIOT_MQTTEVT_CONNECT。"
     },
     {
       "address": "0x3552c",
@@ -9733,9 +9776,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::demo_mqtt_default_recv_handler",
       "relative_path": "functions/0x3552c.c",
-      "sha256": "44c280267ca7f112f7b7e2f5bd88ad46235ec7a069439b291f3d18dc0717bfaf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a7dc8ea1d06488d1cd76bf3466b9aaaaef4239de2f4565d1d2c264c455cf191e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "switch(*(undefined4*)param_2)：case 0 打印 qos/topic/payload；case 1 心跳响应；case 2 打印 suback 的 res/packet id/max qos；case 4 打印 puback packet id。"
     },
     {
       "address": "0x3579c",
@@ -9744,9 +9788,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::demo_mqtt_process_thread",
       "relative_path": "functions/0x3579c.c",
-      "sha256": "2acb2c88cd5d64478a33de776dea7459f8151c9710c2f211e8a8bec266894f7b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "644ed21029e28d13a92d5a7c772569b463d5bcc35eb026be81fbbbf8b0607e97",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while (*(char*)(g_ota+0x26)) { if (param_1) iVar2=aiot_mqtt_process(param_1); QMessageLogger::debug 输出 res；QThread::sleep(1); }。"
     },
     {
       "address": "0x358ac",
@@ -9765,9 +9810,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::initalOta",
       "relative_path": "functions/0x35ff4.c",
-      "sha256": "4edeab5ffdd8ac14a408191277fa04da6b735463d0e7e4ade7f86f7936a39ca8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc3e94eb8a061702f6b66319397787e2d77ea89b4c200c3c1ceb21b6c5032bda",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "property_get(\"persist.sys.productKey\"/\"persist.sys.ihuid\"/\"persist.sys.deviceSecret\")；aiot_sysdep_set_portfile、aiot_state_set_logcb(demo_state_logcb)；send_bootstrap_request；aiot_mqtt_init/setopt/connect、aiot_ota_init/setopt、aiot_ota_report_version；pthread_create(demo_mqtt_process_thread/demo_mqtt_recv_thread)；失败返回 0xffffffff，连接失败返回 0xffffff9c。"
     },
     {
       "address": "0x36fbc",
@@ -9776,9 +9822,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::deinitalOta",
       "relative_path": "functions/0x36fbc.c",
-      "sha256": "83a07ca2135e454fe50e2ef6357104ed8e8017439a58d6b8772d1229dc5439d0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "231c817ecb25523f5adbca2e4838d333bf6f93c65ce66268e2f9b876cd8ccaf3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[0x26]=0、this[0x27]=0；dl_handle!=0 且 this[0x28]==0 时 aiot_download_deinit；*(int*)(this+0xc)!=0 时 aiot_mqtt_disconnect；fp!=NULL 时 fclose 并置空。"
     },
     {
       "address": "0x37078",
@@ -9807,9 +9854,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::demo_mqtt_recv_thread",
       "relative_path": "functions/0x371ac.c",
-      "sha256": "ab888353e6eb9c0e1f5945b398a0423dd2e70828778d0acf8df7b20fe571dd77",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4f4eaa5ed8fdd0fdc552c6ad6a1611b7ad72a7e7218b37e240e87bc7ab59c833",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while (g_ota[0x27]) { iVar4=aiot_mqtt_recv(param_1)；WifiControl::getWifiState(this,\"wlan0\")!=4 时 stopOTA；iVar4==-0x204 时计数 *(int*)(g_ota+0x2c) 递增并判断 0x3c；退出后 aiot_mqtt_deinit、aiot_ota_deinit。"
     },
     {
       "address": "0x3772c",
@@ -9818,9 +9866,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::downloadUpdateFile",
       "relative_path": "functions/0x3772c.c",
-      "sha256": "004af454f65d058436744e91d95720d940c73c1e3982fd02ffa664fde7eaa21f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55bb56a989d4cc275f7b52e48ada505b5e006642b6cc626c7c381d80110d6810",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "fopen64(filePath,\"wb\")；this[0x24]=1；pthread_create(&local_34,0,demo_ota_download_thread,dl_handle) 成功 pthread_detach；失败调用 aiot_download_deinit(&dl_handle)、free(last_percent) 返回 0xffffffff。"
     },
     {
       "address": "0x37918",
@@ -9829,9 +9878,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::verifyUpdateFile",
       "relative_path": "functions/0x37918.c",
-      "sha256": "624b9c13a002d7e9139fca8eb0b373adb3ef3299a8b9cb79bdb4d2bd40db6d03",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "260c42ed861e1ad0fd3ecfdf22a700953fa3f74889eea871abe5ad970b36da63",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "SPPlatformControl::GetInstance() 后 (**(*piVar1+0x44))(piVar1,0x25,\"/media/flash/userdata/GEMINI_PACK.BIN\")；结果 0 打印 verifyChecksum SUCCESS 返回 0，-9 打印 No checksum found，其他打印 verifyChecksum failed。"
     },
     {
       "address": "0x37b28",
@@ -9850,9 +9900,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::unZIPPackage",
       "relative_path": "functions/0x37ca8.c",
-      "sha256": "bc43677ce7a020eb3dfb417a17d257443c384e6ba22b2742c0bb7e00521f92a9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c80f634c59bcd3d46b1982d1cf06821a278453a3783ee17d665996784956e05",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "fork 后子进程 execl(\"/usr/bin/unzip\", \"/usr/bin/unzip\", filePath, ..., \"/media/flash/userdata/\", 0)；waitpid；失败分支打印 can't fork / wait otaPid is error。"
     },
     {
       "address": "0x37ea0",
@@ -9871,9 +9922,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::upgradeSystem",
       "relative_path": "functions/0x38404.c",
-      "sha256": "09db2853cdc041e3c6d7c84ac380c8f85042c73b5ccc4d72c535a7e7008ba77c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aca6beb9fe7389c462a2a08b26682186a403b51556484c135c44c9b61c3a2d28",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "access(\"/media/flash/userdata/GEMINI_PACK.BIN\",4)；帧字节 0xfe,0x5a,0xaa,0xa5 + 0x10,0x02,0x72,0x02 + 0x00040101 + 0x00000001 + CFCP_Frame_Checksum；property_set(\"persist.sys.upgrade\",...)、DataSaveControl::saveSettingData(\"persist.sys.TBOX_newVersion\",0)、start_upgrade；open64(\"/dev/cfmoto_cfcp\",2)、ioctl(fd,0x4544,frame)。"
     },
     {
       "address": "0x38820",
@@ -9912,9 +9964,10 @@
       "mode": "Thumb",
       "qualified_name": "OTAControl::run",
       "relative_path": "functions/0x39f30.c",
-      "sha256": "c66c5abc290b5c9b957cb1ef826eab85ba5eaa15060a781f536b567ac44f389e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a981492568907dfc890d8898d206e13c42c97a7bbc5bbda19299652aec882081",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "checkDeviceRegister()/registerDev(this)/initalOta(this)；iVar1==-100 时打印 First connect mqtt server failed 并 registerDev、再次 initalOta；QMutex::lock/unlock；this[0x29] 判断。"
     },
     {
       "address": "0x3a1b4",
@@ -9953,9 +10006,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::rectFromQtToDisplay",
       "relative_path": "functions/0x3a648.c",
-      "sha256": "f9e2e091918d96d71a6a3439679927b6afaee5b32ff5813160748cc81b632b12",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "93c8c9964d7f02474be445afad2ba2608877508b0878a911f51354e945101913",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1[0]=left；param_1[1]=top；param_1[2]=(right-left)+1；param_1[3]=(bottom-top)+1。"
     },
     {
       "address": "0x3a670",
@@ -9964,9 +10018,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::rectFromDisplayToQt",
       "relative_path": "functions/0x3a670.c",
-      "sha256": "421e7d8af2c7ee80fa1eaa0a5fd0d6a2a65123830f9e54d3166011d726db7a17",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0da6ec80ce6e4d19bb51c433f3631fa01e4f9196a5e2f191eea58800118239f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1[0]=param_3；param_1[1]=param_4；param_1[2]=param_3+param_5-1；param_1[3]=param_4+param_6-1。"
     },
     {
       "address": "0x3a698",
@@ -9975,9 +10030,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::displayRect",
       "relative_path": "functions/0x3a698.c",
-      "sha256": "d9074d8aa05de0bc2c9f7ab1268ea3db63b63689d5b510aca94f4a1da82c0ce3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a191ac054720afc2715d6a9a8c6c3730cadaeacd97197129b605e486384e1181",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(**(code**)(**(int**)(this+8)+0xb8))(*(int**)(this+8),1,0,local_28)；返回 0 时调用 rectFromDisplayToQt；否则输出 0,0,-1,-1。"
     },
     {
       "address": "0x3a6e0",
@@ -9996,9 +10052,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::aspectFromQtToDisplay",
       "relative_path": "functions/0x3a6f4.c",
-      "sha256": "6fa385d955a43d66b9b4feec704e8d95f3bd7d77e6518308616c5331d02717cd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f5bbd72d1755f0ee3c697eecad2caae818c88ed9692931e7e90036dc5ec6c567",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_2!=1 && param_2!=2) param_2=0；return param_2。"
     },
     {
       "address": "0x3a704",
@@ -10007,9 +10064,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::aspectFromDisplayToQt",
       "relative_path": "functions/0x3a704.c",
-      "sha256": "760f78316c4346bd9bbb0d38330dc80475c596157061bf2a02e16d9ed408afdf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "773edd1d96e864f47dd7a1d4174bb660ee1aaefae8e93c9c0a2c410adb7d853e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1!=1 && param_1!=2) param_1=0；return param_1。"
     },
     {
       "address": "0x3a714",
@@ -10038,9 +10096,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::videoSourceFromQtToDisplay",
       "relative_path": "functions/0x3a71c.c",
-      "sha256": "73ce9a4e226b0b1263218ea10cd976792535e7970152aa5d893b79c8f0686205",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc7499f989fc19b6cf8329922c451e06f762e7addef3f100dd869f956f10fade",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (8 < param_2) param_2=9；return param_2。"
     },
     {
       "address": "0x3a726",
@@ -10049,9 +10108,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::videoSourceFromDisplayToQt",
       "relative_path": "functions/0x3a726.c",
-      "sha256": "cb42b52ed72f90eb6907c085d23bc08d018fe67d401e272858395b50b9bea951",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45e1392475177fd8fe1d3c152216dae65c26e83eeec9e4934bdd81a8d976831e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (8 < param_1) param_1=9；return param_1。"
     },
     {
       "address": "0x3a730",
@@ -10240,9 +10300,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControl::nativeSize",
       "relative_path": "functions/0x3a7f0.c",
-      "sha256": "dfa169d4d81560991d0a2abce80cce15120ecf6b5271832306b398727a6b65da",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fc6622226ce1c66fe9159098af2b341af1deffe7fa139a76a681fa30dad61e71",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*in_r0=*(undefined4*)(*(int*)(in_r1+8)+0x34)；in_r0[1]=*(undefined4*)(*(int*)(in_r1+8)+0x38)。"
     },
     {
       "address": "0x3a800",
@@ -10271,9 +10332,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::mainDisplayMode",
       "relative_path": "functions/0x3ace0.c",
-      "sha256": "0c0eb71c1f5c7c01cabe2d76f92efd9778d250520d11815b5ffdba179d42cf89",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f66338989496422471fcf3460645017418bc6e1a8db2d3e946c19b44a4927d7f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(**(code**)(**(int**)(this+8)+200))(*(int**)(this+8),&local_2c)；返回 0 时 videoSourceFromDisplayToQt(this,local_2c)，否则输出 \"mainDisplayMode\" 日志并返回 9。"
     },
     {
       "address": "0x3ad78",
@@ -10282,9 +10344,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::secondDisplayMode",
       "relative_path": "functions/0x3ad78.c",
-      "sha256": "7799021e1152b4ea23e95b877dfb22f08d6ef2290ed956bc0a6de636f992ca09",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "04454d737628a7c009651552ae5268bcbff466c87ea81c5cd80d7450db3ef214",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(**(code**)(**(int**)(this+8)+200))(*(int**)(this+8),&local_2c,1)；成功走 videoSourceFromDisplayToQt，失败打印 secondDisplayMode 日志返回 9。"
     },
     {
       "address": "0x3ae10",
@@ -10333,9 +10396,10 @@
       "mode": "Thumb",
       "qualified_name": "DisplayControlPrivate::aspectRatioMode",
       "relative_path": "functions/0x3b0e8.c",
-      "sha256": "3d7ce65c2f8f6b7ea628ce284dc840662f05fdf43f9ae9497ef2e13a5082649b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87b65fb4ba9b3c3e8038cef9b5ad2afe2e58cd2e8b30ea53f6602acb3f2cbe29",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(**(code**)(**(int**)(this+8)+0xd0))(*(int**)(this+8),0,&local_2c)；成功 aspectFromDisplayToQt，失败打印 aspectRatioMode 日志并返回 0。"
     },
     {
       "address": "0x3b19c",
@@ -11066,9 +11130,10 @@
       "mode": "Thumb",
       "qualified_name": "CfcpControl::hex_array_printf",
       "relative_path": "functions/0x3dab8.c",
-      "sha256": "0dbccf7b553c681345beee7bd40b14a9a06686d81f41ddc00740627721045b7c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "54a51a5069ae643e97de225b79b921739365a67e014df100fa1dcd3b6406157d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar6=strlen(param_1)+strlen(param_2)+param_4*3；小于 0x60001 时栈上分配并在 sprintf(\"%s \")/sprintf(\"%s:\") 后循环 sprintf(\"%02x \",byte)，QDebug 输出；否则打印 error, buffer too small length。"
     },
     {
       "address": "0x3dc54",
@@ -11087,9 +11152,10 @@
       "mode": "Thumb",
       "qualified_name": "CfcpControl::read",
       "relative_path": "functions/0x3e06c.c",
-      "sha256": "96cf31893b2984b1e700a0155d60c6860c1f9bab676f69d06bc6ae10150ab5e3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ecb8f9b7002d553d0430b41fdac88c547d63a45b80fccbaacbd418fdfe3637ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "::read(*(int*)(this+0x2c),*(void**)(this+0x1c),*(int*)(this+0x20)-*(void**)(this+0x1c))；uVar1=**(ushort**)(this+0x1c)；条件 (num<2 || num!=uVar1) 打印 numBytes/mSockFd/error/rx_msg_head；成功 std::vector 构造。"
     },
     {
       "address": "0x3e184",
@@ -11098,9 +11164,10 @@
       "mode": "Thumb",
       "qualified_name": "CfcpControl::cfcpInit",
       "relative_path": "functions/0x3e184.c",
-      "sha256": "9405e6b860becd8727beb306c8890b94b9b958ad6c3cff3fb12551b275288431",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7b26575dd31918d8a73b03376043adbd92804ecc690832a6e8ba2c76c5316041",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "open64(\"/dev/cfmoto_cfcp\",2)；*(int*)(this+8)=fd；<0 时 QDebug 输出 \"open /dev/cfmoto_cfcp failed ! mFd: \" 及 strerror。"
     },
     {
       "address": "0x3e264",
@@ -11109,9 +11176,10 @@
       "mode": "Thumb",
       "qualified_name": "CfcpControl::connect",
       "relative_path": "functions/0x3e264.c",
-      "sha256": "adc118f2e026eaf70f10189e524e29c4a50b6c7262f99982e2a8f3f68112c479",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4b7692fd2bcbfeb1fbec0776a1621a69ebf7faef8a95fc98e6f9b47040fa3ae",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "socket(0x10,2,0x16)；setsockopt(0x80000)；bind(sock,&local_38,0xc)；失败 close 并 *(int*)(this+0x2c)=-1、返回 0xffffffff。"
     },
     {
       "address": "0x3e52c",
@@ -11120,9 +11188,10 @@
       "mode": "Thumb",
       "qualified_name": "CfcpControl::write",
       "relative_path": "functions/0x3e52c.c",
-      "sha256": "956d792f352d0f50b5662a24e4c4b22b9e508cab00209c59b2ff6b362da1aa3e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6392124b31ae85f8ec9e88f93311c4173a816e1efbf0184b7975681ed83ec3ad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "ioctl(*(int*)(this+8),0x4512,*(undefined4*)param_1)；返回 0 时返回 *(int*)(param_1+4)-*(int*)param_1；否则打印 \"func:writeFAILED: \" 与 strerror。"
     },
     {
       "address": "0x3e618",
@@ -11191,9 +11260,10 @@
       "mode": "Thumb",
       "qualified_name": "CfcpControl::rxMsg",
       "relative_path": "functions/0x3ed14.c",
-      "sha256": "1a83e9183015cb70717f866e218d185d7b9b40e398361649b377d57a2761fdea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5bb422bf7399ffee4f57642ce33dd5d985c49cb32a2f93bc2b2ee2b4acc221df",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "startReport(this)==-1 时 close(*(int*)(this+8)) 并置 -1；while (this[0x10]) { read(); local_40==iStack_3c 时打印 msgSize；否则 parseRxCFCPBuf(this,&local_40)；}。"
     },
     {
       "address": "0x3ee6c",
@@ -11202,9 +11272,10 @@
       "mode": "Thumb",
       "qualified_name": "CfcpControl::run",
       "relative_path": "functions/0x3ee6c.c",
-      "sha256": "44416d439bdf59894f357400ff50619ffc732541b5b35b3dc4882533331e6a3c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dc34d9f034dfb904d066153427beca821f10a98ca9e54bb5fc22e2f2009dbe35",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while (this[0x10]) { iVar1=connect(this); if (-1 < iVar1) rxMsg(this); QThread::msleep(100); }。"
     },
     {
       "address": "0x3ee90",
@@ -11223,9 +11294,10 @@
       "mode": "Thumb",
       "qualified_name": "swap::scaleDown10ToUp",
       "relative_path": "functions/0x3ef5c.c",
-      "sha256": "ac6e92463f96ef40305aabeb18596118fbb701764bb3ed63f4c2618f784f71d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccf37a728fc3cc8488c61d84782d32ee2de948f3c7853815f9a489de3e17406a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "__aeabi_idivmod(param_1,10) 取余；余数非 0 时 param_1 += 10；return param_1/10。"
     },
     {
       "address": "0x3ef7c",
@@ -11234,9 +11306,10 @@
       "mode": "Thumb",
       "qualified_name": "swap::speedTurn",
       "relative_path": "functions/0x3ef7c.c",
-      "sha256": "fed84c11cd145fa119b7fc9328527d72313acba825384fd32d569ca8f6fb4a01",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d55b2cd7dbfed3d4628c208e92ffeaaaf121f88e0c338aba161d2773230a6780",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "分段 iVar1 计算：param_1 + param_1/10、+0x28、+0x3c、+100、3000；param_2==0 时 scaleDown10ToUp(iVar1) 且 >0x12a 限 299；否则 scaleDown10ToUp(iVar1*0x26d/1000) 且 >0xb9 限 0xba。"
     },
     {
       "address": "0x3eff4",
@@ -11245,9 +11318,10 @@
       "mode": "Thumb",
       "qualified_name": "swap::speedTurnTo6AR9",
       "relative_path": "functions/0x3eff4.c",
-      "sha256": "2ca95acc56ca2fbafd77f0de04ed4b082d363e5fe705762af9ac1cdb476d4e56",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "702c4d0410a6a7b2aea8ef0c4d008b69527e444dc26fa2e455cf25b3f3194fc4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "分段值：<4→0、<0x15f 加 10%、<0x579 加 0x28、<0x709 加 0x3c、<0x7d1 加 100、<0xb4b 加 0xaa、否则 3000；其后与 scaleDown10ToUp、0x26d/1000、上限 299/0xba 一致。"
     },
     {
       "address": "0x3f078",
@@ -11256,9 +11330,10 @@
       "mode": "Thumb",
       "qualified_name": "swap::km_to_mile",
       "relative_path": "functions/0x3f078.c",
-      "sha256": "d74cbe38c6e40e41b6e85bf33e537454c2f901f3eae43827ae63dc34ce5ddca7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a1fe070566984015bee79aad5af7f68321b4bd2c7da02d57e29447020cb83705",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1=(param_1*0x26d)/1000；若 (param_1*0x26d)%1000>0 则 iVar1++；返回值低 32 位为该结果。"
     },
     {
       "address": "0x3f0a0",
@@ -11277,9 +11352,10 @@
       "mode": "Thumb",
       "qualified_name": "swap::C_to_F",
       "relative_path": "functions/0x3f0b8.c",
-      "sha256": "adfff3bcf8e4477d2bc7a529c7e3b09010b3bb58811257bba162d10a0d21fc80",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e8090c7d7b518bac3279f6d67190137a691b3b0930d0ba4cf3ccf94a4085fdf4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1=(param_1*0x12)/10；若 (param_1*0x12)%10<5 加 0x20，否则加 0x21。"
     },
     {
       "address": "0x3f0dc",
@@ -11298,9 +11374,10 @@
       "mode": "Thumb",
       "qualified_name": "swap::kmh_to_mph",
       "relative_path": "functions/0x3f0f4.c",
-      "sha256": "77a4a34af1615367be5bc158ed91e62dfe54de3d235d0457d1d8744b6320f8c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "81acf8dc80088c67cf01100d2adfac6e3a9b2bc40375a41c71b5167f1ce4fa5f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1=(param_1*0x26d)/1000；__aeabi_idivmod(param_1*0x26d,10000)；余数>0 时 iVar1+=10。"
     },
     {
       "address": "0x3f120",
@@ -11319,9 +11396,10 @@
       "mode": "Thumb",
       "qualified_name": "swap::Lkm_to_MPG",
       "relative_path": "functions/0x3f138.c",
-      "sha256": "6ed47aa1bb6a8cb3f5a9ee8d46ebd5a1297b9d5ae1fa00741f37b3a23e3ca490",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8730761e51b681c78ca4f5fc31715290ff75edf2200dbbea7a2aea1be5641d1c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1<10) uVar1=0xb1c；else uVar1=__aeabi_idiv(0x6e5a,param_1)。"
     },
     {
       "address": "0x3f150",
@@ -11330,9 +11408,10 @@
       "mode": "Thumb",
       "qualified_name": "swap::MPG_to_Lkm",
       "relative_path": "functions/0x3f150.c",
-      "sha256": "a1ab9410530505547f4de13e246e31b1ca510951156231982f68a61e9494c716",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cc532f6859c4eb5e24d953680efd32f43f194b6969b415cb24c9ca1b5d869f38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1<1) uVar1=0xb1c；else uVar1=__aeabi_idiv(0xb09,param_1)。"
     },
     {
       "address": "0x3f168",
@@ -11361,9 +11440,10 @@
       "mode": "Thumb",
       "qualified_name": "QByteArray::detach",
       "relative_path": "functions/0x3f194.c",
-      "sha256": "c52a901c003f483f0354a0be6e5ffd1c7a7022c6425a500984fbe4121046a1af",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "229e009bae7bb1f985c9fdab50cf845c83e15701c805babe696bfd0d808cc369",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "检查 *puVar2<2 且 puVar2[3]==0x10 直接返回；uVar1 = (*puVar2==0 ? 2 : 0)，若 *(char*)((int)puVar2+0xb)<0 则 |=1；调用 QByteArray::reallocData(this,puVar2[1]+1,uVar1)。"
     },
     {
       "address": "0x3f1c2",
@@ -11382,9 +11462,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::toLocal8Bit",
       "relative_path": "functions/0x3f1d8.c",
-      "sha256": "5bdfc9c3d99a9b55976e5104dca04780457279c76d67d02242a379aa6b1f4680",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c3a528fd5477b6fa7538c7bae59e397f597cdcdeb8d55d307d4ea2d489547154",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 ::QString::toLocal8Bit_helper(in_r0, *(int*)(*in_r1+0xc)+*in_r1)，即以数据指针与长度作参数。"
     },
     {
       "address": "0x3f1ec",
@@ -11393,9 +11474,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromUtf8",
       "relative_path": "functions/0x3f1ec.c",
-      "sha256": "c0a34ed66614e0c00a44e6838c228ad65357de6fdaf1ce29434bc04142afc106",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a132c550a4733ddbc0855e611cd7ce229269ce75e16c5d786f07558ad036da7b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 非空且 param_2==-1 时调用 strlen(param_1)；调用 ::QString::fromUtf8_helper(this,...)。"
     },
     {
       "address": "0x3f20c",
@@ -11464,9 +11546,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControlPrivate::ChecksumVerified",
       "relative_path": "functions/0x3f2c0.c",
-      "sha256": "1c16904c4ec64dd80a6d36c0cbbcea63b019fee2affa15e0017d0bc73ff21b26",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bd78b3caa70c437591877bb6a9afbffb2299011a9f8330337543affe289741c6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[8]=0；调用 PlatformControl::ChecksumVerified(*(PlatformControl**)this,param_1)。"
     },
     {
       "address": "0x3f2cc",
@@ -11495,9 +11578,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControlPrivate::getSDKVer",
       "relative_path": "functions/0x3f3a8.c",
-      "sha256": "e5ac9f4d20342ea8b17586545d335cdc01d035e3545074a11f9b90c566e8ebb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82636d770c2513b7384cf5ccb87419b6669e62bf1888f0c8d6db4a2a2f7502c0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(**(code**)(*(*(int**)(in_r1+4))+0x30))() 取串；QLatin1String::QLatin1String；QString::fromLatin1_helper。"
     },
     {
       "address": "0x3f3f4",
@@ -11506,9 +11590,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControlPrivate::getCustomerVer",
       "relative_path": "functions/0x3f3f4.c",
-      "sha256": "7868e8442cb032af15b74ad52d43d6ae846440070a278286d309bb9404e07d29",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eb28b345cde292d75cbd384b6db5fd2a5e06bf0e9d9a2504bcc7ed5f2205fd73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(**(code**)(*(*(int**)(in_r1+4))+0x34))() 取串；QLatin1String::QLatin1String；QString::fromLatin1_helper。"
     },
     {
       "address": "0x3f440",
@@ -11517,9 +11602,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControlPrivate::getSDKBranch",
       "relative_path": "functions/0x3f440.c",
-      "sha256": "690e7215d750f3f8c627a947c0dd3f785dea145653bfc0531484ffd5e4e101c2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "537d9eaece9f5dea26e1a851c7adafb509e01f82a29a5fe38a4cd1ab4c536260",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(**(code**)(*(*(int**)(in_r1+4))+0x38))() 取串；QLatin1String::QLatin1String；QString::fromLatin1_helper。"
     },
     {
       "address": "0x3f48c",
@@ -11688,9 +11774,10 @@
       "mode": "Thumb",
       "qualified_name": "ChecksumVerifyThread::run",
       "relative_path": "functions/0x3f998.c",
-      "sha256": "9f35504306bd451004cad46179633c4ff82136e3216ef767cc7fc71f532a1f70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "45ddf46463dd9fafbc01821f708a59d7b98655b677f1334c1fb3b3e5c17c351c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::toLatin1_helper 转换；pcVar5=*(code**)(*piVar3+0x44)，调用 (*pcVar5)(piVar3,uVar6,dataptr)；iVar1==-9→iVar4=2 并打印 No checksum found，iVar1!=0→iVar4=1 并打印 verifyChecksum failed；QObject::connect(this,\"2finished()\",this,\"1deleteLater()\")；PlatformControlPrivate::ChecksumVerified(*(PlatformControlPrivate**)(this+0x10),iVar4)。"
     },
     {
       "address": "0x3fb24",
@@ -11699,9 +11786,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControlPrivate::softWareReset",
       "relative_path": "functions/0x3fb24.c",
-      "sha256": "023c1bfbf779d705db11aae35c328339fe69d227e30283ee49508c15b6d77dc1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0a8992778fa8eecaa099843162d4c22f756e0afc811b1212fed655ed35a018a1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1=(**(code**)(**(int**)(this+4)+0x48))()；iVar1!=0 时 QDebug 输出错误串。"
     },
     {
       "address": "0x3fbbc",
@@ -11764,9 +11852,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControlPrivate::getPlatformMacID",
       "relative_path": "functions/0x3fe84.c",
-      "sha256": "a41811bbdb19ff892cf39f57dbca905524a7a35954e7b139d8916509ef26b3d1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14bf1d00b980480c0e89633feceeb4ce975a5970a4a600cf7ae421fc4fc5f23c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "(**(code**)(*piVar1+100))(piVar1,local_4c) 取 MAC；循环 iVar2=0..5 sprintf(local_54,\"%02x\",buf[i]) 后 QString::append，iVar2!=5 时追加分隔符；失败分支打印 PFC_Get_MAC_Address fialed。"
     },
     {
       "address": "0x40050",
@@ -11785,9 +11874,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControlPrivate::getPlatformMacName",
       "relative_path": "functions/0x40060.c",
-      "sha256": "b823308b0c2cebc5e7b41b814d5c6107f835107122556d3e568ac90604c1c188",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3117fee9a7668b6984afb6ff5d23da3b399030c6fbb08045ebafcceedae78898",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMetaObject::tr(...)；虚函数取 6 字节 MAC；循环 iVar1=3..5 sprintf(\"%02x\") 并 QString::append；失败打印 PFC_Get_MAC_Address fialed 后 QString::append 默认串。"
     },
     {
       "address": "0x40240",
@@ -11806,9 +11896,10 @@
       "mode": "Thumb",
       "qualified_name": "PlatformControlPrivate::Stop_Animation_Logo",
       "relative_path": "functions/0x40250.c",
-      "sha256": "d64fb59e43324842458fe125351637ce6937c58e77807d52464be78b95b241dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bb7ecb7fbe1d5de9af2615590c30009c5a93b5738a92f705ec92ebae236dd804",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1=(**(code**)(**(int**)(this+4)+0xb4))()；非 0 时 QDebug 输出错误串。"
     },
     {
       "address": "0x402f4",
@@ -11888,9 +11979,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x40a20.c",
-      "sha256": "b90591b46c40b5ea2341740c791b4309ec7143c2586446f2265fa7087d37938d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5134f54c9d21d0ce92de14522f0beb2f319b77ffc5d7830b6f4f38818bd0ab2e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "puVar1=param_3-4，循环 puVar1++ 后 *param_1=*puVar1 并 QtPrivate::RefCount::ref(*param_1)，直到 param_1==param_2。"
     },
     {
       "address": "0x40a3c",
@@ -11899,9 +11991,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,unsigned_char>::duplicateNode",
       "relative_path": "functions/0x40a3c.c",
-      "sha256": "633fa03db639f6b68b932950b3ffab6e3aa4a0e6169207da99d91eae342ebcb3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1aef1d1b83a6484c4be7eec554384bf5e6f94ba8c9f8260e29b572b0e0f7de5a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(param_2)=0；*(param_2+4)=*(param_1+4)；*(param_2+8)=key 并 RefCount::ref(key)；*(param_2+0xc)=param_1[0xc]。"
     },
     {
       "address": "0x40a58",
@@ -11910,9 +12003,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<AudioControl::AudioTag,QString>::duplicateNode",
       "relative_path": "functions/0x40a58.c",
-      "sha256": "56d1d4a657388528c6b85fb88b551cc46c7e6f70d15a47822438b66140363568",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1f64f3c6ddb5e1d9ca7f9da25e3891daef69c192f798330bb64e3db2f19a2a29",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(param_2)=0；[+4]=hash；[+8]=*(param_1+8)；[+0xc]=value 并 QtPrivate::RefCount::ref(value)。"
     },
     {
       "address": "0x40a6c",
@@ -11921,9 +12015,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QString>::duplicateNode",
       "relative_path": "functions/0x40a6c.c",
-      "sha256": "abaa1e8f32065c6299522c56dd7e3d01c2cbd762d0cc5e4ed5576fd42bd97652",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bdc27bc53c9568ba0ced79b3d483d00cfc55e43f115533527232dae68bf6bac1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(param_2)=0；[+4]=hash；key 写入 [+8] 后 RefCount::ref；value 写入 [+0xc] 后 RefCount::ref。"
     },
     {
       "address": "0x40a8e",
@@ -11932,9 +12027,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::toLocal8Bit",
       "relative_path": "functions/0x40a8e.c",
-      "sha256": "4674b318a284484b5633b4e8fef3b4f53b54ce971b42a0b1d5114038aa3dcece",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bf83de9bbaa1d7ecfa3630a11aa98fce8030e0f53689cb4b0cba4cb5fb5da773",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 ::QString::toLocal8Bit_helper(in_r0, *(int*)(*in_r1+0xc)+*in_r1)。"
     },
     {
       "address": "0x40aa2",
@@ -11942,9 +12038,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x40aa2.c",
-      "sha256": "40749f19f19c2959596eb0c3174760bb86ff2d43ac1d0c02c485d1ee6f618f79",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "440c3323cc9cdc4940ffe76a89fcd4b4ec4447340de9e2eaf595217c2c02d029",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "从高位索引向低位循环 QString::~QString，循环结束后调用 QListData::dispose(param_1)。"
     },
     {
       "address": "0x40ace",
@@ -11982,9 +12079,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x40af0.c",
-      "sha256": "df6fb25af7e140e7c3af3d1efd660a88196f231c37bd57287b7dfb4dc1592eac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "89bfcd2593cea95bab4e1c40cf2043c6c1fdfbbc039ff5e88c52c6de4ab58aa0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1=*(int*)param_2；QString::compare_helper(data,len,param_1,0xffffffff,1,param_2)；返回 iVar1==0。"
     },
     {
       "address": "0x40b12",
@@ -11993,9 +12091,10 @@
       "mode": "Thumb",
       "qualified_name": "QHashData::willGrow",
       "relative_path": "functions/0x40b12.c",
-      "sha256": "a799f02e3499ab131b0701ddc2c715cfd0d660c5fb1b2dc13a0bc2ea6093b607",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b5132ccd140f409e3a09cdad867d5b19232919cfd4e3f3ff86aea04c37696fb6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1=*(this+0xc)；iVar2=*(this+0x18)；if (iVar2<=iVar1) QHashData::rehash(this)；return iVar2<=iVar1。"
     },
     {
       "address": "0x40b2e",
@@ -12004,9 +12103,10 @@
       "mode": "Thumb",
       "qualified_name": "QHashData::firstNode",
       "relative_path": "functions/0x40b2e.c",
-      "sha256": "1a89f1aa50763b9e42af7bcda8c09ddd017b04019113d65515e9c8fdf73a543f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eee55b0be2f85bfdf5f0bab56654f5360562a66fa417235205235eb15187c723",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar2=0..*(this+0x18) 遍历 *(int*)(*(int*)(this+4)-4+iVar2*4)，跳过等于 this 的哨兵节点。"
     },
     {
       "address": "0x40b4e",
@@ -12065,9 +12165,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControlPrivate::trackNameFromSpToQt",
       "relative_path": "functions/0x40cc8.c",
-      "sha256": "7e52cfd360f3f1d74cab3d7e4e72665743f7d216aa83aea53c40165c99fb7c70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a0cfb3fba8a420145e3ef49d63da24717098a0696883f963c1f2c3180803dfc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QHashData::firstNode(*(this+0x1c)) 与 QHashData::nextNode 遍历；operator==(node+0xc,param_1) 比较键；命中时取 *(RefCount**)(node+8) 作为值并 RefCount::ref，QString::operator= 赋给 param_2；未命中用 &QArrayData::shared_null。"
     },
     {
       "address": "0x40d38",
@@ -12186,9 +12287,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QStringList>::duplicateNode",
       "relative_path": "functions/0x40dce.c",
-      "sha256": "0c363ecba1b52ca9c5b75808a72c28dc774af90313e552e44f46ff4dd5a6131e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "96b1f6f7bdb77c137e2f8d44b63e2c89b5b017ea7775fb0d7b5d23162734b723",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(param_2)=0；[+4]=hash；[+8]=key 并 RefCount::ref；QList<QString>::QList((QList*)((int)param_2+0xc)) 构造空列表。"
     },
     {
       "address": "0x40e00",
@@ -12296,9 +12398,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x40f90.c",
-      "sha256": "89dcd1a7e279ffe20584645de0db28626f62a36fa4f9b3541358433e8b878c3b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f22ed02a5c81f68bf1582f8e287138fe05aa54177db6a3a4f4c10aac937beb80",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "保存 this[0x14] 后 QTextStream::operator<<('(')；循环 QList<int>::count 与 QDebug::operator<<(param_2, *(int*)(*(int*)param_3+(*(...)+i)*4+0x10))；写 ')'、maybeSpace 并恢复字段。"
     },
     {
       "address": "0x41010",
@@ -12307,9 +12410,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper_grow",
       "relative_path": "functions/0x41010.c",
-      "sha256": "70765c1f05a3164f00c00e6eee67b6b3f7e7df180875809aa89a0ae518444246",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fbfd18ef046e742c6cd8f608da64ffdb2abb88942769b9e4ea39b02f3c465e08",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach_grow(this,&local_1c)；两次 FUN_00040a20(新位置起始,新位置结束,旧位置起始,...) 分别迁移增长点前后段；QtPrivate::RefCount::deref 为 0 调 FUN_00040aa2；返回 *(int*)this+0x10+(local_1c+*(*(int*)this+8))*4。"
     },
     {
       "address": "0x41088",
@@ -12348,9 +12452,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControlPrivate::trackNameFromQtToSp",
       "relative_path": "functions/0x411f4.c",
-      "sha256": "681e54b41773b5b7881f05b5693c1ba5378eec3b6cd66f891b430b67106b141b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "67419f0a7b513e2a6f0e929ded900cee8fa38ad66529a68c6cac02e4ccda4800",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QHash<QString,QString>::findNode(this+0x1c,param_1,0)；若 *piVar1 != *(this+0x1c) 取 *(RefCount**)(*piVar1+0xc)；否则用 shared_null；RefCount::ref 后 QString::operator=。"
     },
     {
       "address": "0x41260",
@@ -12379,9 +12484,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControlPrivate::tagNameFromQtToSp",
       "relative_path": "functions/0x41360.c",
-      "sha256": "5513669a30701346278de877a79ccc31693704e5ab7967ffed1e2efd4e78b16d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b219a8646cd6fdf874d0a20ee1fa3017ee7c2d904f806bfdccda781f31bb5ba4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QHash<AudioControl::AudioTag,QString>::findNode(param_1+0x20,&local_1c,0)；命中取 *(RefCount**)(*piVar1+0xc)，否则 shared_null；RefCount::ref 与 QString::operator= 赋给 param_3。"
     },
     {
       "address": "0x413cc",
@@ -12400,9 +12506,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QStringList>::value",
       "relative_path": "functions/0x41428.c",
-      "sha256": "ad3f5e4eb5a705968fbd2c0379b2a613d45530c6a11524c4b2bb72eefc2a2410",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "671cc616f2e1f0b4005b96363c4099dc181eeb821d330ff075a6c454897c5138",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "若 *(*(in_r1)+0xc)==0 或 findNode 返回哨兵则 *(param_1)=&QListData::shared_null；否则 QList<QString>::QList((QList*)param_1)。"
     },
     {
       "address": "0x41468",
@@ -12461,9 +12568,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,unsigned_char>::detach",
       "relative_path": "functions/0x41c98.c",
-      "sha256": "fce80a1a105153a1529496705c59b58d5f8511dbe6625d8e595b196efc92d9c1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "47fef0ad3a9446b2f9ecfd44dad4af184efd2d6181478b047ba472fbd81ed233",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QHashData::detach_helper(d, duplicateNode, deleteNode2, 0x10)；QtPrivate::RefCount::deref(*(int*)this+8) 为 0 时 QHashData::free_helper；*(this)=新数据指针。"
     },
     {
       "address": "0x41ce8",
@@ -12482,9 +12590,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,unsigned_char>::value",
       "relative_path": "functions/0x41d42.c",
-      "sha256": "f2c95d8689d2c65e4234633948679ab9c7acdf272431cc2c8a62826ece83b08b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "608d48ad69efdf3c527cd9afa0e180c2dbd84beb9b055974710c5be57bc4f63e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(*(int*)this+0xc)!=0 时 findNode(this,param_1,0)，若 *piVar1 != *(int*)this 返回 *(uchar*)(*piVar1+0xc)；否则返回 *param_2。"
     },
     {
       "address": "0x41d64",
@@ -12503,9 +12612,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<int>::detach_helper_grow",
       "relative_path": "functions/0x41dd8.c",
-      "sha256": "675713482d96f5ebdef20bdc660a95987ac12fac17d5350fb6a6d93fcc15f3f1",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e71d5f346d65c5e6015b8907d858366145f4e7df54b9a1a23516d8fdd068979d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach_grow(this,&local_1c)；两段 memcpy（第一段 local_1c*4 字节，第二段 *(new+0xc)*4+... 字节）；QtPrivate::RefCount::deref 为 0 调 QListData::dispose。"
     },
     {
       "address": "0x41e6a",
@@ -12534,9 +12644,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<QString>::detach_helper",
       "relative_path": "functions/0x41ef8.c",
-      "sha256": "c4c50029e5ad9d08b3571a423138b4bcc715f78194906f55238a3e2dca20b1b4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1aa6bff871ecf2e72bd897705fce23f060ac2f287750a533cd0bec7de44a3c32",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach(param_1)；FUN_00040a20(新数据起始,新数据结束,旧数据起始)；QtPrivate::RefCount::deref 为 0 时调用 FUN_00040aa2。"
     },
     {
       "address": "0x41f3c",
@@ -12545,9 +12656,10 @@
       "mode": "Thumb",
       "qualified_name": "QHash<QString,QStringList>::keys",
       "relative_path": "functions/0x41f3c.c",
-      "sha256": "c5430bc49c09efbae3e73ddaf9b28b568f944fd6ea8728b60e6fca173f34b12e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f8f83c34682a3a02e584b07baac2dc4013beb253a9fdf4b5f346fd98560acad",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 QHashData::firstNode/nextNode 遍历哈希桶，并对每个节点执行 QList<QString>::append(pNVar1+8)；开头通过 QListData::realloc 或 QList<QString>::detach_helper 初始化返回列表。"
     },
     {
       "address": "0x41fa0",
@@ -12586,9 +12698,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControlPrivate::muteAudio",
       "relative_path": "functions/0x423c8.c",
-      "sha256": "69d0f2bb282e4ced9018b38c3f6a5392fb0f8ff6d8611b9f76d6cf022ac2e970",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "17d90871378015880f655e0c433b15c0ba10e76951dd30ebab1dc66f178ff887",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 输出 set id/to mute state；audio::SPAudioSetting::createVolume 后 param_2 为真走 vtable+0x44 且第二参数置 false，否则走 +0x48；返回非 0 时打印 set back earphone error 并 destroy。"
     },
     {
       "address": "0x42508",
@@ -12617,9 +12730,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::muteBackEarphone",
       "relative_path": "functions/0x42560.c",
-      "sha256": "ab9eae746d014bc7c052e19cce5a64ef4e48f7bfd6564f6ebbd61e7245a0b329",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98b29fef0a68f0220c04d5b92f5131d304f4807ac151f86a81e6bff9790900f2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 AudioControlPrivate::muteAudio(*(this+8), \"second\", 传入的 bool 参数)。"
     },
     {
       "address": "0x42570",
@@ -12628,9 +12742,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControlPrivate::getStreamTypeList",
       "relative_path": "functions/0x42570.c",
-      "sha256": "1ea58c7a69f76d78985c831bfc58ca1cc07412f4586f4451a09c47c50b2cf339",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cf710cbf8a4f0b19f4929fe82f12d99571555602593335a6f4db42a512e2fbbc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "开头循环 string::_M_dispose 并回写 end 指针；SPAudioSetting::createVolume 失败打印 Create audio volume failed.；成功调用 (**(vtable+0x9c))(volume, param_1) 返回非 0 打印 get stream Type List error；最后 destroy。"
     },
     {
       "address": "0x426d4",
@@ -12651,9 +12766,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControlPrivate::getVolumeByStreamType",
       "relative_path": "functions/0x426e0.c",
-      "sha256": "2e48a4709e1c3c51fff02e5e0d3ac610dd17903f7a7f32f79665a1b7480f4b08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "047fb40be168361490a8f0c9cc24ea8c9879be3c3f2011554b6b36fca8225f66",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "SPAudioSetting::createVolume 后 (**(vtable+0x98))(volume,param_1,&local_39)，随后 round((double)(short)local_39 * (short)this[8] / 100.0) 写入 *param_2；返回非 0 打印 get ... volume failed。"
     },
     {
       "address": "0x42924",
@@ -12724,9 +12840,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::getCurMainTrackStepVolumeInfo",
       "relative_path": "functions/0x433e8.c",
-      "sha256": "350596ec866e8e9b2e5ed6ee272e965817014387c5e422db8aa691f4b61bbe33",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "df411806cd7d4128cf842191385ec1671d1aace36fb46828aaebccdad686185f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体为 (*(code*)&LAB_0002e85c)(*(this+8), 0, param_1, param_2) 的尾调用，第二参数立即数 0 对应主音轨。"
     },
     {
       "address": "0x433f4",
@@ -12735,9 +12852,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControlPrivate::changeCurTrackVolume",
       "relative_path": "functions/0x433f4.c",
-      "sha256": "9004e6c593b948b73b4ff175187b93a8b02872a88511d5573f17a351323c690b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "971aa2c81e9d7e0daa50664fb1e68f4f979ce6e1b367c3e3362e01787d8a09c3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==1 时选 this+0x18 与 \"second\"，否则 this+0x14 与 \"main\"；SPAudioSetting::createSource 取当前源名（虚表+4），与 \"S+none\" 比较；QHash<QString,QStringList>::keys/contains 查找分组，QHash<QString,uchar>::value 取旧档位；param_3 为真时 +1（不超过 this[8]），为假且非 0 时 -1；用 Volume 虚表 +0x2c 传 (name, group, 档位*100/this[8]) 写入，成功后 QHash::insert 并 QList<QString>::removeOne 同步同组项；越界返回 1，创建失败返回 -1。"
     },
     {
       "address": "0x43aa8",
@@ -12746,9 +12864,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::changeMainTrackStepVolume",
       "relative_path": "functions/0x43aa8.c",
-      "sha256": "13614ec102f5436de5642d7f3a3754240f5735deeca8813760be50f655a6767d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "56ef7346ff8d579349cbd961456a57570e44728a04535e5f8cd21537474685a7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "直接调用 AudioControlPrivate::changeCurTrackVolume(*(this+8), 0, param_1, param_2, param_3)。"
     },
     {
       "address": "0x43ac0",
@@ -12841,9 +12960,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControlPrivate::changeAlterVolume",
       "relative_path": "functions/0x4463c.c",
-      "sha256": "b1c8afa0257a3cbfc90651f68bd94b3d051dd72109b4509cce4880be75245c0b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6c52a54bce16b7dd042c3b3ea5f8e2410e09338654f39d95aabd07b03984ef2c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1 为真且 param_2>=this[8] 返回 1；为假且 param_2==0 返回 1；否则 bVar6=param_2±1，createVolume 后 (**(vtable+0x7c))(volume, bVar6*100/this[8])，返回 0 时写 *param_3 并打印 changed to；失败打印 setAlterVolume failed。"
     },
     {
       "address": "0x4482c",
@@ -12984,9 +13104,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::getEqInitValue",
       "relative_path": "functions/0x45d54.c",
-      "sha256": "ba50c08169e7ff92ef214b5f648f300754c59f3becbea7a5d659613bc747e038",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d8e0c2f1b63a27e1c3bf917bb74d5b4a43cfa2d9bb4a92d4ec95afb61964a7de",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AudioControlPrivate::initEqValue16(priv, aaStack_254)；循环 16 次（步长 0x1c）取 *(ushort*)(paVar1+8) 调用 QList<int>::append；末尾 16 次 debug 打印列表元素。"
     },
     {
       "address": "0x45df8",
@@ -13145,9 +13266,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::getInputgain",
       "relative_path": "functions/0x47574.c",
-      "sha256": "2bbd5d230e8b699d7e5066096a3235276a4b90e4f18b20fc1219bf53d083a2fb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "343f0f563252cc0b62782f859c964c0a5a66a4b1471741f3275841b5bf95f997",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_3 或 param_4 为空打印 left_gain_value or right_gain_value is null；(param_2-5U)<3 才调用 (**(vtable+0x58))(volume, param_2-5, param_3, param_4)，否则打印 channel set is error!；返回非 0 打印 Get gain value fail!ret is。"
     },
     {
       "address": "0x47754",
@@ -13276,9 +13398,10 @@
       "mode": "Thumb",
       "qualified_name": "AudioControl::getMicrophoneTest",
       "relative_path": "functions/0x487b4.c",
-      "sha256": "20f559ca1a156fa3e89244262e47da3b13fc2d6f212d8e5ca1f37f2b1947f665",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "64f845bbb8b81c5079da997daceba6816facf3db7acfc5f8dbdfba5d0c7fe2cf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "SPAudioSetting::createApp 后 (**(vtable+0x2c))(app, auStack_3c) 填充 8 个 ushort；返回 0 时先 QList 析构替换为 shared_null，再循环 append *puVar4 共 8 次；非 0 打印 get microphone test error.ret。"
     },
     {
       "address": "0x488a4",
@@ -13316,13 +13439,20 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x489da.c",
-      "sha256": "0413003abf4ae51a5a7cc62c88a3710b78a11e4f5dc63d1b34a70fa528b919a0",
-      "unconfirmed": true,
+      "sha256": "822f63f6dbb72d871e615ae618abda9b2dcc99677de52cc71cdb2cc7548fd9cf",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000489e0）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x489e2。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x489e0，尾部为 cbz r0, #0x489e2；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象虚表槽/运行时成员函数指针间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x489e0，尾部为 cbz r0, #0x489e2；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象虚表槽/运行时成员函数指针间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1 == 0) return; 随后 (**(code**)(*param_1 + 4))() 间接尾调用；无其它分支。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000489e0. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x489e4",
@@ -13335,8 +13465,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000489e6）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x489e6，std::thread::_State_impl::_M_run 尾部为 ldr r3, [r0, #4]；bx r3；从 _Invoker 元组读取运行时保存的函数指针间接跳转，目标由构造线程时保存的可调用对象决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x489e6，std::thread::_State_impl::_M_run 尾部为 ldr r3, [r0, #4]；bx r3；从 _Invoker 元组读取运行时保存的函数指针间接跳转，目标由构造线程时保存的可调用对象决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x489e6，std::thread::_State_impl::_M_run 尾部为 ldr r3, [r0, #4]；bx r3；从 _Invoker 元组读取运行时保存的函数指针间接跳转，目标由构造线程时保存的可调用对象决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000489e6. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x489e8",
@@ -13404,13 +13542,20 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4912e.c",
-      "sha256": "820f624160b7570a0a011bc9bb9c7040945422e239b60ced452b2f5be71d1131",
-      "unconfirmed": true,
+      "sha256": "2b1fb36a436eb8709cd1a4ccfccd1f74635d5617d29b5ec5ae39bc9db12ecf6a",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00049134）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x49136。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x49134，尾部为 cbz r0, #0x49136；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象虚表槽/运行时成员函数指针间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x49134，尾部为 cbz r0, #0x49136；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象虚表槽/运行时成员函数指针间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1 == 0) return; (**(code**)(*param_1 + 4))() 间接调用。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00049134. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x49138",
@@ -13423,8 +13568,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0004913c）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrd r0, r3, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4913c，std::thread::_State_impl::_M_run 尾部为 ldrd r0, r3, [r0, #4]；bx r3；从 _Invoker 元组读取运行时保存的函数指针间接跳转，目标由构造线程时保存的可调用对象决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x4913c，std::thread::_State_impl::_M_run 尾部为 ldrd r0, r3, [r0, #4]；bx r3；从 _Invoker 元组读取运行时保存的函数指针间接跳转，目标由构造线程时保存的可调用对象决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4913c，std::thread::_State_impl::_M_run 尾部为 ldrd r0, r3, [r0, #4]；bx r3；从 _Invoker 元组读取运行时保存的函数指针间接跳转，目标由构造线程时保存的可调用对象决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0004913c. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x4913e",
@@ -13443,9 +13596,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::SocketClient::proHead",
       "relative_path": "functions/0x4914a.c",
-      "sha256": "28649017d754b4fb4d45aff748c8c1db0aecc4471e52d1d92ec4165b7610dc30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4dc6d1938659bb373669fbcfc1baab08223c62b56fd20d344098a55be3f60d5a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "out[0]=in[0]、out[1]=in[1]；*(uint*)(out+4)=in[3]<<24|in[2]<<16|in[4]<<8|in[5]；*(uint*)(out+8)=in[7]<<24|in[6]<<16|in[8]<<8|in[9]。"
     },
     {
       "address": "0x49182",
@@ -13454,9 +13608,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::SocketClient::requestMsg",
       "relative_path": "functions/0x49182.c",
-      "sha256": "8178019005cefe1ff1628902eeead658b5f0d00f03e377c52fa67dce407aaa92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f79d4b45e587aa5d89b969d7daebb76840932ef3691891dbdf6f87d7ff464248",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先计算栈上头部空间（param_4+8 向上对齐，再调整到总计 param_4+10 字节）；写入 param_2、0/2、param_5 与 param_4 各字节；memcpy(payload,param_3,param_4)；最后调用 (**(vtable+0x34))(this,param_1,header,param_4+10)。"
     },
     {
       "address": "0x49244",
@@ -13475,9 +13630,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::SocketClient::phoneService",
       "relative_path": "functions/0x492a0.c",
-      "sha256": "7e63fc37330d1b36fec034745424f63b6e82252ae79a4b9219a8aed9e6a66135",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8af8fbcc95b9e29ae846a23de066f1dfc78c2498044ad3d4bafe0f4fd713b398",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::thread::thread<void(&)(SocketClient*),...>(&t, initPhoneService, &local_c) 后调用 std::thread::detach 与析构。"
     },
     {
       "address": "0x492dc",
@@ -13486,9 +13642,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::SocketClient::clientConnect",
       "relative_path": "functions/0x492dc.c",
-      "sha256": "273692999588120474c925267dbfc6a09ccc5805cb44278c96a6fb6b11124f80",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "42d545f19864ae9f768aae14c62f1876c4e043b3f8c33452f00537567025c1c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::thread 构造参数函数指针为 initClient，随后 std::thread::detach；与 phoneService 结构一致。"
     },
     {
       "address": "0x49318",
@@ -13501,8 +13658,18 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x00049374）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [pc, #0x6c]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x49374，尾部为 bne #0x49386；ldr r3, [r4]；mov r0, r4；pop.w {r4, r5, r6, lr}；ldr r3, [r3, #0xc]；bx r3；经对象虚表槽 +0xc间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x49374，尾部为 bne #0x49386；ldr r3, [r4]；mov r0, r4；pop.w {r4, r5, r6, lr}；ldr r3, [r3, #0xc]；bx r3；经对象虚表槽 +0xc间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x49374，尾部为 bne #0x49386；ldr r3, [r4]；mov r0, r4；pop.w {r4, r5, r6, lr}；ldr r3, [r3, #0xc]；bx r3；经对象虚表槽 +0xc间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Removing unreachable block (ram,0x00049376) */",
+        "/* WARNING: Removing unreachable block (ram,0x0004937e) */",
+        "/* WARNING: Could not recover jumptable at 0x00049374. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x49390",
@@ -13601,9 +13768,10 @@
       "mode": "Thumb",
       "qualified_name": "std::hex",
       "relative_path": "functions/0x4a668.c",
-      "sha256": "e79a9e7a1af54dffd77c3034c6510d87306ecdb155de19e8fda6ac36d81b6df4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "44cad689084572ad815e5ddbd2645a124d08bc65df00fedd2531626ce1ef7af9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(uint*)(param_1+0xc) = *(uint*)(param_1+0xc) & 0xffffffb5 | 8，地址即 libstdc++ std::hex(std::ios_base&)。"
     },
     {
       "address": "0x4a676",
@@ -13681,13 +13849,20 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4a6f6.c",
-      "sha256": "0a6fd83303d024ce7b3e491645d8b49740c8fda3309ab4a2ca02d20e846cf642",
-      "unconfirmed": true,
+      "sha256": "c48c79cb33f37bc17b90974502dbc9b07bec924daa8455a145de9fc5e7b7d0d1",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0004a6fc）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x4a6fe。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4a6fc，尾部为 cbz r0, #0x4a6fe；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象虚表槽/运行时成员函数指针间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x4a6fc，尾部为 cbz r0, #0x4a6fe；ldr r3, [r0]；ldr r3, [r3, #4]；bx r3；经对象虚表槽/运行时成员函数指针间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1==0) return; (**(code**)(*param_1+4))() 尾调用。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0004a6fc. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x4a700",
@@ -13695,9 +13870,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4a700.c",
-      "sha256": "770c8e120aa6c9aa23a26cd9c32c19a12e0751cd9c9acfed1d6ceba07a8785b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f4b49df9974d532e50b539a9b339b07cd524140b17848925f252652f04ad24c7",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2==0 时调用 std::__throw_logic_error(\"basic_string::_M_construct null not valid\")；否则 strlen 后若长度>0xf 调 _M_create，再 _S_copy_chars 并写结尾 '\u0000'。"
     },
     {
       "address": "0x4a754",
@@ -13705,9 +13881,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x4a754.c",
-      "sha256": "e4fc048bad1878b6196c82262ad8e6004a2846ce673c7547501d9e5655fc9688",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f674afc97c577db324a6e91bf4645f1fef1e925d3dd779b0bffdfb35ff8c38e8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getenv(param_2 的数据指针)，结果为 0 时改指 \"\"，随后调用 FUN_0004a700(param_1, value) 构造字符串。"
     },
     {
       "address": "0x4a778",
@@ -13720,8 +13897,16 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x0004a7a8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4a7a8，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, [r2, r4]；pop {r4, r5}；it mi；ldrmi r3, [r2, r3]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x4a7a8，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, [r2, r4]；pop {r4, r5}；it mi；ldrmi r3, [r2, r3]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4a7a8，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, [r2, r4]；pop {r4, r5}；it mi；ldrmi r3, [r2, r3]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0004a7a8. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x4a7d4",
@@ -13734,8 +13919,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0004a7d8）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldrd r0, r3, [r0, #4]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4a7d8，std::thread::_State_impl::_M_run 尾部为 ldrd r0, r3, [r0, #4]；bx r3；从 _Invoker 元组读取运行时保存的函数指针间接跳转，目标由构造线程时保存的可调用对象决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x4a7d8，std::thread::_State_impl::_M_run 尾部为 ldrd r0, r3, [r0, #4]；bx r3；从 _Invoker 元组读取运行时保存的函数指针间接跳转，目标由构造线程时保存的可调用对象决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4a7d8，std::thread::_State_impl::_M_run 尾部为 ldrd r0, r3, [r0, #4]；bx r3；从 _Invoker 元组读取运行时保存的函数指针间接跳转，目标由构造线程时保存的可调用对象决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0004a7d8. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x4a7da",
@@ -13764,9 +13957,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x4a7fe.c",
-      "sha256": "3084e4c55c2748c6ac3ca8b0b37d135e1256eb5d816cd6cebfd02135ef3874f0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "82ac3841c2ebc0d4a16a101cdb556a4003690306b2db2ff9fd264508b9265241",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(this), param_1) 后调用 maybeSpace(this)。"
     },
     {
       "address": "0x4a812",
@@ -13775,9 +13969,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x4a812.c",
-      "sha256": "335d920396388a93e118468a888903f297e92363a34bba964938e2d38e7dce4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3ceeb0f137e2310e8b39c84ca2e0f8a6a092b6fec3743ec6463ea577ed5374fb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(*(this), param_1) 后调用 maybeSpace(this)，与 0x4a7fe 仅参数类型不同。"
     },
     {
       "address": "0x4a828",
@@ -13796,9 +13991,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::endOta",
       "relative_path": "functions/0x4a8a0.c",
-      "sha256": "aaab91e8178034ac9516b27a406c6ca1b52871010352c168526b38ccaa1b72eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5625a7e6c4b19bbc4fb20ac9063e407924f643e5098e26dc5614c38cc0b7a280",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 *(FILE**)(this+0x40) 非空则 fclose 并写 0。"
     },
     {
       "address": "0x4a8b2",
@@ -13807,9 +14003,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::endWallpaperByIndex",
       "relative_path": "functions/0x4a8b2.c",
-      "sha256": "dab0c7027922e3baa0f1f9fb83eabd05a961b8a79a7beed34e11a34374c022bd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9efb5bd62bb28ff55fc61e5bfcbf86ef0f0162ae868f05054ac8865c8b8304aa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 *(FILE**)(this+0x130) 非空则 fclose 并写 0。"
     },
     {
       "address": "0x4a8c8",
@@ -13828,9 +14025,10 @@
       "mode": "Thumb",
       "qualified_name": "__gnu_cxx::__stoa<long,int,char,int>",
       "relative_path": "functions/0x4a8dc.c",
-      "sha256": "94b6eece4566cf82f1b7d533d0e4d7167d1832fcf7f3bb99524b137ccf3fd939",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "28ab39808797319f40731a353933ea5d6de0b0dad956151f9d479a409630b619",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "__errno_location 保存 errno 并置 0，调用 param_1(param_3,&local_28,param_5)；若 endptr==起始指针调用 std::__throw_invalid_argument；errno==0x22 调用 std::__throw_out_of_range；否则写 *param_4 长度并还原 errno。"
     },
     {
       "address": "0x4a93c",
@@ -13849,9 +14047,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__cxx11::to_string",
       "relative_path": "functions/0x4a9a0.c",
-      "sha256": "feb5cca01ce1a5d16a04f0115e41868aa12a5f2504c3c5ec063ee4c44ec3e03b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ab5bdf33c28e0c80c0328a15e675e847ac499a29c8962f580a0382ba854a30d8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 __gnu_cxx::__to_xstring<string,char>((void*)this, vsnprintf, 0x10, \"%d\")。"
     },
     {
       "address": "0x4a9d0",
@@ -13900,9 +14099,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::uploadFile",
       "relative_path": "functions/0x4ab64.c",
-      "sha256": "d9da19172bd129d2d905a2f383063cc1e1cbca5ef07496a765028b24682dd271",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e484e511b501dfb5930ef32746401ec6aa5cf1b40df9d8b577820b16fdb268ab",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::ifstream::ifstream(&DAT_0017f264,0xc) 后用 is_open 校验，seekg(0,2)+tellg 取长度再 seekg 回起点；循环 istream::read，非零长度时累加并 seekg；nanosleep({0,100000000}) 遇 EINTR 重试；结束 ifstream::close 与 logctrl::removeLog；打开失败打印 can not open。"
     },
     {
       "address": "0x4ace4",
@@ -13931,9 +14131,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::unZIPPackage",
       "relative_path": "functions/0x4b1bc.c",
-      "sha256": "c63d7c1fbddd7377f100130584b99a3afd7c9dc8d8e907f267ee133a74369e43",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "95b801b5e68028de857f224df3cfa42c9bf387635851474ca283572f1e0aa555",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "打印 will unzip upgrade file；fork()==0 调 execl(\"/usr/bin/unzip\",\"/usr/bin/unzip\",\"/media/flash/userdata/update.zip\",...,\"/media/flash/userdata/\",0)；fork 失败打印 can't fork process...；waitpid 后打印 end unzip upgrade。"
     },
     {
       "address": "0x4b3a4",
@@ -13962,9 +14163,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::slots_removeAutoShutdownTimeout",
       "relative_path": "functions/0x4b52c.c",
-      "sha256": "26c74c2a884078f8155a5223fbec4424c784a7bd5a29ac2f74d6a6feae1a6360",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "98f6a68b79e4d7cab6b12ddee346109c445cfa3cb9eae0cc323229a15488650c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug 打印 slots_removeAutoShutdownTimeout；iVar2=*(int*)(this+0x174); ++并写回；if (4 < 新值) 打印 removeAutoShutdownCnt timeout,will send autoshutdown open 并调用 stopRemoveAutoShutdownTimer(this)。"
     },
     {
       "address": "0x4b614",
@@ -13973,9 +14175,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::otaVerifyMessageAck",
       "relative_path": "functions/0x4b614.c",
-      "sha256": "ed969f0eb10a694850f34e8537182164de883c460b91b041012d96af06172089",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0677f2fc3a930555cbf007d67afb66a52e38a4fd7637f676768a27e47521722b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "debug 打印 otaVerifyMessageAck===；*(undefined1*)(param_1+0xb2)=1（param_1 即 this）。"
     },
     {
       "address": "0x4b69c",
@@ -13984,9 +14187,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::wirteOtaData",
       "relative_path": "functions/0x4b69c.c",
-      "sha256": "8a469f01d23755435ba0a337a7e415c3126a8d90d8824119a9a95993e8548bbf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e3ea655a39e9ea6d55fce986bb4253a1245e7cc90fb3d081f4601b5c56e829f5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "条件 byte this[0xb0]；+0x138 为 64 位已收字节数（含 CARRY4 进位），百分比用 __aeabi_uldivmod(recv*100, total at +0x90)；与 byte this[0x140] 比较后 +5 并 signalTransferDataProgress；fwrite(param_2,param_3,1,*(FILE**)(this+0x40))；相等时 this[0xb1]=1、endOta；末尾 updateRemoveAutoShutdownTimer。"
     },
     {
       "address": "0x4b840",
@@ -14005,9 +14209,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::wifiDisconnectedHandle",
       "relative_path": "functions/0x4b8f8.c",
-      "sha256": "a938e229e58f8196d94e0b3d9e3c2e9b2d1a4ec1d2441fbc4c85e817a523a378",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "aee94e999b99babec5a0b2d003f2e955496d818682390837695080a69e99773a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "debug 打印 wifiDisconnectedHandle====；调用 signalWifiDisconnected、stopVerifyAckTimer、stopRemoveAutoShutdownTimer、stopWallPaperVerifyAckTimer；*(undefined4*)(this+0xb0)=0x1000000；memset(this+0xc0,0,0x70)。"
     },
     {
       "address": "0x4b9b8",
@@ -14028,9 +14233,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::md5_file",
       "relative_path": "functions/0x4b9c0.c",
-      "sha256": "809c35c828db835e3c5061b97861d6753d2371274f097b2bb1ad94cc6e27f52d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f2de5c114e1af06dccf29d041efcd99cb8937e9510951cfc362dd7578eb626f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::ifstream 打开失败打印 can not open file ----------- 并 FUN_0004a700(param_1,空串)；成功时 MD5_Init、循环 istream::read+MD5_Update、MD5_Final；stringstream 中 std::hex、宽度 2、前缀补 0x30 输出每字节，最后 stringbuf::str。"
     },
     {
       "address": "0x4bb44",
@@ -14079,9 +14285,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::slots_checkWallpaperSetRequirements",
       "relative_path": "functions/0x4c264.c",
-      "sha256": "677d07386251beeac2417ed57af02421c71526fb6b0bae73a0c4dafcde039a4b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff8b26f592f4ba6e7ee0f904e8719df8db831a35085398219ac832b2cb14cc34",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "调用 checkWallpaperSetRequirements(this) 后 if (ret==1) iVar2=2 else 1；随后 sendCustomWallpaperTransferResp(this,iVar2) 并返回原检查结果。"
     },
     {
       "address": "0x4c284",
@@ -14100,9 +14307,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::slots_factorySeRestoreUser",
       "relative_path": "functions/0x4c4c8.c",
-      "sha256": "22a5191c917f2df2a343871e6dbde05c0269b54bcafddbb5fb952375586ba8a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d6c2db72b8d573c345c19ebbd6a5fae3818ca387bbc473bab3ea3f48104273af",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "access(\"/media/flash/userdata/wallpaper\",0)!=-1 时打印 Dir exists,will removeAllDir 并 removeAllDir(this,\"/media/flash/userdata/wallpaper\")。"
     },
     {
       "address": "0x4c5e8",
@@ -14111,9 +14319,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::slots_AppBondingStatus",
       "relative_path": "functions/0x4c5e8.c",
-      "sha256": "0c8601b658493e188b6f0ce672f17afc094ddc49457bfa58958524e6e5ec5d47",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "bc1c66b27abb40efad810988e13a3e50bdf723614aa71ef8ef883b1bb341b79e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1==2 时打印 App unbonded,will remove the custom wallpaper dir，access 目录存在后调用 removeAllDir(this,\"/media/flash/userdata/wallpaper\")；返回 0。"
     },
     {
       "address": "0x4c78c",
@@ -14142,9 +14351,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::wirtewallpaperData",
       "relative_path": "functions/0x4ce54.c",
-      "sha256": "204d6627d7c26cbc558cae1ec7b7b815f4875cf45a36d3210e0c9cfe89e2d572",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "79e4b00feb46f7728fea315d842a3498f8884339dd246ab07f75f4eb2fa0c2d4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "前置条件 this[0x128] 与 this[299] 非 0；+0x138 64 位累计、总长取自 +0x120，__aeabi_uldivmod 百分比与 byte this[0x140] 阈值比较后 +5；fwrite(param_2,param_3,1,*(FILE**)(this+0x130))；相等时 this[0x129]=1、endWallpaperByIndex；末尾 updateRemoveAutoShutdownTimer。"
     },
     {
       "address": "0x4cfd8",
@@ -14153,9 +14363,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::unZIPWallPaperFile",
       "relative_path": "functions/0x4cfd8.c",
-      "sha256": "45ec99d759e1ed4537bc1436046fd6122acdaa9da500cb4e7e7920513efa4595",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0c9f1db304701aadca75cae2249eeb29ec17c88253f895ef7aa942a97d174fc6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "字符串拼接 \"/media/flash/userdata/wallpaper\" 与 getWallpaperPath 结果生成目录 local_60；access 为 -1 时打印 Dir create 并 mkdir(path,0x1c0)；fork 后 execl(\"/usr/bin/unzip\",\"/usr/bin/unzip\",zip,String,...,目录,0)；waitpid 失败打印 wait pid is error。"
     },
     {
       "address": "0x4d340",
@@ -14174,9 +14385,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::wallpaperVerifyMessageAck",
       "relative_path": "functions/0x4d54c.c",
-      "sha256": "e79bf1a3caeee41952aee35a27e53eadd1bdaa78259be383d1bdf5ad2b67d42c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff8709f3c5f0bb8fc5eb9fd483163531257cd6b5d86c455676a03242eca5a4b9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "debug 打印 wallpaperVerifyMessageAck===；*(undefined1*)(param_1+0x12a)=1。"
     },
     {
       "address": "0x4d5d4",
@@ -14185,9 +14397,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::otaStartMessage",
       "relative_path": "functions/0x4d5d4.c",
-      "sha256": "c6c33e14ca61a43a60f4fe66257a7ecc42ffed43ce0338b8b8279a2de1959bdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c3dcbbaae235f1a20826dcb136c1f85481631ba580dac4e670123eac02c6d7b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "负载拷贝自 param_3+10 交给 neb::CJsonObject；Get(\"fileName\"/\"version\"/md5/\"fileSize\"/\"vehicleType\") 写入 this+0x48/+0x60/+0x78/+0x90/+0x98；this[0xb0]=1、stopVerifyAckTimer、startOta；this[0x140]=0、*(u64*)(this+0x138)=0；checkUpgradeRequirements 返回 1 才 updateRemoveAutoShutdownTimer，否则 this[0xb3]=1；signalStartOta(result)、requestMsg(...,0x80000001,false) 发送 code。"
     },
     {
       "address": "0x4d9e4",
@@ -14196,9 +14409,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::otaDownloadProgressMessage",
       "relative_path": "functions/0x4d9e4.c",
-      "sha256": "2cf6029afff7cd85d3c4a49b8a3738d9cc3a9bcdd6e70ef1fb8c80fc9c457ab9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a5c664d2c6f417b56d48be99503062f95dd2f8f8d1e271855aae09df8b073c3c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "前置条件 (param_1[0xb3]==0 && param_1[0xb0]!=0)；CJsonObject Get(\"progress\") 后经 __stoa(strtol,...,10) 转 int，调用 signalDownloadProgress(param_1,iVar4) 与 updateRemoveAutoShutdownTimer；条件不满足打印 start ota checkRequirementFail,will not signal download progress to ui!!!。"
     },
     {
       "address": "0x4dbec",
@@ -14207,9 +14421,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::otaPrepareTransferMessage",
       "relative_path": "functions/0x4dbec.c",
-      "sha256": "295b5ada1580f37458c0b614dfeb79c5e8b2941ed5a149cf87f03a0bb6924dc9",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2aeab23e9d233988be4ad5a8e169b71799e98fe4afd9e47797099056028dcef4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar2=1；this[0xb0]==0 时打印 recvOtaMsgFlag 并令 iVar2=2；CJsonObject::Add(\"code\") 后 requestMsg(this,param_1,param_3&0xff,..., -0x7ffffffe(=0x80000002),false)；iVar2==1 时 updateRemoveAutoShutdownTimer 否则 stopRemoveAutoShutdownTimer。"
     },
     {
       "address": "0x4dd94",
@@ -14218,9 +14433,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::otaVerifyMessage",
       "relative_path": "functions/0x4dd94.c",
-      "sha256": "082e18c2c69fbfbb661e8e62023136cd344dab293ac3fe85ab3bbad596da3350",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "119d1b7ac527b2a2f9acfa566a2cd118cbb4116e052777aba316771f474d3fcb",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "neb::CJsonObject::Add(\"code\") 后 ToString；SocketClient::requestMsg(param_1,param_2,param_3&0xff,json,local_34,0x10000004,false)。"
     },
     {
       "address": "0x4de1c",
@@ -14229,9 +14445,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::slots_recvVerifyAckTimeout",
       "relative_path": "functions/0x4de1c.c",
-      "sha256": "81b3f7d10aeb57cf9bfec3c4be305d68ad45290de3fc32b1c60f32b1f00f6d64",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fadfd626a9317bb4592f199fb42bdb42cc230743aa1879f7bbf8b4158e773e47",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[0xb2]==0 分支取 this+0x144/+0x148/+0x14c/+0x150 与 this+0x154 字符串调用 otaVerifyMessage；else 分支调用 stopVerifyAckTimer(this) 与 Upgrade::upgradePack()。"
     },
     {
       "address": "0x4df8c",
@@ -14240,9 +14457,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::otaEndMessage",
       "relative_path": "functions/0x4df8c.c",
-      "sha256": "07eb98b2efd94b93e8ee82eace57c45dc480aeb6d4c1bfa83772711f148c91bf",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a66fbc8a2173cd9796933cb74a362b9a0a20383bcd83bca4471d3217142f6f54",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[0xb1]==0 时 iVar2=2，回包 requestMsg(...,-0x7ffffffd=0x80000003,false)；iVar2==1 分支 signalStartVerifyDownloadMd5File、md5_file(\"/media/flash/userdata/update.zip\") 与 this+0x78 的 md5 比较；不等发 signalFinishedVerifyDownloadMd5File(2) 并 otaVerifyMessage；相等则 unZIPPackage、Upgrade::verifyUpdateFile、checkOtaVerifyRequirements，signalFinishedVerifyPackBinFile(result)，otaVerifyMessage 后若 result==1 保存 param+0x144..+0x154 并 QTimer::start，否则 stopRemoveAutoShutdownTimer。"
     },
     {
       "address": "0x4e578",
@@ -14251,9 +14469,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::otaCancelOtaReqMessage",
       "relative_path": "functions/0x4e578.c",
-      "sha256": "58f9bc68a894d2a339b242d26333b85d47e28aea55538efb00d69caa9619ae95",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c69fecc088bc1c825eb401cb4ccef9c668c800bc7149dd6c1e83398675d059c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(undefined2*)(this+0xb0)=0、this[0xb2]=0、stopVerifyAckTimer、stopRemoveAutoShutdownTimer、signalCancelOtaReq(this)；requestMsg(...,-0x7ffffff9=0x80000007,false)。"
     },
     {
       "address": "0x4e69c",
@@ -14262,9 +14481,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::versionMessage",
       "relative_path": "functions/0x4e69c.c",
-      "sha256": "f5795224fd83041e8e0051da96ff704a4c428ebdacf563fc6f5629077878c4a0",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "dfbd22d2d748f40608545701da9b3acae22dfca6a9390237f7dd154d3eb72624",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_0004a700(env name)+FUN_0004a754(getenv) 取两项配置并拼接；property_get(\"persist.sys.vin\",&local_a8,\"exist\")；CJsonObject::Add(\"versionCode\")、Add(\"vin\")、Add(\"code\")；requestMsg(...,-0x7fffffef=0x80000011,false)。"
     },
     {
       "address": "0x4e974",
@@ -14273,9 +14493,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::logMessage",
       "relative_path": "functions/0x4e974.c",
-      "sha256": "44fb2133889959a2559537ecf1fbb87d7830ecd55558bb9ee61e7fa9d5937711",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75641aa205b611b79e74e1ab11ee9f4a9aa74828e6692a04e0bec9447fea4caf",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "logctrl::tarLog()；ifstream 打开 DAT_0017f264，is_open 失败打印 is_open log_file error；成功 seekg 到末尾 tellg 取长度；CJsonObject::Add(\"fileName\")、Add(\"fileSize\")；requestMsg(...,-0x7fffffcf=0x80000031,false)。"
     },
     {
       "address": "0x4eb04",
@@ -14284,9 +14505,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::wallpaperStartMessage",
       "relative_path": "functions/0x4eb04.c",
-      "sha256": "6ca48902e7f9d5c662bb527625660081bf9d16fadc268cc7573ea4044828af22",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "02c09ecfb50c273308b430edd5b7bbdaaeb283d7a0aa6f7d99bb2ac1ce80440b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "负载来自 param_3+10 的 JSON；Get(\"fileName\"/\"wallpaperNum\"/md5/\"fileSize\"/\"displayWallpaperSet\")；displayWallpaperSet 为空或 fileSize==0 打印 not process this req；stoi(displayWallpaperSet) 须为 1 或 2；保存到 this+0xc0/+0xd8/+0xf0/+0x108、this[0x128]=1、总长写 +0x120；stopWallPaperVerifyAckTimer；checkWallpaperSetRequirements==1 时 updateRemoveAutoShutdownTimer、startWallpaperByIndex、this[299]=1，否则 MCUCOMModule::sendCustomWallpaperUsedStatusResp；signalStartWallpaper(result) 与 requestMsg(...,0x80000043,false)。"
     },
     {
       "address": "0x4f204",
@@ -14295,9 +14517,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::wallpaperVerifyMessage",
       "relative_path": "functions/0x4f204.c",
-      "sha256": "d5abcdc7271ce17bd7635f64e0f32b3b83a60532c2f67856d41c012b3fa1401a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b39f21780e9a4cd6727d6d76a857e1f0a630a6d25985490140a63a5f899461e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "CJsonObject::Add(\"code\") 后 ToString；SocketClient::requestMsg(param_1,param_2,param_3&0xff,json,local_34,0x10000046,false)。"
     },
     {
       "address": "0x4f28c",
@@ -14306,9 +14529,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::slots_recvWallPaperVerifyAckTimeout",
       "relative_path": "functions/0x4f28c.c",
-      "sha256": "9945ddcc1fbc481e376589257d70ad93cff2fae00eb87b39490f720885b4baad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c2c0da34a1e9612f9e6f171eb755ef677dd9b2562c3775f8b9bafd08bffe55fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "条件 (this[0x12a]==0 && *(int*)(this+300)<0xb) 时 ++*(int*)(this+300) 并取 this+0x144..+0x154 调 wallpaperVerifyMessage；else stopWallPaperVerifyAckTimer(this) 且 *(int*)(this+300)=0。"
     },
     {
       "address": "0x4f418",
@@ -14317,9 +14541,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdSocketClient::wallpaperEndMessage",
       "relative_path": "functions/0x4f418.c",
-      "sha256": "a6320e8fb19989ea4f346f4fef1369210bc951259c324b735122376d1991a516",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6b87ae86c594ad1c7198a3ea319a23e113c7bceb4c3b6e0589427c315c0de8a8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[0x129]==0 时 iVar3=2 并打印 recvWallpaperFileFinishedFlag；requestMsg(...,-0x7fffffbb=0x80000045,false)；iVar3==1 时 getWallpaperPath 后 md5_file，与 this+0x108 比较，不等则 2，相等则 removeAllDir、unZIPWallPaperFile、signalUseWallpaper(*(this+0xf0))、removeZipFile 并置 1；wallpaperVerifyMessage(...) 后 stopRemoveAutoShutdownTimer、保存 0x144..0x154 并 QTimer::start；iVar3==2 时打印 wallpaper file md5 verify fail!!! 并 sendCustomWallpaperUsedStatusResp。"
     },
     {
       "address": "0x4f87c",
@@ -14328,9 +14553,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::CmdObserver::rectData",
       "relative_path": "functions/0x4f87c.c",
-      "sha256": "d5ba4d646d1cb5be6f3757c4900176fd4f20888be3d4c2e3e5619927911693f8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1114c24b5f8c7d2ad4c82c278c34232b6f9dc1ba1bdf1fcb9b5194492d81b669",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "先调 SocketClient::proHead 填充 10 字节头；类型 0x10000006→otaDownloadProgressMessage、0x10000044→内联写壁纸数据（this+0x130 fwrite、this+0x138 累计、this[0x129]=1 时 endWallpaperByIndex）、0x10000005→内联写 OTA 数据（this+0x40 fwrite、endOta）；第二字节非 0 时：0x10000011→versionMessage、switch 0x10000001/2/3/7→otaStart/otaPrepareTransfer/otaEnd/otaCancelOtaReq、0x80000004→otaVerifyMessageAck、0x10000043/45→wallpaperStart/EndMessage、0x80000046→wallpaperVerifyMessageAck。"
     },
     {
       "address": "0x4f9fc",
@@ -14373,8 +14599,16 @@
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0004fa4a）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r3, [r0, #0x10]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4fa4a，尾部为 ldr r3, [r0, #0x10]；adds r0, #0x10；ldr r3, [r3, #0xc]；bx r3；经对象虚表槽 +0xc间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x4fa4a，尾部为 ldr r3, [r0, #0x10]；adds r0, #0x10；ldr r3, [r3, #0xc]；bx r3；经对象虚表槽 +0xc间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4fa4a，尾部为 ldr r3, [r0, #0x10]；adds r0, #0x10；ldr r3, [r3, #0xc]；bx r3；经对象虚表槽 +0xc间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0004fa4a. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x4fa4c",
@@ -14393,13 +14627,20 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::LinkPhoneManager::disConnectPhone",
       "relative_path": "functions/0x4fa50.c",
-      "sha256": "21b403c88d26464681ecc3d6e6bfa689963627ea6f63b5cf2446093516f4242d",
-      "unconfirmed": true,
+      "sha256": "97b99c80db18c35ed18955f0a1f905fa507d9d588782e4da135d125dcce83644",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x0004fa58）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 ldr r0, [r0]。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x4fa58，尾部为 ldr r0, [r0]；cbz r0, #0x4fa5a；ldr r3, [r0]；ldr r3, [r3, #0x3c]；bx r3；经对象虚表槽 +0x3c间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x4fa58，尾部为 ldr r0, [r0]；cbz r0, #0x4fa5a；ldr r3, [r0]；ldr r3, [r3, #0x3c]；bx r3；经对象虚表槽 +0x3c间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "if (*(int**)this == 0) return; (**(code**)(**(int**)this + 0x3c))()。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x0004fa58. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x4fa5c",
@@ -14438,9 +14679,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::LinkPhoneManager::getConnectedClientIP[abi:cxx11]",
       "relative_path": "functions/0x4fae8.c",
-      "sha256": "28384170bfe046ec147754485a2785d8fddc05ea9f6706e42c61c1798c4bc506",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a50dcd7fc9b50d4d5272952196510ea1be33fbf196a3c35dca50d3250ae1e899",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "返回对象以 SSO 缓冲初始化并调用 _M_construct；若 *in_r1 != 0，则 std::string::string(asStack_28, (string*)(*in_r1+0x14)) 并 operator= 赋值。"
     },
     {
       "address": "0x4fb34",
@@ -14469,9 +14711,10 @@
       "mode": "Thumb",
       "qualified_name": "apis::socket_l::LinkPhoneManager::connectPhone",
       "relative_path": "functions/0x4fbe4.c",
-      "sha256": "80dc16da08a74997cf6e11b98db285036728946246a1c699e1199e2d090c4b51",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "55cb43e197ed0ca1ee2ca846512a508edba7e40d66dadc90927fa80adb36a23b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::__shared_count<CmdSocketClient,...>(&local_18, &local_18, auStack_1c, this+8, this+0xc)，shared_ptr::operator= 写入 this 后执行 (**(code**)(**(int**)this+0x38))()。"
     },
     {
       "address": "0x4fc20",
@@ -14480,9 +14723,10 @@
       "mode": "Thumb",
       "qualified_name": "Upgrade::CFCP_Frame_Checksum",
       "relative_path": "functions/0x4fc20.c",
-      "sha256": "06f356c884610ca6099149bb1170e7bddeeef01e3dedbbefb64c16a4d4acf910",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "63b36f876b159cf3bb38a1fd2348260557dffffe060450fe669188889501125d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1==0 返回 0；否则遍历 param_1..param_1+param_2 累加字节，返回 ~bVar1。"
     },
     {
       "address": "0x4fc3c",
@@ -14491,9 +14735,10 @@
       "mode": "Thumb",
       "qualified_name": "Upgrade::verifyUpdateFile",
       "relative_path": "functions/0x4fc3c.c",
-      "sha256": "df5d1cced56c324b92d93e47db1d9a717fde3b081dbe8cacda91362b308cb843",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7d20fd5a356f287590af2bef1dcaa040d6bd0b0d4bff81b68a378f1bbabbb86f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "GetInstance 失败打印 get SPPlatformControl null....；调用 (**(vtable+0x44))(inst, 0x25, \"/media/flash/userdata/GEMINI_PACK.BIN\")；iVar2==0 打印 verifyChecksum SUCCESS 并返回 0；iVar2==-9 打印 No checksum found；其它打印 verifyChecksum failed；末尾返回 0xffffffff。"
     },
     {
       "address": "0x4fe40",
@@ -14502,9 +14747,10 @@
       "mode": "Thumb",
       "qualified_name": "Upgrade::upgradeSystem",
       "relative_path": "functions/0x4fe40.c",
-      "sha256": "01ed775293f2aeebda3e851ccda26592d1d02105d8881559bf737ebee5465194",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c5f74918e826dbdc5013b5e6dd505837e74496c77faf0d4a67193a60649dd8d5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "日志 start upgrade system.......；SPPlatformControl::GetInstance 后调用 (**(vtable+0x84))(inst,&\"Vendor_Data_Write_String\",0,3) 并打印返回值、ReleaseInstance；access(\"/media/flash/userdata/GEMINI_PACK.BIN\",4)==0 时 memset 0x100000 缓冲、写帧头 0xfe/0x5a/0xaa/0xa5 与 memcpy 4 字节 10 02 72 02（字段 0x40101/1），CFCP_Frame_Checksum(buf,0xc) 求校验和；property_set(\"persist.sys.upgrade\",..)、property_set(\"persist.sys.TBOX_newVersion\",\"0\")、sleep(3)；循环 3 次 open64(\"/dev/cfmoto_cfcp\",2)、ioctl(fd,0x4544,buf)、close，成功即 return，失败打印 FAILED: upgradeSystem ioctl failed 并 sleep(1)；无升级包时打印 no system upgrade file,error!。"
     },
     {
       "address": "0x502e0",
@@ -14513,9 +14759,10 @@
       "mode": "Thumb",
       "qualified_name": "Upgrade::upgradePack",
       "relative_path": "functions/0x502e0.c",
-      "sha256": "e929d02c338d4b45cc0c81dc9336feaa8e596f913245e4b84ae896c990868718",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fb4d28157bd28f892a37632d18d37698af3ae032c99c275a459d204b96df998d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "函数体为 upgradeSystem(); return 0;。"
     },
     {
       "address": "0x502ea",
@@ -14523,9 +14770,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x502ea.c",
-      "sha256": "e8f82e310ffc689365cf8c67c13dccc4326cd0913b41fb89b0651e28eb2134b2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa3c52d68d745aecb5a24428f35cb8d04dc5d139ce2074d86f4abd3832ffbd0b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1=*(int*)(param_1+8)，从 param_1+*(int*)(param_1+0xc)*4+0x10 起逐个前移调用 QString::~QString，最后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x50316",
@@ -14544,9 +14792,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::fromStdString",
       "relative_path": "functions/0x50338.c",
-      "sha256": "2bda4f5ad50702269de75340cab05bf1c26291905ec12506edfcbefef6cb7f07",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ca54ed36684cafe7af52e9ff12c2dcc6ccdc297e821c37df2d023e207d9d7469",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "fromUtf8(this, *(char**)param_1, *(int*)(param_1+4))，返回 this。"
     },
     {
       "address": "0x50348",
@@ -14555,9 +14804,10 @@
       "mode": "Thumb",
       "qualified_name": "QDebug::operator<<",
       "relative_path": "functions/0x50348.c",
-      "sha256": "a8c01b640156363bce8fe77fe1777fc40a54241014984fb5ca71060a7860ae14",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ff38e74229c6ab690059f522841c78390e8aef9bfc979605d77ce71a1367200b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QTextStream::operator<<(stream,'\"')，再输出 param_1，再输出 '\"'，最后 maybeSpace(this)。"
     },
     {
       "address": "0x5036c",
@@ -14595,9 +14845,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x503c2.c",
-      "sha256": "47b3dd3718f80f3bfdc927a81e669457d1183eb9a8b1b660a449113a831fc3b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d629188e08599410ab5fa5ca7593aace9da808ac8a3be3e44c2ffb16c6527e02",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "while (param_2 != param_1) { --param_2; this=*param_2; if (this) { ~WifiApP2pInfo(this); operator_delete(this); } }。"
     },
     {
       "address": "0x503e4",
@@ -14605,9 +14856,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x503e4.c",
-      "sha256": "f6c47e008efba5592f2299c4825b9bfc52f2cf9412bd462531f80e7268a57419",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9275a75a29e6efe816b99f75720ead3eca138240702e379f69dc3ea3fc36643c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_000503c2(param_1+*(int*)(param_1+8)*4+0x10, param_1+*(int*)(param_1+0xc)*4+0x10) 后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x50406",
@@ -14645,9 +14897,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x5043e.c",
-      "sha256": "2a2db6b115487e22d4f2f74c8fa9152ba2489098cebca2e000c8d54e47171946",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c0a35bf79d0cf83c3cf984e07aa5bdebdecd1c0c427377b71cecefff28f5a346",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 --param_2，取 *param_2，非空则 WifiControl::WifiStaInfo::~WifiStaInfo 后 operator_delete。"
     },
     {
       "address": "0x50460",
@@ -14655,9 +14908,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x50460.c",
-      "sha256": "0ae8c5de9b113bdbd5f3cdb6f8ff388259de45197ce37a159b193ce8a216a6ee",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "cd5e41a572d70409b0f144f5c52ff8094b3b8202ba3c0dffd5428855d8256b05",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "FUN_0005043e(param_1+*(int*)(param_1+8)*4+0x10, param_1+*(int*)(param_1+0xc)*4+0x10) 后 QListData::dispose(param_1)。"
     },
     {
       "address": "0x50482",
@@ -14815,9 +15069,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::transStrToUtf8String",
       "relative_path": "functions/0x50a1c.c",
-      "sha256": "dfff7b25931a2ab53da4a0e50bd7866c2b9b4a850ce36f02ff121a005e3d08ed",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "affe27760b4c241182e1e7e772bc3d44323ff34b1c62b17427a6b80de66f6546",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::string::find(分隔符)；iVar3==0 时 substr 后 __stoa(strtol,... base 0x10) 取单字节 push_back，长度阈值 local_cc<5 时提前结束；其它段 substr 原样逐字节 push 后再解析十六进制字节；最后复制到缓冲并调用 QString::QString(e4, pcVar1)；输入为空返回 QArrayData::shared_null。"
     },
     {
       "address": "0x50c68",
@@ -14826,9 +15081,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::hexToUtf8String",
       "relative_path": "functions/0x50c68.c",
-      "sha256": "c22ecfeaa836c01b0f1280eae5dd9d3f1e042d127d97a923e9db9a00c0fdd432",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "024ab34c3675b26a5ad760bb77bbb20bd759247bf0ff895f7bc999635ee38f53",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环条件 uVar6 < *(uint*)(in_r2+4)，uVar6+=2；std::string::substr 后 strtol(local_30[0],0,0x10)，写 local_3d 并 vector<char>::push_back；结尾按长度构造字符串（>15 走 _M_create）并拷贝字节、置 '\u0000'。"
     },
     {
       "address": "0x50d0a",
@@ -14847,9 +15103,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::destroy",
       "relative_path": "functions/0x50d2e.c",
-      "sha256": "41a46b010d4ea62634ea56675183947ad8cf3f5348293ba6f5f9eca245f50fef",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "43cd7430c0e8f1632e5fff781ca57685299a0e9014799b14a60d31d098709ef0",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (*(this+0xc) != 0) { QMapNode<...>::destroySubTree(root); QMapDataBase::freeTree(this,root); } QMapDataBase::freeData(this)。"
     },
     {
       "address": "0x50d4e",
@@ -14878,9 +15135,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::destroy",
       "relative_path": "functions/0x50d88.c",
-      "sha256": "7c2c9458885d520ee9db3820349d21483ece3a1c3d21b0186048e0722690c15d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "08479545b7236c93b4added0a21050bf0ec724fc7182cc871ca9bc418254b223",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (*(this+0xc) != 0) { QMapNode<...WifiApP2pInfo>::destroySubTree(root); QMapDataBase::freeTree(this,root); } QMapDataBase::freeData(this)。"
     },
     {
       "address": "0x50da8",
@@ -15029,9 +15287,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<WifiControl::WifiStaInfo>::detach_helper_grow",
       "relative_path": "functions/0x50efe.c",
-      "sha256": "21a2fa1d977199050afbd65c5b26d17a7e6a144b767ed0fbc9dcbbcd7b19b3de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef2415b42708742e935cb3f1e7db006f4aa4f3a40d30d83e1c1cdf2134a80883",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "pNVar3 指向原数据首元素；QListData::detach_grow(this,&local_1c) 返回旧 RefCount；两次 node_copy 复制 [old_begin,pos) 与 [pos,end) 到新位置；QtPrivate::RefCount::deref 为 0 时调用 FUN_00050460；返回 *(this)+0x10+(local_1c+*(*(this)+8))*4。"
     },
     {
       "address": "0x50fc0",
@@ -15040,9 +15299,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<WifiControl::WifiStaInfo>::prepend",
       "relative_path": "functions/0x50fc0.c",
-      "sha256": "8753780fa4bda7ee72dc068decf8a026ca833757a3afe871f167dc222d074eda",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "13f859182336a965c48b10debdf73da6b21c8479f55ea19fc3e0703ad749e559",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "判断 **(uint**)this < 2；为真调 QListData::prepend()，否则 detach_helper_grow(this,0,1)，两条路径均将返回槽位传给 FUN_000504e4(槽,param_1)。"
     },
     {
       "address": "0x5101a",
@@ -15061,9 +15321,10 @@
       "mode": "Thumb",
       "qualified_name": "QString::toStdString[abi:cxx11]",
       "relative_path": "functions/0x51076.c",
-      "sha256": "a68ddc9209979726d172e56320a7225fb702233f677a1a39c0456cbff91774de",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8a94529c0d69117801eceface82892855a8fbe601ed839c750ed2ff7dbc9e067",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "::QString::toUtf8_helper(local_14)；返回对象置为 SSO 缓冲后 _M_construct<char const*>；最后 QByteArray::~QByteArray。"
     },
     {
       "address": "0x510b4",
@@ -15071,9 +15332,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x510b4.c",
-      "sha256": "2f1032990cabc82e6feb2e274bffa241d06ebbacee248177458190087c60e49d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c800e96bb5001b4f4c7ea15790dde49298c73eebb75000cd9f39df8e1479dd9f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*param_1=(int)(param_1+2)；param_2==0 时 pcVar2=(char*)0xffffffff，否则 param_2+strlen(param_2)；调用 string::_M_construct<char const*>(param_1,param_2,pcVar2,0,param_4)。"
     },
     {
       "address": "0x510e0",
@@ -15112,9 +15374,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::copy",
       "relative_path": "functions/0x5116e.c",
-      "sha256": "221add594e0e4bd2b3a73d2e117d29fda6ad5c46a226ab0db918116bac101605",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fab43918fe2c0ea0a4cec4b3f6adc51f8e55eca4b2a469b344d7f8dcb26898ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapData<...>::createNode(param_1, this+0xc, this+0x24, false)；按 *(uint*)this & 1 设置新节点颜色位；分别递归 copy(*(this+4)) 与 copy(*(this+8))，写 puVar1[1]/puVar1[2] 并把子节点父指针指回新节点。"
     },
     {
       "address": "0x511d6",
@@ -15123,9 +15386,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::detach",
       "relative_path": "functions/0x511d6.c",
-      "sha256": "ddb3d3f0d548814fa6be74f9ba3218a776bd130fc57f62eea5019d96071836a3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ddfeaf8a990bc1eda433c748d6bf6aff6ed80f80cee01ff1383e53c925395b5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "**(uint**)this < 2 直接返回；QMapDataBase::createData；root 非空时 QMapNode<...>::copy 并写新根；QtPrivate::RefCount::deref 为 0 时调用 QMapData<...>::destroy；最后 recalcMostLeftNode。"
     },
     {
       "address": "0x51220",
@@ -15154,9 +15418,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::staReset",
       "relative_path": "functions/0x51300.c",
-      "sha256": "c24f22743e54a435d4e50fc619556dc99f48ae45e564ec66c11984103c727a30",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "35baa045193fd5c2b2e6e0318a0b6e2e1024da3ae8e7c8c12c4c54aeca4ca944",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "this[0x5c]=0；QMapData<...>::findNode(*(this+0x54),param_1) 非 0 时通过 QMap::operator[] 取到值槽，把 *puVar2 改为 &QListData::shared_null 并 QList<WifiStaInfo>::~QList 释放旧内容。"
     },
     {
       "address": "0x51340",
@@ -15205,9 +15470,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::copy",
       "relative_path": "functions/0x514e6.c",
-      "sha256": "f72fb7630125389d4a17e804b09da70fbcf24011bce4794c405f8e0d9bd1121e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8efd007b463cfbc36e00903df5c6b18fcd86161d3d0e5227cef9c4bba62c05b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapData<...WifiApP2pInfo>::createNode(param_1, this+0xc, this+0x24, false)；按 *(uint*)this & 1 设置颜色位；递归 copy(*(this+4)) 与 copy(*(this+8)) 并回填 puVar1[1]/puVar1[2] 及子节点父指针。"
     },
     {
       "address": "0x5154e",
@@ -15216,9 +15482,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<std::__cxx11::string,QList<WifiControl::WifiApP2pInfo>>::detach",
       "relative_path": "functions/0x5154e.c",
-      "sha256": "18d5e5f63914b328bba8b388a9fb9cce22d37480c2db40b4578bfb32550ea38b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "896a100a08addd757a433f9a853662643cefe72cdc725b5f388b0e65eea4c4f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "**(uint**)this < 2 返回；createData 后对 root 调用 QMapNode<...WifiApP2pInfo>::copy 并写回；deref 为 0 时调用 QMapData<...WifiApP2pInfo>::destroy；最后 recalcMostLeftNode。"
     },
     {
       "address": "0x51598",
@@ -15247,9 +15514,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<WifiControl::WifiApP2pInfo>::detach_helper",
       "relative_path": "functions/0x51678.c",
-      "sha256": "f36e50cbcc63a4b14e6f1edebaa4339477bd28fc7af480cfa8d5ee604b4f2bba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe8cdf156c8032e225f49afd3841b74e3837ca65c046a83cce546cb832ca97fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "保存旧数据与 begin；QListData::detach(param_1)；node_copy(this, 新begin, 新end, 旧begin)；deref 为 0 时 FUN_000503e4。"
     },
     {
       "address": "0x516d4",
@@ -15268,9 +15536,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<WifiControl::WifiApP2pInfo>::detach_helper_grow",
       "relative_path": "functions/0x516f6.c",
-      "sha256": "55f214e2cf833ce4ce3af35d6f3486c3a9fae219f850b612fe0431c69234dbf6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "22d9c9bf7e3a43a98ea243144cf7cfbc1e6040a1b7c9be3bc8d0de0ca3a84fcc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QListData::detach_grow(this,&local_1c)；node_copy 复制 [old_begin,pos) 与 [pos,end)；RefCount::deref 为 0 时 FUN_000503e4；返回 *(this)+0x10+(local_1c+*(*(this)+8))*4。"
     },
     {
       "address": "0x517b8",
@@ -15289,9 +15558,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<WifiControl::WifiStaInfo>::detach_helper",
       "relative_path": "functions/0x51820.c",
-      "sha256": "b7962068e0c2bd24aceb0dcbf8f04a961367e609510fb485d6e1886893b824ac",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "30d601f04709a70956b6fb37bc8aed7358610a23e26b66bb0d3b9e4206d4be13",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "保存旧数据与 begin；QListData::detach(param_1)；node_copy(this, 新begin, 新end, 旧begin)；deref 为 0 时 FUN_00050460。"
     },
     {
       "address": "0x5187c",
@@ -15300,9 +15570,10 @@
       "mode": "Thumb",
       "qualified_name": "QList<WifiControl::WifiStaInfo>::detach",
       "relative_path": "functions/0x5187c.c",
-      "sha256": "ba3b2b7c1532f2e30972becef7745cb27b40994ce40bbe0c4b2a2815b6f87c67",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "92326fbf9078e1340a426755f8516c52ccdd31b0bb1a1f4185b65e6dcccf1b67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (**(uint**)this < 2) return; detach_helper((int)this)。"
     },
     {
       "address": "0x5188c",
@@ -15401,9 +15672,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::up",
       "relative_path": "functions/0x5268c.c",
-      "sha256": "b60cdb6c2c4fb56d2c36e402513b75c526820489bf15ce0d8d799245ea2de7c6",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a01673ab566eaa2ab3e4ef8cae1082dcd2f7b66cb0e5445ef0e86b87a437b1dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug + QDebug 输出 \"up ifName:\" 与 param_1 的 string 首指针；未调用任何底层接口。"
     },
     {
       "address": "0x52710",
@@ -15422,9 +15694,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::down",
       "relative_path": "functions/0x52718.c",
-      "sha256": "b114eb26a428c2cdcb278cc743dfc4eb4aaf3ab24f7b431fcc990a65991e99c8",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "10621014f4347f208b73d697dce9bad27a853c30e8c6defdfc298215ca5fc189",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMessageLogger::debug + QDebug 输出 \"down ifName:\" 与 param_1 的 string 首指针；未调用任何底层接口。"
     },
     {
       "address": "0x5279c",
@@ -15523,9 +15796,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::disable",
       "relative_path": "functions/0x52fdc.c",
-      "sha256": "dab6223285681d13e910263934169250e3c53ac4dc934fc07e1f5d46f2bb51bc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b582fbc0f8f01064ee222ce601e1a102b5d70b2934b257a6cfdd58bfce2d2890",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "AutoPrint(\"[wificontrolP]\",\"disable\")；this+0x34 字符串清空、this+0x4c=0；switch(getWifiState)：状态1调 *(this+0x30) 虚表+0x1c，状态2调 *(this+0x30)+8 对象虚表+0x38|+0x28，状态3调同对象 +0x30|+0x28，状态4调 *(this+0x30)+4 虚表+0xc；成功分支 acquireWifiNotify 后 setWifiState(ifname,0) 并返回 0，失败返回错误码，未知状态返回 0xffffffff。"
     },
     {
       "address": "0x53288",
@@ -15544,9 +15818,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::attach",
       "relative_path": "functions/0x5385c.c",
-      "sha256": "0b4acfe8ce5e4f1d9668028ae147c58b03093256c25ead8a3a449b058cc49b5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49ae9dda46dc8c82ca7d52e921275a8fc780ef9581e02292ec41a0d5ba8440b4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "std::operator==((string*)(this+0x34),param_1)!=0 时 WifiControl::setWifiState(pWVar3,param_1,0)，检查 *(int*)(*(this+0x50)+4)!=0 后调用 enableWifiState(this,param_1,*(undefined4*)(this+0x4c))。"
     },
     {
       "address": "0x53938",
@@ -15565,9 +15840,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::detach",
       "relative_path": "functions/0x53940.c",
-      "sha256": "4d5966fdbe265f4dc10f5a9db16feb1dfc8119a16e893d5d3a41e35893ddcb2a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fe9a2002476cb1d4d866fd414d8d69ae65ea5a59d35b595722013cfcec61cedd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getWifiState(*(this+0x1c),param_1) 得 iVar1；debug 输出 detach ifName/mac/type；enableWifiState(this,param_1,0xffffffff)；string::_M_assign 写 this+0x34；*(int*)(this+0x4c)=iVar1。"
     },
     {
       "address": "0x53a14",
@@ -15586,9 +15862,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::enable",
       "relative_path": "functions/0x53a1c.c",
-      "sha256": "5e5b24c0543b617b2ce068444d30bb962c7578bbaf7d76f173d7ea81d629c793",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "fa377e8d9be6d7f1edef1a1f1927f9d18dc274ebd517a534b281fcff5023860f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getWifiState(this_00,param_1)==param_3 打印 enable already in mode；否则调 *(this+0x24) 虚表 +0x24 取设备数、+0x28(i,&name) 逐项比对 std::string==param_1；命中且 *(int*)(*(this+0x50)+4)!=0 调 enableWifiState(this,param_1,param_3)，否则日志 enable net:mAccessoryName is empty,pending to enable: 并 string::_M_assign 写 this+0x34、*(int*)(this+0x4c)=param_3；未命中则打印 enable net:wifi first,pending to enable: 并保存参数，再调 *(this+0x24) 虚表 +0x14 与 +0x1c(\"wifi\")。返回 0。"
     },
     {
       "address": "0x53da4",
@@ -15617,9 +15894,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::channelTurnFrequency",
       "relative_path": "functions/0x54064.c",
-      "sha256": "2d2619e0d5ca91bf871a3cff7fcf9e9c26356107548d45a993ec07b14bb73d6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1533bb299de2f00652617aa4be306655c897791da44c88e27bbf7713ecd0b8c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1-1U < 0xd) iVar2=param_1*5+0x96c(2412)；else if (param_1-0x24U < 0xa1) iVar2=(param_1-0x24U)*5+0x143c(5180)；else 打印 bad channel:，返回 0x143c。先 debug 输出 channelTurnFrequency: channel。"
     },
     {
       "address": "0x54178",
@@ -15678,9 +15956,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::upatedStationNetwork",
       "relative_path": "functions/0x5461c.c",
-      "sha256": "f688c23f5c4d4d8257c85521c7841bafe212267224581e090c1b3f74970e1c8b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8971928b7b6be967ca7336bba02f5ff3006198260d02f00c7b28718c3f13e36e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "clearPasswordStationMap(this,param_1)；snprintf \"/media/flash/nvm/wpa_supplicant_%s.conf\"，fopen64 后 getline（缓冲 malloc 0x400）；捕获 network={ 置 bVar11 并清空字段，ssid= 取引号内或 hex 经 hexToUtf8String 解码，psk= 取最后引号前内容，key_mgmt=、frequency= 存字符串；遇 '}' 用 findStationMap 查找，未找到则 QMap::operator[](this+0x54,ifname) 后 QList::prepend，已找到则先 removeAt 再 prepend 新 WifiStaInfo；结尾 findNode 存在时取列表并调用 WifiControl::staUpateNetworks(pWVar10,param_1,...)；malloc 失败打印 malloc fail 并 fclose。"
     },
     {
       "address": "0x54b90",
@@ -15689,9 +15968,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::staScan",
       "relative_path": "functions/0x54b90.c",
-      "sha256": "e3d8c96509cf3d835f2c2e02104ba1c157d38bf1d25e40f31bc0884a29ace63d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "87ea002757d4b889f132b2032c97628a36afa313b82818bcd4833baaa9d3f8fa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getWifiState(this_00,param_1) 得 iVar1；iVar1==4 时调用 (**(code**)(*(int*)(*(int*)(this+0x30)+4)+0x10))((int*)(*(int*)(this+0x30)+4),param_1)，否则返回 0xffffffff；AutoPrint(\"[wificontrolP]\",\"staScan\")。"
     },
     {
       "address": "0x54c68",
@@ -15700,9 +15980,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::staConnect",
       "relative_path": "functions/0x54c68.c",
-      "sha256": "f68258e7e26691aeca6bdfd20381dbb2bde4ed4414c05c36920c6028b55b7e5e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ba94287032a2f0f0d175be636d04ff142625687ea98eb1be071d0203cc9a2ba6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1==4 分支 switch(param_5)：0→\"open\"、1→\"wpa-psk\"、2→\"wpa2-psk\"、3→\"wpa3\"、default→\"wpa2-psk\"；赋值给 std::string 后调用 (**(code**)(*(int*)(*(int*)(this+0x30)+4)+0x14))(...,param_1,param_2,param_3,加密字符串)；否则返回 0xffffffff。"
     },
     {
       "address": "0x54dac",
@@ -15711,9 +15992,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::staDisconnect",
       "relative_path": "functions/0x54dac.c",
-      "sha256": "56279a387cd051aa86d3022b1f393e70e9b839cc8a6af451825df3f8fa5dc78b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3aa78442c18f31b558e0de9ed441a76d4758141a5cc90630ff3a8f4509a0191f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "getWifiState==4 时 (**(code**)(*(int*)(*(int*)(this+0x30)+4)+0x18))((int*)(*(int*)(this+0x30)+4),param_1)，否则 uVar3=0xffffffff；AutoPrint 名称 staDisconnect。"
     },
     {
       "address": "0x54e84",
@@ -15722,9 +16004,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::staIgnoreNetwork",
       "relative_path": "functions/0x54e84.c",
-      "sha256": "abc74b75ff74e697d63d5ebeb14207b4e8aea6e6bde0f4492b4d8bfad8ed9253",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f86b2d59324d757d99b8b304a8d275eed657a57dbe15942e09d44669c852f830",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "iVar1==4 时 (**(code**)(*(int*)(*(int*)(this+0x30)+4)+0x1c))((int*)(*(int*)(this+0x30)+4),param_1,param_2)，否则返回 0xffffffff。"
     },
     {
       "address": "0x54f60",
@@ -15733,9 +16016,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControlPrivate::scanStationNetwork",
       "relative_path": "functions/0x54f60.c",
-      "sha256": "7ffe5c8ca3545430516d7dd5b0a58a1ad60d8bdad1bfb89d2ea87a6e96e20c70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "73631c280d3724e27cdc0d6ce4c81b539e53e483b07e13be09dc15d3581ea2dd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QFile 打开路径 0x11 模式，QMapData::findNode 定位 ifname 后若列表首元素存在且标志位 local_70 非 0 则 prepend；QTextStream::readLine 循环，跳过 startsWith(\"bssid\") 或长度<0x11 的行；按 \"\\t\" split 后取字段 4，处理逗号截断与 \"\\\\x\" 前缀走 toStdString+transStrToUtf8String 解码；字段2 QString::toInt 为频率、字段3 用 QRegExp(\"\\\\[|\\\\]\") 分割得信号列表；findStationMap 未命中则 append WifiStaInfo(bssid,ssid,频率,信号列表,level)，命中且信号更强时更新字段（+4 强度、+8/+0xc bssid/ssid、+0x10 信号列表）；结束打印 mMap scan update 并调用 WifiControl::staUpateNetworks。"
     },
     {
       "address": "0x554d8",
@@ -15868,8 +16152,16 @@
       "control_flow_warning": true,
       "status": "written",
       "flow_review": "跳转目标未完全恢复（0x00056652）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 push {r4, r5}。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x56652，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, [r2, r4]；pop {r4, r5}；it mi；ldrmi r3, [r2, r3]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x56652，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, [r2, r4]；pop {r4, r5}；it mi；ldrmi r3, [r2, r3]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x56652，Qt 槽分发器 impl 尾部为 it mi；ldrmi r2, [r2, r4]；pop {r4, r5}；it mi；ldrmi r3, [r2, r3]；bx r3；从槽对象保存的成员函数指针/虚表槽间接尾跳，目标由连接时保存的成员函数指针决定，按条件分支记录。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x00056652. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x5667e",
@@ -15944,9 +16236,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControl::change_wifi_info_connect_state",
       "relative_path": "functions/0x566c2.c",
-      "sha256": "01c1284745a9a4224ed27d5e98238050232d248bd24bff4ffb1dea4a4062c5b7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6f482ad6ac3ba96147b6f1628c067c069b9ead21312f633800845575a288cbd5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 pWVar1=this+0x60，do 内判断 *(int*)(*(int*)(this+0x18)+4)!=0 && this[0x30]!=0 则 this[0x30]=0；每轮 this+=0x20，直到 this==this_initial+0x60。"
     },
     {
       "address": "0x566e0",
@@ -15955,9 +16248,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControl::change_wifi_info_connect_state_byname",
       "relative_path": "functions/0x566e0.c",
-      "sha256": "3eb46117c1fa286131bd89385f335415d38c02799728fe212d9ab77dafc34da5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9cac3e90dfd46b7216365cdbea69437e96aa5374423c69d37e0366af0f32fba3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "pWVar2 从 this+0x30 起每次 +0x20 至 this+0x90；条件 *(int*)(*(int*)(pWVar2-0x18)+4)!=0 且 QString operator==(param_2, pWVar2-0x18) 非 0 且 *pWVar2!=0 时置 *pWVar2=0。"
     },
     {
       "address": "0x56710",
@@ -15965,9 +16259,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x56710.c",
-      "sha256": "4748aa2692b5536bcf292fcc9e0dea8cb0807030910f380138ea04a7abc5ff39",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3583c3e00829aee08d694157fe2a314a1ef2b478ff9537469e2dc08944916526",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "循环 pDVar2 从 end-4 递减到 begin：this=*(WifiStaInfo**)pDVar2，非空时调用 WifiControl::WifiStaInfo::~WifiStaInfo 与 operator_delete(this)；末尾 QListData::dispose(param_1)。"
     },
     {
       "address": "0x56748",
@@ -15986,13 +16281,20 @@
       "mode": "Thumb",
       "qualified_name": "QScopedPointerDeleter<WifiControlPrivate>::cleanup",
       "relative_path": "functions/0x567a4.c",
-      "sha256": "fc86b25a75f472e32ad7bd116cb91866306de3050b1d4982595cc71107b28ec9",
-      "unconfirmed": true,
+      "sha256": "57607c0a7a9e164c8fbe69defa05dbb22983f709465fd01665d717915e7374fe",
       "status": "written",
       "control_flow_warning": true,
       "flow_review": "跳转目标未完全恢复（0x000567aa）",
-      "flow_status": "unresolved",
-      "flow_evidence": ".text Thumb，入口 cbz r0, #0x567ac。核对间接跳转目标及返回寄存器"
+      "flow_status": "conditional",
+      "flow_evidence": "原始 ELF Thumb 线性反汇编可达警告点 0x567aa，尾部为 cbz r0, #0x567ac；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象虚表槽 +0x10间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reason": "原始 ELF Thumb 线性反汇编可达警告点 0x567aa，尾部为 cbz r0, #0x567ac；ldr r3, [r0]；ldr r3, [r3, #0x10]；bx r3；经对象虚表槽 +0x10间接尾跳，目标由运行时动态类型或保存的函数指针决定，按条件分支记录。",
+      "reviewed": true,
+      "analysis_evidence": "if (param_1==0) return；否则 (**(code**)(*(int*)param_1+0x10))() 间接调用；Ghidra 提示此处有未能恢复的跳转表。",
+      "source": "independent",
+      "original_warnings": [
+        "/* WARNING: Could not recover jumptable at 0x000567aa. Too many branches */",
+        "/* WARNING: Treating indirect jump as call */"
+      ]
     },
     {
       "address": "0x567ae",
@@ -16041,9 +16343,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapData<std::__cxx11::string,WifiControl::WifiType>::destroy",
       "relative_path": "functions/0x56828.c",
-      "sha256": "6693f4a365510eb84f311e664271f07fe8221aebbd08ab58267aa9fea5a255f2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b1f7d572db86e16b7880b1dadf3b5965601fb21dfbe32fd1ec5153406fdded1c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "*(this+0xc)!=0 时调用 QMapNode<string,WifiType>::destroySubTree(root) 与 QMapDataBase::freeTree((QMapNodeBase*)this,root)；末尾 QMapDataBase::freeData(this)。"
     },
     {
       "address": "0x56848",
@@ -16151,9 +16454,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControl::slots_refresh_scan",
       "relative_path": "functions/0x56d98.c",
-      "sha256": "c864eba1b072051217c2ce62b9199358451801bf9c5406373947994954fdb1d2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a245580aee9d15c9e1d2ebeccdc651162d492ee73f27e1390fc29779317515ca",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "WifiControl::slots_refresh_scan：iVar1=*(this+8)，pcVar2=*(code**)(*(int*)(iVar1+4)+0x10)；FUN_0005690c 构造 \"wlan0\" 字符串后 (*pcVar2)(iVar1+4,&str)；string::_M_dispose；*(int*)(this+0xc)!=0 时 QTimer::stop。"
     },
     {
       "address": "0x56dd8",
@@ -16162,9 +16466,10 @@
       "mode": "Thumb",
       "qualified_name": "QMapNode<std::__cxx11::string,WifiControl::WifiType>::copy",
       "relative_path": "functions/0x56dd8.c",
-      "sha256": "afef516aa9dac37d9bc0dd3a768c19c306bacf6b98ab31f990b17ae553e34170",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9292d3765473a3659fe93a3989b2fcb7398bfcfd3e94c05639c6765d0347db94",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapData<string,WifiType>::createNode(param_1,this+0xc,this+0x24,false)；按 *(uint*)this & 1 设置 puVar1 颜色位；左右子节点分别递归 copy 后写回 puVar1[1]/puVar1[2] 并把子节点父指针指向新节点。"
     },
     {
       "address": "0x56e40",
@@ -16203,9 +16508,10 @@
       "mode": "Thumb",
       "qualified_name": "QMap<std::__cxx11::string,QList<WifiControl::WifiStaInfo>>::detach_helper",
       "relative_path": "functions/0x56f4c.c",
-      "sha256": "f0f85191024e61c4b48694379396cba3e9d975e2f46949eabdc7ecaee6cffa2b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "01c472a333a03b1e1527ce7717a937ccf5a51b877e7f059c9fd20554c10f8a0c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QMapDataBase::createData 得 pQVar1；root 非空时调 QMapNode<...WifiStaInfo>::copy 并写入 pQVar1+0xc、根节点父指针置 pQVar1+8；QtPrivate::RefCount::deref 为 0 时对旧根调用 destroySubTree、freeTree、freeData；*(QMapData**)this=pQVar1 后 QMapDataBase::recalcMostLeftNode。"
     },
     {
       "address": "0x56fa0",
@@ -16314,9 +16620,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControl::getWifiMacAddr",
       "relative_path": "functions/0x574ac.c",
-      "sha256": "2522397e85272c4188a223bc3bb56ac1e2f51892e1b95ee182eb61de99dcd34f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f8954bd0bed5bdd5abda208d38aa5ed093f26adb9c0822c2e8f3b552b4fc36ef",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "QString::sprintf((char*)(this+0x78),\"%s\",*param_1) 写缓存；随后 sigGetWifiMacAddr(this,param_1,param_3)（MOC 信号转发）；日志前缀 [wificontrol] getWifiMacAddr macAddr:。"
     },
     {
       "address": "0x57554",
@@ -16405,9 +16712,10 @@
       "mode": "Thumb",
       "qualified_name": "WifiControl::get_save_wifi_info_from_sys",
       "relative_path": "functions/0x58020.c",
-      "sha256": "eb2a00eeaa971717d921fd0e51dade7bf8ca516f96f428da40d4ab6fbf927a7d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a827b0cbf374e34280cdbce1f0382fb84c82b142b3f1827f8cef296a50f2e7f3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_1<3 时 sprintf(local_8c,\"%s%d\",\"persist.sys.wifi\",param_1) 后 property_get(local_8c,local_f0,默认值)；strcmp(local_f0,\"exit\")==0 提前结束；strchr('/') 找到后把 '/' 前内容 fromUtf8 赋值给 this+param_1*0x20+0x18，'/' 后内容 memcpy 到 local_124 并打印 pskstr；随后 QString::operator= 写 SSID、fromLatin1_helper(local_124,strlen) 写偏移 (param_1*0x20+0x2c) 的 PSK 字段并 debug 输出 mSsid/psk；索引>=3 打印 index error。"
     },
     {
       "address": "0x58594",
@@ -17212,9 +17520,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x5a5b0.c",
-      "sha256": "fa49f50bae9c3cfd7eefeded14cced3bc9b9f65ecba4efce4d8399c20b3b7ace",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "584abe01ea31f1402cb9e0e417c9925ea9646e77ea2710631c3bd72f09dbb738",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "param_2!=0 时仅处理 10：比较 *puVar3 是否等于 CfcpControl::sendIntVehiclePropValue/sendIntVectorVehiclePropValue/sendBytesVehiclePropValue/sendStringVehiclePropValue 且 puVar3[1]==0，分别写 *puVar2=0/1/2/3；param_2==0 时 switch(param_3)：0 调 sendIntVehiclePropValue，1 用 operator_new(uVar4)+memmove 构造 vector<int> 后调 sendIntVectorVehiclePropValue，2 同样拷字节后调 sendBytesVehiclePropValue，3 用 std::string 拷贝后调 sendStringVehiclePropValue；new 失败走 std::__throw_bad_alloc，临时缓冲用 operator_delete 释放。"
     },
     {
       "address": "0x5a778",

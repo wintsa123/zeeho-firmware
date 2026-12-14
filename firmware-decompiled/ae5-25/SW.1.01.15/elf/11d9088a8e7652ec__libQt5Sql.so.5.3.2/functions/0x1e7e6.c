@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlResult::executedQuery 的调用。
+// 功能：实现 executedQuery：查询、读取或获取所需数据；调用 QSqlQuery::executedQuery、QSqlResult::executedQuery，返回处理结果。
 // 名称：executedQuery
 // 地址：0x1e7e6
 // 组件：libQt5Sql.so.5.3.2

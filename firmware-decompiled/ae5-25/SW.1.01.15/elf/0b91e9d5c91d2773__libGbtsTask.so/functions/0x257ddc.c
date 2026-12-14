@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sdp_uint16_r、attrib_capture 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 sdp_uint16_r、attrib_capture、writePtrValue、FUN_00257a64、FUN_002579e0，操作全局量 LAB_00257ebe，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00257ddc
 // 地址：0x257ddc
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip、HintPreloadData 的调用。
+// 功能：为ping socket分配端口：在ping哈希中检测冲突，支持指定端口或自动选取，成功更新bind bucket并增加proto inuse计数。
 // 名称：ping_get_port
 // 地址：0xc0681c94
 // 组件：Linux

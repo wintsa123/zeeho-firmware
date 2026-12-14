@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、__android_log_print 的调用。
+// 功能：实现 profile_set_driver_path：设置、写入或发送数据；调用 strcpy、ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail，使用字符串 "%s set path:%s"，并访问全局量 DAT_00485c38，根据条件分支处理。
 // 名称：profile_set_driver_path
 // 地址：0x2b7e9c
 // 组件：libGbtsTask.so

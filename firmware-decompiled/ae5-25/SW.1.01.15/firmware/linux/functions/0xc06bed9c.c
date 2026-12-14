@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_random_bytes、siphash_4u64 的调用。
+// 功能：生成IPv6分片ID：get_random_bytes与siphash_4u64混合地址密钥，经ip_idents_reserve分配并写回ID。
 // 名称：__ipv6_select_ident
 // 地址：0xc06bed9c
 // 组件：Linux

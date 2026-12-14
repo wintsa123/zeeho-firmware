@@ -1,4 +1,4 @@
-// 功能：功能未能确认；I²C 总线的读取路径（i2c_smbus_read_block_data），调用 i2c_smbus_xfer。
+// 功能：读取 SMBus 块数据（BLOCK_DATA）：从 command 读取块内容，经 mmiocpy 拷回 values 并返回字节数。
 // 名称：i2c_smbus_read_block_data
 // 地址：0xc05ec904
 // 组件：Linux

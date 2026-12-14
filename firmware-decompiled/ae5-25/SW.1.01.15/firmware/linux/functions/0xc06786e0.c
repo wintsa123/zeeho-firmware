@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 confirm_addr_indev 的调用。
+// 功能：确认地址是否配置在本机：指定设备时直接调用 confirm_addr_indev，否则遍历网络命名空间全部设备查找匹配的 in_dev 并逐个确认。
 // 名称：inet_confirm_addr
 // 地址：0xc06786e0
 // 组件：Linux

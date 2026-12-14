@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathFreeContext、xmlDictFree 的调用。
+// 功能：实现 xmlSchematronFreeValidCtxt：清理、释放相关资源或注销对象；调用 xmlXPathFreeContext、xmlDictFree，根据条件分支处理，读写参数对象字段。
 // 名称：xmlSchematronFreeValidCtxt
 // 地址：0xa5f5a
 // 组件：libxml2.so.2.7.8

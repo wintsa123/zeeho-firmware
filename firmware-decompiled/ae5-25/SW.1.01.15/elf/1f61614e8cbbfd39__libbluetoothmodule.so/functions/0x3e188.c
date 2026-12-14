@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：保持当前通话。
 // 名称：BTPhoneIMPL_holdCall
 // 地址：0x3e188
 // 组件：libbluetoothmodule.so

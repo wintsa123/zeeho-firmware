@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 std::__uninitialized_copy::__uninit_copy。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00220278、FUN_0022029a，返回处理结果。
 // 名称：FUN_00220190
 // 地址：0x220190
 // 组件：libalibabacloud-oss-cpp-sdk.so

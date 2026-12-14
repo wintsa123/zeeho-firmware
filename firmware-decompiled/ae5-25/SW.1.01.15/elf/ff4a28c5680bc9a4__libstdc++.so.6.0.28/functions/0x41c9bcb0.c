@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_VRS_Set、abort 的调用。
+// 功能：实现 __gxx_personality_v0：中止执行流程或报告断言失败；调用 _Unwind_VRS_Set、abort、_Unwind_GetLanguageSpecificData、FUN_41c9bc24、FUN_41c9bbdc，操作全局量 LAB_41c9be4c、LAB_41c9bd0a，按多分支选择处理路径，包含循环遍历。
 // 名称：__gxx_personality_v0
 // 地址：0x41c9bcb0
 // 组件：libstdc++.so.6.0.28

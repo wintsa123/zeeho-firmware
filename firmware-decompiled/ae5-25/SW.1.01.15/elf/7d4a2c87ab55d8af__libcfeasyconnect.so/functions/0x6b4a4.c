@@ -1,4 +1,4 @@
-// 功能：功能未能确认；仪表主控件 app_keyUpLong 中可见停止定时器。
+// 功能：上键长按超时槽：停止定时器，未被点击拦截时置标志并转入 button_long_click_up。
 // 名称：app_keyUpLong
 // 地址：0x6b4a4
 // 组件：libcfeasyconnect.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、init_timer_key 的调用。
+// 功能：初始化 static key 延迟限速结构：记录延迟值、初始化 timer 与 delayed_work，使其能在超时后执行延迟更新。
 // 名称：jump_label_rate_limit
 // 地址：0xc0460144
 // 组件：Linux

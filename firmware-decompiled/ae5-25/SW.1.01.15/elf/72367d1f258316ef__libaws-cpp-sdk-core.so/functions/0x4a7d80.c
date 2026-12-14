@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：在连接标志字节 +1 上置位 0x04，标记对端预期使用 early data
 // 名称：FUN_004a7d80
 // 地址：0x4a7d80
 // 组件：libaws-cpp-sdk-core.so

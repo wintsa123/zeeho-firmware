@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、dev_proc_init 的调用。
+// 功能：初始化网络设备核心：注册 proc 节点、kobject 类、pernet 子系统、网络设备通知与 NET_RX/NET_TX 软中断，并初始化 dst 子系统，分配失败返回 -ENOMEM。
 // 名称：net_dev_init
 // 地址：0xc07edf8e
 // 组件：Linux

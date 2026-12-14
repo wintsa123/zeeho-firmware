@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_channel_shutdown 的调用。
+// 功能：socket 可读回调：触发读取并在带错时关闭通道
 // 名称：FUN_0046c184
 // 地址：0x46c184
 // 组件：libaws-cpp-sdk-core.so

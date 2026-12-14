@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：把 QSharedPointer<spappframework::Module> 动态转型为 QSharedPointer<IpcModulePlugin>，进行动态类型校验并维护 Qt 引用计数。
 // 名称：qSharedPointerDynamicCast<IpcModulePlugin,spappframework::Module>
 // 地址：0x311bc
 // 组件：libvehiclesignalmodule.so

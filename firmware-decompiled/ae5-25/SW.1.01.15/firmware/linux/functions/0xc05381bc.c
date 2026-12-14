@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sg_miter_stop、sg_miter_get_next_page 的调用。
+// 功能：miter 迭代器取下一个段：结束当前页后请求下一页并设置地址/长度
 // 名称：sg_miter_next
 // 地址：0xc05381bc
 // 组件：Linux

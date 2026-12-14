@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0x40。
+// 功能：实现 cfg80211_rtw_mgmt_frame_register：初始化、分配或创建对象并建立所需关联；根据条件分支处理，读写参数对象字段，使用常量 0x480、0x47ac、0xffffffef。
 // 名称：cfg80211_rtw_mgmt_frame_register
 // 地址：0x7ac4c
 // 组件：8821cs.ko

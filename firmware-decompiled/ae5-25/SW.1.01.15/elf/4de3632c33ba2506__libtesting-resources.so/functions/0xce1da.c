@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _S_cget 的调用。
+// 功能：读取 unordered_set<string> 的 equal_to<string> 比较器（通过 EBO 基类 const 取值）。
 // 名称：_M_eq
 // 地址：0xce1da
 // 组件：libtesting-resources.so

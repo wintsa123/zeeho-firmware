@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的注册路径（usb_register_driver），调用 usb_disabled、driver_register、driver_create_file。
+// 功能：注册 usb_driver：初始化 driver 结构、设置 probe/disconnect 回调、注册到 USB 总线，并为带 new_id 文件的驱动创建动态 ID sysfs 属性。
 // 名称：usb_register_driver
 // 地址：0xc05c3c0c
 // 组件：Linux

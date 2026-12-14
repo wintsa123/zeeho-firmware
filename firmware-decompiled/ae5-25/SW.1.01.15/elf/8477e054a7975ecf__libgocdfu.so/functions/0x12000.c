@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 smSetUpgradeFilePath、sleep 的调用。
+// 功能：实现 upgrade_uart：处理相关业务逻辑；调用 smSetUpgradeFilePath、sleep、bt_serial_open、UpgradeHostSetSerialHandle、get_time_s，操作全局量 DAT_00023578、DAT_0002351c，根据条件分支处理，返回处理结果。
 // 名称：upgrade_uart
 // 地址：0x12000
 // 组件：libgocdfu.so

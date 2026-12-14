@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memset、rtw_get_phy_file_path 的调用。
+// 功能：实现 PHY_ConfigRFWithPowerLimitTableParaFile：处理相关业务逻辑；调用 _rtw_memset、rtw_get_phy_file_path、rtw_readable_file_sz_chk、rtw_retrieve_from_file、_rtw_zvmalloc，使用字符串 "%s%sRTW: %s rf_tx_pwr_lmt alloc fail ! "，并访问全局量 LAB_000a1c28，根据条件分支处理。
 // 名称：PHY_ConfigRFWithPowerLimitTableParaFile
 // 地址：0xa1af8
 // 组件：8733bs.ko

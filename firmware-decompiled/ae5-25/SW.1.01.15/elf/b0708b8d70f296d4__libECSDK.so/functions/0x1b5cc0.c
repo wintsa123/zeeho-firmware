@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 RSA_private_decrypt：处理相关业务逻辑；使用常量 0x001b5ccc，返回处理结果。
 // 名称：RSA_private_decrypt
 // 地址：0x1b5cc0
 // 组件：libECSDK.so

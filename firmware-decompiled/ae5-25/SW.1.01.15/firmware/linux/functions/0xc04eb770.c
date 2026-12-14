@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ovl_path_type、ovl_path_upper 的调用。
+// 功能：overlay 目录 fsync：仅当存在 upper 层时工作，惰性打开 upper 目录（结果缓存在目录文件私有数据 +0x10），在 inode 锁保护下取得真实文件后调用 vfs_fsync_range。
 // 名称：ovl_dir_fsync
 // 地址：0xc04eb770
 // 组件：Linux

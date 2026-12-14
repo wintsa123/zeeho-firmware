@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、early_cachepolicy 的调用。
+// 功能：解析 nowrite 启动参数(early_nowrite)：先 printk 输出 "uncached" 提示，再调用 early_cachepolicy("uncached") 把缓存策略设为非缓存，返回0。
 // 名称：early_nowrite
 // 地址：0xc07e0ac2
 // 组件：Linux

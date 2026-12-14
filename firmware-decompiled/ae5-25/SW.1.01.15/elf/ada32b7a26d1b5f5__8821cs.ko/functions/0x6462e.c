@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、rtw_cfg80211_get_is_roch 的调用。
+// 功能：实现 rtw_roch_wk_hdl：处理相关业务逻辑；调用 mutex_lock_interruptible、rtw_cfg80211_get_is_roch、ieee80211_frequency_to_channel、printk、s，使用字符串 "%s%sRTW: %s(%s) ch:%u duration:%d, cookie:0x%…"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_roch_wk_hdl
 // 地址：0x6462e
 // 组件：8821cs.ko

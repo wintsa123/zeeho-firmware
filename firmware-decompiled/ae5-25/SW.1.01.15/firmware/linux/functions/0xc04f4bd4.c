@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、yaffs_del_dir_contents 的调用。
+// 功能：递归删除目录内容：校验为目录后遍历 children 链表，对子目录递归处理，对带删除标志的子对象调用 yaffs_unlink_worker 解链，直到遍历完所有子项。
 // 名称：yaffs_del_dir_contents
 // 地址：0xc04f4bd4
 // 组件：Linux

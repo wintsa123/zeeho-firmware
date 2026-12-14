@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的发送路径（fuse_writepages_send），调用 fuse_flush_writepages、end_page_writeback。
+// 功能：提交批量写页请求：获取写文件引用，把请求挂到 inode 写回链表并调用 fuse_flush_writepages 发送，最后结束请求所含各页的 writeback 状态。
 // 名称：fuse_writepages_send
 // 地址：0xc04e65dc
 // 组件：Linux

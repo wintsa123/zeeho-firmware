@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlParserHandlePEReference、xmlParserInputGrow 的调用。
+// 功能：实现 xmlParsePI：解析输入并执行相应处理流程；调用 xmlParserHandlePEReference、xmlParserInputGrow、xmlPopInput、FUN_0003446a、xmlParsePITarget，使用字符串 "PI declaration doesn\'t start and stop in the…"，并访问全局量 LAB_00038abc，根据条件分支处理。
 // 名称：xmlParsePI
 // 地址：0x38948
 // 组件：libxml2.so.2.7.8

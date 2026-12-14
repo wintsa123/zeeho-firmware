@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的添加路径（__irq_domain_add），调用 __kmalloc、warn_slowpath_null、mutex_lock。
+// 功能：分配并初始化 irq_domain：设置 ops、大小、host_data 等字段并插入全局 domain 链表，校验关键参数
 // 名称：__irq_domain_add
 // 地址：0xc04417f0
 // 组件：Linux

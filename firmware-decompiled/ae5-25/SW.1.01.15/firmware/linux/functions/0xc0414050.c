@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_2、probe_kernel_read 的调用。
+// 功能：按当前模式读取 2 字节指令：用户态用 __get_user_2，内核态用 probe_kernel_read
 // 名称：alignment_get_thumb
 // 地址：0xc0414050
 // 组件：Linux

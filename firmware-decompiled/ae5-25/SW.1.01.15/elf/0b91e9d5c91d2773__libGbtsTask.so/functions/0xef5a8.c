@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、strlen 的调用。
+// 功能：实现 config_write：设置、写入或发送数据；调用 ap_is_log_enable、get_log_level、__android_log_print、pthread_mutex_lock、strlen，操作全局量 DAT_002fd634、DAT_00478808，根据条件分支处理，包含循环遍历。
 // 名称：config_write
 // 地址：0xef5a8
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的获取路径（devm_clk_get），调用 devres_alloc_node、clk_get、devres_add。
+// 功能：设备资源管理版获取时钟：用 devres_alloc_node 分配 4 字节资源节点（释放回调 0xc054ce79，GFP 0x24000c0），再调用 clk_get(dev,id) 取时钟；取到有效句柄则把其存入资源节点并 devres_add 挂到设备，取失败则 devres_free 释放节点并返回错误；资源节点分配失败返回 -ENOMEM。
 // 名称：devm_clk_get
 // 地址：0xc054ce80
 // 组件：Linux

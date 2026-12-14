@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 param_2 分派处理分支。
+// 功能：实现 avpriv_set_systematic_pal2：设置、写入或发送数据；按多分支选择处理路径，包含循环遍历，读写参数对象字段，使用常量 0x100、0x10000、0x1000000。
 // 名称：avpriv_set_systematic_pal2
 // 地址：0x21e84
 // 组件：libavutil.so.54.15.100

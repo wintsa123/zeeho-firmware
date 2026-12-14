@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、kernfs_get 的调用。
+// 功能：创建 sysfs 符号链接的核心实现：检查目标 kobject，取源目录节点后调用 kernfs_create_link；重名时 sysfs_warn_dup，失败释放节点引用。
 // 名称：sysfs_do_create_link_sd
 // 地址：0xc04cece4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 aws_string_new_from_array。
+// 功能：校验 aws_string 有效性：检查对象非空、长度字段及 NUL 终止位置等约束，返回布尔结果。
 // 名称：FUN_0056ddd0
 // 地址：0x56ddd0
 // 组件：libaws-cpp-sdk-core.so

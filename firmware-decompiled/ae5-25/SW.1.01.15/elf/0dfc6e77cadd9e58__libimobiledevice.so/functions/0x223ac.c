@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real、syslog_relay_receive_with_timeout 的调用。
+// 功能：实现 syslog_relay_worker：处理相关业务逻辑；调用 debug_info_real、syslog_relay_receive_with_timeout、free，使用字符串 "syslog_relay_worker"，根据条件分支处理，包含循环遍历。
 // 名称：syslog_relay_worker
 // 地址：0x223ac
 // 组件：libimobiledevice.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_table_clean_up、aws_mem_release 的调用。
+// 功能：释放端点请求上下文变量表及对象；入参 param_1，返回无返回值。
 // 名称：FUN_0054e0a0
 // 地址：0x54e0a0
 // 组件：libaws-cpp-sdk-core.so

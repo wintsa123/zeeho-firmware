@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 may_expand_vm、find_vma 的调用。
+// 功能：mmap 建立映射核心：定位并尝试合并 VMA，检查 may_expand_vm 与文件 open 回调，分配/初始化 VMA，设置 flags/file/pgoff，调用 vma_link、__vma_link_file、anon_vma_prepare 与 vm_stat_account，失败回滚。
 // 名称：mmap_region
 // 地址：0xc047fb3c
 // 组件：Linux

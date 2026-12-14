@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 snprintf、strcpy 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 snprintf、memset、strcpy、FUN_00023c6c、FUN_00023adc，使用字符串 "%d"，并访问全局量 DAT_0008bd68，根据条件分支处理。
 // 名称：FUN_0002b470
 // 地址：0x2b470
 // 组件：gocsdk

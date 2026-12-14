@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：D-cache 清理汇编片段 loop1：按 ways 与 sets 两个嵌套循环写 DCISW 清理当前层级
 // 名称：loop1
 // 地址：0xc0414892
 // 组件：Linux

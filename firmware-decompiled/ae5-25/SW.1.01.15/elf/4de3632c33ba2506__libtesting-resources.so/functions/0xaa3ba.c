@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::stringstream::stringstream、std::__cxx11::stringstream::str 的调用。
+// 功能：String::FormatHexUInt32：把 32 位无符号整数格式化为十六进制字符串。
 // 名称：FormatHexUInt32[abi:cxx11]
 // 地址：0xaa3ba
 // 组件：libtesting-resources.so

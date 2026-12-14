@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：sysfs 显示磁盘对齐偏移值（%d）。
 // 名称：disk_alignment_offset_show
 // 地址：0xc05247c8
 // 组件：Linux

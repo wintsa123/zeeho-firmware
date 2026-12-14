@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::type、sqrtf 的调用。
+// 功能：实现 qt_scaleForTransform：转换、编码或序列化数据；调用 QTransform::type、sqrtf，操作全局量 LAB_41ba5028，根据条件分支处理，读写参数对象字段。
 // 名称：qt_scaleForTransform
 // 地址：0x41ba4fc8
 // 组件：libQt5Gui.so.5.3.2

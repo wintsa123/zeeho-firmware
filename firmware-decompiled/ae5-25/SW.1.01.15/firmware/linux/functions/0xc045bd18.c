@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pids_cancel_constprop_0 的调用。
+// 功能：fork 失败时撤销 pids 计费：从当前任务所在 css 沿父链逐级递减 pids current 计数。
 // 名称：pids_cancel_fork
 // 地址：0xc045bd18
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（__blk_queue_free_tags），调用 blk_free_tags。
+// 功能：释放队列标签资源：当队列存在标签表时调用 blk_free_tags 并清除 QUEUED 标志。
 // 名称：__blk_queue_free_tags
 // 地址：0xc051cb50
 // 组件：Linux

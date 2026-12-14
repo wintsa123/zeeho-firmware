@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AutoPrint::AutoPrint、EasyConnectModule::disconnectSlots 的调用。
+// 功能：EasyConnectPlugin::final：取插件 this+0x10 的 EasyConnectModule，非空时断开信号槽、调用 Activate_EasyConnctctrl 停用并清空模块共享指针。
 // 名称：final
 // 地址：0x259b4
 // 组件：libeasyconnectmodule.so

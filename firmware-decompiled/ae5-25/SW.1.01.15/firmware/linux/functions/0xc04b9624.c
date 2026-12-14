@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、fsnotify_add_mark_list 的调用。
+// 功能：添加 vfsmount mark：为 mark 设置标志 2、记录 vfsmount 并插入 vfsmount->mnt_fsnotify_marks 链表，重算并写回 vfsmount 事件掩码，返回插入结果
 // 名称：fsnotify_add_vfsmount_mark
 // 地址：0xc04b9624
 // 组件：Linux

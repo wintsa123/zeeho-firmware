@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClassName_abi_cxx11_ 的调用。
+// 功能：实现 FieldMessageTypeName[abi:cxx11]：输出日志或调试信息；调用 google::protobuf::compiler::cpp::FieldMessageTypeName_abi_cxx11_、ClassName_abi_cxx11_，读写参数对象字段，返回处理结果。
 // 名称：FieldMessageTypeName[abi:cxx11]
 // 地址：0x47db8
 // 组件：libprotoc.so.8.0.0

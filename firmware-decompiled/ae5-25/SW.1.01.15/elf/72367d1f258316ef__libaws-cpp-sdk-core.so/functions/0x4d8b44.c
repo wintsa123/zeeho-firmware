@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 s2n_sendv_with_offset 的调用。
+// 功能：实现 s2n_send：把单缓冲区封装成 iovec 结构，调用 s2n_sendv_with_offset(conn, vec, 1, 0, &written) 并返回发送结果。
 // 名称：s2n_send
 // 地址：0x4d8b44
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcpy、get_my_bssid 的调用。
+// 功能：实现 rtw_hal_construct_beacon：处理相关业务逻辑；调用 _rtw_memcpy、get_my_bssid、rtw_get_beacon_interval_from_ie，读写参数对象字段。
 // 名称：rtw_hal_construct_beacon
 // 地址：0x953a8
 // 组件：8733bs.ko

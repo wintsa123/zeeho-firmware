@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、mutex_unlock 的调用。
+// 功能：从全局 netfilter sockopt 链表摘除一项并清空其 next/prev 指针。
 // 名称：nf_unregister_sockopt
 // 地址：0xc064a9bc
 // 组件：Linux

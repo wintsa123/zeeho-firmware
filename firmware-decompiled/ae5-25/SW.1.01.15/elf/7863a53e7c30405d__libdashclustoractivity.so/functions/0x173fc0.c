@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strlen 的调用。
+// 功能：读取 FCW 有效性状态：property_get("persist.sys.fcwsta",...,默认"1") 后用 atoi 解析，结果不在 {1,2} 时归一为 1 并返回。
 // 名称：PROread_FCWvaildSta
 // 地址：0x173fc0
 // 组件：libdashclustoractivity.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dst_release 的调用。
+// 功能：xfrm负缓存建议：释放当前dst并返回NULL，使路由重新查找。
 // 名称：xfrm_negative_advice
 // 地址：0xc068a010
 // 组件：Linux

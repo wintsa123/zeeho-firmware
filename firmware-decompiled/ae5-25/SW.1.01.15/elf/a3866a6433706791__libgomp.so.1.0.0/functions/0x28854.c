@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ExclusiveAccess、hasExclusiveAccess 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 FUN_00019d80、ExclusiveAccess、hasExclusiveAccess、DataMemoryBarrier、FUN_00025a80，使用字符串 "use_device_ptr pointer wasn\'t mapped"，并访问全局量 LAB_000288dc，按多分支选择处理路径。
 // 名称：FUN_00028854
 // 地址：0x28854
 // 组件：libgomp.so.1.0.0

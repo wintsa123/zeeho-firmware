@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、HintPreloadData 的调用。
+// 功能：把 bio 关联到指定块 cgroup：已关联时返回 -EBUSY，否则根据 cgroup 的引用计数方式递增 css 引用或原子计数，并把 blkcg 指针写入 bio 的关联字段。
 // 名称：bio_associate_blkcg
 // 地址：0xc0516c44
 // 组件：Linux

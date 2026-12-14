@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_get_config_file_path、aws_logger_get 的调用。
+// 功能：初始化 STS Web Identity 提供者时加载配置文件 profile collection（类型 1）：解析配置路径，加载失败/成功均记录日志，释放路径字符串；失败路径销毁空集合返回 0。
 // 名称：s_load_profile
 // 地址：0x41b934
 // 组件：libaws-cpp-sdk-core.so

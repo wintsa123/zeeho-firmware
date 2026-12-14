@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：实现 afc_get_device_info：查询、读取或获取所需数据；调用 pthread_mutex_lock、FUN_0001a294、pthread_mutex_unlock、FUN_0001a380、free，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：afc_get_device_info
 // 地址：0x1a7ec
 // 组件：libimobiledevice-1.0.so.6.0.0

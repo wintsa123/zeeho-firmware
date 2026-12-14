@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_disconnect 的调用。
+// 功能：断开 AVRCP 浏览远端 L2CAP 通道：浏览已连接时调用 l2cap_disconnect。
 // 名称：browsing_disconnect_remote
 // 地址：0x48848
 // 组件：libbt-ipc.so

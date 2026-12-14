@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：X.509 证书验证器：把证书链交给 OpenSSL 验证并处理主机名校验；主要调用 X509_STORE_CTX_init；失败返回 -1。
 // 名称：FUN_004ef020
 // 地址：0x4ef020
 // 组件：libaws-cpp-sdk-core.so

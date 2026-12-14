@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_dev_splice_write），调用 pipe_lock、__kmalloc、pipe_unlock。
+// 功能：从 pipe 批量读取 FUSE 请求报文并送入设备：分配页面指针数组，锁 pipe 收集待处理页，逐段调用 fuse_dev_do_write 处理并释放临时缓冲。
 // 名称：fuse_dev_splice_write
 // 地址：0xc04e04d8
 // 组件：Linux

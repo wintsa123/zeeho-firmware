@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 get_bt_nvm_database、l2cap_register_service 的调用。
+// 功能：初始化 SDP 服务器：清零 SDP 全局状态、设置初始记录句柄范围，并按 NVM 配置以 PSM 1(0x200 MTU) 注册 L2CAP 服务。
 // 名称：Blueware_Sdp_Init
 // 地址：0x62808
 // 组件：libbt-ipc.so

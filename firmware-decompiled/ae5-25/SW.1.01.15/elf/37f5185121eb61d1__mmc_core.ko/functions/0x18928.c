@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：实现 cistpl_funce：处理相关业务逻辑；调用 FUN_000188a4，使用字符串 "CISTPL_FUNCE"，并访问全局量 DAT_0001ab14，根据条件分支处理。
 // 名称：cistpl_funce
 // 地址：0x18928
 // 组件：mmc_core.ko

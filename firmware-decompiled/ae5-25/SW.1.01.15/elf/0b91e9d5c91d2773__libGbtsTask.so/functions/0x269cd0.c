@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_acl_find_by_handle、sm_find_by_handle 的调用。
+// 功能：实现 sm_pairing_ltk_req：处理相关业务逻辑；调用 dm_acl_find_by_handle、sm_find_by_handle、sm_is_buf_zero、dm_sm_get_enc_key、sm_send_key_request，根据条件分支处理。
 // 名称：sm_pairing_ltk_req
 // 地址：0x269cd0
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_copy_descriptors、usb_free_all_descriptors 的调用。
+// 功能：为 USB gadget 函数分配并复制各速度描述符副本，失败时释放已分配项并返回错误。
 // 名称：usb_assign_descriptors
 // 地址：0xc05cead8
 // 组件：Linux

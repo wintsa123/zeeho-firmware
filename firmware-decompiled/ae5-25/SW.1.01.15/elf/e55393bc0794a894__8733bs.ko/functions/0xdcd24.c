@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phydm_dfs_hist_log：输出日志或调试信息；调用 printk，使用字符串 "%s%sRTW: [PHYDM] fa_cnt = %d, fa_cnt_th = %d "，并访问全局量 DAT_000016f7，根据条件分支处理。
 // 名称：phydm_dfs_hist_log
 // 地址：0xdcd24
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSystemSemaphore::release、QMetaObject::tr 的调用。
+// 功能：实现 unlock：执行同步、等待或加解锁操作；调用 QSharedMemory::unlock、QSystemSemaphore::release、FUN_414dabe4、FUN_414f8bc8、QMetaObject::tr，使用字符串 "QSharedMemory::unlock"，根据条件分支处理，读写参数对象字段。
 // 名称：unlock
 // 地址：0x415b7e54
 // 组件：libQt5Core.so.5.3.2

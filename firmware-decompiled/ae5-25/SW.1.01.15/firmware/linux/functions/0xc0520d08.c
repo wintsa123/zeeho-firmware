@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的初始化路径（blk_mq_init_rq_map），调用 blk_mq_init_tags、__kmalloc、blk_mq_free_tags。
+// 功能：初始化 mq 请求映射：调用 blk_mq_init_tags 建立标签位图，为每个 tag 分配请求槽（__kmalloc）及映射页（__alloc_pages_nodemask），失败时回滚释放。
 // 名称：blk_mq_init_rq_map
 // 地址：0xc0520d08
 // 组件：Linux

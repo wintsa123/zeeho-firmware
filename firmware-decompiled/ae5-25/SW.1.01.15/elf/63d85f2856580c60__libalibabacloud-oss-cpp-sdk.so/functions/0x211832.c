@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 SetSourceIfUnModifiedSince：设置、写入或发送数据；调用 AlibabaCloud::OSS::UploadPartCopyRequest::SetSourceIfUnModifiedSince，返回处理结果。
 // 名称：SetSourceIfUnModifiedSince
 // 地址：0x211832
 // 组件：libalibabacloud-oss-cpp-sdk.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_request_can_send_now_event 的调用。
+// 功能：设置 AVBP 浏览的浏览播放器 ID。
 // 名称：lib_avbp_ct_set_browsed_player
 // 地址：0x65d90
 // 组件：libbt-ipc.so

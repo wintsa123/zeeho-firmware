@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QRinput_splitQRinputToStruct、QRcode_encodeInputStructured 的调用。
+// 功能：结构化编码内部流程：拆分 QRinput 为结构化输入，逐段编码后释放结构。
 // 名称：FUN_41ea8a42
 // 地址：0x41ea8a42
 // 组件：libcomviews.so.1.0.0

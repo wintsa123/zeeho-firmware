@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、config_group_init_type_name 的调用。
+// 功能：注册默认组：kmem_cache_alloc 分配包装对象，config_group_init_type_name 初始化后调用 configfs_register_group。
 // 名称：configfs_register_default_group
 // 地址：0xc04d0e90
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sqlite3_value_int、sqlite3_compileoption_get 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 sqlite3_value_int、sqlite3_compileoption_get、sqlite3_result_text。
 // 名称：FUN_0002c454
 // 地址：0x2c454
 // 组件：libsqlite3.so.0.8.6

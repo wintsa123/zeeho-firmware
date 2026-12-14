@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 big_endian_read_16、big_endian_store_16 的调用。
+// 功能：向 OBEX 消息追加 1 字节头字段（type + value）并更新消息长度。
 // 名称：obex_message_builder_header_add_byte
 // 地址：0x6f584
 // 组件：libbt-ipc.so

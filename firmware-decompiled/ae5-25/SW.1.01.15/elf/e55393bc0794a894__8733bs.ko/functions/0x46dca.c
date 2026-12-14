@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock_interruptible、_dump_regd_exc_list 的调用。
+// 功能：实现 dump_txpwr_lmt：输出日志或调试信息；调用 mutex_lock_interruptible、_dump_regd_exc_list、printk、seq_printf、_rtw_malloc，使用字符串 "%s%sRTW: "，并访问全局量 LAB_00046e16，根据条件分支处理。
 // 名称：dump_txpwr_lmt
 // 地址：0x46dca
 // 组件：8733bs.ko

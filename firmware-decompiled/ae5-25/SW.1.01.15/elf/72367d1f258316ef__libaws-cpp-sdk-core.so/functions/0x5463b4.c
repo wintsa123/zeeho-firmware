@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、dlsym 的调用。
+// 功能：AWS sresolvemd102；入参 param_1，主要调用 aws_logger_get、dlsym，返回布尔判断结果（日志/常量 "found static libcrypto 1.0.2 EVP_MD symbols"）。
 // 名称：s_resolve_md_102
 // 地址：0x5463b4
 // 组件：libaws-cpp-sdk-core.so

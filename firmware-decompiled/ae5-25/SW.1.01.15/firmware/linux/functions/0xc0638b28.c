@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：判断给定 BPF helper 编号是否为会改动 skb 数据的助手函数：把入参与一组固定编号逐一比较，命中返回 true，否则返回 false。
 // 名称：bpf_helper_changes_skb_data
 // 地址：0xc0638b28
 // 组件：Linux

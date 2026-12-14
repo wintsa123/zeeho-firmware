@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、av2InitInstanceData 的调用。
+// 功能：实现 CsrBtAvAppInit：初始化、分配或创建对象并建立所需关联；调用 CsrPmemAlloc、memset、av2InitInstanceData、filtersSetup、CsrStrDup，使用字符串 "av2_dump.raw"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvAppInit
 // 地址：0x11a1d0
 // 组件：libGbtsTask.so

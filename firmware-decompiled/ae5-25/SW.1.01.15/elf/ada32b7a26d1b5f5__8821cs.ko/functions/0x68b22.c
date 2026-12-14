@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 complete_and_exit、__init_waitqueue_head 的调用。
+// 功能：实现 thread_exit：处理相关业务逻辑；调用 complete_and_exit、__init_waitqueue_head，使用字符串 "&x->wait"。
 // 名称：thread_exit
 // 地址：0x68b22
 // 组件：8821cs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _set_bit、regcache_set_val 的调用。
+// 功能：在 rbtree 缓存块中设置单寄存器值并置脏位。
 // 名称：regcache_rbtree_set_register
 // 地址：0xc058f1cc
 // 组件：Linux

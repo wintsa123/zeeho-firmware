@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_date_time_diff 的调用。
+// 功能：两个 DateTime 相减：调用 aws_date_time_diff 得到毫秒差，经 duration_cast 转为 chrono::milliseconds 返回。
 // 名称：operator-
 // 地址：0x3e8a6c
 // 组件：libaws-cpp-sdk-core.so

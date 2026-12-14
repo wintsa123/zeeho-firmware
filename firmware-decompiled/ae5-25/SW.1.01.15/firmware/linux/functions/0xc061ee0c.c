@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、skb_put 的调用。
+// 功能：完整复制一个 skb（含线性区与分片数据）：分配同长新 skb，复制共享信息与头元数据，通过 skb_copy_bits/skb_put 拷贝全部数据；失败返回 NULL。
 // 名称：skb_copy
 // 地址：0xc061ee0c
 // 组件：Linux

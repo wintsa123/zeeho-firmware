@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar1 != 0。
+// 功能：实现 __ieee_arithmetic_MOD_ieee_support_rounding_8：处理相关业务逻辑；调用 FUN_00024150，返回处理结果。
 // 名称：__ieee_arithmetic_MOD_ieee_support_rounding_8
 // 地址：0xa4f8c
 // 组件：libgfortran.so.5.0.0

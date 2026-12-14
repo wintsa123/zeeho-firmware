@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x7c 写入 param_1 偏移 5 处的操作。
+// 功能：实现 CsrBtAvrcpDataInsertAvcGroupNavigationHeader：设置、写入或发送数据；调用 __stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtAvrcpDataInsertAvcGroupNavigationHeader
 // 地址：0x16c7d0
 // 组件：libGbtsTask.so

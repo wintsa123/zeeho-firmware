@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString 的调用。
+// 功能：实现 GetStorageClassAnalysisSchemaVersionForName：查询、读取或获取所需数据；调用 Aws::S3::Model::StorageClassAnalysisSchemaVersionMapper::GetStorageClassAnalysisSchemaVersionForName、std::__cxx11::string::c_str、Aws::Utils::HashingUtils::HashString、Aws::GetEnumOverflowContaine…
 // 名称：GetStorageClassAnalysisSchemaVersionForName
 // 地址：0x221980
 // 组件：libaws-cpp-sdk-s3.so

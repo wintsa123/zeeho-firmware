@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __hw_addr_del_ex、__hw_addr_del_entry_part_0 的调用。
+// 功能：从设备同步列表删除单个条目：调用 __hw_addr_del_ex 删除后递减源条目的 refcount/sync 计数，计数归零时 RCU 释放该条目。
 // 名称：__hw_addr_unsync_one
 // 地址：0xc062e0e4
 // 组件：Linux

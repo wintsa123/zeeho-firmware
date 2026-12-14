@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_update_dma_alignment 的调用。
+// 功能：SCSI 从设备分配回调：设置 DMA 对齐为 512 字节并按设备型号设置标志位。
 // 名称：slave_alloc
 // 地址：0xc05cc7cc
 // 组件：Linux

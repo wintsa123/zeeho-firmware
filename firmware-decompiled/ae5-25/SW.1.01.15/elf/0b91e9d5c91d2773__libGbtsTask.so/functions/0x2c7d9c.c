@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrCmnListElementGetFirst、__android_log_print 的调用。
+// 功能：实现 ancs_DbCreate：初始化、分配或创建对象并建立所需关联；调用 CsrCmnListElementGetFirst、__stack_chk_fail、ap_is_log_enable、get_log_level、__android_log_print，使用字符串 "primary uuid:%x,attrHandle:%x"，并访问全局量 LAB_002c7f64，根据条件分支处理。
 // 名称：ancs_DbCreate
 // 地址：0x2c7d9c
 // 组件：libGbtsTask.so

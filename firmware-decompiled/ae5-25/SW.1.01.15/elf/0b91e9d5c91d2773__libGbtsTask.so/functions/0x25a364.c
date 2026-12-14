@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dm_sync_find_by_handle 的调用。
+// 功能：实现 dm_sync_hci_disconnect_failure：清理、释放相关资源或注销对象；调用 dm_sync_find_by_handle、FUN_00259cfc、__stack_chk_fail，根据条件分支处理。
 // 名称：dm_sync_hci_disconnect_failure
 // 地址：0x25a364
 // 组件：libGbtsTask.so

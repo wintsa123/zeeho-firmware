@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::contentsMargins、QWidget::setContentsMargins 的调用。
+// 功能：设置 QLabel 的底部内边距：控件非空时读取现有 contentsMargins，调整后写回。
 // 名称：SetBottomMargin
 // 地址：0x113c9c
 // 组件：libdashclustoractivity.so

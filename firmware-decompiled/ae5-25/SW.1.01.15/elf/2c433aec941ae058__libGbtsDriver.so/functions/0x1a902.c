@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtoul、driver_get_log_level 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strtoul、driver_get_log_level、fprintf、strlen，使用字符串 "[GOC-E] sn local address :%02x %02x %02x %02x…"，并访问全局量 LAB_0001abb0，根据条件分支处理。
 // 名称：FUN_0001a902
 // 地址：0x1a902
 // 组件：libGbtsDriver.so

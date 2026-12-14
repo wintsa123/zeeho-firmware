@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getCurrentVolume、setSystemVolume 的调用。
+// 功能：minusCurrentVolume，读取当前音量并在有效时调用 setSystemVolume 将系统音量减 1，返回原音量值。
 // 名称：minusCurrentVolume
 // 地址：0x38bee
 // 组件：libdashclustormodule.so

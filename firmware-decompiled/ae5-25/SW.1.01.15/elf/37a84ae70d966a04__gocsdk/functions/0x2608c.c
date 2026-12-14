@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcpy、addr_to_str 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 memset、strcpy、FUN_000232d0、addr_to_str、snprintf，使用字符串 "connect_cmd"，根据条件分支处理。
 // 名称：FUN_0002608c
 // 地址：0x2608c
 // 组件：gocsdk

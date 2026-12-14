@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QPersistentModelIndex::operator_cast_to_QModelIndex_、QByteArray::clear 的调用。
+// 功能：实现 sectionsInserted：处理相关业务逻辑；调用 QHeaderView::sectionsInserted、QPersistentModelIndex::operator_cast_to_QModelIndex_、FUN_418cd874、FUN_4192f704、FUN_4192f7a2，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：sectionsInserted
 // 地址：0x4192d086
 // 组件：libQt5Widgets.so.5.3.2

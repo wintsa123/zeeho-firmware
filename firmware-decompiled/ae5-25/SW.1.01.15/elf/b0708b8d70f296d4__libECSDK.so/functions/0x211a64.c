@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_printf、sk_num 的调用。
+// 功能：实现 X509_CERT_AUX_print：输出日志或调试信息；调用 BIO_printf、sk_num、BIO_puts、sk_value、OBJ_obj2txt，使用字符串 "%*sNo Trusted Uses. "，根据条件分支处理，包含循环遍历。
 // 名称：X509_CERT_AUX_print
 // 地址：0x211a64
 // 组件：libECSDK.so

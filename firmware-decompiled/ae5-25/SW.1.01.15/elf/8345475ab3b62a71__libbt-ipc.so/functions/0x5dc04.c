@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：判断指定蓝牙地址是否存在已连接的 BR/EDR 连接：链表中存在地址匹配、类型 0xff 且状态 7 的记录返回 1，否则返回 0。
 // 名称：lib_gap_get_connection_state
 // 地址：0x5dc04
 // 组件：libbt-ipc.so

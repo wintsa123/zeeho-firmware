@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 idr_remove、free_bitmap 的调用。
+// 功能：从 IDA 删除指定 ID 并清除对应位，必要时更新空闲位图位
 // 名称：ida_remove
 // 地址：0xc052ef04
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_MD_meth_new 的调用。
+// 功能：实现 EVP_MD_meth_dup：处理相关业务逻辑；调用 EVP_MD_meth_new，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：EVP_MD_meth_dup
 // 地址：0x10c3ec
 // 组件：libcrypto.so.1.1

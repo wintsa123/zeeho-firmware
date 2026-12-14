@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _lambda、__tls_get_addr 的调用。
+// 功能：实现 std::call_once：构造 lambda 包装并调用一次性初始化通道，若失败则抛出 system_error。
 // 名称：call_once<std::function<void()>const&>
 // 地址：0x3ae1b0
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、Send_SDC_opensearch_Cfm 的调用。
+// 功能：实现 sdc_fn_connect_cfm_neg：初始化、分配或创建对象并建立所需关联；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail、FUN_002554ac，使用字符串 "%s result:0x%x"，并访问全局量 DAT_0047f314，根据条件分支处理。
 // 名称：sdc_fn_connect_cfm_neg
 // 地址：0x2568cc
 // 组件：libGbtsTask.so

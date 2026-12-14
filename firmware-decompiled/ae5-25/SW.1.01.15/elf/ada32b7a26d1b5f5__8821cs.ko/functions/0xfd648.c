@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_iqk_set_gnt_wl_gnt_bt 的调用。
+// 功能：实现 _iqk_one_shot_8821c：处理相关业务逻辑；调用 printk、_iqk_set_gnt_wl_gnt_bt、odm_write_4byte、odm_get_rf_reg、odm_set_rf_reg，使用字符串 "%s%sRTW: [RF] [IQK]============ S%d WBTXIQK =…"，并访问全局量 LAB_000fdaa8，根据条件分支处理。
 // 名称：_iqk_one_shot_8821c
 // 地址：0xfd648
 // 组件：8821cs.ko

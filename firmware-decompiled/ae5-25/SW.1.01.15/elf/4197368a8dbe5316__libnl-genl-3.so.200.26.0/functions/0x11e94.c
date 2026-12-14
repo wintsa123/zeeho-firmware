@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 genl_family_alloc、genl_family_set_name 的调用。
+// 功能：内部函数：中止执行流程或报告断言失败；调用 genl_family_alloc、genl_family_set_name、nlmsg_alloc、nl_socket_get_cb、nl_cb_clone，使用字符串 "BUG at file position %s:%d:%s "，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00011e94
 // 地址：0x11e94
 // 组件：libnl-genl-3.so.200.26.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataSynchronizationBarrier、coprocessor_moveto 的调用。
+// 功能：刷新内核态 TLB 范围：按页循环执行 TLB 失效操作并屏障
 // 名称：v7wbi_flush_kern_tlb_range
 // 地址：0xc0414e3c
 // 组件：Linux

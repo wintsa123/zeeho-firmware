@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wcslen、wmemcmp 的调用。
+// 功能：实现 compare：检查条件或比较数据并返回判断结果；调用 std::wstring::compare、wcslen、wmemcmp，根据条件分支处理，返回处理结果。
 // 名称：compare
 // 地址：0x41cce304
 // 组件：libstdc++.so.6.0.28

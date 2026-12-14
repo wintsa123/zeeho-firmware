@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：ECDSA 签名与密钥处理：检查 EVP_PKEY 曲线与指定曲线是否一致；先检查 param_1、param_2 是否为空；把结果写入输出参数 *param_1；主要调用 EC_KEY_get0_group、EC_GROUP_get_curve_name；返回计算结果或状态码。
 // 名称：FUN_0050c29c
 // 地址：0x50c29c
 // 组件：libaws-cpp-sdk-core.so

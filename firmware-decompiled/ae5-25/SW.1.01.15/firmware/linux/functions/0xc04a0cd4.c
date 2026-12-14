@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、disableIRQinterrupts 的调用。
+// 功能：批量销毁 shrink 列表中的 dentry：逐个取锁、检查引用计数并调用 __dentry_kill 或 dentry_free，对仍被使用的节点放回并解锁，处理 cond_resched 与 WARN。
 // 名称：shrink_dentry_list
 // 地址：0xc04a0cd4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、rb_prev 的调用。
+// 功能：在接收内存超限时从乱序队列中丢弃 skb：从尾部向前删除直到释放足够内存并更新计数。
 // 名称：tcp_prune_ofo_queue.part.0
 // 地址：0xc0661a70
 // 组件：Linux

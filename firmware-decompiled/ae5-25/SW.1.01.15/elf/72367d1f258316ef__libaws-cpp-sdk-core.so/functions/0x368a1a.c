@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Destroy、std::__cxx11::string::c_str 的调用。
+// 功能：JsonValue::AsString：销毁旧值后把 JsonValue 重建为 cJSON 字符串节点，返回当前对象。
 // 名称：AsString
 // 地址：0x368a1a
 // 组件：libaws-cpp-sdk-core.so

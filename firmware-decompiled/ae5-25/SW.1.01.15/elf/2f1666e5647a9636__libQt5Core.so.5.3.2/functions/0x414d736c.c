@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414d5462。
+// 功能：实现 propertyName：处理相关业务逻辑；调用 QPropertyAnimation::propertyName、FUN_414d5462，返回处理结果。
 // 名称：propertyName
 // 地址：0x414d736c
 // 组件：libQt5Core.so.5.3.2

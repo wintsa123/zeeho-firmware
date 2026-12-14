@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crc_t10dif_generic 的调用。
+// 功能：T10 DIF CRC update：调用 crc_t10dif_generic 继续计算输入数据，并把新的 16 位校验和写回上下文 +0x40。
 // 名称：chksum_update
 // 地址：0xc050fd0c
 // 组件：Linux

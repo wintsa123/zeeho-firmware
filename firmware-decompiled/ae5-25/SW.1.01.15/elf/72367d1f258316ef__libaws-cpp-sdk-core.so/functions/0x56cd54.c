@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert 的调用。
+// 功能：读取节点后继：断言节点 next 链接有效，保存 *node 并在再次校验后确认返回值等于 node->next 且其后继 prev 链接有效，返回后继节点。
 // 名称：FUN_0056cd54
 // 地址：0x56cd54
 // 组件：libaws-cpp-sdk-core.so

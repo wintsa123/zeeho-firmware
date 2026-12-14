@@ -1,4 +1,4 @@
-// 功能：功能未能确认；FUSE的写入路径（fuse_write_inode），调用 fuse_flush_times、fuse_file_put。
+// 功能：回写 inode 时间：若 inode 有写文件则取其首个文件引用，调用 fuse_flush_times 发送更新 mtime/ctime 的请求，随后释放文件引用；无写文件时直接刷新时间。
 // 名称：fuse_write_inode
 // 地址：0xc04e6c50
 // 组件：Linux

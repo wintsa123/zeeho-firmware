@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __input_mt_drop_unused 的调用。
+// 功能：丢弃未使用的多点触控槽位：遍历所有槽位并调用 __input_mt_drop_unused 完成释放。
 // 名称：input_mt_drop_unused
 // 地址：0xc05e72e8
 // 组件：Linux

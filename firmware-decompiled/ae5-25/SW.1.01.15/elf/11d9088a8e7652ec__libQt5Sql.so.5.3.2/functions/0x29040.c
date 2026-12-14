@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00028ffa、FUN_0002a350。
+// 功能：实现 relation：处理相关业务逻辑；调用 QSqlRelationalTableModel::relation、FUN_00028ffa、FUN_0002a350，读写参数对象字段，返回处理结果。
 // 名称：relation
 // 地址：0x29040
 // 组件：libQt5Sql.so.5.3.2

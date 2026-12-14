@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorFloatToUnsignedFixed 的调用。
+// 功能：实现 __gnu_fractuhqdf：处理相关业务逻辑；调用 VectorFloatToUnsignedFixed，返回处理结果。
 // 名称：__gnu_fractuhqdf
 // 地址：0x420d4db0
 // 组件：libgcc_s.so.1

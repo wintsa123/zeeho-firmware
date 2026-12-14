@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_init、SBORROW4 的调用。
+// 功能：初始化并注册 NAPI 实例：设置 poll 回调与权重，初始化 gro_hash 链表和 hrtimer 看门狗，把 napi 挂入 dev->napi_list 并调用 napi_hash_add 加入全局表。
 // 名称：netif_napi_add
 // 地址：0xc0626cd4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strdup、havege_version 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 strdup、havege_version、error_exit、access、signal，使用字符串 "1.9.3"，并访问全局量 DAT_000240f4，按多分支选择处理路径。
 // 名称：FUN_000110d8
 // 地址：0x110d8
 // 组件：haveged

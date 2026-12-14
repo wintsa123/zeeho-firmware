@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、CsrBtHoghGattPrimHandler 的调用。
+// 功能：实现 CsrBtHoghHandler：处理相关业务逻辑；调用 CsrSchedMessageGet、CsrBtHoghGattPrimHandler、CsrBtHoghPrimHandler、CsrBtHoghSdPrimHandler、CsrPmemFree，根据条件分支处理。
 // 名称：CsrBtHoghHandler
 // 地址：0x2e8238
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 next_signal、recalc_sigpending 的调用。
+// 功能：从任务信号队列取出一个待处理信号：先私有后共享队列，收集 siginfo、处理 SIGALRM 定时器、更新 TIF_SIGPENDING 与 jobctl 标志，返回信号号。
 // 名称：dequeue_signal
 // 地址：0xc042510c
 // 组件：Linux

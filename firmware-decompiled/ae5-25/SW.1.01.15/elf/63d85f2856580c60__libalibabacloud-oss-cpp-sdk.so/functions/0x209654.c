@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 shared_ptr 的调用。
+// 功能：实现 dispose：处理相关业务逻辑；调用 AlibabaCloud::OSS::SelectObjectRequest::dispose、FUN_00209f8a、FUN_00209fb0、FUN_00209ab8、shared_ptr，根据条件分支处理，返回处理结果。
 // 名称：dispose
 // 地址：0x209654
 // 组件：libalibabacloud-oss-cpp-sdk.so

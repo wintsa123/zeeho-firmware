@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：销毁IPv6 xfrm_dst：释放inet6_dev引用，清理metrics、policy与路由缓存并销毁xfrm状态。
 // 名称：xfrm6_dst_destroy
 // 地址：0xc06bb190
 // 组件：Linux

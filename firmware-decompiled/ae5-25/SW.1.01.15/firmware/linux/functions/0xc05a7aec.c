@@ -1,4 +1,4 @@
-// 功能：功能未能确认；通过 param_1 + 100 处的函数指针间接调用。
+// 功能：MTD 获取未映射区域：校验偏移与长度并检查 mtd->_get_unmapped_area 回调，返回可映射的地址范围。
 // 名称：mtd_get_unmapped_area
 // 地址：0xc05a7aec
 // 组件：Linux

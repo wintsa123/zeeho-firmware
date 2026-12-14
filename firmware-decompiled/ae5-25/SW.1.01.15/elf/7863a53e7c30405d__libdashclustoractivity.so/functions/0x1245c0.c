@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CallInfo CycleTimerStart 中可见启动定时器。
+// 功能：CallInfo::CycleTimerStart：当循环定时器未激活（内部字段 <0）时启动 this+0xd0 的 QTimer，置标志 this[0xd4]=1 并打印 "m_cycleTimer start!"。
 // 名称：CycleTimerStart
 // 地址：0x1245c0
 // 组件：libdashclustoractivity.so

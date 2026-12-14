@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator 的调用。
+// 功能：实现 __to_xstring<std::__cxx11::string,char>：处理相关业务逻辑；调用 __gnu_cxx::__to_xstring<std::__cxx11::string, char>、__gnu_cxx::__to_xstring<std::__cxx11::string,char>、allocator、std::__cxx11::string::string<char*,void>，读写参数对象字段。
 // 名称：__to_xstring<std::__cxx11::string,char>
 // 地址：0x17c676
 // 组件：libalibabacloud-oss-cpp-sdk.so

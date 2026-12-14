@@ -1,4 +1,4 @@
-// 功能：功能未能确认；DMA的获取路径（dma_common_get_sgtable），调用 sg_alloc_table、software_udf。
+// 功能：为 DMA 一致内存构造单页 sg_table，填入物理页帧号和长度。
 // 名称：dma_common_get_sgtable
 // 地址：0xc058bf48
 // 组件：Linux

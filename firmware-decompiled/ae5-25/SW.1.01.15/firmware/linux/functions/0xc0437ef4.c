@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：把全局 CFS 剩余运行时配额分发到各子 cfs_rq：遍历限流链表按权重与配额上限分配 runtime_remaining，更新 expires 供后续周期使用。
 // 名称：distribute_cfs_runtime
 // 地址：0xc0437ef4
 // 组件：Linux

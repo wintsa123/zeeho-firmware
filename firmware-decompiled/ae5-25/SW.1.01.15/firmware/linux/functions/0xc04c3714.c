@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：proc_put_link：proc inode 链接引用的释放回调；原子递减 param_1+0x44 的 pde 引用计数，计数降到 0x80000000 时 complete(pde+0x48) 完成回收唤醒。
 // 名称：proc_put_link
 // 地址：0xc04c3714
 // 组件：Linux

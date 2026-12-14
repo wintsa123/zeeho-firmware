@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_handle_list、free_attribute_list 的调用。
+// 功能：实现 sds_fn_free_memory：清理、释放相关资源或注销对象；调用 free_handle_list、free_attribute_list、CsrPmemFree、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：sds_fn_free_memory
 // 地址：0x258878
 // 组件：libGbtsTask.so

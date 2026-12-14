@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 2。
+// 功能：把 AWS 签名算法枚举转换为名称字符串：0 返回 SigV4，1 返回 SigV4Asymmetric，2 返回 SigV4S3Express，其余返回 Unknown。
 // 名称：aws_signing_algorithm_to_string
 // 地址：0x41fcbe
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GL_SemaphoreTake、GL_SemaphoreGive 的调用。
+// 功能：实现 SOBJ_GetFileReadPtr：查询、读取或获取所需数据；调用 FUN_0001a65c、GL_SemaphoreTake、GL_SemaphoreGive、FUN_0001a77c、STRM_BUF_GetStreamSize，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：SOBJ_GetFileReadPtr
 // 地址：0x1dd50
 // 组件：libpregine.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 primaryOrientation、QTransform::QTransform 的调用。
+// 功能：实现 transformBetween：转换、编码或序列化数据；调用 QScreen::transformBetween、primaryOrientation、QTransform::QTransform、angleBetween、VectorSignedToFloat，操作全局量 LAB_41aee584、LAB_41aee58e，根据条件分支处理，读写参数对象字段。
 // 名称：transformBetween
 // 地址：0x41aee51c
 // 组件：libQt5Gui.so.5.3.2

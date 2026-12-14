@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、inet6_netconf_fill_devconf_constprop_0 的调用。
+// 功能：IPv6 devconf 某项变化时构造 RTM_NEWNETCONF 通知并发送到 RTNLGRP_IPV6_NETCONF 组播组，特定命名空间可改为单播通知。
 // 名称：inet6_netconf_notify_devconf
 // 地址：0xc069ec8c
 // 组件：Linux

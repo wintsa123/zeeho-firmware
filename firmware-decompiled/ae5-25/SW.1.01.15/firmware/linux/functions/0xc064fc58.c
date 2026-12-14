@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 *param_3 < 1。
+// 功能：rt_cpu_seq 的 next 回调：若位置小于 1 则推进到位置 1 并返回 per-CPU 路由统计指针，否则返回 NULL 结束遍历。
 // 名称：rt_cpu_seq_next
 // 地址：0xc064fc58
 // 组件：Linux

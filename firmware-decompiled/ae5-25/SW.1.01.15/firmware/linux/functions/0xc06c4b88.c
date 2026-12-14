@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pfkey_broadcast_one、kfree_skb 的调用。
+// 功能：向网络命名空间内所有 pfkey 套接字广播消息：遍历套接字链表，按 flags(跳过来源套接字、按注册/监听组标志筛选)决定是否投递，逐个调用 pfkey_broadcast_one 克隆发送并记录首个错误；最后释放原 skb。
 // 名称：pfkey_broadcast
 // 地址：0xc06c4b88
 // 组件：Linux

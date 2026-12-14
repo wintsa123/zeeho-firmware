@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf 的调用。
+// 功能：显示 avoid_reset_quirk 标志（dev->quirks 的 0x10 位），返回写入长度 2。
 // 名称：avoid_reset_quirk_show
 // 地址：0xc05c6208
 // 组件：Linux

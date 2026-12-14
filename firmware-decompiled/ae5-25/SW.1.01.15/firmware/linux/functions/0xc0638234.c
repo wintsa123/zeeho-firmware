@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bpf_prog_alloc、mmiocpy 的调用。
+// 功能：从内核 sock_filter 数组创建过滤器：bpf_prog_alloc 分配程序，mmiocpy 拷贝指令，调用 bpf_prepare_filter 完成转换/运行时选择，返回错误码。
 // 名称：bpf_prog_create
 // 地址：0xc0638234
 // 组件：Linux

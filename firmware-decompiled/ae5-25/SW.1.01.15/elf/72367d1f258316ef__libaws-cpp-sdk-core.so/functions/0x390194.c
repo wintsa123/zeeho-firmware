@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FormattedLogSystem::Stop、lock_guard 的调用。
+// 功能：停止 DefaultLogSystem 的后台处理：置停止标志、通知条件变量并等待线程退出/队列清空。
 // 名称：Stop
 // 地址：0x390194
 // 组件：libaws-cpp-sdk-core.so

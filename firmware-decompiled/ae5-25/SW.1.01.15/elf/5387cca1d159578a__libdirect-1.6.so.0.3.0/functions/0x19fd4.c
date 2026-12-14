@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strlen、sprintf 的调用。
+// 功能：实现 direct_modules_explore_directory：处理相关业务逻辑；调用 strlen、sprintf、opendir、readdir_r、closedir，使用字符串 "/home/feng.yang/8269/8368-xu-prebuitsrc/prebu…"，并访问全局量 LAB_0001a050，根据条件分支处理。
 // 名称：direct_modules_explore_directory
 // 地址：0x19fd4
 // 组件：libdirect-1.6.so.0.3.0

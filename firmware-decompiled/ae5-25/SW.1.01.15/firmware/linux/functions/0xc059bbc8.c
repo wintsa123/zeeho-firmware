@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、scsi_attach_vpd 的调用。
+// 功能：重新扫描 SCSI 设备：加设备锁读取 VPD，并调用设备 handler/driver 的 rescan 回调。
 // 名称：scsi_rescan_device
 // 地址：0xc059bbc8
 // 组件：Linux

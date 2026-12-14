@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bt_vendor_tx_mct、driver_CsrPmemFree 的调用。
+// 功能：内部函数：作为内部辅助例程处理蓝牙协议栈相关逻辑；调用 bt_vendor_tx_mct、driver_CsrPmemFree、driver_CsrQueueLength、FUN_0002aa6c，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002aae8
 // 地址：0x2aae8
 // 组件：libGbtsDriver.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_is_valid、aws_fatal_assert 的调用。
+// 功能：连接多个字节缓冲区：遍历传入的缓冲区指针数组，逐个转换为游标并追加到目标缓冲区，追加失败即返回错误。
 // 名称：aws_byte_buf_cat
 // 地址：0x55c37e
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_http_message_destroy 的调用。
+// 功能：重置 ECS 请求上下文中的响应状态字段并销毁已保存的 HTTP 消息。
 // 名称：FUN_0041605a
 // 地址：0x41605a
 // 组件：libaws-cpp-sdk-core.so

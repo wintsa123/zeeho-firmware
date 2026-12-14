@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cJSON_AS4CPP_IsObject、std::__cxx11::string::c_str 的调用。
+// 功能：DocumentView::KeyExists(const string&) const：先要求当前节点为对象，再用 cJSON_GetObjectItemCaseSensitive 判断指定键是否存在（不区分值是否为 null）。
 // 名称：KeyExists
 // 地址：0x34775a
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_debug_print_msg、memcpy 的调用。
+// 功能：实现 mbedtls_ssl_psk_derive_premaster：处理相关业务逻辑；调用 memset、mbedtls_debug_print_msg、memcpy，使用字符串 "external/mbedtls/library/ssl_tls.c"，根据条件分支处理，读写参数对象字段。
 // 名称：mbedtls_ssl_psk_derive_premaster
 // 地址：0x26d18
 // 组件：libaiot.so

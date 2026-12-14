@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::_Rb_tree_decrement、std::_Rb_tree_insert_and_rebalance 的调用。
+// 功能：实现 _M_emplace_unique<std::pair<int,int>>：处理相关业务逻辑；调用 _M_emplace_unique<std::pair<int, int> >、std::pair<int_const,int>>> ::_M_emplace_unique<std::pair<int,int>>、operator_new、std::_Rb_tree_decrement、operator_delete，操作全局量 LAB_00012036、LAB_0001204a，根据条件分支处理，包含循…
 // 名称：_M_emplace_unique<std::pair<int,int>>
 // 地址：0x11fe8
 // 组件：libservice_common.so

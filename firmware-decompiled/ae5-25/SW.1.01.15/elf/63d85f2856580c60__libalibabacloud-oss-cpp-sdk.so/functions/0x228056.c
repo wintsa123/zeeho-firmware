@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __cmpexch_failure_order、compare_exchange_strong 的调用。
+// 功能：实现 compare_exchange_strong：检查条件或比较数据并返回判断结果；调用 __cmpexch_failure_order，返回处理结果。
 // 名称：compare_exchange_strong
 // 地址：0x228056
 // 组件：libalibabacloud-oss-cpp-sdk.so

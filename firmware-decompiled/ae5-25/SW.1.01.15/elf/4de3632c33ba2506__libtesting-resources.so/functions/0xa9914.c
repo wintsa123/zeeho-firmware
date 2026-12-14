@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 String::CStringEquals、EqFailure 的调用。
+// 功能：CmpHelperSTREQ：比较两个 C 字符串是否相等，不相等时调用 EqFailure 生成断言消息。
 // 名称：CmpHelperSTREQ
 // 地址：0xa9914
 // 组件：libtesting-resources.so

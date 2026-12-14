@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_0017cf3a、FUN_0018b040。
+// 功能：实现 GetBucketStat：查询、读取或获取所需数据；调用 AlibabaCloud::OSS::OssClient::GetBucketStat、FUN_0017cf3a、FUN_0018b040，返回处理结果。
 // 名称：GetBucketStat
 // 地址：0x17002a
 // 组件：libalibabacloud-oss-cpp-sdk.so

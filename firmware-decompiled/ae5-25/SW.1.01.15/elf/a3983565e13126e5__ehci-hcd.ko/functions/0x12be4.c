@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00012a94。
+// 功能：实现 ehci_platform_suspend：处理相关业务逻辑；调用 FUN_00012a94，根据条件分支处理，读写参数对象字段。
 // 名称：ehci_platform_suspend
 // 地址：0x12be4
 // 组件：ehci-hcd.ko

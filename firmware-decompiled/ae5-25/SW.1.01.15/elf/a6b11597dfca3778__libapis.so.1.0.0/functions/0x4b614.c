@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：处理 OTA 校验应答：记录日志后把 this+0xb2 的校验应答标志置 1。
 // 名称：otaVerifyMessageAck
 // 地址：0x4b614
 // 组件：libapis.so.1.0.0

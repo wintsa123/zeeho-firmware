@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 keyring_alloc 的调用。
+// 功能：为凭据安装线程 keyring 的实际实现：若 cred->thread_keyring 为空则调用 keyring_alloc 创建并实例化新线程 keyring 后挂入 cred，已存在则返回 0，失败返回错误码。
 // 名称：install_thread_keyring_to_cred.part.0
 // 地址：0xc050205c
 // 组件：Linux

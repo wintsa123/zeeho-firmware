@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、QReadWriteLock::QReadWriteLock 的调用。
+// 功能：内部函数：初始化全局对象并登记析构回调；调用 DataMemoryBarrier、__cxa_guard_acquire、QReadWriteLock::QReadWriteLock、__cxa_guard_release、__aeabi_atexit，操作全局量 DAT_00059130、DAT_00059144，根据条件分支处理，返回处理结果。
 // 名称：FUN_0003ad0c
 // 地址：0x3ad0c
 // 组件：libQt5DBus.so.5.3.2

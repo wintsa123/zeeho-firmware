@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDateTime::currentDateTime 的调用。
+// 功能：电池总览显示：把参数直接透传到 UI 槽 +0x1b4。
 // 名称：slots_battery_all
 // 地址：0x71d08
 // 组件：libcfeasyconnect.so

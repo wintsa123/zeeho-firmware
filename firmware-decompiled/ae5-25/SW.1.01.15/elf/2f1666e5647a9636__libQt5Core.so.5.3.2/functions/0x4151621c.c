@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_415174e8、FUN_414d7bdc。
+// 功能：实现 serialize：转换、编码或序列化数据；调用 QTimeZonePrivate::serialize、FUN_415174e8、FUN_414d7bdc，读写参数对象字段，返回处理结果。
 // 名称：serialize
 // 地址：0x4151621c
 // 组件：libQt5Core.so.5.3.2

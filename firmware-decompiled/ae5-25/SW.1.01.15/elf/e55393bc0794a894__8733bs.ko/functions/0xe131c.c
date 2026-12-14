@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 phydm_la_buffer_allocate、printk 的调用。
+// 功能：实现 phydm_la_set：设置、写入或发送数据；调用 phydm_la_buffer_allocate、printk、phydm_la_adc_smp_start，使用字符串 "[LA Set Success] LA_State=(%d) "，根据条件分支处理，读写参数对象字段。
 // 名称：phydm_la_set
 // 地址：0xe131c
 // 组件：8733bs.ko

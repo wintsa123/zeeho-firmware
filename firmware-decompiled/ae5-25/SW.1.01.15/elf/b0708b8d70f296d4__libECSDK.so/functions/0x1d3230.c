@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OBJ_NAME_do_all 的调用。
+// 功能：实现 EVP_CIPHER_do_all：处理相关业务逻辑；调用 OBJ_NAME_do_all，操作全局量 LAB_001d30ec_1。
 // 名称：EVP_CIPHER_do_all
 // 地址：0x1d3230
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMenu::menuAction、QWidget::insertAction 的调用。
+// 功能：实现 insertMenu：设置、写入或发送数据；调用 QMenuBar::insertMenu、QMenu::menuAction、QWidget::insertAction，返回处理结果。
 // 名称：insertMenu
 // 地址：0x418ed33a
 // 组件：libQt5Widgets.so.5.3.2

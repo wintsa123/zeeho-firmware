@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__memzero 的调用。
+// 功能：实现 I2C_SMBUS ioctl：从用户态复制 i2c_smbus_ioctl_data，校验地址与事务类型后调用 i2c_smbus_xfer，并把数据块拷回用户空间。
 // 名称：i2cdev_ioctl_smbus
 // 地址：0xc05ed62c
 // 组件：Linux

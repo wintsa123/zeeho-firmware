@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrSchedMessageGet、att_l2cap_handler 的调用。
+// 功能：实现 att_handler：处理相关业务逻辑；调用 CsrSchedMessageGet、__stack_chk_fail、att_l2cap_handler、att_register_req、att_unregister_req，使用字符串 "BLUESTACK_PANIC"，并访问全局量 DAT_002fd634，按多分支选择处理路径。
 // 名称：att_handler
 // 地址：0x279a60
 // 组件：libGbtsTask.so

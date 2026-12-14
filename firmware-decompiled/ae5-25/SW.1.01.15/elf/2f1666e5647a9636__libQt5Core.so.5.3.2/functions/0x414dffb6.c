@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414de02c、FUN_414dfdc0。
+// 功能：实现 reserveThread：处理相关业务逻辑；调用 QThreadPool::reserveThread、FUN_414de02c、FUN_414dfdc0，读写参数对象字段，返回处理结果。
 // 名称：reserveThread
 // 地址：0x414dffb6
 // 组件：libQt5Core.so.5.3.2

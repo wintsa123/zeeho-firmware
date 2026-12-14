@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTreeView::visualIndex、QTreeView::header 的调用。
+// 功能：实现 accessibleTree2Index：处理相关业务逻辑；调用 QTreeViewPrivate::accessibleTree2Index、QTreeView::visualIndex、QTreeView::header，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：accessibleTree2Index
 // 地址：0x4193d216
 // 组件：libQt5Widgets.so.5.3.2

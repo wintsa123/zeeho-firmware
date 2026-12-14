@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、OPENSSL_init_crypto 的调用。
+// 功能：实现 ASYNC_init_thread：初始化、分配或创建对象并建立所需关联；调用 ERR_put_error、OPENSSL_init_crypto、FUN_001138fc、CRYPTO_zalloc、OPENSSL_sk_new_reserve，使用字符串 "crypto/async/async.c"，并访问全局量 DAT_001dc934，根据条件分支处理。
 // 名称：ASYNC_init_thread
 // 地址：0x76f94
 // 组件：libcrypto.so.1.1

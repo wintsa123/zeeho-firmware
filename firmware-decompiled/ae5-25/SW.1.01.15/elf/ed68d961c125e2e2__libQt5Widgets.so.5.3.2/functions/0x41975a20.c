@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::mapRect、QRectF::contains 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_4197558e、FUN_4195f968、QTransform::mapRect、FUN_419702e6、QRectF::contains，操作全局量 LAB_41975af2、LAB_41975acc，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_41975a20
 // 地址：0x41975a20
 // 组件：libQt5Widgets.so.5.3.2

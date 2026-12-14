@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref 的调用。
+// 功能：QList<configItem>::node_copy：新分配 0x18 字节配置项节点，逐项复制四个 QString 共享指针（各增引用）及一个整数与一个共享指针，后者非空时增引用。
 // 名称：node_copy
 // 地址：0x114848
 // 组件：libdashclustoractivity.so

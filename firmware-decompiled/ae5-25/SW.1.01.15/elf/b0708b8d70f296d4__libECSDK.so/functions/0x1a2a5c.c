@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 pthread_mutex_lock、pthread_mutex_unlock、FUN_001b099c、FUN_0019ceb0、FUN_001a9238，使用字符串 "proxy"，并访问全局量 DAT_003624e0，根据条件分支处理。
 // 名称：FUN_001a2a5c
 // 地址：0x1a2a5c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：testing::Message 对 double 的左值输出重载，将浮点值写入内部 stringstream。
 // 名称：operator<<
 // 地址：0xc64c0
 // 组件：libtesting-resources.so

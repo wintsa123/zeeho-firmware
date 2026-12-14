@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、__android_log_print 的调用。
+// 功能：实现 goc_socket_av_vol_set：设置、写入或发送数据；调用 sprintf、ap_is_log_enable、get_log_level、__android_log_print、strlen，使用字符串 "vol %d "，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：goc_socket_av_vol_set
 // 地址：0x2b9bf4
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sysfs_remove_link、device_del 的调用。
+// 功能：注销 root device：移除 module 链接后执行 device_del 并释放引用。
 // 名称：root_device_unregister
 // 地址：0xc0583558
 // 组件：Linux

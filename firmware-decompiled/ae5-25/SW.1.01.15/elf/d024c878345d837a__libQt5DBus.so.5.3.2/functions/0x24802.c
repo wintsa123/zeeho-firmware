@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusError::name、QDBusError::message 的调用。
+// 功能：实现 operator<<：处理相关业务逻辑；调用 TEMPNAMEPLACEHOLDERVALUE、FUN_000248c4、QDBusError、QDBusError::name、FUN_000248ee，使用字符串 "QDBusError("，并访问全局量 DAT_00043ab7，读写参数对象字段。
 // 名称：operator<<
 // 地址：0x24802
 // 组件：libQt5DBus.so.5.3.2

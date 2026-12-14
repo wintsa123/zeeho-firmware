@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_ptr 的调用。
+// 功能：返回 const 节点内 pair<const string,JsonView> 的地址：通过 _Rb_tree_node 的 _M_valptr 计算 value 区偏移。
 // 名称：_M_valptr
 // 地址：0x3ebde2
 // 组件：libaws-cpp-sdk-core.so

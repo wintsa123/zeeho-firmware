@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、__inet_stream_connect 的调用。
+// 功能：流式套接字 connect 包装：对套接字加锁，调用 __inet_stream_connect 完成连接流程，随后释放锁并返回结果。
 // 名称：inet_stream_connect
 // 地址：0xc067a5d8
 // 组件：Linux

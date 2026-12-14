@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _CONF_get_string、ERR_put_error 的调用。
+// 功能：实现 NCONF_get_string：查询、读取或获取所需数据；调用 _CONF_get_string、ERR_put_error、ERR_add_error_data，使用字符串 "conf_lib.c"，根据条件分支处理，返回处理结果。
 // 名称：NCONF_get_string
 // 地址：0x215b4c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、binder_update_page_range 的调用。
+// 功能：释放 binder 事务缓冲区：校验状态与边界，解除页面映射，从空闲红黑树移除并与前后空闲块合并后重新插入，同时更新空闲空间统计。
 // 名称：binder_free_buf
 // 地址：0xc06106d0
 // 组件：Linux

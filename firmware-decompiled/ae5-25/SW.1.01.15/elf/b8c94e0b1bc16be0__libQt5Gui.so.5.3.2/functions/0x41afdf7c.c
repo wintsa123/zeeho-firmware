@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImageReader::format 的调用。
+// 功能：实现 format：转换、编码或序列化数据；调用 QMovie::format、QImageReader::format，返回处理结果。
 // 名称：format
 // 地址：0x41afdf7c
 // 组件：libQt5Gui.so.5.3.2

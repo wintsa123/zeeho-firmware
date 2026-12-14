@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 FT_Stream_ExtractFrame、FT_Stream_EnterFrame 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FT_Stream_ExtractFrame、FT_Stream_EnterFrame、FT_Stream_GetUShort、FT_Stream_GetULong、FT_Stream_ExitFrame，操作全局量 LAB_0003e122、LAB_0003e124，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_0003e0e0
 // 地址：0x3e0e0
 // 组件：libfreetype.so.6.11.1

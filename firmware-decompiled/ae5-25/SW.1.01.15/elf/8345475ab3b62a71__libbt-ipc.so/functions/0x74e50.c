@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：提交 ATT Prepare Write 请求参数：保存句柄、偏移、长度和数据指针，设置超时，置状态 0x31 并驱动写队列。
 // 名称：gatt_client_prepare_write
 // 地址：0x74e50
 // 组件：libbt-ipc.so

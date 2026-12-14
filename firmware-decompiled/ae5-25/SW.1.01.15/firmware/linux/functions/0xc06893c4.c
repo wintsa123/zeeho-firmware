@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __pskb_pull_tail、pskb_expand_head 的调用。
+// 功能：UDP封装的IPsec接收：解析UDP头并剥离，必要时扩展skb，调用xfrm4_rcv_encap交XFRM处理，失败释放。
 // 名称：xfrm4_udp_encap_rcv
 // 地址：0xc06893c4
 // 组件：Linux

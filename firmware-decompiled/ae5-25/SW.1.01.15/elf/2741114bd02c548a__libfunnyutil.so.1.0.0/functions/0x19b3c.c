@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::toUtf8_helper、std::__throw_logic_error 的调用。
+// 功能：实现 toStdString[abi:cxx11]：处理相关业务逻辑；调用 QString::toStdString_abi_cxx11_、QString::toUtf8_helper、std::__throw_logic_error、QByteArray::~QByteArray、__cxa_end_cleanup，使用字符串 "basic_string::_M_construct null not valid"，根据条件分支处理，读写参数对象字段。
 // 名称：toStdString[abi:cxx11]
 // 地址：0x19b3c
 // 组件：libfunnyutil.so.1.0.0

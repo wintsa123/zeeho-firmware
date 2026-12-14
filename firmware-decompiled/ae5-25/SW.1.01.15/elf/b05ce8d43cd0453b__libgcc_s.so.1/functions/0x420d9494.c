@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _Unwind_VRS_Get、_Unwind_VRS_Set 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_420d943c、_Unwind_VRS_Get、_Unwind_VRS_Set、_Unwind_VRS_Pop，操作全局量 LAB_420d94a2、LAB_420d9654，根据条件分支处理，包含循环遍历。
 // 名称：FUN_420d9494
 // 地址：0x420d9494
 // 组件：libgcc_s.so.1

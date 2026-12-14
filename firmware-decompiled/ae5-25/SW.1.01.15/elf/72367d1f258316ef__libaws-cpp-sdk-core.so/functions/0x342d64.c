@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00342d4e、FUN_0034311c。
+// 功能：调用包装器：从 Any_data 取出 DeepDeleteDirectory 回调对象并执行，返回删除是否成功。
 // 名称：FUN_00342d64
 // 地址：0x342d64
 // 组件：libaws-cpp-sdk-core.so

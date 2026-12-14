@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在未初始化内存上从 string 常量迭代器区间拷贝构造元素（uninitialized_copy 包装）。
 // 名称：uninitialized_copy<__gnu_cxx::__normal_iterator<std::__cxx11::string_const*,std::vector<std::__cxx11::string,std::allocator<std::__cxx11::string>>>,std::__cxx11::string*>
 // 地址：0xc93a2
 // 组件：libtesting-resources.so

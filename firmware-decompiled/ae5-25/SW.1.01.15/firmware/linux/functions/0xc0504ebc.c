@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：按名称与类型/掩码查找加密算法：若传入前端类型则经其 mask 转换回调计算 type/mask，否则补全默认标志；随后调用 crypto_larval_lookup 得到算法，必要时通过 crypto_probing_notify/crypto_larval_wait 等待算法探测注册，并处理 larval kill 与引用释放。
 // 名称：crypto_find_alg
 // 地址：0xc0504ebc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inode_lru_list_add 的调用。
+// 功能：把引用归零且不脏的 inode 加入 LRU：检查 i_state 无 DIRTY/SYNC/FREEING 等位、i_count 为零且 sb 处于 ACTIVE，才调用 inode_lru_list_add。
 // 名称：inode_add_lru
 // 地址：0xc04a36bc
 // 组件：Linux

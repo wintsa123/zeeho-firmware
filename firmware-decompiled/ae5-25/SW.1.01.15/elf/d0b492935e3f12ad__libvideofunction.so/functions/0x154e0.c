@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IPC_FunctionCall、memcpy 的调用。
+// 功能：实现 PE_ES_GetInitialInfo：查询、读取或获取所需数据；调用 memset、IPC_FunctionCall、printf、memcpy，使用字符串 "[ES][Err][%s:%d]%s"，根据条件分支处理，包含循环遍历。
 // 名称：PE_ES_GetInitialInfo
 // 地址：0x154e0
 // 组件：libvideofunction.so

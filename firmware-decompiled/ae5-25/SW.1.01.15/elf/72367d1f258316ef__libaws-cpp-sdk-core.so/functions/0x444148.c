@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_huffman_decoder_reset 的调用。
+// 功能：解码 HPACK 字符串：先解析长度前缀，再按 Huffman 标志选择直接复制或 Huffman 解码到目标字节缓冲，支持跨调用增量状态机并拒绝非法 EOS 符号与溢出长度
 // 名称：aws_hpack_decode_string
 // 地址：0x444148
 // 组件：libaws-cpp-sdk-core.so

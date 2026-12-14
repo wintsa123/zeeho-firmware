@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrMutexLock、CsrMutexUnlock 的调用。
+// 功能：实现 CsrBtCmDmSmAccessIndHandler：处理相关业务逻辑；调用 CsrMutexLock、CsrMutexUnlock、CsrBtBdAddrEq、__stack_chk_fail，操作全局量 LAB_001a10f2，按多分支选择处理路径，读写参数对象字段。
 // 名称：CsrBtCmDmSmAccessIndHandler
 // 地址：0x1a0ff4
 // 组件：libGbtsTask.so

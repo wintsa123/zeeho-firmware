@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：计算 TLS 1.3 PQ 混合共享密钥：校验连接 +0x24c/+0x250 为空且四组密钥缓冲非空，按握手角色调用 FUN_00508600 生成/解析 ECC 密钥，再用 FUN_00481d3c、FUN_004837d6 组合 ECDHE 与 KEM 结果，失败返回 -1。
 // 名称：FUN_004e450c
 // 地址：0x4e450c
 // 组件：libaws-cpp-sdk-core.so

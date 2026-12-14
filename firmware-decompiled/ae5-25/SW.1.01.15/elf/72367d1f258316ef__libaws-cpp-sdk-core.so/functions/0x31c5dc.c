@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_1 == 0。
+// 功能：向数组添加一个指向已有节点的引用节点（不复制节点数据），通过 clone 并设置引用标志实现共享
 // 名称：cJSON_AS4CPP_AddItemReferenceToArray
 // 地址：0x31c5dc
 // 组件：libaws-cpp-sdk-core.so

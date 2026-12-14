@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、_txgapk_backup_bb_registers_8733b 的调用。
+// 功能：实现 halrf_txgapk_8733b：处理相关业务逻辑；调用 printk、_txgapk_backup_bb_registers_8733b、_txgapk_backup_rf_registers_8733b、_txgapk_afe_setting_8733b、_txgapk_config_offset_table_8733b，使用字符串 "%s%sRTW: [RF] [TXGAPK] ************* TXGAPK S…"，根据条件分支处理，读写参数对象字段。
 // 名称：halrf_txgapk_8733b
 // 地址：0x10ca2c
 // 组件：8733bs.ko

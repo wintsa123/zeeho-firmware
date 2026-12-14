@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_credentials_is_anonymous 的调用。
+// 功能：校验 AWS 签名配置：检查配置指针、事件签名仅支持 SigV4、chunk/event 模式需显式凭据、region 与 service 必填；按算法校验凭据提供者或显式凭据存在，SigV4 需有效 access/secret key、S3 Express 还需 session token 且凭据非匿名，失败记录具体日志并报 0x1805 或 0x1813。
 // 名称：aws_validate_aws_signing_config_aws
 // 地址：0x41fd14
 // 组件：libaws-cpp-sdk-core.so

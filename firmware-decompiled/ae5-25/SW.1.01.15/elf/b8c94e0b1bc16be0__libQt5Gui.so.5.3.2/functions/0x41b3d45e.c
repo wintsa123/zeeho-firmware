@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTextFrame::parentFrame 的调用。
+// 功能：实现 currentTable：处理相关业务逻辑；调用 QTextCursor::currentTable、FUN_41b2e422、QTextFrame::parentFrame、FUN_41b3c594，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：currentTable
 // 地址：0x41b3d45e
 // 组件：libQt5Gui.so.5.3.2

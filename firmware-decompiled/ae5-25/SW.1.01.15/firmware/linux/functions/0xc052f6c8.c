@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、disableIRQinterrupts 的调用。
+// 功能：简化的 IDA 释放接口，回收指定 ID
 // 名称：ida_simple_remove
 // 地址：0xc052f6c8
 // 组件：Linux

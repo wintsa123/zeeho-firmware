@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：释放 cn 回调的引用计数，归零后递减其所属队列的引用计数并释放回调结构。
 // 名称：cn_queue_release_callback
 // 地址：0xc0581ebc
 // 组件：Linux

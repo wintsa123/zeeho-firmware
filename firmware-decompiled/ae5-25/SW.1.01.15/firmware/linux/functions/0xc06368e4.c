@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linkwatch_urgent_event、disableIRQinterrupts 的调用。
+// 功能：触发设备 linkwatch 事件：若设备尚未挂起，则设置 LINKWATCH_PENDING 标志、记录事件时间并调用 linkwatch_schedule_work 安排处理。
 // 名称：linkwatch_fire_event
 // 地址：0xc06368e4
 // 组件：Linux

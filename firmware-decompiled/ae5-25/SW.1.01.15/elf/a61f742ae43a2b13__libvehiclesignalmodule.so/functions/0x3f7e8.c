@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::mutex::lock、lock_guard 的调用。
+// 功能：在锁保护下事务性快照全部分片映射：依次将 queued、pending、failed、completed 四个红黑树复制到四个输出映射。
 // 名称：GetAllPartsTransactional
 // 地址：0x3f7e8
 // 组件：libvehiclesignalmodule.so

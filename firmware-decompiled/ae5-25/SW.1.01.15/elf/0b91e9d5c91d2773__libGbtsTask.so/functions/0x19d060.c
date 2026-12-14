@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 returnAclConnectionElement、CsrBtCmWriteDmLinkSuperVisionTimeoutHandler 的调用。
+// 功能：实现 CsrBtCmDmSmEncryptionChangeHandler：处理相关业务逻辑；调用 CsrBtCmWriteDmLinkSuperVisionTimeoutHandler、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：CsrBtCmDmSmEncryptionChangeHandler
 // 地址：0x19d060
 // 组件：libGbtsTask.so

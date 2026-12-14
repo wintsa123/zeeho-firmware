@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_handle、libMessageSendLater 的调用。
+// 功能：按 128 位 UUID 和句柄范围读取多个特征值：保存范围并复制 UUID，置状态 0x13 驱动请求。
 // 名称：gatt_client_read_value_of_characteristics_by_uuid128
 // 地址：0x74554
 // 组件：libbt-ipc.so

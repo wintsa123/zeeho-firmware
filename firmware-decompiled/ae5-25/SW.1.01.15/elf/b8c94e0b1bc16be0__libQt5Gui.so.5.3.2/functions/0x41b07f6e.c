@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_set_longjmp_fn、_setjmp 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_41b07e08、png_set_longjmp_fn、_setjmp、png_get_valid、png_get_gAMA，操作全局量 LAB_41b07f90、LAB_41b085fe，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41b07f6e
 // 地址：0x41b07f6e
 // 组件：libQt5Gui.so.5.3.2

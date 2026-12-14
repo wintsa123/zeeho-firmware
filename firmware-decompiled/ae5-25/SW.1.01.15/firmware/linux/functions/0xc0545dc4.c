@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：gpiolib 序列文件起始：把 seq_file 私有位置（+0x48）设为分隔符 "\n"，关中断后在全局 gpio_chip 链表中跳过由 *pos 指定的前导条目，返回当前位置的 chip 节点指针，链表为空或遍历尽返回 NULL。
 // 名称：gpiolib_seq_start
 // 地址：0xc0545dc4
 // 组件：Linux

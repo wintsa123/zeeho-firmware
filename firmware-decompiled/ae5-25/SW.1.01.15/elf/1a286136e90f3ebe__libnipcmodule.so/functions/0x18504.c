@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：Qt 迭代器辅助 destroy：释放 unsigned char 常量迭代器堆对象，空指针直接返回。
 // 名称：destroy
 // 地址：0x18504
 // 组件：libnipcmodule.so

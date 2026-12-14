@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 会话恢复：按当前时间选择可用的票据加密/解密密钥；主要调用 CARRY4、FUN_0049b7f0、FUN_004fbab4、FUN_004fd358；通过循环遍历或分批处理数据；返回计算结果或状态码。
 // 名称：FUN_004d1a84
 // 地址：0x4d1a84
 // 组件：libaws-cpp-sdk-core.so

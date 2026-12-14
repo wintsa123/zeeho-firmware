@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninitialized_copy_a<std::move_iterator<Aws::S3::Model::Error*>,Aws::S3::Model::Error*,Aws::S3:…：输出日志或调试信息；调用 std::move_iterator<Aws::S3::Model::Error*>,Aws::S3::Model::Error*>。
 // 名称：__uninitialized_copy_a<std::move_iterator<Aws::S3::Model::Error*>,Aws::S3::Model::Error*,Aws::S3::Model::Error>
 // 地址：0x2ef322
 // 组件：libaws-cpp-sdk-s3.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、HintPreloadData 的调用。
+// 功能：freezer 子系统 css online：加锁为 css 置位冻结标志，依据父 css 的冻结状态继承 FROZEN/FREEZING 位并相应递增全局 freezing 计数。
 // 名称：freezer_css_online
 // 地址：0xc045b494
 // 组件：Linux

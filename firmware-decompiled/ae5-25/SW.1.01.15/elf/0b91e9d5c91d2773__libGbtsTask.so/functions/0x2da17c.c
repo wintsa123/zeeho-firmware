@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、uuid128_to_str 的调用。
+// 功能：实现 CsrBtGattDiscoverCharacReq_struct：处理相关业务逻辑；调用 CsrPmemAlloc、ap_is_log_enable、get_log_level、uuid128_to_str、__android_log_print，使用字符串 "%s uuid:%s"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：CsrBtGattDiscoverCharacReq_struct
 // 地址：0x2da17c
 // 组件：libGbtsTask.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dbg_rtw_zmalloc、rtw_init_xmitframe 的调用。
+// 功能：实现 rtw_alloc_xmitframe_once：初始化、分配或创建对象并建立所需关联；调用 dbg_rtw_zmalloc、rtw_init_xmitframe、printk，使用字符串 "rtw_alloc_xmitframe_once"，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_alloc_xmitframe_once
 // 地址：0x57c5c
 // 组件：8821cs.ko

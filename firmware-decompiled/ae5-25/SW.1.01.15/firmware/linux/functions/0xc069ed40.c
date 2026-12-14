@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmemdup、snprintf 的调用。
+// 功能：为指定设备注册 IPv6 sysctl 表：kmemdup 复制模板表项，生成 net/ipv6/conf/<dev> 路径并注册，对 all/default 名称做特殊处理。
 // 名称：__addrconf_sysctl_register
 // 地址：0xc069ed40
 // 组件：Linux

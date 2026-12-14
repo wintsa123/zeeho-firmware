@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SCARRY4、disableIRQinterrupts 的调用。
+// 功能：释放请求固定的用户页：遍历页数组，处理页引用与标记、按需刷新 dcache，递减页计数并在归零时 put_page，最后把已锁页计数清零。
 // 名称：release_user_pages
 // 地址：0xc05167e0
 // 组件：Linux

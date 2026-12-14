@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ECContext::getWorkspace、fopen 的调用。
+// 功能：实现 installRV：处理相关业务逻辑；调用 CarbitECSDK::RVMirror::installRV、ECContext::getWorkspace、fopen、__errno_location、strerror，使用字符串 "wb"，并访问全局量 DAT_003468b0，根据条件分支处理。
 // 名称：installRV
 // 地址：0xf7e80
 // 组件：libECSDK.so

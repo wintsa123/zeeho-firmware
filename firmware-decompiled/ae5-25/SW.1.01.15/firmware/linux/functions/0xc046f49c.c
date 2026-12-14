@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：节点回收主流程：计算 anon/file 平衡、调用 shrink_active_list/shrink_inactive_list、shrink_slab 和压缩判断。
 // 名称：shrink_node
 // 地址：0xc046f49c
 // 组件：Linux

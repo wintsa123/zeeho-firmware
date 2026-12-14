@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTransform::type、glyph_metrics_t::transformed 的调用。
+// 功能：实现 boundingBox：处理相关业务逻辑；调用 QFontEngine::boundingBox、QTransform::type、glyph_metrics_t::transformed，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：boundingBox
 // 地址：0x41b0cad0
 // 组件：libQt5Gui.so.5.3.2

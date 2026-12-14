@@ -1,4 +1,4 @@
-// 功能：功能未能确认；电源管理接口 doWelcomeTask 通过 LAB_00013bc8 间接转交，实际处理方法待核。
+// 功能：PowerManagerModule 的信号发射包装(doWelcomeTask)：以 this、staticMetaObject 和信号索引 7 调用 0x13bc8 处的元对象激活函数，发出 doWelcomeTask 信号。
 // 名称：doWelcomeTask
 // 地址：0x16ba4
 // 组件：libpowermanagermodule.so

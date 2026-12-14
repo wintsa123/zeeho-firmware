@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：递减 pi_state 引用计数；归零时从 owner 链表摘除并在有 proxy owner 时解锁 rt_mutex，再按当前任务缓存状态决定释放或保留对象。
 // 名称：put_pi_state
 // 地址：0xc04509c8
 // 组件：Linux

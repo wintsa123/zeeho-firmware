@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QtPrivate::RefCount::ref、btnLongPress 的调用。
+// 功能：SpIconButton::longPressSlot：置位偏移 0x80 的长按标志，复制 buttonID 的 QString 后发出 btnLongPress 信号并析构临时串。
 // 名称：longPressSlot
 // 地址：0x41fe73d8
 // 组件：libcomwidgets.so.1.0.0

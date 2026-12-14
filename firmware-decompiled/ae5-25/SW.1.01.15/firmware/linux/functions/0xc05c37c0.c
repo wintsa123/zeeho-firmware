@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的保存路径（usb_store_new_id），调用 kmem_cache_alloc、driver_attach。
+// 功能：解析用户写入的 vid/pid/class 等字段，创建动态 USB 设备 ID 节点加入驱动 dynids 链表，必要时调用 driver_attach 重新探测设备。
 // 名称：usb_store_new_id
 // 地址：0xc05c37c0
 // 组件：Linux

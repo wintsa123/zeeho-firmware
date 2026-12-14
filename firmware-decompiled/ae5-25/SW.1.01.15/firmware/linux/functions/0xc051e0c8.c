@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的入队路径（blk_queue_update_dma_alignment），调用 software_udf。
+// 功能：设置 DMA 对齐掩码：对大于 4095 的值返回失败并触发告警，合法时与当前 dma_alignment 比较取较大值写入队列。
 // 名称：blk_queue_update_dma_alignment
 // 地址：0xc051e0c8
 // 组件：Linux

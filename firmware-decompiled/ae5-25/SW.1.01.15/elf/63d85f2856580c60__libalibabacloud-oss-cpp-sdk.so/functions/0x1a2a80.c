@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_001a2d58、FUN_001a2b1a。
+// 功能：实现 CreateRSA_NONEImpl：初始化、分配或创建对象并建立所需关联；调用 AlibabaCloud::OSS::AsymmetricCipher::CreateRSA_NONEImpl、FUN_001a2d58、shared_ptr<AlibabaCloud::OSS::AsymmetricCipherOpenssl,void>、FUN_001a2b1a，返回处理结果。
 // 名称：CreateRSA_NONEImpl
 // 地址：0x1a2a80
 // 组件：libalibabacloud-oss-cpp-sdk.so

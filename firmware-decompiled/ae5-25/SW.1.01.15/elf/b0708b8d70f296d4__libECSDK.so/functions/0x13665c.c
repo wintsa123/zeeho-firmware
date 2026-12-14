@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_self、std::thread::detach 的调用。
+// 功能：实现 delteThread：处理相关业务逻辑；调用 block、CarbitECSDK::OTAManager::delteThread、pthread_self、std::thread::detach、std::thread::join，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：delteThread
 // 地址：0x13665c
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo slot_MCUCOM_SIGNAL_SERVICE_EXPIRATION_TIMESTAMP 中可见请求重绘。
+// 功能：RideDataInfo::slot_MCUCOM_SIGNAL_SERVICE_EXPIRATION_TIMESTAMP：打印到期时间戳参数；界面可见时调用 updateExpireTimeAndFlag 更新到期时间与标志、setShowType 重算显示类型并刷新界面。
 // 名称：slot_MCUCOM_SIGNAL_SERVICE_EXPIRATION_TIMESTAMP
 // 地址：0x12d970
 // 组件：libdashclustoractivity.so

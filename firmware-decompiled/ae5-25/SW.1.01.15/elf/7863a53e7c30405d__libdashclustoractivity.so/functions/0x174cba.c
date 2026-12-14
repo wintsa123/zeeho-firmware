@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemView::currentIndex、FirstBaseWidget::SetSelectRow 的调用。
+// 功能：MessageCenter::DownOperator 下移选中项：取当前行索引，若已到末尾(虚函数返回行数-1)则回到 0，否则加 1，并用 SetSelectRow 更新选中行。
 // 名称：DownOperator
 // 地址：0x174cba
 // 组件：libdashclustoractivity.so

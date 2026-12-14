@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：BPF 负偏移加载辅助：把 k 在 SKF_NET_OFF/SKF_LL_OFF 区间的负偏移换算成 skb 的 network/mac header 地址，并检查目标缓冲区是否落在 skb 的 head 到 tail 范围内，越界返回 NULL。
 // 名称：bpf_internal_load_pointer_neg_helper
 // 地址：0xc045e9f0
 // 组件：Linux

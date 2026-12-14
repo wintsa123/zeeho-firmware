@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_remove、btFree 的调用。
+// 功能：取消运行循环中指定消息码的所有队列消息并释放。
 // 名称：MessageCancel
 // 地址：0x53774
 // 组件：libbt-ipc.so

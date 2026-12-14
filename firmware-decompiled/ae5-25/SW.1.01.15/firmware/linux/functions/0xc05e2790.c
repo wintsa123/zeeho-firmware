@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、__kmalloc 的调用。
+// 功能：IAP-EAN 写接口：按环形槽位 kmalloc 接收缓冲区，arm_copy_from_user 拷贝用户数据，0x800 上限内构造 usb_request 并提交到端点队列。
 // 名称：iap_ean_write
 // 地址：0xc05e2790
 // 组件：Linux

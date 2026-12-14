@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tty_get_pgrp、kill_pgrp 的调用。
+// 功能：向 tty 前台进程组发送信号：tty_get_pgrp 取 pid，kill_pgrp 发送指定信号，最后 put_pid
 // 名称：__isig
 // 地址：0xc055432c
 // 组件：Linux

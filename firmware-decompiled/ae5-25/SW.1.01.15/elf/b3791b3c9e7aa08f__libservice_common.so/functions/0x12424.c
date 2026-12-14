@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 param_2 写入 p_Var1 偏移 4 处的操作。
+// 功能：实现 _M_copy<std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Alloc_node>：初始化、分配或创建对象并建立所需关联；调用 std::_Identity<int>, std::less<int>, std::allocator<int> >::_Alloc_node>、std::_Identity<int>,std::less<int>,std::allocator<int>>::_A…
 // 名称：_M_copy<std::_Rb_tree<int,int,std::_Identity<int>,std::less<int>,std::allocator<int>>::_Alloc_node>
 // 地址：0x12424
 // 组件：libservice_common.so

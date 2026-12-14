@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 secure_tcp_sequence_number 的调用。
+// 功能：生成 IPv4 TCP 初始序号：调用 secure_tcp_sequence_number，结合四元组生成随机化 ISN 并返回。
 // 名称：tcp_v4_init_sequence
 // 地址：0xc066b384
 // 组件：Linux

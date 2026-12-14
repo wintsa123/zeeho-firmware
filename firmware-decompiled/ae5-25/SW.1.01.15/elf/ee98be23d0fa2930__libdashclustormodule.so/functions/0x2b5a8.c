@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dashclustorModule_getBtDeviceVersion、QtPrivate::RefCount::ref 的调用。
+// 功能：ATE 版本请求：调用 dashclustorModule_getBtDeviceVersion 取版本后发出 m_signal_ateTestBtVersion。
 // 名称：ate_reqBtDeviceVersion
 // 地址：0x2b5a8
 // 组件：libdashclustormodule.so

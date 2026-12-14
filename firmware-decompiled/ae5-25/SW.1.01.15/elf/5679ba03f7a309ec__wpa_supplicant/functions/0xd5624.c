@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见返回表达式 iVar2 + 1。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000cbd4c、FUN_00020a34、networks，使用字符串 "No enabled networks (%d disabled networks)"，根据条件分支处理，包含循环遍历。
 // 名称：FUN_000d5624
 // 地址：0xd5624
 // 组件：wpa_supplicant

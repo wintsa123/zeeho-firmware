@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rfc_send_modem_status_req 的调用。
+// 功能：实现 rfc_af_client_msc_request：处理相关业务逻辑；调用 rfc_send_modem_status_req、__stack_chk_fail，根据条件分支处理，读写参数对象字段。
 // 名称：rfc_af_client_msc_request
 // 地址：0x28037c
 // 组件：libGbtsTask.so

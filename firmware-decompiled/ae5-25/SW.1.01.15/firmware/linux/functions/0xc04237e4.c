@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable_common 的调用。
+// 功能：检查当前进程对 inode 的 capability：先做 ns_capable_common，再确认 inode 的 uid/gid 映射有效。
 // 名称：capable_wrt_inode_uidgid
 // 地址：0xc04237e4
 // 组件：Linux

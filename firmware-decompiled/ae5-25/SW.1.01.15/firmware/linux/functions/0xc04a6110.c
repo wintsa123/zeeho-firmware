@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：seqlock 保护的 mount 引用确认：mount_lock 序号已变返回 1 重试，指针为空返回 0；递增引用后复查序号，失败时按 MNT_SYNC_UMOUNT/MNT_RCU_EXPIRED 等标志回退计数并返回 1 或 -1
 // 名称：__legitimize_mnt
 // 地址：0xc04a6110
 // 组件：Linux

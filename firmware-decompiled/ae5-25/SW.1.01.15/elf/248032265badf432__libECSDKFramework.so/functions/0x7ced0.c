@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 decltype、__pbase_type_info 的调用。
+// 功能：__cxxabiv1::__pbase_type_info::__do_catch：判断异常类型匹配，若目标是 nullptr 类型则允许匹配指针/成员指针并输出空指针，否则按 pointee 类型递归匹配并比较 cv 限定。
 // 名称：__do_catch
 // 地址：0x7ced0
 // 组件：libECSDKFramework.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 param_1 偏移 0x100 处的操作。
+// 功能：实现 core_mqtt_get_nwkstats：查询、读取或获取所需数据；根据条件分支处理，包含循环遍历，读写参数对象字段，使用常量 0x110、0x100。
 // 名称：core_mqtt_get_nwkstats
 // 地址：0x36eb4
 // 组件：libaiot.so

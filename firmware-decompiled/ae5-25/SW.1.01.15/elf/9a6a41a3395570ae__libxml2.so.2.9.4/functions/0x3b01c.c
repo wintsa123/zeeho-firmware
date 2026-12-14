@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlErrMemory、xmlNextChar 的调用。
+// 功能：实现 xmlParseEntityValue：解析输入并执行相应处理流程；调用 FUN_00035ac8、xmlErrMemory、FUN_00037af0、xmlNextChar、xmlCurrentChar，使用字符串 "EntityValue: \'%c\' forbidden except for enti…"，并访问全局量 LAB_0003b2b2，根据条件分支处理。
 // 名称：xmlParseEntityValue
 // 地址：0x3b01c
 // 组件：libxml2.so.2.9.4

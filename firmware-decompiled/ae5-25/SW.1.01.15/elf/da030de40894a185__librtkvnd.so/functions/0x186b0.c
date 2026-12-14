@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug 的调用。
+// 功能：实现 rtk_get_patch_entry：查询、读取或获取所需数据；调用 malloc、bw_debug、free，使用字符串 "rtk_get_patch_entry: failed to allocate mem f…"，根据条件分支处理，包含循环遍历。
 // 名称：rtk_get_patch_entry
 // 地址：0x186b0
 // 组件：librtkvnd.so

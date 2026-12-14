@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Now、ToLocalTimeString_abi_cxx11_ 的调用。
+// 功能：DateTime::CalculateLocalTimestampAsString：构造当前时间的 DateTime 后调用其 ToLocalTimeString 生成本地时间戳字符串。
 // 名称：CalculateLocalTimestampAsString[abi:cxx11]
 // 地址：0x340cac
 // 组件：libaws-cpp-sdk-core.so

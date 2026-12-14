@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 TestInfo::result、TestResult::Failed 的调用。
+// 功能：Brief 打印器处理测试结束：仅在测试失败时输出失败测试名与参数信息。
 // 名称：OnTestEnd
 // 地址：0xad410
 // 组件：libtesting-resources.so

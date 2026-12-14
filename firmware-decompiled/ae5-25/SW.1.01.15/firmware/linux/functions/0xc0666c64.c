@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __alloc_skb、dst_release 的调用。
+// 功能：构造 SYN-ACK 报文：分配 skb、压入 TCP 头、设置序号/确认号、窗口、MSS/时间戳/SACK 等选项并设置校验和，返回构造好的 skb。
 // 名称：tcp_make_synack
 // 地址：0xc0666c64
 // 组件：Linux

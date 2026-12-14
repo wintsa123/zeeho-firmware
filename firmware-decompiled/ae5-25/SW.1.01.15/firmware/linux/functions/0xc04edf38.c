@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devm_kmalloc、debugfs_create_file 的调用。
+// 功能：创建由设备资源管理的 debugfs seq_file：devm_kmalloc 分配 show 回调与设备上下文，再调用 debugfs_create_file 以 0444 权限建文件。
 // 名称：debugfs_create_devm_seqfile
 // 地址：0xc04edf38
 // 组件：Linux

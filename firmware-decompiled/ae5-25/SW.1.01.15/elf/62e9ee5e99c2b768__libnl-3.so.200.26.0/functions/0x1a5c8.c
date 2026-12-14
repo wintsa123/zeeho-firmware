@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nl_data_get、nl_data_get_size 的调用。
+// 功能：实现 nl_data_cmp：处理相关业务逻辑；调用 nl_data_get、nl_data_get_size、memcmp，根据条件分支处理，返回处理结果。
 // 名称：nl_data_cmp
 // 地址：0x1a5c8
 // 组件：libnl-3.so.200.26.0

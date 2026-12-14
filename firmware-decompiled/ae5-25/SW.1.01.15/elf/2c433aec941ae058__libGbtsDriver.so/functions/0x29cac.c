@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 driver_get_log_level、driver_CsrPmemAlloc 的调用。
+// 功能：实现 driver_bt_vendor_mct_download_patch：处理相关业务逻辑；调用 driver_get_log_level、fprintf、driver_CsrPmemAlloc、bt_vendor_tx_mct、driver_set_patch_done，使用字符串 "[GOC-D] patch by vendor:%s%s"，根据条件分支处理。
 // 名称：driver_bt_vendor_mct_download_patch
 // 地址：0x29cac
 // 组件：libGbtsDriver.so

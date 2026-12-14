@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlFreeStreamCtxt 的调用。
+// 功能：实现 xmlPatternGetStreamCtxt：查询、读取或获取所需数据；调用 xmlFreeStreamCtxt，操作全局量 LAB_000a27e0，根据条件分支处理，包含循环遍历。
 // 名称：xmlPatternGetStreamCtxt
 // 地址：0xa2784
 // 组件：libxml2.so.2.7.8

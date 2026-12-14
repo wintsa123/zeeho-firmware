@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、sem_post 的调用。
+// 功能：实现 GL_QueueSend：设置、写入或发送数据；调用 s、pthread_mutex_lock、printf、memcpy、sem_post，使用字符串 "[gsl][gsl]Err-%s(),line=%d: The queueId is in…"，根据条件分支处理，读写参数对象字段。
 // 名称：GL_QueueSend
 // 地址：0x1187c
 // 组件：libgsl.so

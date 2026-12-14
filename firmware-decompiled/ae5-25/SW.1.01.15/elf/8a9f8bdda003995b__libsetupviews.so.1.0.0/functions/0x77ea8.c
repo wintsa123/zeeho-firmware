@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::hide、SpIconButton::setIsDown 的调用。
+// 功能：SetupEqView::eqBtnClicked：切换到 EQ 编辑页，隐藏/显示对应控件、同步两个图标按钮按下状态并调用 updateEqDefault 刷新默认 EQ 曲线。
 // 名称：eqBtnClicked
 // 地址：0x77ea8
 // 组件：libsetupviews.so.1.0.0

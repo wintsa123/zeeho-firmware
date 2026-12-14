@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDBusMessage::QDBusMessage、QMutex::QMutex 的调用。
+// 功能：内部函数：作为内部辅助例程处理实时内核/线程同步相关逻辑；调用 QDBusMessage::QDBusMessage、QMutex::QMutex、QWaitCondition::QWaitCondition，读写参数对象字段，返回处理结果。
 // 名称：FUN_0002aadc
 // 地址：0x2aadc
 // 组件：libQt5DBus.so.5.3.2

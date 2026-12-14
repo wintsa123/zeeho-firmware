@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 swap、function 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_002903c0、FUN_002903d6、swap、function，返回处理结果。
 // 名称：FUN_0028b654
 // 地址：0x28b654
 // 组件：libaws-cpp-sdk-s3.so

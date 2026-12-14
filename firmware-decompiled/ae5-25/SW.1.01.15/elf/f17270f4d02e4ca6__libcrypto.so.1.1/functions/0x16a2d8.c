@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509V3_EXT_get_nid、ERR_put_error 的调用。
+// 功能：实现 X509V3_EXT_i2d：处理相关业务逻辑；调用 X509V3_EXT_get_nid、ERR_put_error、FUN_00169e44，使用字符串 "crypto/x509v3/v3_conf.c"，根据条件分支处理，返回处理结果。
 // 名称：X509V3_EXT_i2d
 // 地址：0x16a2d8
 // 组件：libcrypto.so.1.1

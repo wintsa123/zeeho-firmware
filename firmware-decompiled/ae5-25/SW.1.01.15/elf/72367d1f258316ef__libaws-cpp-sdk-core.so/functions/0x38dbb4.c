@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 GetLength、CryptoBuffer::CryptoBuffer 的调用。
+// 功能：DecryptBuffer：对输入密文调用 EVP_DecryptUpdate，输出解密明文并累计长度。
 // 名称：DecryptBuffer
 // 地址：0x38dbb4
 // 组件：libaws-cpp-sdk-core.so

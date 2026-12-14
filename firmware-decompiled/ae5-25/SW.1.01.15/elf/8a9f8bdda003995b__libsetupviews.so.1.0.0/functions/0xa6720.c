@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QTimer::QTimer、QObject::connect 的调用。
+// 功能：SetupMicrophoneTest 合并槽/信号分发（编译器内联副本）：初始化信号连接与输出源（S+Mic_APP/S+none_APP）、开始/停止测试（AudioControl::setOutputSource、QTimer::start/stop）、timerOut 读取麦克风采样并更新柱高、返回按钮日志 exit microphone test. 与 deleteLater。
 // 名称：FUN_000a6720
 // 地址：0xa6720
 // 组件：libsetupviews.so.1.0.0

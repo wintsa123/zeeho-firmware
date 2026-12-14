@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 400 · 未确认 51 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
+正文 400 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 10 · 已解释 0 · 剩余疑点 10
 
 原件路径 `filesystems/spsdk/lib/libvolume_common.so.2.4.1`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库 · getInterfaceDescriptor、getVolume、setConfigFile。以下功能依据静态注释推断。
+共享库 · startup、shutdown、getVolumeCount。以下功能依据静态注释推断。
 
-- [0x1c5f4](functions/0x1c5f4.c) IVolumeManager：读取 InterfaceDescriptor。
-- [0x1c640](functions/0x1c640.c) BnVolumeManager：读取 音量。
-- [0x1c658](functions/0x1c658.c) BnVolumeManager：设置 ConfigFile。
+- [0x1c610](functions/0x1c610.c) 实现 startup：处理相关业务逻辑；调用 volume::BnVolumeManager::startup，返回处理结果。
+- [0x1c620](functions/0x1c620.c) 实现 shutdown：清理、释放相关资源或注销对象；调用 volume::BnVolumeManager::shutdown，返回处理结果。
+- [0x1c630](functions/0x1c630.c) 实现 getVolumeCount：检查条件或比较数据并返回判断结果；调用 volume::BnVolumeManager::getVolumeCount，返回处理结果。
 
 ## 调用线索
 

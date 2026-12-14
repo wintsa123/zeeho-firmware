@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_is_valid 的调用。
+// 功能：按头名称删除所有匹配项：调用 0x44e184 扫描整个头集合，删除所有同名头
 // 名称：aws_http_headers_erase
 // 地址：0x44e20a
 // 组件：libaws-cpp-sdk-core.so

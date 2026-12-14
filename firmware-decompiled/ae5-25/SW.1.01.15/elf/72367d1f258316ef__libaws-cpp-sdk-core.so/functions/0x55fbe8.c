@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_register_error_info、aws_register_log_subject_info_list 的调用。
+// 功能：初始化 aws-c-common 库：以全局标志保证只执行一次，注册错误与日志主题、初始化线程管理和 JSON 模块，动态加载 libnuma.so/.so.1/.so.2 并解析 NUMA 相关符号，通过总线/日志记录结果。
 // 名称：aws_common_library_init
 // 地址：0x55fbe8
 // 组件：libaws-cpp-sdk-core.so

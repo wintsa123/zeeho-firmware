@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmiocpy 的调用。
+// 功能：若密钥地址不满足算法对齐要求，则 kmalloc 对齐缓冲并拷贝密钥后调用底层 setkey，完成后清零并 kfree；密钥已对齐时直接调用。
 // 名称：crypto_aead_setkey
 // 地址：0xc0506a6c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：输出 timerfd 文件描述符信息：关中断读取剩余到期时间与周期并换算为 timespec，用 seq_printf 打印 clockid、ticks、settime flags、it_value 与 it_interval
 // 名称：timerfd_show
 // 地址：0xc04bbb54
 // 组件：Linux

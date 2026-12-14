@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 metadata_dst_alloc、mmiocpy 的调用。
+// 功能：为 skb 生成/刷新设备元数据目的缓存（metadata dst）：要求 netdev_ops 提供 ndo_fill_metadata_dst；若已有 metadata dst，则分配同尺寸新对象、复制其内容、替换 skb->_skb_refdst 并调用驱动回调完成填充；失败返回 -ENOMEM/-EINVAL。
 // 名称：dev_fill_metadata_dst
 // 地址：0xc0623ff8
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 findNode、QtPrivate::RefCount::ref 的调用。
+// 功能：AudioControlPrivate::trackNameFromQtToSp()：在 (this+0x1c) 的 QHash<QString,QString> 中按 QString 键查找节点，找到则取对应值字符串写入 param_2，未找到写入空串。
 // 名称：trackNameFromQtToSp
 // 地址：0x411f4
 // 组件：libapis.so.1.0.0

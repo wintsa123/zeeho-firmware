@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlInitParser、xmlCreateMemoryParserCtxt 的调用。
+// 功能：实现 xmlSAXUserParseMemory：解析输入并执行相应处理流程；调用 xmlInitParser、xmlCreateMemoryParserCtxt、__xmlDefaultSAXHandler、FUN_000334c4、xmlParseDocument，根据条件分支处理，返回处理结果。
 // 名称：xmlSAXUserParseMemory
 // 地址：0x3fb7e
 // 组件：libxml2.so.2.7.8

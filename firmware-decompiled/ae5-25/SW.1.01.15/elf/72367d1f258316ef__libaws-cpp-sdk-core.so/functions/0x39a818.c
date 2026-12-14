@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 AddHeadersToRequest、map 的调用。
+// 功能：根据服务请求构造 HttpRequest：解析 URI/方法/查询串，添加头、校验和与请求体，并应用重试/签名相关配置。
 // 名称：BuildHttpRequest
 // 地址：0x39a818
 // 组件：libaws-cpp-sdk-core.so

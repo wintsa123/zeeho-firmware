@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_if_up、rtw_xmit 的调用。
+// 功能：实现 _rtw_xmit_entry：处理相关业务逻辑；调用 rtw_if_up、rtw_xmit、printk、_rtw_skb_free，使用字符串 "%s%sRTW: MP_TX_DROP_OS_FRAME "，根据条件分支处理，读写参数对象字段。
 // 名称：_rtw_xmit_entry
 // 地址：0x78504
 // 组件：8733bs.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、mmc_release_host 的调用。
+// 功能：实现 sdio_release_host：清理、释放相关资源或注销对象；调用 warn_slowpath_null、mmc_release_host，使用字符串 "drivers/mmc/core/sdio_io.c"，根据条件分支处理。
 // 名称：sdio_release_host
 // 地址：0x18d54
 // 组件：mmc_core.ko

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 seq_printf 的调用。
+// 功能：nsfs 路径显示(show_path)：从 inode->i_private? 取命名空间描述结构，用 seq_printf 输出 "<ns_ops 名>:[<inum>]" 形式文本，名称取自 ns 结构首字段指向，编号取 inode+0x28 所指结构偏移 0x24 的字段，返回 0。
 // 名称：nsfs_show_path
 // 地址：0xc04af0e4
 // 组件：Linux

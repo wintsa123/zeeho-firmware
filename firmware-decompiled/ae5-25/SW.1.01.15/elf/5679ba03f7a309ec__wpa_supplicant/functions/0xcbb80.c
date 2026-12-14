@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见计算字符串长度、复制字符串并分配存储空间的操作。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 FUN_000204c8、strlen、FUN_000208e8、FUN_000d4d9c、free，使用字符串 "CTRL_IFACE: response handle field=%s"，并访问全局量 LAB_00142bc2_1，按多分支选择处理路径。
 // 名称：FUN_000cbb80
 // 地址：0xcbb80
 // 组件：wpa_supplicant

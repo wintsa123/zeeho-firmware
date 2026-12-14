@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_add 的调用。
+// 功能：注册特征值更新监听器：记录回调函数、特征句柄和可选 CCCD 句柄，并挂入全局监听链表。
 // 名称：gatt_client_listen_for_characteristic_value_updates
 // 地址：0x73f90
 // 组件：libbt-ipc.so

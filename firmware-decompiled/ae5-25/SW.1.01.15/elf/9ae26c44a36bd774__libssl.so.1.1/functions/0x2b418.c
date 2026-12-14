@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_free、BIO_ctrl 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 BIO_free、BIO_ctrl、EVP_MD_CTX_new、FUN_00030544、EVP_DigestInit_ex，使用字符串 "ssl/s3_enc.c"，并访问全局量 LAB_0002b42a，根据条件分支处理。
 // 名称：FUN_0002b418
 // 地址：0x2b418
 // 组件：libssl.so.1.1

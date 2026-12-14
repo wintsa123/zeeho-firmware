@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 calloc、memcpy 的调用。
+// 功能：实现 _authenticate：处理相关业务逻辑；调用 FUN_41e25938、calloc、malloc、memcpy、getpublickey，操作全局量 LAB_41e21c5e、LAB_41e21d32，按多分支选择处理路径，包含循环遍历。
 // 名称：_authenticate
 // 地址：0x41e2031c
 // 组件：libc-2.30.so

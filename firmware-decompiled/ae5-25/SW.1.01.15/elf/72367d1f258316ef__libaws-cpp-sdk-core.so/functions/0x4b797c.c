@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：NPN 协议协商：计算 NPN 负载所需的对齐填充长度；先检查 param_2 是否为空；把结果写入输出参数 *param_2；返回计算结果或状态码。
 // 名称：FUN_004b797c
 // 地址：0x4b797c
 // 组件：libaws-cpp-sdk-core.so

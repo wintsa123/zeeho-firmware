@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：互斥锁可中断慢路径：先尝试原子取锁(计数1→0)成功则返回0；否则把等待节点挂入锁等待队列并循环尝试获取，等待通过 schedule_preempt_disabled 睡眠；若 TIF_SIGPENDING 置位则返回 -EINTR(-4)，成功取锁后若队列仅剩自己则把计数恢复为0。
 // 名称：__mutex_lock_interruptible_slowpath
 // 地址：0xc06cd7e8
 // 组件：Linux

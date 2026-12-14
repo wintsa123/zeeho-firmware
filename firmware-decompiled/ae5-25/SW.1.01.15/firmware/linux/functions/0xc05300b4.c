@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_init、kobject_set_name_vargs 的调用。
+// 功能：初始化 kobject 后添加：组合 kobject_init 与带名称的注册流程
 // 名称：kobject_init_and_add
 // 地址：0xc05300b4
 // 组件：Linux

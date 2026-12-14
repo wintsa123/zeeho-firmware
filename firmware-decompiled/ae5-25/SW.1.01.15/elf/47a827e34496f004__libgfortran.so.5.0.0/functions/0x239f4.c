@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __errno_location、strlen 的调用。
+// 功能：实现 _gfortran_os_error：输出日志或调试信息；调用 FUN_00023844、__errno_location、FUN_00023940、strlen、writev，使用字符串 "Operating system error:"。
 // 名称：_gfortran_os_error
 // 地址：0x239f4
 // 组件：libgfortran.so.5.0.0

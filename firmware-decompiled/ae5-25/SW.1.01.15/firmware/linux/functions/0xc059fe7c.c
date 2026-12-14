@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blk_queue_write_cache 的调用。
+// 功能：读取设备缓存字节标志后设置请求队列的写缓存能力。
 // 名称：sd_set_flush_flag
 // 地址：0xc059fe7c
 // 组件：Linux

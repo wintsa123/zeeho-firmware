@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_hash_iter_begin、aws_hash_iter_done 的调用。
+// 功能：向端点求值作用域添加/深拷贝变量：遍历哈希表复制参数值，失败回滚并记录错误；入参 param_1、param_2、param_3，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_0054cc82
 // 地址：0x54cc82
 // 组件：libaws-cpp-sdk-core.so

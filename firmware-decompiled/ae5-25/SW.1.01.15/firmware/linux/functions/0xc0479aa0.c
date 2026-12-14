@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_user_pages 的调用。
+// 功能：mlock/预取时预查 VMA 区间：对 [start,end) 调用 __get_user_pages 带 FOLL_TOUCH/FOLL_NOWAIT 等标志预取用户页并点亮页表，返回处理的页数或错误。
 // 名称：populate_vma_page_range
 // 地址：0xc0479aa0
 // 组件：Linux

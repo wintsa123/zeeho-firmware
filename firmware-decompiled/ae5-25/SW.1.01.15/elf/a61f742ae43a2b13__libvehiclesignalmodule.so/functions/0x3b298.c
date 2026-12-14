@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Transfer::TransferManager::DoDownload、Aws::Transfer::TransferManager::RemoveTask 的调用。
+// 功能：执行器中的下载任务包装（一）：调用 TransferManager::DoDownload 后移除该任务。
 // 名称：FUN_0003b298
 // 地址：0x3b298
 // 组件：libvehiclesignalmodule.so

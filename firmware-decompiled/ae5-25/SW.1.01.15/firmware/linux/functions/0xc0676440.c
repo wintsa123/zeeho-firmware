@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 consume_skb、skb_clone 的调用。
+// 功能：ARP 接收入口：丢弃回环或标记非法设备的报文，克隆 skb 并调整数据区拉取 ARP 头，校验硬件类型与协议类型后调用 arp_process，失败释放 skb 并返回 1。
 // 名称：arp_rcv
 // 地址：0xc0676440
 // 组件：Linux

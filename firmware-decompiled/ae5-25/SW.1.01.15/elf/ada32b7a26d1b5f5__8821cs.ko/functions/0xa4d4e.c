@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_cfg80211_dev_get_total_txpwr_target_mbm 的调用。
+// 功能：实现 phy_is_txpwr_user_target_specified：检查条件或比较数据并返回判断结果；调用 rtw_cfg80211_dev_get_total_txpwr_target_mbm，读写参数对象字段，返回处理结果。
 // 名称：phy_is_txpwr_user_target_specified
 // 地址：0xa4d4e
 // 组件：8821cs.ko

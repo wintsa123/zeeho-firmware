@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_get_cpu_flags、sws_rgb2rgb_init 的调用。
+// 功能：实现 sws_init_context：中止执行流程或报告断言失败；调用 av_get_cpu_flags、sws_rgb2rgb_init、FUN_000131f0、av_log、sws_setColorspaceDetails，使用字符串 "deprecated pixel format used, make sure you d…"，并访问全局量 DAT_000611ec，根据条件分支处理。
 // 名称：sws_init_context
 // 地址：0x1440c
 // 组件：libswscale.so.3.1.101

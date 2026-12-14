@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 close 的调用。
+// 功能：实现 outsig_deinit：清理、释放相关资源或注销对象；调用 close。
 // 名称：outsig_deinit
 // 地址：0x1468f0
 // 组件：libECSDK.so

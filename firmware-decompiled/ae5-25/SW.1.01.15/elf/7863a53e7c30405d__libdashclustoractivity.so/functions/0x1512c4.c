@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、DeviceListItemData::DeviceListItemData 的调用。
+// 功能：追加“查找设备”项：构造 DeviceListItemData，设置类型字段为 5，并追加到模型。
 // 名称：AddFindDeviceItem
 // 地址：0x1512c4
 // 组件：libdashclustoractivity.so

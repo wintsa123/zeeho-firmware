@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaType::typeName、QByteArray::reserve 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 QMetaType::typeName、FUN_0003c4b2、QByteArray::reserve、QByteArray::append、QByteArray::endsWith，操作全局量 DAT_000591d4、LAB_0003e56a_1，根据条件分支处理，返回处理结果。
 // 名称：FUN_0003dbd0
 // 地址：0x3dbd0
 // 组件：libQt5DBus.so.5.3.2

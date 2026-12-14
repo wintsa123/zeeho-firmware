@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_from_buf、aws_xml_parse 的调用。
+// 功能：解析 STS Web Identity 错误响应 XML：调用 XML 解析并返回是否命中可重试错误标志，解析失败记录日志并清标志。
 // 名称：FUN_0041a980
 // 地址：0x41a980
 // 组件：libaws-cpp-sdk-core.so

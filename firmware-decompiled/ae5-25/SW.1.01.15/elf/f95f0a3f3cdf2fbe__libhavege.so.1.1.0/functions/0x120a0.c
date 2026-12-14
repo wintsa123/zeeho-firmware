@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strtol、snprintf 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 strtol、snprintf、strcmp、FUN_00011ea8、builtin_strncpy，使用字符串 "index%d"，并访问全局量 LAB_00011b68_1，根据条件分支处理。
 // 名称：FUN_000120a0
 // 地址：0x120a0
 // 组件：libhavege.so.1.1.0

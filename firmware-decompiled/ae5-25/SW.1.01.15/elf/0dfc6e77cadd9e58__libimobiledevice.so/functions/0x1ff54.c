@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debug_info_real、usbmuxd_recv_timeout 的调用。
+// 功能：实现 idevice_connection_receive_timeout：查询、读取或获取所需数据；调用 debug_info_real、usbmuxd_recv_timeout、__errno_location、strerror、d，使用字符串 "internal_connection_receive_timeout"，根据条件分支处理，包含循环遍历。
 // 名称：idevice_connection_receive_timeout
 // 地址：0x1ff54
 // 组件：libimobiledevice.so

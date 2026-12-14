@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 down_write、__debugfs_remove 的调用。
+// 功能：删除单个 debugfs 节点：对父目录 inode 加写锁，调用 __debugfs_remove 删除 dentry，解锁后 simple_release_fs 并用 synchronize_srcu 等待正在进行的文件操作退出。
 // 名称：debugfs_remove
 // 地址：0xc04ece24
 // 组件：Linux

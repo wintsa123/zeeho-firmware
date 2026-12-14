@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_003a019e、FUN_003a1bc0。
+// 功能：初始化AdjustClockSkew 重试判定回调的 std::function 捕获体：将捕获时钟偏差处理上下文指针从源复制/构造到目标 _Any_data，供调用器 0x3a01d8 使用。
 // 名称：FUN_003a01b4
 // 地址：0x3a01b4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OI_CODEC_SBC_CalculateFramelen、OI_SBC_ReadScalefactors 的调用。
+// 功能：内部 SBC 原始帧解码：从位流读取 scale factor、计算位分配、读取（联合）立体声样本并执行合成，输出 PCM 并更新输入指针/长度。
 // 名称：internal_DecodeRaw
 // 地址：0x7dbf0
 // 组件：libbt-ipc.so

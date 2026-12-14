@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：任务组解除限流（向上传播）：沿任务组链把 cfs_rq 的 throttle_count 减一，归零时重新对齐 throttled_clock_task 与当前 rq 时钟的差值，返回 0。
 // 名称：tg_unthrottle_up
 // 地址：0xc043688c
 // 组件：Linux

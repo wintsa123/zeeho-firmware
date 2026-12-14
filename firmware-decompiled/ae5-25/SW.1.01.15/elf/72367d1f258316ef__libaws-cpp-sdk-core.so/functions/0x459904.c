@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_logger_get 的调用。
+// 功能：为指数退避令牌分配重试状态，复制退避参数与事件循环
 // 名称：FUN_00459904
 // 地址：0x459904
 // 组件：libaws-cpp-sdk-core.so

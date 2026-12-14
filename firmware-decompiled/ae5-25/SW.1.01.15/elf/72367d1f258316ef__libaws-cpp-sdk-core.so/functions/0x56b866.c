@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fileno、__errno_location 的调用。
+// 功能：获取已打开文件长度：通过 fileno 获取描述符（失败报错 0x32），调用 fstat 辅助读取文件元数据并输出 64 位 st_size，stat 失败按 errno 翻译错误。
 // 名称：aws_file_get_length
 // 地址：0x56b866
 // 组件：libaws-cpp-sdk-core.so

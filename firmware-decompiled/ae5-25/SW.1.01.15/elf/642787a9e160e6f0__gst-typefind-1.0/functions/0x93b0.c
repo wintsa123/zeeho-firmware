@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 g_dir_open、gst_pipeline_new 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 g_dir_open、gst_pipeline_new、gst_element_factory_make、gst_element_get_type、g_type_check_instance_is_a，使用字符串 "pipeline"，并访问全局量 DAT_00009b84，根据条件分支处理。
 // 名称：FUN_000093b0
 // 地址：0x93b0
 // 组件：gst-typefind-1.0

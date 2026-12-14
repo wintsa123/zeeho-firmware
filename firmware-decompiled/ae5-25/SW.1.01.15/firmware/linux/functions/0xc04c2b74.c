@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 vm_normal_page、__page_mapcount 的调用。
+// 功能：pagemap_pmd_range：pagemap 读取的 PMD 回调；逐 PTE 生成 8 字节条目，写入 PFN 与 present/swap/file/shared/exclusive 标志，处理普通页、swap 项、迁移页和 THP，缓冲写满或区间结束调用 _cond_resched。
 // 名称：pagemap_pmd_range
 // 地址：0xc04c2b74
 // 组件：Linux

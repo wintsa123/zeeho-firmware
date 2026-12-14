@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：结束地址的 DAD 过程：地址状态为 1 时改为 2 并返回 0，否则返回 -ENOENT。
 // 名称：addrconf_dad_end
 // 地址：0xc069ced4
 // 组件：Linux

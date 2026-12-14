@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 console_lock、vc_cons_allocated 的调用。
+// 功能：打开 /dev/vcs 时校验设备索引：0 指向当前控制台，其余编号检查对应虚拟控制台是否已分配。
 // 名称：vcs_open
 // 地址：0xc055b648
 // 组件：Linux

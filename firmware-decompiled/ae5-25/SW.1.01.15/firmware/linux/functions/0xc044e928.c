@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：遍历时钟事件设备链表，对存在 suspend 回调且已绑定 tick 设备的事件设备调用 suspend。
 // 名称：clockevents_suspend
 // 地址：0xc044e928
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QSqlRecord::field、QSqlField::isValid 的调用。
+// 功能：实现 orderByClause：处理相关业务逻辑；调用 QSqlTableModel::orderByClause、QSqlRecord::field、QSqlField::isValid、QSqlDatabase::driver、QSqlField::name，使用字符串 "ORDER BY"，并访问全局量 DAT_0002b787，根据条件分支处理。
 // 名称：orderByClause
 // 地址：0x26a3a
 // 组件：libQt5Sql.so.5.3.2

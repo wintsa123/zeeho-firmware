@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __enable_shared_from_this_base 的调用。
+// 功能：为继承 enable_shared_from_this<ICredentialsProvider> 的 CredentialsProvider 初始化弱引用：调用 __enable_shared_from_this_base 找基类并 _M_weak_assign 绑定 this 与控制块。
 // 名称：_M_enable_shared_from_this_with<Aws::Crt::Auth::CredentialsProvider,Aws::Crt::Auth::CredentialsProvider>
 // 地址：0x3f02ee
 // 组件：libaws-cpp-sdk-core.so

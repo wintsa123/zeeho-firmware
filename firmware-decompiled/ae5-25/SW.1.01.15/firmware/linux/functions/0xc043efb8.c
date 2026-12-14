@@ -1,4 +1,4 @@
-// 功能：功能未能确认；中断管理的设置路径（irq_set_parent），调用 __irq_get_desc_lock、__irq_put_desc_unlock。
+// 功能：持锁把父 IRQ 号写入 irq_desc 的 parent_irq 字段，供级联唤醒传播使用
 // 名称：irq_set_parent
 // 地址：0xc043efb8
 // 组件：Linux

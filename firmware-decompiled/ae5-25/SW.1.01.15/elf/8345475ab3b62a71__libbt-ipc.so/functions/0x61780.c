@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 de_get_element_type、de_get_header_size 的调用。
+// 功能：初始化 SDP 数据元素序列迭代器：校验容器类型后记录当前位置与结束地址。
 // 名称：des_iterator_init
 // 地址：0x61780
 // 组件：libbt-ipc.so

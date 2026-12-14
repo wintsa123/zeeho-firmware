@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 cJSON_GetArraySize：检查条件或比较数据并返回判断结果；调用 block，包含循环遍历，读写参数对象字段。
 // 名称：cJSON_GetArraySize
 // 地址：0x2bd9d4
 // 组件：libGbtsTask.so

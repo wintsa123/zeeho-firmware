@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LoadAccessTokenFile、std::__cxx11::string::empty 的调用。
+// 功能：调用 LoadAccessTokenFile 读取缓存的 SSO access token 文件，确认未过期后设置 bearer token 与 expiration，否则记录未找到或已过期日志。
 // 名称：Reload
 // 地址：0x3712e4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 rtnl_netconf_get_all：查询、读取或获取所需数据；操作全局量 LAB_000257f8，使用常量 0xffffffff。
 // 名称：rtnl_netconf_get_all
 // 地址：0x42ae8
 // 组件：libnl-route-3.so.200.26.0

@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 51 · 未确认 14 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
+正文 51 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 1 · 已解释 0 · 剩余疑点 1
 
 原件路径 `filesystems/spsdk/lib/directfb-1.6-0-pure/systems/libdirectfb_devmem.so`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-共享库。以下功能依据静态注释推断。
+共享库 · directfb\_devmem、dfb\_surfacemanager\_create、dfb\_surfacemanager\_destroy。以下功能依据静态注释推断。
 
-- [0x10ec4](functions/0x10ec4.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x10ee8](functions/0x10ee8.c) 直接返回，伪代码中未见其他操作。
-- [0x10f14](functions/0x10f14.c) 直接返回，伪代码中未见其他操作。
+- [0x10e98](functions/0x10e98.c) 实现 directfb\_devmem：处理相关业务逻辑；使用字符串 "devmem"，并访问全局量 LAB\_00010d84。
+- [0x11694](functions/0x11694.c) 实现 dfb\_surfacemanager\_create：初始化、分配或创建对象并建立所需关联；调用 dfb\_core\_shmpool、fusion\_shcalloc、direct\_messages\_warn、fusion\_shfree，使用字符串 "dfb\_surfacemanager\_create"，根据条件分支处理，读写参数对象字段。
+- [0x11728](functions/0x11728.c) 实现 dfb\_surfacemanager\_destroy：清理、释放相关资源或注销对象；调用 fusion\_shfree，包含循环遍历，读写参数对象字段。
 
 ## 调用线索
 

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_restrict_trx_path_bmp_by_trx_num_lmt 的调用。
+// 功能：实现 rtw_restrict_trx_path_bmp_by_rftype：处理相关业务逻辑；调用 rtw_restrict_trx_path_bmp_by_trx_num_lmt，根据条件分支处理。
 // 名称：rtw_restrict_trx_path_bmp_by_rftype
 // 地址：0x46756
 // 组件：8733bs.ko

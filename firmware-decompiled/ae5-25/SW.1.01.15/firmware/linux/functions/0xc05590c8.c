@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 devpts_kill_index、devpts_release 的调用。
+// 功能：移除 unix98 pty 实例：按主/从端取 devpts 私有数据，调用 devpts_kill_index 释放 pty 编号并 devpts_release 释放引用
 // 名称：pty_unix98_remove
 // 地址：0xc05590c8
 // 组件：Linux

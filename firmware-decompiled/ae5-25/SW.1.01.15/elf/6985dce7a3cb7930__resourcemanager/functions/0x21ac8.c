@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 IInterface 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 android::IInterface::~IInterface，操作全局量 DAT_0003fb34、DAT_0003fb60，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00021ac8
 // 地址：0x21ac8
 // 组件：resourcemanager

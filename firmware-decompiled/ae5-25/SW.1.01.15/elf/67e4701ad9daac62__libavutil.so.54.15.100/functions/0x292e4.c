@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strcmp、av_d2q 的调用。
+// 功能：实现 av_opt_is_set_to_default：设置、写入或发送数据；调用 FUN_00025670、strcmp、av_d2q、strlen、FUN_00025928，使用字符串 "Not supported option type: %d, option name: %…"，并访问全局量 LAB_000293f8，按多分支选择处理路径。
 // 名称：av_opt_is_set_to_default
 // 地址：0x292e4
 // 组件：libavutil.so.54.15.100

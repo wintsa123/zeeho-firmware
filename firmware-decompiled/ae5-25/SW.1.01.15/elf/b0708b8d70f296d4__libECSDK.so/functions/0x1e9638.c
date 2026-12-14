@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_pop_free 的调用。
+// 功能：实现 X509V3_EXT_cleanup：清理、释放相关资源或注销对象；调用 sk_pop_free，操作全局量 DAT_00372c44、DAT_001e9451。
 // 名称：X509V3_EXT_cleanup
 // 地址：0x1e9638
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_create、strncpy 的调用。
+// 功能：实现 GL_TimerCreate：初始化、分配或创建对象并建立所需关联；调用 malloc、memset、timer_create、strncpy、pthread_mutex_init，使用字符串 "[gsl][gsl]Err-%s(),line=%d: timer_settime,err…"，并访问全局量 LAB_000123ec，根据条件分支处理。
 // 名称：GL_TimerCreate
 // 地址：0x122dc
 // 组件：libgsl.so

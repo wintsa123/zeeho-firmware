@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _parse_integer_fixup_radix、_parse_integer 的调用。
+// 功能：解析无符号 64 位整数字符串，支持进制前缀与大小写
 // 名称：simple_strtoull
 // 地址：0xc0533ed4
 // 组件：Linux

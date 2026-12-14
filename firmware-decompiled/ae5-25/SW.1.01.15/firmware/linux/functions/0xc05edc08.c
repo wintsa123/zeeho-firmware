@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 i2cdev_attach_adapter_part_0、i2cdev_detach_adapter_part_0 的调用。
+// 功能：i2c 总线通知回调：收到 BUS_NOTIFY_ADD_DEVICE 时为适配器挂载 i2c-dev 实例，收到 BUS_NOTIFY_DEL_DEVICE 时卸载。
 // 名称：i2cdev_notifier_call
 // 地址：0xc05edc08
 // 组件：Linux

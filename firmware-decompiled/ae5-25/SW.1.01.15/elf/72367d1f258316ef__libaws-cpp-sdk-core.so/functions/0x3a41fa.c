@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ios_base::unsetf 的调用。
+// 功能：std::nouppercase 操纵符：清除 ios_base 的 uppercase 格式位。
 // 名称：nouppercase
 // 地址：0x3a41fa
 // 组件：libaws-cpp-sdk-core.so

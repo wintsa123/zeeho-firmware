@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 EVP_CIPHER_CTX_num、EVP_CIPHER_CTX_get_cipher_data 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 EVP_CIPHER_CTX_num、EVP_CIPHER_CTX_get_cipher_data、EVP_CIPHER_CTX_iv_noconst、EVP_CIPHER_CTX_buf_noconst、CRYPTO_ctr128_encrypt，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_001073a0
 // 地址：0x1073a0
 // 组件：libcrypto.so.1.1

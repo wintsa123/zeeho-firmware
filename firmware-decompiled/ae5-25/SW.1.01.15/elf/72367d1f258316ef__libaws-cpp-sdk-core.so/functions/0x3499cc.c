@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::size、std::__cxx11::string::string 的调用。
+// 功能：PathUtils::GetFileNameFromPathWithExt：在原路径中找最后一个 '/' 或 '\\'，用 substr 取分隔符后的文件名（无分隔符取整串）。
 // 名称：GetFileNameFromPathWithExt
 // 地址：0x3499cc
 // 组件：libaws-cpp-sdk-core.so

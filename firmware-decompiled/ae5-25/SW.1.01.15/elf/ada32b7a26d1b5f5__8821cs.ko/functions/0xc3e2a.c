@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 init_ofld_feature_state_machine_88xx 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000c3b5c、init_ofld_feature_state_machine_88xx，使用字符串 "[TRACE]=== FW info === "，并访问全局量 LAB_000c3fbc，根据条件分支处理。
 // 名称：FUN_000c3e2a
 // 地址：0xc3e2a
 // 组件：8821cs.ko

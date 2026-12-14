@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 DLLRemoveFromList：清理、释放相关资源或注销对象；根据条件分支处理，读写参数对象字段。
 // 名称：DLLRemoveFromList
 // 地址：0x157f68
 // 组件：libECSDK.so

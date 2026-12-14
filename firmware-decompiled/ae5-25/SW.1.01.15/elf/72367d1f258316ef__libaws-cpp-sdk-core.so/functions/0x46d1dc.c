@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mutex_lock、aws_fatal_assert 的调用。
+// 功能：标准策略调度重试：校验错误类型并分配重试令牌与延迟
 // 名称：FUN_0046d1dc
 // 地址：0x46d1dc
 // 组件：libaws-cpp-sdk-core.so

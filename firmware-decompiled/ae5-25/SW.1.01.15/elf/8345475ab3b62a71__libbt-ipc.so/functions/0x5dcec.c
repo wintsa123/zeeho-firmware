@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hci_connection_for_bd_addr_and_type 的调用。
+// 功能：请求读取指定对端设备的版本信息，置位连接标志 0x100 后由状态机发送读远端版本命令。
 // 名称：lib_gap_retrieve_remote_ver_info
 // 地址：0x5dcec
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：递减 urb 引用计数，计数归零时按 urb 标志释放传输缓冲并 kfree 整个 urb 结构。
 // 名称：usb_free_urb
 // 地址：0xc05c116c
 // 组件：Linux

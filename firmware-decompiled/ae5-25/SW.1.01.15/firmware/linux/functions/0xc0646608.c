@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭和开启 IRQ 中断的操作。
+// 功能：按协议表最大组数扩容 socket 的 groups 位图：持表锁比较 table->groups 与 socket 已分配大小，用 krealloc 扩大并清零新增区，更新计数后唤醒等待者。
 // 名称：netlink_realloc_groups
 // 地址：0xc0646608
 // 组件：Linux

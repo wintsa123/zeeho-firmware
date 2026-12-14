@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000ac27c。
+// 功能：调用通用计数格式化函数并以 "test suite"/"test suites" 为名词生成测试套件数量文本。
 // 名称：FUN_000ac314
 // 地址：0xac314
 // 组件：libtesting-resources.so

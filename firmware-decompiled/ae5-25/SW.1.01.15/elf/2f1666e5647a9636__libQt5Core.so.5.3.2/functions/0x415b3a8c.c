@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 type、QVariant 的调用。
+// 功能：实现 save：设置、写入或发送数据；调用 QVariant::save、type、QVariant、userType、QMetaType::typeName，使用字符串 "/home4/r.zhou/codebase/xu/prebuilt_new/prebui…"，并访问全局量 DAT_4168be20，根据条件分支处理。
 // 名称：save
 // 地址：0x415b3a8c
 // 组件：libQt5Core.so.5.3.2

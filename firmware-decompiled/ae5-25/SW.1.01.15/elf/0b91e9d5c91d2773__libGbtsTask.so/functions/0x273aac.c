@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 timer_cancel、CsrPmemFree 的调用。
+// 功能：实现 CIDME_FreeCidcb：清理、释放相关资源或注销对象；调用 timer_cancel、CsrPmemFree、FLOW_Free、L2CAUTO_Free、__stack_chk_fail，操作全局量 LAB_00273b5a，根据条件分支处理，包含循环遍历。
 // 名称：CIDME_FreeCidcb
 // 地址：0x273aac
 // 组件：libGbtsTask.so

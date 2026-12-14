@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ip_mc_del_src、HintPreloadData 的调用。
+// 功能：离开指定组播源过滤：对socket的sfmode/sfcount调用ip_mc_del_src清除源列表，并在RCU保护下释放该过滤状态。
 // 名称：ip_mc_leave_src
 // 地址：0xc067be38
 // 组件：Linux

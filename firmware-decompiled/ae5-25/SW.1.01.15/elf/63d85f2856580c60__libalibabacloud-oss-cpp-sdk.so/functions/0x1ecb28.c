@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见循环处理逻辑。
+// 功能：实现 __uninit_copy<std::move_iterator<AlibabaCloud::OSS::Tag*>,AlibabaCloud::OSS::Tag*>：清理、释放相关资源或注销对象；调用 std::move_iterator<AlibabaCloud::OSS::Tag*>, AlibabaCloud::OSS::Tag*>、std::move_iterator<AlibabaCloud::OSS::Tag*>,AlibabaCloud::OSS::Tag*>、__addressof<Al…
 // 名称：__uninit_copy<std::move_iterator<AlibabaCloud::OSS::Tag*>,AlibabaCloud::OSS::Tag*>
 // 地址：0x1ecb28
 // 组件：libalibabacloud-oss-cpp-sdk.so

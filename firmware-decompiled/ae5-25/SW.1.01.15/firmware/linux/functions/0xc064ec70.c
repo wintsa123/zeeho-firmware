@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：IPv4 ECN match 的 checkentry：检查参数保留位（0xce）为 0，若启用 ECN 匹配位则要求协议为 TCP 且 IPv4 头 TOS 中 ECN/TOS 位不冲突，非法时 printk 返回 -EINVAL。
 // 名称：ecn_mt_check4
 // 地址：0xc064ec70
 // 组件：Linux

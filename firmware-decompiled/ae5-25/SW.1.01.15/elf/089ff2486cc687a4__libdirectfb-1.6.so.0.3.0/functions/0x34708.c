@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dfb_pixelformat_for_depth、dfb_window_resize 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 dfb_pixelformat_for_depth、dfb_window_resize、CoreLayerContext_SetConfiguration，操作全局量 LAB_0003475a、LAB_00034866，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00034708
 // 地址：0x34708
 // 组件：libdirectfb-1.6.so.0.3.0

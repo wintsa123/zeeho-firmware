@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Http::URI::URI、Http::CreateHttpRequest 的调用。
+// 功能：Client 的 ConvertToRequestForPresigning 实现：把原请求转换为预签名专用副本，复制 URI/方法/头并设置预签名所需参数。
 // 名称：ConvertToRequestForPresigning
 // 地址：0x37a020
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、android::String8::String8 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0001aaac、__dynamic_cast、FUN_0001ab9c、FUN_00020c10、FUN_0001a630，使用字符串 "doStatusRequest fail, request is NULL"，并访问全局量 DAT_0003e040，根据条件分支处理。
 // 名称：FUN_0001ad04
 // 地址：0x1ad04
 // 组件：resourcemanager

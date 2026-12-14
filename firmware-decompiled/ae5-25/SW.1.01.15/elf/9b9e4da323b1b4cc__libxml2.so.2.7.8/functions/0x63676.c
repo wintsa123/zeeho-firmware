@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlXPathFreeCompExpr 的调用。
+// 功能：实现 xmlXPathEvalExpr：处理相关业务逻辑；调用 FUN_0005a238、FUN_00060846、FUN_00059afa、FUN_0005952a、xmlXPathFreeCompExpr，操作全局量 LAB_000636bc，根据条件分支处理，包含循环遍历。
 // 名称：xmlXPathEvalExpr
 // 地址：0x63676
 // 组件：libxml2.so.2.7.8

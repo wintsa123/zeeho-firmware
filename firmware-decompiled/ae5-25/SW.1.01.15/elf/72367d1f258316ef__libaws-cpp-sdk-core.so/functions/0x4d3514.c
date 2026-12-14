@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 会话恢复：设置配置对象的会话票据回调及上下文；先检查 param_1 是否为空；返回计算结果或状态码。
 // 名称：s2n_config_set_session_ticket_cb
 // 地址：0x4d3514
 // 组件：libaws-cpp-sdk-core.so

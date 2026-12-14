@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid、snprintf 的调用。
+// 功能：实现 gcoOS_SysTraceBegin：输出日志或调试信息；调用 FUN_00034f40、getpid、snprintf、write，使用字符串 "B|%d|%s"，并访问全局量 DAT_00055494，根据条件分支处理。
 // 名称：gcoOS_SysTraceBegin
 // 地址：0x359c4
 // 组件：libGAL.so

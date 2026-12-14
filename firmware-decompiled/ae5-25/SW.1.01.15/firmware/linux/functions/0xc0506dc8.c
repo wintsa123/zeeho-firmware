@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 crypto_register_alg 的调用。
+// 功能：校验 AEAD 的 blocksize、ivsize、maxauthsize 均不超过 512，为 maxauthsize 补默认值，设置算法类型后调用 crypto_register_alg 注册。
 // 名称：crypto_register_aead
 // 地址：0xc0506dc8
 // 组件：Linux

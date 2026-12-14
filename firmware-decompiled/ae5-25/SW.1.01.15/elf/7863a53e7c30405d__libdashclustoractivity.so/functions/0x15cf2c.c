@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：BT960 升级开始槽：设置状态码 9，调用虚表 0x508 更新页面并显示升级进度区域（315,315,708,324）。
 // 名称：slot_upgradeBT960Start
 // 地址：0x15cf2c
 // 组件：libdashclustoractivity.so

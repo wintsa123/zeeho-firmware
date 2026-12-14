@@ -1,4 +1,4 @@
-// 功能：功能未能确认；蓝牙模块 ShowCallRequestInfo_okbtnClicked 中可见建立信号连接。
+// 功能：通话请求弹窗“确定”：服务未启用时报错；来电状态(0xb4==1)连接 setCPCallStateSignal 到 ShowCallRequestInfo_CPResourceReady，通话中(0xb4==3)则 btPhoneHangupCall 挂断。
 // 名称：ShowCallRequestInfo_okbtnClicked
 // 地址：0x32b48
 // 组件：libbluetoothmodule.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、memcmp 的调用。
+// 功能：实现 rtk_check_epatch_signature：检查条件或比较数据并返回判断结果；调用 bw_debug、rule、memcmp、malloc、__errno_location，使用字符串 "using legacy parsing rule(V1)"，根据条件分支处理，读写参数对象字段。
 // 名称：rtk_check_epatch_signature
 // 地址：0x184dc
 // 组件：librtkvnd.so

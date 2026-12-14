@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、usb_control_msg 的调用。
+// 功能：读取扩展端口状态：通过控制事务发送 GET_PORT_STATUS 请求并解析端口状态与变化位。
 // 名称：hub_ext_port_status
 // 地址：0xc05b97a8
 // 组件：Linux

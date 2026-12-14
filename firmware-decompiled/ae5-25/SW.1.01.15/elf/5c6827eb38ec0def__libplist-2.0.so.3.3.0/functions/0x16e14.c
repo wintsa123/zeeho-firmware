@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 plist_is_binary、memcmp 的调用。
+// 功能：实现 plist_from_memory：处理相关业务逻辑；调用 plist_is_binary、memcmp、VectorShiftRight、CARRY4、FUN_000120a8，使用字符串 "bplist"，并访问全局量 LAB_000146ca，根据条件分支处理。
 // 名称：plist_from_memory
 // 地址：0x16e14
 // 组件：libplist-2.0.so.3.3.0

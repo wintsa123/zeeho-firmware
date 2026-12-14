@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、aws_checksums_crc32 的调用。
+// 功能：读取 string/bytebuf header 值内容：按已读长度累积拷贝到状态缓冲并更新 CRC，读满后切换到 value 读取完成状态 0x405315。
 // 名称：FUN_004054c4
 // 地址：0x4054c4
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmiocpy、__memzero 的调用。
+// 功能：shash update：检查数据地址对齐，未对齐时按块拷贝到对齐缓冲后调用底层 update，并清理临时数据。
 // 名称：crypto_shash_update
 // 地址：0xc0509040
 // 组件：Linux

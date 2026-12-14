@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __sw_hweight32、__kmalloc 的调用。
+// 功能：按表模板的 hooks 位图分配并初始化 nf_hook_ops 数组：用 __sw_hweight32 计算置位数，为每个置位分配 0x20 字节项并填写 hook 函数、pf、hooknum 与 priority，返回数组或 -ENOMEM/-EINVAL。
 // 名称：xt_hook_ops_alloc
 // 地址：0xc064d888
 // 组件：Linux

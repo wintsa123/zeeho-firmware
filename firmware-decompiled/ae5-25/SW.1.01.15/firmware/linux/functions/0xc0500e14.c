@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __key_link_begin、keyring_detect_cycle 的调用。
+// 功能：把密钥链接进 keyring：依次 __key_link_begin 预留位置、keyring_detect_cycle 检环、__key_link 提交、__key_link_end 收尾，返回错误码。
 // 名称：key_link
 // 地址：0xc0500e14
 // 组件：Linux

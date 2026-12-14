@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStopParser 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_00093c14、FUN_0008dcbc、xmlSchemaVPushText、xmlStopParser，使用字符串 "xmlSchemaSAXHandleCDataSection"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_00093e54
 // 地址：0x93e54
 // 组件：libxml2.so.2.9.4

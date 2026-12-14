@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_erase、kfree 的调用。
+// 功能：binder_node 引用归零后的销毁路径：把节点从 proc 的 nodes 红黑树和引用链表移除，必要时清理死亡/待处理引用并释放 node。
 // 名称：binder_dec_node.part.0
 // 地址：0xc060fdc4
 // 组件：Linux

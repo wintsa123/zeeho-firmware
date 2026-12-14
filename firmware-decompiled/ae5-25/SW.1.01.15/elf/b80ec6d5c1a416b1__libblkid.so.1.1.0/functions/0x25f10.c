@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getpid 的调用。
+// 功能：实现 blkid_probe_filter_superblocks_usage：处理相关业务逻辑；调用 FUN_000198e0、getpid、fprintf、FUN_00025854，使用字符串 "%d: %s: %8s:"，并访问全局量 LAB_00025f6e，根据条件分支处理。
 // 名称：blkid_probe_filter_superblocks_usage
 // 地址：0x25f10
 // 组件：libblkid.so.1.1.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlGetProp 的调用。
+// 功能：内部函数：作为内部辅助例程处理WLAN 无线网络相关逻辑；调用 FUN_000abf44、xmlStrEqual、FUN_000b4338、FUN_000ac318、FUN_000b05e8，使用字符串 "Unexpected node %s is not a pattern "，并访问全局量 LAB_000b3208，按多分支选择处理路径。
 // 名称：FUN_000b31e8
 // 地址：0xb31e8
 // 组件：libxml2.so.2.9.4

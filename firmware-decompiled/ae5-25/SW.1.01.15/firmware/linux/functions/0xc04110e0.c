@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 core_kernel_text、v7_coherent_user_range 的调用。
+// 功能：安全改写内核/模块代码：按 ARM/Thumb 与跨页情况分别写入半字或字，并刷新 I-cache、D-cache
 // 名称：__patch_text_real
 // 地址：0xc04110e0
 // 组件：Linux

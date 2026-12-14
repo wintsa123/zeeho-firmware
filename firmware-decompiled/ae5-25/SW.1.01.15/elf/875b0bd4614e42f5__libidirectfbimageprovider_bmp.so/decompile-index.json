@@ -9,7 +9,7 @@
     "external": 16,
     "entries": 40,
     "functions": 24,
-    "unconfirmed": 7,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -130,9 +130,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x107e4.c",
-      "sha256": "baf9e36ba9acff390d62eadb13cb3abf7bc30557db5b881235cb674139fb9516",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "459a56c40d777bdf182a0b74d6e36c231e10bbef59695860d44393318d9b5500",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00010770、PTR_s_HxDpG_00022058"
     },
     {
       "address": "0x107f0",
@@ -140,9 +141,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x107f0.c",
-      "sha256": "5be1106a4b75fc8d4ba0fa1ba1652efe8f3161bd8ebc81437f1d0999a2c4cbc7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f71accc5933bd8631a1a11379d0da04a3ee055c6f520380747b0ba2247a3e570",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_000107a4、PTR_s_HxDpG_00022058"
     },
     {
       "address": "0x107fc",
@@ -197,9 +199,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x108dc.c",
-      "sha256": "43407cef3d441d2b4cff6bb1a6792696ceec965454b2d3c2b7b42e97d32637ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8042b4668fb5513023377df5562ce83f3c28cefb26fdb09cdb1d274e8abc715c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x109f0",
@@ -207,9 +210,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x109f0.c",
-      "sha256": "34ac1721b14e8850984666cb76c04c6572d1b9aa4951a3a04c7086541a4d0f15",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "be684baceb1e1e2d8dc2addb22e5690548e72bc3476dc0b958f1a258bf0f1e42",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10a14",
@@ -217,9 +221,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a14.c",
-      "sha256": "64a9125565f50591c0667a07a7e15be15f4de6bb75e79c64f3bbdc47a7d81e4d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ef8c6100570eec5f03011e0269122139dcf4a87951ce932a1ebed060b0ba3d4e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_free；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x10a30",
@@ -227,9 +232,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10a30.c",
-      "sha256": "e239fa475023f3390fc283cf48ad3eab84bbd444cbd8fd9f87c9fcf86b6505dc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "589ceaf896589568df9a471b03268dd9a1725c04c5afb152a4da10fbce48af1b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 dfb_surface_lock_buffer、dfb_scale_linear_32、dfb_surface_unlock_buffer、direct_malloc、direct_messages_warn；使用字符串 \"IDirectFBImageProvider_BMP_RenderTo\"；并访问全局量 LAB_00010b12"
     },
     {
       "address": "0x10f20",
@@ -237,9 +243,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x10f20.c",
-      "sha256": "9ffd300eeefdc1c8c535abb27b61a22a724a454a85de380241fc008e12a05e6c",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c8cea30c7410f9f13250a1e058a0696ee9d9625760ee23c010394b6e888152b6",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 direct_calloc、FUN_000108dc、direct_messages_error、direct_malloc、direct_messages_warn；使用字符串 \"IDirectFBImageProvider_BMP: Invalid offset %0…\"；并访问全局量 LAB_00011004"
     },
     {
       "address": "0x112cc",

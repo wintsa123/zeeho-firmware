@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMetaObject::className、QObject::objectName 的调用。
+// 功能：实现 insertWidget：设置、写入或发送数据；调用 QBoxLayout::insertWidget、checkWidget、QMetaObject::className、QObject::objectName、QString::toLocal8Bit_helper，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，并访问全局量 DAT_419997aa，根据条件分支处理。
 // 名称：insertWidget
 // 地址：0x4187779e
 // 组件：libQt5Widgets.so.5.3.2

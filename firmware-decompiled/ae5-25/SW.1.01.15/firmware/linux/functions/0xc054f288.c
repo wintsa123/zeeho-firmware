@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CARRY4、__udivsi3 的调用。
+// 功能：计算 divider 编码：按 (parent+div-1)/div 向上取整，若设置 CLK_DIVIDER_POWER_OF_TWO 则取不小于该值的 2 的幂，并在 divider 表中选最接近且不小于的值
 // 名称：_div_round_up
 // 地址：0xc054f288
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SysEvent::getEventIdx、SysEvent::getPriData 的调用。
+// 功能：处理活动管理器自定义系统事件：事件索引 1 时从事件数据取活动名与周期调用 startActivity，索引 2 时取名称调用 stopActivity，并把返回码写回事件。
 // 名称：customEvent
 // 地址：0x41fa2844
 // 组件：libappframework.so.1.0.0

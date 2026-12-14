@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、plist_new_dict 的调用。
+// 功能：实现 mobile_image_mounter_mount_image：初始化、分配或创建对象并建立所需关联；调用 mutex_lock、plist_new_dict、plist_new_string、plist_dict_set_item、plist_new_data，使用字符串 "MountImage"，并访问全局量 LAB_0001d9fc，根据条件分支处理。
 // 名称：mobile_image_mounter_mount_image
 // 地址：0x1d944
 // 组件：libimobiledevice.so

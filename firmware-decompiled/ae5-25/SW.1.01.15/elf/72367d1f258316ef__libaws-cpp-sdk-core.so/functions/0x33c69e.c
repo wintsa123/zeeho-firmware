@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unique_ptr 的调用。
+// 功能：_Construct 在已分配存储上用右值 unique_ptr 调用移动构造函数。
 // 名称：_Construct<std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>,std::unique_ptr<Aws::Monitoring::MonitoringInterface,Aws::Deleter<Aws::Monitoring::MonitoringInterface>>>
 // 地址：0x33c69e
 // 组件：libaws-cpp-sdk-core.so

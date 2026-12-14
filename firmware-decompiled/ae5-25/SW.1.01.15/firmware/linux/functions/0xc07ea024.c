@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bus_register、printk 的调用。
+// 功能：初始化 gpiolib 设备接口：注册 gpio 总线并分配 gpiochip 字符设备主号，遍历已注册 gpio_chip 调用 gpiochip_setup_dev 创建 sysfs 设备；失败时注销总线与设备号并打印错误。
 // 名称：gpiolib_dev_init
 // 地址：0xc07ea024
 // 组件：Linux

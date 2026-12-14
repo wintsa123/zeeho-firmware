@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、del_timer 的调用。
+// 功能：尝试摘除待执行工作：关中断查其 pool，处理队列中或定时器上的 pending work，成功则清位并调整在途计数，失败返回 -EAGAIN。
 // 名称：try_to_grab_pending
 // 地址：0xc042bd50
 // 组件：Linux

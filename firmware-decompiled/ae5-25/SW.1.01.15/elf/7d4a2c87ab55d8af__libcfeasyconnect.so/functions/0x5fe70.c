@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 property_get、strcmp 的调用。
+// 功能：BaseTheme::GetSYSPRO_NAME_AUTOLIGHT：读取系统属性 persist.sys.autolight，读取失败时用默认值字符串回退并回写属性，读取成功则转为 QString 返回。
 // 名称：GetSYSPRO_NAME_AUTOLIGHT
 // 地址：0x5fe70
 // 组件：libcfeasyconnect.so

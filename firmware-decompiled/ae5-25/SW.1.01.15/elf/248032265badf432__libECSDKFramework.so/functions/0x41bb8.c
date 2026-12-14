@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ABuffer::ABuffer、memcpy 的调用。
+// 功能：分配 ABuffer 复制音频字节，并加锁追加到播放队列。
 // 名称：push
 // 地址：0x41bb8
 // 组件：libECSDKFramework.so

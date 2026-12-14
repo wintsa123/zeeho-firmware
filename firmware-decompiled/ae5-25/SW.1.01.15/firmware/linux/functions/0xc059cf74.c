@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、__scsi_remove_device 的调用。
+// 功能：从 host 移除所有仍存在的 SCSI 设备，遍历设备链表逐个 __scsi_remove_device。
 // 名称：scsi_forget_host
 // 地址：0xc059cf74
 // 组件：Linux

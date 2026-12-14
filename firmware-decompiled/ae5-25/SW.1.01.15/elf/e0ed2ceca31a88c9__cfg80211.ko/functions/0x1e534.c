@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、mutex_lock 的调用。
+// 功能：实现 nl80211_set_rekey_data：设置、写入或发送数据；调用 nla_parse、mutex_lock、mutex_unlock，操作全局量 DAT_0002d9f0，根据条件分支处理，读写参数对象字段。
 // 名称：nl80211_set_rekey_data
 // 地址：0x1e534
 // 组件：cfg80211.ko

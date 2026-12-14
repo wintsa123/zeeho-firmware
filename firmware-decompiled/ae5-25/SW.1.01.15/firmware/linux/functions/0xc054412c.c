@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __udivsi3、software_udf 的调用。
+// 功能：释放 IOMMU 池中的地址范围：按 page_shift 换算起始位后调用 bitmap_clear 清除位图占用并更新空闲统计，参数非法时 software_udf 报错。
 // 名称：iommu_tbl_range_free
 // 地址：0xc054412c
 // 组件：Linux

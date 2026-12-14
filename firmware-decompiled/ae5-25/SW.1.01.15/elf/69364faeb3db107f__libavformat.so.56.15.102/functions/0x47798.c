@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avio_seek、avio_size 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avio_seek、avio_size、avio_read、av_dict_set、av_dict_set_int，使用字符串 "title_v1"，并访问全局量 PTR_s_Blues_000df280，根据条件分支处理。
 // 名称：FUN_00047798
 // 地址：0x47798
 // 组件：libavformat.so.56.15.102

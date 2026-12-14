@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_credentials_provider_new_static 的调用。
+// 功能：创建静态凭证提供器：把 aws_credentials 指针填入 aws_credentials_provider_static_options 并调用 aws_credentials_provider_new_static，非空结果包装为 shared_ptr<ICredentialsProvider>。
 // 名称：CreateCredentialsProviderStatic
 // 地址：0x3ed444
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DNSTypeName、LogMsgWithLevel 的调用。
+// 功能：实现 CheckSuppressUnusableQuestions：检查条件或比较数据并返回判断结果；调用 DNSTypeName、LogMsgWithLevel、s、mDNS_StartQuery_internal、FUN_00158a90，使用字符串 "CheckSuppressUnusableQuestions: ERROR!! m->Re…"，并访问全局量 LAB_001663c8，根据条件分支处理。
 // 名称：CheckSuppressUnusableQuestions
 // 地址：0x1662dc
 // 组件：libECSDK.so

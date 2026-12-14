@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_template_free、ASN1_primitive_free 的调用。
+// 功能：实现 asn1_item_combine_free：清理、释放相关资源或注销对象；调用 ASN1_template_free、ASN1_primitive_free、asn1_do_lock、asn1_enc_free、asn1_get_choice_selector，操作全局量 LAB_001d9f12、LAB_001da0a6，按多分支选择处理路径，包含循环遍历。
 // 名称：asn1_item_combine_free
 // 地址：0x1d9ef8
 // 组件：libECSDK.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 grab_header、test_perm 的调用。
+// 功能：sysctl inode permission 回调：若请求包含执行类权限（param_2 最低位）且 inode 模式为普通文件（0x8000）则返回 -EACCES；grab_header 取得 header 后，若表项表存在则取 header->permissions 回调得到 mode（否则用 table->mode），调用 test_perm 检查（去掉高位标志后的请求掩码），无表项时仅禁止写请求；最后 sysctl_head_finish 返回结果。
 // 名称：proc_sys_permission
 // 地址：0xc04cb19c
 // 组件：Linux

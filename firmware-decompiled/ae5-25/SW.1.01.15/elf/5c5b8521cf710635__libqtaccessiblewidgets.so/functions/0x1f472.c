@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::isVisible、QStackedWidget::currentWidget 的调用。
+// 功能：内部函数：作为内部辅助例程处理Qt 对象与事件相关逻辑；调用 FUN_0001f46c、QWidget::isVisible、QStackedWidget::currentWidget、QWidget::mapFromGlobal、QRect::contains，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：FUN_0001f472
 // 地址：0x1f472
 // 组件：libqtaccessiblewidgets.so

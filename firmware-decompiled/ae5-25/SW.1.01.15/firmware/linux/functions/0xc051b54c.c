@@ -1,4 +1,4 @@
-// 功能：功能未能确认；块设备的更新路径（blk_update_nr_requests），调用 set_wb_congested、__blk_queue_next_rl、clear_wb_congested。
+// 功能：调整队列最大请求数：限幅后写入 nr_requests，重算拥塞高低水位，并同步调度器/请求列表每批请求配额和等待者状态。
 // 名称：blk_update_nr_requests
 // 地址：0xc051b54c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QGuiApplicationPrivate::~QGuiApplicationPrivate。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41ad7834、FUN_41ad8012、operator_delete，操作全局量 DAT_41bfa920、DAT_41bfa924，根据条件分支处理，包含循环遍历。
 // 名称：FUN_41ae6e28
 // 地址：0x41ae6e28
 // 组件：libQt5Gui.so.5.3.2

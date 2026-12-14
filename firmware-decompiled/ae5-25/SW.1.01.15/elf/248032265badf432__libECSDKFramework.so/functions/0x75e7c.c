@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、Value::isArray 的调用。
+// 功能：Json::Path::resolve(Value const&) const：沿路径参数逐级下钻，数组参数检查 isArray 与 isValidIndex 后取下标元素，对象参数检查 isObject 后按键取值；任一步类型不符或值不存在时返回 nullSingleton。
 // 名称：resolve
 // 地址：0x75e7c
 // 组件：libECSDKFramework.so

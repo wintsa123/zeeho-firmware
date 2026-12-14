@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：以独占方式准备等待：与 prepare_to_wait 类似，但给 wait 节点设置 WQ_FLAG_EXCLUSIVE 标志后再入队。
 // 名称：prepare_to_wait_exclusive
 // 地址：0xc043a034
 // 组件：Linux

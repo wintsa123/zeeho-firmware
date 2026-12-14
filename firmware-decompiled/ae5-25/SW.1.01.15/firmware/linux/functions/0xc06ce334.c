@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：futex 使用的 rt_mutex 解锁(rt_mutex_futex_unlock)：原子 CAS 把 owner 从当前任务清0，成功则直接返回；否则调用 rt_mutex_slowunlock 将等待权移交给等待链顶端任务。
 // 名称：rt_mutex_futex_unlock
 // 地址：0xc06ce334
 // 组件：Linux

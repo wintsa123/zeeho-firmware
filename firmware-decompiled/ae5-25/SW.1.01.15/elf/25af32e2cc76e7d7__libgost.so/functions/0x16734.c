@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BN_new、EC_KEY_get0_group 的调用。
+// 功能：实现 gost2001_keygen：处理相关业务逻辑；调用 BN_new、EC_KEY_get0_group、EC_GROUP_get_order、BN_rand_range、EC_KEY_set_private_key，使用字符串 "gost2001.c"，并访问全局量 LAB_00016798，根据条件分支处理。
 // 名称：gost2001_keygen
 // 地址：0x16734
 // 组件：libgost.so

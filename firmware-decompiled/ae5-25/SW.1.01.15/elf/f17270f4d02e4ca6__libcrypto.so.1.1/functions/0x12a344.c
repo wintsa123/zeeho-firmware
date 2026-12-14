@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ERR_put_error、X509_check_private_key 的调用。
+// 功能：实现 PKCS12_create：初始化、分配或创建对象并建立所需关联；调用 ERR_put_error、X509_check_private_key、EVP_sha1、X509_digest、PKCS12_add_cert，使用字符串 "crypto/pkcs12/p12_crt.c"，并访问全局量 LAB_0012a3a2，根据条件分支处理。
 // 名称：PKCS12_create
 // 地址：0x12a344
 // 组件：libcrypto.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __local_bh_enable_ip 的调用。
+// 功能：注册 xfrm 输入地址族操作表：写入全局 xfrm_input_afinfo 数组。
 // 名称：xfrm_input_register_afinfo
 // 地址：0xc06904cc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dcgettext 的调用。
+// 功能：实现 gai_strerror：处理相关业务逻辑；调用 dcgettext，使用字符串 "Address family for hostname not supported"，并访问全局量 UNK_41e400e2，根据条件分支处理。
 // 名称：gai_strerror
 // 地址：0x41df9668
 // 组件：libc-2.30.so

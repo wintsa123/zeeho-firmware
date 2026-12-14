@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_get_current_time、rtw_rfctl_is_tx_blocked_by_ch_waiting 的调用。
+// 功能：实现 issue_qos_nulldata：处理相关业务逻辑；调用 _rtw_get_current_time、rtw_rfctl_is_tx_blocked_by_ch_waiting、get_my_bssid、_alloc_mgtxmitframe、update_mgntframe_attrib，使用字符串 "%s%sRTW: %s(%s), ch:%u%s, %d/%d in %u ms "，并访问全局量 LAB_00034208，根据条件分支处理。
 // 名称：issue_qos_nulldata
 // 地址：0x34090
 // 组件：8821cs.ko

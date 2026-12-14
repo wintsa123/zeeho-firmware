@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtouint、__memzero 的调用。
+// 功能：sysfs 开关 IRQ profiling：kstrtouint 解析输入，值发生变化且非 0 时用 __memzero 把 0x1800 字节的 profiling 统计数组清零。
 // 名称：store_profiling_enable
 // 地址：0xc043e5d0
 // 组件：Linux

@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 52 · 未确认 5 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 52 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x115b8 → 0x11684 → 0x1176c 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x116a0 → 0x115b8 → 0x11a44 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -54,17 +54,17 @@
 | [0x11640](0x11640.c) | `_FINI_0` | ELF 退出清理，0x230a0 标记非零时直接返回，否则先检查终结函数指针，非空时经 0x114ec 调用 \_\_cxa\_finalize，再调用 0x115e0 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x11680](0x11680.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x11684](0x11684.c) | `audio_converter::AudioStreamResampler::~AudioStreamResampler` | 析构 AudioStreamResampler 对象。 | 已注释 | — |
-| [0x116a0](0x116a0.c) | `audio_converter::AudioStreamResampler::resample` | 功能未能确认；可见对 \_\_android\_log\_print、\_\_aeabi\_uidiv 的调用。 | 待确认 | — |
+| [0x116a0](0x116a0.c) | `audio_converter::AudioStreamResampler::resample` | 实现 resample：处理相关业务逻辑；调用 audio\_converter::AudioStreamResampler::resample、\_\_android\_log\_print、\_\_aeabi\_uidiv、av\_rescale\_rnd、buffer，使用字符串 "ASResampler"，根据条件分支处理，返回处理结果。 | 已确认（静态）、重点复核 | — |
 | [0x1176c](0x1176c.c) | `audio_converter::AudioStreamResampler::ResamplerPriv::getSysTimeMs` | ResamplerPriv：读取 SysTimeMs。 | 已注释 | — |
 | [0x117bc](0x117bc.c) | `std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::at` | map：按位置访问元素。 | 已注释 | — |
 | [0x117f4](0x117f4.c) | `std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::at` | map：按位置访问元素。 | 已注释 | — |
 | [0x1182c](0x1182c.c) | `audio_converter::AudioStreamResampler::AudioStreamResampler` | 构造 AudioStreamResampler 对象。 | 已注释 | — |
-| [0x11a44](0x11a44.c) | `std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x11a44](0x11a44.c) | `std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11a62](0x11a62.c) | `std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::~map` | 析构 map 对象。 | 已注释 | — |
-| [0x11a70](0x11a70.c) | `std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_erase` | 功能未能确认；可见对 \_M\_erase 的调用。 | 待确认 | — |
+| [0x11a70](0x11a70.c) | `std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_erase` | 实现 \_M\_erase：清理、释放相关资源或注销对象；调用 operator\_delete，包含循环遍历，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
 | [0x11a8e](0x11a8e.c) | `std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::~map` | 析构 map 对象。 | 已注释 | — |
-| [0x11a9c](0x11a9c.c) | `std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_get_insert_unique_pos` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement 的调用。 | 待确认 | — |
+| [0x11a9c](0x11a9c.c) | `std::_Rb_tree<audio_converter::SampleChannel,std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>,std::_Select1st<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::_M_get_insert_unique_pos` | 实现 \_M\_get\_insert\_unique\_pos：设置、写入或发送数据；调用 std::\_Rb\_tree\_decrement，操作全局量 LAB\_00011ac8，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x11aec](0x11aec.c) | `std::map<audio_converter::SampleChannel,audio_converter::SampleChannelParam,std::less<audio_converter::SampleChannel>,std::allocator<std::pair<audio_converter::SampleChannel_const,audio_converter::SampleChannelParam>>>::map` | 构造 map 对象。 | 已注释 | — |
-| [0x11ba6](0x11ba6.c) | `std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_get_insert_unique_pos` | 功能未能确认；可见对 std::\_Rb\_tree\_decrement 的调用。 | 待确认 | — |
+| [0x11ba6](0x11ba6.c) | `std::_Rb_tree<audio_converter::SampleFormat,std::pair<audio_converter::SampleFormat_const,AVSampleFormat>,std::_Select1st<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::_M_get_insert_unique_pos` | 实现 \_M\_get\_insert\_unique\_pos：设置、写入或发送数据；调用 std::\_Rb\_tree\_decrement，操作全局量 LAB\_00011bd2，根据条件分支处理，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0x11bf6](0x11bf6.c) | `std::map<audio_converter::SampleFormat,AVSampleFormat,std::less<audio_converter::SampleFormat>,std::allocator<std::pair<audio_converter::SampleFormat_const,AVSampleFormat>>>::map` | 构造 map 对象。 | 已注释 | — |
 | [0x11ca0](0x11ca0.c) | `_DT_FINI` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

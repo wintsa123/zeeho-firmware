@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_uidiv、printk 的调用。
+// 功能：实现 rsvd_page_cache_update_all：设置、写入或发送数据；调用 __aeabi_uidiv、printk、change、rsvd_page_cache_free_data、_rtw_malloc，使用字符串 "%s%sRTW: %s %s loc change (%u -> %u) "，并访问全局量 LAB_000927da，根据条件分支处理。
 // 名称：rsvd_page_cache_update_all
 // 地址：0x925d4
 // 组件：8733bs.ko

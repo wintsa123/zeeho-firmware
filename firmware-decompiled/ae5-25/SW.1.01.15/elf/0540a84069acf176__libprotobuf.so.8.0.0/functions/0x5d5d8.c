@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_ldivmod、SBORROW4 的调用。
+// 功能：实现 FastInt64ToBuffer：处理相关业务逻辑；调用 google::protobuf::FastInt64ToBuffer、__aeabi_ldivmod、SBORROW4，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FastInt64ToBuffer
 // 地址：0x5d5d8
 // 组件：libprotobuf.so.8.0.0

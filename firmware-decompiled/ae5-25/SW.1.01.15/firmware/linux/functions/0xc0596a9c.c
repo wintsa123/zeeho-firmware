@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scsi_partsize_part_0 的调用。
+// 功能：读取并解析 MBR 分区表，计算并返回磁盘的 C/H/S 几何参数。
 // 名称：scsi_partsize
 // 地址：0xc0596a9c
 // 组件：Linux

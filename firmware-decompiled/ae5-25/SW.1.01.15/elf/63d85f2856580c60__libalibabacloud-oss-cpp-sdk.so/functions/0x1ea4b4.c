@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_copy<std::move_iterator<AlibabaCloud::OSS::InventoryOptionalField*>,AlibabaCloud::OSS::I…：清理、释放相关资源或注销对象；使用常量 0x001ea4c6。
 // 名称：__uninit_copy<std::move_iterator<AlibabaCloud::OSS::InventoryOptionalField*>,AlibabaCloud::OSS::InventoryOptionalField*>
 // 地址：0x1ea4b4
 // 组件：libalibabacloud-oss-cpp-sdk.so

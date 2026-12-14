@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_buf_write_u8、aws_byte_buf_write_be16 的调用。
+// 功能：DER TLV 编码核心：写入 tag、长度与内容到输出缓冲，处理整数前导零等规则；入参 param_1、param_2，返回状态码（0 成功、-1 失败等）。
 // 名称：FUN_00548b98
 // 地址：0x548b98
 // 组件：libaws-cpp-sdk-core.so

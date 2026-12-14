@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QList 的调用。
+// 功能：Wi-Fi 连接页信号强度图标样式：装配 4 级 wifi 图标及连接状态图标后调用 SetFirstBaseStyle。
 // 名称：SetIconTitleStateStyle
 // 地址：0x159948
 // 组件：libdashclustoractivity.so

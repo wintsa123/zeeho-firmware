@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 usb_hcd_unlink_urb_from_ep、usb_hcd_giveback_urb 的调用。
+// 功能：内部函数：作为内部辅助例程处理外设总线/接口相关逻辑；调用 FUN_000103c8、usb_hcd_unlink_urb_from_ep、usb_hcd_giveback_urb、DataSynchronizationBarrier，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：FUN_00010410
 // 地址：0x10410
 // 组件：ohci-hcd.ko

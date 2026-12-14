@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ndisc_mc_map、dev_mc_add 的调用。
+// 功能：IPv6组播组加入处理：ndisc_mc_map与dev_mc_add配置设备多播过滤，MLDv1模式直接发报告，否则mld_ifc_event通知并用prandom随机延迟安排组定时器。
 // 名称：igmp6_group_added
 // 地址：0xc06b2cb8
 // 组件：Linux

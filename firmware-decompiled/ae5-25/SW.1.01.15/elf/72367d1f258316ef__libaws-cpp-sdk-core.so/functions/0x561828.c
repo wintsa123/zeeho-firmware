@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、SUB84 的调用。
+// 功能：把日期时间转换为浮点纪元秒：整数秒加上毫秒字段除以1000，返回 double。
 // 名称：aws_date_time_as_epoch_secs
 // 地址：0x561828
 // 组件：libaws-cpp-sdk-core.so

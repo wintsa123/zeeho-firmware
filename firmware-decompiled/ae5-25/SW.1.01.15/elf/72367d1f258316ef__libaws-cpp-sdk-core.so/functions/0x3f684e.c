@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：HTTP 流收到响应头回调：从回调数据取 HttpStream shared_ptr，转调用户注册的 onIncomingHeaders(stream, block, headers, count)。
 // 名称：s_onIncomingHeaders
 // 地址：0x3f684e
 // 组件：libaws-cpp-sdk-core.so

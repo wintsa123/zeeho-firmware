@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractButton::isChecked、setDpsState 的调用。
+// 功能：SetupBongiovi::dspStateChange：DPS 复选框状态变化时同步界面状态（非用户触发）并执行 DPS 开关设置。
 // 名称：dspStateChange
 // 地址：0x9c370
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_new__、operator_delete__ 的调用。
+// 功能：实现 GetMap：构造异常对象并抛出异常；调用 ECSDK_MARKUP::SavedPosMapArray::GetMap、operator_new__、__cxa_throw_bad_array_new_length、operator_delete__、operator_new，操作全局量 LAB_00189eb8、LAB_00189dfa，根据条件分支处理，包含循环遍历。
 // 名称：GetMap
 // 地址：0x189dbc
 // 组件：libECSDK.so

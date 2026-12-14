@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lib_avrcp_controller_play_item_for_scope、bw_debug 的调用。
+// 功能：AVRCP 浏览播放曲目接口：已连接浏览服务时调用 lib_avrcp_controller_play_item_for_scope 播放指定项。
 // 名称：btAPI_AVRCP_CT_BROWSING_PlayItem
 // 地址：0x487f0
 // 组件：libbt-ipc.so

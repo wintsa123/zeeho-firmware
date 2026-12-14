@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlStrEqual、xmlCheckUTF8 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000628bc、xmlStrEqual、FUN_00062be8、xmlCheckUTF8、FUN_00062664，使用字符串 "Node has no parent "，并访问全局量 LAB_00062db2，按多分支选择处理路径。
 // 名称：FUN_00062d40
 // 地址：0x62d40
 // 组件：libxml2.so.2.9.4

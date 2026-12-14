@@ -4,9 +4,9 @@
 
 [上级组件](../README.md) · [机器索引](../decompile-index.json)
 
-正文 75 · 未确认 6 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 75 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
-建议从 0x9624 → 0x931c → 0x9660 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
+建议从 0x9624 → 0x9778 → 0x98b8 读起。地址与名称来自索引，功能来自正文首行，已注释仍可能是推断。
 
 用 `rg -n "待确认|截断|只读候选|unresolved|partial|conditional" README.md` 筛选疑点，按地址查找原文。
 
@@ -84,10 +84,10 @@
 | [0x96fc](0x96fc.c) | `_FINI_0` | ELF 退出清理，0x127e4 标记非零时直接返回，否则调用 0x9684 并将该字节置 1。 | 已确认（静态）、重点复核 | — |
 | [0x9724](0x9724.c) | `_INIT_0` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |
 | [0x9758](0x9758.c) | `FUN_00009758` | 将调用转交给 gst\_mini\_object\_unref。 | 已注释 | — |
-| [0x9778](0x9778.c) | `FUN_00009778` | 功能未能确认；可见对 g\_type\_check\_value\_holds、gst\_value\_serialize 的调用。 | 待确认 | — |
-| [0x98b8](0x98b8.c) | `FUN_000098b8` | 功能未能确认；可见对 gst\_device\_get\_caps、gst\_caps\_get\_size 的调用。 | 待确认 | — |
-| [0x9a3c](0x9a3c.c) | `FUN_00009a3c` | 功能未能确认；可见对 gst\_device\_get\_display\_name、g\_print 的调用。 | 待确认 | — |
-| [0x9a84](0x9a84.c) | `FUN_00009a84` | 功能未能确认；可见对 gst\_message\_parse\_device\_added、gst\_message\_parse\_device\_removed 的调用。 | 待确认 | — |
-| [0x9b30](0x9b30.c) | `FUN_00009b30` | 功能未能确认；可见对 setlocale、bindtextdomain 的调用。 | 待确认 | — |
-| [0xa060](0xa060.c) | `FUN_0000a060` | 功能未能确认；可见对 \_init 的调用。 | 待确认 | — |
+| [0x9778](0x9778.c) | `FUN_00009778` | 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 g\_type\_check\_value\_holds、gst\_value\_serialize、g\_value\_get\_uint、g\_strdup\_printf、u，使用字符串 "%u (0x%08x)"，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x98b8](0x98b8.c) | `FUN_000098b8` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_device\_get\_caps、gst\_caps\_get\_size、gst\_device\_get\_display\_name、gst\_device\_get\_device\_class、gst\_device\_get\_properties，使用字符串 " Device found: "，并访问全局量 DAT\_0000a178，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0x9a3c](0x9a3c.c) | `FUN_00009a3c` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 gst\_device\_get\_display\_name、g\_print、g\_free，使用字符串 "Device removed: "。 | 已确认（静态）、重点复核 | — |
+| [0x9a84](0x9a84.c) | `FUN_00009a84` | 内部函数：作为内部辅助例程执行数据处理；调用 gst\_message\_parse\_device\_added、FUN\_000098b8、gst\_message\_parse\_device\_removed、FUN\_00009a3c、gst\_message\_type\_get\_name，使用字符串 "%s message "，根据条件分支处理，读写参数对象字段。 | 已确认（静态）、重点复核 | — |
+| [0x9b30](0x9b30.c) | `FUN_00009b30` | 内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 memset、setlocale、bindtextdomain、bind\_textdomain\_codeset、textdomain，使用字符串 "version"，并访问全局量 DAT\_0000a22c，根据条件分支处理。 | 已确认（静态）、重点复核 | — |
+| [0xa060](0xa060.c) | `FUN_0000a060` | 内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 block、\_init，包含循环遍历。 | 已确认（静态）、重点复核 | — |
 | [0xa0c8](0xa0c8.c) | `_fini` | 直接返回，伪代码中未见其他操作。 | 已注释 | — |

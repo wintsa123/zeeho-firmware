@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_get_insert_unique_pos、_Rb_tree_iterator 的调用。
+// 功能：set<string>::_M_insert_unique(const string&)：查找唯一插入位置，存在则返回 (it,false)，否则分配节点插入并返回 (it,true)。
 // 名称：_M_insert_unique<std::__cxx11::string_const&>
 // 地址：0xc4be4
 // 组件：libtesting-resources.so

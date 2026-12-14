@@ -1,4 +1,4 @@
-// 功能：功能未能确认；时钟框架的初始化路径（__clk_init_parent），调用 clk_core_get_parent_by_index。
+// 功能：初始化时钟的默认父节点：当可用父数量小于 2 时父索引固定取 0；否则若 clk_hw_ops->get_parent（ops+0x30）存在则调用它查询硬件当前父索引（否则 0），然后调用 clk_core_get_parent_by_index 解析并缓存对应父 core。
 // 名称：__clk_init_parent
 // 地址：0xc054dc44
 // 组件：Linux

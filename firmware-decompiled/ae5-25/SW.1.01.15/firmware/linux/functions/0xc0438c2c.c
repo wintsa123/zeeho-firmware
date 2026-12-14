@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 hrtimer_forward、update_rq_clock 的调用。
+// 功能：RT 带宽周期定时器：用 hrtimer_forward 推进周期，补充满 rt_runtime，遍历各 rq 更新时钟并重新入队 RT 任务，必要时 resched_curr 触发调度。
 // 名称：sched_rt_period_timer
 // 地址：0xc0438c2c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_000d9ddc、FUN_000ec004。
+// 功能：实现 dlclose：处理相关业务逻辑；调用 FUN_000d9ddc、FUN_000ec004、FUN_000eb724，操作全局量 DAT_0015ea00、DAT_0015af8c，根据条件分支处理，返回处理结果。
 // 名称：dlclose
 // 地址：0x421c8
 // 组件：libasan.so.5.0.0

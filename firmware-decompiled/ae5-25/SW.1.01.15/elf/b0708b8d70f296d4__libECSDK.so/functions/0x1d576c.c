@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 EVP_PKEY_CTX_get0_peerkey：查询、读取或获取所需数据；返回处理结果。
 // 名称：EVP_PKEY_CTX_get0_peerkey
 // 地址：0x1d576c
 // 组件：libECSDK.so

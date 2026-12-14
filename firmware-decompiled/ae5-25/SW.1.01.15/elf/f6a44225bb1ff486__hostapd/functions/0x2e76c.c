@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见逐字节比较两段内存的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_000337a0、packet、memcmp、FUN_00027d9a、FUN_000288a4，使用字符串 "RSN: receive pre-auth packet from interface \…"，并访问全局量 LAB_0002e7ba，根据条件分支处理。
 // 名称：FUN_0002e76c
 // 地址：0x2e76c
 // 组件：hostapd

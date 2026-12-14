@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：devres 资源匹配函数：比较已登记的 IRQ 资源与目标 irq/dev_id 是否对应
 // 名称：devm_irq_match
 // 地址：0xc0441334
 // 组件：Linux

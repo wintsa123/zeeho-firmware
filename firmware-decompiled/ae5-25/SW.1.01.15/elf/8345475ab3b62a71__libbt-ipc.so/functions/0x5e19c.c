@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：L2CAP ERTM 重传定时器回调：查找目标信道、上报关闭指示、从链表移除并取消关联定时器和释放信道。
 // 名称：FUN_0005e19c
 // 地址：0x5e19c
 // 组件：libbt-ipc.so

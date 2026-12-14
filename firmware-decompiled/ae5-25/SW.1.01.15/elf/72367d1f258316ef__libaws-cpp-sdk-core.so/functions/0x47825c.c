@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ASN1_OBJECT_free 的调用。
+// 功能：ASN1_OBJECT_free 包装，释放 ASN.1 对象描述符
 // 名称：FUN_0047825c
 // 地址：0x47825c
 // 组件：libaws-cpp-sdk-core.so

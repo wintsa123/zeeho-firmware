@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DH_size、__tls_get_addr 的调用。
+// 功能：Diffie-Hellman 密钥交换：客户端用服务端 DH 公钥计算共享密钥；主要调用 DH_size、BN_num_bits、BN_bn2bin、DH_compute_key；返回计算结果或状态码。
 // 名称：FUN_00503e1c
 // 地址：0x503e1c
 // 组件：libaws-cpp-sdk-core.so

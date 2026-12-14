@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fasync_remove_entry、kmem_cache_alloc 的调用。
+// 功能：fasync 注册/注销的公共入口：on=0 时移除并释放已有节点，on!=0 时从 slab 分配 fasync_struct 并插入链表，返回旧/新状态（1 表示已插入，-ENOMEM 分配失败）。
 // 名称：fasync_helper
 // 地址：0xc049d5a8
 // 组件：Linux

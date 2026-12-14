@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0xc0505645 写入 param_1 偏移 4 处的操作。
+// 功能：初始化 cipher TFM 的操作函数表：设置 setkey 为 cpu_to_le32 包装/底层 setkey，encrypt/decrypt 按 alignmask 选择直接函数或 *_unaligned 包装，写入 tfm 相应操作槽并返回 0。
 // 名称：crypto_init_cipher_ops
 // 地址：0xc05056dc
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 google::protobuf::io::Printer::Print、FieldGeneratorMap::get 的调用。
+// 功能：实现 GenerateShutdownCode：清理、释放相关资源或注销对象；调用 google::protobuf::compiler::cpp::MessageGenerator::GenerateShutdownCode、google::protobuf::io::Printer::Print、FieldGeneratorMap::get，使用字符串 "delete $classname$::default_instance_; "，并访问全局量 LAB_00049dd6，根据条件分支处理。
 // 名称：GenerateShutdownCode
 // 地址：0x49d54
 // 组件：libprotoc.so.8.0.0

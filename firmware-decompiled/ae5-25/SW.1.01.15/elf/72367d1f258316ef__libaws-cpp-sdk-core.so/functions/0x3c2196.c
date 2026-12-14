@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：将 char* 输入迭代器范围适配为 basic_string::_M_construct 调用，用于从字符指针区间构造字符串内容。
 // 名称：_M_construct_aux<char*>
 // 地址：0x3c2196
 // 组件：libaws-cpp-sdk-core.so

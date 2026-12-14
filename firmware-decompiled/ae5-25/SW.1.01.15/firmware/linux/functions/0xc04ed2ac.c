@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 debugfs_use_file_start、__srcu_read_unlock 的调用。
+// 功能：debugfs 全代理 llseek 回调：持 SRCU 锁转发底层 fops->llseek 并返回 64 位偏移，节点校验失败时返回错误。
 // 名称：full_proxy_llseek
 // 地址：0xc04ed2ac
 // 组件：Linux

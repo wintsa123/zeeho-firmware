@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：调整接口路由器请求（RS）定时器的到期时间，用 mod_timer 重新设定 rs_timer，避免重复重武装导致发送紊乱。
 // 名称：addrconf_mod_rs_timer
 // 地址：0xc069d728
 // 组件：Linux

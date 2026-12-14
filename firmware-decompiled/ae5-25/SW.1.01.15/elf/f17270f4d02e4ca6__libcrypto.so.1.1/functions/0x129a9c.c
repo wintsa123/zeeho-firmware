@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PKCS12_BAGS_new、ERR_put_error 的调用。
+// 功能：实现 PKCS12_item_pack_safebag：转换、编码或序列化数据；调用 PKCS12_BAGS_new、ERR_put_error、OBJ_nid2obj、ASN1_item_pack、PKCS12_SAFEBAG_new，使用字符串 "crypto/pkcs12/p12_add.c"，根据条件分支处理，返回处理结果。
 // 名称：PKCS12_item_pack_safebag
 // 地址：0x129a9c
 // 组件：libcrypto.so.1.1

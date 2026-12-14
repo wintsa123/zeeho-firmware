@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mmioset、__memzero 的调用。
+// 功能：发送 FUSE 文件锁请求：根据是否阻塞选择 FUSE_SETLK/FUSE_SETLKW（opcode 0x20/0x21），填入文件句柄、锁拥有者、锁类型与区间，使用简单请求通道并处理结果。
 // 名称：fuse_setlk
 // 地址：0xc04e4e6c
 // 组件：Linux

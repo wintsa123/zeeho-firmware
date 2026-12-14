@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 can_do_mlock_part_0 的调用。
+// 功能：判断当前进程能否执行 mlock：若 RLIMIT_MEMLOCK 限额非 0 直接返回允许，否则调用冷路径检查是否拥有 CAP_IPC_LOCK。
 // 名称：can_do_mlock
 // 地址：0xc047d0a8
 // 组件：Linux

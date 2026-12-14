@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_sk_pop_free 的调用。
+// 功能：实现 ADMISSIONS_set0_professionInfos：设置、写入或发送数据；调用 OPENSSL_sk_pop_free，读写参数对象字段。
 // 名称：ADMISSIONS_set0_professionInfos
 // 地址：0x167a60
 // 组件：libcrypto.so.1.1

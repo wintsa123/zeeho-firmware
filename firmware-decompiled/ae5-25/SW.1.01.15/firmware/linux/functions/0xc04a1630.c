@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kmem_cache_alloc、__kmalloc 的调用。
+// 功能：分配并初始化 dentry：kmem_cache_alloc 取对象，复制 qstr 名字（短名内联，长名分配 external_name），初始化 lockref/seqcount/父链/子链表/哈希，按 sb 的 d_op 调用 d_set_d_op 与 d_init。
 // 名称：__d_alloc
 // 地址：0xc04a1630
 // 组件：Linux

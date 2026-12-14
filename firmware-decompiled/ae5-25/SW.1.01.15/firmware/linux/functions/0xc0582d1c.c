@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_fmt、sysfs_create_file_ns 的调用。
+// 功能：为设备创建 sysfs 普通属性文件，并检查读写权限是否配有 show/store 回调。
 // 名称：device_create_file
 // 地址：0xc0582d1c
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、mmc_power_up 的调用。
+// 功能：实现 mmc_power_restore_host：处理相关业务逻辑；调用 disableIRQinterrupts、mmc_power_up、FUN_00010348，根据条件分支处理，读写参数对象字段。
 // 名称：mmc_power_restore_host
 // 地址：0x11a2c
 // 组件：mmc_core.ko

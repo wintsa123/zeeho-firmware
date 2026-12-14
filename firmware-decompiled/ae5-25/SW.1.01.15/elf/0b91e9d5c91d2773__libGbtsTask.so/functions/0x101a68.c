@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sprintf、CsrBtFopen 的调用。
+// 功能：实现 Nvs_GetHidInfo：查询、读取或获取所需数据；调用 sprintf、CsrBtFopen、CsrPmemAlloc、CsrBtFread、memset，使用字符串 "dev%04x%02x%06x.hid"，并访问全局量 LAB_00101b0a，根据条件分支处理。
 // 名称：Nvs_GetHidInfo
 // 地址：0x101a68
 // 组件：libGbtsTask.so

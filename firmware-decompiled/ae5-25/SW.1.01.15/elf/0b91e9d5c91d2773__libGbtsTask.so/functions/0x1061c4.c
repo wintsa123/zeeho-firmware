@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、gap_get_local_address 的调用。
+// 功能：实现 CsrBtPanAppHandlePanPrim：解析输入并执行相应处理流程；调用 block、ap_is_log_enable、get_log_level、__android_log_print、gap_get_local_address，使用字符串 "BSL_ACTIVATE_CFM"，并访问全局量 LAB_000dff8c，按多分支选择处理路径。
 // 名称：CsrBtPanAppHandlePanPrim
 // 地址：0x1061c4
 // 组件：libGbtsTask.so

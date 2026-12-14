@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：获取 GPIO 描述符对应的 gpio_chip：desc 为空或 desc->chip 为空时返回 NULL，否则返回 chip 指针（desc+0x184）。
 // 名称：gpiod_to_chip
 // 地址：0xc0545b00
 // 组件：Linux

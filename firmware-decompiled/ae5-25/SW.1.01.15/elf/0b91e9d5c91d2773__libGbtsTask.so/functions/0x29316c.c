@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 open、__android_log_print 的调用。
+// 功能：内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 open、ap_is_log_enable、get_log_level、__android_log_print、pthread_mutex_lock，使用字符串 "/data/goc/linkkey.ini"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_0029316c
 // 地址：0x29316c
 // 组件：libGbtsTask.so

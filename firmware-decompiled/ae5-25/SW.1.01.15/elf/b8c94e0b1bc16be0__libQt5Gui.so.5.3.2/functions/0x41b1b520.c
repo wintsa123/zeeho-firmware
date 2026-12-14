@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 validate、isRightToLeft 的调用。
+// 功能：实现 itemize：处理相关业务逻辑；调用 QTextEngine::itemize、validate、isRightToLeft、malloc、QChar::direction，操作全局量 LAB_41b1b592、LAB_41b1b9b8，按多分支选择处理路径，包含循环遍历。
 // 名称：itemize
 // 地址：0x41b1b520
 // 组件：libQt5Gui.so.5.3.2

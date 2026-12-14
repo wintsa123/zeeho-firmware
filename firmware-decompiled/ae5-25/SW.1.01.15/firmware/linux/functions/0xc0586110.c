@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kobject_put、kfree 的调用。
+// 功能：注销 class_compat 兼容类：递减其 kobject 引用并释放兼容结构。
 // 名称：class_compat_unregister
 // 地址：0xc0586110
 // 组件：Linux

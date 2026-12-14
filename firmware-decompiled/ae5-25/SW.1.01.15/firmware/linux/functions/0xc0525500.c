@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __disk_unblock_events 的调用。
+// 功能：解除磁盘事件阻塞的简单封装，转调 __disk_unblock_events。
 // 名称：disk_unblock_events
 // 地址：0xc0525500
 // 组件：Linux

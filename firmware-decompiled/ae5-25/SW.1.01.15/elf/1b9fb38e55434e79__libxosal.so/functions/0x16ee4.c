@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sleep 的调用。
+// 功能：实现 sleepSecond：执行同步、等待或加解锁操作；调用 XOSAL::Sleep::sleepSecond、sleep，根据条件分支处理，返回处理结果。
 // 名称：sleepSecond
 // 地址：0x16ee4
 // 组件：libxosal.so

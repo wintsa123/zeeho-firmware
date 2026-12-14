@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 tcf_action_exec、skb_copy_bits 的调用。
+// 功能：u32 包分类：按 hnode 的 hash 从 skb 提取选择器指定偏移处的键/掩码（skb_copy_bits），匹配 knode 后执行其 classid 或 tcf_action_exec 动作链，未匹配返回 -1。
 // 名称：u32_classify
 // 地址：0xc0644b64
 // 组件：Linux

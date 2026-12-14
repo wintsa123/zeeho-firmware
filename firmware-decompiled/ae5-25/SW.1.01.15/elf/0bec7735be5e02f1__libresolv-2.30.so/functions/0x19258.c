@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _sethtent、_gethtent 的调用。
+// 功能：实现 _gethtbyaddr：处理相关业务逻辑；调用 _sethtent、_gethtent、memcmp、FUN_00019000，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：_gethtbyaddr
 // 地址：0x19258
 // 组件：libresolv-2.30.so

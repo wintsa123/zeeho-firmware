@@ -1,4 +1,4 @@
-// 功能：功能未能确认；菜单 slot_BtphoneCallcomming 中可见停止定时器，间接调用目标待核。
+// 功能：Menu::slot_BtphoneCallcomming：来电信号槽；操作标志开启且菜单可见时取得 DialogConnect 控件，设置来电状态 1 与地址/号码字段（号码为空时取备用字符串），调用控件虚函数 +0x114 并显示弹窗、停止按键定时器。
 // 名称：slot_BtphoneCallcomming
 // 地址：0x11929c
 // 组件：libdashclustoractivity.so

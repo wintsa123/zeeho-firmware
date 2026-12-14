@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __android_log_print、CsrBtSppMessagePut 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 ap_is_log_enable、get_log_level、__android_log_print、__stack_chk_fail、CsrBtSppMessagePut，使用字符串 "csrBtSppDataPathSend type=0x%04x"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：FUN_00180710
 // 地址：0x180710
 // 组件：libGbtsTask.so

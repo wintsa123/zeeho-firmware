@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 testing::internal::GTestLog::GTestLog、testing::internal::GTestLog::GetStream 的调用。
+// 功能：创建输出捕获流：检查独占性后分配 CapturedStream 并保存到全局捕获器指针。
 // 名称：FUN_000a476c
 // 地址：0xa476c
 // 组件：libtesting-resources.so

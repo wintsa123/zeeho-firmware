@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _M_end、_S_key 的调用。
+// 功能：把已构造的 map<string,unsigned int> 结点按给定父结点和插入位置链接到红黑树，必要时旋转重平衡并递增结点计数。
 // 名称：_M_insert_node
 // 地址：0xcb176
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_odm_init_ic_type 的调用。
+// 功能：实现 rtw_hal_read_chip_version：查询、读取或获取所需数据；调用 rtw_odm_init_ic_type，读写参数对象字段。
 // 名称：rtw_hal_read_chip_version
 // 地址：0x8ffc2
 // 组件：8733bs.ko

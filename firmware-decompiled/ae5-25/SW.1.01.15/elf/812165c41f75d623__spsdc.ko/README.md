@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 40 · 未确认 31 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
+正文 40 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 0 · 已解释 0 · 剩余疑点 0
 
 原件路径 `filesystems/spsdk/drivers/spsdc.ko`
 
@@ -14,11 +14,11 @@
 
 ## 建议阅读顺序
 
-内核模块 · spsdc\_drv\_resume、loglevel\_show、config\_timeout\_factor\_show。以下功能依据静态注释推断。
+内核模块 · spsdc\_enable\_sdio\_irq、spsdc\_irq、spsdc\_drv\_suspend。以下功能依据静态注释推断。
 
-- [0x1005c](functions/0x1005c.c) 直接返回常量 0。
-- [0x1079c](functions/0x1079c.c) 将调用转交给 sprintf。
-- [0x107b8](functions/0x107b8.c) 将调用转交给 sprintf。
+- [0x10024](functions/0x10024.c) 实现 spsdc\_enable\_sdio\_irq：初始化、分配或创建对象并建立所需关联；调用 DataSynchronizationBarrier，根据条件分支处理，读写参数对象字段。
+- [0x10060](functions/0x10060.c) 实现 spsdc\_irq：处理相关业务逻辑；调用 DataSynchronizationBarrier、disableIRQinterrupts、\_\_tasklet\_schedule、wake\_up\_process，根据条件分支处理，读写参数对象字段，返回处理结果。
+- [0x10650](functions/0x10650.c) 实现 spsdc\_drv\_suspend：处理相关业务逻辑；调用 mutex\_lock、mutex\_unlock，读写参数对象字段，返回处理结果。
 
 ## 调用线索
 

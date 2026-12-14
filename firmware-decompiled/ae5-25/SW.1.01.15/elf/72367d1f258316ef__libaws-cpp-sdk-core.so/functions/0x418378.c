@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_mem_calloc、aws_hash_table_init 的调用。
+// 功能：解析带 role_arn 的 profile 并创建对应 STS/静态提供者：加载并合并配置与凭证 profile collection 或复用传入集合，用哈希表检测 assume-role 循环引用（命中报 0x181d），按角色会话属性选择 new_credentials_from_profile 或 0x417ce8，最后写回 provider 的配置字段。
 // 名称：FUN_00418378
 // 地址：0x418378
 // 组件：libaws-cpp-sdk-core.so

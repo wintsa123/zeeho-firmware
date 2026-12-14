@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：校验块设备可寻址性：若超级块块大小指数 param_1 不在 9..12 返回 -EINVAL(0xffffffea)；否则根据页偏移位数(0xc-param_1)与页内偏移因子计算最大可表示块号，溢出时返回 -EFBIG(0xffffffe5)。
 // 名称：generic_check_addressable
 // 地址：0xc04a9a38
 // 组件：Linux

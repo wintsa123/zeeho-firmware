@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_channel_thread_is_callers_thread 的调用。
+// 功能：校验帧类型在当前流状态下是否可接收：按状态表判定，不可接收时记录流状态、帧类型日志并返回 HTTP/2 错误（普通非法为 1，半关闭或已关闭流为 5）
 // 名称：FUN_00440a90
 // 地址：0x440a90
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _gfortran_size0、_gfortran_runtime_error 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 _gfortran_size0、FUN_0002262c、_gfortran_runtime_error、FUN_00022498，使用字符串 "Incorrect size of return value in UNPACK intr…"，根据条件分支处理，读写参数对象字段。
 // 名称：FUN_000a23d8
 // 地址：0xa23d8
 // 组件：libgfortran.so.5.0.0

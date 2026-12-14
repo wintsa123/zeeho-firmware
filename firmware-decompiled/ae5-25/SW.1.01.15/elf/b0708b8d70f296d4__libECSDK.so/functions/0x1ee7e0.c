@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 sk_pop_free、CRYPTO_free 的调用。
+// 功能：实现 X509_PURPOSE_cleanup：清理、释放相关资源或注销对象；调用 sk_pop_free、CRYPTO_free，操作全局量 DAT_00362c44、DAT_00372c48，根据条件分支处理，包含循环遍历。
 // 名称：X509_PURPOSE_cleanup
 // 地址：0x1ee7e0
 // 组件：libECSDK.so

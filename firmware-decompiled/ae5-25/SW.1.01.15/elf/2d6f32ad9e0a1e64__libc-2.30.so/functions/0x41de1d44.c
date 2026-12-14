@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、readdir64 的调用。
+// 功能：实现 scandirat64：处理相关业务逻辑；调用 FUN_41de158c、coprocessor_movefromRt、readdir64、realloc、malloc，操作全局量 LAB_41de1f18，根据条件分支处理，包含循环遍历。
 // 名称：scandirat64
 // 地址：0x41de1d44
 // 组件：libc-2.30.so

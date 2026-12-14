@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kmemdup 的调用。
+// 功能：初始化 cftype 数组：为需要动态处理的项 kmemdup 复制模板并绑定子系统，静态项指向模板，重复初始化时告警。
 // 名称：cgroup_init_cftypes
 // 地址：0xc0456738
 // 组件：Linux

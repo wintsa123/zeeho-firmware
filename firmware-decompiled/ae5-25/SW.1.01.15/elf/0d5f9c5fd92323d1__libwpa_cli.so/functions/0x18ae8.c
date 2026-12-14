@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 wpa_printf、eloop_unregister_read_sock 的调用。
+// 功能：实现 wpa_cli_unregister_cmd_sock：清理、释放相关资源或注销对象；调用 wpa_printf、eloop_unregister_read_sock，使用字符串 "Invalid parameter, wpa_cli_unregister_cmd_soc…"，根据条件分支处理，读写参数对象字段。
 // 名称：wpa_cli_unregister_cmd_sock
 // 地址：0x18ae8
 // 组件：libwpa_cli.so

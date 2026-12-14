@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __netlink_kernel_create、cn_queue_alloc_dev 的调用。
+// 功能：初始化 Linux connector 子系统：创建 netlink 内核套接字，注册 cn 队列设备与 proc 节点。
 // 名称：cn_init
 // 地址：0xc0582484
 // 组件：Linux

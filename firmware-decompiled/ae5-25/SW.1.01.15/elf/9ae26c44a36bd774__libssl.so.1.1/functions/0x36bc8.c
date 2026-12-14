@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SSL_in_init、SSL_in_before 的调用。
+// 功能：实现 SSL_dup：处理相关业务逻辑；调用 SSL_in_init、SSL_in_before、ExclusiveAccess、hasExclusiveAccess、SSL_get_SSL_CTX，使用字符串 "ssl/ssl_lib.c"，并访问全局量 LAB_00036cd4，根据条件分支处理。
 // 名称：SSL_dup
 // 地址：0x36bc8
 // 组件：libssl.so.1.1

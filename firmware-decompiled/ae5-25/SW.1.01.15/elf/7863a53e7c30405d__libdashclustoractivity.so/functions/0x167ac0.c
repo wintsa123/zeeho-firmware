@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 detach_helper 的调用。
+// 功能：QList<_BtBondedDeviceInfo> 分离入口：共享计数大于 1 时调用 detach_helper，否则返回。
 // 名称：detach
 // 地址：0x167ac0
 // 组件：libdashclustoractivity.so

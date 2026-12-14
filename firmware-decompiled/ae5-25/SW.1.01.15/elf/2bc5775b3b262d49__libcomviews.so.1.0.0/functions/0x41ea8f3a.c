@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 iVar1 偏移 0x10 处的操作。
+// 功能：把新数据块追加到 QRinput 链表尾部。
 // 名称：QRinput_append
 // 地址：0x41ea8f3a
 // 组件：libcomviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ValidateRData、GetRRDisplayString_rdb 的调用。
+// 功能：实现 mDNS_Update：设置、写入或发送数据；调用 ValidateRData、GetRRDisplayString_rdb、LogMsgWithLevel、mDNS_Lock_、IsLocalDomain，使用字符串 "Attempt to update record with invalid rdata: …"，并访问全局量 LAB_00160126，根据条件分支处理。
 // 名称：mDNS_Update
 // 地址：0x160014
 // 组件：libECSDK.so

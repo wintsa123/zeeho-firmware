@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 jiffies_to_msecs、sprintf 的调用。
+// 功能：显示设备已连接的时长（毫秒），由 last_connected 计数与当前 jiffies 差值换算。
 // 名称：connected_duration_show
 // 地址：0xc05c6c20
 // 组件：Linux

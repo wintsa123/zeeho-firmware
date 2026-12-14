@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ecLog、std::__throw_system_error 的调用。
+// 功能：ECSDKMirrorManagerImpl::resumeMirror，构造恢复镜像事件并投递给框架。
 // 名称：resumeMirror
 // 地址：0x64274
 // 组件：libECSDKFramework.so

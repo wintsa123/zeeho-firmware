@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_414dc9cc、FUN_414d7bdc。
+// 功能：实现 platformSelectors：处理相关业务逻辑；调用 QFileSelectorPrivate::platformSelectors、FUN_414dc9cc、FUN_414d7bdc，操作全局量 DAT_416847c0、DAT_416847dc，返回处理结果。
 // 名称：platformSelectors
 // 地址：0x41574372
 // 组件：libQt5Core.so.5.3.2

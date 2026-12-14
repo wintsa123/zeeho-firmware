@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 RefBase 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、android::RefBase::~RefBase，操作全局量 PTR_FUN_0001878c_1_0002e430、PTR_LAB_00018f0c_1_0002e458，读写参数对象字段，返回处理结果。
 // 名称：FUN_00018f04
 // 地址：0x18f04
 // 组件：libservice_framework_2_0.so.1.0.4

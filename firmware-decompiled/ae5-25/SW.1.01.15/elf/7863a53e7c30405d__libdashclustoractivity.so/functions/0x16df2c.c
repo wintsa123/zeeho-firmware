@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QDebug 的调用。
+// 功能：BoardTopBar::NewGearTxt：+0xc4 档位文本框用 "Alibaba PuHuiTi" 100 号字并设黑色，按字符 "P" 高度计算居中 y 坐标(48-高/2)、x=888，加入 QGraphicsScene。
 // 名称：NewGearTxt
 // 地址：0x16df2c
 // 组件：libdashclustoractivity.so

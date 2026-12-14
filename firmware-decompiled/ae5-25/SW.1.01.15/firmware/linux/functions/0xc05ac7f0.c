@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 blktrans_dev_get、mutex_lock 的调用。
+// 功能：打开块转换块设备：取设备引用，持锁检查死亡标记，获取驱动模块与 MTD 设备引用并调用驱动 open 回调，失败时回滚引用。
 // 名称：blktrans_open
 // 地址：0xc05ac7f0
 // 组件：Linux

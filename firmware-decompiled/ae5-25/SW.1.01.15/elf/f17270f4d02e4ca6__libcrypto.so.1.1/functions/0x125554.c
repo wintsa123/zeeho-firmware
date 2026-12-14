@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 PEM_read_bio_PrivateKey、EVP_PKEY_get1_DSA 的调用。
+// 功能：实现 PEM_read_bio_DSAPrivateKey：查询、读取或获取所需数据；调用 PEM_read_bio_PrivateKey、EVP_PKEY_get1_DSA、EVP_PKEY_free、DSA_free，根据条件分支处理，返回处理结果。
 // 名称：PEM_read_bio_DSAPrivateKey
 // 地址：0x125554
 // 组件：libcrypto.so.1.1

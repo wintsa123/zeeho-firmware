@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 l2cap_send、l2cap_request_can_send_now_event 的调用。
+// 功能：通过 HID 控制通道发送报文：在控制通道句柄有效时调用 l2cap_send，并按待发送标志请求 can-send-now 事件。
 // 名称：lib_hid_device_send_control_message
 // 地址：0x77364
 // 组件：libbt-ipc.so

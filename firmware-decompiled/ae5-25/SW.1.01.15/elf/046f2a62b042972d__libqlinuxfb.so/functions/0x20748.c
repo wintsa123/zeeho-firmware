@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lockFace、VectorFloatToSignedFixed 的调用。
+// 功能：实现 lockedAlphaMapForGlyph：处理相关业务逻辑；调用 QFontEngineFT::lockedAlphaMapForGlyph、lockFace、VectorFloatToSignedFixed、FT_Matrix_Multiply、FT_Set_Transform，操作全局量 LAB_00020784、LAB_00020800，根据条件分支处理，读写参数对象字段。
 // 名称：lockedAlphaMapForGlyph
 // 地址：0x20748
 // 组件：libqlinuxfb.so

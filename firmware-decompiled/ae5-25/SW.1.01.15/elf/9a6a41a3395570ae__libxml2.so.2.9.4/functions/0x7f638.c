@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 pthread_once、pthread_getspecific 的调用。
+// 功能：实现 xmlGetGlobalState：查询、读取或获取所需数据；调用 pthread_once、pthread_getspecific、calloc、xmlInitializeGlobalState、pthread_setspecific，使用字符串 "xmlGetGlobalState: out of memory "，并访问全局量 DAT_000f6780，根据条件分支处理。
 // 名称：xmlGetGlobalState
 // 地址：0x7f638
 // 组件：libxml2.so.2.9.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、sprintf 的调用。
+// 功能：确保当前用户拥有 user keyring 与 user-session keyring：在互斥锁保护下用 sprintf 构造名称并通过 find_keyring_by_name 查找，缺失时 keyring_alloc 创建、key_link 链接，失败清理返回错误。
 // 名称：install_user_keyrings
 // 地址：0xc05020d4
 // 组件：Linux

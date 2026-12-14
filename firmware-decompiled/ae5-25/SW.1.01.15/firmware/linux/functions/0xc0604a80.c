@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、clockevents_config_and_register 的调用。
+// 功能：CPU 上线时初始化架构定时器：设置 timer base 的时钟事件与中断号，按定时器类型选择虚拟/物理回调并注册 clockevents 与 per-cpu IRQ。
 // 名称：arch_timer_starting_cpu
 // 地址：0xc0604a80
 // 组件：Linux

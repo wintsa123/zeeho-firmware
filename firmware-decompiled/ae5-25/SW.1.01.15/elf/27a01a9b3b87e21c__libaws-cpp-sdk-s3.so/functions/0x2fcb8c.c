@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 __uninit_copy<std::move_iterator<Aws::S3::Model::InventoryOptionalField*>,Aws::S3::Model::Invento…：清理、释放相关资源或注销对象；使用常量 0x002fcb9e。
 // 名称：__uninit_copy<std::move_iterator<Aws::S3::Model::InventoryOptionalField*>,Aws::S3::Model::InventoryOptionalField*>
 // 地址：0x2fcb8c
 // 组件：libaws-cpp-sdk-s3.so

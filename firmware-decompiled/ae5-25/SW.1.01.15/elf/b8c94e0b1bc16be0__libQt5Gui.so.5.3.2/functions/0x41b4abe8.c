@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QVariant::toInt、QFont::setCapitalization 的调用。
+// 功能：实现 extractFont：查询、读取或获取所需数据；调用 QCss::ValueExtractor::extractFont、QVariant::toInt、QFont::setCapitalization、QFont::spStroke、QFont::spSetStroke，操作全局量 LAB_41b4ae4a、LAB_41b4ae4c，按多分支选择处理路径，包含循环遍历。
 // 名称：extractFont
 // 地址：0x41b4abe8
 // 组件：libQt5Gui.so.5.3.2

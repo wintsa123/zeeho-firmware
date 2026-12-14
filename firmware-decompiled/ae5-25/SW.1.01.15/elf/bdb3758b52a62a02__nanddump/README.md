@@ -4,7 +4,7 @@
 
 [上级分类](../README.md) · [全部函数与疑点](functions/README.md) · [组件索引](decompile-index.json) · [外部符号](external-symbols.json)
 
-正文 94 · 未确认 40 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
+正文 94 · 未确认 0 · 截断正文 0 · 无正文 0 · 候选 0 · 原始警告 2 · 已解释 0 · 剩余疑点 2
 
 原件路径 `filesystems/spsdk/bin/nanddump`
 
@@ -17,12 +17,12 @@
 用户态程序 · entry。以下功能依据静态注释推断。
 
 - [0x11944](functions/0x11944.c) 调用 \_\_libc\_start\_main 启动 C 运行时并传入主函数入口。
-- [0x11974](functions/0x11974.c) 将调用转交给 \_\_gmon\_start\_\_，不传入参数。
-- [0x11998](functions/0x11998.c) 直接返回，伪代码中未见其他操作。
+- [0x10d78](functions/0x10d78.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 getopt\_long、strcmp、fprintf、exit、fwrite，使用字符串 "hs:f:l:opqncaV"，并访问全局量 DAT\_000270f0，按多分支选择处理路径。
+- [0x11a04](functions/0x11a04.c) 内部函数：作为内部辅助例程处理日志/调试相关逻辑；调用 malloc、\_\_errno\_location、fprintf、strerror、d，使用字符串 "%s: error!: out of memory "，根据条件分支处理。
 
 ## 调用线索
 
-[0x10b70](functions/0x10b70.c) → [0x11974](functions/0x11974.c) · [0x10d78](functions/0x10d78.c) → [0x128cc](functions/0x128cc.c) · [0x10d78](functions/0x10d78.c) → [0x12ffc](functions/0x12ffc.c) · [0x10d78](functions/0x10d78.c) → [0x11a04](functions/0x11a04.c) · [0x10d78](functions/0x10d78.c) → [0x14d78](functions/0x14d78.c)
+[0x10d78](functions/0x10d78.c) → [0x128cc](functions/0x128cc.c) · [0x10d78](functions/0x10d78.c) → [0x12ffc](functions/0x12ffc.c) · [0x10d78](functions/0x10d78.c) → [0x11a04](functions/0x11a04.c) · [0x10d78](functions/0x10d78.c) → [0x14d78](functions/0x14d78.c) · [0x10d78](functions/0x10d78.c) → [0x1347c](functions/0x1347c.c)
 
 仅列伪代码中与本组件唯一符号同名的调用样例，需对照指令复核。
 

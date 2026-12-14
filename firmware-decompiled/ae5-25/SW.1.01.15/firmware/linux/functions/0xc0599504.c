@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、HintPreloadData 的调用。
+// 功能：恢复 SCSI 磁盘事件启用计数（减少 disable depth），计数为负时告警。
 // 名称：sdev_enable_disk_events
 // 地址：0xc0599504
 // 组件：Linux

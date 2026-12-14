@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：去掉路径末尾的扩展名（最后一个 '.' 及其后部分），否则返回原路径副本。
 // 名称：RemoveExtension
 // 地址：0xa376c
 // 组件：libtesting-resources.so

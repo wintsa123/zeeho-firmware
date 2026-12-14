@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractButton::setIcon、QIcon 的调用。
+// 功能：实现 changeEvent：处理相关业务逻辑；调用 QLineEdit::changeEvent、FUN_418e16ce、FUN_418e1598、QAbstractButton::setIcon、QIcon::~QIcon，操作全局量 LAB_418e3184，按多分支选择处理路径，包含循环遍历。
 // 名称：changeEvent
 // 地址：0x418e3152
 // 组件：libQt5Widgets.so.5.3.2

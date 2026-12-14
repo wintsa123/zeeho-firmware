@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rb_first、HintPreloadData 的调用。
+// 功能：遍历 proc 目录的子项：先通过 dir_emit 输出 . 与 ..，再用 rb_first/rb_next 按序遍历父 pde 子项红黑树（+0x2c），按 file position 跳过已读项；每个条目原子增加 pde 引用，以名字（pde+0x55）、长度（+0x54）、inode 号与模式调用 dir_emit 输出，随后 pde_put 释放，遇 actor 返回非零时停止。
 // 名称：proc_readdir_de
 // 地址：0xc04c7198
 // 组件：Linux

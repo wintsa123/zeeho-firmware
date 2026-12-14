@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ClearExtension、MaybeNewExtension 的调用。
+// 功能：实现 SetAllocatedMessage：输出日志或调试信息；调用 google::protobuf::internal::ExtensionSet::SetAllocatedMessage、ClearExtension、MaybeNewExtension，根据条件分支处理，返回处理结果。
 // 名称：SetAllocatedMessage
 // 地址：0x1f130
 // 组件：libprotobuf-lite.so.8.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：初始化块层物理页边界：把 blk_max_low_pfn 设为 max_low_pfn-1、blk_max_pfn 设为 max_pfn-1，供块设备直接映射与请求合并使用。
 // 名称：blk_settings_init
 // 地址：0xc07e9366
 // 组件：Linux

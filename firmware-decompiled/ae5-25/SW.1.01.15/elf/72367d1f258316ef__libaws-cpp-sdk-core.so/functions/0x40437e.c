@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、memcpy 的调用。
+// 功能：按游标添加 byte(8 位无符号) header：断言 headers 非空，构造 type=2 的 header 描述，写入 value 字节并 push_back 到列表。
 // 名称：aws_event_stream_add_byte_header_by_cursor
 // 地址：0x40437e
 // 组件：libaws-cpp-sdk-core.so

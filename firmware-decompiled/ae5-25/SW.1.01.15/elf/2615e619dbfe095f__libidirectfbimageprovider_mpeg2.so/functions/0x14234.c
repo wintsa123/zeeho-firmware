@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat、floor 的调用。
+// 功能：实现 MPEG2_Reference_IDCT：处理相关业务逻辑；调用 VectorSignedToFloat、floor，操作全局量 DAT_00028978、DAT_000289b8，根据条件分支处理，包含循环遍历。
 // 名称：MPEG2_Reference_IDCT
 // 地址：0x14234
 // 组件：libidirectfbimageprovider_mpeg2.so

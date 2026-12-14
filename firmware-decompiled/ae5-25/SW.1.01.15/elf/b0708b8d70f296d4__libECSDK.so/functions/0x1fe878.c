@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见间接跳转，跳转表未能完全还原。
+// 功能：实现 EC_POINT_set_Jprojective_coordinates_GFp：设置、写入或发送数据；调用 ERR_put_error，使用字符串 "ec_lib.c"，根据条件分支处理，反编译提示：可见间接跳转，跳转表未能完全还原。
 // 名称：EC_POINT_set_Jprojective_coordinates_GFp
 // 地址：0x1fe878
 // 组件：libECSDK.so

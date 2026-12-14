@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mutex_lock、__local_bh_enable_ip 的调用。
+// 功能：重建策略哈希：持锁重新计算各策略哈希并把所有策略迁移到新桶。
 // 名称：xfrm_hash_rebuild
 // 地址：0xc068ab40
 // 组件：Linux

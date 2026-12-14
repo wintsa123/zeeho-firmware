@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见检测 32 位加法进位的操作。
+// 功能：根据当前 CPU 的 nr_iowait 是否大于 0，把空闲时间分别累加到 iowait 或 idle 的 cpustat 64 位计数。
 // 名称：account_idle_time
 // 地址：0xc0436270
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_offered_psk_list_choose_psk。
+// 功能：确保 stuffer 可写入 n 字节，空间不足时调用 0x484140 扩容
 // 名称：FUN_004836e0
 // 地址：0x4836e0
 // 组件：libaws-cpp-sdk-core.so

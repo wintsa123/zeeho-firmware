@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 free_pages_part_0 的调用。
+// 功能：释放给定虚拟地址和 order 的页：地址转 struct page 后走 free_pages 内部释放路径。
 // 名称：free_pages
 // 地址：0xc04669dc
 // 组件：Linux

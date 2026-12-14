@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：让 TCP 进入快速恢复：保存恢复点 snd_nxt/retransmit，初始化 snd_ssthresh 与恢复标志并设置恢复窗口。
 // 名称：tcp_enter_recovery
 // 地址：0xc065f774
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 XMLNode::Value、PushDeclaration 的调用。
+// 功能：取声明节点内容并调用 PushDeclaration 输出 XML 声明。
 // 名称：Visit
 // 地址：0x38a172
 // 组件：libaws-cpp-sdk-core.so

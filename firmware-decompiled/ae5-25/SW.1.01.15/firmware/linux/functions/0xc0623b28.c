@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：RCU 版本地遍历 lower 邻接并返回下一项关联的 private 私有数据指针，到表尾返回 NULL。
 // 名称：netdev_lower_get_next_private_rcu
 // 地址：0xc0623b28
 // 组件：Linux

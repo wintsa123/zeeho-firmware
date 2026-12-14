@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 proc_create_data、remove_proc_entry 的调用。
+// 功能：在网络命名空间的 /proc/net 下创建 fib_trie、fib_triestat 及 route/fib_triestat 路由表查看文件，失败时逐级删除。
 // 名称：fib_proc_init
 // 地址：0xc07f0014
 // 组件：Linux

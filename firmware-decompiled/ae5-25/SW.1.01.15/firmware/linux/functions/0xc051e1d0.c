@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 software_udf、HintPreloadData 的调用。
+// 功能：释放 io_context 引用：原子递减引用计数，归零且无待销毁 icq 时直接释放，否则安排 ioc_release_fn 延迟回收。
 // 名称：put_io_context
 // 地址：0xc051e1d0
 // 组件：Linux

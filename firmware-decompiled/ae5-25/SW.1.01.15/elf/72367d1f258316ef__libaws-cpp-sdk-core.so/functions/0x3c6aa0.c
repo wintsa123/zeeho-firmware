@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Aws::Config::ProfilePropertyAccessFunctions_const、_lambda 的调用。
+// 功能：把 ProfilePropertyAccessFunctions 的 lambda 谓词包装为 _Iter_pred 迭代器谓词，用于在属性访问函数表中匹配名称。
 // 名称：__pred_iter<Aws::Config::FindInStaticArray<Aws::Config::ProfilePropertyAccessFunctions,10u>(Aws::Config::ProfilePropertyAccessFunctions_const(&)[10u],std::__cxx11::string_const&)::{lambda(Aws::Config::ProfilePropertyAccessFunctions_const&)#1}>
 // 地址：0x3c6aa0
 // 组件：libaws-cpp-sdk-core.so

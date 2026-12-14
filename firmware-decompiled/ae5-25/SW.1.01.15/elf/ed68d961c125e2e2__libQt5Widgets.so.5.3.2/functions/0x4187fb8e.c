@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 qSmartMinSize 的调用。
+// 功能：实现 minimumSize：检查条件或比较数据并返回判断结果；调用 QStackedLayout::minimumSize、FUN_4188012c、FUN_4188011c、qSmartMinSize，根据条件分支处理，包含循环遍历，返回处理结果。
 // 名称：minimumSize
 // 地址：0x4187fb8e
 // 组件：libQt5Widgets.so.5.3.2

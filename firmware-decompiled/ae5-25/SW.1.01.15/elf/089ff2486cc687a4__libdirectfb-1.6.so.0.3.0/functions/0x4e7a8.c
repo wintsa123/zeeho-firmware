@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：实现 dfb_gfxcard_get_driver_data：查询、读取或获取所需数据；返回处理结果。
 // 名称：dfb_gfxcard_get_driver_data
 // 地址：0x4e7a8
 // 组件：libdirectfb-1.6.so.0.3.0

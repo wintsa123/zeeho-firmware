@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ApiHandle::GetOrCreateStaticDefaultClientBootstrap、Io::ClientBootstrap::GetUnderlyingHandle 的调用。
+// 功能：创建默认链凭证提供器：取默认 ClientBootstrap 与 TLS 句柄填充 chain_default options，调用 aws_credentials_provider_new_chain_default 并包装。
 // 名称：CreateCredentialsProviderChainDefault
 // 地址：0x3ed766
 // 组件：libaws-cpp-sdk-core.so

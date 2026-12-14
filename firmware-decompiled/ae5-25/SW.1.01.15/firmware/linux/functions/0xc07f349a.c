@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LZCOUNT、__alloc_pages_nodemask 的调用。
+// 功能：按指定 NUMA 节点分配满足大小需求的最小阶数页面，并通过 make_alloc_exact 裁剪到实际所需页数，返回线性地址。
 // 名称：alloc_pages_exact_nid
 // 地址：0xc07f349a
 // 组件：Linux

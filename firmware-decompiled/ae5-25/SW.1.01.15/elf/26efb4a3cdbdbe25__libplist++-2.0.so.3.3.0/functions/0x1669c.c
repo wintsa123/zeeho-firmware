@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Structure::UpdateNodeParent、Node::GetPlist 的调用。
+// 功能：实现 Append：设置、写入或发送数据；调用 PList::Array::Append、Structure::UpdateNodeParent、Node::GetPlist、plist_array_append_item、std::allocator<PList::Node*>>::_M_realloc_insert<PList::Node*const&>，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：Append
 // 地址：0x1669c
 // 组件：libplist++-2.0.so.3.3.0

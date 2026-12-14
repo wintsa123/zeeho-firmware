@@ -9,7 +9,7 @@
     "external": 66,
     "entries": 215,
     "functions": 149,
-    "unconfirmed": 30,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1008,9 +1008,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::PublisherImpl::publish_priv",
       "relative_path": "functions/0x1325c.c",
-      "sha256": "e598c2456d5461a0c6e7ffb994b2b7d09b64c5b33179a2bb3cd4118dd4e03a70",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "49c1114e1426587d57010194bfb8b071cd79c7bf825903b9a65ce07b9cc1d062",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::PublisherImpl::publish_priv、std::__cxx11::string::string、std::__cxx11::string::append、open64、write；操作全局量 LAB_00013346；根据条件分支处理"
     },
     {
       "address": "0x133ac",
@@ -1019,9 +1020,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::PublisherImpl::publish",
       "relative_path": "functions/0x133ac.c",
-      "sha256": "bb530f9dbd6d1aaa2ce608b855df4d5b911700fa109457d569489b2be15ac6cb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b76be3b687bac61fe048aac2b98107f845ac12b761cbc69eeaa67de45facd55c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::PublisherImpl::publish、std::__cxx11::string::_S_copy_chars、publish_priv、std::__cxx11::string::_M_dispose；使用字符串 \"/dev/pps/root\"；返回处理结果"
     },
     {
       "address": "0x133f8",
@@ -1030,9 +1032,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::PublisherImpl::publish",
       "relative_path": "functions/0x133f8.c",
-      "sha256": "e3e48563c3ab1392a94db674c62fe4021040348c61dba9c1fb45496550a40e92",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4b54b7fbb59a382887897bf4b87fcaa265f02eb6bfe4af454682060c69f1f60f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::PublisherImpl::publish、std::__cxx11::string::append、access、sprintf、system；使用字符串 \"mkdir -p %s\"；根据条件分支处理"
     },
     {
       "address": "0x13490",
@@ -1051,9 +1054,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::Publisher::self",
       "relative_path": "functions/0x13504.c",
-      "sha256": "d7829c3a179793207ed1a0bad0b88488301cc63fa43d8bf27a6a01faf820ffd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "97cc7b394544b5665d3176d9e9f60bc56c4c881878198d514e434c9bd59f58e9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::Publisher::self、DataMemoryBarrier、__cxa_guard_acquire、PublisherImpl::PublisherImpl、__cxa_guard_release；操作全局量 DAT_000261b8、DAT_000261bc；根据条件分支处理"
     },
     {
       "address": "0x13550",
@@ -1061,9 +1065,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13550.c",
-      "sha256": "d19b193dd843fd48be2d05dd9a9b2a869d832775f4c77183883120ad45ce0039",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a43a8f5308e14a082ad2bcddf4707598c27d8f3489d2caba7dd22cbbc8699428",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ExclusiveAccess、hasExclusiveAccess；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x13564",
@@ -1071,9 +1076,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x13564.c",
-      "sha256": "fa5a618aca4cfe63ab1b3528a26845b79f48a2ed248b62a0523838eb878b741f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c9dbc30e77b5a36d8370b76a4a29ea1375ae83b9427b11380e1ccf28fc255212",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 operator_delete；根据条件分支处理"
     },
     {
       "address": "0x1356c",
@@ -1081,9 +1087,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1356c.c",
-      "sha256": "efd755aabf523cd22d881feb9d588f21925f255bfdefaab4159da972ebf2d931",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a94cad4aa084b458c93ae7984eeb883adcc48f9c1f0da098a5b0ee31035f4d0e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__throw_logic_error、std::__throw_bad_alloc、operator_new、strlen、std::__cxx11::string::_M_create；使用字符串 \"basic_string::_M_construct null not valid\"；根据条件分支处理"
     },
     {
       "address": "0x135c0",
@@ -1091,9 +1098,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x135c0.c",
-      "sha256": "286bd8ef31ff892a74c92d094d742d3ac7289b24c6e6a628b18c633d11dcd8a5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d3e112b68a5b5415b8f535be7fce8ec71b6cd93cc082037e37f97950d6405523",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__throw_bad_alloc、operator_new；根据条件分支处理"
     },
     {
       "address": "0x135dc",
@@ -1101,9 +1109,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x135dc.c",
-      "sha256": "b0805492cfffe44528f05c254f3648302ded7e4d67ac3c75b8a822523f9b48eb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "14fcce735e9cf1512365d095ddcc1ad0a34b070c5263fdfabc026ec65ee24167",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 __android_log_print、gettimeofday、android::String8::~String8；使用字符串 \"[%s][%s] [-OUT-] \"；根据条件分支处理"
     },
     {
       "address": "0x13650",
@@ -1152,9 +1161,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_shared_ptr::sp<splus_pps::Subscriber::Notifier>::putRef",
       "relative_path": "functions/0x136b8.c",
-      "sha256": "03988f5a5b9e47c2e70b318b01794da32ce118df05869d2103ad7ba8317cf038",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c4315308ee7cb56df0ceb577c356e9a77a1358108a09aca981ae2e934c904e67",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 ExclusiveAccess、hasExclusiveAccess、operator_delete；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x13704",
@@ -1183,9 +1193,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_emplace_unique<std::pair<int,splus_pps::SubscriptionItem>>",
       "relative_path": "functions/0x13732.c",
-      "sha256": "2be0fe2c1ca27b3a23f7fe39938fe2fe66c7d1f35dd62200d9fdd8456a5924e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05bbfb0bd19792320b9518614c1721bd3b5247df9c5c040b3eec879aa03c9ec9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<int, splus_pps::SubscriptionItem> >、operator_new、std::__cxx11::string::string、FUN_00013550、std::_Rb_tree_decrement；操作全局量 LAB_00013798、LAB_000137b4；根据条件分支处理"
     },
     {
       "address": "0x137ea",
@@ -1194,9 +1205,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,splus_pps::SubscriptionItem>,std::_Select1st<std::pair<int_const,splus_pps::SubscriptionItem>>,std::less<int>,std::allocator<std::pair<int_const,splus_pps::SubscriptionItem>>>::_M_erase",
       "relative_path": "functions/0x137ea.c",
-      "sha256": "68797c45b0b42882bd7af8e90ced40ccd8dd844995648a56efca55d2fb5db559",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "515111e7b8d1d609d62a9a26ba54d7fa404883a95399a8b843089c1070f8713d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriptionItem::~SubscriptionItem、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x13810",
@@ -1205,9 +1217,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_erase",
       "relative_path": "functions/0x13810.c",
-      "sha256": "d49a8da18d0535244e268201f5dd563a38f3ff2fa03e8881da54e4df0bc415c3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b4c46e9d4cc47972c06e170d0770470e1ad3662412e7da72d3e411e7b3970a46",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::__cxx11::string::_M_dispose、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x13836",
@@ -1226,9 +1239,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<std::__cxx11::string,std::pair<std::__cxx11::string_const,int>,std::_Select1st<std::pair<std::__cxx11::string_const,int>>,std::less<std::__cxx11::string>,std::allocator<std::pair<std::__cxx11::string_const,int>>>::_M_emplace_unique<std::pair<std::__cxx11::string,int>>",
       "relative_path": "functions/0x13872.c",
-      "sha256": "6c3f7a26a2a97f7c9ac6629992abab1a9dba9041d5082e00f238318bc4185e17",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "122f8fe521aea6813dc99338029c77812ce851647c698d92375b828da87ef23e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 _M_emplace_unique<std::pair<std::__cxx11::string, int> >、operator_new、std::__cxx11::string::string、std::__cxx11::string::compare、std::_Rb_tree_decrement；操作全局量 LAB_000138d6、LAB_000138f6；根据条件分支处理"
     },
     {
       "address": "0x1392c",
@@ -1277,9 +1291,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Destroy_aux<false>::__destroy<splus_pps::SubscriptionItem*>",
       "relative_path": "functions/0x13cc4.c",
-      "sha256": "e6c2951eb2e531309caafd7fbc48acebc1bba54ead4e03a8a4005e0b015d898a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3f319dbe7a4f877217e94b0eea87f5f82cf3f0b050d313a69443d658a0881da8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::_Destroy_aux<false>::__destroy<splus_pps::SubscriptionItem*>、splus_pps::SubscriptionItem::~SubscriptionItem；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x13cda",
@@ -1298,9 +1313,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_emplace_unique<std::pair<int,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>",
       "relative_path": "functions/0x13cf0.c",
-      "sha256": "9d0c8f40a4b972d6653154b00c2b040c21effef543b15fefe79b8a5a84765378",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a8c53a4d6a1b1b04c62e8ef3bc72c1e1da9a67c76609ddabf102524709dadc6b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<splus_pps::SubscriptionItem> > > >、std::allocator<splus_pps::SubscriptionItem>>>>、operator_new、std::_Rb_tree_decrement、vector；操作全局量 LAB_00013d4e、LAB_00013d6a；根据条件分支处理"
     },
     {
       "address": "0x13d9e",
@@ -1309,9 +1325,10 @@
       "mode": "Thumb",
       "qualified_name": "std::_Rb_tree<int,std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,std::_Select1st<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>,std::less<int>,std::allocator<std::pair<int_const,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>>>::_M_erase",
       "relative_path": "functions/0x13d9e.c",
-      "sha256": "32527f42cc3204a884f09deed038e4838c4b54feb0d2710d19dbee69d75aa18e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "f7b8aca26388e920f6684d0c347dcbb79254863b04352258d9af83ef712ecffc",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 vector、operator_delete；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x13dc4",
@@ -1320,9 +1337,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::SubscriberImpl::inotifyClear",
       "relative_path": "functions/0x13dc4.c",
-      "sha256": "b2bf1cf2a58ceca60a3c2d660252ab64e525928dbe62e4aa7ef42eed3e7592e7",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "51d105fb0913ee25fe598adff4ce27b273aa23fe14757a9d54e569e482c04e50",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriberImpl::inotifyClear、pthread_mutex_lock、std::_Rb_tree_increment、inotify_rm_watch、_M_erase；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x13e24",
@@ -1331,9 +1349,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::SubscriberImpl::stop",
       "relative_path": "functions/0x13e24.c",
-      "sha256": "40d48f6083ef7763e00fe032ce62911eb35d1abb39ef16a7d64996a12a6911b5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c554aa9c5f858232e0acc1d525abcde8fa08b8153a63d54bc159828485ca6642",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriberImpl::stop、pthread_mutex_lock、pthread_join、inotifyClear、close；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x13e70",
@@ -1352,9 +1371,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::SubscriberImpl::inotifyRm",
       "relative_path": "functions/0x13ebc.c",
-      "sha256": "242eafb44d70d45378a7d36d0bd1706135546a1baf65da41165e06e642601795",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7cced01e236bb97e637bb1a069c7c481b4fc1e8225c2074b891b52da6082c437",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriberImpl::inotifyRm、pthread_mutex_lock、find、AutoLock::~AutoLock、__assert_fail；使用字符串 \"wd_it!=mWdMap.end()\"；并访问全局量 LAB_00013ee6"
     },
     {
       "address": "0x13fd8",
@@ -1363,9 +1383,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::SubscriberImpl::unsubscribe",
       "relative_path": "functions/0x13fd8.c",
-      "sha256": "41851e206a8ee96fec93fbed4af57e049f7d956ccab615d6d5069e6019960775",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "92ee006155ed1e1a83f205294055ffe62e8fff5fc0fa78a1ca34ec7e57c652a2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriberImpl::unsubscribe、pthread_mutex_lock、inotifyRm、std::_Rb_tree_rebalance_for_erase、SubscriptionItem::~SubscriptionItem；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x14048",
@@ -1374,9 +1395,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<__gnu_cxx::__normal_iterator<splus_pps::SubscriptionItem_const*,std::vector<splus_pps::SubscriptionItem,std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>",
       "relative_path": "functions/0x14048.c",
-      "sha256": "7c9b90fba62fe1d8a276bac744d68dc39963f2d3e154181bdc1f2773b3f89321",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "4a901081e689e98708c26ec8910b905b6ff0d2024ebfe121744454a065790a73",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::allocator<splus_pps::SubscriptionItem>>>,splus_pps::SubscriptionItem*>、splus_pps::SubscriptionItem::SubscriptionItem；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14080",
@@ -1405,9 +1427,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::SubscriberImpl::listener",
       "relative_path": "functions/0x14358.c",
-      "sha256": "75418dc0740e9aacd96a87b08d47efc22e66ac0af85844cf79e2ed697e215dbe",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3edb8140ba8321db0575ebf0078464e46a3215b8d250e83e5a82ca57684f4255",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriberImpl::listener、poll、read、handleInotifyEvent；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x143ca",
@@ -1416,9 +1439,10 @@
       "mode": "Thumb",
       "qualified_name": "std::__uninitialized_copy<false>::__uninit_copy<splus_pps::SubscriptionItem_const*,splus_pps::SubscriptionItem*>",
       "relative_path": "functions/0x143ca.c",
-      "sha256": "9fd3ae6e3b271f3854a015d1a97c5e6c9c51b75d453c075752397538c756cfdd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d68b78fd61d72344278a8eff129c27b90baacedc9fa16b3a801856308cb1255a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriptionItem::SubscriptionItem；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x14404",
@@ -1447,9 +1471,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::SubscriberImpl::inotifyAdd",
       "relative_path": "functions/0x144fc.c",
-      "sha256": "4b12e7aeeccba73ff691a994237ecff7df7cd7165e0b56f304b750d9f7fe5ebd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7a4ec5838e32cd9fd0a6cdfc16bafac98e5c8374c6ee0428abcf6c9be9db9f45",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriberImpl::inotifyAdd、pthread_mutex_lock、find、inotify_add_watch、FUN_0001356c；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x14614",
@@ -1458,9 +1483,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::SubscriberImpl::subscribe",
       "relative_path": "functions/0x14614.c",
-      "sha256": "55c6ecc9b79b3ed4cc18d7163405a25addb1110200503b09631f2aad3c88c98f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e955c5fbfc3ec2689d24b0b9ef7ff340f472bd7e6a2795f2b01fa7653b9b1959",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriberImpl::subscribe、__assert_fail、pthread_mutex_lock、std::__cxx11::string::append、sprintf；使用字符串 \"notifier!=NULL\"；根据条件分支处理"
     },
     {
       "address": "0x14764",
@@ -1469,9 +1495,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::SubscriberImpl::subscribe",
       "relative_path": "functions/0x14764.c",
-      "sha256": "2dbd76934d196531acd9c166bd407752ca586b25a8f92ee16a048af3ef2f10ff",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "925458ea927c24b92857cae553b3a4205ef4fe729a4c3765a859ee5f09ac7be5",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriberImpl::subscribe、__assert_fail、pthread_mutex_lock、FUN_0001356c、access；使用字符串 \"notifier!=NULL\"；根据条件分支处理"
     },
     {
       "address": "0x14864",
@@ -1480,9 +1507,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::SubscriberImpl::start",
       "relative_path": "functions/0x14864.c",
-      "sha256": "431172de9ff75cd00051814ed85105b8580994fc8996c9d536486ceec7053561",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1acee9e424e00c507eead550ee2f89ce42ed0d4ba967de8ca0a21c6d8a0d603f",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::SubscriberImpl::start、pthread_mutex_lock、inotify_init、std::_Rb_tree_increment、inotifyAdd；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x148d8",
@@ -1501,9 +1529,10 @@
       "mode": "Thumb",
       "qualified_name": "splus_pps::Subscriber::self",
       "relative_path": "functions/0x149c8.c",
-      "sha256": "e5bc70098c80c42e18737b3625be6ce53842e9bff83dce95f2419c613f2cb21f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9440ec3e3e99d127dbc17fc5e0362b347d4f24bdd28f974cbcff2ab693fcdffa",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splus_pps::Subscriber::self、DataMemoryBarrier、__cxa_guard_acquire、SubscriberImpl::SubscriberImpl、__cxa_guard_release；操作全局量 DAT_000261c4、DAT_000261c8；根据条件分支处理"
     },
     {
       "address": "0x14a40",
@@ -1511,9 +1540,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x14a40.c",
-      "sha256": "15a7499489dfe4038244b68a5596f453a301d401e26a56db955e11eae5522dbb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "eae6997109dabdeb227fa0e4de491789098ac8ff158c24cda64d3c982588b492",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00012fec"
     },
     {
       "address": "0x14a4c",

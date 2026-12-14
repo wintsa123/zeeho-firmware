@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 linked_list_iterator_init、linked_list_iterator_has_next 的调用。
+// 功能：查询 GOEP 客户端连接是否可发送：按 CID 查连接并检查其 RFCOMM/L2CAP 底层能否立即发送。
 // 名称：goep_client_can_send
 // 地址：0x6eaa0
 // 组件：libbt-ipc.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：TLS 重协商：执行 TLS 重协商握手流程；先检查 param_4 是否为空；把结果写入输出参数 *param_4；主要调用 s2n_peek、s2n_negotiate；失败返回 -1。
 // 名称：s2n_renegotiate
 // 地址：0x4cd1c0
 // 组件：libaws-cpp-sdk-core.so

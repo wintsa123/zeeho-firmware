@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 LogMsgWithLevel、DNSTypeName 的调用。
+// 功能：实现 mDNSCoreRestartAddressQueries：处理相关业务逻辑；调用 LogMsgWithLevel、DNSTypeName、s、mDNS_StartQuery_internal、IsGetZoneDataQuestion，使用字符串 "mDNSCoreRestartAddressQueries: ERROR!! Lock n…"，并访问全局量 LAB_001660d8，根据条件分支处理。
 // 名称：mDNSCoreRestartAddressQueries
 // 地址：0x166034
 // 组件：libECSDK.so

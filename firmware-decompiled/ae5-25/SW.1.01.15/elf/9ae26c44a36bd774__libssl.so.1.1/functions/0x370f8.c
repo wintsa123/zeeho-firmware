@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见函数指针操作。
+// 功能：实现 SSL_CTX_set_ctlog_list_file：设置、写入或发送数据；操作全局量 LAB_00020f90，读写参数对象字段，使用常量 0x104。
 // 名称：SSL_CTX_set_ctlog_list_file
 // 地址：0x370f8
 // 组件：libssl.so.1.1

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_moveto、DataSynchronizationBarrier 的调用。
+// 功能：Cortex-A8 errata 处理：写 ACTLR/L2 辅助寄存器并按控制值修正，返回更新后的 CR 值
 // 名称：__ca8_errata
 // 地址：0xc0414f98
 // 组件：Linux

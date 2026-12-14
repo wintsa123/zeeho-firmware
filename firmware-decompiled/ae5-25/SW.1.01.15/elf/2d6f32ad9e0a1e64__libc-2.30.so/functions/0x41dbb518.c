@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 uVar4 偏移 0x20 处的操作。
+// 功能：实现 _IO_free_wbackup_area：清理、释放相关资源或注销对象；调用 free，根据条件分支处理，读写参数对象字段。
 // 名称：_IO_free_wbackup_area
 // 地址：0x41dbb518
 // 组件：libc-2.30.so

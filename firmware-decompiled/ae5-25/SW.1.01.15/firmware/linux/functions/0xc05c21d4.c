@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的取消路径（usb_sg_cancel），调用 usb_block_urb、usb_unlink_urb、dev_warn。
+// 功能：取消整个 SG 传输：设置 -EINPROGRESS 错误标记，逆序对每个 URB 调用 usb_block_urb 与 usb_unlink_urb。
 // 名称：usb_sg_cancel
 // 地址：0xc05c21d4
 // 组件：Linux

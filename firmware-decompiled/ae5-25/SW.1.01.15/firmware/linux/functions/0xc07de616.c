@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 strsep、printk 的调用。
+// 功能：解析启动参数 initcall_blacklist：用 strsep 按逗号切分待禁用的初始化函数名列表，逐个 printk 记录，为每个名字用 __alloc_bootmem 分配链表节点(12字节)与字符串副本(40字节对齐)，复制名字后头插到全局黑名单链表 DAT_c0803ba0 上。
 // 名称：initcall_blacklist
 // 地址：0xc07de616
 // 组件：Linux

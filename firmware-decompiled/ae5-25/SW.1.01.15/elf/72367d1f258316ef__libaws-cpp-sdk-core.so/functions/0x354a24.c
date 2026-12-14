@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__shared_ptr::operator_cast_to_bool、shared_ptr 的调用。
+// 功能：CleanupCrypto：依次检查全部全局加密工厂 shared_ptr，非空时将其 reset 释放，清空 MD5、CRC32、CRC32C、SHA1、SHA256、HMAC、AES 系列与 SecureRandomFactory/SecureRandomBytes 状态。
 // 名称：CleanupCrypto
 // 地址：0x354a24
 // 组件：libaws-cpp-sdk-core.so

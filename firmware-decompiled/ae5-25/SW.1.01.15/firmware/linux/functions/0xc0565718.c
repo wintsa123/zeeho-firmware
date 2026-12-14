@@ -1,4 +1,4 @@
-// 功能：功能未能确认；串口的等待路径（uart_wait_until_sent），调用 __udivsi3、jiffies_to_msecs、msleep_interruptible。
+// 功能：等待串口发送完毕：循环检查驱动 tx_empty，按波特率计算超时并用 msleep_interruptible 轮询。
 // 名称：uart_wait_until_sent
 // 地址：0xc0565718
 // 组件：Linux

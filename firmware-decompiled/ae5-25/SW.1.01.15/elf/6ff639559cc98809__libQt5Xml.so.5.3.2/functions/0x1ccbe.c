@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::warning、QDomElement::QDomElement 的调用。
+// 功能：实现 elementById：处理相关业务逻辑；调用 QDomDocument::elementById、QMessageLogger::warning、QDomElement::QDomElement，使用字符串 "/home7/hh.li/8368xuprebuilt/prebuiltsrc/qt/qt…"，返回处理结果。
 // 名称：elementById
 // 地址：0x1ccbe
 // 组件：libQt5Xml.so.5.3.2

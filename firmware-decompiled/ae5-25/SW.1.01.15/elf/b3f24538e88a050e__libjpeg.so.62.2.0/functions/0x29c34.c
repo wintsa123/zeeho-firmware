@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SUB168 的调用。
+// 功能：实现 jpeg_make_d_derived_tbl：处理相关业务逻辑；调用 memset、SUB168，操作全局量 LAB_00029cfc、LAB_00029d2e，根据条件分支处理，包含循环遍历。
 // 名称：jpeg_make_d_derived_tbl
 // 地址：0x29c34
 // 组件：libjpeg.so.62.2.0

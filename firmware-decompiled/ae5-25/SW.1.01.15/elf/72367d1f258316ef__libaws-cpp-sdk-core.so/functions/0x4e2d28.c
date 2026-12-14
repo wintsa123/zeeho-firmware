@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 s2n_config_set_cipher_preferences。
+// 功能：返回默认协议版本码：当 FUN_004e2d00 检查失败时返回 0x21（TLS 1.2），检查通过时返回 0x22（TLS 1.3）。
 // 名称：FUN_004e2d28
 // 地址：0x4e2d28
 // 组件：libaws-cpp-sdk-core.so

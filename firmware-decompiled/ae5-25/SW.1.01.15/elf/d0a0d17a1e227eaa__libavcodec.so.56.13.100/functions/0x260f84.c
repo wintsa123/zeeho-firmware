@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 avpriv_find_start_code 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 avpriv_find_start_code、FUN_002b82e8，操作全局量 LAB_00260fda、LAB_0026108e，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00260f84
 // 地址：0x260f84
 // 组件：libavcodec.so.56.13.100

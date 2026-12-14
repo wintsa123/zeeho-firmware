@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0x780 写入 param_2 偏移 0xdc 处的操作。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d97ac0、FUN_ram_02d9c3c2、FUN_ram_02d8de60、FUN_ram_02d7f656、FUN_ram_02d10ba6，使用字符串 "[AVD] Err: Wait Decoder Change timeout "，并访问全局量 LAB_ram_02d7f890，根据条件分支处理。
 // 名称：FUN_ram_02d7f69c
 // 地址：0x2d7f69c
 // 组件：eCos

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_fatal_assert、aws_byte_cursor_from_buf 的调用。
+// 功能：读取消息 payload 指针：取 headers_len，跳过 16 字节 prelude 与 headers 后返回 payload 起始指针。
 // 名称：aws_event_stream_message_payload
 // 地址：0x403954
 // 组件：libaws-cpp-sdk-core.so

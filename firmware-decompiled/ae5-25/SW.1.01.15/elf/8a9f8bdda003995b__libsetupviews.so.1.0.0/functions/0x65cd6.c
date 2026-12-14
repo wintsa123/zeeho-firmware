@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMapDataBase::createNode、QtPrivate::RefCount::ref 的调用。
+// 功能：QMap 节点深拷贝：递归复制左右子树，复制 QString 键并增引用，拷贝 QSharedPointer<SetupPage> 值。
 // 名称：copy
 // 地址：0x65cd6
 // 组件：libsetupviews.so.1.0.0

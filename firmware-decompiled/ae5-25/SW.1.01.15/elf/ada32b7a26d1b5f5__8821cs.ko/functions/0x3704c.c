@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 _rtw_memcmp、issue_p2p_provision_request 的调用。
+// 功能：实现 OnProbeRsp：处理相关业务逻辑；调用 _rtw_memcmp、issue_p2p_provision_request、printk、issue_p2p_GO_request、issue_p2p_invitation_request，使用字符串 "%s%sRTW: [%s] P2P State is GONEGO ING! "，根据条件分支处理，读写参数对象字段。
 // 名称：OnProbeRsp
 // 地址：0x3704c
 // 组件：8821cs.ko

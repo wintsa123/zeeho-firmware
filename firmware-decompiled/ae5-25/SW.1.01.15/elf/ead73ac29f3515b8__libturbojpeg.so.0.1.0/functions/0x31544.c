@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 VectorSignedToFloat 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 VectorSignedToFloat，操作全局量 LAB_00031708、LAB_000315a2，根据条件分支处理，包含循环遍历。
 // 名称：FUN_00031544
 // 地址：0x31544
 // 组件：libturbojpeg.so.0.1.0

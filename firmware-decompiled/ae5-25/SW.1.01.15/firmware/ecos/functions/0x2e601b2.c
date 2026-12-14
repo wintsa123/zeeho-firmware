@@ -1,4 +1,4 @@
-// 功能：功能未能确认；调用 FUN_ram_02d12bec。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_ram_02d12bec、FUN_ram_02d12428、FUN_ram_02d11f94、FUN_ram_02d12ec4、FUN_ram_02d14fb0，使用字符串 "DSP::%s:avg:%06.2f (dma:%05.2f cache:%05.2f) "，并访问全局量 PTR_s_dec1_ram_02ebcde8_ram_02ebce58，根据条件分支处理。
 // 名称：FUN_ram_02e601b2
 // 地址：0x2e601b2
 // 组件：eCos

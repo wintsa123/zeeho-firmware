@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 atapiInitRequest、getODDdrv_fd 的调用。
+// 功能：实现 UsbDisc_Upgrade_Memory_Init：初始化、分配或创建对象并建立所需关联；调用 atapiInitRequest、getODDdrv_fd、puts、ioctl、printf，使用字符串 "open ODD drv fail."，根据条件分支处理，返回处理结果。
 // 名称：UsbDisc_Upgrade_Memory_Init
 // 地址：0x10bf4
 // 组件：libusb_usbdisc_upgrade.so

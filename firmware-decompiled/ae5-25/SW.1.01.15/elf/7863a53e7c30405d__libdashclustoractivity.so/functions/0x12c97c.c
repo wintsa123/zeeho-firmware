@@ -1,4 +1,4 @@
-// 功能：功能未能确认；RideDataInfo ModesubOperator 中可见请求重绘。
+// 功能：RideDataInfo::ModesubOperator：m_noBoundFlag 与 m_serviceExpireFlag 均为 0 时打印 Key_Right 日志（含 m_index/size），若列表多于 1 条则索引减一回绕，复制对应记录到 this+0x90 并刷新界面。
 // 名称：ModesubOperator
 // 地址：0x12c97c
 // 组件：libdashclustoractivity.so

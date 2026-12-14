@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见比较两个字符串的操作。
+// 功能：RTC 类设备匹配回调：用 strcmp 比较 rtc_device 名称与待查找的 dev_name。
 // 名称：__rtc_match
 // 地址：0xc05e9bdc
 // 组件：Linux

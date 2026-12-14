@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 png_warning、deflateReset 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_42057950、png_warning、deflateReset、deflateEnd、failed，使用字符串 "using zstream"，并访问全局量 LAB_42068740，根据条件分支处理。
 // 名称：FUN_420685a0
 // 地址：0x420685a0
 // 组件：libpng16.so.16.37.0

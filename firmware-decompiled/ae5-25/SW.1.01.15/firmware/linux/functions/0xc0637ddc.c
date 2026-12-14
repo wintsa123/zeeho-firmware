@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __kmalloc、mmioset 的调用。
+// 功能：准备经典 BPF 过滤器：分配 bpf_prog 并拷贝指令，必要时转换为 eBPF（bpf_convert_filter），选择解释器/JIT 运行时（bpf_prog_select_runtime），失败时释放程序返回错误。
 // 名称：bpf_prepare_filter
 // 地址：0xc0637ddc
 // 组件：Linux

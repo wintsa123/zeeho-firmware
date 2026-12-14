@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：XMLUtil 的 SetBoolSerialization 实现：设置 tinyxml2 布尔值序列化文本（true/false 或 1/0 字符串）。
 // 名称：SetBoolSerialization
 // 地址：0x38662c
 // 组件：libaws-cpp-sdk-core.so

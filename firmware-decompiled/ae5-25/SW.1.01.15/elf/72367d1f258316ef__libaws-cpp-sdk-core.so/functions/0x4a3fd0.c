@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：设置连接是否启用动态缓冲
 // 名称：s2n_connection_set_dynamic_buffers
 // 地址：0x4a3fd0
 // 组件：libaws-cpp-sdk-core.so

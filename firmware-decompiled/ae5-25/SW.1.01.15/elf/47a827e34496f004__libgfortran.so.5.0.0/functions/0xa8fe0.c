@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __lxstat64、readlink 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 __lxstat64、FUN_000ab274、readlink、FUN_000ab200、strrchr，使用字符串 ".debug/"，并访问全局量 LAB_000a905c，根据条件分支处理。
 // 名称：FUN_000a8fe0
 // 地址：0xa8fe0
 // 组件：libgfortran.so.5.0.0

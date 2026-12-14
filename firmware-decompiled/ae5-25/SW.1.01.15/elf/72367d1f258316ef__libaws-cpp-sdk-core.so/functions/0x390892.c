@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Utils::Memory::GetMemorySystem 的调用。
+// 功能：优先通过 Utils::Memory::GetMemorySystem 的虚分配接口分配 size 字节（tag 作为用途标记）；内存系统为空时回退 malloc。
 // 名称：Malloc
 // 地址：0x390892
 // 组件：libaws-cpp-sdk-core.so

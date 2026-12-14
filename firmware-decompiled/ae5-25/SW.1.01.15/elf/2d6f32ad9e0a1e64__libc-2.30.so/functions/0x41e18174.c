@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 coprocessor_movefromRt、gethostbyaddr_r 的调用。
+// 功能：实现 getnameinfo：处理相关业务逻辑；调用 coprocessor_movefromRt、gethostbyaddr_r、__libc_scratch_buffer_grow、FUN_41e17eec、uname，使用字符串 "localhost"，并访问全局量 LAB_41e1823e，根据条件分支处理。
 // 名称：getnameinfo
 // 地址：0x41e18174
 // 组件：libc-2.30.so

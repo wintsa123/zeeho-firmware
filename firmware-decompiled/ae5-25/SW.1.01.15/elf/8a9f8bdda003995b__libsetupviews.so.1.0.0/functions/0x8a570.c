@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QListData::detach_grow、memcpy 的调用。
+// 功能：QList<QRadioButton*> 写时复制扩容：detach 数据块并用 memcpy 搬移前后两段指针，旧块引用归零时 dispose，返回新插入区首地址。
 // 名称：detach_helper_grow
 // 地址：0x8a570
 // 组件：libsetupviews.so.1.0.0

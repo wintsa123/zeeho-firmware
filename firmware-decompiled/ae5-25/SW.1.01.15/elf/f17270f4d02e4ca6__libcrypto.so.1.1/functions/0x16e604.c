@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 BIO_new_fp、X509V3_EXT_print 的调用。
+// 功能：实现 X509V3_EXT_print_fp：输出日志或调试信息；调用 BIO_new_fp、X509V3_EXT_print、BIO_free，根据条件分支处理，返回处理结果。
 // 名称：X509V3_EXT_print_fp
 // 地址：0x16e604
 // 组件：libcrypto.so.1.1

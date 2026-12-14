@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk、rtw_cfgvendor_attach 的调用。
+// 功能：实现 rtw_wiphy_register：初始化、分配或创建对象并建立所需关联；调用 printk、s、rtw_cfgvendor_attach、wiphy_register、software_udf，使用字符串 "%s%sRTW: %s(%s) "，根据条件分支处理，读写参数对象字段。
 // 名称：rtw_wiphy_register
 // 地址：0x84334
 // 组件：8821cs.ko

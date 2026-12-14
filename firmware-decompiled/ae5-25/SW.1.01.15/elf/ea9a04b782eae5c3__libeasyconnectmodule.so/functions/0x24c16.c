@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString、QListData::dispose 的调用。
+// 功能：析构 QList<QString> 的全部元素并释放其 QListData 共享数据块。
 // 名称：FUN_00024c16
 // 地址：0x24c16
 // 组件：libeasyconnectmodule.so

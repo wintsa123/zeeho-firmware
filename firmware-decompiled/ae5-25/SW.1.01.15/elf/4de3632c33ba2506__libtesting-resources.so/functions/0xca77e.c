@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：在未初始化内存上默认构造 param_2 个 double 并返回尾指针。
 // 名称：__uninitialized_default_n_a<double*,unsigned_int,double>
 // 地址：0xca77e
 // 组件：libtesting-resources.so

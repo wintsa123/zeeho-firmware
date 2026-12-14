@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::QString、QString 的调用。
+// 功能：系统设置主页面初始化：构造各设置项 configListItem 列表并初始化列表视图，读取系统属性设置初值，同时用 connectImpl 绑定更新槽和菜单信号。
 // 名称：Init
 // 地址：0x13f740
 // 组件：libdashclustoractivity.so

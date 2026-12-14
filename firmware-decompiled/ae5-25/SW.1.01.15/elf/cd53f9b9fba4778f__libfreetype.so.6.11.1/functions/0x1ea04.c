@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ft_module_get_service 的调用。
+// 功能：实现 FT_ClassicKern_Validate：检查条件或比较数据并返回判断结果；调用 ft_module_get_service，使用字符串 "classickern-validate"，根据条件分支处理，读写参数对象字段。
 // 名称：FT_ClassicKern_Validate
 // 地址：0x1ea04
 // 组件：libfreetype.so.6.11.1

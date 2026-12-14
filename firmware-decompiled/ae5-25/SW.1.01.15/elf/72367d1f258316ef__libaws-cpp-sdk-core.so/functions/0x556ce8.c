@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_byte_cursor_is_valid、aws_fatal_assert 的调用。
+// 功能：计算 ARN 完整文本长度：断言各游标字段有效，并将分区、服务、区域、账号、资源各段长度及分隔符长度累加后输出。
 // 名称：aws_resource_name_length
 // 地址：0x556ce8
 // 组件：libaws-cpp-sdk-core.so

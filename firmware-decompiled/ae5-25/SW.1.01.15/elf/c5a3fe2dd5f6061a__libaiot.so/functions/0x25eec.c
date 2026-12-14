@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 mbedtls_ssl_ciphersuite_from_id 的调用。
+// 功能：实现 mbedtls_ssl_list_ciphersuites：处理相关业务逻辑；调用 mbedtls_ssl_ciphersuite_from_id，操作全局量 DAT_00053770、DAT_0005373c，根据条件分支处理，包含循环遍历。
 // 名称：mbedtls_ssl_list_ciphersuites
 // 地址：0x25eec
 // 组件：libaiot.so

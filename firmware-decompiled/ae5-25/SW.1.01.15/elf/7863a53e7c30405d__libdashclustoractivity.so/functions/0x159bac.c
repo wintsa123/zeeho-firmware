@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QAbstractItemModel::beginRemoveRows、detach 的调用。
+// 功能：删除 Wi-Fi 连接页列表中的“删除设备”项：beginRemoveRows 后 detach 并 remove，结束移除。
 // 名称：DeleteDeleteDeviceItem
 // 地址：0x159bac
 // 组件：libdashclustoractivity.so

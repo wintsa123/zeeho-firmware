@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见复制指定字节数的内存的操作。
+// 功能：内部函数：作为内部辅助例程处理mDNS/DNS相关逻辑；调用 FUN_00030e0a、FUN_00033476、FUN_0003cd9c、s、FUN_00011c16，使用字符串 "SendQueries ERROR m->CurrentQuestion already …"，并访问全局量 DAT_0006414c，根据条件分支处理。
 // 名称：FUN_00016124
 // 地址：0x16124
 // 组件：mdnsd

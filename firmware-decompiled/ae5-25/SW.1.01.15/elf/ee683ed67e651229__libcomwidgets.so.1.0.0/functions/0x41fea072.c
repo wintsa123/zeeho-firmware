@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 at、QPixmap::QPixmap 的调用。
+// 功能：SpMultipleButton::pressImage3() const：取偏移 0x2c 的 QList<QPixmap> 第 3 个元素并拷贝构造返回按下图片。
 // 名称：pressImage3
 // 地址：0x41fea072
 // 组件：libcomwidgets.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QImage::depth、QRasterPlatformPixmap::QRasterPlatformPixmap 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 QImage::depth、operator_new、QRasterPlatformPixmap::QRasterPlatformPixmap、QRasterPlatformPixmap::fromImage、QPixmap::QPixmap，返回处理结果。
 // 名称：FUN_41aff2ee
 // 地址：0x41aff2ee
 // 组件：libQt5Gui.so.5.3.2

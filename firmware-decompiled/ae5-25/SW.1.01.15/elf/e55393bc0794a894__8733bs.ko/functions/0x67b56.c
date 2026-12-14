@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：实现 ATOMIC_INC_UNLESS：处理相关业务逻辑；调用 HintPreloadData、ExclusiveAccess、hasExclusiveAccess，操作全局量 LAB_00067b7a，根据条件分支处理，包含循环遍历。
 // 名称：ATOMIC_INC_UNLESS
 // 地址：0x67b56
 // 组件：8733bs.ko

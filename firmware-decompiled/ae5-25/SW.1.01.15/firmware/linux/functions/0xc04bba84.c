@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见关闭 IRQ 中断的操作。
+// 功能：轮询 timerfd：若提供 poll_table 回调则注册等待队列，关中断检查 timerfd_ctx 的读取计数 ticks（+0x70 的 64 位字段）是否非零，非零返回 true 表示有到期事件可读，否则 false
 // 名称：timerfd_poll
 // 地址：0xc04bba84
 // 组件：Linux

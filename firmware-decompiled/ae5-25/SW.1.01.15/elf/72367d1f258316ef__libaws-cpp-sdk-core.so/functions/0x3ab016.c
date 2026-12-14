@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Reset 的调用。
+// 功能：设置驻留字符串指针：先 Reset 清空旧值，再仅保存字符串起始指针，视为无需释放。
 // 名称：SetInternedStr
 // 地址：0x3ab016
 // 组件：libaws-cpp-sdk-core.so

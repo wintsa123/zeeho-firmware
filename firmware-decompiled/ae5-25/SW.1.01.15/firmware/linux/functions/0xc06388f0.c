@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把已准备好的 bpf_prog 附加到 socket：替换 sk_filter 并更新内存记账，失败返回错误。
 // 名称：sk_attach_bpf
 // 地址：0xc06388f0
 // 组件：Linux

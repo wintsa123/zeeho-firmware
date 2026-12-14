@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 write 的调用。
+// 功能：实现 FS_Write：设置、写入或发送数据；调用 puts、write，使用字符串 "convert virt failed"，根据条件分支处理，返回处理结果。
 // 名称：FS_Write
 // 地址：0x279f8
 // 组件：libadriver.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见调用方 QTextDocument::setDefaultStyleSheet。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_41b2c8b0、FUN_41b2c8e0、FUN_41b2cb4e、FUN_41b2cbe8、FUN_41b2cbaa，读写参数对象字段，返回处理结果。
 // 名称：FUN_41b2cc24
 // 地址：0x41b2cc24
 // 组件：libQt5Gui.so.5.3.2

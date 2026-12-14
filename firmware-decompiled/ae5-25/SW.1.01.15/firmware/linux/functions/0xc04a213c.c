@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：把 inode 加入超级块的 inode 链表：取 sb->s_inode_list_lock 后 list_add 到 s_inodes，并初始化 i_sb_list。
 // 名称：inode_sb_list_add
 // 地址：0xc04a213c
 // 组件：Linux

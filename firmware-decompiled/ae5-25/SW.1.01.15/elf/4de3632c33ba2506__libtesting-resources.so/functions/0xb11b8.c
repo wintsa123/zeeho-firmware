@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 allocator、std::__cxx11::string::string 的调用。
+// 功能：构造由指定数量空格组成的 std::string，用作 JSON 缩进。
 // 名称：FUN_000b11b8
 // 地址：0xb11b8
 // 组件：libtesting-resources.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 xmlCtxtReset、xmlParserInputBufferCreateIO 的调用。
+// 功能：实现 xmlCtxtReadIO：查询、读取或获取所需数据；调用 FUN_00037488、xmlCtxtReset、xmlParserInputBufferCreateIO、xmlNewIOInputStream、inputPush，操作全局量 DAT_000f6ec8，根据条件分支处理。
 // 名称：xmlCtxtReadIO
 // 地址：0x46f30
 // 组件：libxml2.so.2.9.4

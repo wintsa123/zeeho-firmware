@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 HintPreloadData、ExclusiveAccess 的调用。
+// 功能：处理收到的 TCP SYN：校验选项、分配 request_sock、初始化 SYN-ACK 参数与重传定时器，加入 SYN 队列并发回 SYN-ACK；拥塞时走 drop 路径。
 // 名称：tcp_conn_request
 // 地址：0xc0661458
 // 组件：Linux

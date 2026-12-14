@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 ns_capable、__memzero 的调用。
+// 功能：处理IPv4路由相关ioctl（SIOCADDRT/SIOCDELRT等）：临时拷贝rtentry，校验权限，解析设备/地址，构造fib_config后增删路由或发RTM通知。
 // 名称：ip_rt_ioctl
 // 地址：0xc067d614
 // 组件：Linux

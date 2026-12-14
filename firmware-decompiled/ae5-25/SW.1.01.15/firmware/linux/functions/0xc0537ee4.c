@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __get_free_pages、__kmalloc 的调用。
+// 功能：为 scatterlist 表分配内存：小表用 kmalloc，大表按页分配
 // 名称：sg_kmalloc
 // 地址：0xc0537ee4
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getSetupMenu、QMessageLogger::debug 的调用。
+// 功能：SetupControl::exeAllSetting：遍历设置菜单哈希，跳过禁用项，读取每项当前值 getItemSetting 后调用 exeItemSetting 执行全部设置。
 // 名称：exeAllSetting
 // 地址：0x672f4
 // 组件：libsetupviews.so.1.0.0

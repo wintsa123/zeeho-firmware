@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00058010。
+// 功能：刷新本地设备名并触发名称写入流程：在未挂起时置位 hci_stack+0x34c 的 bit5 并运行状态机。
 // 名称：lib_gap_refresh_local_device_name
 // 地址：0x597bc
 // 组件：libbt-ipc.so

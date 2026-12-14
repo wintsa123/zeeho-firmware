@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 aws_logger_get、aws_mem_acquire_many 的调用。
+// 功能：创建 IMDS 凭证提供者：要求提供 client bootstrap，分配结构、初始化基类并创建 IMDS 客户端，保存 options 字段，失败销毁返回空。
 // 名称：aws_credentials_provider_new_imds
 // 地址：0x416e60
 // 组件：libaws-cpp-sdk-core.so

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见将 0 写入 DAT_000366ac 的操作。
+// 功能：Api_VeData::api_logic_voltage：对电压档位做去抖计数与高低阈值迟滞判定，把状态0/1/2写入 DAT_000366ac。
 // 名称：api_logic_voltage
 // 地址：0x1f2f4
 // 组件：libnipcmodule.so

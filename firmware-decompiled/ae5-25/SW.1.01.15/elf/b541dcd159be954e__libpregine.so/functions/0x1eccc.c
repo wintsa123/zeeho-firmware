@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 SOBJ_Get_BD_pfUpdateSVMOverWrite 的调用。
+// 功能：实现 IPC_SobjCallBk_Get_BD_pfUpdateSVMOverWriteFunc_Handler：设置、写入或发送数据；调用 SOBJ_Get_BD_pfUpdateSVMOverWrite，根据条件分支处理，读写参数对象字段，返回处理结果。
 // 名称：IPC_SobjCallBk_Get_BD_pfUpdateSVMOverWriteFunc_Handler
 // 地址：0x1eccc
 // 组件：libpregine.so

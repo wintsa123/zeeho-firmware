@@ -1,4 +1,4 @@
-// 功能：功能未能确认；设备资源管理的创建路径（devm_gen_pool_create），调用 devres_find、kstrdup_const、devres_alloc_node。
+// 功能：为设备创建 devm 托管的通用分配池：devres_find 检查重名、kstrdup_const 复制名称、gen_pool_create 创建并 devres_alloc_node/devres_add 绑定，失败时释放名称与 devres。
 // 名称：devm_gen_pool_create
 // 地址：0xc05406f8
 // 组件：Linux

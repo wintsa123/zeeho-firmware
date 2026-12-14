@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 X509_PURPOSE_get_by_id、CRYPTO_malloc 的调用。
+// 功能：实现 X509_PURPOSE_add：设置、写入或发送数据；调用 X509_PURPOSE_get_by_id、CRYPTO_malloc、X509_PURPOSE_get0、CRYPTO_free、BUF_strdup，使用字符串 "v3_purp.c"，并访问全局量 LAB_001ee750，根据条件分支处理。
 // 名称：X509_PURPOSE_add
 // 地址：0x1ee6bc
 // 组件：libECSDK.so

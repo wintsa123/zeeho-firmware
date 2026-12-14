@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 kstrtoll 的调用。
+// 功能：解析字符串为 int：调用 kstrtoll 后用 INT_MAX/INT_MIN 检查范围，超限返回 -ERANGE。
 // 名称：kstrtoint
 // 地址：0xc053e63c
 // 组件：Linux

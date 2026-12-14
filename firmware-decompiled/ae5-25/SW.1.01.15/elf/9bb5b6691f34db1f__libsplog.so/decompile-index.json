@@ -9,7 +9,7 @@
     "external": 138,
     "entries": 448,
     "functions": 310,
-    "unconfirmed": 45,
+    "unconfirmed": 0,
     "truncated": 0
   },
   "external_index": "external-symbols.json",
@@ -1739,9 +1739,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x16b98.c",
-      "sha256": "5c1972d2f309bf99a608cfc09f5a4d39473a95757358b6c531a41dff554e9fa2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "3e66e5f606dd2e252b8de6d762438eead0edfb2ceb6ad4eb563195947933beac",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 std::ios_base::Init::Init、__aeabi_atexit、android::String16::String16；使用字符串 \"com.sunplus.ILogService\"；并访问全局量 DAT_0002f330"
     },
     {
       "address": "0x16bfc",
@@ -1847,9 +1848,10 @@
       "mode": "Thumb",
       "qualified_name": "BpLogService::logCMD",
       "relative_path": "functions/0x16cf2.c",
-      "sha256": "efa4899f6f0114d1ae61915dbc4c1bec6a70be154460cde34dcfc2f56163df1d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ae6065fc997c9ae9d86f02cd732aae01725d7660b50c5e4f8107c90e73a75a4d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpLogService::logCMD、android::Parcel::Parcel、splog::ILogService::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::writeInt32；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x16d6e",
@@ -1868,9 +1870,10 @@
       "mode": "Thumb",
       "qualified_name": "BpLogService::flushLogBufAll",
       "relative_path": "functions/0x16dd2.c",
-      "sha256": "4dd009132cd53cc68144ba5440f216168041dbe3d2bf80c2e9696467779a426f",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1ced5502343a3ae9075e6191e886cecd21f811b6235abf690acbf5c50dc8ce0d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 BpLogService::flushLogBufAll、android::Parcel::Parcel、splog::ILogService::getInterfaceDescriptor、android::Parcel::writeInterfaceToken、android::Parcel::readInt32；返回处理结果"
     },
     {
       "address": "0x16e38",
@@ -2179,9 +2182,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::ILogService::asInterface",
       "relative_path": "functions/0x172dc.c",
-      "sha256": "d9aec129f44cebf8ce9518c777bae2c37c8f8e14f060bcac88f1b61323c0604d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "439d0df2daa0874905ff7391992601d7aedd702b62b618339880d4fe99b97c36",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::ILogService::asInterface、android::RefBase::incStrong、android::RefBase::decStrong、sp、operator_new；根据条件分支处理；返回处理结果"
     },
     {
       "address": "0x173a4",
@@ -2190,9 +2194,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::flushLogBufAll",
       "relative_path": "functions/0x173a4.c",
-      "sha256": "c785f9cb44fe5ecfef82a347642f453666ff8be1c1061890ab7af4567caa09ba",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8627887fb9e653fbf536152bfd7391c0a90b573a23a44aa72d1849084dc4c038",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::flushLogBufAll、sem_post、__android_log_print；使用字符串 \"flush log buf success! \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x173cc",
@@ -2211,9 +2216,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::shellexe",
       "relative_path": "functions/0x17460.c",
-      "sha256": "e3d8d5997d241effc6b065cf6bb204e9998744b9555f9a68b47334908d784fad",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9f205053fe1ddb225d534f016ca0bd5b967e13601edee5fa51662efc397b74da",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::shellexe、system、__android_log_print、__errno_location、strerror；使用字符串 \"system error! \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x174d4",
@@ -2231,9 +2237,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x174e6.c",
-      "sha256": "dc383f9a281ebcce35f232576e6b4aebad61dc0cd72a200c898ece21e9183305",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "273c59d0d96210006c8d45308014ca0087c92bb416ce0b8bee7e7ac9325bd734",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：根据条件分支处理；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x174fc",
@@ -2522,9 +2529,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::filterPriToChar",
       "relative_path": "functions/0x179bc.c",
-      "sha256": "b26efc41c9fea158b93268eec3f930f83e85615c19676c10fb84b8e4e8f4d943",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e02e62c3464e4b6d16c5595c1fc819f67f38a1286f97a2c7ccf4c4d3a3fc3e1d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::filterPriToChar；使用字符串 \"LogService start success \"；根据条件分支处理"
     },
     {
       "address": "0x179d4",
@@ -2553,9 +2561,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logStorageDataSave",
       "relative_path": "functions/0x17a60.c",
-      "sha256": "9e4cc3ad897863680d6495584206d3831b87255a1967270793f42b732eabdbd4",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5337e2551198b2e430be1a70397a6db363847cf8d7489d1dc94c321e1188716e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logStorageDataSave、memset、access、remove、__errno_location；使用字符串 \"[%s]remove error: %s \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x17b0c",
@@ -2564,9 +2573,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logStorageDataParse",
       "relative_path": "functions/0x17b0c.c",
-      "sha256": "055aa4dd578a948f962833bcaeeb5ab8ec39138348a285595da6f4a57e502628",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "386f081b2d085e0273fb4a738bda462b1baf61296a5925504b05d156e0d5c896",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logStorageDataParse、memset、FUN_0001bbd4、calloc、__android_log_print；使用字符串 \"[logStorageDataParse] fail to calloc cfg buf!…\"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x17d4c",
@@ -2585,9 +2595,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logConfigInit",
       "relative_path": "functions/0x17d64.c",
-      "sha256": "ff82942062528ec03098d195928f5066d26c85f5d5f3f81281ded2b9b7ab864a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a2a3665cd6a4e30f4741508a2b9c2003990ab2340a62fa0dcd2e6141bf42fc82",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logConfigInit、getenv、strToBool、atoi、strncpy；使用字符串 \"UART_OUTPUT\"；并访问全局量 LAB_00017ea0"
     },
     {
       "address": "0x17f64",
@@ -2596,9 +2607,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logGetSavePath",
       "relative_path": "functions/0x17f64.c",
-      "sha256": "4594735fbe26725f8b5143bc83aba4a48c69944557e3a0ddd0a9f90c64267fcd",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2816fccc03b80dba4f8a74426d68c3edd0f6e235330359eb9a56349a2f578c56",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logGetSavePath、__android_log_print、mSavePath、opendir、closedir；使用字符串 \"mSavePath(null) is NULL \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x18088",
@@ -2607,9 +2619,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::serviceStop",
       "relative_path": "functions/0x18088.c",
-      "sha256": "6fa58f7a9a931307219d0d7359b17ae3b4b5d225a4594a5c1a0279951a90ad73",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1a27fdda79da30a90e3091751127ea01a9c71c3a9abd8cfa0e2dac15b8b76274",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::serviceStop、__android_log_print、pthread_cancel、pthread_join、sem_post；使用字符串 \"Thread stopped  \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x181c0",
@@ -2618,9 +2631,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logBufRead2File",
       "relative_path": "functions/0x181c0.c",
-      "sha256": "272286cb2c0b325b841241f1aaad80c9fb8249b8866e6a0d788c4d63d0a967cc",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b8fa04b68a0bb7cf6752574af8671f9e6ed7370713eca24d2e2338fbe8f524ee",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logBufRead2File、pthread_mutex_lock、write、__aeabi_uidivmod、pthread_mutex_unlock；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x18244",
@@ -2629,9 +2643,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logFilterPriForTag",
       "relative_path": "functions/0x18244.c",
-      "sha256": "5f8dcfb41c1db43137a93138d13e1fe01daf96c4a0f79241e072b862158f3b06",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b53d09a4963464dc4280510b143675da0d8398c23cf9f03d60fe39552b633a9b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logFilterPriForTag、strcmp；操作全局量 LAB_0001824e；根据条件分支处理"
     },
     {
       "address": "0x18278",
@@ -2640,9 +2655,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::androidLogShouldPrintLine",
       "relative_path": "functions/0x18278.c",
-      "sha256": "c18f4d8170651c33d333522711b43770fb2838acf396eb4f565fe0a4c222784e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "26290fcccaa153958abc1ae7add120227ae421c783619d8e65a6bb88769b8fc8",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::androidLogShouldPrintLine、logFilterPriForTag；返回处理结果"
     },
     {
       "address": "0x1828a",
@@ -2651,9 +2667,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::androidLogClearAllFilterRule",
       "relative_path": "functions/0x1828a.c",
-      "sha256": "15816afce0e028c19c32b968f86bb9b42201127595fea65afdd62005bfd01c63",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "5e6809b52b1a48e7618857ff1605a9fdc2b20c14904c2aae5cef11f0bacc4a38",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::androidLogClearAllFilterRule、free；包含循环遍历；读写参数对象字段"
     },
     {
       "address": "0x182a0",
@@ -2662,9 +2679,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::androidLogDelFilterRule",
       "relative_path": "functions/0x182a0.c",
-      "sha256": "2d0bb1bce2b15ec26b3e166f57bd62ef55e5fa547552cc86daa0c64e903266db",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c905906ffa56568a0081c2df7c5eee36dd4196c70ecfd6d8e4294499064333a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::androidLogDelFilterRule、strcmp、free；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x182e8",
@@ -2673,9 +2691,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::shellexecute",
       "relative_path": "functions/0x182e8.c",
-      "sha256": "a2b44479215b216d8bc4e6c982a9578aac40b851ab5babd0344707fbfb0a4e58",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b9455550ad5ea52e93c704152ef579ed866bc664a8846b83e87fcd98b9138ca3",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::shellexecute、memset、vsnprintf、system、__android_log_print；使用字符串 \"system error! \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x183a0",
@@ -2684,9 +2703,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::shellexecNotwait",
       "relative_path": "functions/0x183a0.c",
-      "sha256": "8f4c4e06f266ab8d1237e3e37e9e7d7043c6a6208aaf49bedd3e950f1635d95d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ccdecc6a8f546edfb5042724a66fd6f0e84281243837c2db58650a77ed9f96c4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::shellexecNotwait、memset、vsnprintf、pthread_create、__android_log_print；使用字符串 \"fail to shellexecNotwait prtread_create! \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x18410",
@@ -2735,9 +2755,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logBufWrite",
       "relative_path": "functions/0x185a8.c",
-      "sha256": "90af940e438ae3bcb7964cb25a3ef7efbbd606d2911789e6c80f1e4a6adc5743",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "672374dadbc0f90f4902bc07973d049e76209a51c832495ff89dc5f4deb5e1c1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logBufWrite、pthread_mutex_lock、sem_post、pthread_mutex_unlock、__android_log_print；使用字符串 \"not enough log buffer for %zd byte, free size…\"；并访问全局量 LAB_00018672"
     },
     {
       "address": "0x186d8",
@@ -2746,9 +2767,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::kernelLogReader",
       "relative_path": "functions/0x186d8.c",
-      "sha256": "acf97606e479b87a9ad871ede5f12d4f74e75009d4d88974245dfd92a27a8b11",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "94f66b5e6c80584f6172d74adcab0556ed249157d135a49e20a43bc27f19ce88",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::kernelLogReader、open64、__errno_location、strerror、__android_log_print；使用字符串 \"/proc/kmsg\"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x188a0",
@@ -2777,9 +2799,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::repairLogDatFile",
       "relative_path": "functions/0x18dd0.c",
-      "sha256": "584af2659793fdc554355d9f01cb4bce62ec08717f262fc4372ece85a3c02685",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "9c9fc2d6cdf0b0443d118df06f7f76362c82a2a59baae9f0840d7f2a41f3ffb4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::repairLogDatFile、clock、regcomp、last_、log_；使用字符串 \"^last_([0-9]+)$\"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x190b0",
@@ -2828,9 +2851,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logBufFlushExit",
       "relative_path": "functions/0x19cdc.c",
-      "sha256": "d4f4f39480e5b27391bfa223f5ef89393d0ad42f9fb7ddd8d64d643886831f88",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "1321a0d9cbff6cacdbc797ee25817fc08f5c82c4d9406fca0d1edca229e8c192",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logBufFlushExit、fsync、close；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x19d00",
@@ -2839,9 +2863,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logBufFlush",
       "relative_path": "functions/0x19d00.c",
-      "sha256": "2c213481874fde2924dc77cbf0f0d25b51f085b308192090b6367b2eebb92c53",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "904e7a0f4732ea104bcd1aedc12831f6e795d73fe9658508b384a358cd97d5e4",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logBufFlush、sem_wait、logBufFlushExit、saveLogSection、__android_log_print；使用字符串 \"error: failed to save log,please check it \"；并访问全局量 LAB_00019d28"
     },
     {
       "address": "0x19d6c",
@@ -2860,9 +2885,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::rotateLogs",
       "relative_path": "functions/0x19d7c.c",
-      "sha256": "664a61d06dc55a28fdf803c2ed0098d7cdc90c70d12b985572485a151198f3aa",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7f1322cabb374205a9075a38c498a3768f3609f5b69dd077ccceb87b2959ac39",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::rotateLogs、close、asprintf、rename、__errno_location；使用字符串 \"%s.%d\"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x19e84",
@@ -2871,9 +2897,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::printBinary",
       "relative_path": "functions/0x19e84.c",
-      "sha256": "dae64e72eaa9cd4368ecbbb5fae66254526d8c1d048bf4d36ec8ff92e3068cd2",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "8508059016b7243c80e143b6560e2b8981fcd490b1a0fcfd9c52474c9ba1faf1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::printBinary、write、__errno_location；根据条件分支处理；包含循环遍历"
     },
     {
       "address": "0x19ea8",
@@ -2882,9 +2909,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::androidLogPrintLogLine",
       "relative_path": "functions/0x19ea8.c",
-      "sha256": "89e1698b1ce45a71200d845e9bcaa59d4cde6688e861778e47936ff6f61ff67b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "ed1cc090268b2095211136bed14170738a76c1cc6667fb1496e644695429f75b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::androidLogPrintLogLine、android_log_formatLogLine、logBufWrite、__android_log_print、write；使用字符串 \"write log buf error \"；并访问全局量 LAB_00019f02"
     },
     {
       "address": "0x19fa4",
@@ -2893,9 +2921,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::processBuffer",
       "relative_path": "functions/0x19fa4.c",
-      "sha256": "539808f786472872f644e986b365a0e3ad06ddbab31fed8db4d990651cde1e08",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "0f5172ef6d3984cb32913ba506523f7a0d923ef8ddc28c1870bc454f06ca14bd",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::processBuffer、android_log_processLogBuffer、android_log_processBinaryLogBuffer、androidLogShouldPrintLine、androidLogPrintLogLine；使用字符串 \"output error\"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x1a050",
@@ -2904,9 +2933,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::chooseFirst",
       "relative_path": "functions/0x1a050.c",
-      "sha256": "95b6f7117400aa7a86a6f2d943ca132a72cf0f3130796cc999eea8843a01c92a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c698a056f955de803034054818e491be8a1dc56ab6c65cb98c3aa0f13417a97b",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::chooseFirst；操作全局量 LAB_0001a076；根据条件分支处理"
     },
     {
       "address": "0x1a07c",
@@ -2915,9 +2945,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::maybePrintStart",
       "relative_path": "functions/0x1a07c.c",
-      "sha256": "c1327756725e5a9349404007e8ae134c86415a52c4d68544c7066eb6046cd7f3",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "75189e942392bf47171beef45882af508d2b11cc22ecf329f7684dcf2e47d849",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::maybePrintStart、snprintf、strlen、write、__android_log_print；使用字符串 \"--------- beginning of %s \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x1a104",
@@ -2936,9 +2967,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::printNextEntry",
       "relative_path": "functions/0x1a122.c",
-      "sha256": "54c5b123d0bf8e47e92dbfca67c345e188920c4cd4a3cce69e896877596f8029",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "c00c4aebe6acd68264e189bcfb867bb6787362836ae6bfde14a393a0771873c9",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::printNextEntry、maybePrintStart、processBuffer、printBinary、skipNextEntry；根据条件分支处理；读写参数对象字段"
     },
     {
       "address": "0x1a150",
@@ -2977,9 +3009,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::getLogSize",
       "relative_path": "functions/0x1a4d0.c",
-      "sha256": "59e40e2a05e2ce973ef7155be8445787aba353e932a0c5f4871260a4bf163d8a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "05bf5d46caded5ea7e37349fcbc4dc809b783b0752801c6c23e129e33bc4ba25",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::getLogSize；操作全局量 LAB_0001672c；返回处理结果"
     },
     {
       "address": "0x1a4da",
@@ -2988,9 +3021,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::getLogReadableSize",
       "relative_path": "functions/0x1a4da.c",
-      "sha256": "87b036fba54ccbd014bdf6c0337a0b2879bf515b647deb1cf43a9c96c383996d",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b6f0b168a8587cf204c9840b478fd86562a4e22c73dee3a35ae21d1a5c7d630c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::getLogReadableSize；操作全局量 LAB_0001672c；返回处理结果"
     },
     {
       "address": "0x1a4e4",
@@ -2999,9 +3033,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::setupOutput",
       "relative_path": "functions/0x1a4e4.c",
-      "sha256": "0753c0f69154288b30df5d438be0dd016631d29209a80b667f83fc1847350d4e",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "b15a3aa2a11f1c30f8d7de728cbfda4efd643893508ca5f7631c2322c627c304",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::setupOutput、openLogFile、__android_log_print、__errno_location、strerror；使用字符串 \"couldn\\'t open output file\"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x1a550",
@@ -3010,9 +3045,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logcat",
       "relative_path": "functions/0x1a550.c",
-      "sha256": "debb21bd1753321de00c2c4af1410b83b687040170d985c888e7d6289eeb6eea",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "2c109f97b00b98a5d402a2f508bdc4c1bde98fce921c5564e492095ebdbb8dc1",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logcat、strdup、operator_new、access、setupOutput；使用字符串 \"/dev/log_main\"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x1a654",
@@ -3021,9 +3057,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::formattostring",
       "relative_path": "functions/0x1a654.c",
-      "sha256": "38e1cdbeac785daa58719118d5607dae0bbad3a5638e7eb8944a3596656bd377",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "40df3eadf446ea39ee772a3f2dadaab8c59639e7e474c2bbe10d524187d4ad02",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::formattostring；使用字符串 \"brief\"；根据条件分支处理"
     },
     {
       "address": "0x1a6c8",
@@ -3032,9 +3069,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logConfigSave",
       "relative_path": "functions/0x1a6c8.c",
-      "sha256": "76b0a2f9fd8b181ca6f642636dd8c94c5c5e608707513e4addf6390f2757ce7a",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "442513da1b4a2a6c49585851628f0b6d246ad9b9ab31ebb8d8120f9efcfd1b6c",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logConfigSave、memset、access、remove、__errno_location；使用字符串 \"remove error: %s \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x1a91c",
@@ -3043,9 +3081,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::formatFromString",
       "relative_path": "functions/0x1a91c.c",
-      "sha256": "bd18a691799905b65ee3baef02ed5b8298303c9552d348445c8d09e5d1b69e43",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "7222fb10b5a012ed0fb041e9ab6d3ee1ca12ed5deab65256140c8c369de29e65",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::formatFromString、strncmp；使用字符串 \"brief\"；根据条件分支处理"
     },
     {
       "address": "0x1a9d8",
@@ -3054,9 +3093,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logConfigParse",
       "relative_path": "functions/0x1a9d8.c",
-      "sha256": "85008acf51067fbd8e57196f1d7207c110899bdfafcef9b9b929d654d31fccf5",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "d97966e8cede1667194bccf23e0c7a9b7cee641fda5e503e724ca5496d35b342",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logConfigParse、memset、FUN_0001bbd4、calloc、__android_log_print；使用字符串 \"fail to calloc cfg buf! \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x1aff8",
@@ -3075,9 +3115,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logCMD",
       "relative_path": "functions/0x1b014.c",
-      "sha256": "36de2831e1346ac9852d603159b712d2d9b2ff8ee146a2b76dc12d65871c2665",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "169ffffa5054c750c3aed36ad2e92a0665e1cf6f406e4d0d1d01b40e176f839d",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logCMD、__android_log_print、strcmp、klogctl、clearKernelLog；使用字符串 \"%s failed: service is not start \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x1b544",
@@ -3086,9 +3127,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::logFilterInit",
       "relative_path": "functions/0x1b544.c",
-      "sha256": "7d1d27e99aa681ea1e18ec8f2ce263c9962295888d0b594d872d08a21e18cedb",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "e7d977a5d5b606050c01c9b5e93f274dd8bccd60c0daa4330dbdb2635f2977e2",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::logFilterInit、klogctl、android_log_format_new、setLogFormat、__android_log_print；使用字符串 \"fail to set format init,format is :%s \"；并访问全局量 DAT_0001bc28"
     },
     {
       "address": "0x1b6e4",
@@ -3097,9 +3139,10 @@
       "mode": "Thumb",
       "qualified_name": "splog::LogService::serviceStart",
       "relative_path": "functions/0x1b6e4.c",
-      "sha256": "8fa87b32376716ff926a6dd1201fbc9324630977f5361c15c9b4bd1954d0f284",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "289c4a9ebc7e6f4e60ae76c80b42f07ac7baf601bab2f4d70a423f6ea743d13e",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：调用 splog::LogService::serviceStart、memset、strcpy、access、logConfigParse；使用字符串 \"/media/flash/nvm/log.cfg\"；并访问全局量 LAB_0001b71e"
     },
     {
       "address": "0x1bbc4",
@@ -3127,9 +3170,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1bbd4.c",
-      "sha256": "d8afd99e90539e7d2b05a68cc18a4151e871ec72ce02318b4fe766610674a274",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "6132ddee63bcba67cfb158f728288f8a57a3cfb98a04dbc0a0baab6f47558497",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_00016994"
     },
     {
       "address": "0x1bbe0",
@@ -3137,9 +3181,10 @@
       "block": ".text",
       "mode": "Thumb",
       "relative_path": "functions/0x1bbe0.c",
-      "sha256": "a27edc1621e0a3b1c4b9e16ed3b1a5bc18695bc91e3f4f942c5582101a4c910b",
-      "unconfirmed": true,
-      "status": "written"
+      "sha256": "a6dd088c5549806606f0c705491a785d82dd01c70727221327ad26bc2f9af48a",
+      "status": "written",
+      "reviewed": true,
+      "analysis_evidence": "依据反编译 C 文件中的函数名、调用与控制流整理：操作全局量 LAB_0001661c"
     },
     {
       "address": "0x1bbec",

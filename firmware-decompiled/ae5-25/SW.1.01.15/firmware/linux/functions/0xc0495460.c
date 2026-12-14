@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 cdev_put_part_0 的调用。
+// 功能：cdev 引用释放入口：参数非空时调用 cdev_put_part_0 释放 kobject 与模块引用
 // 名称：cdev_put
 // 地址：0xc0495460
 // 组件：Linux

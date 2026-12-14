@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QColor::invalidate、QColor::QColor 的调用。
+// 功能：MenuPicInfo::GetIndextoQColor：按索引 1–0x18 查 24 种固定颜色十六进制串（如 1→#ffffff、2→#ff0000、0x18→#6c7af5），越界默认 #33d9ff，写入输出 QColor 并返回。
 // 名称：GetIndextoQColor
 // 地址：0x16f5b0
 // 组件：libdashclustoractivity.so

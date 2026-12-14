@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __tls_get_addr、strrchr 的调用。
+// 功能：判断握手过程中是否实际使用了客户端证书
 // 名称：s2n_connection_client_cert_used
 // 地址：0x4a286c
 // 组件：libaws-cpp-sdk-core.so

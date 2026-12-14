@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrPmemAlloc、tbdaddr_copy_to_bd_addr 的调用。
+// 功能：实现 dm_sm_convert_to_hci：转换、编码或序列化数据；调用 block、CsrPmemAlloc、memset、tbdaddr_copy_to_bd_addr、__stack_chk_fail，操作全局量 LAB_000e10b4、LAB_00269c42，按多分支选择处理路径，读写参数对象字段。
 // 名称：dm_sm_convert_to_hci
 // 地址：0x26545c
 // 组件：libGbtsTask.so

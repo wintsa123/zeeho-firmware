@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 radix_tree_lookup 的调用。
+// 功能：按队列查找 io_context 的 icq：在 ioc radix tree 中按 q->id 查找，命中后缓存到 ioc 的 current_icq 字段并返回。
 // 名称：ioc_lookup_icq
 // 地址：0xc051e1a4
 // 组件：Linux

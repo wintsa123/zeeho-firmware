@@ -1,4 +1,4 @@
-// 功能：功能未能确认；根据 bVar1 分派处理分支。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_001b6adc、FUN_001b800c、FUN_001b6f48、FUN_001b6e22，操作全局量 LAB_001b6aaa、DAT_0024fe00，按多分支选择处理路径，读写参数对象字段。
 // 名称：FUN_001b6812
 // 地址：0x1b6812
 // 组件：libalibabacloud-oss-cpp-sdk.so

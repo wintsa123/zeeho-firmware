@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QMessageLogger::debug、QVariant::toInt 的调用。
+// 功能：SetupPanelPage::setupSetFunc：处理背光设置项：setupDimmer 调 PlatformControl::setDimmerState 开关背光，setupDimmerLevel 调 setDimmerLevel 设置亮度、回读 getDimmerLevel 保存设置并把 Pwm_offset/Pwm_len/Pwm_duty 写入 vendor data。
 // 名称：setupSetFunc
 // 地址：0x6fcfc
 // 组件：libsetupviews.so.1.0.0

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 lock_sock_nested、__local_bh_enable_ip 的调用。
+// 功能：从监听套接字的 accept 队列取出已建立连接，无可用连接时按 O_NONBLOCK 决定非阻塞返回或等待，并处理 SYN 队列与协议清洗。
 // 名称：inet_csk_accept
 // 地址：0xc065ab30
 // 组件：Linux

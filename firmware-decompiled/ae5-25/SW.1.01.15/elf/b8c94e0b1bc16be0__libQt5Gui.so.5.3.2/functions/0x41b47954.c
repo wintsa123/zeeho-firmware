@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QString::mid、QString::toUShort 的调用。
+// 功能：实现 preprocess：处理相关业务逻辑；调用 QCss::Scanner::preprocess、FUN_41ad6a76、FUN_41b4698e、QString::mid、QString::toUShort，操作全局量 LAB_41b479c4，根据条件分支处理，包含循环遍历。
 // 名称：preprocess
 // 地址：0x41b47954
 // 组件：libQt5Gui.so.5.3.2

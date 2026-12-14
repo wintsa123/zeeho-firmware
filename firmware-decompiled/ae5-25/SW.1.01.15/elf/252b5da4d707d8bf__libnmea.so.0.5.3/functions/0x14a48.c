@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 memcpy、strtod 的调用。
+// 功能：实现 nmea_atof：处理相关业务逻辑；调用 memcpy、strtod，根据条件分支处理，返回处理结果。
 // 名称：nmea_atof
 // 地址：0x14a48
 // 组件：libnmea.so.0.5.3

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QWidget::actions、QWidget::removeAction 的调用。
+// 功能：实现 clear：清理、释放相关资源或注销对象；调用 QMenu::clear、QWidget::actions、FUN_418ec8be、QWidget::removeAction、FUN_4188acdc，根据条件分支处理，包含循环遍历，读写参数对象字段。
 // 名称：clear
 // 地址：0x418e8146
 // 组件：libQt5Widgets.so.5.3.2

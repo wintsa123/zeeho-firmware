@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __aeabi_idiv 的调用。
+// 功能：实现 framesUsed：处理相关业务逻辑；调用 ClientRecord::framesUsed、__aeabi_idiv，返回处理结果。
 // 名称：framesUsed
 // 地址：0x21a28
 // 组件：libasclient.so.2.14.4

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __dynamic_cast、ExclusiveAccess 的调用。
+// 功能：把基类 spappframework::Module 的 QSharedPointer 动态向下转换为 BT936Plugin 的 QSharedPointer，失败返回空指针。
 // 名称：qSharedPointerDynamicCast<BT936Plugin,spappframework::Module>
 // 地址：0x39330
 // 组件：libdashclustormodule.so

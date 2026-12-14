@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 QDebug::maybeSpace 的调用。
+// 功能：QDebug 输出 QString 列表：按 (a, b, ...) 格式逐项打印并临时关闭流选项。
 // 名称：operator<<
 // 地址：0x41e9f528
 // 组件：libcomviews.so.1.0.0

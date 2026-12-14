@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 disableIRQinterrupts、plist_del 的调用。
+// 功能：更新 PM QoS 目标值：根据请求类型把节点 plist_del/plist_add 到对应约束列表，重新计算聚合值，变化时调用 blocking_notifier_call_chain 通知。
 // 名称：pm_qos_update_target
 // 地址：0xc043ba20
 // 组件：Linux

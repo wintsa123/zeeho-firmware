@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CsrAmFindStreamByAppConnId、CsrAmAudioPathRemoveSinkCfmSend 的调用。
+// 功能：实现 CsrAmAudioPathRemoveSinkReqHandler：清理、释放相关资源或注销对象；调用 CsrAmFindStreamByAppConnId、CsrAmAudioPathRemoveSinkCfmSend、CsrAmFreeOperationMessage、CsrAmFindStreamByAppSinkType、CsrAmChangeState，使用字符串 "/media/soldier/work/LOCAL_CODE/GBTS/GBTS_Prof…"，根据条件分支处理，读写参数对象字段。
 // 名称：CsrAmAudioPathRemoveSinkReqHandler
 // 地址：0x298098
 // 组件：libGbtsTask.so

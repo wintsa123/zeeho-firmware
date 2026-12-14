@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 OPENSSL_strlcpy、strchr 的调用。
+// 功能：实现 OSSL_STORE_open：设置、写入或发送数据；调用 OPENSSL_strlcpy、strchr、strcasecmp、ERR_set_mark、FUN_00150afc，使用字符串 "file"，并访问全局量 LAB_0014ffa8，根据条件分支处理。
 // 名称：OSSL_STORE_open
 // 地址：0x14ff64
 // 组件：libcrypto.so.1.1

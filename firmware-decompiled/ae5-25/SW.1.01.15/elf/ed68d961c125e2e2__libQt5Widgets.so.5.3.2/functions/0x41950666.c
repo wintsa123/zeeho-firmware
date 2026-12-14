@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 DataMemoryBarrier、__aeabi_atexit 的调用。
+// 功能：实现 defaultFactory：初始化全局对象并登记析构回调；调用 QItemEditorFactory::defaultFactory、DataMemoryBarrier、__cxa_guard_acquire、__cxa_guard_release、__aeabi_atexit，操作全局量 DAT_41a3a6b8、DAT_41a3a6b4，根据条件分支处理，返回处理结果。
 // 名称：defaultFactory
 // 地址：0x41950666
 // 组件：libQt5Widgets.so.5.3.2

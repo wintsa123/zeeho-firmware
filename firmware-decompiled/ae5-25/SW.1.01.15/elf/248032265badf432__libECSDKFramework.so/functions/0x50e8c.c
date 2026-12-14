@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回车机指令向量载荷的 RTTI 类型信息。
 // 名称：type
 // 地址：0x50e8c
 // 组件：libECSDKFramework.so

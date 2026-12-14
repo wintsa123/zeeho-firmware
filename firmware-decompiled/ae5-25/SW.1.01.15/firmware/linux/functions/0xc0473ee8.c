@@ -1,4 +1,4 @@
-// 功能：功能未能确认。
+// 功能：返回页的 address_space：按 PageAnon/PageSlab/尾页情况处理。
 // 名称：page_mapping
 // 地址：0xc0473ee8
 // 组件：Linux

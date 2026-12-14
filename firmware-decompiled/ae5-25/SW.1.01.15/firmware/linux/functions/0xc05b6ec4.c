@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 scnprintf 的调用。
+// 功能：把单个 CD-ROM 设备的名称、速度、槽位容量与开关门/锁定能力格式化为文本。
 // 名称：cdrom_print_info.constprop.0
 // 地址：0xc05b6ec4
 // 组件：Linux

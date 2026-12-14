@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 bw_debug、stop_main 的调用。
+// 功能：停止蓝牙服务：关闭主流程并清除初始化标志。
 // 名称：BTSrv_deinitBTService
 // 地址：0x3465c
 // 组件：libbt-ipc.so

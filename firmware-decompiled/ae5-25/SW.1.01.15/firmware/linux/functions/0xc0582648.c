@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、devres_open_group 的调用。
+// 功能：绑定 master 下的全部 component：逐个打开 devres 组、调用 bind 回调，失败时逆序回滚已绑定项。
 // 名称：component_bind_all
 // 地址：0xc0582648
 // 组件：Linux

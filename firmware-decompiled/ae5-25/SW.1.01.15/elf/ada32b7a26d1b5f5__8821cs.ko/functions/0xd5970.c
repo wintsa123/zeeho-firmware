@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 printk 的调用。
+// 功能：实现 phydm_fa_threshold_check：检查条件或比较数据并返回判断结果；调用 printk，使用字符串 "%s%sRTW: [PHYDM] Manual Fix FA_th "，并访问全局量 LAB_000d59f6，根据条件分支处理。
 // 名称：phydm_fa_threshold_check
 // 地址：0xd5970
 // 组件：8821cs.ko

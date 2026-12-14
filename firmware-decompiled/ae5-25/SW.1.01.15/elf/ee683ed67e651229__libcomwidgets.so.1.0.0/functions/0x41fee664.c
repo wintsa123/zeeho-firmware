@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 operator_delete 的调用。
+// 功能：QtMetaTypePrivate::IteratorOwner<QList<int>::const_iterator>::destroy：释放 *param_1 指向的 4 字节迭代器存储。
 // 名称：destroy
 // 地址：0x41fee664
 // 组件：libcomwidgets.so.1.0.0

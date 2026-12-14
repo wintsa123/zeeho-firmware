@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 fasync_insert_entry、__f_setown 的调用。
+// 功能：建立文件租约的异步通知：取 fl->fl_file（+0x3c），调用 fasync_insert_entry(*(*param_2+4), file, &fl->fl_fasync（+0x50）) 注册 fasync 项，失败时把 *param_2 清 0；再调用 __f_setown(file, 当前进程 pid（task+0x224），0) 设置 SIGIO 接收者
 // 名称：lease_setup
 // 地址：0xc04be9e8
 // 组件：Linux

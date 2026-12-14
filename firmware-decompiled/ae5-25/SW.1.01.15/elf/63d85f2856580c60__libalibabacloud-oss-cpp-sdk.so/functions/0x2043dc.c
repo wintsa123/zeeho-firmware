@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 std::__cxx11::string::empty、allocator 的调用。
+// 功能：实现 build[abi:cxx11]：处理相关业务逻辑；调用 AlibabaCloud::OSS::ObjectCallbackBuilder::build_abi_cxx11_、std::__cxx11::string::empty、allocator、std::__cxx11::string::string、std::__cxx11::stringstream::stringstream，使用字符串 ""callbackUrl":""，根据条件分支处理，读写参数对象字段。
 // 名称：build[abi:cxx11]
 // 地址：0x2043dc
 // 组件：libalibabacloud-oss-cpp-sdk.so

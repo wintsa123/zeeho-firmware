@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 rtw_hal_get_port、rtw_halmac_get_tx_desc_size 的调用。
+// 功能：实现 fill_fake_txdesc：处理相关业务逻辑；调用 rtw_hal_get_port、rtw_halmac_get_tx_desc_size、_rtw_memset、MRateToHwRate、rtl8821c_cal_txdesc_chksum，按多分支选择处理路径，读写参数对象字段。
 // 名称：fill_fake_txdesc
 // 地址：0xb39cc
 // 组件：8821cs.ko

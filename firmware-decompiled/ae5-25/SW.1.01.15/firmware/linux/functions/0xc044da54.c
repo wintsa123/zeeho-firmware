@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 alarm_forward 的调用。
+// 功能：以当前时间为基准前推 alarm：读取当前时间后调用 alarm_forward 按周期推进下一次到期点。
 // 名称：alarm_forward_now
 // 地址：0xc044da54
 // 组件：Linux

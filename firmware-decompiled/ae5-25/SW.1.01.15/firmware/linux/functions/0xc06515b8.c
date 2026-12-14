@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 nla_parse、__alloc_skb 的调用。
+// 功能：实现 RTM_GETROUTE netlink 请求：解析路由属性构造 flowi4，按请求执行输出路由或输入路由查找，把结果填入 rtmsg 并经 rtnl_unicast 回发。
 // 名称：inet_rtm_getroute
 // 地址：0xc06515b8
 // 组件：Linux

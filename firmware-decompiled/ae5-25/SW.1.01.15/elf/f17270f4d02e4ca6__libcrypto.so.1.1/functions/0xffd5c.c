@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 CRYPTO_THREAD_get_local、CRYPTO_THREAD_set_local 的调用。
+// 功能：内部函数：作为内部辅助例程处理加解密/TLS相关逻辑；调用 CRYPTO_THREAD_get_local、CRYPTO_THREAD_set_local、CRYPTO_free，操作全局量 DAT_001dcab0，根据条件分支处理。
 // 名称：FUN_000ffd5c
 // 地址：0xffd5c
 // 组件：libcrypto.so.1.1

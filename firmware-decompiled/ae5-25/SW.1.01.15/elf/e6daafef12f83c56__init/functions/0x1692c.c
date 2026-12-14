@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 unlink、acct 的调用。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 unlink、FUN_000164a8、acct，使用字符串 "/media/flash/nvm/bootchart-stop"，并访问全局量 DAT_0004db90。
 // 名称：FUN_0001692c
 // 地址：0x1692c
 // 组件：init

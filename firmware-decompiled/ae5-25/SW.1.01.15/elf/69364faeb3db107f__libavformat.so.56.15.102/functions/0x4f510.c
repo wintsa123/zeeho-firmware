@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 av_realloc、av_lzo1x_decode 的调用。
+// 功能：内部函数：作为内部辅助例程处理内存与字符串操作相关逻辑；调用 av_realloc、av_lzo1x_decode、av_free、av_log、av_malloc，使用字符串 "Compression size but no data in headerstrip "，并访问全局量 LAB_0004f5a0，根据条件分支处理。
 // 名称：FUN_0004f510
 // 地址：0x4f510
 // 组件：libavformat.so.56.15.102

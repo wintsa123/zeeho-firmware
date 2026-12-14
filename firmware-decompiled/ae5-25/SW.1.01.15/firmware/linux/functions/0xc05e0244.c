@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 dev_printk、config_ep_by_speed 的调用。
+// 功能：配件功能设置接口 alternate setting：打印接口号与 alt 日志，对 IN/OUT 端点依次 config_ep_by_speed 按当前速度配置端点描述符并 usb_ep_enable；全部成功则置状态位 +0x78 bit0 并唤醒配件等待队列，第二个端点启用失败时禁用第一个端点并返回错误码。
 // 名称：acc_function_set_alt
 // 地址：0xc05e0244
 // 组件：Linux

@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_4 == 0。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 FUN_0003cd9c、d、FUN_00036cc8、FUN_00030fde、FUN_00037970，使用字符串 "%3d: FoundInstance: Should not be called with…"，并访问全局量 LAB_00037a72，根据条件分支处理。
 // 名称：FUN_00037a14
 // 地址：0x37a14
 // 组件：mdnsd

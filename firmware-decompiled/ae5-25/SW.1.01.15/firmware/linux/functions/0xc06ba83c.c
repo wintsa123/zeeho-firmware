@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 inet6_csk_route_socket 的调用。
+// 功能：TCPv6路径MTU更新：重新调用inet6_csk_route_socket获取路由dst并更新。
 // 名称：inet6_csk_update_pmtu
 // 地址：0xc06ba83c
 // 组件：Linux

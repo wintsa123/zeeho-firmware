@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 __request_module 的调用。
+// 功能：按需请求加载 nf_logger 模块：若指定协议族的 logger 槽为空，则调用 __request_module(1,'nf-logger-%u-%u',pf,pf?) 触发模块加载。
 // 名称：nf_logger_request_module
 // 地址：0xc064a518
 // 组件：Linux

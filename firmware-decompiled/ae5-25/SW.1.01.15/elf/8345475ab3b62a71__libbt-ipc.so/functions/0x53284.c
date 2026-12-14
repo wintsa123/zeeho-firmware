@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 reverse_bd_addr、bd_addr_to_str 的调用。
+// 功能：记录 L2CAP 通道事件调试日志：按事件码格式化连接/打开/关闭/未处理事件的地址与通道参数。
 // 名称：L2CAP_EVENT_DEBUG
 // 地址：0x53284
 // 组件：libbt-ipc.so

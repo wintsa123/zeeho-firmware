@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查条件 param_3 == 0。
+// 功能：检查 SRCU 某个 batch 的所有 per-CPU 读侧计数是否为零
 // 名称：try_check_zero
 // 地址：0xc0442ca0
 // 组件：Linux

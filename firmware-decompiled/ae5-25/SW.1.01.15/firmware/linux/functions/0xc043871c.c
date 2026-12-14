@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、__delist_rt_entity 的调用。
+// 功能：按优先级把 RT 实体插入 rt_rq 的位图与链表（支持 FIFO 队尾/LIFO 队头插入），更新 rt_nr_running 与 pushable 计数，并按组调度层级做 kernel/sched/rt.c 的一致性告警检查。
 // 名称：__enqueue_rt_entity
 // 地址：0xc043871c
 // 组件：Linux

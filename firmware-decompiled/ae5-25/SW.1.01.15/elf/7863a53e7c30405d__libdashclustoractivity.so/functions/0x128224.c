@@ -1,4 +1,4 @@
-// 功能：功能未能确认；CurrentDataInfo ReInit 中可见请求重绘，间接调用目标待核。
+// 功能：CurrentDataInfo::ReInit：打印调试日志后刷新未绑定与服务到期标志并调用 setShowType；两者均为 0 时，若 this[0xab]==0 则调用虚函数 +0x144，否则打印 m_firstEnter 日志、按类名是否为 CurrentDataInfo 选择调用虚函数 +0x13c（requestData）或 +0x144，并把 this[0xab] 清零；最后取 Menu 中 "ZeehoSet" 页面并触发页面与本控件 update。
 // 名称：ReInit
 // 地址：0x128224
 // 组件：libdashclustoractivity.so

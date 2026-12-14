@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 Mutex::lock、__android_log_print 的调用。
+// 功能：实现 dump_heaps：输出日志或调试信息；调用 android::HeapCache::dump_heaps、Mutex::lock、__android_log_print、Mutex::Autolock::~Autolock，使用字符串 "IMemory"，包含循环遍历，返回处理结果。
 // 名称：dump_heaps
 // 地址：0x30c58
 // 组件：libbinder.so

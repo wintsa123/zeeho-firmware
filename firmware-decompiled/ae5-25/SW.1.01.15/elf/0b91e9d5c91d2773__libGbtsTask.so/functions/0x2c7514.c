@@ -1,4 +1,4 @@
-// 功能：功能未能确认；检查函数指针 DAT_004865ec 是否为空。
+// 功能：实现 ancs_handle：解析输入并执行相应处理流程；调用 block、ap_is_log_enable、get_log_level、__android_log_print、memset，使用字符串 "ancs_msg_rebuild:%d ancs_msg_continue:%d"，并访问全局量 DAT_002fd634，根据条件分支处理。
 // 名称：ancs_handle
 // 地址：0x2c7514
 // 组件：libGbtsTask.so

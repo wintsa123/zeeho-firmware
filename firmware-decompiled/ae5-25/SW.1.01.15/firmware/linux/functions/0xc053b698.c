@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 warn_slowpath_null、kmemdup 的调用。
+// 功能：复制一个 iov_iter：用 kmemdup 复制 iovec 数组（超过内联数时），再把字段复制到新迭代器并返回 0，失败返回错误。
 // 名称：dup_iter
 // 地址：0xc053b698
 // 组件：Linux

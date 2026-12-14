@@ -1,4 +1,4 @@
-// 功能：功能未能确认；USB 设备的释放路径（usb_hub_release_port），调用 find_port_owner。
+// 功能：释放 USB 接口对 hub 端口的占用并清除所有者。
 // 名称：usb_hub_release_port
 // 地址：0xc05b92f4
 // 组件：Linux

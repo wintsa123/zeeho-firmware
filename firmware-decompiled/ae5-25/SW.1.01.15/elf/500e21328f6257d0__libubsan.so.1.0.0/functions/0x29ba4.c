@@ -1,4 +1,4 @@
-// 功能：功能未能确认；函数体调用了 FUN_00023d54、FUN_000190f8。
+// 功能：内部函数：作为内部辅助例程执行数据处理；调用 block、FUN_00023d54、FUN_000190f8、FUN_00018ff0、FUN_00028cac，使用字符串 "Symbolizer is disabled. "，并访问全局量 DAT_000c2aa8，根据条件分支处理。
 // 名称：FUN_00029ba4
 // 地址：0x29ba4
 // 组件：libubsan.so.1.0.0

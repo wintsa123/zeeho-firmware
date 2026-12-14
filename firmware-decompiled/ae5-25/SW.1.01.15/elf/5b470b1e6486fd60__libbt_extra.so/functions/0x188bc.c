@@ -1,4 +1,4 @@
-// 功能：功能未能确认；可见对 getfespeech、overlapaddatend 的调用。
+// 功能：实现 addtohistory：处理相关业务逻辑；调用 memset、getfespeech、overlapaddatend、savespeech，根据条件分支处理。
 // 名称：addtohistory
 // 地址：0x188bc
 // 组件：libbt_extra.so
